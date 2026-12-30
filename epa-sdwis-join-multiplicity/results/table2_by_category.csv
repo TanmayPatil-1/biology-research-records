@@ -1,0 +1,8 @@
+violation_category,rows_with_violation_id,unique_violations,rows_per_violation,inflation_pct,median_rows_per_violation,share_violations_multirow
+MR,10706635,4060586,2.6367,163.7,2,0.6822
+Other,958744,492375,1.9472,94.7,2,0.6456
+MCL,1652952,451974,3.6572,265.7,4,0.8272
+MON,763905,256035,2.9836,198.4,3,0.7924
+TT,351414,114493,3.0693,206.9,3,0.7853
+RPT,109949,42062,2.614,161.4,2,0.8076
+MRDL,1318,373,3.5335,253.4,4,0.8418

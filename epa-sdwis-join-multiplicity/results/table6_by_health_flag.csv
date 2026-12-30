@@ -1,0 +1,3 @@
+is_health_based,rows_with_violation_id,unique_violations,rows_per_violation,inflation_pct,median_rows_per_violation,share_violations_multirow
+N,12539233,4851058,2.5848,158.5,2,0.6854
+Y,2005684,566840,3.5384,253.8,4,0.8187

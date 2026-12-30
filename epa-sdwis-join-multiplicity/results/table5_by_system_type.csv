@@ -1,0 +1,5 @@
+pws_type_code,rows_with_violation_id,unique_violations,rows_per_violation,inflation_pct,median_rows_per_violation,share_violations_multirow
+CWS,8097917,3038207,2.6654,166.5,2,0.6771
+TNCWS,3952013,1462712,2.7018,170.2,3,0.7252
+NTNCWS,2494956,916967,2.7209,172.1,3,0.7316
+NP,31,12,2.5833,158.3,3,0.75

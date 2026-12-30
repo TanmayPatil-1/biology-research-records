@@ -1,0 +1,102 @@
+{
+ "quarters": {
+  "2026Q3": 15550611
+ },
+ "total_file_rows": 15550611,
+ "lines_with_field_count_ne_9_after_cut": 0,
+ "blank_violation_id_rows": 1005694,
+ "blank_violation_id_distinct_pws": 130614,
+ "blank_rows_by_category": {
+  "(blank)": 1005694
+ },
+ "blank_rows_by_enf_category": {
+  "(blank)": 1005694
+ },
+ "rows_with_violation_id": 14544917,
+ "unique_real_violations": 5417898,
+ "rows_per_violation_excl_blank": 2.6846,
+ "naive_all_rows_per_real_violation": 2.8702,
+ "d5_compatible_unique_incl_blank_key": 5548512,
+ "d5_compatible_factor": 2.8027,
+ "median_rows_per_violation": 2,
+ "max_rows_one_violation": 90,
+ "share_violations_multirow": 0.6993,
+ "multiplicity_hist_1_to_21": {
+  "1": 1629089,
+  "2": 1122944,
+  "3": 1083940,
+  "4": 1028039,
+  "5": 304159,
+  "6": 137629,
+  "7": 55620,
+  "8": 24888,
+  "9": 12653,
+  "10": 6887,
+  "11": 3064,
+  "12": 2073,
+  "13": 943,
+  "14": 602,
+  "15": 431,
+  "16": 319,
+  "17": 290,
+  "18": 1177,
+  "19": 427,
+  "20": 172,
+  "21": 997
+ },
+ "inconsistent_rows_within_key": {},
+ "row_counts_by_enf_category": {
+  "Informal": 8478932,
+  "Resolving": 4664307,
+  "(blank)": 1500863,
+  "Formal": 906509
+ },
+ "systems_in_file": 434757,
+ "states_ge1000_unique": 61,
+ "state_factor_range_ge1000": [
+  1.0829963772350122,
+  5.043213149522799
+ ],
+ "spearman_count_rank": 0.9479,
+ "spearman_rate_rank": 0.9047,
+ "max_abs_count_rank_shift": 15,
+ "max_abs_rate_rank_shift": 18,
+ "focal": {
+  "FL": {
+   "rows_all": 312626,
+   "unique": 117823,
+   "factor_excl_blank": 2.0177,
+   "naive_factor": 2.6534
+  },
+  "TX": {
+   "rows_all": 1073753,
+   "unique": 296146,
+   "factor_excl_blank": 3.2595,
+   "naive_factor": 3.6258
+  },
+  "OH": {
+   "rows_all": 598471,
+   "unique": 172525,
+   "factor_excl_blank": 3.3822,
+   "naive_factor": 3.4689
+  },
+  "CA": {
+   "rows_all": 216771,
+   "unique": 126367,
+   "factor_excl_blank": 1.6322,
+   "naive_factor": 1.7154
+  },
+  "RI": {
+   "rows_all": 39577,
+   "unique": 7544,
+   "factor_excl_blank": 5.0432,
+   "naive_factor": 5.2462
+  },
+  "MP": {
+   "rows_all": 12300,
+   "unique": 10457,
+   "factor_excl_blank": 1.176,
+   "naive_factor": 1.1762
+  }
+ }
+}

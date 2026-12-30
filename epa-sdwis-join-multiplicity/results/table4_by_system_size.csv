@@ -1,0 +1,6 @@
+population_served_bin_current_system_file,rows_with_violation_id,unique_violations,rows_per_violation,inflation_pct,median_rows_per_violation,share_violations_multirow
+<=500,11178226,4174185,2.6779,167.8,2,0.7026
+501-3300,2212993,798410,2.7718,177.2,3,0.7041
+3301-10000,636710,228438,2.7872,178.7,3,0.7184
+10001-100000,472956,192720,2.4541,145.4,2,0.6233
+>100000,44032,24145,1.8236,82.4,1,0.4053

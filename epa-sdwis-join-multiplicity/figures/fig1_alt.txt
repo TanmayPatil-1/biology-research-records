@@ -1,0 +1,9 @@
+Three horizontal bar panels. Panel A: naive EPA SDWIS file rows per real
+(deduplicated) violation by state/territory with at least 1,000 unique
+violations, sorted ascending; values range from about 1.18 (MP) to 5.25
+(RI), with most states between 2 and 4. A vertical line marks 1.0 (no
+inflation). Panel B: rows-with-ID per violation by noncompliance-begin
+era: pre-1990 1.42, 1990-1999 2.26, 2000-2009 2.88, 2010-2014 3.02,
+2015-2019 3.01, 2020-2026 2.77. Panel C: rows-with-ID per violation by
+current population-served bin: 500 or fewer 2.68, 501-3,300 2.77,
+3,301-10,000 2.79, 10,001-100,000 2.45, over 100,000 1.82.
