@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 134 Preliminary).
-# Version v0.95.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 135 Preliminary).
+# Version v0.96.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 134 are Preliminary (single-reading-abi
+  16 records are Settled and 135 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 134 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 135 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  150 records (149 analyses and one synthesis, draw-time-labels; 16 Settled, 134 Preliminary) by Tanmay
+  151 records (150 analyses and one synthesis, draw-time-labels; 16 Settled, 135 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 150 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 151 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.95.0"
+version: "v0.96.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1217,3 +1217,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/medically-tailored-meals-model-arithmetic-audit"
     abstract: "Preliminary, December 30, 2026, version v0.95.0. Preliminary, AI-assisted, not peer reviewed: audit-only incoherence set in Hager et al. 2022 MTM national model (6,309,998 eligible; $38.7B saved, $24.8B cost, $13.6B net printed, $185.1B/10yr) — expenditure pool k=4, 0 RCT, printed SE 6.5 unattainable under IV-RE from supplement cells (recomputed -19.61%, SE 3.27; wider printed SE is conservative), two costing regimes ~419 vs ~315 implied meals/person vs stated 320 dose, five internal 1-year net values {$13.6B,$13.8B,$13.9B,$14.0B,$14.07B}, simulation widths matching independent per-stratum draws not a common effect draw, savings-only discounting pattern, and Deng 2025 identical 47%/19.7% points with supplement/erratum unverified. Triple conservatism may understate net and >97% cost-saving may hold at correct SE; this does not show MTMs do not work, inconsistency is not fraud, and no literal Medicaid §1115 formula reliance was traced in targeted searches (search-grade null; framing/advocacy plus same-team reuse only)."
+  - type: generic
+    title: "Cetirizine/levocetirizine discontinuation-itching warning propagation through SPL label documents (Preliminary) (cetirizine-levocetirizine-pruritus-warning-propagation/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cetirizine-levocetirizine-pruritus-warning-propagation"
+    abstract: "Preliminary, December 30, 2026, version v0.96.0. In single-substance SPL documents frozen 2026-12-30 effective on/after 2026-09-01, exact warning present in 33/88 cetirizine OTC documents (applications any-present 12/23, all-present 8/23) and 1/17 levocetirizine OTC documents (applications any-present 1/5, 11/17 one application); levocetirizine Rx eff>=2026-01-01 12/17 (different date floor); documents, not cartons, patients, or sales; absence is not noncompliance (no dated OTC deadline identified, ANDA timing unverified)."

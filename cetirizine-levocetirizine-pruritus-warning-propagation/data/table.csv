@@ -1,0 +1,11 @@
+stratum,present,denominator,qualifier_inseparable
+cetirizine_OTC_single_eff_ge_20260901_itching_after_stopping,33,88,"SPL documents frozen 2026-12-30 (openFDA vintage 2026-12-29); documents not cartons/patients/sales; absence is not noncompliance; original-packager-flagged 32/78; applications any-present 12/23 all-present 8/23; all 88 listed-current in NDC directory (listed is not shipped)"
+levocetirizine_OTC_single_eff_ge_20260901,1,17,"SPL documents frozen 2026-12-30; documents not cartons/patients/sales; absence is not noncompliance; original-packager-flagged 1/6; applications any-present 1/5; 11/17 documents one application ANDA210375"
+cetirizine_OTC_single_eff_ge_20260101,46,174,"SPL documents; original-packager 45/137; children-brand proxy 9/32"
+levocetirizine_OTC_single_eff_ge_20260101,3,24,"SPL documents; original-packager 3/12"
+cetirizine_OTC_single_eff_20250516_20251231,2,60,"trajectory stratum; propagation rising through 2026"
+cetirizine_OTC_single_eff_lt_20250516,0,144,"pre-communication baseline; exact phrase absent"
+levocetirizine_Rx_single_eff_ge_20260101_pruritus_after_discontinuation,12,17,"SPL documents; original-packager 3/3; absents all original-packager flag absent (flag missing, not proven repackager status); pre-2025-05-16 baseline 0/18"
+cetirizine_Rx_single_eff_ge_20260101,2,9,"WEAK CELL do not headline: includes 2 IV Quzyttir documents; exact phrase pre-existed in 2 cetirizine Rx documents effective before 2025-05-16; oral-only 2/7"
+dailymed_rescue_absent_OTC_eff_ge_20260901,0,71,"rescued by DailyMed SPL XML exact/near-context search; cetirizine 0/55 levocetirizine 0/16"
+dailymed_rescue_absent_Rx_eff_ge_20260101,0,12,"rescued exact phrase; near-context proximity hits are pre-existing AE/discontinuation wording not the warning"
