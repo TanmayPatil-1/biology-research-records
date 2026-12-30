@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.6.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.7.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 32 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 16 are Preliminary.** Settled means a record has met everything that
+> **16 of 33 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 16 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 32 records with one-line findings](#records), or the
+- Browse [all 33 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-32 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+33 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -276,6 +276,13 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[cotinine-pool-composition](cotinine-pool-composition/)** — **Preliminary** · NHANES 2007–23
   Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
 
+- **[tianeptine-faers](tianeptine-faers/)** — **Preliminary** · FAERS/CAERS via openFDA (snapshot 2026-10-28)
+  54 US suspect-drug tianeptine reports ever in FAERS under a
+  generic-name query, 0 received in 2023 and 0 in 2024 (brand-broadened
+  also 0); CAERS held 52 tianeptine-named reports including 22 in
+  2024, so routing explains part of the gap vs ~350 NPDS cases in
+  2024 (different definition). No capture ratio; not incidence/causality.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -295,7 +302,7 @@ cited alongside any session record when selection is at issue.
 One family, eight packaged members. Start with the bundle for the
 plain-language synthesis, cite the component record (or panel) for any
 analyte-specific number, and read the bundle's nulls panel before quoting
-any of them — it is the falsification check the whole family must carry. 7 of the eight members are Settled and 14 are Preliminary;
+any of them — it is the falsification check the whole family must carry. 7 of the eight members are Settled and 15 are Preliminary;
 attended session is not assigned session in every member.
 Checking recorded per member (2026-12-29): the TSH record's
 `CHANGELOG.md` records both Settled checks (independent re-run +
@@ -315,7 +322,7 @@ record for its numbers. **Panel** means a packaged supporting or methods
 record (here WBC and pulse): its status is whatever its own label says and it is cited
 the same way, but it is presented as supporting context or measurement
 methods rather than as a standalone headline claim. Role is not a status:
-7 member(s) below are Settled and 14 are Preliminary, whatever their role.
+7 member(s) below are Settled and 15 are Preliminary, whatever their role.
 
 Quote a number only with its qualifiers — read the member record first.
 
@@ -396,7 +403,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 32 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 16 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 33 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 16 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -526,7 +533,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 32 records (16 Settled, 16 Preliminary);
+They group, explain, or collect the same 33 records (16 Settled, 16 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -538,7 +545,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 32 records for different readers.
+  through the 33 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -679,7 +686,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 32 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 33 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1207,6 +1214,13 @@ healthy young cohort; 12-lead adjudication pending.
 
 [cotinine-pool-composition](cotinine-pool-composition/) — *Preliminary.* Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text. Independent rerun + claims/accessibility/attacker audits recorded at publish; record-specific Settled gates named in package remain open.
 
+### tianeptine-faers — Preliminary
+
+[tianeptine-faers](tianeptine-faers/) — *Preliminary.* FAERS US
+suspect count is 54 ever with 0 received in 2023/2024 under stated
+queries; CAERS routing shown alongside. Reporting-system count only;
+NPDS series and CAERS dedupe pending.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1229,7 +1243,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 32 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 33 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
@@ -1597,7 +1611,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 14 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 15 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,
@@ -1621,7 +1635,7 @@ Cite the repository, the specific record, and the date you accessed it —
 and, because numbers may change and statuses are dated, the
 commit you read and the record's status (Preliminary, Settled, or Settled (core); exploratory appendix Preliminary). For example:
 
-> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.6.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.7.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
 
 In short: author, year, record title and folder, this repository,
 "Preliminary/Settled research record" (as labeled), commit hash, and access date.

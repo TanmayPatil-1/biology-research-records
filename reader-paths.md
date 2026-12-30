@@ -525,6 +525,8 @@ background.
 
 - [smartwatch-ecg](./smartwatch-ecg/) — Path 4 — Preliminary
 
+- [tianeptine-faers](./tianeptine-faers/) — Path 5 — Preliminary
+
 ## Before you quote anything
 
 16 records are Settled and 10 are Preliminary, not peer-reviewed, and not
