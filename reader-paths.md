@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all 21 records (16 Settled, 5 Preliminary)](README.md)
 
-Version v0.3.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.3.0-grip-record · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 Twenty-one research records by Tanmay Patil (16 Settled, 5 Preliminary; Settled is not peer review), made with
@@ -301,11 +301,15 @@ records with their own status (Settled is not peer review) and qualifiers attach
 from selection, confounding, or a rule change — and how
 did these records try?
 
-**Time:** about 30 minutes guided, about 100 minutes for
-the full READMEs. Six records.
+**Time:** about 35 minutes guided, about 115 minutes for
+the full READMEs. Seven records.
 
 **Words to know first:**
 
+- **Combined grip strength (`MGDCGSZ`)** — NHANES variable that
+  sums the best squeeze from each hand; roughly double a
+  one-hand value, so a one-hand cutoff applied to it flags
+  almost nobody.
 - **Falsification control** — something that should not
   move if your story is right. If it moves anyway, your
   story is in trouble.
@@ -359,6 +363,18 @@ the full READMEs. Six records.
    non-random sample and must not be quoted as a
    registry-wide rate.
 
+7. [grip-combined-cutoff](./grip-combined-cutoff/) — a
+   variable–cutoff mismatch: EWGSOP2 single-hand low-strength
+   cutoffs (<27 kg men, <16 kg women) applied to NHANES
+   combined grip strength `MGDCGSZ` (the two-hand sum) label
+   0.14% of adults aged ≥60 as low strength, versus 5.61% for
+   the same cutoffs on the maximum single-hand trial
+   (NHANES 2011–2014, survey-weighted) — roughly 40-fold
+   suppression from pairing a cutoff with the wrong variable.
+   Preliminary; quote the pair together, never as a sarcopenia
+   prevalence estimate or a claim about which cutoff is
+   clinically correct.
+
 **What to skip on a first pass:** raw result files until
 you have read each claim and its non-claims. In the ECG
 record, skip any model-performance reading — none is
@@ -378,8 +394,8 @@ against.
 actually let an outsider see — on time, interpretable,
 and complete — and what stays invisible?
 
-**Time:** about 38 minutes guided, about 130 minutes for
-the full READMEs. Seven records. The pregnancy record is
+**Time:** about 33 minutes guided, about 115 minutes for
+the full READMEs. Six records. The pregnancy record is
 the longest; give it its own sitting.
 
 **Words to know first:**
@@ -394,11 +410,6 @@ the longest; give it its own sitting.
   can state caveats. Empty does not mean none exist.
 - **Snapshot** — a count taken on one day from a source
   that keeps changing. Re-running later will move it.
-- **Certain Agreements / OTHER** — registry fields recording
-  whether a sponsor agreement restricts what investigators who are not sponsor employees
-  may discuss or publish, and how that restriction is classified.
-  "OTHER" is a category, not a finding: a routine review period
-  and a sponsor-consent clause can both sit under it.
 
 **Read in this order:**
 
@@ -450,18 +461,6 @@ the longest; give it its own sitting.
    result: a prespecification and reporting gap, not
    proof function was never measured.
 
-7. [certain-agreements](./certain-agreements/) — sponsor restrictions on
-   investigator publication rights are common and mostly filed
-   as "Other": 53.0% of interventional trials with results first
-   posted 2018–2024 and non-employee PIs reported a restrictive
-   sponsor agreement, and 67.3% of those restrictions were
-   classified only as "OTHER" (snapshot 2026-12-30;
-   industry 79.7% vs OTHER class 7.4%). Preliminary; quote the
-   pair together, never as suppression or proof a publication
-   was delayed — many restrictions are standard bounded
-   review/embargo clauses and the registry summary is not the
-   contract.
-
 **What to skip on a first pass:** frozen extracts and
 code until you have read each record's reproduction
 notes. Two records cannot be fully re-run offline from
@@ -508,7 +507,7 @@ background.
 - [pllr-pregnancy-letter-persistence](./pllr-pregnancy-letter-persistence/) — Paths 1, 5 — Settled
 - [geriatric-label-insufficiency](./geriatric-label-insufficiency/) — Paths 3, 5 — Settled
 - [glp1-function-gap](./glp1-function-gap/) — Paths 1, 3, 5 — Settled
-- [certain-agreements](./certain-agreements/) — Path 5 — Preliminary
+- [grip-combined-cutoff](./grip-combined-cutoff/) — Path 4 — Preliminary
 
 ## Before you quote anything
 

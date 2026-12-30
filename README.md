@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.3.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.3.0-grip-record · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -207,18 +207,14 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   6 heart-failure/kidney-disease trials: 0 of 50, not the headline);
   aged-65+ share extractable: 0 of 20 with posted results.
 
-- **[certain-agreements](certain-agreements/)** — **Preliminary** · ClinicalTrials.gov
-  Sponsor restrictions on PI publication rights in results-posted trials (2018–2024) are common — and mostly
-  filed as "Other": among interventional records with results first posted
-  2018–2024 with at least one PI who was not a sponsor employee, 13,711/25,880 (53.0%) reported a
-  sponsor agreement restricting PI discussion/publication, and 9,231/13,711 (67.3%)
-  of those restrictions were classified only as "OTHER" (snapshot 2026-12-30).
-  Industry lead sponsors report restrictions far more often (79.7%) than
-  lead-sponsor class OTHER (heterogeneous, 7.4%). Not suppression, censorship, or proof any
-  publication was delayed — bounded LTE60/GT60 are 19.5% of restrictions, the registry summary is not the contract, and the denominator is
-  results-posters only; OTHER free-text shares are keyword mentions.
-  No priority claim (2009 ClinicalTrials.gov poster, n=594); independent re-run,
-  hand-coding validation, and claims audit still owed.
+- **[grip-combined-cutoff](grip-combined-cutoff/)** — **Preliminary** · NHANES 2011–2014
+  Applying EWGSOP2 single-hand low-strength cutoffs (<27 kg men, <16 kg women) to NHANES
+  combined grip strength `MGDCGSZ` — the sum of the best reading from each hand — suppresses
+  low-strength prevalence roughly 40-fold versus the same cutoffs on the maximum single-hand
+  trial: age ≥60, 0.14% (SE 0.07) vs 5.61% (SE 0.57), n = 3,020, survey-weighted (ratio ~39×
+  at ≥60; ~44–45× at ≥50/65/70; first-trial-only 8.70% at ≥60, so trial choice also matters).
+  Variable–cutoff mismatch only — not a sarcopenia prevalence estimate and not a claim about
+  which cutoff is clinically correct; dominant-hand-only 7.35% at age ≥60; independent re-run and claims audit logged 2026-12-30, no promotion logged.
 
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
@@ -303,7 +299,7 @@ selection detected in-cohort," never "selection excluded."
 
 Each folder in the list above is one digital research record, structured
 in broadly the same way, so you can read any of them in a few minutes.
-They are not all fully self-contained — four records disclose a limit
+They are not all fully self-contained — three records disclose a limit
 of that kind in their own package:
 
 - [draw-time-labels](draw-time-labels/) is a synthesis with no analysis
@@ -320,12 +316,6 @@ of that kind in their own package:
   n=30 single-coder hand-validation codes and codebook so they can be
   checked trial by trial, but its `reproduce.sh` verifies those codes
   rather than redoing the hand coding.
-
-- [certain-agreements](certain-agreements/) re-fetches the live ClinicalTrials.gov
-  API on every run, so its headline counts drift as the registry grows (its
-  script reports MATCH/DRIFT against the 2026-12-30 snapshot rather than
-  asserting the snapshot numbers); its OTHER free-text shares are regex-coded
-  in-script and the row-level free text is not redistributed.
 
 1. **Start with the plain-language summary** at the top of the record's
    `README.md`. It says, without jargon, what was asked and what was found.
@@ -400,8 +390,8 @@ record's direct pinned versions are already installed; if they are
 not, it creates a virtual environment (a `.venv`) in a scratch
 folder **outside** the package tree and installs the full pinned
 set from `requirements.txt` there only, leaving your system Python
-alone. Direct and transitive dependencies are exact-pinned in the
-pinned records' `requirements.txt` files (19 of the 20 records that have one; `certain-agreements` ships a `requirements.txt` naming only its figure dependency (`matplotlib==3.8.4`; its analysis is Python standard library only), so it is not counted in that pinned set; the
+alone. Direct and transitive dependencies are exact-pinned in each
+record's `requirements.txt` (20/20 records that have one; the
 transitive pins come from a verified clean install on Python
 3.12.3), so a fresh virtual-environment install resolves that
 pinned set rather than whatever versions are newest that day. Those
@@ -599,13 +589,6 @@ the record itself, with its qualifiers.
   adverse event. Finding no matching AE term is a statement about
   the safety-table terms searched (AE-term search only), not proof
   the outcome never happened.
-- **Certain Agreements / OTHER** — the ClinicalTrials.gov fields
-  recording whether a sponsor agreement restricts what outside
-  investigators may discuss or publish, and how that restriction is
-  classified (embargo ≤60 days, >60–180 days, or "OTHER"). "OTHER"
-  is a registry category, not a finding: it covers everything from a
-  routine review period to sponsor-consent clauses, and only the free
-  text (where present) tells them apart.
 - **Census vs sample** — a census counts every record matching a
   stated query, so it is exact for that query and snapshot, not for
   all time. A sample counts only some records; where a record uses
@@ -660,7 +643,7 @@ are under Records above):
 [pllr-pregnancy-letter-persistence — detail on this page](#pllr-pregnancy-letter-persistence) ·
 [geriatric-label-insufficiency — detail on this page](#geriatric-label-insufficiency) ·
 [glp1-function-gap — detail on this page](#glp1-function-gap) ·
-[certain-agreements — detail on this page](#certain-agreements)
+[grip-combined-cutoff — detail on this page](#grip-combined-cutoff)
 
 <a id="draw-time-labels"></a>
 
@@ -1013,28 +996,26 @@ while patient-reported physical function appeared in 26 of 56; in
 extractable — a registry prespecification/reporting gap, not proof
 function was never measured.
 
-<a id="certain-agreements"></a>
+<a id="grip-combined-cutoff"></a>
 
-### certain-agreements — Preliminary
+### grip-combined-cutoff — Preliminary
 
-[certain-agreements](certain-agreements/) — *Preliminary.*
-Among interventional ClinicalTrials.gov records with results first
-posted 2018–2024 with at least one PI who was not a sponsor employee, 13,711/25,880 (53.0%) reported a sponsor agreement
-restricting PI discussion/publication, and 9,231/13,711 (67.3%) of
-those restrictions were classified only as "OTHER" (snapshot
-2026-12-30; all-employee-PI records excluded; restriction type missing 13.2% of restrictions).
-Restrictive share by lead-sponsor class: INDUSTRY 79.7%
-(12,447/15,625; OTHER 71.5% of its restrictions), NETWORK 60.5%,
-NIH 52.8% (mostly ≤60-day embargo; OTHER only 7.8%), OTHER
-(heterogeneous) 7.4%, FED 2.8%. Era: 55.3% restrictive
-(2018–2020) → 51.1% (2021–2024), OTHER share 69.9% and 65.1% (missing-type artifact: among typed restrictions 77.0% and 78.0%; composition confounds trend).
-OTHER free text
-(9,231 records; 8,566 with text; regex coding, aggregates only,
-categories overlap): 19.9% match a narrow plain-≤90 keyword heuristic (regex-match rate; hand-coded plain-only ≈5.0%); keyword mentions: multi-site terms 32.1%, consent/approval terms 16.5% (denominator all 9,231 OTHER incl. 665 no text). Independent full re-run exact; hand-coding validation n=240. Not suppression,
-censorship, or proof any publication was delayed: bounded LTE60/GT60 are 19.5% of restrictions, registry summary is not contract text, 665 OTHER records have no text, denominator is results-posters only (survivorship). Regex shares are keyword mentions, not hand-coded truth. No priority claim: 2009 poster (n=594), Stretton et al. 2016, and Chen, Wang & Zhang 2026 working paper precede it; no all-sponsor-class 2018–2024 OTHER-share census found in searches 2026-12-30 — search-bounded, not firstness.
-Independent re-run from a fresh API pull, hand-coding validation
-of the OTHER regex categories, and claims/accessibility audit
-are still owed before any Settled label.
+[grip-combined-cutoff](grip-combined-cutoff/) — *Preliminary.*
+In NHANES 2011–2014, applying EWGSOP2 single-hand low-strength cutoffs
+(<27 kg men, <16 kg women) to combined grip strength `MGDCGSZ` — the sum
+of the best reading from each hand — suppresses low-strength prevalence
+roughly 40-fold compared with the same cutoffs on the maximum single-hand
+trial: age ≥60, 0.14% (SE 0.07) vs 5.61% (SE 0.57), n = 3,020,
+survey-weighted (ratio ~39× at ≥60; ~44× at ≥50, ~45× at ≥65, ~44× at
+≥70, similar in men and women). First-trial-only gives 8.70% at ≥60, so
+trial choice also matters (5.46 pp combined-vs-single gap vs 3.09 pp first-trial gap at age ≥60). Variable–cutoff mismatch only: not a
+sarcopenia prevalence estimate, not a claim about which cutoff is
+clinically correct (cutoff choice itself is contested), and no health
+outcomes assessed. Dominant-hand-only gives 7.35% (SE 0.76) at age ≥60, so the
+max-single-hand headline is conservative; independent re-run and claims
+audit are logged in its CHANGELOG, with no promotion logged. No prior
+correction/audit paper was found in searches dated 2026-12-30 — a
+search-bounded statement, not a priority claim.
 
 ## Status labels: Preliminary vs Settled
 
@@ -1330,10 +1311,16 @@ Why the remaining records are Preliminary today (Settled records keep their limi
   `CHANGELOG.md` for scope). Passing both checks alone does not
   make it Settled by itself; promotion was logged 2026-12-30, so it is Settled with the limits above.
 
-- **certain-agreements** — explicitly Preliminary. Census with independent re-run exact, claims/novelty audit, hand-coding validation
-  (ClinicalTrials.gov API v2, snapshot 2026-12-30) recorded at publish; human second coder and external review still owed, so it cannot be Settled. Limits: registry summary is not contract text; 665 OTHER records have no text; regex shares are keyword mentions, not hand-coded truth; lead-sponsor class is not funder and OTHER sponsor class is heterogeneous; results-posted survivorship and era composition confound trend reading; per-PI variation is invisible (most restrictive agreement). Prevalence and category opacity only — not suppression, censorship, or proof any publication was delayed. No priority claim (2009 poster, Stretton 2016, Chen et al. 2026 precede it).
-  coordinator re-search 2026-12-30), not a priority claim; a 2009
-  ClinicalTrials.gov poster characterised this field (n=594).
+- **grip-combined-cutoff** — explicitly Preliminary. Independent re-run
+  (96/96 cells exact), claims/novelty/dominance/attacker audits are logged
+  in its `CHANGELOG.md` (2026-12-30), but no promotion is logged, so it
+  stays Preliminary. Limits that remain either way: the near-zero wrong-pairing
+  estimates rest on very few labelled participants, so their SEs and the
+  exact ratios are imprecise (the qualitative ~40-fold gap is not in
+  doubt); cutoff choice itself is contested and this record takes no
+  position on which cutoff is clinically right; cross-sectional label
+  prevalence only, no outcomes. The no-prior-correction statement is
+  bounded to searches dated 2026-12-30, not a priority claim.
 
 ## AI-use disclosure
 
@@ -1361,7 +1348,7 @@ logged in that package.
   `ctgov-design-field-census`, `ctgov-posted-but-uninterpretable`,
   `deadline-bunching-on-time-invisible`,
   `evening-hypokalemia-session`, `fib4-prediabetes`,
-  `geriatric-label-insufficiency`, `glp1-function-gap`,
+  `geriatric-label-insufficiency`, `glp1-function-gap`, `grip-combined-cutoff`,
   `htn-session-screening`, `iron-tsat-session`, `pllr-pregnancy-letter-persistence`,
   `ptbxl-label-source-audit`, `pulse-session-panel`,
   `session-falsification-nulls`, `single-reading-abi`,
@@ -1378,7 +1365,7 @@ logged in that package.
   `results_variant_cis.json`, and figure-PDF creation dates); the registry- and label-snapshot
   records (`ctgov-posted-but-uninterpretable`,
   `deadline-bunching-on-time-invisible`,
-  `geriatric-label-insufficiency`, `glp1-function-gap`,
+  `geriatric-label-insufficiency`, `glp1-function-gap`, `grip-combined-cutoff`,
   `pllr-pregnancy-letter-persistence`) reproduced their
   headlines on a live re-pull, and a later re-pull is expected
   to move as the source changes. That is one of the two Settled
@@ -1404,24 +1391,24 @@ logged in that package.
   `CHANGELOG.md` yet) records no re-run or claims audit of its
   own in its README; its offline checker is a partial
   transcription guard against its component records, not either
-  Settled check. `certain-agreements` records an independent re-run exact and claims audit at publish, but human second coder/external review remain owed before Settled.
+  Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
 (16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 5 Preliminary); no record here has been
 peer-reviewed. Eighteen records record both Settled
-checks (independent re-run plus claims audit) — seventeen completed on
-2026-12-29 plus `certain-agreements` on 2026-12-30 — `afternoon-tsh-nhanes`,
+checks (independent re-run plus claims audit) completed on
+2026-12-29/30 — `afternoon-tsh-nhanes`,
 `ctgov-design-field-census`, `ctgov-posted-but-uninterpretable`,
 `deadline-bunching-on-time-invisible`,
 `evening-hypokalemia-session`, `fib4-prediabetes`,
-`geriatric-label-insufficiency`, `glp1-function-gap`,
+`geriatric-label-insufficiency`, `glp1-function-gap`, `grip-combined-cutoff`,
 `htn-session-screening`, `iron-tsat-session`, `pllr-pregnancy-letter-persistence`,
 `ptbxl-label-source-audit`, `pulse-session-panel`,
 `session-falsification-nulls`, `single-reading-abi` (claims audit
 core-scoped, appendix exploratory), `spirometry-age11-cliff`, and
-`wbc-session-labels` — and of those eighteen, only the ones named Settled above have a promotion logged (passing both checks alone does not make a record Settled); `fib4-prediabetes` and `certain-agreements` have other named gates still open. For the other 3 records
-(`anaemia-cutoff-over65`, `draw-time-labels`, and
-`pregnancy-registry-silence`), a claims audit is not yet recorded as both checks.
+`wbc-session-labels` — and of those eighteen, only the ones named Settled above have a promotion logged (passing both checks alone does not make a record Settled); `fib4-prediabetes` has other named gates still open and `grip-combined-cutoff` has no promotion logged. For the other 3 records
+(`anaemia-cutoff-over65`, `draw-time-labels`,
+and `pregnancy-registry-silence`), a claims audit is not yet recorded.
 Independent checking is welcomed and should
 precede any citation or clinical use.
 
@@ -1431,7 +1418,7 @@ Cite the repository, the specific record, and the date you accessed it —
 and, because numbers may change and statuses are dated, the
 commit you read and the record's status (Preliminary, Settled, or Settled (core); exploratory appendix Preliminary). For example:
 
-> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.3.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.3.0-grip-record (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
 
 In short: author, year, record title and folder, this repository,
 "Preliminary/Settled research record" (as labeled), commit hash, and access date.

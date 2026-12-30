@@ -3,7 +3,7 @@
 [Back to Biology Research Records — index of all 21 records (16 Settled, 5 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 21 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 5 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `certain-agreements`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 21 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 5 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -112,12 +112,13 @@ standing reminder of that.
 
 ## Theme 2 — Who is flagged differs with the cutoff, score, or protocol step used
 
-Records in this theme: Settled except `anaemia-cutoff-over65` and `fib4-prediabetes`, which remain Preliminary; `single-reading-abi` is Settled (core); exploratory appendix Preliminary. None is peer-reviewed.
+Records in this theme: Settled except `anaemia-cutoff-over65`, `fib4-prediabetes`, and `grip-combined-cutoff`, which remain Preliminary; `single-reading-abi` is Settled (core); exploratory appendix Preliminary. None is peer-reviewed.
 
 **In plain language.** Sometimes the rule itself — a fixed cutoff
 carried into a group it was not evidenced in, a score that barely
-sorts risk, a single reading instead of an average, or a protocol
-that changes at a birthday — decides who gets flagged, independently
+sorts risk, a single reading instead of an average, a protocol
+that changes at a birthday, or a cutoff written for one hand applied to
+a two-hand sum — decides who gets flagged, independently
 of any change in the person.
 
 **Records that support it**
@@ -144,8 +145,18 @@ of any change in the person.
   or below the 0.80 line rises +6.2 pp at ±36 months, not
   statistically significant (p = 0.097).
 
+- [`grip-combined-cutoff`](grip-combined-cutoff/) — applying EWGSOP2 single-hand
+  low-strength cutoffs (<27 kg men, <16 kg women) to NHANES combined grip strength
+  `MGDCGSZ` (sum of the best reading from each hand) suppresses low-strength prevalence
+  roughly 40-fold versus the same cutoffs on the maximum single-hand trial (age ≥60:
+  0.14% vs 5.61%, NHANES 2011–2014, survey-weighted). Preliminary; variable–cutoff
+  mismatch only — not a sarcopenia prevalence estimate, not a claim about which cutoff
+  is clinically correct; dominant-hand-only 7.35% at age ≥60, so the headline is conservative.
+
 **What this does not prove.** It does not prove the anaemia cutoff
-should change (a 5th centile is not a clinical cutoff), that FIB-4 is
+should change (a 5th centile is not a clinical cutoff), that any
+particular grip cutoff is clinically right (the grip record is about
+the variable–cutoff pairing, not the cutoff), that FIB-4 is
 useless in other populations, that single-reading ABI flags are
 harmless or harmful, or that children are being misclassified for
 asthma — [`spirometry-age11-cliff`](spirometry-age11-cliff/) makes no asthma-control claim.
@@ -157,7 +168,9 @@ theme: a reference-range question ([`anaemia-cutoff-over65`](anaemia-cutoff-over
 ([`single-reading-abi`](single-reading-abi/), 42.9% changing category,
 only 32.2% leaving PAD/borderline entirely), and a
 bandwidth-sensitive protocol discontinuity ([`spirometry-age11-cliff`](spirometry-age11-cliff/),
-+6.2 pp at p = 0.097) are four different mechanisms. Grouping them
++6.2 pp at p = 0.097), and a variable–cutoff mismatch
+([`grip-combined-cutoff`](grip-combined-cutoff/), 0.14% vs 5.61% at age ≥60) are five
+different mechanisms. Grouping them
 shows a family resemblance, not a shared cause — and the spirometry
 leg is the weakest, since its headline share change is not
 statistically significant.
@@ -166,12 +179,11 @@ statistically significant.
 
 ## Theme 3 — Posted, on-time, or filled-in does not mean visible or interpretable
 
-Records in this theme are Settled except `pregnancy-registry-silence` and `certain-agreements`, which remain Preliminary; none is peer-reviewed and Settled is not peer review.
+Records in this theme are Settled except where a record's own label says Preliminary; none is peer-reviewed and Settled is not peer review.
 
 **In plain language.** In trial registries, a result can be submitted
 on time yet not publicly posted, posted yet carry no statistical
-analysis, coded in a way its own arm list contradicts, or restricted
-by a sponsor agreement the registry files only as "Other". The public
+analysis, or coded in a way its own arm list contradicts. The public
 record and the underlying trial are not the same thing.
 
 **Records that support it**
@@ -216,28 +228,11 @@ record and the underlying trial are not the same thing.
   0/24 on material searched as of 2026-12-29, with 9/13 supplement
   rows checked; unsearched supplements are not counted as silent.
 
-- [`certain-agreements`](certain-agreements/) — among interventional records with results
-  first posted 2018–2024 with at least one PI who was not a sponsor employee,
-  13,711/25,880 (53.0%) reported a sponsor agreement restricting PI
-  discussion/publication, and 9,231/13,711 (67.3%) of those
-  restrictions were classified only as "OTHER" (snapshot
-  2026-12-30), so a reader cannot tell a routine 60-day review
-  period from a sponsor-consent clause without reading free text.
-  Industry-sponsored trials report restrictions far more often
-  (79.7%) than lead-sponsor class OTHER (heterogeneous) (7.4%). Preliminary;
-  prevalence and category opacity only — not suppression or proof
-  any publication was delayed, and the registry summary is not
-  the contract.
-
 **What this does not prove.** It does not prove rule-breaking,
 noncompliance, or that follow-up never happened outside the registry.
 [`deadline-bunching-on-time-invisible`](deadline-bunching-on-time-invisible/) is about submission timing;
 [`pregnancy-registry-silence`](pregnancy-registry-silence/) searched adverse-event terms only, so
-normal outcomes recorded elsewhere would not appear. A restrictive
-agreement filed as "OTHER" ([`certain-agreements`](certain-agreements/))
-does not prove a result was suppressed or delayed; bounded embargo,
-patent-filing, confidential-information-removal, and multi-site-first
-clauses can be legitimate, and the registry summary is not the contract.
+normal outcomes recorded elsewhere would not appear.
 
 **Strongest counterargument / limit.** The deadline-bunching leg
 attenuated in the most recent cohort: the bunching gap was +1.23 pp
@@ -250,9 +245,7 @@ pattern. Registry fields are also only
 conditionally required in places, and some legs replicate long-known
 findings ([`ctgov-posted-but-uninterpretable`](ctgov-posted-but-uninterpretable/), 28.4% with zero
 analyses, describes its no-analysis leg as a decade-old finding being
-replicated), and the Certain-Agreements field was characterised by a
-2009 ClinicalTrials.gov poster (n=594) long before the
-[`certain-agreements`](certain-agreements/) census. A visibility gap in a form is evidence about the form,
+replicated). A visibility gap in a form is evidence about the form,
 not direct evidence about trial conduct.
 
 ---
@@ -347,5 +340,5 @@ AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.3.0. Guide page (records cited are 16 Settled, 5 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.3.0-grip-record. Guide page (records cited are 16 Settled, 5 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
