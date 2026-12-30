@@ -1,0 +1,11 @@
+measure,n_denominator,n_numerator,estimate_pct,se_pct
+ra_label_pct_known_status_adults,54966,2952,4.13,0.12
+oa_label_pct_known_status_adults,54966,5233,10.2,0.21
+dont_know_type_pct_known_status_adults,54966,4894,7.43,0.18
+broad_dmard_pct_ra_labelled,2952,242,10.31,0.86
+broad_dmard_pct_oa_labelled_negative_control,5233,52,1.12,0.24
+dmard_confirmed_core_pct_known_status_adults,54966,242,0.43,0.04
+core_only_dmard_pct_ra_labelled,2952,173,7.16,0.74
+broad_plus_systemic_steroids_pct_ra_labelled,2952,337,13.29,0.99
+prescription_nsaid_pct_ra_labelled_positive_control,2952,513,17.58,0.8
+prescription_nsaid_pct_oa_labelled_positive_control,5233,853,16.73,0.8

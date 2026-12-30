@@ -1,4 +1,4 @@
-# CITATION.cff for Biology Research Records (16 Settled, 32 Preliminary).
+# CITATION.cff for Biology Research Records (16 Settled, 33 Preliminary).
 # Version v0.10.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  17 records are Settled and 26 are Preliminary (single-reading-abi
+  16 records are Settled and 33 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -31,7 +31,7 @@ message: >-
 title: "Biology Research Records [16 Settled, 29 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  Forty-two digital research records (forty-one analyses and one
+  49 digital research records (48 analyses and one
   synthesis, draw-time-labels; 16 Settled, 29 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
@@ -39,7 +39,7 @@ abstract: >-
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 42 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 49 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
@@ -401,3 +401,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/beers-2019-2023-reclassification"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.10.0. Also: Definition ladder inseparable: 0.00pp unconditional; 2.54-2.79pp initiation-aware; 3.80pp naive (glipizide 1.79/warfarin 1.00/rivaroxaban 1.01). Not a prescribing-quality finding."
+  - type: generic
+    title: "Self-reported rheumatoid arthritis in NHANES is a 4% label with a 0.4% DMARD-concordant core (1999–2018) (ra-dmard-concordance/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ra-dmard-concordance"
+    abstract: "Preliminary, December 30, 2026. RA label 4.13%, DMARD concordance 10.31% vs OA 1.12%, concordant core 0.43%; concordant ≠ confirmed, non-use ≠ false RA; 2011 code-flip trap quantified."

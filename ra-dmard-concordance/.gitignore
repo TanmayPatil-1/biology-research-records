@@ -1,0 +1,9 @@
+# scratch / raw data — never commit
+*.xpt
+*.dta
+*.sas7bdat
+*.parquet
+data/
+scratch/
+__pycache__/
+.venv/
