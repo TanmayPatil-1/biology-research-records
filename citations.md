@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 104 records (16 Settled, 88 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 105 records (16 Settled, 89 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 104 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 88 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 105 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 89 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,7 +11,7 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.50.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.51.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
 status as of v0.47.0; cite the commit you actually read. No DOI
 exists and none is implied.
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 88 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 89 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 104 records itself (e.g. “a collection of
-  research records (16 Settled, 88 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 104 records to support one number.
+  you are referring to the set of 105 records itself (e.g. “a collection of
+  research records (16 Settled, 89 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 105 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 104 digital research records (16 Settled, 88 Preliminary) (103 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 88 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.50.0 (cite the commit you read). Digital research records (16 Settled, 88 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 104 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 105 digital research records (16 Settled, 89 Preliminary) (104 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 89 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.51.0 (cite the commit you read). Digital research records (16 Settled, 89 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 105 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 104 digital research records (16 Settled, 88 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 88 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 105 digital research records (16 Settled, 89 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 89 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.50.0 (cite the commit you read)},
-  note         = {103 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 88 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 104 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.51.0 (cite the commit you read)},
+  note         = {104 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 89 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 105 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 104 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 105 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1633,5 +1633,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (agq030-hay-fever-splice-uptake/), version v0.50.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Also: AGQ030 asked of ever-hay-fever only 2005-06 (59.29% among yes/no respondents / 5.99% counting not-asked as not-yes), all age 1+ 2007-12 (14.44-16.80%), current-asthma only 2013-18 (24.50-32.68% / 2.16-3.06%), all age 1+ with told-diagnosis wording 2021-23 (17.98%); purposive census 15 codable (floor met exactly), naive 9/9 classifiable (Wilson 95% CI 70.1-100%; 60.0% of codable), 0 harmonised, 0 acknowledged-only, 6 unstated not counted as misuse, no naive trend receipt; neither coding is a hay-fever trend.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/agq030-hay-fever-splice-uptake}
+}
+```
+
+### `single-dose-vial-discard-statement` — Preliminary
+
+> Patil, T. (2026). Single-dose vial discard statements in current US prescription label documents [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`single-dose-vial-discard-statement/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.51.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. 191/1,923 (9.9%) Rx original-packager label documents eff. 2024-2026 presenting a single-dose vial carry no discard/single-use instruction in core fields, MedGuide, or PDP transcription (whole-label floor 9.0%; SDV-only 9.1%). Discordance with FDA Oct 2018 nonbinding guidance only, not noncompliance. Documents, not drugs/vials/patients; carton-image spot-check owed. Not clinical guidance.
+
+```bibtex
+@misc{patil2026_single_dose_vial_discard_statement,
+  author       = {Patil, Tanmay},
+  title        = {Single-dose vial discard statements in current US prescription label documents [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (single-dose-vial-discard-statement/), version v0.51.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. 191/1,923 (9.9%) Rx original-packager label documents eff. 2024-2026 presenting a single-dose vial carry no discard/single-use instruction in core fields, MedGuide, or PDP transcription (whole-label floor 9.0%; SDV-only 9.1%). Discordance with FDA Oct 2018 nonbinding guidance only, not noncompliance. Documents, not drugs/vials/patients; carton-image spot-check owed. Not clinical guidance.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/single-dose-vial-discard-statement}
 }
 ```

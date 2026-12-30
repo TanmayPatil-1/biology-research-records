@@ -1,0 +1,12 @@
+stratum,numerator,denominator,pct,qualifier
+headline_core_fields_medguide_pdp,191,1923,9.9,documents not drugs/vials; nonbinding guidance; carton check owed
+present_discard_instruction,1732,1923,90.1,reconciled in independent re-run
+whole_label_floor,173,1923,9.0,non-core fields rescue 18/191
+sdv_only,156,1720,9.1,mixed presentation 35/203 = 17.2%
+eff_2024,59,360,16.4,submission cohort composition not trend
+eff_2025,56,533,10.5,submission cohort composition not trend
+eff_2026,76,1030,7.4,submission cohort composition not trend
+repackager_inclusive,270,2247,12.0,no repackager inflation
+pdp_rescued_corrected_frame,37,158,23.4,earlier 72/256 was query artifact never quote
+hand_flagged_precision,19,20,95.0,fresh n=40; weighted true residue approx 9.4%
+residue_generic_terms,91,,,top share 4.2% pantoprazole sodium 8/191

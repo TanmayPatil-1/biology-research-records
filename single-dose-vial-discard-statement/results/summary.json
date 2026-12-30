@@ -1,0 +1,14 @@
+{
+  "status": "Preliminary",
+  "slug": "single-dose-vial-discard-statement",
+  "snapshot": "2026-12-29",
+  "headline": {
+    "numerator": 191,
+    "denominator": 1923,
+    "pct": 9.9,
+    "whole_label_floor_pct": 9.0,
+    "sdv_only": "156/1720 (9.1%)"
+  },
+  "attacker": "23/30 fix-then-publish",
+  "rerun": "MATCH exact headline; PDP rescue corrected 37/158"
+}

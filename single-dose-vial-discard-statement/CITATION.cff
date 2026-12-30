@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+  Quote numbers only with README qualifiers.
+title: "Single-dose vial discard statements in current US prescription label documents [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Census (independent re-run MATCH exact) of US prescription original-packager label documents effective 2024-2026 presenting a single-dose vial: 191/1,923 (9.9%) carry no discard/single-use instruction in core sections or PDP transcription, across 91 generic terms. Guidance-concordance only (FDA October 2018 nonbinding guidance); absence is not noncompliance. Documents, not drugs, vials, or patients. Carton/PDP-image spot-check owed.

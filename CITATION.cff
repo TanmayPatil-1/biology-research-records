@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 88 Preliminary).
-# Version v0.50.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 89 Preliminary).
+# Version v0.51.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 88 are Preliminary (single-reading-abi
+  16 records are Settled and 89 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 88 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 89 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  104 digital research records (103 analyses and one synthesis, draw-time-labels; 16 Settled, 88 Preliminary) by Tanmay
+  105 digital research records (104 analyses and one synthesis, draw-time-labels; 16 Settled, 89 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 104 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 105 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.50.0"
+version: "v0.51.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -849,3 +849,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/agq030-hay-fever-splice-uptake"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.50.0. Also: AGQ030 asked of ever-hay-fever only 2005-06 (59.29% among yes/no respondents / 5.99% counting not-asked as not-yes), all age 1+ 2007-12 (14.44-16.80%), current-asthma only 2013-18 (24.50-32.68% / 2.16-3.06%), all age 1+ with told-diagnosis wording 2021-23 (17.98%); purposive census 15 codable (floor met exactly), naive 9/9 classifiable (Wilson 95% CI 70.1-100%; 60.0% of codable), 0 harmonised, 0 acknowledged-only, 6 unstated not counted as misuse, no naive trend receipt; neither coding is a hay-fever trend."
+  - type: generic
+    title: "Single-dose vial discard statements in current US prescription label documents (single-dose-vial-discard-statement/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/single-dose-vial-discard-statement"
+    abstract: "Preliminary, December 30, 2026, version v0.51.0. 191/1,923 (9.9%) Rx original-packager label documents eff. 2024-2026 presenting a single-dose vial carry no discard/single-use instruction in core fields, MedGuide, or PDP transcription (whole-label floor 9.0%; SDV-only 9.1%). Discordance with FDA Oct 2018 nonbinding guidance only, not noncompliance. Documents, not drugs/vials/patients; carton-image spot-check owed. Not clinical guidance."
