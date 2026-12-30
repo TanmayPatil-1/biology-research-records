@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 92 records (16 Settled, 76 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 93 records (16 Settled, 77 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 76 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 77 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -243,6 +243,8 @@ not direct evidence about trial conduct.
 
 - [`copd-prompt-ladder`](copd-prompt-ladder/) (Preliminary): prompt count changes who carries the COPD label — 6.91% two prompts vs 8.34% three, same people 2013–18; 11/21 retrieved spanning papers pool unstated.
 
+- [`falls-increased-risk-pool`](falls-increased-risk-pool/) (Preliminary): adding serious walking/climbing difficulty to fall history raises the ≥65 pool 27.49%→42.05% (1.53x, BRFSS 2023; 1.51x in 2020); severity strata are not eligibility definitions and cross-tier spans were falsified/removed.
+
 ---
 
 ## Theme 4 — Labels and registries often say, in their own text, that a group or outcome is under-described
@@ -446,7 +448,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 76 Preliminary; Settled is not
+carry their own status (16 Settled, 77 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -461,7 +463,7 @@ AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.38.0. Guide page (records cited are 16 Settled, 74 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.39.0. Guide page (records cited are 16 Settled, 74 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

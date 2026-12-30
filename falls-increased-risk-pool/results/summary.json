@@ -1,0 +1,207 @@
+{
+ "record": "falls-increased-risk-pool",
+ "status": "Preliminary",
+ "headline": "USPSTF pragmatic history-or-mobility vs history-only pool, BRFSS age>=65 complete case",
+ "geography": "2023: 48 states + DC + Guam/Puerto Rico/US Virgin Islands in public file; Kentucky and Pennsylvania absent. 2020: 50 states + DC + Guam/Puerto Rico. Weighted counts are participating-area complete-case counts, not US totals.",
+ "denominator": "Common complete case per year: valid FALL12MN, valid injury item if faller, valid DIFFWALK; age>=65 (_AGE80).",
+ "years": {
+  "2023": {
+   "n_age65plus": 164955,
+   "n_complete": 156112,
+   "weighted_complete_m": 56.065,
+   "ratios": {
+    "history_or_mobility_over_history_only": {
+     "ratio": 1.529,
+     "ci95_lo": 1.508,
+     "ci95_hi": 1.551
+    },
+    "any_fall_over_recurrent_or_injurious": {
+     "ratio": 1.489,
+     "ci95_lo": 1.466,
+     "ci95_hi": 1.511
+    },
+    "cross_construct_union_over_injurious": {
+     "ratio": 3.919,
+     "ci95_lo": 3.798,
+     "ci95_hi": 4.044
+    },
+    "cross_tier_union_over_recurrent_or_injurious": {
+     "ratio": 2.277,
+     "ci95_lo": 2.23,
+     "ci95_hi": 2.324
+    }
+   },
+   "union_increment_pp": 14.55,
+   "sex_f_over_m_age_std": {
+    "injurious": {
+     "ratio": 1.482,
+     "ci95_lo": 1.382,
+     "ci95_hi": 1.59
+    },
+    "recurrent": {
+     "ratio": 0.985,
+     "ci95_lo": 0.929,
+     "ci95_hi": 1.044
+    },
+    "high_recurrent_or_injurious": {
+     "ratio": 1.117,
+     "ci95_lo": 1.064,
+     "ci95_hi": 1.173
+    },
+    "any_fall": {
+     "ratio": 1.094,
+     "ci95_lo": 1.054,
+     "ci95_hi": 1.137
+    },
+    "union_fall_or_diffwalk": {
+     "ratio": 1.168,
+     "ci95_lo": 1.135,
+     "ci95_hi": 1.202
+    }
+   },
+   "pools": {
+    "injurious": {
+     "pct": 10.73,
+     "ci95_lo": 10.36,
+     "ci95_hi": 11.1,
+     "weighted_people_m": 6.01
+    },
+    "recurrent": {
+     "pct": 13.78,
+     "ci95_lo": 13.38,
+     "ci95_hi": 14.18,
+     "weighted_people_m": 7.72
+    },
+    "high_recurrent_or_injurious": {
+     "pct": 18.47,
+     "ci95_lo": 18.02,
+     "ci95_hi": 18.92,
+     "weighted_people_m": 10.35
+    },
+    "any_fall": {
+     "pct": 27.49,
+     "ci95_lo": 26.97,
+     "ci95_hi": 28.01,
+     "weighted_people_m": 15.41
+    },
+    "union_fall_or_diffwalk": {
+     "pct": 42.05,
+     "ci95_lo": 41.46,
+     "ci95_hi": 42.64,
+     "weighted_people_m": 23.57
+    },
+    "single_noninjurious": {
+     "pct": 9.02,
+     "ci95_lo": 8.7,
+     "ci95_hi": 9.35,
+     "weighted_people_m": 5.06
+    },
+    "diffwalk_only_nonfaller": {
+     "pct": 14.55,
+     "ci95_lo": 14.11,
+     "ci95_hi": 15.0,
+     "weighted_people_m": 8.16
+    }
+   }
+  },
+  "2020": {
+   "n_age65plus": 139831,
+   "n_complete": 130054,
+   "weighted_complete_m": 52.434,
+   "ratios": {
+    "history_or_mobility_over_history_only": {
+     "ratio": 1.511,
+     "ci95_lo": 1.487,
+     "ci95_hi": 1.536
+    },
+    "any_fall_over_recurrent_or_injurious": {
+     "ratio": 1.491,
+     "ci95_lo": 1.465,
+     "ci95_hi": 1.518
+    },
+    "cross_construct_union_over_injurious": {
+     "ratio": 4.06,
+     "ci95_lo": 3.915,
+     "ci95_hi": 4.21
+    },
+    "cross_tier_union_over_recurrent_or_injurious": {
+     "ratio": 2.253,
+     "ci95_lo": 2.2,
+     "ci95_hi": 2.307
+    }
+   },
+   "union_increment_pp": 13.73,
+   "sex_f_over_m_age_std": {
+    "injurious": {
+     "ratio": 1.357,
+     "ci95_lo": 1.248,
+     "ci95_hi": 1.475
+    },
+    "recurrent": {
+     "ratio": 1.045,
+     "ci95_lo": 0.978,
+     "ci95_hi": 1.117
+    },
+    "high_recurrent_or_injurious": {
+     "ratio": 1.135,
+     "ci95_lo": 1.073,
+     "ci95_hi": 1.201
+    },
+    "any_fall": {
+     "ratio": 1.118,
+     "ci95_lo": 1.07,
+     "ci95_hi": 1.169
+    },
+    "union_fall_or_diffwalk": {
+     "ratio": 1.17,
+     "ci95_lo": 1.131,
+     "ci95_hi": 1.21
+    }
+   },
+   "pools": {
+    "injurious": {
+     "pct": 10.0,
+     "ci95_lo": 9.61,
+     "ci95_hi": 10.39,
+     "weighted_people_m": 5.24
+    },
+    "recurrent": {
+     "pct": 13.54,
+     "ci95_lo": 13.09,
+     "ci95_hi": 13.99,
+     "weighted_people_m": 7.1
+    },
+    "high_recurrent_or_injurious": {
+     "pct": 18.02,
+     "ci95_lo": 17.51,
+     "ci95_hi": 18.52,
+     "weighted_people_m": 9.45
+    },
+    "any_fall": {
+     "pct": 26.86,
+     "ci95_lo": 26.27,
+     "ci95_hi": 27.46,
+     "weighted_people_m": 14.09
+    },
+    "union_fall_or_diffwalk": {
+     "pct": 40.6,
+     "ci95_lo": 39.92,
+     "ci95_hi": 41.28,
+     "weighted_people_m": 21.29
+    },
+    "single_noninjurious": {
+     "pct": 8.85,
+     "ci95_lo": 8.47,
+     "ci95_hi": 9.22,
+     "weighted_people_m": 4.64
+    },
+    "diffwalk_only_nonfaller": {
+     "pct": 13.73,
+     "ci95_lo": 13.23,
+     "ci95_hi": 14.24,
+     "weighted_people_m": 7.2
+    }
+   }
+  }
+ }
+}

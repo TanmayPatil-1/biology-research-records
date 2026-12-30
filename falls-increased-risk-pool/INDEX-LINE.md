@@ -1,0 +1,1 @@
+- [falls-increased-risk-pool](README.md) — Preliminary · BRFSS 2023 + 2020, age ≥65 complete case: USPSTF history-or-mobility pool 42.05% vs history-only 27.49% (1.53x; 2020: 1.51x, CI crosses 1.5); severity strata are not eligibility definitions; 2023 KY/PA absent, counts not US totals.
