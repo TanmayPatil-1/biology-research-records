@@ -1,0 +1,22 @@
+cycle,construct,weights,age_min,meet_ge150_pct,any_pct,mean_modeq_min_wk,n
+2017-18,all-domain GPAQ,WTINT2YR,18,67.39,78.49,1139.0,5804
+2017-18,leisure-only GPAQ,WTINT2YR,18,38.11,53.69,236.7,5846
+2017-18,work-only GPAQ,WTINT2YR,18,43.90,52.02,842.7,5817
+2017-18,transport GPAQ,WTINT2YR,18,10.75,21.32,58.6,5843
+2017-18,all-domain GPAQ,WTMEC2YR,18,67.66,78.82,1150.7,5804
+2017-18,leisure-only GPAQ,WTMEC2YR,18,38.18,54.03,236.3,5846
+2017-Mar2020,all-domain GPAQ,WTINTPRP,18,67.87,79.22,1171.3,9615
+2017-Mar2020,leisure-only GPAQ,WTINTPRP,18,39.39,54.61,245.1,9675
+2021-23,leisure-only new format,WTINT2YR,18,54.75,82.61,388.1,8031
+2021-23,leisure-only new format,WTMEC2YR,18,54.52,83.07,384.8,8031
+2021-23,leisure-only new format,WTINT2YR,20,54.13,,,7697
+trend,naive all-domain 2017-18 to leisure 2021-23,WTINT,18,-12.64,,,
+trend,leisure-restricted format-inconsistent 2017-18 to leisure 2021-23,WTINT,18,16.64,,,
+trend,naive all-domain 2017-Mar2020 to leisure 2021-23,WTINT,18,-13.12,,,
+trend,leisure-restricted format-inconsistent 2017-Mar2020 to leisure 2021-23,WTINT,18,15.36,,,
+census,codable papers,,,,,21
+census,classifiable papers,,,,,16
+census,naive (43.8% of classifiable; 33.3% of codable),,,,,7
+census,harmonised,,,,,7
+census,acknowledged-only,,,,,2
+census,unstated (not misuse),,,,,5
