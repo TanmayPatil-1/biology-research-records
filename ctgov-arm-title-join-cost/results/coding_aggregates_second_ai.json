@@ -1,0 +1,80 @@
+{
+ "overall": {
+  "n": 150,
+  "confusion_MM_MS_SM_SS": {
+   "MM": 79,
+   "MS": 3,
+   "SM": 11,
+   "SS": 57
+  },
+  "agreement": 0.9066666666666666,
+  "kappa": 0.8097826086956521,
+  "ai2_material": 82,
+  "rule_material": 90
+ },
+ "same": {
+  "n": 100,
+  "confusion_MM_MS_SM_SS": {
+   "MM": 29,
+   "MS": 3,
+   "SM": 11,
+   "SS": 57
+  },
+  "agreement": 0.86,
+  "kappa": 0.6982758620689654,
+  "ai2_material": 32,
+  "rule_material": 40
+ },
+ "positional": {
+  "n": 50,
+  "confusion_MM_MS_SM_SS": {
+   "MM": 50,
+   "MS": 0,
+   "SM": 0,
+   "SS": 0
+  },
+  "agreement": 1.0,
+  "kappa": null,
+  "ai2_material": 50,
+  "rule_material": 50
+ },
+ "same_material_share": 0.32,
+ "same_material_wilson95": [
+  0.2366901081545688,
+  0.4166280225367919
+ ],
+ "extension_to_20831": [
+  4930,
+  6666,
+  8679
+ ],
+ "pooled_same_material": {
+  "m": 55,
+  "n": 200,
+  "share": 0.275,
+  "wilson95": [
+   0.21779604313809775,
+   0.3406846595251467
+  ],
+  "extension_to_20831": [
+   4537,
+   5729,
+   7097
+  ]
+ },
+ "pooled_positional_material": {
+  "m": 100,
+  "n": 100
+ },
+ "pooled_ai_vs_rule": {
+  "n": 300,
+  "confusion_MM_MS_SM_SS": {
+   "MM": 148,
+   "MS": 7,
+   "SM": 23,
+   "SS": 122
+  },
+  "agreement": 0.9,
+  "kappa": 0.7990622906898862
+ }
+}

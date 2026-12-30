@@ -1,0 +1,25 @@
+{
+ "n_ids": 1194,
+ "n_returned": 1194,
+ "estimable": 1141,
+ "values_differ_sign_flip": 1077,
+ "values_equal_no_flip": 64,
+ "not_estimable": 53,
+ "param_types": {
+  "NUMBER": 277,
+  "GEOMETRIC_MEAN": 25,
+  "MEAN": 428,
+  "LEAST_SQUARES_MEAN": 122,
+  "MEDIAN": 137,
+  "MISSING": 26,
+  "COUNT_OF_PARTICIPANTS": 175,
+  "COUNT_OF_UNITS": 3,
+  "GEOMETRIC_LEAST_SQUARES_MEAN": 1
+ },
+ "median_abs_diff_differing": 3.299999999999997,
+ "q1_abs_diff": 0.8899999999999999,
+ "q3_abs_diff": 14.36,
+ "median_rel_diff_differing": 0.25,
+ "share_rel_diff_gt_0.25": 0.4921077065923863,
+ "share_rel_diff_gt_0.5": 0.2525533890436397
+}

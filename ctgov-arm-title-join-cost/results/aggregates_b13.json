@@ -1,0 +1,220 @@
+{
+ "n_pulled": 81671,
+ "headline_arm_flow": {
+  "n": 80410,
+  "exact_raw": 29316,
+  "exact_norm": 48675,
+  "same_count_nomatch": 20831,
+  "diff_count": 10904,
+  "ladder_still_nomatch": 31735,
+  "fuzzy_rescue_0.5": 6128,
+  "unjoined_exact_fuzzy": 25607,
+  "ladder_case_only": 18629,
+  "ladder_raw": 29316,
+  "ladder_punct_space": 730
+ },
+ "positional_arm_flow": {
+  "set_exact": 48672,
+  "positional_wrong": 2097,
+  "arms_in_wrong_trials": 6204,
+  "wrong_positions": 5307,
+  "wrong_narms_2": 1160,
+  "wrong_narms_4": 473,
+  "wrong_narms_3": 464
+ },
+ "positional_arm_outcome": {
+  "set_exact": 45505,
+  "positional_wrong": 2030,
+  "wrong_narms_2": 1194,
+  "wrong_narms_4": 387,
+  "wrong_narms_3": 449
+ },
+ "partition": {
+  "era=2016-19": {
+   "n": 20961,
+   "exact_norm": 12762,
+   "unjoined_exact_fuzzy": 6515,
+   "positional_wrong": 542
+  },
+  "era=2016-19|sponsor=GOV": {
+   "n": 1094,
+   "exact_norm": 650,
+   "unjoined_exact_fuzzy": 341,
+   "positional_wrong": 13
+  },
+  "era=2016-19|sponsor=INDUSTRY": {
+   "n": 9275,
+   "exact_norm": 4778,
+   "unjoined_exact_fuzzy": 3668,
+   "positional_wrong": 325
+  },
+  "era=2016-19|sponsor=OTHER": {
+   "n": 10294,
+   "exact_norm": 7155,
+   "unjoined_exact_fuzzy": 2417,
+   "positional_wrong": 198
+  },
+  "era=2016-19|sponsor=OTHER_CLASS": {
+   "n": 298,
+   "exact_norm": 179,
+   "unjoined_exact_fuzzy": 89,
+   "positional_wrong": 6
+  },
+  "era=2020-22": {
+   "n": 15682,
+   "exact_norm": 10168,
+   "unjoined_exact_fuzzy": 4411,
+   "positional_wrong": 391
+  },
+  "era=2020-22|sponsor=GOV": {
+   "n": 795,
+   "exact_norm": 483,
+   "unjoined_exact_fuzzy": 259,
+   "positional_wrong": 14
+  },
+  "era=2020-22|sponsor=INDUSTRY": {
+   "n": 6859,
+   "exact_norm": 3701,
+   "unjoined_exact_fuzzy": 2576,
+   "positional_wrong": 230
+  },
+  "era=2020-22|sponsor=OTHER": {
+   "n": 7884,
+   "exact_norm": 5890,
+   "unjoined_exact_fuzzy": 1533,
+   "positional_wrong": 145
+  },
+  "era=2020-22|sponsor=OTHER_CLASS": {
+   "n": 144,
+   "exact_norm": 94,
+   "unjoined_exact_fuzzy": 43,
+   "positional_wrong": 2
+  },
+  "era=2023+": {
+   "n": 24764,
+   "exact_norm": 15868,
+   "unjoined_exact_fuzzy": 7186,
+   "positional_wrong": 595
+  },
+  "era=2023+|sponsor=GOV": {
+   "n": 1234,
+   "exact_norm": 774,
+   "unjoined_exact_fuzzy": 391,
+   "positional_wrong": 23
+  },
+  "era=2023+|sponsor=INDUSTRY": {
+   "n": 9554,
+   "exact_norm": 4935,
+   "unjoined_exact_fuzzy": 3775,
+   "positional_wrong": 290
+  },
+  "era=2023+|sponsor=OTHER": {
+   "n": 13788,
+   "exact_norm": 10054,
+   "unjoined_exact_fuzzy": 2956,
+   "positional_wrong": 279
+  },
+  "era=2023+|sponsor=OTHER_CLASS": {
+   "n": 188,
+   "exact_norm": 105,
+   "unjoined_exact_fuzzy": 64,
+   "positional_wrong": 3
+  },
+  "era=<=2015": {
+   "n": 19003,
+   "exact_norm": 9877,
+   "unjoined_exact_fuzzy": 7495,
+   "positional_wrong": 569
+  },
+  "era=<=2015|sponsor=GOV": {
+   "n": 1317,
+   "exact_norm": 667,
+   "unjoined_exact_fuzzy": 513,
+   "positional_wrong": 31
+  },
+  "era=<=2015|sponsor=INDUSTRY": {
+   "n": 11032,
+   "exact_norm": 5242,
+   "unjoined_exact_fuzzy": 4871,
+   "positional_wrong": 330
+  },
+  "era=<=2015|sponsor=OTHER": {
+   "n": 6393,
+   "exact_norm": 3799,
+   "unjoined_exact_fuzzy": 2045,
+   "positional_wrong": 201
+  },
+  "era=<=2015|sponsor=OTHER_CLASS": {
+   "n": 261,
+   "exact_norm": 169,
+   "unjoined_exact_fuzzy": 66,
+   "positional_wrong": 7
+  },
+  "phase=EARLY_PHASE1": {
+   "n": 497,
+   "exact_norm": 311,
+   "unjoined_exact_fuzzy": 156,
+   "positional_wrong": 7
+  },
+  "phase=MISSING": {
+   "n": 4034,
+   "exact_norm": 2420,
+   "unjoined_exact_fuzzy": 1350,
+   "positional_wrong": 46
+  },
+  "phase=NA": {
+   "n": 23345,
+   "exact_norm": 16182,
+   "unjoined_exact_fuzzy": 5506,
+   "positional_wrong": 508
+  },
+  "phase=PHASE1": {
+   "n": 9969,
+   "exact_norm": 4189,
+   "unjoined_exact_fuzzy": 4991,
+   "positional_wrong": 159
+  },
+  "phase=PHASE2": {
+   "n": 20958,
+   "exact_norm": 12775,
+   "unjoined_exact_fuzzy": 6552,
+   "positional_wrong": 586
+  },
+  "phase=PHASE3": {
+   "n": 13517,
+   "exact_norm": 7519,
+   "unjoined_exact_fuzzy": 4836,
+   "positional_wrong": 573
+  },
+  "phase=PHASE4": {
+   "n": 8090,
+   "exact_norm": 5279,
+   "unjoined_exact_fuzzy": 2216,
+   "positional_wrong": 218
+  },
+  "sponsor=GOV": {
+   "n": 4440,
+   "exact_norm": 2574,
+   "unjoined_exact_fuzzy": 1504,
+   "positional_wrong": 81
+  },
+  "sponsor=INDUSTRY": {
+   "n": 36720,
+   "exact_norm": 18656,
+   "unjoined_exact_fuzzy": 14890,
+   "positional_wrong": 1175
+  },
+  "sponsor=OTHER": {
+   "n": 38359,
+   "exact_norm": 26898,
+   "unjoined_exact_fuzzy": 8951,
+   "positional_wrong": 823
+  },
+  "sponsor=OTHER_CLASS": {
+   "n": 891,
+   "exact_norm": 547,
+   "unjoined_exact_fuzzy": 262,
+   "positional_wrong": 18
+  }
+ }
+}
