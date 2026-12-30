@@ -1,0 +1,23 @@
+# ht-boxed-warning-lag - staged 2026-12-30 by publish-H5 worker 4
+# (accessibility + house package); allowlist copy only,
+# never a sweep of a working tree.
+# Excluded on purpose: results/labels_derived.csv,
+# results/validation_sample.csv, results/validation_dailymed.csv
+# (row-level label rows; aggregates only ship - see
+# results/validation_summary.json), __pycache__/, worker notes.
+README.md
+CHANGELOG.md
+ALLOWLIST.txt
+reproduce.sh
+requirements.txt
+LICENSE-MIT
+LICENSE-CC-BY-4.0
+code/01_census.py
+code/02_validate_dailymed.py
+code/03_relocation_fields.py
+code/04_figure.py
+results/key_numbers.csv
+results/results.json
+results/relocation_fields.json
+results/validation_summary.json
+figures/old_box_share.svg

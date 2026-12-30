@@ -1,0 +1,434 @@
+{
+ "retrieved_utc": "2026-12-30T14:19:29.574970+00:00",
+ "frame_query": "(openfda.generic_name:\"estradiol\" OR openfda.generic_name:\"conjugated estrogens\" OR openfda.generic_name:\"esterified estrogens\" OR openfda.generic_name:\"progesterone\" OR openfda.generic_name:\"medroxyprogesterone acetate\" OR openfda.generic_name:\"norethindrone acetate\" OR openfda.generic_name:\"drospirenone\") AND (indications_and_usage:\"menopause\" OR indications_and_usage:\"vasomotor\" OR indications_and_usage:\"vulvar\" OR indications_and_usage:\"vaginal atrophy\") AND openfda.product_type:\"HUMAN PRESCRIPTION DRUG\"",
+ "broader_frame_query": "(openfda.generic_name:\"estradiol\" OR openfda.generic_name:\"conjugated estrogens\" OR openfda.generic_name:\"estrogens, conjugated\" OR openfda.generic_name:\"esterified estrogens\" OR openfda.generic_name:\"progesterone\" OR openfda.generic_name:\"medroxyprogesterone acetate\" OR openfda.generic_name:\"norethindrone acetate\" OR openfda.generic_name:\"drospirenone\" OR openfda.generic_name:\"estradiol valerate\" OR openfda.generic_name:\"estradiol cypionate\" OR openfda.substance_name:\"conjugated estrogens\" OR openfda.substance_name:\"esterified estrogens\") AND (indications_and_usage:\"menopause\" OR indications_and_usage:\"vasomotor\" OR indications_and_usage:\"vulvar\" OR indications_and_usage:\"vaginal atrophy\") AND openfda.product_type:\"HUMAN PRESCRIPTION DRUG\"",
+ "old_marker": "boxed_warning:\"probable dementia\"",
+ "count_endpoint": {
+  "all": {
+   "n": 179,
+   "old": 153,
+   "pct": 85.5
+  },
+  "vaginal": {
+   "n": 35,
+   "old": 34,
+   "pct": 97.1
+  },
+  "oral": {
+   "n": 90,
+   "old": 82,
+   "pct": 91.1
+  },
+  "transdermal": {
+   "n": 32,
+   "old": 22,
+   "pct": 68.8
+  },
+  "eff_ge_20260212": {
+   "n": 77,
+   "old": 53,
+   "pct": 68.8
+  },
+  "broader_all": {
+   "n": 185,
+   "old": 159,
+   "pct": 85.9
+  },
+  "broader_vaginal": {
+   "n": 35,
+   "old": 34,
+   "pct": 97.1
+  }
+ },
+ "splits": {
+  "all": {
+   "n": 179,
+   "old": 153,
+   "pct": 85.5
+  },
+  "broader_frame_all": {
+   "n": 185,
+   "old": 159,
+   "pct": 85.9
+  },
+  "broader_frame_extra_only": {
+   "n": 6,
+   "old": 6,
+   "pct": 100.0
+  },
+  "broader_vaginal": {
+   "n": 35,
+   "old": 34,
+   "pct": 97.1
+  },
+  "packager": {
+   "original": {
+    "n": 86,
+    "old": 63,
+    "pct": 73.3
+   },
+   "repackager": {
+    "n": 93,
+    "old": 90,
+    "pct": 96.8
+   }
+  },
+  "route": {
+   "INTRAMUSCULAR": {
+    "n": 5,
+    "old": 5,
+    "pct": 100.0
+   },
+   "ORAL": {
+    "n": 90,
+    "old": 82,
+    "pct": 91.1
+   },
+   "TOPICAL": {
+    "n": 17,
+    "old": 10,
+    "pct": 58.8
+   },
+   "TRANSDERMAL": {
+    "n": 32,
+    "old": 22,
+    "pct": 68.8
+   },
+   "VAGINAL": {
+    "n": 35,
+    "old": 34,
+    "pct": 97.1
+   }
+  },
+  "packager_x_route": {
+   "original|VAGINAL": {
+    "n": 19,
+    "old": 18,
+    "pct": 94.7
+   },
+   "original|ORAL": {
+    "n": 30,
+    "old": 24,
+    "pct": 80.0
+   },
+   "original|TRANSDERMAL": {
+    "n": 20,
+    "old": 10,
+    "pct": 50.0
+   },
+   "original|TOPICAL": {
+    "n": 12,
+    "old": 6,
+    "pct": 50.0
+   },
+   "repackager|VAGINAL": {
+    "n": 16,
+    "old": 16,
+    "pct": 100.0
+   },
+   "repackager|ORAL": {
+    "n": 60,
+    "old": 58,
+    "pct": 96.7
+   },
+   "repackager|TRANSDERMAL": {
+    "n": 12,
+    "old": 12,
+    "pct": 100.0
+   },
+   "repackager|TOPICAL": {
+    "n": 5,
+    "old": 4,
+    "pct": 80.0
+   }
+  },
+  "era": {
+   "pre_2025-11-10": {
+    "n": 85,
+    "old": 84,
+    "pct": 98.8
+   },
+   "2025-11-10_to_2026-02-11": {
+    "n": 17,
+    "old": 16,
+    "pct": 94.1
+   },
+   "ge_2026-02-12": {
+    "n": 77,
+    "old": 53,
+    "pct": 68.8
+   }
+  },
+  "era_x_packager": {
+   "pre_2025-11-10|original": {
+    "n": 33,
+    "old": 32,
+    "pct": 97.0
+   },
+   "pre_2025-11-10|repackager": {
+    "n": 52,
+    "old": 52,
+    "pct": 100.0
+   },
+   "2025-11-10_to_2026-02-11|original": {
+    "n": 11,
+    "old": 10,
+    "pct": 90.9
+   },
+   "2025-11-10_to_2026-02-11|repackager": {
+    "n": 6,
+    "old": 6,
+    "pct": 100.0
+   },
+   "ge_2026-02-12|original": {
+    "n": 42,
+    "old": 21,
+    "pct": 50.0
+   },
+   "ge_2026-02-12|repackager": {
+    "n": 35,
+    "old": 32,
+    "pct": 91.4
+   }
+  },
+  "era_x_route": {
+   "pre_2025-11-10|VAGINAL": {
+    "n": 20,
+    "old": 20,
+    "pct": 100.0
+   },
+   "pre_2025-11-10|ORAL": {
+    "n": 47,
+    "old": 46,
+    "pct": 97.9
+   },
+   "pre_2025-11-10|TRANSDERMAL": {
+    "n": 11,
+    "old": 11,
+    "pct": 100.0
+   },
+   "2025-11-10_to_2026-02-11|VAGINAL": {
+    "n": 4,
+    "old": 4,
+    "pct": 100.0
+   },
+   "2025-11-10_to_2026-02-11|ORAL": {
+    "n": 11,
+    "old": 10,
+    "pct": 90.9
+   },
+   "2025-11-10_to_2026-02-11|TRANSDERMAL": {
+    "n": 0,
+    "old": 0,
+    "pct": null
+   },
+   "ge_2026-02-12|VAGINAL": {
+    "n": 11,
+    "old": 10,
+    "pct": 90.9
+   },
+   "ge_2026-02-12|ORAL": {
+    "n": 32,
+    "old": 26,
+    "pct": 81.2
+   },
+   "ge_2026-02-12|TRANSDERMAL": {
+    "n": 21,
+    "old": 11,
+    "pct": 52.4
+   }
+  },
+  "year": {
+   "2017": {
+    "n": 1,
+    "old": 1,
+    "pct": 100.0
+   },
+   "2022": {
+    "n": 2,
+    "old": 2,
+    "pct": 100.0
+   },
+   "2023": {
+    "n": 4,
+    "old": 4,
+    "pct": 100.0
+   },
+   "2024": {
+    "n": 45,
+    "old": 44,
+    "pct": 97.8
+   },
+   "2025": {
+    "n": 38,
+    "old": 38,
+    "pct": 100.0
+   },
+   "2026": {
+    "n": 89,
+    "old": 64,
+    "pct": 71.9
+   }
+  },
+  "original_plus_application": {
+   "n": 77,
+   "old": 60,
+   "pct": 77.9
+  },
+  "original_oral_plus_application": {
+   "n": 21,
+   "old": 21,
+   "pct": 100.0
+  },
+  "original_transdermal_topical": {
+   "n": 32,
+   "old": 16,
+   "pct": 50.0
+  },
+  "with_application": {
+   "n": 162,
+   "old": 144,
+   "pct": 88.9
+  },
+  "no_application": {
+   "n": 17,
+   "old": 9,
+   "pct": 52.9
+  },
+  "distinct_manufacturers": 64,
+  "distinct_set_ids": 179,
+  "distinct_applications": {
+   "n": 59,
+   "old_any": 51,
+   "old_all": 47,
+   "mixed": 4,
+   "old_any_pct": 86.4,
+   "old_all_pct": 79.7
+  },
+  "dedup": {
+   "boxed_text_hash": {
+    "keys": 83,
+    "old_any": 66,
+    "pct_any": 79.5,
+    "old_all": 66,
+    "pct_all": 79.5
+   },
+   "application_route": {
+    "keys": 76,
+    "old_any": 60,
+    "pct_any": 78.9,
+    "old_all": 56,
+    "pct_all": 73.7
+   },
+   "generic_route_application": {
+    "keys": 76,
+    "old_any": 60,
+    "pct_any": 78.9,
+    "old_all": 56,
+    "pct_all": 73.7
+   },
+   "brand_manufacturer": {
+    "keys": 103,
+    "old_any": 82,
+    "pct_any": 79.6,
+    "old_all": 79,
+    "pct_all": 76.7
+   },
+   "manufacturer_route_generic": {
+    "keys": 99,
+    "old_any": 85,
+    "pct_any": 85.9,
+    "old_all": 82,
+    "pct_all": 82.8
+   }
+  },
+  "relocation": {
+   "clean_all_dementia_outside_box": {
+    "n": 26,
+    "k": 18,
+    "pct": 69.2
+   },
+   "clean_with_application_dementia_outside_box": {
+    "n": 18,
+    "k": 18,
+    "pct": 100.0
+   },
+   "clean_with_application_cardiovascular_outside": {
+    "n": 18,
+    "k": 18,
+    "pct": 100.0
+   },
+   "clean_with_application_breast_cancer_outside": {
+    "n": 18,
+    "k": 18,
+    "pct": 100.0
+   },
+   "old_dementia_outside_box_too": {
+    "n": 153,
+    "k": 153,
+    "pct": 100.0
+   },
+   "all_dementia_anywhere": {
+    "n": 179,
+    "k": 171,
+    "pct": 95.5
+   }
+  },
+  "stubs": {
+   "old": {
+    "n": 153,
+    "median_boxed_chars": 3651,
+    "median_sections": 34,
+    "median_indication_chars": 1411,
+    "boxed_lt200": 0,
+    "sections_lt8": 0,
+    "no_boxed": 0
+   },
+   "clean": {
+    "n": 26,
+    "median_boxed_chars": 819.5,
+    "median_sections": 37.5,
+    "median_indication_chars": 733.0,
+    "boxed_lt200": 1,
+    "sections_lt8": 0,
+    "no_boxed": 1
+   },
+   "old_excluding_stubs_boxed200_sections8": {
+    "n": 178,
+    "old": 153,
+    "pct": 86.0
+   }
+  },
+  "marketed_join": {
+   "today": "20261230",
+   "ndcs_queried": 326,
+   "ndcs_found": 325,
+   "labels_marketed_listed": {
+    "n": 179,
+    "old": 153,
+    "pct": 85.5
+   },
+   "labels_not_marketed_listed": {
+    "n": 0,
+    "old": 0,
+    "pct": null
+   },
+   "labels_no_ndc_match": {
+    "n": 0,
+    "old": 0,
+    "pct": null
+   },
+   "marketed_original": {
+    "n": 86,
+    "old": 63,
+    "pct": 73.3
+   },
+   "marketed_vaginal": {
+    "n": 35,
+    "old": 34,
+    "pct": 97.1
+   },
+   "caveat": "NDC listing currency is a proxy for marketed status, not sales/prescriptions; repackager NDCs list independently."
+  }
+ }
+}

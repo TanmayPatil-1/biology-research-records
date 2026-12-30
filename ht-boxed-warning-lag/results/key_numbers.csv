@@ -1,0 +1,20 @@
+subset,old_box,n,pct_old
+All labels in frame,153,179,85.5
+Vaginal,34,35,97.1
+Oral,82,90,91.1
+Transdermal,22,32,68.8
+Original-packager,63,86,73.3
+Repackager,90,93,96.8
+Original + application,60,77,77.9
+Original oral + application,21,21,100.0
+Original transdermal/topical,16,32,50.0
+Era pre-2025-11-10,84,85,98.8
+Era 2025-11-10 to 2026-02-11,16,17,94.1
+Era >=2026-02-12,53,77,68.8
+Era >=2026-02-12 original,21,42,50.0
+Era >=2026-02-12 repackager,32,35,91.4
+Broader frame all,159,185,85.9
+Broader frame vaginal,34,35,97.1
+Marketed-listed labels (NDC proxy),153,179,85.5
+Marketed-listed original,63,86,73.3
+Marketed-listed vaginal,34,35,97.1

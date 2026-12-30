@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="434" viewBox="0 0 760 434" role="img" aria-label="Bar chart: share of menopausal hormone-therapy labels still carrying probable dementia in the boxed warning, by subset. Lag is not noncompliance.">
+<title>Share of labels still carrying "probable dementia" in the boxed warning</title>
+<rect width="760" height="434" fill="white"/>
+<text x="10" y="24" font-family="sans-serif" font-size="15">Share of labels still carrying "probable dementia" in the boxed warning</text>
+<text x="10" y="42" font-family="sans-serif" font-size="11" fill="#555">openFDA label census, snapshot retrieved 2026-12-30. Lag is not noncompliance; not clinical guidance.</text>
+<text x="292" y="73" text-anchor="end" font-family="sans-serif" font-size="12">All labels in frame</text>
+<rect x="300" y="58" width="316" height="20" fill="#3366aa"/>
+<text x="622" y="73" font-family="sans-serif" font-size="12">153/179 = 85.5%</text>
+<text x="292" y="107" text-anchor="end" font-family="sans-serif" font-size="12">Vaginal</text>
+<rect x="300" y="92" width="359" height="20" fill="#3366aa"/>
+<text x="665" y="107" font-family="sans-serif" font-size="12">34/35 = 97.1%</text>
+<text x="292" y="141" text-anchor="end" font-family="sans-serif" font-size="12">Oral</text>
+<rect x="300" y="126" width="337" height="20" fill="#3366aa"/>
+<text x="643" y="141" font-family="sans-serif" font-size="12">82/90 = 91.1%</text>
+<text x="292" y="175" text-anchor="end" font-family="sans-serif" font-size="12">Transdermal</text>
+<rect x="300" y="160" width="255" height="20" fill="#3366aa"/>
+<text x="561" y="175" font-family="sans-serif" font-size="12">22/32 = 68.8%</text>
+<text x="292" y="209" text-anchor="end" font-family="sans-serif" font-size="12">Original-packager</text>
+<rect x="300" y="194" width="271" height="20" fill="#3366aa"/>
+<text x="577" y="209" font-family="sans-serif" font-size="12">63/86 = 73.3%</text>
+<text x="292" y="243" text-anchor="end" font-family="sans-serif" font-size="12">Repackager</text>
+<rect x="300" y="228" width="358" height="20" fill="#3366aa"/>
+<text x="664" y="243" font-family="sans-serif" font-size="12">90/93 = 96.8%</text>
+<text x="292" y="277" text-anchor="end" font-family="sans-serif" font-size="12">Original oral + application</text>
+<rect x="300" y="262" width="370" height="20" fill="#3366aa"/>
+<text x="676" y="277" font-family="sans-serif" font-size="12">21/21 = 100.0%</text>
+<text x="292" y="311" text-anchor="end" font-family="sans-serif" font-size="12">Original transdermal/topical</text>
+<rect x="300" y="296" width="185" height="20" fill="#3366aa"/>
+<text x="491" y="311" font-family="sans-serif" font-size="12">16/32 = 50.0%</text>
+<text x="292" y="345" text-anchor="end" font-family="sans-serif" font-size="12">Era >=2026-02-12 original</text>
+<rect x="300" y="330" width="185" height="20" fill="#3366aa"/>
+<text x="491" y="345" font-family="sans-serif" font-size="12">21/42 = 50.0%</text>
+<text x="292" y="379" text-anchor="end" font-family="sans-serif" font-size="12">Era >=2026-02-12 repackager</text>
+<rect x="300" y="364" width="338" height="20" fill="#3366aa"/>
+<text x="644" y="379" font-family="sans-serif" font-size="12">32/35 = 91.4%</text>
+<text x="292" y="413" text-anchor="end" font-family="sans-serif" font-size="12">Broader frame all</text>
+<rect x="300" y="398" width="318" height="20" fill="#3366aa"/>
+<text x="624" y="413" font-family="sans-serif" font-size="12">159/185 = 85.9%</text>
+</svg>

@@ -1,0 +1,53 @@
+{
+ "n_clean": 26,
+ "by_field": {
+  "probable dementia": {
+   "boxed_warning": 0,
+   "warnings_and_cautions": 0,
+   "warnings": 0,
+   "precautions": 1,
+   "adverse_reactions": 0,
+   "information_for_patients": 10,
+   "patient_medication_information": 0,
+   "clinical_studies": 18,
+   "contraindications": 0,
+   "use_in_specific_populations": 16,
+   "recent_major_changes": 17,
+   "description": 0,
+   "clinical_pharmacology": 0,
+   "ANY_FIELD": 18
+  },
+  "cardiovascular": {
+   "boxed_warning": 0,
+   "warnings_and_cautions": 17,
+   "warnings": 1,
+   "precautions": 0,
+   "adverse_reactions": 17,
+   "information_for_patients": 17,
+   "patient_medication_information": 0,
+   "clinical_studies": 0,
+   "contraindications": 0,
+   "use_in_specific_populations": 0,
+   "recent_major_changes": 17,
+   "description": 0,
+   "clinical_pharmacology": 0,
+   "ANY_FIELD": 18
+  },
+  "breast cancer": {
+   "boxed_warning": 0,
+   "warnings_and_cautions": 18,
+   "warnings": 8,
+   "precautions": 0,
+   "adverse_reactions": 5,
+   "information_for_patients": 0,
+   "patient_medication_information": 7,
+   "clinical_studies": 18,
+   "contraindications": 17,
+   "use_in_specific_populations": 0,
+   "recent_major_changes": 17,
+   "description": 0,
+   "clinical_pharmacology": 0,
+   "ANY_FIELD": 26
+  }
+ }
+}

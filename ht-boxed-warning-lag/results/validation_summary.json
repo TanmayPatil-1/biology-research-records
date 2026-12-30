@@ -1,0 +1,15 @@
+{
+ "n_sampled": 32,
+ "marker_old_box": 16,
+ "marker_clean_box": 16,
+ "dailymed_agree": 32,
+ "spl_effective_matches_openfda_effective_time": 32,
+ "route_counts": {
+  "INTRAMUSCULAR": 1,
+  "ORAL": 9,
+  "TOPICAL": 8,
+  "TRANSDERMAL": 9,
+  "VAGINAL": 5
+ },
+ "note": "Aggregate summary of the 2026-12-30 hand-validation sample (seed 20261231, 16 old-box + 16 clean-box, route-stratified). Row-level sample files are not shipped; code/01_census.py regenerates a sample and code/02_validate_dailymed.py re-checks it against DailyMed."
+}
