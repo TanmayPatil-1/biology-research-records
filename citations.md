@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 145 records (16 Settled, 129 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 146 records (16 Settled, 130 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 145 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 129 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 146 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 130 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.90.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.91.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.90.0; cite the commit you actually read. No DOI
+status as of v0.91.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 129 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 130 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 145 records itself (e.g. “a collection of
-  research records (16 Settled, 129 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 145 records to support one number.
+  you are referring to the set of 146 records itself (e.g. “a collection of
+  research records (16 Settled, 130 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 146 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 145 records (16 Settled, 129 Preliminary) (144 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 129 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.90.0 (cite the commit you read). Digital research records (16 Settled, 129 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 145 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 146 records (16 Settled, 130 Preliminary) (145 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 130 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.91.0 (cite the commit you read). Digital research records (16 Settled, 130 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 146 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 145 records (16 Settled, 129 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 129 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 146 records (16 Settled, 130 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 130 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {144 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 129 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 145 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {145 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 130 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 146 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 145 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 146 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2232,5 +2232,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (tka-bmi40-cutoff-turned-away/), version v0.90.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. Wilson 2022 (pre-guideline, single centre): 136/256 (53.1% of complete follow-up; 47.2% of 288 enrolled) neither underwent TKA nor became eligible within 2 years — not permanent denial — while 64/256 (25.0%) received TKA above BMI 40 anyway (variable enforcement); Springer 2019 hip+knee pooled corroborates low conversion (58/289, 20.1% operated) and is not pooled; survey/policy percentages count respondents/documents, not patients; waiting harm inferred, not measured.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/tka-bmi40-cutoff-turned-away}
+}
+```
+
+### `branded-formulary-rejections` — Preliminary
+
+> Patil, T. (2026). Levy et al. (JAMA 2026) branded-drug formulary rejections, 2018-2024: exclusion vs utilization management — Preliminary synthesis record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`branded-formulary-rejections/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.91.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Preliminary synthesis of Levy et al., JAMA 2026 (no new data): among 2,000,347 initial fill attempts for single-source branded drugs that were paid or formulary-rejected (Jan 2018-Sep 2024, IQVIA Formulary Impact Analyzer 10% person sample; other rejection reasons excluded from denominator), 32.0% were rejected at the pharmacy counter — 14.8% formulary exclusion and 17.2% utilization management, where prior authorization and step therapy are inseparable and a UM rejection usually reflects attempt-before-approval, not a refused authorization request. Within 90 days 48.4% of rejected attempts had no observed same-class (USC5) fill recorded (51.6% after exclusion; 45.7% after UM), and 15.5% of all 2,000,347 analytic attempts had no observed same-class fill within 90 days. No health outcomes were measured, and no observed same-class fill does not establish no treatment (different-class, cash/coupon/compounded, samples, out-of-database, and later fills unseen). Never quote as denied care or a PA-only/step-only rate; never pool with vendor 70% figure.
+
+```bibtex
+@misc{patil2026_branded_formulary_rejections,
+  author       = {Patil, Tanmay},
+  title        = {Levy et al. (JAMA 2026) branded-drug formulary rejections, 2018-2024: exclusion vs utilization management — Preliminary synthesis record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (branded-formulary-rejections/), version v0.91.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Preliminary synthesis of Levy et al., JAMA 2026 (no new data): among 2,000,347 initial fill attempts for single-source branded drugs that were paid or formulary-rejected (Jan 2018-Sep 2024, IQVIA Formulary Impact Analyzer 10% person sample; other rejection reasons excluded from denominator), 32.0% were rejected at the pharmacy counter — 14.8% formulary exclusion and 17.2% utilization management, where prior authorization and step therapy are inseparable and a UM rejection usually reflects attempt-before-approval, not a refused authorization request. Within 90 days 48.4% of rejected attempts had no observed same-class (USC5) fill recorded (51.6% after exclusion; 45.7% after UM), and 15.5% of all 2,000,347 analytic attempts had no observed same-class fill within 90 days. No health outcomes were measured, and no observed same-class fill does not establish no treatment (different-class, cash/coupon/compounded, samples, out-of-database, and later fills unseen). Never quote as denied care or a PA-only/step-only rate; never pool with vendor 70% figure.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/branded-formulary-rejections}
 }
 ```

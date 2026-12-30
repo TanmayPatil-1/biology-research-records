@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<title id="title">No same-class fill within 90 days after branded-drug formulary rejection (Preliminary, synthesis of Levy et al., JAMA 2026)</title>
+<desc id="desc">Preliminary figure, not peer-reviewed. Synthesis of Levy et al., JAMA 2026; no health outcomes measured. Bar chart, vertical axis 0 to 100 percent, share with no same-class fill recorded within 90 days of a pharmacy-counter rejection for a single-source branded drug, Jan 2018 to Sep 2024. After formulary exclusion, n equals 295,315: 51.6 percent. After utilization management, prior authorization and step therapy inseparable and usually an attempt before approval was obtained, n equals 344,726: 45.7 percent. After any rejection, n equals 640,041: 48.4 percent. No same-class fill does not mean no treatment: a different-class drug, cash or coupon payment, a pharmacy outside the database, or a later fill would not be seen.</desc>
+<rect width="760" height="520" fill="white"/>
+<text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold">No same-class fill recorded within 90 days of rejection (%)</text>
+<text x="380" y="48" text-anchor="middle" font-family="sans-serif" font-size="12">Preliminary, not peer-reviewed · Synthesis of Levy et al., JAMA 2026 · No health outcomes measured</text>
+<line x1="90" y1="360" x2="700" y2="360" stroke="#cccccc"/><text x="82" y="364" text-anchor="end" font-family="sans-serif" font-size="12">0%</text>
+<line x1="90" y1="285" x2="700" y2="285" stroke="#cccccc"/><text x="82" y="289" text-anchor="end" font-family="sans-serif" font-size="12">25%</text>
+<line x1="90" y1="210" x2="700" y2="210" stroke="#cccccc"/><text x="82" y="214" text-anchor="end" font-family="sans-serif" font-size="12">50%</text>
+<line x1="90" y1="135" x2="700" y2="135" stroke="#cccccc"/><text x="82" y="139" text-anchor="end" font-family="sans-serif" font-size="12">75%</text>
+<line x1="90" y1="60" x2="700" y2="60" stroke="#cccccc"/><text x="82" y="64" text-anchor="end" font-family="sans-serif" font-size="12">100%</text>
+<rect x="140" y="205.2" width="120" height="154.8" fill="#b2182b"/>
+<text x="200" y="197.2" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold">51.6%</text>
+<text x="200" y="382" text-anchor="middle" font-family="sans-serif" font-size="13">Formulary exclusion</text>
+<text x="200" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">n=295,315</text>
+<rect x="340" y="222.89999999999998" width="120" height="137.10000000000002" fill="#2166ac"/>
+<text x="400" y="214.89999999999998" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold">45.7%</text>
+<text x="400" y="382" text-anchor="middle" font-family="sans-serif" font-size="13">Utilization management</text>
+<text x="400" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">PA/step inseparable</text>
+<rect x="540" y="214.8" width="120" height="145.2" fill="#4d4d4d"/>
+<text x="600" y="206.8" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold">48.4%</text>
+<text x="600" y="382" text-anchor="middle" font-family="sans-serif" font-size="13">Any rejection</text>
+<text x="600" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">n=640,041</text>
+<text x="380" y="418" text-anchor="middle" font-family="sans-serif" font-size="11">UM n=344,726; UM usually attempt-before-approval, not a refused PA request</text>
+<text x="380" y="442" text-anchor="middle" font-family="sans-serif" font-size="11">Single-source branded first attempts, paid-or-formulary-rejected denominator, Jan 2018–Sep 2024</text>
+<text x="380" y="462" text-anchor="middle" font-family="sans-serif" font-size="11">No same-class fill ≠ no treatment: different-class / cash-coupon / out-of-database / later fills unseen</text>
+</svg>
