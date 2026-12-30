@@ -1,0 +1,22 @@
+{
+  "openfda_last_updated": "2026-12-09",
+  "years": [
+    2015,
+    2025
+  ],
+  "total_dated": 17378935,
+  "cohort_totals": {
+    "jan1": 189661,
+    "first_of_month_excl_jan": 781342,
+    "non_jan1_dated": 17189274,
+    "jun15": 49454
+  },
+  "jan1_share_pct_range": [
+    0.804,
+    1.69
+  ],
+  "jan1_over_median_range": [
+    2.56,
+    5.63
+  ]
+}

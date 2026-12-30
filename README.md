@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.48.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.49.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-102 research records — 101 analyses and one synthesis of
+103 research records — 102 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 102 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 86 are Preliminary.** Settled means a record has met everything that
+> **16 of 103 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 87 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 101 of the 102 records carry a `CHANGELOG.md` recording fixes and
+> 102 of the 103 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 88
-records (16 Settled, 86 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 87 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 102 records with one-line findings](#records), or the
+- Browse [all 103 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-102 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 85 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+103 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 85 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -531,6 +531,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[leipzig-chd-ecg-concentration](leipzig-chd-ecg-concentration/)** — **Preliminary** · Leipzig CHD ECG concentration/label-age use-gate audit (PhysioNet v1.0.0; concentration is not dataset-invalid, not clinical guidance)
   In Leipzig Heart Center ECG-Database v1.0.0 (39 patients, 113,924 annotated beats), the top 5 patients — all children — contribute 61.5% of beats and 61.2% of recording time (effective patient count 12.0/39 by beats; top 5 are 72.8% of child beats); child/adult cohort is perfectly confounded with diagnosis family (SVT vs TOF), 9 of 13 beat labels with >=500 beats are child-only, and 95.3% of child beats sit in child-only labels (80.5% of all beats; 17 of 25 labels). In a structured census of early citing/using works (9 listed, 2 split-codable, no prevalence claim), the one codable classification study split by 2-second window and now states explicitly this was not subject-independent and may be optimistic (Chen et al. v1 already warned qualitatively about category concentration); one preprint split by patient in its cross-patient arm. Header durations total 1,107.02 min vs 1,075.85 claimed; child channel counts 18/19/20, not uniformly 19. Concentration/confounding is not dataset-invalid and nothing here is clinical guidance; unstated split is not misuse.
 
+- **[maude-jan1-event-date-heap](maude-jan1-event-date-heap/)** — **Preliminary** · MAUDE Jan-1/first-of-month event-date heap census (reporting artifact, not fabrication; not a safety ranking, no incidence/causality)
+  In openFDA device/event (MAUDE, snapshot last_updated 2026-12-09), date_of_event heaps on Jan 1 every year 2015-2025: 0.80-1.69% of dated records, 2.56-5.63x the median day (pooled 189,661/17,378,935 = 1.09%); only date_of_event heaps on Jan 1 (received/report/manufacturer fields 0.01-0.60x). The Jan-1 slice is disproportionately death-coded (1.732% vs 0.595% pooled) and long-lag (median lag 259d vs 28d for Jun 15), but product-code standardization shows the death-coded enrichment is compositional at the Jan-1 mix (expected 3,280 vs 3,284 observed, ratio 1.00; MH OR 1.03) — within product code Jan-1 records are not generally more death-coded, and this is not a device/manufacturer safety ranking. Heap is not fabrication; MAUDE cannot support incidence or causality. Full-text census: 0/3 stated event-date users in a convenience census mention heap handling.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -685,7 +688,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 102 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 86 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 103 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 87 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -707,8 +710,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 97 of the 102 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 101 of the 102 records, recording
+  `reproduce.sh`; 98 of the 103 records carry a `requirements.txt`.
+- `CHANGELOG.md` — present in 102 of the 103 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -815,7 +818,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 
 Three companion pages and one citation file sit beside this index.
 They group, explain, or collect the same 88
-records (16 Settled, 86 Preliminary);
+records (16 Settled, 87 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -827,7 +830,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 102 records for different readers.
+  through the 103 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -835,7 +838,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 86 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 87 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -968,7 +971,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 102 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 86 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 103 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 87 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -976,6 +979,7 @@ are under Records above):
 [ht-boxed-warning-lag — detail on this page](#ht-boxed-warning-lag) ·
 [cms-clia-registry-currency — detail on this page](#cms-clia-registry-currency) ·
 [leipzig-chd-ecg-concentration — detail on this page](#leipzig-chd-ecg-concentration) ·
+[maude-jan1-event-date-heap — detail on this page](#maude-jan1-event-date-heap) ·
 [draw-time-labels — detail on this page](#draw-time-labels) ·
 [afternoon-tsh-nhanes — detail on this page](#afternoon-tsh-nhanes) ·
 [iron-tsat-session — detail on this page](#iron-tsat-session) ·
@@ -1900,6 +1904,12 @@ sex-ratio panels. External review and next fielded-year replication pending.
 
 [leipzig-chd-ecg-concentration](leipzig-chd-ecg-concentration/) — *Preliminary.* In Leipzig Heart Center ECG-Database v1.0.0 (39 patients, 113,924 annotated beats), the top 5 patients — all children — contribute 61.5% of beats and 61.2% of recording time (effective patient count 12.0/39 by beats; top 5 are 72.8% of child beats); child/adult cohort is perfectly confounded with diagnosis family (SVT vs TOF), 9 of 13 beat labels with >=500 beats are child-only, and 95.3% of child beats sit in child-only labels (80.5% of all beats; 17 of 25 labels). In a structured census of early citing/using works (9 listed, 2 split-codable, no prevalence claim), the one codable classification study split by 2-second window and now states explicitly this was not subject-independent and may be optimistic (Chen et al. v1 already warned qualitatively about category concentration); one preprint split by patient in its cross-patient arm. Header durations total 1,107.02 min vs 1,075.85 claimed; child channel counts 18/19/20, not uniformly 19. Concentration/confounding is not dataset-invalid and nothing here is clinical guidance; unstated split is not misuse.
 
+<a id="maude-jan1-event-date-heap"></a>
+
+### maude-jan1-event-date-heap — Preliminary
+
+[maude-jan1-event-date-heap](maude-jan1-event-date-heap/) — *Preliminary.* In openFDA device/event (MAUDE, snapshot last_updated 2026-12-09), date_of_event heaps on Jan 1 every year 2015-2025: 0.80-1.69% of dated records, 2.56-5.63x the median day (pooled 189,661/17,378,935 = 1.09%); only date_of_event heaps on Jan 1 (received/report/manufacturer fields 0.01-0.60x). The Jan-1 slice is disproportionately death-coded (1.732% vs 0.595% pooled) and long-lag (median lag 259d vs 28d for Jun 15), but product-code standardization shows the death-coded enrichment is compositional at the Jan-1 mix (expected 3,280 vs 3,284 observed, ratio 1.00; MH OR 1.03) — within product code Jan-1 records are not generally more death-coded, and this is not a device/manufacturer safety ranking. Heap is not fabrication; MAUDE cannot support incidence or causality. Full-text census: 0/3 stated event-date users in a convenience census mention heap handling.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1918,11 +1928,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 101 of the 102 records carry a `CHANGELOG.md` recording fixes
+  by record: 102 of the 103 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 102 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 86 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 103 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 87 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1939,7 +1949,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 102 records does not).
+  does not have one yet (currently 1 of the 103 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2289,7 +2299,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 86 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 87 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

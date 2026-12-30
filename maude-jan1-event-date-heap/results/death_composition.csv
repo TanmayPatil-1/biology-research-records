@@ -1,0 +1,11 @@
+slice,reports,deaths,death_share_pct,injury_share_pct,malfunction_share_pct
+jan1_pooled,189661,3284,1.732,42.947,55.253
+non_jan1_dated_pooled,17189274,102272,0.595,37.224,62.139
+jan1_excl_heartware_brand,176948,2043,1.155,39.695,59.077
+jan1_heartware_brand_only,12713,1241,9.762,88.209,2.029
+jan1_product_DSQ,14482,1439,9.936,85.582,4.481
+all_dated_product_DSQ,123371,18710,15.166,45.094,39.727
+jan1_product_FTR,12612,1,0.008,99.493,0.5
+all_dated_product_FTR,157977,20,0.013,98.84,1.141
+jan1_product_HWE,10016,0,0.0,0.16,99.84
+all_dated_product_HWE,31297,6,0.019,2.716,97.252

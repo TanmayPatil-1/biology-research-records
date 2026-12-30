@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 102 records (16 Settled, 86 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 103 records (16 Settled, 87 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 102 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 86 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 103 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 87 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,7 +11,7 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.48.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.49.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
 status as of v0.47.0; cite the commit you actually read. No DOI
 exists and none is implied.
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 86 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 87 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 102 records itself (e.g. “a collection of
-  research records (16 Settled, 86 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 102 records to support one number.
+  you are referring to the set of 103 records itself (e.g. “a collection of
+  research records (16 Settled, 87 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 103 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 102 digital research records (16 Settled, 86 Preliminary) (101 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 86 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.48.0 (cite the commit you read). Digital research records (16 Settled, 86 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 102 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 103 digital research records (16 Settled, 87 Preliminary) (102 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 87 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.49.0 (cite the commit you read). Digital research records (16 Settled, 87 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 103 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 102 digital research records (16 Settled, 86 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 86 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 103 digital research records (16 Settled, 87 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 87 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.48.0 (cite the commit you read)},
-  note         = {101 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 86 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 102 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.49.0 (cite the commit you read)},
+  note         = {102 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 87 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 103 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 102 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 103 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1603,5 +1603,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (leipzig-chd-ecg-concentration/), version v0.48.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. In Leipzig Heart Center ECG-Database v1.0.0 (39 patients, 113,924 annotated beats), the top 5 patients — all children — contribute 61.5% of beats and 61.2% of recording time (effective patient count 12.0/39 by beats; top 5 are 72.8% of child beats); child/adult cohort is perfectly confounded with diagnosis family (SVT vs TOF), 9 of 13 beat labels with >=500 beats are child-only, and 95.3% of child beats sit in child-only labels (80.5% of all beats; 17 of 25 labels). In a structured census of early citing/using works (9 listed, 2 split-codable, no prevalence claim), the one codable classification study split by 2-second window and now states explicitly this was not subject-independent and may be optimistic (Chen et al. v1 already warned qualitatively about category concentration); one preprint split by patient in its cross-patient arm. Header durations total 1,107.02 min vs 1,075.85 claimed; child channel counts 18/19/20, not uniformly 19. Concentration/confounding is not dataset-invalid and nothing here is clinical guidance; unstated split is not misuse.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/leipzig-chd-ecg-concentration}
+}
+```
+
+### `maude-jan1-event-date-heap` — Preliminary
+
+> Patil, T. (2026). MAUDE event dates heap on Jan 1 / first-of-month: death-coded composition differs, long lag (openFDA device/event, 2015-2025) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`maude-jan1-event-date-heap/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.49.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. In openFDA device/event (MAUDE, snapshot last_updated 2026-12-09), date_of_event heaps on Jan 1 every year 2015-2025: 0.80-1.69% of dated records, 2.56-5.63x the median day (pooled 189,661/17,378,935 = 1.09%); only date_of_event heaps on Jan 1 (received/report/manufacturer fields 0.01-0.60x). The Jan-1 slice is disproportionately death-coded (1.732% vs 0.595% pooled) and long-lag (median lag 259d vs 28d for Jun 15), but product-code standardization shows the death-coded enrichment is compositional at the Jan-1 mix (expected 3,280 vs 3,284 observed, ratio 1.00; MH OR 1.03) — within product code Jan-1 records are not generally more death-coded, and this is not a device/manufacturer safety ranking. Heap is not fabrication; MAUDE cannot support incidence or causality. Full-text census: 0/3 stated event-date users in a convenience census mention heap handling.
+
+```bibtex
+@misc{patil2026_maude_jan1_event_date_heap,
+  author       = {Patil, Tanmay},
+  title        = {MAUDE event dates heap on Jan 1 / first-of-month: death-coded composition differs, long lag (openFDA device/event, 2015-2025) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (maude-jan1-event-date-heap/), version v0.49.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. In openFDA device/event (MAUDE, snapshot last_updated 2026-12-09), date_of_event heaps on Jan 1 every year 2015-2025: 0.80-1.69% of dated records, 2.56-5.63x the median day (pooled 189,661/17,378,935 = 1.09%); only date_of_event heaps on Jan 1 (received/report/manufacturer fields 0.01-0.60x). The Jan-1 slice is disproportionately death-coded (1.732% vs 0.595% pooled) and long-lag (median lag 259d vs 28d for Jun 15), but product-code standardization shows the death-coded enrichment is compositional at the Jan-1 mix (expected 3,280 vs 3,284 observed, ratio 1.00; MH OR 1.03) — within product code Jan-1 records are not generally more death-coded, and this is not a device/manufacturer safety ranking. Heap is not fabrication; MAUDE cannot support incidence or causality. Full-text census: 0/3 stated event-date users in a convenience census mention heap handling.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/maude-jan1-event-date-heap}
 }
 ```

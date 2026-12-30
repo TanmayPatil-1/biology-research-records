@@ -1,0 +1,275 @@
+cohort,dimension,rank,term,count,share_of_cohort_reports_pct
+jan1,device_manufacturer,1,SYNTHES GMBH,16317,8.603
+jan1,device_manufacturer,2,ETHICON INC.,14483,7.636
+jan1,device_manufacturer,3,"HEARTWARE, INC.",13473,7.104
+jan1,device_manufacturer,4,DEPUY ORTHOPAEDICS INC US,12454,6.566
+jan1,device_manufacturer,5,DEPUY SYNTHES PRODUCTS LLC,10929,5.762
+jan1,device_manufacturer,6,MEDTRONIC PUERTO RICO OPERATIONS CO.,10598,5.588
+jan1,device_manufacturer,7,MENTOR TEXAS,10427,5.498
+jan1,device_manufacturer,8,"ETHICON ENDO-SURGERY, LLC.",9625,5.075
+jan1,device_manufacturer,9,ALLERGAN (COSTA RICA),7162,3.776
+jan1,device_manufacturer,10,"DEXCOM, INC.",5567,2.935
+jan1,device_manufacturer,11,BOSTON SCIENTIFIC CORPORATION,4727,2.492
+jan1,device_manufacturer,12,TANDEM DIABETES CARE,4516,2.381
+jan1,device_manufacturer,13,DEPUY IRELAND - 9616671,3597,1.897
+jan1,device_manufacturer,14,NEODENT - JJGC S.A.,2444,1.289
+jan1,device_manufacturer,15,STRYKER MEDICAL-KALAMAZOO,2299,1.212
+jan1,product_code,1,DSQ,14482,7.636
+jan1,product_code,2,FTR,12612,6.65
+jan1,product_code,3,HWE,10016,5.281
+jan1,product_code,4,DZE,5971,3.148
+jan1,product_code,5,HTO,5968,3.147
+jan1,product_code,6,GDW,5673,2.991
+jan1,product_code,7,FWM,5618,2.962
+jan1,product_code,8,LGW,5130,2.705
+jan1,product_code,9,GAM,5025,2.649
+jan1,product_code,10,GEY,4642,2.448
+jan1,product_code,11,QBJ,4454,2.348
+jan1,product_code,12,FRN,4097,2.16
+jan1,product_code,13,OZP,3505,1.848
+jan1,product_code,14,HBC,3306,1.743
+jan1,product_code,15,QFG,3172,1.672
+jan1,brand,1,HEARTWARE VENTRICULAR ASSIST SYSTEM - PUMP,12484,6.582
+jan1,brand,2,MENTOR MEMORYGEL BREAST IMPLANT,4697,2.477
+jan1,brand,3,DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM,3320,1.75
+jan1,brand,4,COLIBRI II HANDPIECE,2921,1.54
+jan1,brand,5,INSPIRA TEXTURED SILICONE GEL FILLED BREAST IMPLANT,2443,1.288
+jan1,brand,6,ESSURE,2096,1.105
+jan1,brand,7,SPECTRUM INFUSION PUMP,1785,0.941
+jan1,brand,8,EMAX 2 PLUS MOTOR,1696,0.894
+jan1,brand,9,COMPACT AIR DRIVE II,1685,0.888
+jan1,brand,10,T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY,1604,0.846
+jan1,brand,11,PUMP MMT-1780KPK 670G PATHWAY BLACK MG,1557,0.821
+jan1,brand,12,MENTOR SMOOTH ROUND MODERATE PROFILE,1332,0.702
+jan1,brand,13,INTERSTIM II,1220,0.643
+jan1,brand,14,BATTERY HANDPIECE/MODULAR FOR TRS,1181,0.623
+jan1,brand,15,SYNCHROMED II,1172,0.618
+jan1,medical_specialty,1,"General, Plastic Surgery",58310,30.744
+jan1,medical_specialty,2,Unknown,46210,24.365
+jan1,medical_specialty,3,Orthopedic,33527,17.677
+jan1,medical_specialty,4,General Hospital,10395,5.481
+jan1,medical_specialty,5,Clinical Chemistry,8368,4.412
+jan1,medical_specialty,6,Dental,7284,3.841
+jan1,medical_specialty,7,"Gastroenterology, Urology",7096,3.741
+jan1,medical_specialty,8,Cardiovascular,5408,2.851
+jan1,medical_specialty,9,Neurology,5096,2.687
+jan1,medical_specialty,10,Obstetrics/Gynecology,3186,1.68
+jan1,medical_specialty,11,"Ear, Nose, Throat",1649,0.869
+jan1,medical_specialty,12,Anesthesiology,1485,0.783
+jan1,medical_specialty,13,Ophthalmic,562,0.296
+jan1,medical_specialty,14,Physical Medicine,417,0.22
+jan1,medical_specialty,15,Microbiology,265,0.14
+jan1,report_source,1,Manufacturer report,187166,98.684
+jan1,report_source,2,Distributor report,1362,0.718
+jan1,report_source,3,Voluntary report,996,0.525
+jan1,report_source,4,User Facility report,137,0.072
+jan1,event_type,1,Malfunction,104793,55.253
+jan1,event_type,2,Injury,81453,42.947
+jan1,event_type,3,Death,3284,1.732
+jan1,event_type,4,Other,56,0.03
+first_of_month_excl_jan,device_manufacturer,1,MEDTRONIC PUERTO RICO OPERATIONS CO.,79632,10.192
+first_of_month_excl_jan,device_manufacturer,2,"DEXCOM, INC.",79256,10.144
+first_of_month_excl_jan,device_manufacturer,3,TANDEM DIABETES CARE,52608,6.733
+first_of_month_excl_jan,device_manufacturer,4,NOBEL BIOCARE AB,40046,5.125
+first_of_month_excl_jan,device_manufacturer,5,INSTITUT STRAUMANN AG,36221,4.636
+first_of_month_excl_jan,device_manufacturer,6,BOSTON SCIENTIFIC CORPORATION,26807,3.431
+first_of_month_excl_jan,device_manufacturer,7,NOBEL BIOCARE AB GÖTEBORG,20564,2.632
+first_of_month_excl_jan,device_manufacturer,8,CAREFUSION SD,17739,2.27
+first_of_month_excl_jan,device_manufacturer,9,MENTOR TEXAS,17630,2.256
+first_of_month_excl_jan,device_manufacturer,10,"SMITHS MEDICAL ASD, INC.",12826,1.642
+first_of_month_excl_jan,device_manufacturer,11,MPRI,12820,1.641
+first_of_month_excl_jan,device_manufacturer,12,MEDTRONIC MINIMED,10960,1.403
+first_of_month_excl_jan,device_manufacturer,13,ABBOTT DIABETES CARE INC,10913,1.397
+first_of_month_excl_jan,device_manufacturer,14,INSULET CORPORATION,9504,1.216
+first_of_month_excl_jan,device_manufacturer,15,BAXTER HEALTHCARE CORPORATION,9303,1.191
+first_of_month_excl_jan,product_code,1,DZE,132341,16.938
+first_of_month_excl_jan,product_code,2,QBJ,70977,9.084
+first_of_month_excl_jan,product_code,3,QFG,43212,5.53
+first_of_month_excl_jan,product_code,4,FRN,42863,5.486
+first_of_month_excl_jan,product_code,5,OZP,31959,4.09
+first_of_month_excl_jan,product_code,6,OYC,24854,3.181
+first_of_month_excl_jan,product_code,7,LGW,20991,2.687
+first_of_month_excl_jan,product_code,8,OZO,18860,2.414
+first_of_month_excl_jan,product_code,9,FTR,18529,2.371
+first_of_month_excl_jan,product_code,10,LZG,12481,1.597
+first_of_month_excl_jan,product_code,11,FPA,11084,1.419
+first_of_month_excl_jan,product_code,12,LWS,10682,1.367
+first_of_month_excl_jan,product_code,13,DTB,10492,1.343
+first_of_month_excl_jan,product_code,14,PQF,10112,1.294
+first_of_month_excl_jan,product_code,15,FWM,9364,1.198
+first_of_month_excl_jan,brand,1,DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM,44298,5.669
+first_of_month_excl_jan,brand,2,T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY,21446,2.745
+first_of_month_excl_jan,brand,3,DEXCOM G7 CONTINUOUS GLUCOSE MONITORING SYSTEM,19591,2.507
+first_of_month_excl_jan,brand,4,ALARIS SYSTEM,12202,1.562
+first_of_month_excl_jan,brand,5,SPECTRUM INFUSION PUMP,10943,1.401
+first_of_month_excl_jan,brand,6,DEXCOM G5 MOBILE CONTINUOUS GLUCOSE MONITORING SYSTEM,10704,1.37
+first_of_month_excl_jan,brand,7,T:SLIM X2 INSULIN PUMP WITH INTEROPERABLE TECHNOLOGY (WITH T:CONNECT MOBILE APP),10482,1.342
+first_of_month_excl_jan,brand,8,PUMP MMT-1780KPK 670G PATHWAY BLACK MG,10184,1.303
+first_of_month_excl_jan,brand,9,MENTOR MEMORYGEL BREAST IMPLANT,8910,1.14
+first_of_month_excl_jan,brand,10,T:SLIM X2 INSULIN PUMP WITH BASAL-IQ TECHNOLOGY,6326,0.81
+first_of_month_excl_jan,brand,11,CAPSUREFIX NOVUS LEAD MRI SURESCAN,5035,0.644
+first_of_month_excl_jan,brand,12,SYNCHROMED II,4830,0.618
+first_of_month_excl_jan,brand,13,CADD-SOLIS VIP AMBULATORY INFUSION PUMP,4439,0.568
+first_of_month_excl_jan,brand,14,630G INSULIN PUMP MMT-1715K 630G BLACK MG,4183,0.535
+first_of_month_excl_jan,brand,15,PARADIGM REAL-TIME REVEL INSULIN INFUSION PUMP,4166,0.533
+first_of_month_excl_jan,medical_specialty,1,Unknown,211851,27.114
+first_of_month_excl_jan,medical_specialty,2,Dental,134414,17.203
+first_of_month_excl_jan,medical_specialty,3,Clinical Chemistry,131024,16.769
+first_of_month_excl_jan,medical_specialty,4,General Hospital,88465,11.322
+first_of_month_excl_jan,medical_specialty,5,"General, Plastic Surgery",56404,7.219
+first_of_month_excl_jan,medical_specialty,6,"Gastroenterology, Urology",39275,5.027
+first_of_month_excl_jan,medical_specialty,7,Cardiovascular,37873,4.847
+first_of_month_excl_jan,medical_specialty,8,Orthopedic,29737,3.806
+first_of_month_excl_jan,medical_specialty,9,Anesthesiology,22628,2.896
+first_of_month_excl_jan,medical_specialty,10,Ophthalmic,6610,0.846
+first_of_month_excl_jan,medical_specialty,11,Obstetrics/Gynecology,5700,0.73
+first_of_month_excl_jan,medical_specialty,12,Neurology,5505,0.705
+first_of_month_excl_jan,medical_specialty,13,Radiology,3359,0.43
+first_of_month_excl_jan,medical_specialty,14,"Ear, Nose, Throat",2419,0.31
+first_of_month_excl_jan,medical_specialty,15,Physical Medicine,2238,0.286
+first_of_month_excl_jan,report_source,1,Manufacturer report,736133,94.214
+first_of_month_excl_jan,report_source,2,Distributor report,37447,4.793
+first_of_month_excl_jan,report_source,3,Voluntary report,5451,0.698
+first_of_month_excl_jan,report_source,4,User Facility report,2311,0.296
+first_of_month_excl_jan,event_type,1,Malfunction,452325,57.891
+first_of_month_excl_jan,event_type,2,Injury,322517,41.277
+first_of_month_excl_jan,event_type,3,Death,6141,0.786
+first_of_month_excl_jan,event_type,4,Other,89,0.011
+first_of_month_excl_jan,event_type,5,No answer provided,4,0.001
+non_jan1_dated,device_manufacturer,1,"DEXCOM, INC.",2271786,13.216
+non_jan1_dated,device_manufacturer,2,MEDTRONIC PUERTO RICO OPERATIONS CO.,1722956,10.023
+non_jan1_dated,device_manufacturer,3,TANDEM DIABETES CARE,1202518,6.996
+non_jan1_dated,device_manufacturer,4,INSTITUT STRAUMANN AG,1092928,6.358
+non_jan1_dated,device_manufacturer,5,NOBEL BIOCARE AB,866369,5.04
+non_jan1_dated,device_manufacturer,6,CAREFUSION SD,580973,3.38
+non_jan1_dated,device_manufacturer,7,BOSTON SCIENTIFIC CORPORATION,362347,2.108
+non_jan1_dated,device_manufacturer,8,NOBEL BIOCARE AB GÖTEBORG,352181,2.049
+non_jan1_dated,device_manufacturer,9,ABBOTT DIABETES CARE INC,348120,2.025
+non_jan1_dated,device_manufacturer,10,MEDTRONIC MINIMED,307884,1.791
+non_jan1_dated,device_manufacturer,11,"RESPIRONICS, INC.",286787,1.668
+non_jan1_dated,device_manufacturer,12,INSULET CORPORATION,265429,1.544
+non_jan1_dated,device_manufacturer,13,MPRI,246641,1.435
+non_jan1_dated,device_manufacturer,14,JJGC S.A.,195570,1.138
+non_jan1_dated,device_manufacturer,15,"ST. JUDE MEDICAL, INC.(CRM-SYLMAR)",159217,0.926
+non_jan1_dated,product_code,1,DZE,3372598,19.62
+non_jan1_dated,product_code,2,QBJ,2061331,11.992
+non_jan1_dated,product_code,3,QFG,1050358,6.111
+non_jan1_dated,product_code,4,OZP,823657,4.792
+non_jan1_dated,product_code,5,FRN,696489,4.052
+non_jan1_dated,product_code,6,OYC,664241,3.864
+non_jan1_dated,product_code,7,OZO,415164,2.415
+non_jan1_dated,product_code,8,PQF,311605,1.813
+non_jan1_dated,product_code,9,LZG,293859,1.71
+non_jan1_dated,product_code,10,BZD,266635,1.551
+non_jan1_dated,product_code,11,QLG,235531,1.37
+non_jan1_dated,product_code,12,LGW,232185,1.351
+non_jan1_dated,product_code,13,MDS,220076,1.28
+non_jan1_dated,product_code,14,LWS,209827,1.221
+non_jan1_dated,product_code,15,DTB,194509,1.132
+non_jan1_dated,brand,1,DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM,1302977,7.58
+non_jan1_dated,brand,2,DEXCOM G7 CONTINUOUS GLUCOSE MONITORING SYSTEM,520519,3.028
+non_jan1_dated,brand,3,T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY,506069,2.944
+non_jan1_dated,brand,4,ALARIS SYSTEM,401924,2.338
+non_jan1_dated,brand,5,DEXCOM G5 MOBILE CONTINUOUS GLUCOSE MONITORING SYSTEM,331592,1.929
+non_jan1_dated,brand,6,T:SLIM X2 INSULIN PUMP WITH INTEROPERABLE TECHNOLOGY (WITH T:CONNECT MOBILE APP),260495,1.515
+non_jan1_dated,brand,7,PUMP MMT-1780KPK 670G PATHWAY BLACK MG,222638,1.295
+non_jan1_dated,brand,8,T:SLIM X2 INSULIN PUMP WITH BASAL-IQ TECHNOLOGY,141030,0.82
+non_jan1_dated,brand,9,8100 ALARIS PUMP MODULE,124031,0.722
+non_jan1_dated,brand,10,DREAMSTATION AUTO CPAP,123309,0.717
+non_jan1_dated,brand,11,LIFEVEST WCD 4000 SYSTEM,120943,0.704
+non_jan1_dated,brand,12,640G INSULIN PUMP MMT-1712K,118667,0.69
+non_jan1_dated,brand,13,CAPSUREFIX NOVUS LEAD MRI SURESCAN,94732,0.551
+non_jan1_dated,brand,14,PARADIGM REAL-TIME REVEL INSULIN INFUSION PUMP,91079,0.53
+non_jan1_dated,brand,15,FreeStyle Libre 2,87665,0.51
+non_jan1_dated,medical_specialty,1,Unknown,4707091,27.384
+non_jan1_dated,medical_specialty,2,Clinical Chemistry,3630016,21.118
+non_jan1_dated,medical_specialty,3,Dental,3401537,19.789
+non_jan1_dated,medical_specialty,4,General Hospital,1440357,8.379
+non_jan1_dated,medical_specialty,5,Cardiovascular,771112,4.486
+non_jan1_dated,medical_specialty,6,"General, Plastic Surgery",715477,4.162
+non_jan1_dated,medical_specialty,7,"Gastroenterology, Urology",702487,4.087
+non_jan1_dated,medical_specialty,8,Orthopedic,635381,3.696
+non_jan1_dated,medical_specialty,9,Anesthesiology,625336,3.638
+non_jan1_dated,medical_specialty,10,Neurology,141040,0.821
+non_jan1_dated,medical_specialty,11,Ophthalmic,108285,0.63
+non_jan1_dated,medical_specialty,12,Radiology,87821,0.511
+non_jan1_dated,medical_specialty,13,"Ear, Nose, Throat",55927,0.325
+non_jan1_dated,medical_specialty,14,Obstetrics/Gynecology,47282,0.275
+non_jan1_dated,medical_specialty,15,Physical Medicine,38673,0.225
+non_jan1_dated,report_source,1,Manufacturer report,16254973,94.565
+non_jan1_dated,report_source,2,Distributor report,799276,4.65
+non_jan1_dated,report_source,3,Voluntary report,78550,0.457
+non_jan1_dated,report_source,4,User Facility report,56475,0.329
+non_jan1_dated,event_type,1,Malfunction,10681237,62.139
+non_jan1_dated,event_type,2,Injury,6398496,37.224
+non_jan1_dated,event_type,3,Death,102272,0.595
+non_jan1_dated,event_type,4,Other,2006,0.012
+non_jan1_dated,event_type,5,No answer provided,48,0.0
+jun15,device_manufacturer,1,"DEXCOM, INC.",6407,12.955
+jun15,device_manufacturer,2,MEDTRONIC PUERTO RICO OPERATIONS CO.,5548,11.219
+jun15,device_manufacturer,3,TANDEM DIABETES CARE,3360,6.794
+jun15,device_manufacturer,4,NOBEL BIOCARE AB,3263,6.598
+jun15,device_manufacturer,5,INSTITUT STRAUMANN AG,2932,5.929
+jun15,device_manufacturer,6,CAREFUSION SD,1734,3.506
+jun15,device_manufacturer,7,ALLERGAN (COSTA RICA),1584,3.203
+jun15,device_manufacturer,8,MEDTRONIC MINIMED,1035,2.093
+jun15,device_manufacturer,9,ABBOTT DIABETES CARE INC,890,1.8
+jun15,device_manufacturer,10,BOSTON SCIENTIFIC CORPORATION,864,1.747
+jun15,device_manufacturer,11,INSULET CORPORATION,827,1.672
+jun15,device_manufacturer,12,"RESPIRONICS, INC.",732,1.48
+jun15,device_manufacturer,13,MPRI,730,1.476
+jun15,device_manufacturer,14,NOBEL BIOCARE AB GÖTEBORG,557,1.126
+jun15,device_manufacturer,15,JJGC S.A.,494,0.999
+jun15,product_code,1,DZE,9879,19.976
+jun15,product_code,2,QBJ,5306,10.729
+jun15,product_code,3,QFG,2922,5.909
+jun15,product_code,4,OZP,2578,5.213
+jun15,product_code,5,OYC,2228,4.505
+jun15,product_code,6,FRN,1951,3.945
+jun15,product_code,7,FTR,1315,2.659
+jun15,product_code,8,OZO,1303,2.635
+jun15,product_code,9,PQF,974,1.97
+jun15,product_code,10,LZG,910,1.84
+jun15,product_code,11,BZD,710,1.436
+jun15,product_code,12,MDS,689,1.393
+jun15,product_code,13,LGW,603,1.219
+jun15,product_code,14,LWS,595,1.203
+jun15,product_code,15,DTB,587,1.187
+jun15,brand,1,DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM,3623,7.326
+jun15,brand,2,T:SLIM X2 INSULIN PUMP WITH CONTROL-IQ TECHNOLOGY,1610,3.256
+jun15,brand,3,DEXCOM G7 CONTINUOUS GLUCOSE MONITORING SYSTEM,1515,3.063
+jun15,brand,4,ALARIS SYSTEM,1317,2.663
+jun15,brand,5,DEXCOM G5 MOBILE CONTINUOUS GLUCOSE MONITORING SYSTEM,936,1.893
+jun15,brand,6,PUMP MMT-1780KPK 670G PATHWAY BLACK MG,673,1.361
+jun15,brand,7,T:SLIM X2 INSULIN PUMP WITH INTEROPERABLE TECHNOLOGY (WITH T:CONNECT MOBILE APP),495,1.001
+jun15,brand,8,INSPIRA TEXTURED SILICONE GEL FILLED BREAST IMPLANT,431,0.872
+jun15,brand,9,T:SLIM X2 INSULIN PUMP WITH BASAL-IQ TECHNOLOGY,385,0.779
+jun15,brand,10,DREAMSTATION AUTO CPAP,374,0.756
+jun15,brand,11,640G INSULIN PUMP MMT-1712K,361,0.73
+jun15,brand,12,PARADIGM REAL-TIME REVEL INSULIN INFUSION PUMP,357,0.722
+jun15,brand,13,LIFEVEST WCD 4000 SYSTEM,334,0.675
+jun15,brand,14,8100 ALARIS PUMP MODULE,309,0.625
+jun15,brand,15,STYLE 68 SALINE FILLED BREAST IMPLANT,306,0.619
+jun15,medical_specialty,1,Unknown,13960,28.228
+jun15,medical_specialty,2,Dental,9950,20.12
+jun15,medical_specialty,3,Clinical Chemistry,9469,19.147
+jun15,medical_specialty,4,General Hospital,4136,8.363
+jun15,medical_specialty,5,"General, Plastic Surgery",3501,7.079
+jun15,medical_specialty,6,Cardiovascular,2074,4.194
+jun15,medical_specialty,7,Orthopedic,1772,3.583
+jun15,medical_specialty,8,Anesthesiology,1617,3.27
+jun15,medical_specialty,9,"Gastroenterology, Urology",1515,3.063
+jun15,medical_specialty,10,Neurology,378,0.764
+jun15,medical_specialty,11,Ophthalmic,319,0.645
+jun15,medical_specialty,12,Radiology,233,0.471
+jun15,medical_specialty,13,"Ear, Nose, Throat",161,0.326
+jun15,medical_specialty,14,Obstetrics/Gynecology,104,0.21
+jun15,medical_specialty,15,Hematology,99,0.2
+jun15,report_source,1,Manufacturer report,46607,94.243
+jun15,report_source,2,Distributor report,2441,4.936
+jun15,report_source,3,Voluntary report,252,0.51
+jun15,report_source,4,User Facility report,154,0.311
+jun15,event_type,1,Malfunction,29189,59.023
+jun15,event_type,2,Injury,19967,40.375
+jun15,event_type,3,Death,265,0.536
+jun15,event_type,4,Other,7,0.014

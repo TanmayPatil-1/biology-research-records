@@ -1,0 +1,5 @@
+event_date,reports_with_received_date,lag_p10_days,lag_median_days,lag_p90_days,lag_p99_days,received_before_event_pct,lag_0_30d_pct,lag_31_90d_pct,lag_91_365d_pct,lag_over_1y_pct,lag_over_2y_pct,lag_over_5y_pct
+jan1,189661,36,259,1087,2952,0.007,8.351,13.383,46.525,31.733,15.3,4.349
+jun15,49454,11,28,340,1473,0.125,54.819,21.434,14.189,9.433,5.029,0.59
+dec31,29419,8,24,297,1294,0.177,64.088,16.462,10.289,8.984,3.559,0.381
+jul1,77662,14,39,421,1737,0.084,41.934,26.472,19.795,11.715,5.036,0.856

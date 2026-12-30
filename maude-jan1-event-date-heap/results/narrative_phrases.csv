@@ -1,0 +1,19 @@
+cohort,cohort_reports,phrase,reports_with_phrase,per_100k_reports
+jan1,189661,only event year is known,478,252.0
+jan1,189661,date of event is unknown,1408,742.4
+jan1,189661,exact date of event is unknown,817,430.8
+jan1,189661,event date was estimated,468,246.8
+jan1,189661,only the year,706,372.2
+jan1,189661,earliest possible,21,11.1
+jun15,49454,only event year is known,0,0.0
+jun15,49454,date of event is unknown,96,194.1
+jun15,49454,exact date of event is unknown,4,8.1
+jun15,49454,event date was estimated,1,2.0
+jun15,49454,only the year,3,6.1
+jun15,49454,earliest possible,0,0.0
+non_jan1_dated,17189274,only event year is known,49,0.3
+non_jan1_dated,17189274,date of event is unknown,38507,224.0
+non_jan1_dated,17189274,exact date of event is unknown,1380,8.0
+non_jan1_dated,17189274,event date was estimated,831,4.8
+non_jan1_dated,17189274,only the year,444,2.6
+non_jan1_dated,17189274,earliest possible,392,2.3
