@@ -1,6 +1,6 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 95 records (16 Settled, 79 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 96 records (16 Settled, 80 Preliminary)](README.md)
 
 > **Status — not peer-reviewed, not clinical guidance.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
@@ -11,7 +11,7 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.41.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.42.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
 status as of v0.36.0; cite the commit you actually read. No DOI
 exists and none is implied.
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 79 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 80 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 95 records itself (e.g. “a collection of
-  research records (16 Settled, 79 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 95 records to support one number.
+  you are referring to the set of 96 records itself (e.g. “a collection of
+  research records (16 Settled, 80 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 96 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 95 digital research records (16 Settled, 79 Preliminary) (94 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.41.0 (cite the commit you read). Digital research records (16 Settled, 79 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 95 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 96 digital research records (16 Settled, 80 Preliminary) (95 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.42.0 (cite the commit you read). Digital research records (16 Settled, 80 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 96 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 95 digital research records (16 Settled, 79 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 96 digital research records (16 Settled, 80 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.41.0 (cite the commit you read)},
-  note         = {89 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 79 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 95 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.42.0 (cite the commit you read)},
+  note         = {89 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 80 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 96 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 95 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 96 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1494,5 +1494,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (ht-boxed-warning-lag/), version v0.41.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. 153/179 labels in a defined openFDA frame (85.5%, retrieved 2026-12-30) still contain 'probable dementia' in boxed_warning; vaginal 34/35, original-packager 63/86 (73.3%) vs repackager 90/93 (96.8%), original oral with application 21/21 (frame-selected: frame contains none of FDA's four clean oral named products, no progesterone-alone labels, no oral Premarin — do not quote oral figures as oral HT generally). MenoCost's daily denominator census already publishes the lag (60/82 excl. repackagers, 198/229 incl.); residue here is reproducible code/aggregates, packager/era/application/dedup splits, relocation anatomy, and DailyMed hand-validation. Lag is not noncompliance; labels, not products/prescriptions/patients; not clinical guidance.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ht-boxed-warning-lag}
+}
+```
+
+### `cms-clia-registry-currency` — Preliminary
+
+> Patil, T. (2026). CLIA registry currency as published: active-coded records past certificate expiration (CMS, Q4 2025-Q3 2026) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cms-clia-registry-currency/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.42.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. In the CMS Q3 2026 file as published (quarter-end 2026-09-30), 918/299,345 active-coded records (0.31%) had expiration dates before quarter-end, 722 of them <=30 days past (lag-compatible majority; never quote 918 bare). Residue: 134 (0.045%) >90 days past, 47 >365, 22 >730; tail declined slowly 170/150/136/134 across four quarters; Compliance >90-day rate 56/15,237 (0.37%) about 15x Waiver 59/244,230 (0.024%), Registration highest 8/2,023 (0.40%); 16,144 (5.4%) published term >2y+31d (field semantics). QCOR hand-validation n=34 on 2026-12-30: 12 still expired, 8 already renewed, 14 gone — do not describe 134 as currently expired. Currency as published is not evidence of illegal testing or patient harm, and active-coded is not operating; QCOR is authoritative per laboratory.
+
+```bibtex
+@misc{patil2026_cms_clia_registry_currency,
+  author       = {Patil, Tanmay},
+  title        = {CLIA registry currency as published: active-coded records past certificate expiration (CMS, Q4 2025-Q3 2026) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (cms-clia-registry-currency/), version v0.42.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. In the CMS Q3 2026 file as published (quarter-end 2026-09-30), 918/299,345 active-coded records (0.31%) had expiration dates before quarter-end, 722 of them <=30 days past (lag-compatible majority; never quote 918 bare). Residue: 134 (0.045%) >90 days past, 47 >365, 22 >730; tail declined slowly 170/150/136/134 across four quarters; Compliance >90-day rate 56/15,237 (0.37%) about 15x Waiver 59/244,230 (0.024%), Registration highest 8/2,023 (0.40%); 16,144 (5.4%) published term >2y+31d (field semantics). QCOR hand-validation n=34 on 2026-12-30: 12 still expired, 8 already renewed, 14 gone — do not describe 134 as currently expired. Currency as published is not evidence of illegal testing or patient harm, and active-coded is not operating; QCOR is authoritative per laboratory.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/cms-clia-registry-currency}
 }
 ```

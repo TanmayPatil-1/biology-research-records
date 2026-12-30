@@ -1,0 +1,1184 @@
+{
+ "generated": "2026-12-30",
+ "quarters": [
+  {
+   "quarter": "Q4_2025",
+   "period_end": "2025-12-31",
+   "source_url": "https://data.cms.gov/sites/default/files/2026-06/6d3223d7-b015-4400-8e38-34f4d596e7d8/POS_CLIA_Q4_2025.csv",
+   "counts": {
+    "rows": 671570,
+    "active": 305125,
+    "active_mail_after_period_end": 0,
+    "active_eff_after_period_end": 7461,
+    "active_no_exp_date": 0,
+    "active_no_eff_date": 0,
+    "eff_after_exp": 0,
+    "expired": 1239,
+    "expired_gt90d": 170,
+    "expired_gt365d": 45,
+    "expired_gt730d": 21,
+    "expired_mail_after_expiration": 0,
+    "term_gt2y31d": 16791,
+    "term_gt2y31d_not_expired": 16651
+   },
+   "duplicate_provider_numbers": 0,
+   "max_certificate_mail_date_active": "2025-12-30",
+   "max_certificate_effective_date_active": "2026-01-30",
+   "active_by_cert_type": {
+    "Compliance": 15500,
+    "Waiver": 247527,
+    "Accreditation": 15890,
+    "PPM": 23808,
+    "Registration": 2400
+   },
+   "expired_by_cert_type": {
+    "Compliance": 266,
+    "Waiver": 800,
+    "Accreditation": 59,
+    "PPM": 95,
+    "Registration": 19
+   },
+   "expired_gt90_by_cert_type": {
+    "Compliance": 80,
+    "Waiver": 70,
+    "PPM": 9,
+    "Registration": 11
+   },
+   "expired_buckets_days_past": {
+    "1-30d": 897,
+    "31-90d": 172,
+    "91-180d": 76,
+    ">730d": 21,
+    "181-365d": 49,
+    "366-730d": 24
+   },
+   "active_by_lab_class": {
+    "00": 289231,
+    "10": 1103,
+    "05": 14791
+   },
+   "expired_by_lab_class": {
+    "00": 1237,
+    "10": 1,
+    "05": 1
+   },
+   "term_days_common": [
+    [
+     729,
+     273106
+    ],
+    [
+     730,
+     14663
+    ],
+    [
+     12999,
+     226
+    ],
+    [
+     11533,
+     206
+    ],
+    [
+     11894,
+     164
+    ],
+    [
+     12573,
+     71
+    ],
+    [
+     1428,
+     55
+    ],
+    [
+     1302,
+     53
+    ]
+   ],
+   "term_days_quantiles": {
+    "0.01": 729,
+    "0.05": 729,
+    "0.25": 729,
+    "0.5": 729,
+    "0.75": 729,
+    "0.95": 1005,
+    "0.99": 6927
+   },
+   "longterm_by_cert_type": {
+    "Compliance": 2293,
+    "Waiver": 12229,
+    "Accreditation": 1246,
+    "PPM": 919,
+    "Registration": 104
+   },
+   "longterm_effective_decade": {
+    "1990": 1274,
+    "2000": 2226,
+    "2010": 4119,
+    "2020": 9172
+   },
+   "longterm_mail_recency": {
+    "mail_within_761d_of_period_end": 420,
+    "mail_older": 1263,
+    "no_mail_date": 15108
+   },
+   "expired_compliance_status_code": {
+    "A": 235,
+    "B": 31
+   },
+   "expired_accreditation_accreditor_match": {
+    "any_match_Y": 59,
+    "no_match_Y": 0
+   },
+   "expired_term_length_class": {
+    "term_700_761d": 1096,
+    "term_other": 143
+   },
+   "state_expired_gt90_rate_top": [
+    [
+     "ME",
+     3,
+     1395,
+     0.215
+    ],
+    [
+     "DE",
+     2,
+     1059,
+     0.189
+    ],
+    [
+     "CA",
+     41,
+     23974,
+     0.171
+    ],
+    [
+     "PR",
+     2,
+     1585,
+     0.126
+    ],
+    [
+     "MD",
+     6,
+     5246,
+     0.114
+    ],
+    [
+     "MA",
+     6,
+     5349,
+     0.112
+    ],
+    [
+     "NC",
+     11,
+     11195,
+     0.098
+    ],
+    [
+     "IL",
+     10,
+     10748,
+     0.093
+    ],
+    [
+     "NY",
+     11,
+     12798,
+     0.086
+    ],
+    [
+     "UT",
+     2,
+     2423,
+     0.083
+    ]
+   ],
+   "facility_expired_gt90": {
+    "02": [
+     1,
+     7256
+    ],
+    "03": [
+     2,
+     3638
+    ],
+    "04": [
+     5,
+     11042
+    ],
+    "06": [
+     2,
+     7964
+    ],
+    "08": [
+     1,
+     7146
+    ],
+    "09": [
+     1,
+     5142
+    ],
+    "12": [
+     8,
+     13205
+    ],
+    "13": [
+     1,
+     4886
+    ],
+    "14": [
+     8,
+     9422
+    ],
+    "15": [
+     16,
+     7945
+    ],
+    "16": [
+     3,
+     1547
+    ],
+    "19": [
+     2,
+     2532
+    ],
+    "20": [
+     2,
+     24080
+    ],
+    "21": [
+     87,
+     118224
+    ],
+    "22": [
+     1,
+     6541
+    ],
+    "23": [
+     3,
+     1223
+    ],
+    "24": [
+     1,
+     1038
+    ],
+    "25": [
+     1,
+     2890
+    ],
+    "26": [
+     5,
+     4832
+    ],
+    "27": [
+     2,
+     14745
+    ],
+    "28": [
+     1,
+     53
+    ],
+    "29": [
+     17,
+     39206
+    ]
+   }
+  },
+  {
+   "quarter": "Q1_2026",
+   "period_end": "2026-03-31",
+   "source_url": "https://data.cms.gov/sites/default/files/2026-06/0c33e40b-2941-4653-979d-658b28afb523/POS_CLIA_Q1_2026.csv",
+   "counts": {
+    "rows": 676051,
+    "active": 302293,
+    "active_mail_after_period_end": 0,
+    "active_eff_after_period_end": 7544,
+    "active_no_exp_date": 0,
+    "active_no_eff_date": 0,
+    "eff_after_exp": 0,
+    "expired": 318,
+    "expired_gt90d": 150,
+    "expired_gt365d": 54,
+    "expired_gt730d": 18,
+    "expired_mail_after_expiration": 80,
+    "term_gt2y31d": 16789,
+    "term_gt2y31d_not_expired": 16688
+   },
+   "duplicate_provider_numbers": 0,
+   "max_certificate_mail_date_active": "2026-03-31",
+   "max_certificate_effective_date_active": "2026-12-13",
+   "active_by_cert_type": {
+    "Compliance": 15355,
+    "Waiver": 245457,
+    "Accreditation": 15842,
+    "PPM": 23330,
+    "Registration": 2309
+   },
+   "expired_by_cert_type": {
+    "Compliance": 192,
+    "Waiver": 87,
+    "Accreditation": 4,
+    "PPM": 11,
+    "Registration": 24
+   },
+   "expired_gt90_by_cert_type": {
+    "Compliance": 67,
+    "Waiver": 62,
+    "Accreditation": 1,
+    "PPM": 5,
+    "Registration": 15
+   },
+   "expired_buckets_days_past": {
+    "31-90d": 122,
+    "91-180d": 58,
+    "1-30d": 46,
+    "366-730d": 36,
+    "181-365d": 38,
+    ">730d": 18
+   },
+   "active_by_lab_class": {
+    "00": 286140,
+    "10": 1102,
+    "05": 15051
+   },
+   "expired_by_lab_class": {
+    "00": 316,
+    "10": 1,
+    "05": 1
+   },
+   "term_days_common": [
+    [
+     729,
+     266931
+    ],
+    [
+     730,
+     17852
+    ],
+    [
+     12999,
+     226
+    ],
+    [
+     11533,
+     205
+    ],
+    [
+     11894,
+     164
+    ],
+    [
+     12573,
+     69
+    ],
+    [
+     1428,
+     55
+    ],
+    [
+     1302,
+     53
+    ]
+   ],
+   "term_days_quantiles": {
+    "0.01": 729,
+    "0.05": 729,
+    "0.25": 729,
+    "0.5": 729,
+    "0.75": 729,
+    "0.95": 982,
+    "0.99": 6939
+   },
+   "longterm_by_cert_type": {
+    "Compliance": 2194,
+    "Waiver": 12343,
+    "Accreditation": 1241,
+    "PPM": 915,
+    "Registration": 96
+   },
+   "longterm_effective_decade": {
+    "1990": 1265,
+    "2000": 2220,
+    "2010": 4080,
+    "2020": 9224
+   },
+   "longterm_mail_recency": {
+    "mail_within_761d_of_period_end": 1054,
+    "mail_older": 1069,
+    "no_mail_date": 14666
+   },
+   "expired_compliance_status_code": {
+    "A": 168,
+    "B": 24
+   },
+   "expired_accreditation_accreditor_match": {
+    "any_match_Y": 4,
+    "no_match_Y": 0
+   },
+   "expired_term_length_class": {
+    "term_700_761d": 215,
+    "term_other": 103
+   },
+   "state_expired_gt90_rate_top": [
+    [
+     "CA",
+     52,
+     23580,
+     0.221
+    ],
+    [
+     "DE",
+     2,
+     1040,
+     0.192
+    ],
+    [
+     "UT",
+     3,
+     2408,
+     0.125
+    ],
+    [
+     "CO",
+     5,
+     4826,
+     0.104
+    ],
+    [
+     "KY",
+     5,
+     5055,
+     0.099
+    ],
+    [
+     "MD",
+     5,
+     5131,
+     0.097
+    ],
+    [
+     "SC",
+     5,
+     5381,
+     0.093
+    ],
+    [
+     "NY",
+     11,
+     12700,
+     0.087
+    ],
+    [
+     "ME",
+     1,
+     1332,
+     0.075
+    ],
+    [
+     "PR",
+     1,
+     1579,
+     0.063
+    ]
+   ],
+   "facility_expired_gt90": {
+    "01": [
+     1,
+     6331
+    ],
+    "02": [
+     2,
+     7278
+    ],
+    "03": [
+     2,
+     3624
+    ],
+    "04": [
+     5,
+     10977
+    ],
+    "06": [
+     1,
+     7884
+    ],
+    "08": [
+     1,
+     7111
+    ],
+    "09": [
+     2,
+     5222
+    ],
+    "12": [
+     5,
+     13134
+    ],
+    "13": [
+     1,
+     4846
+    ],
+    "14": [
+     6,
+     9418
+    ],
+    "15": [
+     21,
+     7799
+    ],
+    "16": [
+     1,
+     1523
+    ],
+    "19": [
+     2,
+     2517
+    ],
+    "20": [
+     2,
+     22940
+    ],
+    "21": [
+     66,
+     117241
+    ],
+    "22": [
+     3,
+     6430
+    ],
+    "23": [
+     1,
+     1222
+    ],
+    "24": [
+     1,
+     1053
+    ],
+    "26": [
+     1,
+     4722
+    ],
+    "27": [
+     2,
+     14725
+    ],
+    "28": [
+     1,
+     50
+    ],
+    "29": [
+     23,
+     39153
+    ]
+   },
+   "transition_from_Q4_2025": {
+    "prev_gt90_destination": {
+     "active_current": 66,
+     "active_expired_gt90": 53,
+     "terminated": 51
+    },
+    "prev_gt90_expiration_date": {
+     "different_expiration_date": 70,
+     "same_expiration_date": 100
+    },
+    "curr_gt90_origin": {
+     "active_expired_le90": 41,
+     "active_expired_gt90": 53,
+     "active_current": 24,
+     "terminated": 25,
+     "absent_prev_quarter": 7
+    }
+   }
+  },
+  {
+   "quarter": "Q2_2026",
+   "period_end": "2026-06-30",
+   "source_url": "https://data.cms.gov/sites/default/files/2026-07/633ce84d-b9ba-4ef2-aff5-d5cde49db4c6/Clia_DATA.Q2_2026.csv",
+   "counts": {
+    "rows": 681059,
+    "active": 301760,
+    "active_mail_after_period_end": 0,
+    "active_eff_after_period_end": 7260,
+    "active_no_exp_date": 0,
+    "active_no_eff_date": 0,
+    "eff_after_exp": 2,
+    "expired": 1415,
+    "expired_gt90d": 136,
+    "expired_gt365d": 36,
+    "expired_gt730d": 15,
+    "expired_mail_after_expiration": 71,
+    "term_gt2y31d": 16286,
+    "term_gt2y31d_not_expired": 15113
+   },
+   "duplicate_provider_numbers": 0,
+   "max_certificate_mail_date_active": "2026-06-30",
+   "max_certificate_effective_date_active": "2026-12-13",
+   "active_by_cert_type": {
+    "Compliance": 15281,
+    "Waiver": 245568,
+    "Accreditation": 15802,
+    "PPM": 22909,
+    "Registration": 2200
+   },
+   "expired_by_cert_type": {
+    "Compliance": 198,
+    "Waiver": 80,
+    "Accreditation": 1113,
+    "PPM": 9,
+    "Registration": 15
+   },
+   "expired_gt90_by_cert_type": {
+    "Compliance": 63,
+    "Waiver": 57,
+    "Accreditation": 1,
+    "PPM": 6,
+    "Registration": 9
+   },
+   "expired_buckets_days_past": {
+    "91-180d": 63,
+    "31-90d": 1201,
+    "1-30d": 78,
+    "181-365d": 37,
+    "366-730d": 21,
+    ">730d": 15
+   },
+   "active_by_lab_class": {
+    "00": 285499,
+    "10": 1110,
+    "05": 15151
+   },
+   "expired_by_lab_class": {
+    "00": 304,
+    "10": 1110,
+    "05": 1
+   },
+   "term_days_common": [
+    [
+     729,
+     235872
+    ],
+    [
+     730,
+     48455
+    ],
+    [
+     12999,
+     226
+    ],
+    [
+     11533,
+     205
+    ],
+    [
+     11894,
+     163
+    ],
+    [
+     12573,
+     68
+    ],
+    [
+     1428,
+     55
+    ],
+    [
+     1302,
+     51
+    ]
+   ],
+   "term_days_quantiles": {
+    "0.01": 729,
+    "0.05": 729,
+    "0.25": 729,
+    "0.5": 729,
+    "0.75": 729,
+    "0.95": 918,
+    "0.99": 6924
+   },
+   "longterm_by_cert_type": {
+    "Compliance": 2006,
+    "Waiver": 12064,
+    "Accreditation": 1239,
+    "PPM": 889,
+    "Registration": 88
+   },
+   "longterm_effective_decade": {
+    "1990": 1259,
+    "2000": 2203,
+    "2010": 4037,
+    "2020": 8787
+   },
+   "longterm_mail_recency": {
+    "mail_within_761d_of_period_end": 975,
+    "mail_older": 969,
+    "no_mail_date": 14342
+   },
+   "expired_compliance_status_code": {
+    "A": 173,
+    "B": 25
+   },
+   "expired_accreditation_accreditor_match": {
+    "any_match_Y": 384,
+    "no_match_Y": 729
+   },
+   "expired_term_length_class": {
+    "term_700_761d": 205,
+    "term_other": 1210
+   },
+   "state_expired_gt90_rate_top": [
+    [
+     "CA",
+     41,
+     23544,
+     0.174
+    ],
+    [
+     "PR",
+     2,
+     1574,
+     0.127
+    ],
+    [
+     "NY",
+     11,
+     12388,
+     0.089
+    ],
+    [
+     "MT",
+     1,
+     1122,
+     0.089
+    ],
+    [
+     "UT",
+     2,
+     2397,
+     0.083
+    ],
+    [
+     "CO",
+     4,
+     4817,
+     0.083
+    ],
+    [
+     "SC",
+     4,
+     5393,
+     0.074
+    ],
+    [
+     "KY",
+     3,
+     5035,
+     0.06
+    ],
+    [
+     "FL",
+     15,
+     25746,
+     0.058
+    ],
+    [
+     "NM",
+     1,
+     1955,
+     0.051
+    ]
+   ],
+   "facility_expired_gt90": {
+    "01": [
+     1,
+     6319
+    ],
+    "02": [
+     3,
+     7278
+    ],
+    "04": [
+     1,
+     11039
+    ],
+    "06": [
+     2,
+     7944
+    ],
+    "08": [
+     1,
+     7091
+    ],
+    "09": [
+     1,
+     5262
+    ],
+    "10": [
+     1,
+     521
+    ],
+    "12": [
+     8,
+     13046
+    ],
+    "13": [
+     1,
+     4794
+    ],
+    "14": [
+     7,
+     9413
+    ],
+    "15": [
+     21,
+     7821
+    ],
+    "16": [
+     1,
+     1509
+    ],
+    "20": [
+     1,
+     22815
+    ],
+    "21": [
+     69,
+     116613
+    ],
+    "22": [
+     2,
+     6424
+    ],
+    "27": [
+     3,
+     14749
+    ],
+    "28": [
+     1,
+     51
+    ],
+    "29": [
+     12,
+     39325
+    ]
+   },
+   "transition_from_Q1_2026": {
+    "prev_gt90_destination": {
+     "terminated": 52,
+     "active_current": 50,
+     "active_expired_gt90": 47,
+     "active_expired_le90": 1
+    },
+    "prev_gt90_expiration_date": {
+     "same_expiration_date": 93,
+     "different_expiration_date": 57
+    },
+    "curr_gt90_origin": {
+     "active_expired_le90": 40,
+     "active_current": 21,
+     "terminated": 25,
+     "active_expired_gt90": 47,
+     "absent_prev_quarter": 3
+    }
+   }
+  },
+  {
+   "quarter": "Q3_2026",
+   "period_end": "2026-09-30",
+   "source_url": "https://data.cms.gov/sites/default/files/2026-10/fb46beda-9e19-4141-882e-7da5fd35b6da/Clia_Data.Q3_2026.csv",
+   "counts": {
+    "rows": 686058,
+    "active": 299345,
+    "active_mail_after_period_end": 0,
+    "active_eff_after_period_end": 7149,
+    "active_no_exp_date": 0,
+    "active_no_eff_date": 0,
+    "eff_after_exp": 1,
+    "expired": 918,
+    "expired_gt90d": 134,
+    "expired_gt365d": 47,
+    "expired_gt730d": 22,
+    "expired_mail_after_expiration": 75,
+    "term_gt2y31d": 16144,
+    "term_gt2y31d_not_expired": 16084
+   },
+   "duplicate_provider_numbers": 0,
+   "max_certificate_mail_date_active": "2026-09-29",
+   "max_certificate_effective_date_active": "2026-12-13",
+   "active_by_cert_type": {
+    "Compliance": 15237,
+    "Waiver": 244230,
+    "Accreditation": 15821,
+    "PPM": 22034,
+    "Registration": 2023
+   },
+   "expired_by_cert_type": {
+    "Compliance": 159,
+    "Waiver": 666,
+    "Accreditation": 10,
+    "PPM": 68,
+    "Registration": 15
+   },
+   "expired_gt90_by_cert_type": {
+    "Compliance": 56,
+    "Waiver": 59,
+    "Accreditation": 2,
+    "PPM": 9,
+    "Registration": 8
+   },
+   "expired_buckets_days_past": {
+    "1-30d": 722,
+    "31-90d": 62,
+    "91-180d": 59,
+    "181-365d": 28,
+    ">730d": 22,
+    "366-730d": 25
+   },
+   "active_by_lab_class": {
+    "00": 282777,
+    "10": 1111,
+    "05": 15457
+   },
+   "expired_by_lab_class": {
+    "00": 916,
+    "10": 1,
+    "05": 1
+   },
+   "term_days_common": [
+    [
+     729,
+     188690
+    ],
+    [
+     730,
+     92974
+    ],
+    [
+     12999,
+     226
+    ],
+    [
+     11533,
+     203
+    ],
+    [
+     11894,
+     162
+    ],
+    [
+     12573,
+     66
+    ],
+    [
+     1428,
+     53
+    ],
+    [
+     1302,
+     50
+    ]
+   ],
+   "term_days_quantiles": {
+    "0.01": 729,
+    "0.05": 729,
+    "0.25": 729,
+    "0.5": 729,
+    "0.75": 730,
+    "0.95": 910,
+    "0.99": 7466
+   },
+   "longterm_by_cert_type": {
+    "Compliance": 1953,
+    "Waiver": 11988,
+    "Accreditation": 1279,
+    "PPM": 872,
+    "Registration": 52
+   },
+   "longterm_effective_decade": {
+    "1990": 1251,
+    "2000": 2191,
+    "2010": 3997,
+    "2020": 8705
+   },
+   "longterm_mail_recency": {
+    "mail_within_761d_of_period_end": 1035,
+    "mail_older": 840,
+    "no_mail_date": 14269
+   },
+   "expired_compliance_status_code": {
+    "A": 139,
+    "B": 20
+   },
+   "expired_accreditation_accreditor_match": {
+    "any_match_Y": 8,
+    "no_match_Y": 2
+   },
+   "expired_term_length_class": {
+    "term_700_761d": 855,
+    "term_other": 63
+   },
+   "state_expired_gt90_rate_top": [
+    [
+     "MD",
+     9,
+     5088,
+     0.177
+    ],
+    [
+     "CA",
+     40,
+     22905,
+     0.175
+    ],
+    [
+     "CO",
+     7,
+     4774,
+     0.147
+    ],
+    [
+     "NY",
+     11,
+     12310,
+     0.089
+    ],
+    [
+     "PR",
+     1,
+     1580,
+     0.063
+    ],
+    [
+     "MI",
+     5,
+     8787,
+     0.057
+    ],
+    [
+     "MA",
+     3,
+     5319,
+     0.056
+    ],
+    [
+     "NM",
+     1,
+     1935,
+     0.052
+    ],
+    [
+     "OK",
+     2,
+     4287,
+     0.047
+    ],
+    [
+     "NV",
+     1,
+     2338,
+     0.043
+    ]
+   ],
+   "facility_expired_gt90": {
+    "02": [
+     2,
+     7254
+    ],
+    "03": [
+     3,
+     3635
+    ],
+    "04": [
+     1,
+     10987
+    ],
+    "06": [
+     3,
+     7899
+    ],
+    "08": [
+     1,
+     7042
+    ],
+    "09": [
+     1,
+     5316
+    ],
+    "10": [
+     1,
+     518
+    ],
+    "12": [
+     7,
+     12917
+    ],
+    "13": [
+     3,
+     4720
+    ],
+    "14": [
+     3,
+     9386
+    ],
+    "15": [
+     16,
+     7816
+    ],
+    "19": [
+     1,
+     2572
+    ],
+    "20": [
+     3,
+     22634
+    ],
+    "21": [
+     69,
+     115548
+    ],
+    "22": [
+     3,
+     6520
+    ],
+    "26": [
+     2,
+     4522
+    ],
+    "27": [
+     2,
+     13836
+    ],
+    "28": [
+     1,
+     51
+    ],
+    "29": [
+     12,
+     39486
+    ]
+   },
+   "transition_from_Q2_2026": {
+    "prev_gt90_destination": {
+     "terminated": 40,
+     "active_current": 47,
+     "active_expired_gt90": 47,
+     "active_expired_le90": 2
+    },
+    "prev_gt90_expiration_date": {
+     "same_expiration_date": 84,
+     "different_expiration_date": 52
+    },
+    "curr_gt90_origin": {
+     "active_current": 16,
+     "active_expired_gt90": 47,
+     "terminated": 19,
+     "active_expired_le90": 41,
+     "absent_prev_quarter": 11
+    }
+   }
+  }
+ ]
+}

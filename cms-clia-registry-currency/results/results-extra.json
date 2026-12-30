@@ -1,0 +1,199 @@
+{
+ "Q3_2026": {
+  "va_exp_date_top": {
+   "2032-05-22": 1110,
+   "2026-05-22": 1
+  },
+  "va_by_type": {
+   "3": 1110,
+   "2": 1
+  },
+  "expired_exp_month_top": {
+   "2026-09": 681,
+   "2026-08": 76,
+   "2026-07": 27,
+   "2026-05": 21,
+   "2026-06": 21,
+   "2026-04": 17,
+   "2025-11": 7,
+   "2026-02": 5
+  },
+  "longterm_eff_eq_orgnl": 12101,
+  "longterm_eff_eq_crtfctn": 12137,
+  "longterm_n": 16144,
+  "all_eff_eq_orgnl": 43522,
+  "mail_missing_active": 16105,
+  "mail_missing_longterm": 14269,
+  "mail_missing_by_type": {
+   "1": 922,
+   "2": 13074,
+   "3": 1188,
+   "4": 921,
+   "9": 0
+  },
+  "vol_expired": {
+   "FORM_116_TEST_VOL_CNT": 6365497,
+   "FORM_116_ACRDTD_TEST_VOL_CNT": 364246,
+   "WVD_TEST_VOL_CNT": 17980341,
+   "PPMP_TEST_VOL_CNT": 30706
+  },
+  "vol_gt90": {
+   "FORM_116_TEST_VOL_CNT": 4453126,
+   "FORM_116_ACRDTD_TEST_VOL_CNT": 155385,
+   "WVD_TEST_VOL_CNT": 201956,
+   "PPMP_TEST_VOL_CNT": 2741
+  },
+  "vol_active": {
+   "FORM_116_TEST_VOL_CNT": 1821986193,
+   "FORM_116_ACRDTD_TEST_VOL_CNT": 7777456407,
+   "WVD_TEST_VOL_CNT": 1663814146,
+   "PPMP_TEST_VOL_CNT": 24625815
+  },
+  "expired_ownership": {
+   "04": 728,
+   "02": 69,
+   "03": 42,
+   "01": 21,
+   "06": 15,
+   "07": 12,
+   "09": 11,
+   "08": 11,
+   "05": 5,
+   "10": 4
+  },
+  "active_ownership": {
+   "04": 213524,
+   "02": 35827,
+   "03": 19152,
+   "01": 8157,
+   "06": 6303,
+   "07": 4814,
+   "09": 4610,
+   "05": 3371,
+   "08": 2337,
+   "10": 1250
+  },
+  "gt90_state_x_type": {
+   "CA|1": 18,
+   "CA|2": 19,
+   "CO|1": 7,
+   "FL|1": 4,
+   "FL|2": 6,
+   "IL|2": 4,
+   "MD|2": 7,
+   "MI|4": 5,
+   "NY|1": 10,
+   "TX|1": 3,
+   "TX|2": 6
+  },
+  "expired_mail_after_exp_by_type": {
+   "1": 15,
+   "2": 56,
+   "3": 0,
+   "4": 4,
+   "9": 0
+  },
+  "future_eff_term_top": {
+   "730": 7148,
+   "478": 1
+  }
+ },
+ "Q2_2026": {
+  "va_exp_date_top": {
+   "2026-05-22": 1109,
+   "2015-01-06": 1
+  },
+  "va_by_type": {
+   "3": 1109,
+   "2": 1
+  },
+  "expired_exp_month_top": {
+   "2026-05": 1178,
+   "2026-04": 61,
+   "2026-06": 40,
+   "2026-03": 26,
+   "2026-02": 25,
+   "2026-01": 12,
+   "2025-11": 9,
+   "2025-12": 8
+  },
+  "longterm_eff_eq_orgnl": 12189,
+  "longterm_eff_eq_crtfctn": 12234,
+  "longterm_n": 16286,
+  "all_eff_eq_orgnl": 42734,
+  "mail_missing_active": 15892,
+  "mail_missing_longterm": 14342,
+  "mail_missing_by_type": {
+   "1": 943,
+   "2": 12821,
+   "3": 1192,
+   "4": 930,
+   "9": 6
+  },
+  "vol_expired": {
+   "FORM_116_TEST_VOL_CNT": 6406664,
+   "FORM_116_ACRDTD_TEST_VOL_CNT": 202205227,
+   "WVD_TEST_VOL_CNT": 8119691,
+   "PPMP_TEST_VOL_CNT": 31703
+  },
+  "vol_gt90": {
+   "FORM_116_TEST_VOL_CNT": 808445,
+   "FORM_116_ACRDTD_TEST_VOL_CNT": 154885,
+   "WVD_TEST_VOL_CNT": 223175,
+   "PPMP_TEST_VOL_CNT": 8480
+  },
+  "vol_active": {
+   "FORM_116_TEST_VOL_CNT": 1822016353,
+   "FORM_116_ACRDTD_TEST_VOL_CNT": 7750960841,
+   "WVD_TEST_VOL_CNT": 3607536053,
+   "PPMP_TEST_VOL_CNT": 25197055
+  },
+  "expired_ownership": {
+   "08": 1104,
+   "04": 258,
+   "02": 22,
+   "06": 8,
+   "03": 8,
+   "10": 6,
+   "01": 4,
+   "07": 3,
+   "05": 2
+  },
+  "active_ownership": {
+   "04": 215083,
+   "02": 36077,
+   "03": 19220,
+   "01": 8331,
+   "06": 6456,
+   "07": 4878,
+   "09": 4615,
+   "05": 3444,
+   "08": 2358,
+   "10": 1298
+  },
+  "gt90_state_x_type": {
+   "CA|1": 19,
+   "CA|2": 18,
+   "CO|1": 4,
+   "FL|1": 8,
+   "FL|2": 7,
+   "GA|1": 4,
+   "IL|2": 3,
+   "NY|1": 8,
+   "NY|2": 3,
+   "SC|2": 3,
+   "TX|2": 5
+  },
+  "expired_mail_after_exp_by_type": {
+   "1": 19,
+   "2": 48,
+   "3": 0,
+   "4": 3,
+   "9": 1
+  },
+  "future_eff_term_top": {
+   "730": 7259,
+   "478": 1
+  }
+ }
+}

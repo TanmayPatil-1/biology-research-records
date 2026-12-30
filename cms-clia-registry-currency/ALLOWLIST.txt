@@ -1,0 +1,21 @@
+# cms-clia-registry-currency - staged 2026-12-30 by publish-H5
+# worker 4 (accessibility + house package); allowlist copy
+# only, restructured to code/ results/ figures/.
+# Excluded on purpose: raw CMS CSV downloads (never shipped),
+# worker notes. table.csv split into two clean tables, numbers
+# copied verbatim.
+README.md
+CHANGELOG.md
+ALLOWLIST.txt
+reproduce.sh
+requirements.txt
+LICENSE-MIT
+LICENSE-CC-BY-4.0
+code/01_census.py
+code/02_extra_pull.py
+code/03_make_figure.py
+results/results.json
+results/results-extra.json
+results/table-quarters.csv
+results/table-by-certificate-type.csv
+figures/figure.svg

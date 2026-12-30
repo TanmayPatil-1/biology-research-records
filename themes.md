@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 95 records (16 Settled, 79 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 96 records (16 Settled, 80 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 79 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 80 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -450,7 +450,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 79 Preliminary; Settled is not
+carry their own status (16 Settled, 80 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -465,7 +465,7 @@ AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.41.0. Guide page (records cited are 16 Settled, 79 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.42.0. Guide page (records cited are 16 Settled, 80 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -535,3 +535,5 @@ record — not this synthesis — for any specific figure.
 - **[cephalosporin-10pct-persistence](cephalosporin-10pct-persistence/)** — Preliminary. 312/388 US prescription cephalosporin label documents (SPLs effective 2024-01-01 to 2026-12-30, openFDA snapshot 2026-12-30) carry the 'up to 10%' penicillin cross-hypersensitivity sentence, but the split is by ingredient template: 9/19 ingredients at 100% of documents, 2 partial, 8 at 0% with hypersensitivity caution retained and no number; no document states an alternative figure and none is silent. Dissimilar/unique-R1 carriers 119/121 documents (original-packager 54/56); identical-R1 aminocephalosporins 190/190, where the critique is the undifferentiated 'history of' framing, not the number alone. Documents, not drugs, prescriptions, or patients (cephalexin alone 140/388 documents); presence is not proof of regulatory error or noncompliance, absence of the number with caution retained is not a safety gap; zeros are 2024-floor-bound (older cefuroxime/ceftriaxone documents carry the figure). Not clinical guidance.
 
 - **[ht-boxed-warning-lag](ht-boxed-warning-lag/)** — Preliminary. 153/179 labels in a defined openFDA frame (85.5%, retrieved 2026-12-30) still contain 'probable dementia' in boxed_warning; vaginal 34/35, original-packager 63/86 (73.3%) vs repackager 90/93 (96.8%), original oral with application 21/21 (frame-selected: frame contains none of FDA's four clean oral named products, no progesterone-alone labels, no oral Premarin — do not quote oral figures as oral HT generally). MenoCost's daily denominator census already publishes the lag (60/82 excl. repackagers, 198/229 incl.); residue here is reproducible code/aggregates, packager/era/application/dedup splits, relocation anatomy, and DailyMed hand-validation. Lag is not noncompliance; labels, not products/prescriptions/patients; not clinical guidance.
+
+- **[cms-clia-registry-currency](cms-clia-registry-currency/)** — Preliminary. In the CMS Q3 2026 file as published (quarter-end 2026-09-30), 918/299,345 active-coded records (0.31%) had expiration dates before quarter-end, 722 of them <=30 days past (lag-compatible majority; never quote 918 bare). Residue: 134 (0.045%) >90 days past, 47 >365, 22 >730; tail declined slowly 170/150/136/134 across four quarters; Compliance >90-day rate 56/15,237 (0.37%) about 15x Waiver 59/244,230 (0.024%), Registration highest 8/2,023 (0.40%); 16,144 (5.4%) published term >2y+31d (field semantics). QCOR hand-validation n=34 on 2026-12-30: 12 still expired, 8 already renewed, 14 gone — do not describe 134 as currently expired. Currency as published is not evidence of illegal testing or patient harm, and active-coded is not operating; QCOR is authoritative per laboratory.
