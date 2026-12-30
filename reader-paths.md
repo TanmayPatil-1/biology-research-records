@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 128 records (16 Settled, 112 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 129 records (16 Settled, 113 Preliminary)](README.md)
 
-Version v0.72.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.73.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-128 records by Tanmay Patil (16 Settled, 112 Preliminary; Settled is not peer review), made with
+129 records by Tanmay Patil (16 Settled, 113 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 112 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 113 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 112 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 113 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -589,7 +589,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 112 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 113 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -601,7 +601,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 112 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 113 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -754,3 +754,5 @@ public datasets and registries, not clinical guidance.
 - [physionet-records-index-integrity](physionet-records-index-integrity/) — Preliminary. 149 of 324 API dua=false latest-version projects ship top-level RECORDS (339,086 entries, 2026-12-30): 15,421 duplicate-extra entries in 3 projects (grabmyo lists all 15,351 records twice) and 6,489 hard-unresolved entries in 8 projects excluding the credited PTB-XL fused line (6,490/9 incl.); most hard entries have a shipped counterpart under a different path, at least 140 have none. Index integrity only — not data invalidity, no priority claim.
 
 - [esc-2024-bp-labels-us-nhanes](esc-2024-bp-labels-us-nhanes/) — Preliminary. NHANES 2021-2023 adults 20+, single-visit BP: ESC 2024 elevated 57.24%, US-normal-but-ESC-elevated slice 20.59pp, drug-consideration single-visit scenario range 2.30-15.65pp (before confirmation/lifestyle) - a label census, not treatment need or hypertension prevalence.
+
+- [cdc-cdi-snapshot-splice](cdc-cdi-snapshot-splice/) — Preliminary. Snapshot splice, Preliminary, 2026-12-30 retrieval: CDC CDI table hksd-2xuw (398,793 rows, 108 questions/19 topics in-table; CDC descriptions conflict at 115 indicators and 113 measures/21 topics, unresolved) contains a different indicator set each year — 2015-2017 only 7 cancer questions/1 topic, 2019 85 questions/18 topics, 2023 48 questions/14 topics with no NVSS-source rows (also absent 2015-2018); missing values (null DataValue) 16.4% to 35.1%; OVERALL stratum only 9.6% of rows. All-rows year averages/state rankings are confounded by which indicators were loaded, in unknown proportion (no decomposition run) — not a health-change estimate. Not a CDC error claim: source cycles explain the splice and CDC 2024 refresh paper warns to exercise caution comparing same-indicator estimates over time, but no per-year universe table is published. Uptake census 9 codable public re-uses (convenience sample, older extracts/vintages): naive pooling 3/9, restrict 6/9 (one restrict item no recorded URL; dropping it 3/8); unstated uncodable, not misuse. Independent fresh rerun MATCH exact; attacker 21/30 conditional. No priority claim.

@@ -1,0 +1,6 @@
+Bar chart of distinct questions per YearStart in the CDC Chronic Disease
+Indicators table (snapshot retrieved 2026-12-30): 2015: 7, 2016: 7,
+2017: 7, 2018: 5, 2019: 85, 2020: 65, 2021: 85, 2022: 66, 2023: 48.
+The indicator set changes sharply between years, so all-rows averages
+by year are confounded by which indicators were loaded, not a health-change estimate.
+Data table: results/table1_by_year.csv.

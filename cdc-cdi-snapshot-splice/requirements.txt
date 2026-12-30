@@ -1,0 +1,2 @@
+# code/reproduce.py is stdlib-only; figure script needs matplotlib
+matplotlib

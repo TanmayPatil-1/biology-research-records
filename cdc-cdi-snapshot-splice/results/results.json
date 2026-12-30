@@ -1,0 +1,474 @@
+{
+ "by_year": [
+  {
+   "yearstart": "2015",
+   "questions": "7",
+   "topics": "1",
+   "locations": "53",
+   "rows": "7824",
+   "missing_value": "1281"
+  },
+  {
+   "yearstart": "2016",
+   "questions": "7",
+   "topics": "1",
+   "locations": "53",
+   "rows": "7824",
+   "missing_value": "1263"
+  },
+  {
+   "yearstart": "2017",
+   "questions": "7",
+   "topics": "1",
+   "locations": "53",
+   "rows": "7824",
+   "missing_value": "1251"
+  },
+  {
+   "yearstart": "2018",
+   "questions": "5",
+   "topics": "4",
+   "locations": "55",
+   "rows": "2733",
+   "missing_value": "723"
+  },
+  {
+   "yearstart": "2019",
+   "questions": "85",
+   "topics": "18",
+   "locations": "55",
+   "rows": "88639",
+   "missing_value": "29732"
+  },
+  {
+   "yearstart": "2020",
+   "questions": "65",
+   "topics": "18",
+   "locations": "55",
+   "rows": "69810",
+   "missing_value": "21892"
+  },
+  {
+   "yearstart": "2021",
+   "questions": "85",
+   "topics": "18",
+   "locations": "55",
+   "rows": "87769",
+   "missing_value": "28938"
+  },
+  {
+   "yearstart": "2022",
+   "questions": "66",
+   "topics": "18",
+   "locations": "55",
+   "rows": "72487",
+   "missing_value": "22738"
+  },
+  {
+   "yearstart": "2023",
+   "questions": "48",
+   "topics": "14",
+   "locations": "55",
+   "rows": "53883",
+   "missing_value": "18939"
+  }
+ ],
+ "totals": [
+  {
+   "questions": "108",
+   "topics": "19",
+   "locations": "55",
+   "rows": "398793"
+  }
+ ],
+ "span": [
+  {
+   "span": "0",
+   "rows": "358707"
+  },
+  {
+   "span": "1",
+   "rows": "16504"
+  },
+  {
+   "span": "2",
+   "rows": "110"
+  },
+  {
+   "span": "4",
+   "rows": "23472"
+  }
+ ],
+ "strat": [
+  {
+   "stratificationcategoryid1": "RACE",
+   "rows": "243470"
+  },
+  {
+   "stratificationcategoryid1": "SEX",
+   "rows": "67448"
+  },
+  {
+   "stratificationcategoryid1": "AGE",
+   "rows": "42264"
+  },
+  {
+   "stratificationcategoryid1": "OVERALL",
+   "rows": "38391"
+  },
+  {
+   "stratificationcategoryid1": "GRADE",
+   "rows": "7220"
+  }
+ ],
+ "source_by_year": [
+  {
+   "yearstart": "2015",
+   "datasource": "US Cancer DVT",
+   "q": "7",
+   "rows": "7824"
+  },
+  {
+   "yearstart": "2016",
+   "datasource": "US Cancer DVT",
+   "q": "7",
+   "rows": "7824"
+  },
+  {
+   "yearstart": "2017",
+   "datasource": "US Cancer DVT",
+   "q": "7",
+   "rows": "7824"
+  },
+  {
+   "yearstart": "2018",
+   "datasource": "NSCH",
+   "q": "4",
+   "rows": "2678"
+  },
+  {
+   "yearstart": "2018",
+   "datasource": "Current Population Survey - FSS",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "BRFSS",
+   "q": "44",
+   "rows": "55485"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "NVSS",
+   "q": "10",
+   "rows": "16796"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "YRBSS",
+   "q": "12",
+   "rows": "8176"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "CMS Part A Claims Data",
+   "q": "3",
+   "rows": "3744"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "PRAMS",
+   "q": "7",
+   "rows": "2492"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "ACS",
+   "q": "4",
+   "rows": "1612"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "NIS",
+   "q": "2",
+   "rows": "120"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "USRDS",
+   "q": "1",
+   "rows": "104"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "ANRF",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2019",
+   "datasource": "AEDS",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "BRFSS",
+   "q": "35",
+   "rows": "43330"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "NVSS",
+   "q": "10",
+   "rows": "16796"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "CMS Part A Claims Data",
+   "q": "3",
+   "rows": "3744"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "NSCH",
+   "q": "4",
+   "rows": "2678"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "PRAMS",
+   "q": "7",
+   "rows": "2492"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "WIC Participant and Program Characteristics",
+   "q": "1",
+   "rows": "432"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "NIS",
+   "q": "2",
+   "rows": "124"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "USRDS",
+   "q": "1",
+   "rows": "104"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "AEDS",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2020",
+   "datasource": "ANRF",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "BRFSS",
+   "q": "43",
+   "rows": "54220"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "NVSS",
+   "q": "10",
+   "rows": "16796"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "YRBSS",
+   "q": "12",
+   "rows": "8806"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "CMS Part A Claims Data",
+   "q": "3",
+   "rows": "3744"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "PRAMS",
+   "q": "7",
+   "rows": "2198"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "ACS",
+   "q": "4",
+   "rows": "1612"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "NIS",
+   "q": "2",
+   "rows": "124"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "USRDS",
+   "q": "1",
+   "rows": "104"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "AEDS",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "Current Population Survey - FSS",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2021",
+   "datasource": "ANRF",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "BRFSS",
+   "q": "38",
+   "rows": "47125"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "NVSS",
+   "q": "9",
+   "rows": "16640"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "CMS Part A Claims Data",
+   "q": "3",
+   "rows": "3744"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "PRAMS",
+   "q": "7",
+   "rows": "1904"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "ACS",
+   "q": "4",
+   "rows": "1612"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "NSCH",
+   "q": "2",
+   "rows": "1248"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "USRDS",
+   "q": "1",
+   "rows": "104"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "AEDS",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2022",
+   "datasource": "ANRF",
+   "q": "1",
+   "rows": "55"
+  },
+  {
+   "yearstart": "2023",
+   "datasource": "BRFSS",
+   "q": "36",
+   "rows": "45540"
+  },
+  {
+   "yearstart": "2023",
+   "datasource": "YRBSS",
+   "q": "11",
+   "rows": "8288"
+  },
+  {
+   "yearstart": "2023",
+   "datasource": "ANRF",
+   "q": "1",
+   "rows": "55"
+  }
+ ],
+ "us_rows": [
+  {
+   "rows": "7479"
+  }
+ ],
+ "valuetype": [
+  {
+   "datavaluetypeid": "CRDPREV",
+   "rows": "165341"
+  },
+  {
+   "datavaluetypeid": "AGEADJPREV",
+   "rows": "93830"
+  },
+  {
+   "datavaluetypeid": "NMBR",
+   "rows": "37412"
+  },
+  {
+   "datavaluetypeid": "CRDRATE",
+   "rows": "36736"
+  },
+  {
+   "datavaluetypeid": "AGEADJRATE",
+   "rows": "31536"
+  },
+  {
+   "datavaluetypeid": "CRDMEAN",
+   "rows": "10725"
+  },
+  {
+   "datavaluetypeid": "AGEADJMEAN",
+   "rows": "8250"
+  },
+  {
+   "datavaluetypeid": "CRDMEDN",
+   "rows": "7150"
+  },
+  {
+   "datavaluetypeid": "CRD75TH",
+   "rows": "7110"
+  },
+  {
+   "datavaluetypeid": "PROP",
+   "rows": "275"
+  },
+  {
+   "datavaluetypeid": "PERCAPALC",
+   "rows": "220"
+  },
+  {
+   "datavaluetypeid": "AGESEXRACEADJRATE",
+   "rows": "208"
+  }
+ ],
+ "meta_rows": [
+  {
+   "rows": "0"
+  }
+ ]
+}

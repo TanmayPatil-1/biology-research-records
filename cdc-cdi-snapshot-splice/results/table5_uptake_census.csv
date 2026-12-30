@@ -1,0 +1,10 @@
+n,coding,description,url
+1,naive,"Cancer EDA: mean(data_value) by location over all 10 cancer questions/years/strata/units, states ranked",https://raw.githubusercontent.com/kenziereese123-creator/chronic-disease-analysis/main/output/report.html
+2,naive,Notebook: groupby(YearStart).DataValue.mean() trend and groupby(Topic/Location).mean() over all indicators/units/strata,https://raw.githubusercontent.com/anoushka1485/u.s.-chronic-disease-indicators-analysis/main/US_Chronic_Disease_Indicators_Analysis.html
+3,naive,"Power BI (older extract g4ie-h725): AVERAGE(DataValue) primary metric, 2015-2022 trend and state rank across 9 topics/5 strata; acknowledges only '2017 missing'",https://nadeaujonny.github.io/projects/power-bi-healthcare-analytics/
+4,restrict,"Diabetes geographic-temporal paper: single question, crude prevalence, by sex, 2011-2021",https://pmc.ncbi.nlm.nih.gov/articles/PMC12861411/
+5,restrict,"COPD/air-pollution report: COPD topic, 2020 only",https://albertponfe.com/COPD%20prevalence.pdf
+6,restrict,"Single-indicator trends (diabetes CA/TX, obesity national, etc.)",https://nadeaujonny.github.io/projects/julius-ai-health-analysis/julius-ai-health-MASTER-OUTLINE.html
+7,restrict,Per-condition state averages/trends 2011-2021,https://ms-gsood7.github.io/resources/aics2024_p30.pdf
+8,restrict,Depression dashboard: per-question YearStart mean time series,https://raw.githubusercontent.com/aky9/Depression-Statistics-Dashboard/master/main.py
+9,restrict,"Kaggle traffic-fatality kernel: CDI subset to 2015 youth alcohol, single question/year (URL not recorded in census notes)",
