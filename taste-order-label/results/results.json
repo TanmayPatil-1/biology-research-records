@@ -1,0 +1,13 @@
+{
+ "assigned_n": {
+  "A": 1576,
+  "B": 1658
+ },
+ "mec40plus_n": 3708,
+ "blank_sequence_n": 474,
+ "source_sha256": {
+  "DEMO_H": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+  "CSX_H": "3a77fce8d07899dc45284bf21797ea1e92aa157ba3b27dee6800a4f79145a2ad",
+  "CSQ_H": "0da8cee32427e239055dfc5b473e30ef252f81b1ac8dcd1bd0060bcb9e6c20b9"
+ }
+}

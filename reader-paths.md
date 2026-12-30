@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 71 records (16 Settled, 57 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 74 records (16 Settled, 58 Preliminary)](README.md)
 
 Version v0.24.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-67 research records by Tanmay Patil (16 Settled, 57 Preliminary; Settled is not peer review), made with
+67 research records by Tanmay Patil (16 Settled, 58 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 57 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 58 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 73 records appear in at least one path (16 Settled, 57 Preliminary; Settled is not peer review). None is peer-reviewed
+All 73 records appear in at least one path (16 Settled, 58 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -549,7 +549,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 57 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 58 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -561,7 +561,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 57 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 58 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -636,3 +636,5 @@ public datasets and registries, not clinical guidance.
 - [`monofilament-one-site-share`](monofilament-one-site-share/) (Preliminary): NHANES 1999–2004 age ≥40: ≥1-site insensate 13.15% vs ≥2 sites 6.20% (2.12×); exactly-1-site is 52.89% (SE 1.80; 95% CI 49.4–56.4%, includes 50%) of positives — about half, not a proven majority. Census: 30/34 plain stated ≥1 primary (32/34 incl. bilateral/implied), ≥2 sensitivity 1/34, one coder, second coder owed. No gold standard; exactly-1 is intermediate, not noise.
 
 - [`ogtt-draw-timing`](ogtt-draw-timing/) (Preliminary): NHANES 2007–2016: mean draw 111.38 min, 88.49% before 120 min (n=9,331); adjusted slope −3.30 mg/dL per +10 min (SE 0.59, n=9,265), adjustment-dependent (unadjusted −1.41); model-standardised ≥140 ≈18.8–19.7% / ≥200 ≈4.7–5.0%, ranges not single points. Observational, not re-measurement, not clinical guidance.
+
+- [taste-order-label](taste-order-label/) — Preliminary. Weak-salt failure 19.7% last vs 3.5% first (+16.2 pp); any-of-3 label 33.5% vs 21.8%, quinine-only label invariant. Completers, single cycle.
