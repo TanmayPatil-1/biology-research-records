@@ -1,0 +1,99 @@
+{
+ "record": "lactose-galactose-warning",
+ "status": "Preliminary",
+ "snapshot": "2026-12-30",
+ "source": "openFDA drug/label census",
+ "openfda_last_updated": "2026-12-29",
+ "unit": "label documents (SPLs), not drugs, prescriptions, or patients",
+ "figure_title": "Galactose warning / stated lactose amount, US oral labels listing lactose (2026-12-30)",
+ "counts": {
+  "rx_warn": {
+   "n": 38,
+   "N": 2864,
+   "pct": 1.3
+  },
+  "rx_anywhere": {
+   "n": 44,
+   "N": 2864,
+   "pct": 1.5
+  },
+  "rx_patient": {
+   "n": 12,
+   "N": 2864,
+   "pct": 0.4
+  },
+  "rx_amount_hand_adjudicated": {
+   "n": 18,
+   "N": 2864,
+   "pct": 0.6
+  },
+  "otc_anywhere": {
+   "n": 7,
+   "N": 2063,
+   "pct": 0.3
+  },
+  "all_packager_excl_lactulose": {
+   "n": 62,
+   "N": 10306,
+   "pct": 0.6
+  }
+ },
+ "dedup_rx_warn": {
+  "document": "38/2864",
+  "generic_x_manufacturer_x_formset": "38/2694",
+  "generic": "7/704",
+  "substance_set": "7/640"
+ },
+ "warning_bearing_generics": {
+  "voriconazole": 11,
+  "nilotinib": 8,
+  "everolimus": 8,
+  "nifedipine": 5,
+  "bromocriptine": 4,
+  "lomitapide": 2
+ },
+ "relocation_rescue_among_absent": "6/2826",
+ "substitute_whole_label_among_absent": "40/2826",
+ "warning_amount_overlap": "0/38",
+ "amount_strict_classifier": "23/2864 (upper bound; hand-adjudicated 18/2864)",
+ "hand_validation": "present 38/38; absent sample 40/40 agreement; DailyMed absent spot-check 12/12 galactose absent",
+ "independent_rerun": "all headline cells MATCH exact on snapshot 2026-12-29",
+ "gates_open": [
+  "metabolic/genetics adjudication: none yet, nobody contacted",
+  "marketed-status join",
+  "carton-image check beyond SPL text"
+ ],
+ "note": "Absence is not noncompliance: no US mandate found (search-bounded; >5 g/day antacid milk-allergy statement excepted). Rare hereditary conditions, not common lactose intolerance. Screen-stage amount 37/2864 was a phrase-search artifact; never quote it.",
+ "figure_rows": [
+  {
+   "label": "Rx oral: galactose in warnings/contraindications/precautions",
+   "n": 38,
+   "N": 2864
+  },
+  {
+   "label": "Rx oral: galactose anywhere in label",
+   "n": 44,
+   "N": 2864
+  },
+  {
+   "label": "Rx oral: galactose in patient sections",
+   "n": 12,
+   "N": 2864
+  },
+  {
+   "label": "Rx oral: lactose amount stated (hand-adjudicated)",
+   "n": 18,
+   "N": 2864
+  },
+  {
+   "label": "OTC: galactose anywhere in label (inactive-ingredient denominator field)",
+   "n": 7,
+   "N": 2063
+  },
+  {
+   "label": "Rx all-packager incl. repackagers, lactulose excluded: galactose warning",
+   "n": 62,
+   "N": 10306
+  }
+ ]
+}
