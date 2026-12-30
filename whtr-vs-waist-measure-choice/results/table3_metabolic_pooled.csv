@@ -1,0 +1,16 @@
+group,n,measure,est,se,lo,hi,df
+"Band, neither positive",228,mean_age,32.78,1.03,30.7,34.86,40
+"Band, neither positive",217,htn_meas_130_80,17.2,3.38,11.39,25.11,40
+"Band, neither positive",210,a1c_ge_5_7,12.34,2.85,7.63,19.35,40
+"Band, WHtR-only",1603,mean_age,46.12,0.6,44.92,47.33,40
+"Band, WHtR-only",1528,htn_meas_130_80,31.71,1.36,29.02,34.51,40
+"Band, WHtR-only",1470,a1c_ge_5_7,26.74,1.86,23.15,30.66,40
+"Band, waist-only",5,mean_age,40.33,0.5,39.32,41.35,40
+"Band, waist-only",4,htn_meas_130_80,15.51,6.16,6.63,32.19,40
+"Band, waist-only",4,a1c_ge_5_7,37.58,17.51,11.75,73.13,40
+"Band, both positive",2625,mean_age,55.13,0.5,54.13,56.13,40
+"Band, both positive",2476,htn_meas_130_80,41.71,1.24,39.22,44.24,40
+"Band, both positive",2390,a1c_ge_5_7,38.64,1.66,35.35,42.04,40
+BMI-obese (above band),5902,mean_age,48.93,0.36,48.21,49.66,40
+BMI-obese (above band),5588,htn_meas_130_80,46.73,1.2,44.31,49.16,40
+BMI-obese (above band),5352,a1c_ge_5_7,46.58,1.04,44.48,48.7,40

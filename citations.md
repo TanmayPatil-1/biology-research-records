@@ -1,6 +1,6 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 45 records (16 Settled, 29 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 46 records (16 Settled, 30 Preliminary)](README.md)
 
 > **Status — not peer-reviewed, not clinical guidance.** Of the 42 records, 17 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 26 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
@@ -114,7 +114,7 @@ summary of the folder.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
   you are referring to the set of 42 records itself (e.g. “a collection of
   research records (16 Settled, 29 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 45 records to support one number.
+  finding. Do not list all 46 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -808,3 +808,20 @@ Patil, T. (2026). "Sensitized to at least one allergen" depends on how many alle
 ### `chapman-shaoxing-qtc-bazett-provenance` — Preliminary
 
 > Patil, T. (2026). Chapman–Shaoxing shipped QTc matches undisclosed Bazett correction — 21.7% of adults labelled prolonged vs 8.7% by Fridericia [Preliminary, not peer-reviewed; AI-assisted] (`chapman-shaoxing-qtc-bazett-provenance/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Bazett within 2ms 100%; adults prolonged 21.7% vs 8.7% Fridericia, restricted 12.7% vs 6.0%. Cohort prevalence not generalisable.
+
+### `whtr-vs-waist-measure-choice` — Preliminary
+
+Plain text:
+
+> Patil, T. (2026). ADA Obesity 2026 sanctioned two non-equivalent alternatives: waist-to-height vs waist circumference would classify 58% of deciding-band men and 15% of deciding-band women differently [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil)] (`whtr-vs-waist-measure-choice/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Preliminary. Band WHtR+ 94.2% vs waist+ 55.5%; flip shares hypothetical single-measure implementation; intermediate metabolic burden, no equivalence claim.
+
+```bibtex
+@misc{patil2026_whtr_vs_waist_measure_choice,
+  author = {Patil, Tanmay},
+  title = {ADA Obesity 2026 sanctioned two non-equivalent alternatives: waist-to-height vs waist circumference would classify 58% of deciding-band men and 15% of deciding-band women differently [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (whtr-vs-waist-measure-choice/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Preliminary. Band WHtR+ 94.2% vs waist+ 55.5%; flip shares hypothetical single-measure implementation; intermediate metabolic burden, no equivalence claim.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/whtr-vs-waist-measure-choice}
+}
+```

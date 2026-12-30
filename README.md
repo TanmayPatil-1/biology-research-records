@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 45 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 26 are Preliminary.** Settled means a record has met everything that
+> **16 of 46 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 30 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 45 records with one-line findings](#records), or the
+- Browse [all 46 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-45 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 29 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+46 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 30 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -319,6 +319,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[chapman-shaoxing-qtc-bazett-provenance](chapman-shaoxing-qtc-bazett-provenance/)** — **Preliminary** · Chapman–Shaoxing ECG, n=10,646
   Shipped QTCorrected matches undisclosed Bazett within 2 ms in 100% of records (dictionary names no formula; GE MUSE standard). Adults labelled prolonged 21.7% shipped vs 8.7% Fridericia; restricted adult sinus narrow-QRS 12.7% vs 6.0%. Arrhythmia-enriched cohort, prevalence does not generalise.
 
+- **[whtr-vs-waist-measure-choice](whtr-vs-waist-measure-choice/)** — **Preliminary** · NHANES 2017–Mar 2020 + Aug 2021–Aug 2023, pooled n=13,672
+  ADA Obesity 2026 sanctioned two non-equivalent alternatives: in the deciding BMI band (n=4,461) WHtR+ 94.2% vs waist+ 55.5%, waist-only 0.1% (5/4,461, all Asian subgroup). Waist-only implementation would classify 58.4% of band men and 15.1% of band women differently (hypothetical single-measure contrast; asymmetry is largely threshold algebra, 13.6 vs 6.7 cm gap at mean band heights). WHtR-only metabolic burden intermediate, not equivalent to both-positive. Prevalence jump already published, context only.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -445,7 +448,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 45 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 26 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 46 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 30 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -575,7 +578,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 45 records (16 Settled, 29 Preliminary);
+They group, explain, or collect the same 46 records (16 Settled, 30 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -587,7 +590,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 45 records for different readers.
+  through the 46 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -728,7 +731,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 42 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 46 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1319,6 +1322,12 @@ review) remain open.
 
 [chapman-shaoxing-qtc-bazett-provenance](chapman-shaoxing-qtc-bazett-provenance/) — *Preliminary.* Bazett within 2ms 100%; adults prolonged 21.7% vs 8.7% Fridericia, restricted 12.7% vs 6.0%. Cohort prevalence not generalisable. Independent rerun exact; claims/attacker/accessibility fixes applied. AI-assisted, not peer reviewed.
 
+<a id="whtr-vs-waist-measure-choice"></a>
+
+### whtr-vs-waist-measure-choice — Preliminary
+
+[whtr-vs-waist-measure-choice](whtr-vs-waist-measure-choice/) — *Preliminary.* ADA Obesity Association 2026 Rec 3.3a/3.3b either/or central-adiposity gate audited in pooled NHANES 2017–2023 (n=13,672; deciding band n=4,461): WHtR+ 94.2% (93.0–95.2) vs waist+ 55.5% (53.2–57.9), waist-only 0.1%. Sanctioned waist alternative would classify 58.4% of band men vs 15.1% of band women differently under single-measure implementation — largely threshold algebra (13.6 vs 6.7 cm), not a biological sex finding; Rec 3.3a/3.3c overlap stated. WHtR-only burden intermediate (above neither, below both-positive within sex-by-age cells), no equivalence claim. Independent rerun exact, claims/novelty/accessibility/attacker audits at publish; prevalence consequence already published and not claimed.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1341,7 +1350,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 45 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 46 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing

@@ -1,0 +1,8 @@
+# Pinned versions (Python 3.12.3, verified 2026-12-30).
+# numpy/pandas match the versions that produced the committed results.
+# matplotlib only draws the figure and does not affect any number in
+# results/; pinned to 3.8.4 (3.6.3, used for the committed figure, has
+# no Python 3.12 wheel). No other third-party packages are imported.
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.4

@@ -1,6 +1,6 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 45 records (16 Settled, 29 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 46 records (16 Settled, 30 Preliminary)](README.md)
 
 Version v0.9.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
@@ -582,3 +582,5 @@ public datasets and registries, not clinical guidance.
 - [`stic-breakpoint-tables-retained`](stic-breakpoint-tables-retained/) (Preliminary): 179/2,664 (6.7%) marker-defined labels retain zone-diameter text; any-field sensitivity 184/2,810=6.5%. Not population noncompliance.
 
 - [`chapman-shaoxing-qtc-bazett-provenance`](chapman-shaoxing-qtc-bazett-provenance/) (Preliminary): Bazett within 2ms 100%; adults prolonged 21.7% vs 8.7% Fridericia, restricted 12.7% vs 6.0%. Cohort prevalence not generalisable.
+
+- [`whtr-vs-waist-measure-choice`](whtr-vs-waist-measure-choice/) (Preliminary): Preliminary. Band WHtR+ 94.2% vs waist+ 55.5%; flip shares hypothetical single-measure implementation; intermediate metabolic burden, no equivalence claim.
