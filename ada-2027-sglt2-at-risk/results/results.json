@@ -1,0 +1,934 @@
+{
+ "nhanes_2017_mar2020": {
+  "label": "NHANES 2017-March 2020 pre-pandemic, WTMECPRP",
+  "flow": {
+   "t2d_dx": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "M": 26.93,
+    "den_M": 26.93,
+    "n_num": 1395,
+    "n_den": 1395
+   },
+   "pure_denominator": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "M": 10.67,
+    "den_M": 10.67,
+    "n_num": 512,
+    "n_den": 512
+   },
+   "pure_share_of_t2d": {
+    "pct": 39.6,
+    "lo": 36.7,
+    "hi": 42.6,
+    "se_pp": 1.4,
+    "M": 10.67,
+    "den_M": 26.93,
+    "n_num": 512,
+    "n_den": 1395
+   },
+   "ckd_labs_missing_share_of_t2d": {
+    "pct": 8.8,
+    "lo": 6.3,
+    "hi": 11.3,
+    "se_pp": 1.2,
+    "M": 2.37,
+    "den_M": 26.93,
+    "n_num": 231,
+    "n_den": 1395
+   },
+   "ckd_labs_missing_n": 231,
+   "hf_share_of_pure": {
+    "pct": 0.4,
+    "lo": 0.2,
+    "hi": 0.5,
+    "se_pp": 0.1,
+    "M": 0.04,
+    "den_M": 10.67,
+    "n_num": 3,
+    "n_den": 512
+   }
+  },
+  "ladder_pure": {
+   "canvas_trial_entry_age50_2of": {
+    "pct": 20.8,
+    "lo": 13.4,
+    "hi": 28.1,
+    "se_pp": 3.6,
+    "M": 2.22,
+    "den_M": 10.67,
+    "n_num": 101,
+    "n_den": 512
+   },
+   "declare_like_M55_F60_1of": {
+    "pct": 52.2,
+    "lo": 44.0,
+    "hi": 60.4,
+    "se_pp": 4.0,
+    "M": 5.57,
+    "den_M": 10.67,
+    "n_num": 293,
+    "n_den": 512
+   },
+   "ada_easd_age55_2rf": {
+    "pct": 47.0,
+    "lo": 40.6,
+    "hi": 53.4,
+    "se_pp": 3.1,
+    "M": 5.02,
+    "den_M": 10.67,
+    "n_num": 274,
+    "n_den": 512
+   },
+   "ada_easd_age55_2rf_strict": {
+    "pct": 39.6,
+    "lo": 32.6,
+    "hi": 46.7,
+    "se_pp": 3.4,
+    "M": 4.23,
+    "den_M": 10.67,
+    "n_num": 227,
+    "n_den": 512
+   },
+   "multiple_rf_strict_list": {
+    "pct": 64.6,
+    "lo": 58.8,
+    "hi": 70.3,
+    "se_pp": 2.8,
+    "M": 6.89,
+    "den_M": 10.67,
+    "n_num": 324,
+    "n_den": 512
+   },
+   "multiple_rf_no_obesity": {
+    "pct": 64.7,
+    "lo": 60.1,
+    "hi": 69.2,
+    "se_pp": 2.2,
+    "M": 6.9,
+    "den_M": 10.67,
+    "n_num": 335,
+    "n_den": 512
+   },
+   "multiple_rf_package_list": {
+    "pct": 78.6,
+    "lo": 73.9,
+    "hi": 83.3,
+    "se_pp": 2.3,
+    "M": 8.39,
+    "den_M": 10.67,
+    "n_num": 406,
+    "n_den": 512
+   },
+   "multiple_rf_incl_older_age": {
+    "pct": 90.8,
+    "lo": 88.1,
+    "hi": 93.6,
+    "se_pp": 1.3,
+    "M": 9.69,
+    "den_M": 10.67,
+    "n_num": 462,
+    "n_den": 512
+   },
+   "broad_esc2019_ge1rf_or_dur10": {
+    "pct": 98.2,
+    "lo": 96.8,
+    "hi": 99.7,
+    "se_pp": 0.7,
+    "M": 10.48,
+    "den_M": 10.67,
+    "n_num": 499,
+    "n_den": 512
+   },
+   "zero_rf": {
+    "pct": 2.8,
+    "lo": 1.4,
+    "hi": 4.2,
+    "se_pp": 0.7,
+    "M": 0.3,
+    "den_M": 10.67,
+    "n_num": 22,
+    "n_den": 512
+   }
+  },
+  "broad_beyond_multiple": {
+   "pct": 19.6,
+   "lo": 14.7,
+   "hi": 24.6,
+   "se_pp": 2.4,
+   "M": 2.1,
+   "den_M": 10.67,
+   "n_num": 93,
+   "n_den": 512
+  },
+  "rf_prevalence_pure": {
+   "HTN": {
+    "pct": 73.3,
+    "lo": 67.3,
+    "hi": 79.4,
+    "se_pp": 2.9,
+    "M": 7.83,
+    "den_M": 10.67,
+    "n_num": 379,
+    "n_den": 512
+   },
+   "DYSLIP": {
+    "pct": 78.1,
+    "lo": 71.6,
+    "hi": 84.6,
+    "se_pp": 3.2,
+    "M": 8.33,
+    "den_M": 10.67,
+    "n_num": 405,
+    "n_den": 512
+   },
+   "SMOKE": {
+    "pct": 17.2,
+    "lo": 12.3,
+    "hi": 22.2,
+    "se_pp": 2.4,
+    "M": 1.84,
+    "den_M": 10.67,
+    "n_num": 86,
+    "n_den": 512
+   },
+   "OBESE": {
+    "pct": 59.9,
+    "lo": 52.8,
+    "hi": 67.0,
+    "se_pp": 3.4,
+    "M": 6.39,
+    "den_M": 10.67,
+    "n_num": 281,
+    "n_den": 512
+   }
+  },
+  "prevent_pure_age30_79": {
+   "coverage_of_pure": {
+    "pct": 86.1,
+    "lo": 80.9,
+    "hi": 91.2,
+    "se_pp": 2.5,
+    "M": 9.19,
+    "den_M": 10.67,
+    "n_num": 440,
+    "n_den": 512
+   },
+   "ascvd_risk_wtd_mean_pct": 7.7,
+   "ascvd_ge5": {
+    "pct": 66.0,
+    "lo": 56.9,
+    "hi": 75.1,
+    "se_pp": 4.4,
+    "M": 6.06,
+    "den_M": 9.19,
+    "n_num": 312,
+    "n_den": 440
+   },
+   "ascvd_ge7.5": {
+    "pct": 42.2,
+    "lo": 34.2,
+    "hi": 50.3,
+    "se_pp": 3.9,
+    "M": 3.88,
+    "den_M": 9.19,
+    "n_num": 217,
+    "n_den": 440
+   },
+   "ascvd_ge10": {
+    "pct": 30.4,
+    "lo": 23.8,
+    "hi": 37.1,
+    "se_pp": 3.2,
+    "M": 2.8,
+    "den_M": 9.19,
+    "n_num": 142,
+    "n_den": 440
+   },
+   "cvd_risk_wtd_mean_pct": 12.8,
+   "cvd_ge5": {
+    "pct": 86.9,
+    "lo": 81.1,
+    "hi": 92.7,
+    "se_pp": 2.8,
+    "M": 7.98,
+    "den_M": 9.19,
+    "n_num": 384,
+    "n_den": 440
+   },
+   "cvd_ge7.5": {
+    "pct": 70.2,
+    "lo": 60.7,
+    "hi": 79.7,
+    "se_pp": 4.6,
+    "M": 6.45,
+    "den_M": 9.19,
+    "n_num": 329,
+    "n_den": 440
+   },
+   "cvd_ge10": {
+    "pct": 55.8,
+    "lo": 47.5,
+    "hi": 64.1,
+    "se_pp": 4.0,
+    "M": 5.12,
+    "den_M": 9.19,
+    "n_num": 276,
+    "n_den": 440
+   }
+  },
+  "sglt2_use_pure": {
+   "pct": 5.4,
+   "lo": 2.4,
+   "hi": 8.4,
+   "se_pp": 1.5,
+   "M": 0.58,
+   "den_M": 10.67,
+   "n_num": 29,
+   "n_den": 512
+  },
+  "sglt2_use_all_t2d": {
+   "pct": 7.4,
+   "lo": 4.3,
+   "hi": 10.5,
+   "se_pp": 1.5,
+   "M": 1.99,
+   "den_M": 26.93,
+   "n_num": 74,
+   "n_den": 1395
+  },
+  "sensitivity": {
+   "lab_inclusive_t2d": {
+    "den_M": 13.98,
+    "n_den": 691,
+    "ada_easd_age55_2rf": {
+     "pct": 48.4,
+     "lo": 42.6,
+     "hi": 54.3,
+     "se_pp": 2.8,
+     "M": 6.77,
+     "den_M": 13.98,
+     "n_num": 362,
+     "n_den": 691
+    },
+    "multiple_rf_package_list": {
+     "pct": 80.0,
+     "lo": 76.0,
+     "hi": 84.0,
+     "se_pp": 1.9,
+     "M": 11.19,
+     "den_M": 13.98,
+     "n_num": 553,
+     "n_den": 691
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.4,
+     "lo": 97.2,
+     "hi": 99.6,
+     "se_pp": 0.6,
+     "M": 13.76,
+     "den_M": 13.98,
+     "n_num": 676,
+     "n_den": 691
+    }
+   },
+   "ckd_either_lab_available": {
+    "den_M": 11.61,
+    "n_den": 557,
+    "ada_easd_age55_2rf": {
+     "pct": 46.8,
+     "lo": 40.9,
+     "hi": 52.7,
+     "se_pp": 2.9,
+     "M": 5.44,
+     "den_M": 11.61,
+     "n_num": 299,
+     "n_den": 557
+    },
+    "multiple_rf_package_list": {
+     "pct": 77.2,
+     "lo": 72.5,
+     "hi": 81.9,
+     "se_pp": 2.3,
+     "M": 8.96,
+     "den_M": 11.61,
+     "n_num": 438,
+     "n_den": 557
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.4,
+     "lo": 97.0,
+     "hi": 99.8,
+     "se_pp": 0.7,
+     "M": 11.42,
+     "den_M": 11.61,
+     "n_num": 543,
+     "n_den": 557
+    }
+   },
+   "ckd_egfr_only": {
+    "den_M": 15.4,
+    "n_den": 731,
+    "ada_easd_age55_2rf": {
+     "pct": 47.9,
+     "lo": 42.0,
+     "hi": 53.9,
+     "se_pp": 2.9,
+     "M": 7.38,
+     "den_M": 15.4,
+     "n_num": 396,
+     "n_den": 731
+    },
+    "multiple_rf_package_list": {
+     "pct": 82.4,
+     "lo": 78.7,
+     "hi": 86.1,
+     "se_pp": 1.8,
+     "M": 12.69,
+     "den_M": 15.4,
+     "n_num": 597,
+     "n_den": 731
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.6,
+     "lo": 97.5,
+     "hi": 99.7,
+     "se_pp": 0.5,
+     "M": 15.19,
+     "den_M": 15.4,
+     "n_num": 716,
+     "n_den": 731
+    }
+   },
+   "ckd_uacr_only": {
+    "den_M": 12.47,
+    "n_den": 604,
+    "ada_easd_age55_2rf": {
+     "pct": 49.3,
+     "lo": 44.0,
+     "hi": 54.6,
+     "se_pp": 2.6,
+     "M": 6.15,
+     "den_M": 12.47,
+     "n_num": 341,
+     "n_den": 604
+    },
+    "multiple_rf_package_list": {
+     "pct": 77.6,
+     "lo": 73.2,
+     "hi": 82.1,
+     "se_pp": 2.2,
+     "M": 9.68,
+     "den_M": 12.47,
+     "n_num": 481,
+     "n_den": 604
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.5,
+     "lo": 97.2,
+     "hi": 99.8,
+     "se_pp": 0.6,
+     "M": 12.28,
+     "den_M": 12.47,
+     "n_num": 590,
+     "n_den": 604
+    }
+   },
+   "ckd_severe_only_excluded": {
+    "den_M": 15.79,
+    "n_den": 749,
+    "ada_easd_age55_2rf": {
+     "pct": 49.9,
+     "lo": 43.9,
+     "hi": 56.0,
+     "se_pp": 2.9,
+     "M": 7.89,
+     "den_M": 15.79,
+     "n_num": 420,
+     "n_den": 749
+    },
+    "multiple_rf_package_list": {
+     "pct": 82.7,
+     "lo": 78.9,
+     "hi": 86.5,
+     "se_pp": 1.8,
+     "M": 13.06,
+     "den_M": 15.79,
+     "n_num": 614,
+     "n_den": 749
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.7,
+     "lo": 97.5,
+     "hi": 99.8,
+     "se_pp": 0.5,
+     "M": 15.58,
+     "den_M": 15.79,
+     "n_num": 734,
+     "n_den": 749
+    }
+   }
+  }
+ },
+ "nhanes_2021_2023": {
+  "label": "NHANES August 2021-August 2023, WTMEC2YR",
+  "flow": {
+   "t2d_dx": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "M": 27.5,
+    "den_M": 27.5,
+    "n_num": 1038,
+    "n_den": 1038
+   },
+   "pure_denominator": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "M": 11.48,
+    "den_M": 11.48,
+    "n_num": 332,
+    "n_den": 332
+   },
+   "pure_share_of_t2d": {
+    "pct": 41.8,
+    "lo": 38.1,
+    "hi": 45.4,
+    "se_pp": 1.7,
+    "M": 11.48,
+    "den_M": 27.5,
+    "n_num": 332,
+    "n_den": 1038
+   },
+   "ckd_labs_missing_share_of_t2d": {
+    "pct": 14.8,
+    "lo": 11.6,
+    "hi": 18.0,
+    "se_pp": 1.5,
+    "M": 4.08,
+    "den_M": 27.5,
+    "n_num": 318,
+    "n_den": 1038
+   },
+   "ckd_labs_missing_n": 318,
+   "hf_share_of_pure": {
+    "pct": 2.1,
+    "lo": 0.3,
+    "hi": 3.9,
+    "se_pp": 0.8,
+    "M": 0.24,
+    "den_M": 11.48,
+    "n_num": 11,
+    "n_den": 332
+   }
+  },
+  "ladder_pure": {
+   "canvas_trial_entry_age50_2of": {
+    "pct": 14.5,
+    "lo": 10.2,
+    "hi": 18.9,
+    "se_pp": 2.0,
+    "M": 1.67,
+    "den_M": 11.48,
+    "n_num": 59,
+    "n_den": 332
+   },
+   "declare_like_M55_F60_1of": {
+    "pct": 56.5,
+    "lo": 48.2,
+    "hi": 64.8,
+    "se_pp": 3.9,
+    "M": 6.49,
+    "den_M": 11.48,
+    "n_num": 216,
+    "n_den": 332
+   },
+   "ada_easd_age55_2rf": {
+    "pct": 53.1,
+    "lo": 47.2,
+    "hi": 58.9,
+    "se_pp": 2.7,
+    "M": 6.09,
+    "den_M": 11.48,
+    "n_num": 207,
+    "n_den": 332
+   },
+   "ada_easd_age55_2rf_strict": {
+    "pct": 46.4,
+    "lo": 40.5,
+    "hi": 52.4,
+    "se_pp": 2.8,
+    "M": 5.33,
+    "den_M": 11.48,
+    "n_num": 182,
+    "n_den": 332
+   },
+   "multiple_rf_strict_list": {
+    "pct": 71.1,
+    "lo": 66.3,
+    "hi": 75.8,
+    "se_pp": 2.2,
+    "M": 8.16,
+    "den_M": 11.48,
+    "n_num": 241,
+    "n_den": 332
+   },
+   "multiple_rf_no_obesity": {
+    "pct": 67.7,
+    "lo": 62.9,
+    "hi": 72.4,
+    "se_pp": 2.2,
+    "M": 7.77,
+    "den_M": 11.48,
+    "n_num": 230,
+    "n_den": 332
+   },
+   "multiple_rf_package_list": {
+    "pct": 84.0,
+    "lo": 78.8,
+    "hi": 89.1,
+    "se_pp": 2.4,
+    "M": 9.64,
+    "den_M": 11.48,
+    "n_num": 280,
+    "n_den": 332
+   },
+   "multiple_rf_incl_older_age": {
+    "pct": 94.3,
+    "lo": 91.4,
+    "hi": 97.2,
+    "se_pp": 1.4,
+    "M": 10.82,
+    "den_M": 11.48,
+    "n_num": 314,
+    "n_den": 332
+   },
+   "broad_esc2019_ge1rf_or_dur10": {
+    "pct": 99.3,
+    "lo": 98.2,
+    "hi": 100.3,
+    "se_pp": 0.5,
+    "M": 11.4,
+    "den_M": 11.48,
+    "n_num": 329,
+    "n_den": 332
+   },
+   "zero_rf": {
+    "pct": 1.4,
+    "lo": 0.0,
+    "hi": 2.7,
+    "se_pp": 0.6,
+    "M": 0.16,
+    "den_M": 11.48,
+    "n_num": 6,
+    "n_den": 332
+   }
+  },
+  "broad_beyond_multiple": {
+   "pct": 15.3,
+   "lo": 9.8,
+   "hi": 20.7,
+   "se_pp": 2.6,
+   "M": 1.75,
+   "den_M": 11.48,
+   "n_num": 49,
+   "n_den": 332
+  },
+  "rf_prevalence_pure": {
+   "HTN": {
+    "pct": 72.8,
+    "lo": 66.2,
+    "hi": 79.4,
+    "se_pp": 3.1,
+    "M": 8.36,
+    "den_M": 11.48,
+    "n_num": 252,
+    "n_den": 332
+   },
+   "DYSLIP": {
+    "pct": 86.4,
+    "lo": 82.1,
+    "hi": 90.6,
+    "se_pp": 2.0,
+    "M": 9.92,
+    "den_M": 11.48,
+    "n_num": 282,
+    "n_den": 332
+   },
+   "SMOKE": {
+    "pct": 14.2,
+    "lo": 8.4,
+    "hi": 19.9,
+    "se_pp": 2.7,
+    "M": 1.63,
+    "den_M": 11.48,
+    "n_num": 52,
+    "n_den": 332
+   },
+   "OBESE": {
+    "pct": 64.4,
+    "lo": 59.0,
+    "hi": 69.8,
+    "se_pp": 2.5,
+    "M": 7.4,
+    "den_M": 11.48,
+    "n_num": 207,
+    "n_den": 332
+   }
+  },
+  "prevent_pure_age30_79": {
+   "coverage_of_pure": {
+    "pct": 92.8,
+    "lo": 89.8,
+    "hi": 95.7,
+    "se_pp": 1.4,
+    "M": 10.65,
+    "den_M": 11.48,
+    "n_num": 306,
+    "n_den": 332
+   },
+   "ascvd_risk_wtd_mean_pct": 7.1,
+   "ascvd_ge5": {
+    "pct": 64.9,
+    "lo": 58.2,
+    "hi": 71.6,
+    "se_pp": 3.1,
+    "M": 6.91,
+    "den_M": 10.65,
+    "n_num": 224,
+    "n_den": 306
+   },
+   "ascvd_ge7.5": {
+    "pct": 39.0,
+    "lo": 33.1,
+    "hi": 44.9,
+    "se_pp": 2.8,
+    "M": 4.16,
+    "den_M": 10.65,
+    "n_num": 143,
+    "n_den": 306
+   },
+   "ascvd_ge10": {
+    "pct": 21.3,
+    "lo": 16.4,
+    "hi": 26.2,
+    "se_pp": 2.3,
+    "M": 2.27,
+    "den_M": 10.65,
+    "n_num": 81,
+    "n_den": 306
+   },
+   "cvd_risk_wtd_mean_pct": 12.0,
+   "cvd_ge5": {
+    "pct": 86.9,
+    "lo": 82.6,
+    "hi": 91.2,
+    "se_pp": 2.0,
+    "M": 9.26,
+    "den_M": 10.65,
+    "n_num": 278,
+    "n_den": 306
+   },
+   "cvd_ge7.5": {
+    "pct": 70.6,
+    "lo": 66.1,
+    "hi": 75.1,
+    "se_pp": 2.1,
+    "M": 7.52,
+    "den_M": 10.65,
+    "n_num": 241,
+    "n_den": 306
+   },
+   "cvd_ge10": {
+    "pct": 55.8,
+    "lo": 48.1,
+    "hi": 63.5,
+    "se_pp": 3.6,
+    "M": 5.94,
+    "den_M": 10.65,
+    "n_num": 198,
+    "n_den": 306
+   }
+  },
+  "sensitivity": {
+   "lab_inclusive_t2d": {
+    "den_M": 14.55,
+    "n_den": 417,
+    "ada_easd_age55_2rf": {
+     "pct": 51.5,
+     "lo": 46.5,
+     "hi": 56.6,
+     "se_pp": 2.4,
+     "M": 7.5,
+     "den_M": 14.55,
+     "n_num": 256,
+     "n_den": 417
+    },
+    "multiple_rf_package_list": {
+     "pct": 85.4,
+     "lo": 81.3,
+     "hi": 89.5,
+     "se_pp": 1.9,
+     "M": 12.42,
+     "den_M": 14.55,
+     "n_num": 355,
+     "n_den": 417
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.7,
+     "lo": 97.8,
+     "hi": 99.7,
+     "se_pp": 0.4,
+     "M": 14.37,
+     "den_M": 14.55,
+     "n_num": 411,
+     "n_den": 417
+    }
+   },
+   "ckd_either_lab_available": {
+    "den_M": 13.55,
+    "n_den": 389,
+    "ada_easd_age55_2rf": {
+     "pct": 54.8,
+     "lo": 49.7,
+     "hi": 59.8,
+     "se_pp": 2.4,
+     "M": 7.42,
+     "den_M": 13.55,
+     "n_num": 247,
+     "n_den": 389
+    },
+    "multiple_rf_package_list": {
+     "pct": 83.0,
+     "lo": 78.5,
+     "hi": 87.6,
+     "se_pp": 2.1,
+     "M": 11.25,
+     "den_M": 13.55,
+     "n_num": 327,
+     "n_den": 389
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 98.9,
+     "lo": 97.7,
+     "hi": 100.2,
+     "se_pp": 0.6,
+     "M": 13.4,
+     "den_M": 13.55,
+     "n_num": 384,
+     "n_den": 389
+    }
+   },
+   "ckd_egfr_only": {
+    "den_M": 15.3,
+    "n_den": 440,
+    "ada_easd_age55_2rf": {
+     "pct": 54.5,
+     "lo": 49.8,
+     "hi": 59.2,
+     "se_pp": 2.2,
+     "M": 8.34,
+     "den_M": 15.3,
+     "n_num": 283,
+     "n_den": 440
+    },
+    "multiple_rf_package_list": {
+     "pct": 85.5,
+     "lo": 81.3,
+     "hi": 89.7,
+     "se_pp": 2.0,
+     "M": 13.08,
+     "den_M": 15.3,
+     "n_num": 380,
+     "n_den": 440
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 99.3,
+     "lo": 98.4,
+     "hi": 100.1,
+     "se_pp": 0.4,
+     "M": 15.19,
+     "den_M": 15.3,
+     "n_num": 436,
+     "n_den": 440
+    }
+   },
+   "ckd_uacr_only": {
+    "den_M": 14.6,
+    "n_den": 429,
+    "ada_easd_age55_2rf": {
+     "pct": 56.6,
+     "lo": 51.8,
+     "hi": 61.5,
+     "se_pp": 2.3,
+     "M": 8.27,
+     "den_M": 14.6,
+     "n_num": 281,
+     "n_den": 429
+    },
+    "multiple_rf_package_list": {
+     "pct": 83.3,
+     "lo": 79.1,
+     "hi": 87.4,
+     "se_pp": 2.0,
+     "M": 12.16,
+     "den_M": 14.6,
+     "n_num": 361,
+     "n_den": 429
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 99.0,
+     "lo": 97.8,
+     "hi": 100.2,
+     "se_pp": 0.6,
+     "M": 14.46,
+     "den_M": 14.6,
+     "n_num": 424,
+     "n_den": 429
+    }
+   },
+   "ckd_severe_only_excluded": {
+    "den_M": 16.06,
+    "n_den": 472,
+    "ada_easd_age55_2rf": {
+     "pct": 57.5,
+     "lo": 53.3,
+     "hi": 61.7,
+     "se_pp": 2.0,
+     "M": 9.24,
+     "den_M": 16.06,
+     "n_num": 315,
+     "n_den": 472
+    },
+    "multiple_rf_package_list": {
+     "pct": 86.0,
+     "lo": 81.9,
+     "hi": 90.0,
+     "se_pp": 1.9,
+     "M": 13.81,
+     "den_M": 16.06,
+     "n_num": 409,
+     "n_den": 472
+    },
+    "broad_esc2019_ge1rf_or_dur10": {
+     "pct": 99.3,
+     "lo": 98.5,
+     "hi": 100.1,
+     "se_pp": 0.4,
+     "M": 15.95,
+     "den_M": 16.06,
+     "n_num": 468,
+     "n_den": 472
+    }
+   }
+  }
+ }
+}

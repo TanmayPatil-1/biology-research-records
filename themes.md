@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 38 records (17 Settled, 21 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 39 records (17 Settled, 22 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 38 records, 17 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 15 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 39 records, 17 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 22 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,8 +12,8 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled,
-> 7 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (17 Settled,
+22 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -176,6 +176,7 @@ leg is the weakest, since its headline share change is not
 statistically significant.
 
 - [`ckd-screening-frontier`](ckd-screening-frontier/) — diabetes-only flagging misses 51.7% of high-risk single-measure kidney findings (Preliminary; single-visit ≠ confirmed CKD); broader flags capture more at measurable flagging cost.
+- [`ada-2027-sglt2-at-risk`](ada-2027-sglt2-at-risk/) — ADA 2027 Rec. 11.5 "at risk for ASCVD" has no operational threshold; ADA-anchored readings capture 47.0% (ADA/EASD age ≥55 + ≥2 risk factors) vs 78.6% ("multiple risk factors", any age; 64.6–90.8% by factor list) of the no-CKD, no-established-ASCVD denominator (NHANES 2017–Mar 2020, n=512, 10.67M complete-case; replicated 2021–2023). Implementation ambiguity only; most of the larger group was already Rec. 10.42-recommended; no benefit/overtreatment claim.
 - [`certain-agreements`](certain-agreements/) — among interventional records with results
   first posted 2018–2024 with at least one PI who was not a sponsor employee,
   13,711/25,880 (53.0%) reported a sponsor agreement restricting PI
@@ -386,7 +387,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (17 Settled, 21 Preliminary; Settled is not
+carry their own status (17 Settled, 22 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -396,12 +397,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 17 Settled, 21 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 17 Settled, 22 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.7.0. Guide page (records cited are 17 Settled, 21 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.8.0. Guide page (records cited are 17 Settled, 22 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -426,3 +427,5 @@ record — not this synthesis — for any specific figure.
 - **[pfas-nasem-tiers](pfas-nasem-tiers/)** — Preliminary. NASEM summed-PFAS tiers, adults ≥20: ≥20 ng/mL 9.3%→2.6%, <2 2.1%→9.2%, middle ~88% both cycles; median 8.67→5.57 ng/mL. Fill-dependent low tier; no causal claim.
 
 - **[rdw-cutoff-transport](rdw-cutoff-transport/)** — Preliminary. Claimed RDW>12.7% AUC 0.86 fails: origin AUC 0.633 sens 56.4% spec 64.7%; modern AUC 0.600 sens 91.8% spec 12.8% flagged 87.8%.
+
+- **[ada-2027-sglt2-at-risk](ada-2027-sglt2-at-risk/)** — Preliminary. ADA 2027 Rec. 11.5 "at risk for ASCVD" has no operational threshold; ADA-anchored readings capture 47.0% (ADA/EASD age ≥55 + ≥2 risk factors) vs 78.6% ("multiple risk factors", any age; 64.6–90.8% by factor list) of the no-CKD, no-established-ASCVD denominator (NHANES 2017–Mar 2020, n=512, 10.67M complete-case; replicated 2021–2023). Implementation ambiguity only; most of the larger group was already Rec. 10.42-recommended; no benefit/overtreatment claim.
