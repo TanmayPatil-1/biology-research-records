@@ -4,7 +4,7 @@ Version v0.17.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 20
 
 ## Plain-language summary
 
-57 research records — 61 analyses and one synthesis of
+63 research records — 62 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-63 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 44 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+63 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 47 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -448,7 +448,7 @@ record for its numbers. **Panel** means a packaged supporting or methods
 record (here WBC and pulse): its status is whatever its own label says and it is cited
 the same way, but it is presented as supporting context or measurement
 methods rather than as a standalone headline claim. Role is not a status:
-7 member(s) below are Settled and 41 are Preliminary, whatever their role.
+7 member(s) below are Settled and 47 are Preliminary, whatever their role.
 
 Quote a number only with its qualifiers — read the member record first.
 
@@ -551,9 +551,9 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 53 of the 57 records have a `requirements.txt` (the
+  `reproduce.sh`; 53 of the 63 records have a `requirements.txt` (the
   synthesis record, draw-time-labels, has none — it needs no installs).
-- `CHANGELOG.md` — present in 55 of the 57 records only, recording
+- `CHANGELOG.md` — present in 55 of the 63 records only, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -1535,7 +1535,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 57 records does not).
+  does not have one yet (currently 1 of the 63 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.

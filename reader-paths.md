@@ -5,7 +5,7 @@
 Version v0.17.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Fifty-six research records by Tanmay Patil (16 Settled, 47 Preliminary; Settled is not peer review), made with
+63 research records by Tanmay Patil (16 Settled, 47 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 57 records appear in at least one path (16 Settled, 47 Preliminary; Settled is not peer review). None is peer-reviewed
+All 63 records appear in at least one path (16 Settled, 47 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
