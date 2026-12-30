@@ -1,0 +1,98 @@
+{
+ "status": "Preliminary descriptive cross-check, not a gate; small n",
+ "design": "random sample seed 20261232 of 12 single-substance classifier-R1 substance-set keys; LactMed monograph checked 2026-12-30 via web search; discordant = LactMed reports measured human milk data while label classified R1",
+ "sample": [
+  {
+   "key": "BREXPIPRAZOLE",
+   "lactmed_monograph": "found (revised 2026-07-15 as quoted)",
+   "human_milk_data_in_lactmed": true,
+   "discordant": true,
+   "note": "milk concentrations 1-6 mcg/L in one mother, RID ~0.7%"
+  },
+  {
+   "key": "FERUMOXYTOL",
+   "lactmed_monograph": "found, rev 2025-12-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information; maternal levels not found"
+  },
+  {
+   "key": "INSULIN EFSITORA ALFA",
+   "lactmed_monograph": "not found in search",
+   "human_milk_data_in_lactmed": null,
+   "discordant": null,
+   "note": "new 2026 approval; absence in search != no data exist"
+  },
+  {
+   "key": "BRINCIDOFOVIR",
+   "lactmed_monograph": "found, rev 2025-02-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "relevant published information not found"
+  },
+  {
+   "key": "RASAGILINE MESYLATE",
+   "lactmed_monograph": "found (rasagiline), rev 2020-10-19",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no clinical use reported; maternal levels not found"
+  },
+  {
+   "key": "PAZOPANIB",
+   "lactmed_monograph": "found, rev 2018-12-03",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information; maternal levels not found"
+  },
+  {
+   "key": "CRISABOROLE",
+   "lactmed_monograph": "not found in search",
+   "human_milk_data_in_lactmed": null,
+   "discordant": null,
+   "note": ""
+  },
+  {
+   "key": "POMALIDOMIDE",
+   "lactmed_monograph": "found, rev 2025-03-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information; maternal levels not found"
+  },
+  {
+   "key": "INCLISIRAN SODIUM",
+   "lactmed_monograph": "found (inclisiran), rev 2025-06-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information; maternal levels not found"
+  },
+  {
+   "key": "TEPROTUMUMAB",
+   "lactmed_monograph": "found, rev 2023-11-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information; maternal levels not found"
+  },
+  {
+   "key": "GALCANEZUMAB",
+   "lactmed_monograph": "found, rev 2026-03-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information in LactMed; a conference abstract reporting milk measurement was not in LactMed summary and is not counted"
+  },
+  {
+   "key": "EPOPROSTENOL",
+   "lactmed_monograph": "found, rev 2025-01-15",
+   "human_milk_data_in_lactmed": false,
+   "discordant": false,
+   "note": "no information; maternal levels not found"
+  }
+ ],
+ "tally": {
+  "sampled": 12,
+  "monograph_found": 10,
+  "not_found": 2,
+  "discordant_of_found": "1/10",
+  "discordant_of_sampled": "1/12",
+  "interpretation": "Label R1 usually concordant with LactMed having no milk data in this small sample; 1 discordant case shows label absence != literature absence. Wilson 95% CI for 1/10 is roughly 2-40%: descriptive only."
+ }
+}

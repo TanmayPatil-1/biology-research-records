@@ -1,0 +1,7 @@
+unit,R1_n,N,R1_pct,qualifier
+label_documents_all,7597,19595,38.77,classifier v2 output; validation-adjusted substance-set R1 67.5% (95% CI 62.8-72.3); snapshot 2026-12-29; lactation-mentioning harmonized Rx labels only
+label_documents_excl_repackager_proxy,4880,10482,46.56,classifier v2 output; validation-adjusted substance-set R1 67.5% (95% CI 62.8-72.3); snapshot 2026-12-29; lactation-mentioning harmonized Rx labels only
+generic_name_keys,1327,2326,57.05,classifier v2 output; validation-adjusted substance-set R1 67.5% (95% CI 62.8-72.3); snapshot 2026-12-29; lactation-mentioning harmonized Rx labels only
+substance_set_keys_primary,1102,1739,63.37,classifier v2 output; validation-adjusted substance-set R1 67.5% (95% CI 62.8-72.3); snapshot 2026-12-29; lactation-mentioning harmonized Rx labels only
+single_substance_ingredients,1001,1475,67.86,classifier v2 output; validation-adjusted substance-set R1 67.5% (95% CI 62.8-72.3); snapshot 2026-12-29; lactation-mentioning harmonized Rx labels only
+ingredient_mention_keys,1108,1684,65.8,classifier v2 output; validation-adjusted substance-set R1 67.5% (95% CI 62.8-72.3); snapshot 2026-12-29; lactation-mentioning harmonized Rx labels only

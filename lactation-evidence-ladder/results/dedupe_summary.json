@@ -1,0 +1,638 @@
+{
+ "status": "Preliminary; supersedes gated placeholder 2026-12-30",
+ "primary_unit": "substance-set key, most-recent-label representative (tie: smallest label id)",
+ "substance_set": [
+  {
+   "label": "substance-set all",
+   "n_keys": 1739,
+   "labels_per_key_median": 2,
+   "labels_per_key_max": 391,
+   "keys_with_1_label": 827,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1102,
+     "pct": 63.37
+    },
+    "R2_milk_no_infant_data": {
+     "n": 209,
+     "pct": 12.02
+    },
+    "R3_milk+infant_info": {
+     "n": 186,
+     "pct": 10.7
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 152,
+     "pct": 8.74
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 90,
+     "pct": 5.18
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1102,
+     "pct": 63.37
+    },
+    "R2_milk_no_infant_data": {
+     "n": 210,
+     "pct": 12.08
+    },
+    "R3_milk+infant_info": {
+     "n": 186,
+     "pct": 10.7
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 152,
+     "pct": 8.74
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 89,
+     "pct": 5.12
+    }
+   },
+   "rep_vs_modal_disagree_keys": 1,
+   "latest_tie_discordant_keys": 6,
+   "any_R1_keys": 1129,
+   "any_R1_pct": 64.92,
+   "discordant_keys_gt1_rung": 127,
+   "discordant_pct": 7.3,
+   "keys_both_R1_and_milkdata_labels": 34
+  },
+  {
+   "label": "substance-set excl repackager",
+   "n_keys": 1734,
+   "labels_per_key_median": 2,
+   "labels_per_key_max": 102,
+   "keys_with_1_label": 857,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1099,
+     "pct": 63.38
+    },
+    "R2_milk_no_infant_data": {
+     "n": 208,
+     "pct": 12.0
+    },
+    "R3_milk+infant_info": {
+     "n": 183,
+     "pct": 10.55
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 154,
+     "pct": 8.88
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 90,
+     "pct": 5.19
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1099,
+     "pct": 63.38
+    },
+    "R2_milk_no_infant_data": {
+     "n": 208,
+     "pct": 12.0
+    },
+    "R3_milk+infant_info": {
+     "n": 183,
+     "pct": 10.55
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 154,
+     "pct": 8.88
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 90,
+     "pct": 5.19
+    }
+   },
+   "rep_vs_modal_disagree_keys": 0,
+   "latest_tie_discordant_keys": 3,
+   "any_R1_keys": 1125,
+   "any_R1_pct": 64.88,
+   "discordant_keys_gt1_rung": 110,
+   "discordant_pct": 6.34,
+   "keys_both_R1_and_milkdata_labels": 32
+  },
+  {
+   "label": "substance-set >=2024",
+   "n_keys": 1682,
+   "labels_per_key_median": 2,
+   "labels_per_key_max": 339,
+   "keys_with_1_label": 827,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1059,
+     "pct": 62.96
+    },
+    "R2_milk_no_infant_data": {
+     "n": 205,
+     "pct": 12.19
+    },
+    "R3_milk+infant_info": {
+     "n": 182,
+     "pct": 10.82
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 148,
+     "pct": 8.8
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 88,
+     "pct": 5.23
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1059,
+     "pct": 62.96
+    },
+    "R2_milk_no_infant_data": {
+     "n": 206,
+     "pct": 12.25
+    },
+    "R3_milk+infant_info": {
+     "n": 182,
+     "pct": 10.82
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 148,
+     "pct": 8.8
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 87,
+     "pct": 5.17
+    }
+   },
+   "rep_vs_modal_disagree_keys": 1,
+   "latest_tie_discordant_keys": 6,
+   "any_R1_keys": 1083,
+   "any_R1_pct": 64.39,
+   "discordant_keys_gt1_rung": 110,
+   "discordant_pct": 6.54,
+   "keys_both_R1_and_milkdata_labels": 32
+  }
+ ],
+ "generic": [
+  {
+   "label": "generic all",
+   "n_keys": 2326,
+   "labels_per_key_median": 1,
+   "labels_per_key_max": 392,
+   "keys_with_1_label": 1224,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1327,
+     "pct": 57.05
+    },
+    "R2_milk_no_infant_data": {
+     "n": 316,
+     "pct": 13.59
+    },
+    "R3_milk+infant_info": {
+     "n": 306,
+     "pct": 13.16
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 262,
+     "pct": 11.26
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 115,
+     "pct": 4.94
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1327,
+     "pct": 57.05
+    },
+    "R2_milk_no_infant_data": {
+     "n": 316,
+     "pct": 13.59
+    },
+    "R3_milk+infant_info": {
+     "n": 306,
+     "pct": 13.16
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 262,
+     "pct": 11.26
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 115,
+     "pct": 4.94
+    }
+   },
+   "rep_vs_modal_disagree_keys": 0,
+   "latest_tie_discordant_keys": 6,
+   "any_R1_keys": 1354,
+   "any_R1_pct": 58.21,
+   "discordant_keys_gt1_rung": 131,
+   "discordant_pct": 5.63,
+   "keys_both_R1_and_milkdata_labels": 33
+  },
+  {
+   "label": "generic >=2024",
+   "n_keys": 2215,
+   "labels_per_key_median": 1,
+   "labels_per_key_max": 339,
+   "keys_with_1_label": 1183,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1254,
+     "pct": 56.61
+    },
+    "R2_milk_no_infant_data": {
+     "n": 302,
+     "pct": 13.63
+    },
+    "R3_milk+infant_info": {
+     "n": 297,
+     "pct": 13.41
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 250,
+     "pct": 11.29
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 112,
+     "pct": 5.06
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1254,
+     "pct": 56.61
+    },
+    "R2_milk_no_infant_data": {
+     "n": 302,
+     "pct": 13.63
+    },
+    "R3_milk+infant_info": {
+     "n": 297,
+     "pct": 13.41
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 250,
+     "pct": 11.29
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 112,
+     "pct": 5.06
+    }
+   },
+   "rep_vs_modal_disagree_keys": 0,
+   "latest_tie_discordant_keys": 6,
+   "any_R1_keys": 1278,
+   "any_R1_pct": 57.7,
+   "discordant_keys_gt1_rung": 115,
+   "discordant_pct": 5.19,
+   "keys_both_R1_and_milkdata_labels": 31
+  },
+  {
+   "label": "generic excl repackager",
+   "n_keys": 2263,
+   "labels_per_key_median": 1,
+   "labels_per_key_max": 103,
+   "keys_with_1_label": 1252,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1309,
+     "pct": 57.84
+    },
+    "R2_milk_no_infant_data": {
+     "n": 302,
+     "pct": 13.35
+    },
+    "R3_milk+infant_info": {
+     "n": 283,
+     "pct": 12.51
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 257,
+     "pct": 11.36
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 112,
+     "pct": 4.95
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1309,
+     "pct": 57.84
+    },
+    "R2_milk_no_infant_data": {
+     "n": 302,
+     "pct": 13.35
+    },
+    "R3_milk+infant_info": {
+     "n": 283,
+     "pct": 12.51
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 257,
+     "pct": 11.36
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 112,
+     "pct": 4.95
+    }
+   },
+   "rep_vs_modal_disagree_keys": 0,
+   "latest_tie_discordant_keys": 3,
+   "any_R1_keys": 1336,
+   "any_R1_pct": 59.04,
+   "discordant_keys_gt1_rung": 108,
+   "discordant_pct": 4.77,
+   "keys_both_R1_and_milkdata_labels": 31
+  }
+ ],
+ "single_substance": [
+  {
+   "label": "single-substance",
+   "n_keys": 1475,
+   "labels_per_key_median": 2,
+   "labels_per_key_max": 391,
+   "keys_with_1_label": 690,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1001,
+     "pct": 67.86
+    },
+    "R2_milk_no_infant_data": {
+     "n": 156,
+     "pct": 10.58
+    },
+    "R3_milk+infant_info": {
+     "n": 136,
+     "pct": 9.22
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 103,
+     "pct": 6.98
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 79,
+     "pct": 5.36
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 1001,
+     "pct": 67.86
+    },
+    "R2_milk_no_infant_data": {
+     "n": 157,
+     "pct": 10.64
+    },
+    "R3_milk+infant_info": {
+     "n": 136,
+     "pct": 9.22
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 103,
+     "pct": 6.98
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 78,
+     "pct": 5.29
+    }
+   },
+   "rep_vs_modal_disagree_keys": 1,
+   "latest_tie_discordant_keys": 5,
+   "any_R1_keys": 1027,
+   "any_R1_pct": 69.63,
+   "discordant_keys_gt1_rung": 118,
+   "discordant_pct": 8.0,
+   "keys_both_R1_and_milkdata_labels": 31
+  },
+  {
+   "label": "single excl repackager",
+   "n_keys": 1472,
+   "labels_per_key_median": 2,
+   "labels_per_key_max": 102,
+   "keys_with_1_label": 714,
+   "representative_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 998,
+     "pct": 67.8
+    },
+    "R2_milk_no_infant_data": {
+     "n": 155,
+     "pct": 10.53
+    },
+    "R3_milk+infant_info": {
+     "n": 133,
+     "pct": 9.04
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 106,
+     "pct": 7.2
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 80,
+     "pct": 5.43
+    }
+   },
+   "modal_latest_rung_dist": {
+    "R1_no_milk_data": {
+     "n": 998,
+     "pct": 67.8
+    },
+    "R2_milk_no_infant_data": {
+     "n": 155,
+     "pct": 10.53
+    },
+    "R3_milk+infant_info": {
+     "n": 133,
+     "pct": 9.04
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 106,
+     "pct": 7.2
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 80,
+     "pct": 5.43
+    }
+   },
+   "rep_vs_modal_disagree_keys": 0,
+   "latest_tie_discordant_keys": 3,
+   "any_R1_keys": 1023,
+   "any_R1_pct": 69.5,
+   "discordant_keys_gt1_rung": 102,
+   "discordant_pct": 6.93,
+   "keys_both_R1_and_milkdata_labels": 29
+  }
+ ],
+ "ingredient_mention": {
+  "label": "ingredient-mention",
+  "n_keys": 1684,
+  "labels_per_key_median": 2,
+  "labels_per_key_max": 391,
+  "keys_with_1_label": 751,
+  "representative_rung_dist": {
+   "R1_no_milk_data": {
+    "n": 1108,
+    "pct": 65.8
+   },
+   "R2_milk_no_infant_data": {
+    "n": 189,
+    "pct": 11.22
+   },
+   "R3_milk+infant_info": {
+    "n": 170,
+    "pct": 10.1
+   },
+   "R4_milk_infant_unspecified": {
+    "n": 129,
+    "pct": 7.66
+   },
+   "R5_residual_no_milk_statement": {
+    "n": 88,
+    "pct": 5.23
+   }
+  },
+  "modal_latest_rung_dist": {
+   "R1_no_milk_data": {
+    "n": 1109,
+    "pct": 65.86
+   },
+   "R2_milk_no_infant_data": {
+    "n": 190,
+    "pct": 11.28
+   },
+   "R3_milk+infant_info": {
+    "n": 169,
+    "pct": 10.04
+   },
+   "R4_milk_infant_unspecified": {
+    "n": 129,
+    "pct": 7.66
+   },
+   "R5_residual_no_milk_statement": {
+    "n": 87,
+    "pct": 5.17
+   }
+  },
+  "rep_vs_modal_disagree_keys": 2,
+  "latest_tie_discordant_keys": 12,
+  "any_R1_keys": 1166,
+  "any_R1_pct": 69.24,
+  "discordant_keys_gt1_rung": 210,
+  "discordant_pct": 12.47,
+  "keys_both_R1_and_milkdata_labels": 90
+ },
+ "label_level_for_contrast": [
+  {
+   "label": "all",
+   "n": 19595,
+   "rungs": {
+    "R1_no_milk_data": {
+     "n": 7597,
+     "pct": 38.77
+    },
+    "R2_milk_no_infant_data": {
+     "n": 3795,
+     "pct": 19.37
+    },
+    "R3_milk+infant_info": {
+     "n": 5417,
+     "pct": 27.64
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 1889,
+     "pct": 9.64
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 897,
+     "pct": 4.58
+    }
+   }
+  },
+  {
+   "label": "revised>=2024",
+   "n": 17043,
+   "rungs": {
+    "R1_no_milk_data": {
+     "n": 6404,
+     "pct": 37.58
+    },
+    "R2_milk_no_infant_data": {
+     "n": 3355,
+     "pct": 19.69
+    },
+    "R3_milk+infant_info": {
+     "n": 4946,
+     "pct": 29.02
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 1574,
+     "pct": 9.24
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 764,
+     "pct": 4.48
+    }
+   }
+  },
+  {
+   "label": "excl repackager proxy",
+   "n": 10482,
+   "rungs": {
+    "R1_no_milk_data": {
+     "n": 4880,
+     "pct": 46.56
+    },
+    "R2_milk_no_infant_data": {
+     "n": 1856,
+     "pct": 17.71
+    },
+    "R3_milk+infant_info": {
+     "n": 2138,
+     "pct": 20.4
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 1088,
+     "pct": 10.38
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 520,
+     "pct": 4.96
+    }
+   }
+  },
+  {
+   "label": ">=2024 excl repackager",
+   "n": 8877,
+   "rungs": {
+    "R1_no_milk_data": {
+     "n": 4017,
+     "pct": 45.25
+    },
+    "R2_milk_no_infant_data": {
+     "n": 1597,
+     "pct": 17.99
+    },
+    "R3_milk+infant_info": {
+     "n": 1909,
+     "pct": 21.51
+    },
+    "R4_milk_infant_unspecified": {
+     "n": 916,
+     "pct": 10.32
+    },
+    "R5_residual_no_milk_statement": {
+     "n": 438,
+     "pct": 4.93
+    }
+   }
+  }
+ ]
+}

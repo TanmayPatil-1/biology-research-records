@@ -1,0 +1,9 @@
+quantity,numerator,denominator,share,qualifier
+rx_labels_harmonized,37696,,,harmonized subset only
+lactation_mention_uisp,19591,37696,0.5197103140916808,field-specific
+no_data_and_human_milk_of_lactation_mentioning,7468,19591,0.381196,CORRECTED 2026-12-30 (was 7486/0.3821: numerator omitted lactation requirement); phrase co-occurrence not validated rung; superseded by census_summary.json
+revised_ge_2024,31454,37696,0.8344121392190152,revision date not approval
+revised_ge_2024_lactation_mention,17035,31454,0.5415845361480257,
+revised_ge_2024_no_data_and_human_milk,6597,17035,0.38726152039917816,"phrase co-occurrence not validated rung; superseded by census_summary.json (uncorrected feasibility count, do not cite)"
+nursing_mothers_exists,14845,37696,0.39380836162988114,legacy field
+legacy_phrase_family,6693,14845,0.4508588750421017,legacy field phrase family

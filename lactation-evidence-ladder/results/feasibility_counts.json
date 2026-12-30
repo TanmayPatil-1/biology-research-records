@@ -1,0 +1,44 @@
+{
+ "counts": {
+  "otc_labels_harmonized": 49710,
+  "rx_labels_harmonized": 37696,
+  "rx_lactation_mention_uisp": 19591,
+  "rx_lactation_mention_uisp_no_data_and_human_milk": 7486,
+  "rx_nursing_mothers_exists": 14845,
+  "rx_nursing_mothers_no_data_and_human_milk": 690,
+  "rx_nursing_mothers_no_data_on_the_presence": 272,
+  "rx_nursing_mothers_no_data_or_not_known_or_no_information": 6693,
+  "rx_revised_ge_2024": 31454,
+  "rx_revised_ge_2024_lactation_mention": 17035,
+  "rx_revised_ge_2024_lactation_no_data_and_human_milk": 6597,
+  "rx_uisp_no_data_on_the_presence": 3306,
+  "rx_use_in_specific_populations_exists": 21584,
+  "spl_harmonized": 87504,
+  "spl_records_total": 266582
+ },
+ "derived_shares_unrounded": {
+  "field_trap_ratio_exact_phrase": 12.154411764705882,
+  "field_trap_ratio_phrase_pair": 10.84927536231884,
+  "legacy_phrase_family_of_nursing_mothers": 0.4508588750421017,
+  "no_data_human_milk_of_lactation_mentioning": 0.38211423612883466,
+  "no_data_human_milk_of_lactation_mentioning_revised_ge_2024": 0.38726152039917816,
+  "nursing_mothers_coverage_of_rx": 0.39380836162988114
+ },
+ "provenance": "HUNT-D worker7 cheap test; HUNT-A worker1 probe; HUNT-A worker6 runner (85 logged queries)",
+ "queried": "2026-12-30",
+ "snapshot_last_updated": "2026-12-29",
+ "snippet_sample": {
+  "distinct_generic_names": 43,
+  "n": 50,
+  "no_data_adjacent_to_human_milk": 39,
+  "note": "feasibility snippet check, NOT a blinded validation holdout",
+  "stratum": "revised>=2024, phrase-positive"
+ },
+ "source": "https://api.fda.gov/drug/label.json",
+ "status": "Preliminary feasibility counts, corrected; superseded by census_summary.json",
+ "correction_2026_12_30": {
+  "corrected_co_carry_n": 7468,
+  "corrected_co_carry_pct_of_19591": 38.1,
+  "note": "Original 7486 was Rx labels with both phrases without requiring 'lactation' (18 labels); 7486/19591 mixed numerator/denominator. Phrase pair is compositionally wrong both ways vs ladder (see census orig_phrase_x_rung). Feasibility counts superseded by census_summary.json for all headline purposes."
+ }
+}

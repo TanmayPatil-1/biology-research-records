@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 68 records (16 Settled, 52 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 69 records (23 Settled, 46 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 68 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 52 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 69 records, 23 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 46 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 52 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (23 Settled, 46 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -251,6 +251,8 @@ deadline, or no prespecified strength/function outcome at all.
 
 **Records that support it**
 
+- [`lactation-evidence-ladder`](lactation-evidence-ladder/) (Preliminary): classified no-human-milk-data (R1) 63.4% of substance-set keys vs 38.8% of label documents — dedupe, not repackager exclusion, is the fix.
+
 ---
 
 ## Theme 3 — Posted, on-time, or filled-in does not mean visible or interpretable
@@ -260,7 +262,7 @@ Records in this theme are Settled except where a record's own label says Prelimi
 - [`dmc-field-validity`](dmc-field-validity/) (Preliminary): the DMC field encodes account conventions (NCI Phase 3 95.9% No vs other-NIH 0/29) and selective non-entry (16.0% missing vs ≤0.23% design); never pooled, not absence in care.
 - [`ipd-unresolved`](ipd-unresolved/) (Preliminary): after completion + posted results, ABSENT 21.5% and UNDECIDED 4.6% (split, never pooled) still have no resolved IPD-sharing statement; not non-compliance or actual sharing.
 - [`nonsystematic-ae`](nonsystematic-ae/) (Preliminary): a filled-in assessment-type field does not mean systematic collection — 24.3% of typed trials (6,533/26,897) label every typed AE row non-systematic; descriptive contrast only, no undercount magnitude.
-- [`boxed-warning-discordance-decomposition`](boxed-warning-discordance-decomposition/) — **Preliminary.** Apparent boxed-warning disagreement between labels for the same ingredient+route+form (121/758 units raw, openFDA snapshot 2026-12-29) mostly decomposes into document artifacts — stub labels from one labeler, format-era field relocation, bulk-package notices — leaving 8 real discordances among all 68 hand-validated post-stub units. Label documents and units, not drugs; discordance is not proof of noncompliance.
+- [`boxed-warning-discordance-decomposition`](boxed-warning-discordance-decomposition/) — **Preliminary.** Apparent boxed-warning disagreement between labels for the same ingredient+route+form (121/758 units raw, openFDA snapshot 2026-12-29) mostly decomposes into document artifacts — stub labels from one labeler, format-era field relocation, bulk-package notices — leaving 8 real discordances among all 69 hand-validated post-stub units. Label documents and units, not drugs; discordance is not proof of noncompliance.
 - [`mandated-excipient-warnings`](mandated-excipient-warnings/) — **Preliminary.** Mandated excipient warnings (tartrazine 201.20 / sulfite 201.22 / phenylalanine 201.21): tartrazine SPL-genuine absence 17/110 (15.5%) vs sulfite route-present 6/245 (2.4%) and phenylalanine absent anywhere 2/171 (1.2%), snapshot 2026-12-29. Label documents, not drugs; SPL absence is not proof of regulatory error.
 **In plain language.** In trial registries, a result can be submitted
 on time yet not publicly posted, posted yet carry no statistical
@@ -422,7 +424,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 52 Preliminary; Settled is not
+carry their own status (23 Settled, 46 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -432,12 +434,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 52 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 23 Settled, 46 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.15.0. Guide page (records cited are 16 Settled, 52 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.15.0. Guide page (records cited are 23 Settled, 46 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

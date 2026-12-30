@@ -1,0 +1,494 @@
+{
+ "status": "Preliminary; sole coder was an AI agent, blinded to predictions; not independent human annotation",
+ "codebook": "R1 explicit no-data on human-milk presence and no human milk data; R2 milk data + explicit infant/milk-production no-data; R3 milk data + infant info incl RID; R4 milk data infant unspecified; R5 residual. Mixed component labels = milk-data side. Generic IgG/class/other-agent/animal/hypothetical statements are not drug milk data.",
+ "v1_classifier": {
+  "design": "stratified 30/predicted rung, substance-set representatives, seed 20261231, blinded sole AI coder",
+  "verdict": "FAIL primary gate (weighted R1 accuracy 85.2%, weighted kappa 0.686); became development set",
+  "population_keys": 1739,
+  "pop_rung_counts": {
+   "R4": 256,
+   "R2": 226,
+   "R3": 189,
+   "R1": 995,
+   "R5": 73
+  },
+  "r1_vs_rest": {
+   "label": "R1 vs rest",
+   "correct": 117,
+   "n": 150,
+   "unweighted_acc": 0.78,
+   "wilson95_unweighted": [
+    0.7072,
+    0.8388
+   ],
+   "weighted_acc": 0.8515,
+   "weighted_se_stratified": 0.0244,
+   "weighted_ci95_approx": [
+    0.8036,
+    0.8994
+   ],
+   "kappa_unweighted": 0.5045,
+   "confusion_pred_rows_gold_cols": {
+    "R1": {
+     "R1": 29,
+     "REST": 1
+    },
+    "REST": {
+     "R1": 32,
+     "REST": 88
+    }
+   },
+   "kappa_population_weighted": 0.6864
+  },
+  "collapsed_R1_R24_R3_R5": {
+   "label": "collapsed",
+   "correct": 98,
+   "n": 150,
+   "unweighted_acc": 0.6533,
+   "wilson95_unweighted": [
+    0.5742,
+    0.7248
+   ],
+   "weighted_acc": 0.7864,
+   "weighted_se_stratified": 0.0259,
+   "weighted_ci95_approx": [
+    0.7357,
+    0.8372
+   ],
+   "kappa_unweighted": 0.5439,
+   "confusion_pred_rows_gold_cols": {
+    "R1": {
+     "R1": 29,
+     "R24": 1,
+     "R3": 0,
+     "R5": 0
+    },
+    "R24": {
+     "R1": 24,
+     "R24": 25,
+     "R3": 9,
+     "R5": 2
+    },
+    "R3": {
+     "R1": 1,
+     "R24": 1,
+     "R3": 27,
+     "R5": 1
+    },
+    "R5": {
+     "R1": 7,
+     "R24": 3,
+     "R3": 3,
+     "R5": 17
+    }
+   }
+  },
+  "exact_5rung": {
+   "label": "exact",
+   "correct": 97,
+   "n": 150,
+   "unweighted_acc": 0.6467,
+   "wilson95_unweighted": [
+    0.5674,
+    0.7186
+   ],
+   "weighted_acc": 0.7815,
+   "weighted_se_stratified": 0.0256,
+   "weighted_ci95_approx": [
+    0.7314,
+    0.8317
+   ],
+   "kappa_unweighted": 0.5583,
+   "confusion_pred_rows_gold_cols": {
+    "R1": {
+     "R1": 29,
+     "R2": 1,
+     "R3": 0,
+     "R4": 0,
+     "R5": 0
+    },
+    "R2": {
+     "R1": 3,
+     "R2": 19,
+     "R3": 6,
+     "R4": 0,
+     "R5": 2
+    },
+    "R3": {
+     "R1": 1,
+     "R2": 1,
+     "R3": 27,
+     "R4": 0,
+     "R5": 1
+    },
+    "R4": {
+     "R1": 21,
+     "R2": 1,
+     "R3": 3,
+     "R4": 5,
+     "R5": 0
+    },
+    "R5": {
+     "R1": 7,
+     "R2": 0,
+     "R3": 3,
+     "R4": 3,
+     "R5": 17
+    }
+   }
+  },
+  "milkdata_collapsed": {
+   "label": "R1/milk/R5",
+   "correct": 108,
+   "n": 150,
+   "unweighted_acc": 0.72,
+   "wilson95_unweighted": [
+    0.6433,
+    0.7857
+   ],
+   "weighted_acc": 0.8308,
+   "weighted_se_stratified": 0.0253,
+   "weighted_ci95_approx": [
+    0.7811,
+    0.8804
+   ],
+   "kappa_unweighted": 0.5455,
+   "confusion_pred_rows_gold_cols": {
+    "MILK": {
+     "MILK": 62,
+     "R1": 25,
+     "R5": 3
+    },
+    "R1": {
+     "MILK": 1,
+     "R1": 29,
+     "R5": 0
+    },
+    "R5": {
+     "MILK": 6,
+     "R1": 7,
+     "R5": 17
+    }
+   }
+  },
+  "r1_binary_counts": {
+   "TP": 29,
+   "FP": 1,
+   "FN": 32,
+   "TN": 88,
+   "sens_unweighted": 0.4754,
+   "spec_unweighted": 0.9888,
+   "ppv_unweighted": 0.9667,
+   "npv_unweighted": 0.7333
+  },
+  "r1_binary_weighted": {
+   "TP": 0.5531,
+   "FP": 0.0191,
+   "FN": 0.1295,
+   "TN": 0.2984,
+   "sens": 0.8103,
+   "spec": 0.9399,
+   "ppv": 0.9667,
+   "npv": 0.6974,
+   "implied_gold_R1_prevalence_weighted": 0.6826
+  },
+  "per_rung": {
+   "R1": {
+    "precision_pred30": 0.9667,
+    "gold_n": 61,
+    "recall": 0.4754
+   },
+   "R2": {
+    "precision_pred30": 0.6333,
+    "gold_n": 22,
+    "recall": 0.8636
+   },
+   "R3": {
+    "precision_pred30": 0.9,
+    "gold_n": 39,
+    "recall": 0.6923
+   },
+   "R4": {
+    "precision_pred30": 0.1667,
+    "gold_n": 8,
+    "recall": 0.625
+   },
+   "R5": {
+    "precision_pred30": 0.5667,
+    "gold_n": 20,
+    "recall": 0.85
+   }
+  }
+ },
+ "v2_classifier": {
+  "design": "stratified 30/predicted rung, substance-set representatives, seed 20270102 excl v1 keys; classifier v2, blinded sole AI coder",
+  "verdict": "R1-vs-rest weighted accuracy 91.6%, weighted kappa 0.815 (unweighted kappa 0.583 in equal-strata sample, reported); collapsed weighted 86.0% descriptive-with-caveat zone; exact weighted 84.6%",
+  "population_keys": 1739,
+  "pop_rung_counts": {
+   "R3": 186,
+   "R4": 152,
+   "R2": 209,
+   "R1": 1102,
+   "R5": 90
+  },
+  "r1_vs_rest": {
+   "label": "R1 vs rest",
+   "correct": 124,
+   "n": 150,
+   "unweighted_acc": 0.8267,
+   "wilson95_unweighted": [
+    0.7581,
+    0.8789
+   ],
+   "weighted_acc": 0.9161,
+   "weighted_se_stratified": 0.024,
+   "weighted_ci95_approx": [
+    0.869,
+    0.9632
+   ],
+   "kappa_unweighted": 0.5833,
+   "confusion_pred_rows_gold_cols": {
+    "R1": {
+     "R1": 29,
+     "REST": 1
+    },
+    "REST": {
+     "R1": 25,
+     "REST": 95
+    }
+   },
+   "kappa_population_weighted": 0.8148
+  },
+  "collapsed_R1_R24_R3_R5": {
+   "label": "collapsed",
+   "correct": 105,
+   "n": 150,
+   "unweighted_acc": 0.7,
+   "wilson95_unweighted": [
+    0.6224,
+    0.7676
+   ],
+   "weighted_acc": 0.8604,
+   "weighted_se_stratified": 0.026,
+   "weighted_ci95_approx": [
+    0.8094,
+    0.9114
+   ],
+   "kappa_unweighted": 0.5953,
+   "confusion_pred_rows_gold_cols": {
+    "R1": {
+     "R1": 29,
+     "R24": 0,
+     "R3": 1,
+     "R5": 0
+    },
+    "R24": {
+     "R1": 11,
+     "R24": 38,
+     "R3": 11,
+     "R5": 0
+    },
+    "R3": {
+     "R1": 3,
+     "R24": 0,
+     "R3": 27,
+     "R5": 0
+    },
+    "R5": {
+     "R1": 11,
+     "R24": 6,
+     "R3": 2,
+     "R5": 11
+    }
+   }
+  },
+  "exact_5rung": {
+   "label": "exact",
+   "correct": 100,
+   "n": 150,
+   "unweighted_acc": 0.6667,
+   "wilson95_unweighted": [
+    0.5879,
+    0.7371
+   ],
+   "weighted_acc": 0.8458,
+   "weighted_se_stratified": 0.026,
+   "weighted_ci95_approx": [
+    0.7948,
+    0.8969
+   ],
+   "kappa_unweighted": 0.5833,
+   "confusion_pred_rows_gold_cols": {
+    "R1": {
+     "R1": 29,
+     "R2": 0,
+     "R3": 1,
+     "R4": 0,
+     "R5": 0
+    },
+    "R2": {
+     "R1": 1,
+     "R2": 20,
+     "R3": 9,
+     "R4": 0,
+     "R5": 0
+    },
+    "R3": {
+     "R1": 3,
+     "R2": 0,
+     "R3": 27,
+     "R4": 0,
+     "R5": 0
+    },
+    "R4": {
+     "R1": 10,
+     "R2": 5,
+     "R3": 2,
+     "R4": 13,
+     "R5": 0
+    },
+    "R5": {
+     "R1": 11,
+     "R2": 6,
+     "R3": 2,
+     "R4": 0,
+     "R5": 11
+    }
+   }
+  },
+  "milkdata_collapsed": {
+   "label": "R1/milk/R5",
+   "correct": 116,
+   "n": 150,
+   "unweighted_acc": 0.7733,
+   "wilson95_unweighted": [
+    0.7,
+    0.833
+   ],
+   "weighted_acc": 0.9023,
+   "weighted_se_stratified": 0.024,
+   "weighted_ci95_approx": [
+    0.8552,
+    0.9494
+   ],
+   "kappa_unweighted": 0.6047,
+   "confusion_pred_rows_gold_cols": {
+    "MILK": {
+     "MILK": 76,
+     "R1": 14,
+     "R5": 0
+    },
+    "R1": {
+     "MILK": 1,
+     "R1": 29,
+     "R5": 0
+    },
+    "R5": {
+     "MILK": 8,
+     "R1": 11,
+     "R5": 11
+    }
+   }
+  },
+  "r1_binary_counts": {
+   "TP": 29,
+   "FP": 1,
+   "FN": 25,
+   "TN": 95,
+   "sens_unweighted": 0.537,
+   "spec_unweighted": 0.9896,
+   "ppv_unweighted": 0.9667,
+   "npv_unweighted": 0.7917
+  },
+  "r1_binary_weighted": {
+   "TP": 0.6126,
+   "FP": 0.0211,
+   "FN": 0.0628,
+   "TN": 0.3035,
+   "sens": 0.907,
+   "spec": 0.9349,
+   "ppv": 0.9667,
+   "npv": 0.8285,
+   "implied_gold_R1_prevalence_weighted": 0.6754
+  },
+  "per_rung": {
+   "R1": {
+    "precision_pred30": 0.9667,
+    "gold_n": 54,
+    "recall": 0.537
+   },
+   "R2": {
+    "precision_pred30": 0.6667,
+    "gold_n": 31,
+    "recall": 0.6452
+   },
+   "R3": {
+    "precision_pred30": 0.9,
+    "gold_n": 41,
+    "recall": 0.6585
+   },
+   "R4": {
+    "precision_pred30": 0.4333,
+    "gold_n": 13,
+    "recall": 1.0
+   },
+   "R5": {
+    "precision_pred30": 0.3667,
+    "gold_n": 11,
+    "recall": 1.0
+   }
+  }
+ },
+ "validation_adjusted_substance_set_shares_v2": {
+  "R1": {
+   "estimate": 0.6754,
+   "se": 0.024,
+   "ci95": [
+    0.6283,
+    0.7225
+   ],
+   "classifier_share": 0.6337
+  },
+  "R2": {
+   "estimate": 0.105,
+   "se": 0.0127,
+   "ci95": [
+    0.0801,
+    0.13
+   ],
+   "classifier_share": 0.1202
+  },
+  "R3": {
+   "estimate": 0.1627,
+   "se": 0.0247,
+   "ci95": [
+    0.1144,
+    0.2111
+   ],
+   "classifier_share": 0.107
+  },
+  "R4": {
+   "estimate": 0.0379,
+   "se": 0.008,
+   "ci95": [
+    0.0221,
+    0.0536
+   ],
+   "classifier_share": 0.0874
+  },
+  "R5": {
+   "estimate": 0.019,
+   "se": 0.0046,
+   "ci95": [
+    0.0099,
+    0.0281
+   ],
+   "classifier_share": 0.0518
+  },
+  "note": "Stratified (by predicted rung) reweighting of blinded gold codes; sole AI coder; CIs are sampling-only, exclude coder/codebook uncertainty."
+ },
+ "prior_unblinded_and_phrase_validation": {
+  "original_phrase_pair_handval": "44/60=73.3%, kappa 0.47 (HUNT-D2 worker2) - GATE FAIL; corrected co-carry 7468/19591=38.1%",
+  "v1_unblinded_dev": "R1-vs-rest ~94/100, collapsed 90/100 (label-level, classifier visible) - superseded by blinded key-level validation above; unblinded/label-level validation masked repackager-weighted error modes"
+ }
+}
