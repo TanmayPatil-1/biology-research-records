@@ -1,0 +1,11 @@
+Bar chart of PhysioNet RECORDS index defects by class, Preliminary,
+checked 2026-12-30. Denominator: 149 open latest-version projects
+shipping a top-level RECORDS file, 339,086 index entries. Three bars,
+linear scale, values labelled directly. Duplicate extra entries:
+15,421, in 3 projects. Hard unresolved entries (no shipped file at the
+entry, entry plus .hea, or entry plus .edf): 6,489, in 8 projects,
+excluding the separately credited PTB-XL fused line. Prefix-soft
+entries (leading slash; resolves over HTTP, breaks local path
+joining): 196, in 1 project, counted separately. Index defects do not
+mean the underlying recordings are invalid. Data:
+results/figure-data.csv.

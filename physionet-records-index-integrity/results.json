@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-30",
+  "rerun": "H8 independent (fresh implementation, streaming SHA)",
+  "frame_projects_no_dua_latest": 324,
+  "projects_with_records": 149,
+  "entries": 339086,
+  "unique_entries": 323665,
+  "duplicate_projects": 3,
+  "duplicate_extra_entries": 15421,
+  "duplicate_by_project": {
+    "grabmyo": 15351,
+    "cves": 68,
+    "taichidb": 2
+  },
+  "raw_unresolved_unique_small_frame": 7658,
+  "raw_unresolved_projects_small_frame": 13,
+  "hard_unresolved_unique": 6489,
+  "hard_unresolved_projects": 8,
+  "hard_unresolved_by_project": {
+    "noise-holter-database": 6255,
+    "auricle": 107,
+    "tremordb": 101,
+    "cpsc2021": 11,
+    "but-pdb": 9,
+    "taichidb": 3,
+    "eeg-eye-gaze-for-fls-tasks": 2,
+    "semg": 1
+  },
+  "prefix_soft": {
+    "wearable-exercise-frailty": 196,
+    "note": "leading /; HTTP 200 as written, breaks local path join"
+  },
+  "excluded": {
+    "cves_archive_or_unchecksummed": 546,
+    "cded_dot_slash": 157,
+    "directory_entries": {
+      "mimicdb": 72,
+      "mimic4wdb": 198,
+      "challenge-2020": 46,
+      "challenge-2021": 92,
+      "ecg-arrhythmia": 452,
+      "mimic3wdb": 67830,
+      "mimic3wdb-matched": 10282,
+      "icentia11k-continuous-ecg": 11000,
+      "mimic-iv-ecg": 1000
+    }
+  },
+  "big9_assessment": {
+    "streamed_sha": {
+      "ptb-xl": {
+        "sha_mb": 8.3,
+        "unresolved": 1,
+        "omitted_hea": 2
+      },
+      "challenge-2020": {
+        "sha_mb": 8.4,
+        "class": "directory"
+      },
+      "ecg-arrhythmia": {
+        "sha_mb": 8.7,
+        "class": "directory"
+      },
+      "challenge-2021": {
+        "sha_mb": 17.3,
+        "class": "directory"
+      },
+      "ptb-xl-plus": {
+        "sha_mb": 43.2,
+        "entries": 42708,
+        "unresolved": 0,
+        "omitted_hea": 0
+      }
+    },
+    "directory_class_unstreamed": [
+      "mimic3wdb",
+      "mimic3wdb-matched",
+      "icentia11k-continuous-ecg",
+      "mimic-iv-ecg"
+    ]
+  },
+  "ptb_xl_fused_line": "1 unresolved entry records100/21000/21837_lrrecords500/00000/00001_hr; 2 omitted .hea; prior report 2026-12-27 MIT-LCP/physionet-build#2957, credited not claimed",
+  "h7_reconciliation": {
+    "frame": "MATCH 324",
+    "projects": "MISMATCH 148->149 (cdb 168 clean entries missed by H7)",
+    "entries": "MISMATCH 338918->339086 (+168 cdb)",
+    "duplicates": "MATCH 15421/3",
+    "raw_unresolved": "MATCH 7658/13 identical per-project",
+    "hard_unresolved": "RECLASSIFIED 6685/9 -> 6489/8 +196 prefix-soft",
+    "sha_too_big": "RESOLVED 9->0 hard-class unassessed"
+  },
+  "residual_unassessed": {
+    "cves": 546,
+    "nifeadb_entries_no_sha": 26
+  }
+}

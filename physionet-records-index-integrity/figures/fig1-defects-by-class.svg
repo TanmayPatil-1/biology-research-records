@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">PhysioNet RECORDS index defects by class, 149 projects, 339,086 entries</title>
+<desc id="desc">Bar chart. Duplicate extra entries: 15,421 in 3 projects. Hard unresolved entries: 6,489 in 8 projects, excluding the separately credited PTB-XL fused line. Prefix-soft entries: 196 in 1 project, counted separately. Index defects do not mean the underlying recordings are invalid.</desc>
+<rect width="900" height="430" fill="white"/>
+<text x="30" y="38" font-size="21" font-weight="bold">RECORDS index defects by class</text>
+<text x="30" y="64" font-size="15" fill="#333">149 open latest-version projects with RECORDS; 339,086 entries. Index defect is not data invalidity.</text>
+<text x="318" y="128" text-anchor="end" font-size="17">Duplicate extra entries</text><text x="318" y="150" text-anchor="end" font-size="14" fill="#444">(3 projects)</text>
+<rect x="330" y="110" width="510.0" height="42" fill="#2456a6" stroke="#111" stroke-width="1"/>
+<text x="850.0" y="138" font-size="18" font-weight="bold">15,421</text>
+<text x="318" y="213" text-anchor="end" font-size="17">Hard unresolved entries</text><text x="318" y="235" text-anchor="end" font-size="14" fill="#444">(8 projects, excl. PTB-XL credited line)</text>
+<rect x="330" y="195" width="214.6" height="42" fill="#2456a6" stroke="#111" stroke-width="1"/>
+<text x="554.6" y="223" font-size="18" font-weight="bold">6,489</text>
+<text x="318" y="298" text-anchor="end" font-size="17">Prefix-soft entries</text><text x="318" y="320" text-anchor="end" font-size="14" fill="#444">(1 project, counted separately)</text>
+<rect x="330" y="280" width="6.5" height="42" fill="#2456a6" stroke="#111" stroke-width="1"/>
+<text x="346.5" y="308" font-size="18" font-weight="bold">196</text>
+<line x1="330" y1="95" x2="330" y2="365" stroke="#111"/>
+<text x="30" y="405" font-size="14" fill="#333">Preliminary, 2026-12-30. Do not crop these qualifiers. Full data: results/figure-data.csv</text>
+</svg>
