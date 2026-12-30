@@ -1,0 +1,826 @@
+{
+  "2005-06": {
+    "n": 4979,
+    "response_model": {
+      "int": 3.93,
+      "age40": -0.02,
+      "age60": -0.669,
+      "age80": -1.34,
+      "female": 0.01,
+      "race1": -0.73,
+      "race2": -0.707,
+      "race4": -0.076,
+      "race5": 0.072,
+      "educ<HS": -0.333,
+      "educHSsome": -0.302,
+      "educMiss": -3.71,
+      "hh1": 0.101,
+      "hh4+": -0.094,
+      "fairpoor": -0.411,
+      "genhlthMiss": 0.0
+    },
+    "phat_min": 0.15655619937997917,
+    "phat_p5": 0.8913392692492496,
+    "miss_pct": 3.926803654736561,
+    "fairpoor": {
+      "full": [
+        16.42,
+        0.97,
+        4974
+      ],
+      "cc": [
+        15.99,
+        1.01,
+        4723
+      ],
+      "ipw": [
+        16.46,
+        1.01,
+        4723
+      ],
+      "missing_grp": [
+        27.13,
+        3.44,
+        251
+      ]
+    },
+    "diab": {
+      "full": [
+        7.75,
+        0.47,
+        4973
+      ],
+      "cc": [
+        7.59,
+        0.45,
+        4723
+      ],
+      "ipw": [
+        7.72,
+        0.46,
+        4723
+      ],
+      "missing_grp": [
+        11.51,
+        1.84,
+        250
+      ]
+    },
+    "obese": {
+      "full": [
+        34.39,
+        1.43,
+        4680
+      ],
+      "cc": [
+        34.63,
+        1.46,
+        4461
+      ],
+      "ipw": [
+        34.67,
+        1.43,
+        4461
+      ],
+      "missing_grp": [
+        27.76,
+        4.21,
+        219
+      ]
+    },
+    "pir_lt1": {
+      "cc": [
+        10.91,
+        0.75
+      ],
+      "ipw": [
+        11.08,
+        0.75
+      ],
+      "manski_bounds_pct": [
+        10.48,
+        14.41
+      ]
+    },
+    "pir_ge5_topcode": {
+      "cc": 26.2,
+      "ipw": 25.92
+    },
+    "gradient_fairpoor": {
+      "cc": {
+        "lo": 33.54,
+        "hi": 10.77,
+        "diff_pp": 22.77,
+        "diff_se_approx": 2.27
+      },
+      "ipw": {
+        "lo": 34.56,
+        "hi": 11.03,
+        "diff_pp": 23.53,
+        "diff_se_approx": 2.26
+      },
+      "missing_grp_rate": 27.13
+    },
+    "gradient_diab": {
+      "cc": {
+        "lo": 9.9,
+        "hi": 6.43,
+        "diff_pp": 3.48,
+        "diff_se_approx": 1.28
+      },
+      "ipw": {
+        "lo": 9.99,
+        "hi": 6.51,
+        "diff_pp": 3.48,
+        "diff_se_approx": 1.28
+      },
+      "missing_grp_rate": 11.51
+    },
+    "pir_adj_fairpoor": {
+      "cc": {
+        "logOR_pirlt1_vs_ge2": 1.02,
+        "OR": 2.774,
+        "logOR_pir1_2": 0.632,
+        "std_prev_ccpop_pct": 15.99
+      },
+      "ipw": {
+        "logOR_pirlt1_vs_ge2": 1.023,
+        "OR": 2.783,
+        "logOR_pir1_2": 0.628,
+        "std_prev_ccpop_pct": 16.24
+      }
+    }
+  },
+  "2013-14": {
+    "n": 5769,
+    "response_model": {
+      "int": 3.064,
+      "age40": -0.123,
+      "age60": -0.145,
+      "age80": -0.647,
+      "female": -0.006,
+      "race1": -0.637,
+      "race2": -0.76,
+      "race4": -0.298,
+      "race5": -0.222,
+      "educ<HS": -0.383,
+      "educHSsome": 0.003,
+      "educMiss": -2.072,
+      "hh1": 0.442,
+      "hh4+": -0.271,
+      "fairpoor": 0.045,
+      "genhlthMiss": 0.0
+    },
+    "phat_min": 0.6030022743626525,
+    "phat_p5": 0.8542099465911998,
+    "miss_pct": 6.684678779903036,
+    "fairpoor": {
+      "full": [
+        18.83,
+        1.01,
+        5764
+      ],
+      "cc": [
+        18.65,
+        1.04,
+        5310
+      ],
+      "ipw": [
+        18.82,
+        1.04,
+        5310
+      ],
+      "missing_grp": [
+        21.38,
+        2.76,
+        454
+      ]
+    },
+    "diab": {
+      "full": [
+        9.98,
+        0.5,
+        5766
+      ],
+      "cc": [
+        10.04,
+        0.51,
+        5312
+      ],
+      "ipw": [
+        10.08,
+        0.5,
+        5312
+      ],
+      "missing_grp": [
+        9.16,
+        1.55,
+        454
+      ]
+    },
+    "obese": {
+      "full": [
+        37.93,
+        0.86,
+        5520
+      ],
+      "cc": [
+        38.06,
+        0.93,
+        5097
+      ],
+      "ipw": [
+        38.1,
+        0.93,
+        5097
+      ],
+      "missing_grp": [
+        36.04,
+        2.96,
+        423
+      ]
+    },
+    "pir_lt1": {
+      "cc": [
+        15.84,
+        1.67
+      ],
+      "ipw": [
+        16.12,
+        1.67
+      ],
+      "manski_bounds_pct": [
+        14.78,
+        21.46
+      ]
+    },
+    "pir_ge5_topcode": {
+      "cc": 26.05,
+      "ipw": 25.74
+    },
+    "gradient_fairpoor": {
+      "cc": {
+        "lo": 33.22,
+        "hi": 11.52,
+        "diff_pp": 21.71,
+        "diff_se_approx": 1.98
+      },
+      "ipw": {
+        "lo": 33.35,
+        "hi": 11.58,
+        "diff_pp": 21.77,
+        "diff_se_approx": 1.96
+      },
+      "missing_grp_rate": 21.38
+    },
+    "gradient_diab": {
+      "cc": {
+        "lo": 11.8,
+        "hi": 9.6,
+        "diff_pp": 2.2,
+        "diff_se_approx": 1.46
+      },
+      "ipw": {
+        "lo": 11.82,
+        "hi": 9.63,
+        "diff_pp": 2.19,
+        "diff_se_approx": 1.43
+      },
+      "missing_grp_rate": 9.16
+    },
+    "pir_adj_fairpoor": {
+      "cc": {
+        "logOR_pirlt1_vs_ge2": 1.094,
+        "OR": 2.986,
+        "logOR_pir1_2": 0.893,
+        "std_prev_ccpop_pct": 18.65
+      },
+      "ipw": {
+        "logOR_pirlt1_vs_ge2": 1.086,
+        "OR": 2.963,
+        "logOR_pir1_2": 0.889,
+        "std_prev_ccpop_pct": 18.6
+      }
+    }
+  },
+  "2017-18": {
+    "n": 5569,
+    "response_model": {
+      "int": 2.582,
+      "age40": -0.239,
+      "age60": -0.295,
+      "age80": -0.826,
+      "female": -0.019,
+      "race1": -0.469,
+      "race2": -0.713,
+      "race4": -0.52,
+      "race5": -0.265,
+      "educ<HS": -0.214,
+      "educHSsome": 0.155,
+      "educMiss": -1.751,
+      "hh1": 0.318,
+      "hh4+": -0.549,
+      "fairpoor": -0.128,
+      "genhlthMiss": 0.0
+    },
+    "phat_min": 0.2000340491689869,
+    "phat_p5": 0.7414665081230564,
+    "miss_pct": 11.884790496247751,
+    "fairpoor": {
+      "full": [
+        18.8,
+        1.0,
+        5562
+      ],
+      "cc": [
+        18.22,
+        1.01,
+        4773
+      ],
+      "ipw": [
+        18.79,
+        1.03,
+        4773
+      ],
+      "missing_grp": [
+        23.09,
+        2.52,
+        789
+      ]
+    },
+    "diab": {
+      "full": [
+        11.45,
+        0.57,
+        5565
+      ],
+      "cc": [
+        11.36,
+        0.51,
+        4777
+      ],
+      "ipw": [
+        11.49,
+        0.51,
+        4777
+      ],
+      "missing_grp": [
+        12.09,
+        1.84,
+        788
+      ]
+    },
+    "obese": {
+      "full": [
+        42.8,
+        1.7,
+        5175
+      ],
+      "cc": [
+        43.27,
+        1.63,
+        4491
+      ],
+      "ipw": [
+        43.25,
+        1.57,
+        4491
+      ],
+      "missing_grp": [
+        38.86,
+        3.75,
+        684
+      ]
+    },
+    "pir_lt1": {
+      "cc": [
+        12.6,
+        1.0
+      ],
+      "ipw": [
+        12.93,
+        1.01
+      ],
+      "manski_bounds_pct": [
+        11.1,
+        22.99
+      ]
+    },
+    "pir_ge5_topcode": {
+      "cc": 26.71,
+      "ipw": 26.36
+    },
+    "gradient_fairpoor": {
+      "cc": {
+        "lo": 35.8,
+        "hi": 12.45,
+        "diff_pp": 23.36,
+        "diff_se_approx": 2.39
+      },
+      "ipw": {
+        "lo": 36.72,
+        "hi": 12.75,
+        "diff_pp": 23.97,
+        "diff_se_approx": 2.36
+      },
+      "missing_grp_rate": 23.09
+    },
+    "gradient_diab": {
+      "cc": {
+        "lo": 11.58,
+        "hi": 11.13,
+        "diff_pp": 0.45,
+        "diff_se_approx": 1.55
+      },
+      "ipw": {
+        "lo": 11.72,
+        "hi": 11.23,
+        "diff_pp": 0.49,
+        "diff_se_approx": 1.53
+      },
+      "missing_grp_rate": 12.09
+    },
+    "pir_adj_fairpoor": {
+      "cc": {
+        "logOR_pirlt1_vs_ge2": 1.128,
+        "OR": 3.088,
+        "logOR_pir1_2": 0.722,
+        "std_prev_ccpop_pct": 18.22
+      },
+      "ipw": {
+        "logOR_pirlt1_vs_ge2": 1.115,
+        "OR": 3.051,
+        "logOR_pir1_2": 0.708,
+        "std_prev_ccpop_pct": 18.45
+      }
+    }
+  },
+  "2017-Mar2020": {
+    "n": 9232,
+    "response_model": {
+      "int": 2.219,
+      "age40": 0.007,
+      "age60": 0.024,
+      "age80": -0.338,
+      "female": -0.01,
+      "race1": -0.486,
+      "race2": -0.547,
+      "race4": -0.502,
+      "race5": -0.522,
+      "educ<HS": -0.474,
+      "educHSsome": 0.041,
+      "educMiss": -2.401,
+      "fairpoor": -0.075,
+      "genhlthMiss": 0.0
+    },
+    "phat_min": 0.24196421964119455,
+    "phat_p5": 0.7650579705861943,
+    "miss_pct": 12.733149135554205,
+    "fairpoor": {
+      "full": [
+        18.61,
+        0.74,
+        9222
+      ],
+      "cc": [
+        18.11,
+        0.75,
+        7820
+      ],
+      "ipw": [
+        18.61,
+        0.76,
+        7820
+      ],
+      "missing_grp": [
+        22.07,
+        1.56,
+        1402
+      ]
+    },
+    "diab": {
+      "full": [
+        11.6,
+        0.4,
+        9227
+      ],
+      "cc": [
+        11.54,
+        0.4,
+        7827
+      ],
+      "ipw": [
+        11.66,
+        0.39,
+        7827
+      ],
+      "missing_grp": [
+        11.98,
+        1.34,
+        1400
+      ]
+    },
+    "obese": {
+      "full": [
+        42.34,
+        1.16,
+        8381
+      ],
+      "cc": [
+        43.08,
+        1.15,
+        7219
+      ],
+      "ipw": [
+        43.05,
+        1.12,
+        7219
+      ],
+      "missing_grp": [
+        36.57,
+        2.22,
+        1162
+      ]
+    },
+    "pir_lt1": {
+      "cc": [
+        12.7,
+        0.91
+      ],
+      "ipw": [
+        13.12,
+        0.93
+      ],
+      "manski_bounds_pct": [
+        11.09,
+        23.82
+      ]
+    },
+    "pir_ge5_topcode": {
+      "cc": 28.55,
+      "ipw": 28.06
+    },
+    "gradient_fairpoor": {
+      "cc": {
+        "lo": 36.35,
+        "hi": 11.94,
+        "diff_pp": 24.41,
+        "diff_se_approx": 2.08
+      },
+      "ipw": {
+        "lo": 37.03,
+        "hi": 12.2,
+        "diff_pp": 24.83,
+        "diff_se_approx": 2.02
+      },
+      "missing_grp_rate": 22.07
+    },
+    "gradient_diab": {
+      "cc": {
+        "lo": 12.58,
+        "hi": 10.85,
+        "diff_pp": 1.72,
+        "diff_se_approx": 1.38
+      },
+      "ipw": {
+        "lo": 12.68,
+        "hi": 10.91,
+        "diff_pp": 1.77,
+        "diff_se_approx": 1.34
+      },
+      "missing_grp_rate": 11.98
+    },
+    "pir_adj_fairpoor": {
+      "cc": {
+        "logOR_pirlt1_vs_ge2": 1.139,
+        "OR": 3.123,
+        "logOR_pir1_2": 0.771,
+        "std_prev_ccpop_pct": 18.11
+      },
+      "ipw": {
+        "logOR_pirlt1_vs_ge2": 1.123,
+        "OR": 3.075,
+        "logOR_pir1_2": 0.753,
+        "std_prev_ccpop_pct": 18.25
+      }
+    }
+  },
+  "2021-23": {
+    "n": 7809,
+    "response_model": {
+      "int": 2.001,
+      "age40": 0.037,
+      "age60": 0.02,
+      "age80": -0.769,
+      "female": 0.001,
+      "race1": -0.443,
+      "race2": -0.418,
+      "race4": -0.495,
+      "race5": -0.284,
+      "educ<HS": -0.324,
+      "educHSsome": -0.261,
+      "educMiss": -2.581,
+      "hh1": 0.088,
+      "hh4+": -0.285,
+      "fairpoor": 0.012,
+      "genhlthMiss": 0.0
+    },
+    "phat_min": 0.12818733527455398,
+    "phat_p5": 0.7256271734023928,
+    "miss_pct": 17.872155511952514,
+    "fairpoor": {
+      "full": [
+        16.76,
+        0.77,
+        7806
+      ],
+      "cc": [
+        16.51,
+        0.8,
+        6487
+      ],
+      "ipw": [
+        16.76,
+        0.78,
+        6487
+      ],
+      "missing_grp": [
+        17.92,
+        1.52,
+        1319
+      ]
+    },
+    "diab": {
+      "full": [
+        11.16,
+        0.66,
+        7806
+      ],
+      "cc": [
+        11.31,
+        0.71,
+        6489
+      ],
+      "ipw": [
+        11.47,
+        0.7,
+        6489
+      ],
+      "missing_grp": [
+        10.45,
+        1.21,
+        1317
+      ]
+    },
+    "obese": {
+      "full": [
+        40.48,
+        1.87,
+        5970
+      ],
+      "cc": [
+        40.66,
+        1.84,
+        5194
+      ],
+      "ipw": [
+        40.8,
+        1.85,
+        5194
+      ],
+      "missing_grp": [
+        39.36,
+        2.74,
+        776
+      ]
+    },
+    "pir_lt1": {
+      "cc": [
+        13.23,
+        1.21
+      ],
+      "ipw": [
+        13.72,
+        1.24
+      ],
+      "manski_bounds_pct": [
+        10.87,
+        28.74
+      ]
+    },
+    "pir_ge5_topcode": {
+      "cc": 27.43,
+      "ipw": 26.51
+    },
+    "gradient_fairpoor": {
+      "cc": {
+        "lo": 32.08,
+        "hi": 11.14,
+        "diff_pp": 20.93,
+        "diff_se_approx": 2.42
+      },
+      "ipw": {
+        "lo": 31.67,
+        "hi": 11.36,
+        "diff_pp": 20.31,
+        "diff_se_approx": 2.31
+      },
+      "missing_grp_rate": 17.92
+    },
+    "gradient_diab": {
+      "cc": {
+        "lo": 15.21,
+        "hi": 9.94,
+        "diff_pp": 5.27,
+        "diff_se_approx": 2.18
+      },
+      "ipw": {
+        "lo": 15.35,
+        "hi": 10.11,
+        "diff_pp": 5.23,
+        "diff_se_approx": 2.15
+      },
+      "missing_grp_rate": 10.45
+    },
+    "pir_adj_fairpoor": {
+      "cc": {
+        "logOR_pirlt1_vs_ge2": 1.048,
+        "OR": 2.851,
+        "logOR_pir1_2": 0.707,
+        "std_prev_ccpop_pct": 16.51
+      },
+      "ipw": {
+        "logOR_pirlt1_vs_ge2": 1.005,
+        "OR": 2.733,
+        "logOR_pir1_2": 0.686,
+        "std_prev_ccpop_pct": 16.48
+      }
+    }
+  },
+  "2017-18_monthly": {
+    "cols": [
+      "INQ020",
+      "INQ012",
+      "INQ030",
+      "INQ060",
+      "INQ080",
+      "INQ090",
+      "INQ132",
+      "INQ140",
+      "INQ150",
+      "IND235",
+      "INDFMMPI",
+      "INDFMMPC",
+      "INQ300",
+      "IND310",
+      "INQ320"
+    ],
+    "INDFMMPI_miss_pct": 17.11,
+    "INDFMMPI_present_among_annualPIRmiss_pct": 3.39,
+    "INDFMMPC_miss_pct": 6.48,
+    "INDFMMPC_any_code_incl_refused_dk_among_annualPIRmiss_pct": 45.45,
+    "INDFMMPC_dist_among_annualmiss_wtd": {
+      "1.0": 8.1,
+      "2.0": 4.2,
+      "3.0": 13.0,
+      "7.0": 5.3,
+      "9.0": 14.9
+    }
+  },
+  "2017-Mar2020_monthly": {
+    "cols": [
+      "INDFMMPI",
+      "INDFMMPC"
+    ],
+    "INDFMMPI_miss_pct": 19.18,
+    "INDFMMPI_present_among_annualPIRmiss_pct": 3.37,
+    "INDFMMPC_miss_pct": 7.61,
+    "INDFMMPC_any_code_incl_refused_dk_among_annualPIRmiss_pct": 40.25,
+    "INDFMMPC_dist_among_annualmiss_wtd": {
+      "1.0": 6.2,
+      "2.0": 3.1,
+      "3.0": 10.7,
+      "7.0": 5.4,
+      "9.0": 14.7
+    }
+  },
+  "2021-23_monthly": {
+    "cols": [
+      "INDFMMPI",
+      "INDFMMPC",
+      "INQ300",
+      "IND310"
+    ],
+    "INDFMMPI_miss_pct": 25.55,
+    "INDFMMPI_present_among_annualPIRmiss_pct": 3.9,
+    "INDFMMPC_miss_pct": 12.5,
+    "INDFMMPC_any_code_incl_refused_dk_among_annualPIRmiss_pct": 30.04,
+    "INDFMMPC_dist_among_annualmiss_wtd": {
+      "1.0": 6.0,
+      "2.0": 3.8,
+      "3.0": 9.2,
+      "7.0": 3.7,
+      "9.0": 7.3
+    }
+  }
+}

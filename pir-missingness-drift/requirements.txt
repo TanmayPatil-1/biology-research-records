@@ -1,0 +1,6 @@
+# Pinned 2026-12-30 to versions verified locally with Python 3.12.3
+# for figure/headline-check reproduction (AGGREGATES_ONLY).
+# Full CDC rerun environment not yet clean-venv verified.
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.6.3

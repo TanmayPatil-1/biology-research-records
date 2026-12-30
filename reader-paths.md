@@ -1,11 +1,11 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 49 records (16 Settled, 33 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 50 records (16 Settled, 34 Preliminary)](README.md)
 
 Version v0.10.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Forty-two research records by Tanmay Patil (16 Settled, 33 Preliminary; Settled is not peer review), made with
+Forty-two research records by Tanmay Patil (16 Settled, 34 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -491,7 +491,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 49 records appear in at least one path (17 Settled,
+All 50 records appear in at least one path (17 Settled,
 26 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
@@ -531,7 +531,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 33 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 34 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -543,7 +543,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 33 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 34 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -590,3 +590,5 @@ public datasets and registries, not clinical guidance.
 - [`ckm-gates`](ckm-gates/) (Preliminary): Preliminary. Both-halves threshold table, corrected cohort, ADA-2027 narrowing with diagnosed count; biomarker sorting is not incident-HF validation.
 
 - [`ra-dmard-concordance`](ra-dmard-concordance/) (Preliminary): RA label 4.13%, DMARD concordance 10.31% vs OA 1.12%, concordant core 0.43%; concordant ≠ confirmed, non-use ≠ false RA; 2011 code-flip trap quantified.
+
+- [`pir-missingness-drift`](pir-missingness-drift/) (Preliminary): PIR missing 12.40%→3.93% trough→17.87% (MEC 13.78%), selected; IPW modest MAR-conditional, worst-case gradient bounds 41.1pp not sign-identified; public decomposition lost in P_DEMO/DEMO_L.
