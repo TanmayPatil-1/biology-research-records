@@ -7,3 +7,6 @@
 - Reproduction: `bash reproduce.sh` regenerates results/results.json; census/figure packaged aggregates.
 - Independent rerun: byte-identical results.json from fresh downloads, 2026-12-30. Claims/accessibility/attacker audits: recorded, fixes applied.
 - Exclusion screen (held terms, raw data, secrets): 2026-12-30, clean.
+
+## 2026-12-30 — Preliminary appendix added
+- appendix-prompt-collapse-uptake/: collapse splice magnitude, NCHS derived-file exhibit, boundary-pooling census (second-coded, rerun MATCH). Record count unchanged.

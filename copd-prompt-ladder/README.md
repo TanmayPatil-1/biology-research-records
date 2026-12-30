@@ -60,6 +60,11 @@ Public CDC XPTs (DEMO+MCQ+SMQ 2007-08 to 2021-23; SPX 2007-12), adults 20+, WTIN
 - Residue claimed here, search-bounded: NHANES-specific ladder, strata, and the bounded uptake census. No priority claim.
 - CDC codebooks: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm · https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_MCQ.htm
 
+
+## Appendix: prompt-collapse splice and boundary-pooling uptake (Preliminary)
+
+[appendix-prompt-collapse-uptake/](appendix-prompt-collapse-uptake/) — Preliminary appendix, 2026-12-30. Collapse splice magnitude −3.68pp (SE 0.88; 2017–18 three prompts 9.30% → 2021–23 one combined prompt 5.62%, age 20+; age-standardised −3.83pp), period-confounded, not a trend; NCHS derived-variable splice inside the 2017–Mar 2020 pre-pandemic file; purposive census naive boundary pooling 9/19 classifiable (47.4%), mostly across the 2013 addition (9/17), collapse-crossing n=5 with no naive pooling into 2021–23. Two independent second coders, zero naive flips; independent rerun MATCH. Adversarial review scored a standalone record 17/30 for duplication with this record, so it is published as this appendix instead. Status does not transfer between appendix and host.
+
 ## Reproduction
 
 ```bash

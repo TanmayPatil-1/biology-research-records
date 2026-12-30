@@ -1,0 +1,78 @@
+{
+  "status": "Preliminary",
+  "not_peer_reviewed": true,
+  "age": "20+ unless stated",
+  "census": {
+    "codable": 22,
+    "counts": {
+      "naive": 9,
+      "acknowledged-only": 3,
+      "harmonised": 7,
+      "unstated": 3
+    },
+    "classifiable": 19,
+    "naive_share_classifiable": 0.4737,
+    "naive_share_codable": 0.4091,
+    "sensitivity_excl_composites_symmetric": "6/14 = 0.4286 (excl. 5 composite spirometry/medication definitions, ids 6,7,8,13,14); conservative bound 6/16 = 0.375",
+    "per_boundary": {
+      "2013_addition": "naive 9/17 classifiable crossing",
+      "collapse_incl_prepandemic": "naive 2/5 classifiable",
+      "collapse_2021_23_only": "naive 0/1 classifiable"
+    },
+    "second_coding": "two independent second coders 2026-12-30; zero naive flips; ids 13-14 recoded acknowledged-only->harmonised"
+  },
+  "splice_20plus": {
+    "from_2017_18_three_prompt": {
+      "pct_or_pp": 9.3034,
+      "se": 0.7313,
+      "n": 5554
+    },
+    "to_2021_23_combined": {
+      "pct_or_pp": 5.6189,
+      "se": 0.487,
+      "n": 7793
+    },
+    "difference_pp": -3.6845,
+    "se_pp": 0.8786,
+    "interpretation": "descriptive splice only; period-confounded, not a trend or causal prompt effect"
+  },
+  "splice_40plus": {
+    "from_2017_18_three_prompt": {
+      "pct_or_pp": 12.3437,
+      "se": 0.9969,
+      "n": 3869
+    },
+    "to_2021_23_combined": {
+      "pct_or_pp": 7.7326,
+      "se": 0.6384,
+      "n": 5712
+    },
+    "difference_pp": -4.6111,
+    "se_pp": 1.1838,
+    "interpretation": "descriptive splice only; period-confounded, not a trend or causal prompt effect"
+  },
+  "paired_gaps_20plus": {
+    "2013-14": {
+      "pct_or_pp": 1.3138,
+      "se": 0.2101,
+      "n": 5758
+    },
+    "2015-16": {
+      "pct_or_pp": 1.1682,
+      "se": 0.183,
+      "n": 5695
+    },
+    "2017-18": {
+      "pct_or_pp": 1.7998,
+      "se": 0.2446,
+      "n": 5552
+    }
+  },
+  "age_standardised_splice": {
+    "20plus_pp": -3.8324,
+    "se": 0.8383,
+    "40plus_pp": -4.7375,
+    "se40": 1.168,
+    "note": "direct standardisation 10y bands; period-confounded, not a trend"
+  }
+}
