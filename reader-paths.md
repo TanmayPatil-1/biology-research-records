@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 87 records (16 Settled, 71 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 88 records (16 Settled, 72 Preliminary)](README.md)
 
-Version v0.34.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.36.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-84 research records by Tanmay Patil (16 Settled, 71 Preliminary; Settled is not peer review), made with
+88 research records by Tanmay Patil (16 Settled, 72 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 71 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 72 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 71 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 72 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -563,7 +563,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 70 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 72 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -575,7 +575,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 71 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 72 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -666,3 +666,5 @@ public datasets and registries, not clinical guidance.
 - [cervical-hpv-interval](cervical-hpv-interval/) — Preliminary. Self-collected hrHPV repeat interval q3y (ACS 2025, Enduring Consensus 2025, ACOG 2026 conditional) vs q5y (USPSTF Dec 2024 draft, not final; HRSA/WPSI by framework placement, effective plan years 2027, with a not-more-than-once-every-3-years floor so q3y is within covered frequency) implies 1.67x steady-state annual test volume. Hysterectomy-excluded pool women 30-65 = 63.8M (SE 4.3M, NHANES Aug 2021-Aug 2023); 100%-uptake ceiling 12.8M/yr q5y vs 21.3M/yr q3y, difference +8.5M/yr (+67%, ceiling only, not a forecast); realistic-share scenarios +0.6/+1.6/+2.4M/yr at 10/25/37.4% self-collection share (illustrative, mixed denominators stated). Payer criteria found are q5y or silent (documents, not covered lives). Not a safety claim; neither interval recommended here.
 
 - [`colchicine-label-pool`](colchicine-label-pool/) (Preliminary): Preliminary. Potential pools only, not eligible/prescribed/covered/benefit; >=2/101.0M maximum sensitivity only; payer census documents not covered lives.
+
+- [`chemistry-analyzer-splice`](chemistry-analyzer-splice/) (Preliminary): NHANES 2017 chemistry-analyzer splice — stated CDC bridging adjustment 1/20 codable papers, no stated handling 15/20; adult AST>40 sign disagreement unadjusted vs adjusted. Convenience census; not corrected prevalence.

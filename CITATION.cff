@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 70 Preliminary).
-# Version v0.34.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 72 Preliminary).
+# Version v0.36.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 70 are Preliminary (single-reading-abi
+  16 records are Settled and 72 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,10 +28,10 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 70 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 72 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  84 digital research records (83 analyses and one synthesis, draw-time-labels; 16 Settled, 70 Preliminary) by Tanmay
+  88 digital research records (87 analyses and one synthesis, draw-time-labels; 16 Settled, 72 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
@@ -44,7 +44,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.34.0"
+version: "v0.36.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -285,7 +285,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/smartwatch-ecg"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.15.0. Also: 32 healthy volunteers, 647 windows; yield only, no AFib accuracy or recovery-time claim."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: 32 healthy volunteers, 647 windows; yield only, no AFib accuracy or recovery-time claim."
   - type: generic
     title: "A quarter of typed ClinicalTrials.gov interventional trials with results posted 2018-2024 label every typed AE row non-systematic (nonsystematic-ae/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -431,7 +431,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/tianeptine-faers"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.15.0. Also: Snapshot 2026-10-28; 2021 batch 26/54 flagged; no capture ratio, not incidence/causality."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Snapshot 2026-10-28; 2021 batch 26/54 flagged; no capture ratio, not incidence/causality."
   - type: generic
     title: "ADA 2027 at risk for ASCVD — how the SGLT2 denominator moves across readings (ada-2027-sglt2-at-risk/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -439,7 +439,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ada-2027-sglt2-at-risk"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.15.0. Also: ADA 2027 Rec. 11.5 "at risk for ASCVD" has no operational threshold; ADA-anchored readings capture 47.0% (ADA/EASD age ≥55 + ≥2 risk factors) vs 78.6% ("multiple risk factors", any age; 64.6–90.8% by factor list) of the no-CKD, no-established-ASCVD denominator (NHANES 2017–Mar 2020, n=512, 10.67M complete-case; replicated 2021–2023). Implementation ambiguity only; most of the larger group was already Rec. 10.42-recommended; no benefit/overtreatment claim."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: ADA 2027 Rec. 11.5 "at risk for ASCVD" has no operational threshold; ADA-anchored readings capture 47.0% (ADA/EASD age ≥55 + ≥2 risk factors) vs 78.6% ("multiple risk factors", any age; 64.6–90.8% by factor list) of the no-CKD, no-established-ASCVD denominator (NHANES 2017–Mar 2020, n=512, 10.67M complete-case; replicated 2021–2023). Implementation ambiguity only; most of the larger group was already Rec. 10.42-recommended; no benefit/overtreatment claim."
   - type: generic
     title: "Boxed-warning discordance in US labels mostly decomposes into artifacts — with a small real residue (boxed-warning-discordance-decomposition/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -447,7 +447,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/boxed-warning-discordance-decomposition"
-    abstract: "Preliminary, December 30, 2026, version v0.15.0. 121/758 raw boxed-warning field discordance decomposes into artifacts; 8 real of 68 hand-validated post-stub units (format-era definition attached). Label documents and units, not drugs; discordance is not proof of noncompliance, fraud, or misconduct. No priority claim."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. 121/758 raw boxed-warning field discordance decomposes into artifacts; 8 real of 68 hand-validated post-stub units (format-era definition attached). Label documents and units, not drugs; discordance is not proof of noncompliance, fraud, or misconduct. No priority claim."
   - type: generic
     title: "Beers Criteria 2019 to 2023 reclassification: strictest delta zero, initiation-aware 2.54-2.79pp, naive 3.80pp (MEPS 2021-2023) (beers-2019-2023-reclassification/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -455,7 +455,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/beers-2019-2023-reclassification"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.15.0. Also: Definition ladder inseparable: 0.00pp unconditional; 2.54-2.79pp initiation-aware; 3.80pp naive (glipizide 1.79/warfarin 1.00/rivaroxaban 1.01). Not a prescribing-quality finding."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Definition ladder inseparable: 0.00pp unconditional; 2.54-2.79pp initiation-aware; 3.80pp naive (glipizide 1.79/warfarin 1.00/rivaroxaban 1.01). Not a prescribing-quality finding."
   - type: generic
     title: "Self-reported rheumatoid arthritis in NHANES is a 4% label with a 0.4% DMARD-concordant core (1999–2018) (ra-dmard-concordance/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -479,7 +479,7 @@ references:
                 given-names: Tanmay
             year: 2026
             url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/sex-steroid-label-instability"
-            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.15.0. Also: Non-pregnant denominators; FAI vs both baselines; LLOD change disclosed; session diurnal+fasting inseparable."
+            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Non-pregnant denominators; FAI vs both baselines; LLOD change disclosed; session diurnal+fasting inseparable."
   - type: generic
     title: "Brugada-HUCA label revision: 86/287 (30.0%) v1 controls are v2 cases, on recordings verified byte-identical across versions (brugada-label-revision/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -487,7 +487,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/brugada-label-revision"
-    abstract: "Preliminary, December 30, 2026, version v0.15.0. 86/287 (30.0%) v1 controls are v2 cases; 93/363 (25.6%) codes changed (86 binary flips + 7 atypical→case); same-named `basal_pattern` mixes history (v1 values, preserved as v2 `any_basal_pattern`) with included-ECG pattern (v2), 44/363 rows differ; 128/162 v2 cases have non-pathological basal pattern on the distributed ECG. Independent rerun exact; full SHA256 identity check done. Revision ≠ misdiagnosis; v2 not asserted as ground truth. No priority claim."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. 86/287 (30.0%) v1 controls are v2 cases; 93/363 (25.6%) codes changed (86 binary flips + 7 atypical→case); same-named `basal_pattern` mixes history (v1 values, preserved as v2 `any_basal_pattern`) with included-ECG pattern (v2), 44/363 rows differ; 128/162 v2 cases have non-pathological basal pattern on the distributed ECG. Independent rerun exact; full SHA256 identity check done. Revision ≠ misdiagnosis; v2 not asserted as ground truth. No priority claim."
   - type: generic
     title: "NHSN per-100,000 admission rates are not comparable across the 2024 reporting regimes: quantifying a CDC-flagged caveat (nhsn-reporting-regimes/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -495,7 +495,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/nhsn-reporting-regimes"
-    abstract: "Preliminary, December 30, 2026, version v0.15.0. Voluntary median reporting 34.3% vs 92.8% mandated-pre / 90.7% mandated-post; median rescale uplift +191.6% vs +7.7%/+10.2% (sensitivity scenario, bounds nothing); Nov 2024 4-week medians per-100k 0.77 → 2.35 (×3.1; ×2.5 dropping transition week) while admissions/reporting hospital fell 1.64 → 1.48 (window-dependent). CDC flags <80% reporting itself — quantification/consolidation, not discovery or CDC error. No priority claim."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. Voluntary median reporting 34.3% vs 92.8% mandated-pre / 90.7% mandated-post; median rescale uplift +191.6% vs +7.7%/+10.2% (sensitivity scenario, bounds nothing); Nov 2024 4-week medians per-100k 0.77 → 2.35 (×3.1; ×2.5 dropping transition week) while admissions/reporting hospital fell 1.64 → 1.48 (window-dependent). CDC flags <80% reporting itself — quantification/consolidation, not discovery or CDC error. No priority claim."
   - type: generic
             title: "FibroScan wand mix in NHANES: CAP runs higher with the XL wand; LSM labels cross by threshold (fibroscan-wand-mix/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
             authors:
@@ -503,7 +503,7 @@ references:
                 given-names: Tanmay
             year: 2026
             url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/fibroscan-wand-mix"
-            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.15.0. Also: Overlap band only; pooled log-LSM -0.057 borderline; 274 provenance and sex heterogeneity shown."
+            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Overlap band only; pooled log-LSM -0.057 borderline; 274 provenance and sex heterogeneity shown."
           - type: generic
     title: "Mandated excipient warnings in original-packager US prescription label documents — tartrazine vs sulfite, with a phenylalanine contrast (mandated-excipient-warnings/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -511,7 +511,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/mandated-excipient-warnings"
-    abstract: "Preliminary, December 30, 2026, version v0.15.0. Tartrazine SPL-genuine absence 17/110 (15.5%, 13 sets); sulfite route-present 6/245 (2.4%); phenylalanine absent anywhere 2/171 (1.2%). Label documents, not drugs; SPL absence is not proof of regulatory error. No priority claim."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. Tartrazine SPL-genuine absence 17/110 (15.5%, 13 sets); sulfite route-present 6/245 (2.4%); phenylalanine absent anywhere 2/171 (1.2%). Label documents, not drugs; SPL absence is not proof of regulatory error. No priority claim."
   - type: generic
     title: "Bariatric surgery guideline-vs-payer-template discordance by payer among insured US adults, NHANES 2021-23 (Preliminary): 33.3M insured adults met ASMBS 2022 criteria but not their payer-template rule - 20.6M in the ASMBS recommend tier and 12.6M in the consider tier, medium comorbidity definition; discordant-with-template is not a denial and not a recommendation for surgery (bariatric-payer-discordance/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -519,7 +519,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/bariatric-payer-discordance"
-    abstract: "Preliminary, December 30, 2026, version v0.23.0. Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation."
   - type: generic
     title: "ISP ECG delineation dataset: record renumbering between Zenodo v1 and v2, undocumented in the version descriptions (isp-ecg-renumbering/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -543,7 +543,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/hev-igm-audit"
-    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.23.0. Also: Aggregates only; independent rerun exact; Zhao 2026 trend crosses break."
+    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.36.0. Also: Aggregates only; independent rerun exact; Zhao 2026 trend crosses break."
   - type: generic
     title: "CMS star labels October 2026: dialysis carryover census and opposite era drift by program (cms-star-label-transport/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -551,7 +551,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cms-star-label-transport"
-    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.23.0. Also: 33/33 rerun checks exact; prior Dec 2026 reporting credited."
+    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.36.0. Also: 33/33 rerun checks exact; prior Dec 2026 reporting credited."
   - type: generic
     title: "Always answering C scores 37.7% on Gu et al. deposited JAMA subset; NEJM balanced; no deposit file identifiable as model output (benchmark-prior/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -559,7 +559,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/benchmark-prior"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.23.0. Also: Aggregate counts only; field C range corrected 25.4-47.9% in n>=47 strata."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.36.0. Also: Aggregate counts only; field C range corrected 25.4-47.9% in n>=47 strata."
   - type: generic
     title: "BRFSS and NHIS current long COVID differ by ratio 1.8-2.0 by denominator; do not average (long-covid-harmonization/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -567,7 +567,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/long-covid-harmonization"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.23.0. Also: Aggregates only, raw microdata excluded; format-vs-mode confounded."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.36.0. Also: Aggregates only, raw microdata excluded; format-vs-mode confounded."
   - type: generic
     title: "Both groups worse in rural counties, Black-White ratio smaller there: leveling-down replication (rural-gap/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -575,7 +575,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/rural-gap"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.23.0. Also: n=1,433 YPLL counties, 45.8% counties report Black YPLL covering 97.7% Black pop."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.36.0. Also: n=1,433 YPLL counties, 45.8% counties report Black YPLL covering 97.7% Black pop."
   - type: generic
     title: "GWAS ancestry multiplicity update audit: 91.37% of summed row-N 21.263B (not people), UKB 71.7-79.0% (gwas-ancestry-multiplicity/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -583,7 +583,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/gwas-ancestry-multiplicity"
-    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.23.0. Also: Independent rerun exact on md5-matched 2026-12-08 release."
+    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.36.0. Also: Independent rerun exact on md5-matched 2026-12-08 release."
   - type: generic
     title: "Most substance sets in lactation-mentioning harmonized US Rx labels state no human-milk data (lactation-evidence-ladder/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -591,7 +591,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lactation-evidence-ladder"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.23.0. Also: Snapshot 2026-12-29; conditional on lactation-mentioning harmonized Rx labels; sole AI blinded coder; not safety/compliance/exposure-weighted."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Snapshot 2026-12-29; conditional on lactation-mentioning harmonized Rx labels; sole AI blinded coder; not safety/compliance/exposure-weighted."
   - type: generic
     title: "About half of NHANES monofilament positives are positive at exactly one site — definition choice doubles the label (1999–2004) (monofilament-one-site-share/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -623,7 +623,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/finasteride-query-artifact"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.27.0. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32."
   - type: generic
     title: "Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) (cgm-identity-fragmentation/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -631,7 +631,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cgm-identity-fragmentation"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.27.0. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only."
   - type: generic
             title: "Reported foods drop at the 12th birthday when the NHANES dietary-recall helper disappears (dietary-respondent-rd/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
             authors:
@@ -639,7 +639,7 @@ references:
                 given-names: Tanmay
             year: 2026
             url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/dietary-respondent-rd"
-            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.27.0. Also: Screening-age primary; foods-led headline, energy as range; telephone-era outcome underpowered."
+            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Screening-age primary; foods-led headline, energy as range; telephone-era outcome underpowered."
           - type: generic
     title: "How often is a recorded ACTUAL interventional ClinicalTrials.gov start date on the 1st of the month? (ctgov-actual-start-date-heaping/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -655,7 +655,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/sexual-identity-spanish-break"
-    abstract: "Preliminary, December 30, 2026, version v0.28.0. NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed."
   - type: generic
     title: "Recumbent-vs-standing length gap stepped up around 2015 in NHANES toddlers: ~0.9 cm through 2013–14, ~1.35 cm in 2015–18, 1.64 cm in 2021–23 (ages 2–3) (recumbent-standing-gap/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -679,7 +679,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lasa-tall-man-pdp"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted; responsibility Tanmay Patil. Code MIT; text/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.31.0. Also: Scoped universe only; exact/variant split; genuine 203 prestate, 197 after repairs; PDP transcription caveat."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted; responsibility Tanmay Patil. Code MIT; text/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.36.0. Also: Scoped universe only; exact/variant split; genuine 203 prestate, 197 after repairs; PDP transcription caveat."
   - type: generic
     title: "A whole country is removed from the record in 23.35% of ever-multicountry trials (7.97% of trial-countries) (ctgov-removed-countries/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -687,7 +687,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-removed-countries"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.31.0. Also: Both grains inseparable; ever-multicountry denominator; net-at-snapshot; 2017-22 and currently-multicountry sensitivities; history hand-validation owed, no mechanism language."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Both grains inseparable; ever-multicountry denominator; net-at-snapshot; 2017-22 and currently-multicountry sensitivities; history hand-validation owed, no mechanism language."
   - type: generic
     title: "How often are ClinicalTrials.gov results first posted with major QC comments? (ctgov-major-qc-first-posting/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -695,7 +695,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-major-qc-first-posting"
-    abstract: "Preliminary, December 30, 2026, version v0.33.0. 5,820/7,881 = 73.85% of MCP-procedure-eligible ACT-like results submissions (ACT-like reconstructed from public fields, not an NLM determination; study start on or after 2017-01-18; first results submitted 2020-2023; QC-concluded) were first posted publicly with major QC comments before QC review concluded; 74.87% including still-pending submissions (proxy-based lower bound); median public-with-comments duration 49 days among QC-concluded records. Major comments concern the submitted results record, not trial quality, validity, or legal compliance; sponsor-class shares are descriptive and composition-unadjusted, not a ranking; the submission-year rise (65.85% in 2020 to 78.26% in 2023) is descriptive only, cause unidentified."
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. 5,820/7,881 = 73.85% of MCP-procedure-eligible ACT-like results submissions (ACT-like reconstructed from public fields, not an NLM determination; study start on or after 2017-01-18; first results submitted 2020-2023; QC-concluded) were first posted publicly with major QC comments before QC review concluded; 74.87% including still-pending submissions (proxy-based lower bound); median public-with-comments duration 49 days among QC-concluded records. Major comments concern the submitted results record, not trial quality, validity, or legal compliance; sponsor-class shares are descriptive and composition-unadjusted, not a ranking; the submission-year rise (65.85% in 2020 to 78.26% in 2023) is descriptive only, cause unidentified."
   - type: generic
             title: "NHANES self-reported COPD label depends on how many prompts were asked, adults 20+, 2013-18 (copd-prompt-ladder/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
             authors:
@@ -703,7 +703,7 @@ references:
                 given-names: Tanmay
             year: 2026
             url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/copd-prompt-ladder"
-            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.33.0. Also: Ladder is headline; era contrast period-confounded; census bounded search-selected sample."
+            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.36.0. Also: Ladder is headline; era contrast period-confounded; census bounded search-selected sample."
         
   - type: generic
     title: "Cervical screening: self-collected HPV test, repeat in 3 years or 5? (US interval pool)"
@@ -711,5 +711,13 @@ references:
       - family-names: Patil
         given-names: Tanmay
     year: 2026
-    version: "v0.34.0"
+    version: "v0.36.0"
     notes: "Preliminary, not peer-reviewed. Self-collected hrHPV repeat interval q3y (ACS 2025, Enduring Consensus 2025, ACOG 2026 conditional) vs q5y (USPSTF Dec 2024 draft, not final; HRSA/WPSI by framework placement, effective plan years 2027, with a not-more-than-once-every-3-years floor so q3y is within covered frequency) implies 1.67x steady-state annual test volume. Hysterectomy-excluded pool women 30-65 = 63.8M (SE 4.3M, NHANES Aug 2021-Aug 2023); 100%-uptake ceiling 12.8M/yr q5y vs 21.3M/yr q3y, difference +8.5M/yr (+67%, ceiling only, not a forecast); realistic-share scenarios +0.6/+1.6/+2.4M/yr at 10/25/37.4% self-collection share (illustrative, mixed denominators stated). Payer criteria found are q5y or silent (documents, not covered lives). Not a safety claim; neither interval recommended here."
+  - type: generic
+    title: "NHANES chemistry-analyzer splice: stated bridging-adjustment uptake in a convenience census of 2017-spanning papers (chemistry-analyzer-splice/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/chemistry-analyzer-splice"
+    abstract: "Preliminary, December 30, 2026, version v0.36.0. Stated CDC bridging adjustment 1/20 codable papers; no stated handling 15/20 (second coder 17/20 analyte-specific). Convenience census; per-paper conclusions untested; not corrected prevalence. No priority claim."
