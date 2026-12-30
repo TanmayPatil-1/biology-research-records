@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 137 records (16 Settled, 121 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 138 records (16 Settled, 122 Preliminary)](README.md)
 
-Version v0.82.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.83.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-137 records by Tanmay Patil (16 Settled, 121 Preliminary; Settled is not peer review), made with
+138 records by Tanmay Patil (16 Settled, 122 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 121 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 122 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 121 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 122 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 121 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 122 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 121 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 122 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -772,3 +772,5 @@ public datasets and registries, not clinical guidance.
 - [ctgov-arm-title-join-cost](ctgov-arm-title-join-cost/) — Preliminary. In 80,410 ClinicalTrials.gov trials with posted results and both protocol arms and participant-flow groups (2026-12-30 snapshot), arm title sets matched flow title sets exactly in 36.5% as written and 60.5% after case/punctuation/spacing normalization; normalized-exact or same-count fuzzy (word-overlap ≥0.5) still left 25,607 (31.8%) unjoined by that procedure, including all 10,904 different-count trials where regrouping may be legitimate — failure of the stated procedure, not proof arms cannot be joined, and join-cost/missing-identifier only, never sponsor error or non-compliance. Set-exact-but-reordered trials (2,097; 4.3% of 48,672 set-exact same-count) would be misassigned by a positional join; modeled positional-join exposure ~7,826 (9.7%) using pooled AI-coded MATERIAL share 55/200 same-count mismatches (AI-vs-rule, same-count kappa 0.655, human second coder owed, MATERIAL includes title-indeterminable). No peer-reviewed wrong published number demonstrated; title inconsistency previously documented (Shi & Du 2024; Yazdani et al. 2025), census quantification search-bounded.
 
 - [benzodiazepine-boxed-harmonization-lag](benzodiazepine-boxed-harmonization-lag/) — Preliminary. Harmonized-2020 boxed text in 414/496 label documents for 11 core benzodiazepine generics (clobazam outside frame); residue 82/496 concentrated in repackager documents (77/370) vs original packagers (5/126), top-4 repackagers 62/82; dependence language elsewhere 81/82; documents not patients, absence not by itself named-holder noncompliance.
+
+- [methyl-salicylate-burn-warning](methyl-salicylate-burn-warning/) — Preliminary. 122/332 OTC topical methyl salicylate label documents carry neither serious-burn language nor a heat prohibition; hand-adjudicated serious-burn naming 13/332, 12/251 in the high-concentration stratum; monograph M017 requires neither, so absence is not noncompliance; documents not users.

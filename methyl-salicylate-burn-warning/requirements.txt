@@ -1,0 +1,3 @@
+# Percentages: Python 3 standard library only.
+# Figure: matplotlib
+matplotlib>=3.5

@@ -1,0 +1,12 @@
+stratum,numerator,denominator,note
+neither_serious_burn_nor_heat_headline,122,332,residual headline; documents not users; absence not noncompliance
+serious_burn_risk_naming_hand_adjudicated,13,332,14 strict phrase minus 1 pre-existing-burn false positive
+serious_burn_high_concentration,12,251,>10% methyl salicylate and/or >3% menthol
+serious_burn_low_concentration,1,65,both low
+heat_prohibition_substitute,210,332,extra-monograph voluntary language; never quote as burn warning
+salicylate_allergy_alert,70,332,
+burn_blister_outcome_naming_short_of_serious,33,332,absence is not no-burn-language
+dailymed_relocation_rescue,0,40,positive controls 14/14
+companion_menthol_no_methyl,88,1186,class-wide; never pooled
+companion_capsaicin_no_methyl,8,158,class-wide; never pooled
+ndc_listed,332,332,listed not dispensing
