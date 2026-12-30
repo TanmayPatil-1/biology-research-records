@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this component record, with its Preliminary status and the commit you read. Settled is not peer review; status does not transfer through citation, grouping, or linking."
+title: "CDC Heart/Stroke Atlas county rates exist for 99.4% of counties for White adults but 3.1% for Native Hawaiian/Pacific Islander adults - an availability census, not a mortality disparity"
+authors:
+  - family-names: "Patil"
+    given-names: "Tanmay"
+date-released: "2026-12-30"
+url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/heart-stroke-atlas-county-rate-availability"
+license: "CC-BY-4.0"
+# Code is MIT (LICENSE-MIT); notes/figures/derived aggregates CC BY 4.0.
+# No DOI assigned. Version/tag to be set by the publish lane.

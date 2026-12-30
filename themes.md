@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 129 records (16 Settled, 113 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 130 records (16 Settled, 114 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 129 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 113 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 130 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 114 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 113 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 114 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -472,7 +472,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 113 Preliminary; Settled is not
+carry their own status (16 Settled, 114 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -482,12 +482,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 113 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 114 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.73.0. Guide page (records cited are 16 Settled, 113 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.74.0. Guide page (records cited are 16 Settled, 114 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -603,3 +603,5 @@ record — not this synthesis — for any specific figure.
 - **[esc-2024-bp-labels-us-nhanes](esc-2024-bp-labels-us-nhanes/)** — Preliminary. NHANES 2021-2023 adults 20+, single-visit BP: ESC 2024 elevated 57.24%, US-normal-but-ESC-elevated slice 20.59pp, drug-consideration single-visit scenario range 2.30-15.65pp (before confirmation/lifestyle) - a label census, not treatment need or hypertension prevalence.
 
 - **[cdc-cdi-snapshot-splice](cdc-cdi-snapshot-splice/)** — Preliminary. Snapshot splice, Preliminary, 2026-12-30 retrieval: CDC CDI table hksd-2xuw (398,793 rows, 108 questions/19 topics in-table; CDC descriptions conflict at 115 indicators and 113 measures/21 topics, unresolved) contains a different indicator set each year — 2015-2017 only 7 cancer questions/1 topic, 2019 85 questions/18 topics, 2023 48 questions/14 topics with no NVSS-source rows (also absent 2015-2018); missing values (null DataValue) 16.4% to 35.1%; OVERALL stratum only 9.6% of rows. All-rows year averages/state rankings are confounded by which indicators were loaded, in unknown proportion (no decomposition run) — not a health-change estimate. Not a CDC error claim: source cycles explain the splice and CDC 2024 refresh paper warns to exercise caution comparing same-indicator estimates over time, but no per-year universe table is published. Uptake census 9 codable public re-uses (convenience sample, older extracts/vintages): naive pooling 3/9, restrict 6/9 (one restrict item no recorded URL; dropping it 3/8); unstated uncodable, not misuse. Independent fresh rerun MATCH exact; attacker 21/30 conditional. No priority claim.
+
+- **[heart-stroke-atlas-county-rate-availability](heart-stroke-atlas-county-rate-availability/)** — Preliminary. CDC Atlas 2022-24, adults 35+, 3,142 counties (50+DC): heart county rate exists for 99.4% of counties (White) vs 3.1% (NHPI), but all-age population coverage (matched 50+DC counties, territories excluded) is >=97% for Black/Hispanic/Asian vs 61.1% NHPI / 75.2% AIAN - an availability census, not a mortality disparity.

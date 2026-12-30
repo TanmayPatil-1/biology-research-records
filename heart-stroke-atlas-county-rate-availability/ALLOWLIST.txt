@@ -1,0 +1,24 @@
+# Allowlist for heart-stroke-atlas-county-rate-availability — every file that ships, named one by one.
+# Build the payload from this list only; never sweep a working tree.
+README.md
+CHANGELOG.md
+DATA_PROVENANCE.md
+SCREEN_LOG.md
+ALLOWLIST.txt
+CITATION.cff
+LICENSE-MIT
+LICENSE-CC-BY-4.0
+reproduce.sh
+requirements.txt
+.gitignore
+ACCESSIBILITY.md
+GATES.md
+INDEX-LINE.md
+code/reproduce.py
+code/figures.py
+data/README.txt
+figures/fig1_availability_vs_coverage.png
+results/availability_by_window.csv
+results/population_weighted.csv
+results/sensitivity_50dc.csv
+results/figure_data.csv
