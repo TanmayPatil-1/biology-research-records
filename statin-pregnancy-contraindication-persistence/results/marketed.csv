@@ -1,0 +1,9 @@
+substance,n,residue,residue_m1,residue_not_m1,residue_m1_c2_repack,residue_m1_c2_original,residue_m1_labelers,residue_m2_certified,residue_m3_ob_app_rx,residue_m4_eff2024plus
+atorvastatin,261,39,39,0,36,3,10,39,36,22
+fluvastatin,11,7,7,0,5,2,3,7,7,6
+lovastatin,55,55,55,0,51,4,19,55,55,45
+pitavastatin,15,0,0,0,0,0,0,0,0,0
+pravastatin,119,31,31,0,30,1,10,30,31,24
+rosuvastatin,175,42,42,0,41,1,7,42,42,17
+simvastatin,111,21,21,0,21,0,7,21,21,11
+ALL,747,195,195,0,184,11,29,194,192,125

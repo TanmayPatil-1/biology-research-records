@@ -1,0 +1,2710 @@
+{
+ "fetched_utc": "2026-12-30T16:12:37.408741+00:00",
+ "openfda_meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-12-29",
+  "results": {
+   "skip": 0,
+   "limit": 1,
+   "total": 111
+  }
+ },
+ "count_census": {
+  "atorvastatin": {
+   "variants": {
+    "ATORVASTATIN CALCIUM": 246,
+    "ATORVASTATIN CALCIUM, FILM COATED": 15,
+    "AMLODIPINE AND ATORVASTATIN": 14,
+    "AMLODIPINE BESYLATE AND ATORVASTATIN CALCIUM": 1
+   },
+   "single": [
+    "ATORVASTATIN CALCIUM",
+    "ATORVASTATIN CALCIUM, FILM COATED"
+   ],
+   "combo": [
+    "AMLODIPINE AND ATORVASTATIN",
+    "AMLODIPINE BESYLATE AND ATORVASTATIN CALCIUM"
+   ],
+   "n": 261,
+   "residue": 39,
+   "whole_updated": 221,
+   "both": 0,
+   "catX": 6,
+   "origpack_exists": 227,
+   "residue_origpack": 36,
+   "dedup_setids": 261,
+   "neither": 1,
+   "combo_n": 15,
+   "combo_residue": 1
+  },
+  "fluvastatin": {
+   "variants": {
+    "FLUVASTATIN": 7,
+    "FLUVASTATIN SODIUM": 4
+   },
+   "single": [
+    "FLUVASTATIN",
+    "FLUVASTATIN SODIUM"
+   ],
+   "combo": [],
+   "n": 11,
+   "residue": 7,
+   "whole_updated": 4,
+   "both": 0,
+   "catX": 7,
+   "origpack_exists": 5,
+   "residue_origpack": 5,
+   "dedup_setids": 11,
+   "neither": 0
+  },
+  "lovastatin": {
+   "variants": {
+    "LOVASTATIN": 55
+   },
+   "single": [
+    "LOVASTATIN"
+   ],
+   "combo": [],
+   "n": 55,
+   "residue": 55,
+   "whole_updated": 0,
+   "both": 0,
+   "catX": 55,
+   "origpack_exists": 51,
+   "residue_origpack": 51,
+   "dedup_setids": 55,
+   "neither": 0
+  },
+  "pitavastatin": {
+   "variants": {
+    "PITAVASTATIN CALCIUM": 10,
+    "PITAVASTATIN": 3,
+    "PITAVASTATIN MAGNESIUM": 2
+   },
+   "single": [
+    "PITAVASTATIN CALCIUM",
+    "PITAVASTATIN",
+    "PITAVASTATIN MAGNESIUM"
+   ],
+   "combo": [],
+   "n": 15,
+   "residue": 0,
+   "whole_updated": 13,
+   "both": 0,
+   "catX": 0,
+   "origpack_exists": 2,
+   "residue_origpack": 0,
+   "dedup_setids": 15,
+   "neither": 2
+  },
+  "pravastatin": {
+   "variants": {
+    "PRAVASTATIN SODIUM": 119
+   },
+   "single": [
+    "PRAVASTATIN SODIUM"
+   ],
+   "combo": [],
+   "n": 119,
+   "residue": 31,
+   "whole_updated": 87,
+   "both": 0,
+   "catX": 1,
+   "origpack_exists": 100,
+   "residue_origpack": 30,
+   "dedup_setids": 119,
+   "neither": 1
+  },
+  "rosuvastatin": {
+   "variants": {
+    "ROSUVASTATIN CALCIUM": 133,
+    "ROSUVASTATIN": 43
+   },
+   "single": [
+    "ROSUVASTATIN CALCIUM",
+    "ROSUVASTATIN"
+   ],
+   "combo": [],
+   "n": 175,
+   "residue": 42,
+   "whole_updated": 133,
+   "both": 0,
+   "catX": 0,
+   "origpack_exists": 148,
+   "residue_origpack": 41,
+   "dedup_setids": 175,
+   "neither": 0
+  },
+  "simvastatin": {
+   "variants": {
+    "SIMVASTATIN": 111,
+    "EZETIMIBE AND SIMVASTATIN": 9
+   },
+   "single": [
+    "SIMVASTATIN"
+   ],
+   "combo": [
+    "EZETIMIBE AND SIMVASTATIN"
+   ],
+   "n": 111,
+   "residue": 21,
+   "whole_updated": 90,
+   "both": 0,
+   "catX": 21,
+   "origpack_exists": 101,
+   "residue_origpack": 21,
+   "dedup_setids": 111,
+   "neither": 0,
+   "combo_n": 9,
+   "combo_residue": 3
+  }
+ },
+ "doc_total": {
+  "n": 747,
+  "residue": 195,
+  "updated": 548,
+  "neither": 4,
+  "both": 0,
+  "catX": 90,
+  "residue_m1": 195,
+  "residue_m2": 194,
+  "residue_m3": 192,
+  "residue_m4": 125,
+  "n_m1": 747,
+  "residue_labelers_m1": 29,
+  "residue_labeler_codes_m1": 30
+ },
+ "by_substance": {
+  "atorvastatin": {
+   "n": 261,
+   "residue": 39,
+   "updated": 221,
+   "neither": 1,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 39,
+   "residue_m2": 39,
+   "residue_m3": 36,
+   "residue_m4": 22,
+   "n_m1": 261,
+   "residue_labelers_m1": 10,
+   "residue_labeler_codes_m1": 9
+  },
+  "fluvastatin": {
+   "n": 11,
+   "residue": 7,
+   "updated": 4,
+   "neither": 0,
+   "both": 0,
+   "catX": 7,
+   "residue_m1": 7,
+   "residue_m2": 7,
+   "residue_m3": 7,
+   "residue_m4": 6,
+   "n_m1": 11,
+   "residue_labelers_m1": 3,
+   "residue_labeler_codes_m1": 5
+  },
+  "lovastatin": {
+   "n": 55,
+   "residue": 55,
+   "updated": 0,
+   "neither": 0,
+   "both": 0,
+   "catX": 55,
+   "residue_m1": 55,
+   "residue_m2": 55,
+   "residue_m3": 55,
+   "residue_m4": 45,
+   "n_m1": 55,
+   "residue_labelers_m1": 19,
+   "residue_labeler_codes_m1": 22
+  },
+  "pitavastatin": {
+   "n": 15,
+   "residue": 0,
+   "updated": 13,
+   "neither": 2,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 15,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  "pravastatin": {
+   "n": 119,
+   "residue": 31,
+   "updated": 87,
+   "neither": 1,
+   "both": 0,
+   "catX": 1,
+   "residue_m1": 31,
+   "residue_m2": 30,
+   "residue_m3": 31,
+   "residue_m4": 24,
+   "n_m1": 119,
+   "residue_labelers_m1": 10,
+   "residue_labeler_codes_m1": 11
+  },
+  "rosuvastatin": {
+   "n": 175,
+   "residue": 42,
+   "updated": 133,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 42,
+   "residue_m2": 42,
+   "residue_m3": 42,
+   "residue_m4": 17,
+   "n_m1": 175,
+   "residue_labelers_m1": 7,
+   "residue_labeler_codes_m1": 8
+  },
+  "simvastatin": {
+   "n": 111,
+   "residue": 21,
+   "updated": 90,
+   "neither": 0,
+   "both": 0,
+   "catX": 21,
+   "residue_m1": 21,
+   "residue_m2": 21,
+   "residue_m3": 21,
+   "residue_m4": 11,
+   "n_m1": 111,
+   "residue_labelers_m1": 7,
+   "residue_labeler_codes_m1": 8
+  }
+ },
+ "c1_name_proxy": {
+  "R": {
+   "n": 576,
+   "residue": 185,
+   "updated": 391,
+   "neither": 0,
+   "both": 0,
+   "catX": 84,
+   "residue_m1": 185,
+   "residue_m2": 184,
+   "residue_m3": 182,
+   "residue_m4": 121,
+   "n_m1": 576,
+   "residue_labelers_m1": 21,
+   "residue_labeler_codes_m1": 23
+  },
+  "D": {
+   "n": 46,
+   "residue": 0,
+   "updated": 46,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 46,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  "O": {
+   "n": 125,
+   "residue": 10,
+   "updated": 111,
+   "neither": 4,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 10,
+   "residue_m2": 10,
+   "residue_m3": 10,
+   "residue_m4": 4,
+   "n_m1": 125,
+   "residue_labelers_m1": 8,
+   "residue_labeler_codes_m1": 7
+  }
+ },
+ "c2_source_ndc": {
+  "R": {
+   "n": 634,
+   "residue": 184,
+   "updated": 450,
+   "neither": 0,
+   "both": 0,
+   "catX": 84,
+   "residue_m1": 184,
+   "residue_m2": 183,
+   "residue_m3": 181,
+   "residue_m4": 120,
+   "n_m1": 634,
+   "residue_labelers_m1": 20,
+   "residue_labeler_codes_m1": 22
+  },
+  "O": {
+   "n": 113,
+   "residue": 11,
+   "updated": 98,
+   "neither": 4,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 11,
+   "residue_m2": 11,
+   "residue_m3": 11,
+   "residue_m4": 5,
+   "n_m1": 113,
+   "residue_labelers_m1": 9,
+   "residue_labeler_codes_m1": 8
+  }
+ },
+ "c3_exact": {
+  "holder": {
+   "n": 60,
+   "residue": 5,
+   "updated": 53,
+   "neither": 2,
+   "both": 0,
+   "catX": 5,
+   "residue_m1": 5,
+   "residue_m2": 5,
+   "residue_m3": 5,
+   "residue_m4": 3,
+   "n_m1": 60,
+   "residue_labelers_m1": 4,
+   "residue_labeler_codes_m1": 4
+  },
+  "nonholder": {
+   "n": 687,
+   "residue": 190,
+   "updated": 495,
+   "neither": 2,
+   "both": 0,
+   "catX": 85,
+   "residue_m1": 190,
+   "residue_m2": 189,
+   "residue_m3": 187,
+   "residue_m4": 122,
+   "n_m1": 687,
+   "residue_labelers_m1": 25,
+   "residue_labeler_codes_m1": 26
+  }
+ },
+ "c3_alias": {
+  "holder": {
+   "n": 68,
+   "residue": 6,
+   "updated": 60,
+   "neither": 2,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 6,
+   "residue_m2": 6,
+   "residue_m3": 6,
+   "residue_m4": 4,
+   "n_m1": 68,
+   "residue_labelers_m1": 5,
+   "residue_labeler_codes_m1": 5
+  },
+  "nonholder": {
+   "n": 679,
+   "residue": 189,
+   "updated": 488,
+   "neither": 2,
+   "both": 0,
+   "catX": 84,
+   "residue_m1": 189,
+   "residue_m2": 188,
+   "residue_m3": 186,
+   "residue_m4": 121,
+   "n_m1": 679,
+   "residue_labelers_m1": 24,
+   "residue_labeler_codes_m1": 25
+  }
+ },
+ "crosstab_c1_c2": {
+  "R/R": {
+   "n": 575,
+   "residue": 184,
+   "updated": 391,
+   "neither": 0,
+   "both": 0,
+   "catX": 84,
+   "residue_m1": 184,
+   "residue_m2": 183,
+   "residue_m3": 181,
+   "residue_m4": 120,
+   "n_m1": 575,
+   "residue_labelers_m1": 20,
+   "residue_labeler_codes_m1": 22
+  },
+  "R/O": {
+   "n": 1,
+   "residue": 1,
+   "updated": 0,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 1,
+   "residue_m2": 1,
+   "residue_m3": 1,
+   "residue_m4": 1,
+   "n_m1": 1,
+   "residue_labelers_m1": 1,
+   "residue_labeler_codes_m1": 1
+  },
+  "D/R": {
+   "n": 32,
+   "residue": 0,
+   "updated": 32,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 32,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  "D/O": {
+   "n": 14,
+   "residue": 0,
+   "updated": 14,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 14,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  "O/R": {
+   "n": 27,
+   "residue": 0,
+   "updated": 27,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 27,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  "O/O": {
+   "n": 98,
+   "residue": 10,
+   "updated": 84,
+   "neither": 4,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 10,
+   "residue_m2": 10,
+   "residue_m3": 10,
+   "residue_m4": 4,
+   "n_m1": 98,
+   "residue_labelers_m1": 8,
+   "residue_labeler_codes_m1": 7
+  }
+ },
+ "crosstab_c2_c3alias": {
+  "R/holder": {
+   "n": 1,
+   "residue": 0,
+   "updated": 1,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 1,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  "R/nonholder": {
+   "n": 633,
+   "residue": 184,
+   "updated": 449,
+   "neither": 0,
+   "both": 0,
+   "catX": 84,
+   "residue_m1": 184,
+   "residue_m2": 183,
+   "residue_m3": 181,
+   "residue_m4": 120,
+   "n_m1": 633,
+   "residue_labelers_m1": 20,
+   "residue_labeler_codes_m1": 22
+  },
+  "O/holder": {
+   "n": 67,
+   "residue": 6,
+   "updated": 59,
+   "neither": 2,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 6,
+   "residue_m2": 6,
+   "residue_m3": 6,
+   "residue_m4": 4,
+   "n_m1": 67,
+   "residue_labelers_m1": 5,
+   "residue_labeler_codes_m1": 5
+  },
+  "O/nonholder": {
+   "n": 46,
+   "residue": 5,
+   "updated": 39,
+   "neither": 2,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 5,
+   "residue_m2": 5,
+   "residue_m3": 5,
+   "residue_m4": 1,
+   "n_m1": 46,
+   "residue_labelers_m1": 4,
+   "residue_labeler_codes_m1": 3
+  }
+ },
+ "discord_c1O_c2R": {
+  "QPharma, Inc.": 7,
+  "St. Mary's Medical Park Pharmacy": 6,
+  "Redpharm Drug": 4,
+  "Major Pharmaceuticals": 3,
+  "Kesin Pharma Corporation": 1,
+  "Asclemed USA, Inc.": 1,
+  "Safecor Health, LLC": 1,
+  "Mylan Institutional Inc.": 1,
+  "AvKARE": 1,
+  "Safecor Health LLC": 1,
+  "QPharma, Inc": 1
+ },
+ "discord_c1R_c2O": {
+  "PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS": 1
+ },
+ "discord_c1D_c2": {
+  "R": {
+   "Coupler LLC": 21,
+   "Cardinal Health 107, LLC": 11
+  },
+  "O": {
+   "NorthStar RxLLC": 5,
+   "Quallent Pharmaceuticals Health LLC": 4,
+   "Quallent": 2,
+   "NORTHSTAR RX LLC": 1,
+   "NorthStar Rx, LLC": 1,
+   "NorthStar Rx LLC": 1
+  }
+ },
+ "c2O_c3nonholder_names": {
+  "NorthStar RxLLC": 5,
+  "Quallent Pharmaceuticals Health LLC": 4,
+  "Dr. Reddy's Laboratories Inc": 2,
+  "Dr. Reddy's Laboratories Limited": 2,
+  "Rising Pharma Holdings, Inc.": 2,
+  "Novadoz Pharmaceuticals LLC": 2,
+  "Quallent": 2,
+  "XLCare Pharmaceuticals Inc.": 2,
+  "Teva Pharmaceuticals, Inc.": 2,
+  "Westminster Pharmaceuticals, LLC": 2,
+  "Radha Pharmaceuticals, Inc.": 1,
+  "Cipla USA Inc.,": 1,
+  "NORTHSTAR RX LLC": 1,
+  "NIVAGEN PHARMACEUTICALS, INC.": 1,
+  "Lifestar Pharma LLC": 1,
+  "Lannett Company, Inc.": 1,
+  "Upsher-Smith Laboratories, LLC": 1,
+  "Zydus Lifesciences Limited": 1,
+  "Lupin Pharmaceuticals, Inc.": 1,
+  "Havix Group Inc d-b-a Aavis Pharmaceuticals": 1,
+  "CIPLA USA INC.": 1,
+  "Dr.Reddy's Laboratories Limited": 1,
+  "Teva Pharmaceuticals USA, Inc.": 1,
+  "Amici Pharma, Inc.": 1,
+  "HEC Pharm USA Inc.": 1,
+  "Cranbury Pharmaceuticals, LLC": 1,
+  "TORRENT PHARMACEUTICALS LIMITED": 1,
+  "AiPing Pharmaceutical, Inc.": 1,
+  "PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS": 1,
+  "NorthStar Rx, LLC": 1,
+  "NorthStar Rx LLC": 1
+ },
+ "c2R_c3holder_names": {
+  "Mylan Institutional Inc.": 1
+ },
+ "residue_c2O_docs": [
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Cipla USA Inc.,",
+   "apps": [
+    "ANDA205519"
+   ],
+   "effective": "20180313",
+   "generic": [
+    "ATORVASTATIN CALCIUM"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET, FILM COATED"
+   ],
+   "c1": "O",
+   "c3_alias": false
+  },
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Dr. Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA202357"
+   ],
+   "effective": "20201130",
+   "generic": [
+    "ATORVASTATIN CALCIUM"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": false
+  },
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Dr. Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA091650"
+   ],
+   "effective": "20210620",
+   "generic": [
+    "ATORVASTATIN CALCIUM"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": false
+  },
+  {
+   "substance": "fluvastatin",
+   "manufacturer": "Teva Pharmaceuticals USA, Inc.",
+   "apps": [
+    "ANDA078407"
+   ],
+   "effective": "20250421",
+   "generic": [
+    "FLUVASTATIN"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "CAPSULE"
+   ],
+   "c1": "O",
+   "c3_alias": true
+  },
+  {
+   "substance": "fluvastatin",
+   "manufacturer": "Mylan Pharmaceuticals Inc.",
+   "apps": [
+    "ANDA090595"
+   ],
+   "effective": "20200820",
+   "generic": [
+    "FLUVASTATIN"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "CAPSULE"
+   ],
+   "c1": "O",
+   "c3_alias": true
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "Carlsbad Technology, Inc.",
+   "apps": [
+    "ANDA075991"
+   ],
+   "effective": "20250107",
+   "generic": [
+    "LOVASTATIN"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": true
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "Teva Pharmaceuticals USA, Inc.",
+   "apps": [
+    "ANDA075551"
+   ],
+   "effective": "20200801",
+   "generic": [
+    "LOVASTATIN"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": true
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "BluePoint Laboratories",
+   "apps": [
+    "ANDA078296"
+   ],
+   "effective": "20261007",
+   "generic": [
+    "LOVASTATIN"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": true
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "Lupin Pharmaceuticals, Inc.",
+   "apps": [
+    "ANDA078296"
+   ],
+   "effective": "20261103",
+   "generic": [
+    "LOVASTATIN"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": true
+  },
+  {
+   "substance": "pravastatin",
+   "manufacturer": "Dr.Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA076714"
+   ],
+   "effective": "20181121",
+   "generic": [
+    "PRAVASTATIN SODIUM"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "O",
+   "c3_alias": false
+  },
+  {
+   "substance": "rosuvastatin",
+   "manufacturer": "PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS",
+   "apps": [
+    "ANDA207752"
+   ],
+   "effective": "20250108",
+   "generic": [
+    "ROSUVASTATIN CALCIUM"
+   ],
+   "m1": true,
+   "m2": true,
+   "m3_app_marketed": true,
+   "ndc_forms": [
+    "TABLET"
+   ],
+   "c1": "R",
+   "c3_alias": false
+  }
+ ],
+ "residue_c1O_docs": [
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Cipla USA Inc.,",
+   "apps": [
+    "ANDA205519"
+   ],
+   "effective": "20180313",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Dr. Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA202357"
+   ],
+   "effective": "20201130",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Dr. Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA091650"
+   ],
+   "effective": "20210620",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "fluvastatin",
+   "manufacturer": "Teva Pharmaceuticals USA, Inc.",
+   "apps": [
+    "ANDA078407"
+   ],
+   "effective": "20250421",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "fluvastatin",
+   "manufacturer": "Mylan Pharmaceuticals Inc.",
+   "apps": [
+    "ANDA090595"
+   ],
+   "effective": "20200820",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "Carlsbad Technology, Inc.",
+   "apps": [
+    "ANDA075991"
+   ],
+   "effective": "20250107",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "Teva Pharmaceuticals USA, Inc.",
+   "apps": [
+    "ANDA075551"
+   ],
+   "effective": "20200801",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "BluePoint Laboratories",
+   "apps": [
+    "ANDA078296"
+   ],
+   "effective": "20261007",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "lovastatin",
+   "manufacturer": "Lupin Pharmaceuticals, Inc.",
+   "apps": [
+    "ANDA078296"
+   ],
+   "effective": "20261103",
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "pravastatin",
+   "manufacturer": "Dr.Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA076714"
+   ],
+   "effective": "20181121",
+   "m1": true,
+   "c2": "O"
+  }
+ ],
+ "neither_docs": [
+  {
+   "substance": "atorvastatin",
+   "manufacturer": "Zydus Lifesciences Limited",
+   "apps": [
+    "ANDA206536"
+   ],
+   "effective": "20250530",
+   "generic": [
+    "ATORVASTATIN CALCIUM"
+   ],
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "pitavastatin",
+   "manufacturer": "Zydus Lifesciences Limited",
+   "apps": [
+    "ANDA206047"
+   ],
+   "effective": "20241203",
+   "generic": [
+    "PITAVASTATIN CALCIUM"
+   ],
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "pitavastatin",
+   "manufacturer": "Zydus Lifesciences Limited",
+   "apps": [
+    "NDA208379"
+   ],
+   "effective": "20240814",
+   "generic": [
+    "PITAVASTATIN MAGNESIUM"
+   ],
+   "m1": true,
+   "c2": "O"
+  },
+  {
+   "substance": "pravastatin",
+   "manufacturer": "Havix Group Inc d-b-a Aavis Pharmaceuticals",
+   "apps": [
+    "ANDA077491"
+   ],
+   "effective": "20261106",
+   "generic": [
+    "PRAVASTATIN SODIUM"
+   ],
+   "m1": true,
+   "c2": "O"
+  }
+ ],
+ "marketed": {
+  "atorvastatin": {
+   "n": 261,
+   "residue": 39,
+   "n_m1": 261,
+   "residue_m1": 39,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 36,
+   "residue_m1_c2O": 3,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 39,
+   "residue_m3": 36,
+   "residue_m4": 22,
+   "residue_m1_labelers": 10,
+   "residue_m1_labeler_codes": 9,
+   "residue_pkg_marketed": 118,
+   "residue_pkg_joined": 118,
+   "residue_pkg_total": 118,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "fluvastatin": {
+   "n": 11,
+   "residue": 7,
+   "n_m1": 11,
+   "residue_m1": 7,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 5,
+   "residue_m1_c2O": 2,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 7,
+   "residue_m3": 7,
+   "residue_m4": 6,
+   "residue_m1_labelers": 3,
+   "residue_m1_labeler_codes": 5,
+   "residue_pkg_marketed": 13,
+   "residue_pkg_joined": 13,
+   "residue_pkg_total": 13,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "lovastatin": {
+   "n": 55,
+   "residue": 55,
+   "n_m1": 55,
+   "residue_m1": 55,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 51,
+   "residue_m1_c2O": 4,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 55,
+   "residue_m3": 55,
+   "residue_m4": 45,
+   "residue_m1_labelers": 19,
+   "residue_m1_labeler_codes": 22,
+   "residue_pkg_marketed": 192,
+   "residue_pkg_joined": 192,
+   "residue_pkg_total": 204,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "pitavastatin": {
+   "n": 15,
+   "residue": 0,
+   "n_m1": 15,
+   "residue_m1": 0,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 0,
+   "residue_m1_c2O": 0,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "residue_m1_labelers": 0,
+   "residue_m1_labeler_codes": 0,
+   "residue_pkg_marketed": 0,
+   "residue_pkg_joined": 0,
+   "residue_pkg_total": 0,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "pravastatin": {
+   "n": 119,
+   "residue": 31,
+   "n_m1": 119,
+   "residue_m1": 31,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 30,
+   "residue_m1_c2O": 1,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 30,
+   "residue_m3": 31,
+   "residue_m4": 24,
+   "residue_m1_labelers": 10,
+   "residue_m1_labeler_codes": 11,
+   "residue_pkg_marketed": 81,
+   "residue_pkg_joined": 81,
+   "residue_pkg_total": 93,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "rosuvastatin": {
+   "n": 175,
+   "residue": 42,
+   "n_m1": 175,
+   "residue_m1": 42,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 41,
+   "residue_m1_c2O": 1,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 42,
+   "residue_m3": 42,
+   "residue_m4": 17,
+   "residue_m1_labelers": 7,
+   "residue_m1_labeler_codes": 8,
+   "residue_pkg_marketed": 154,
+   "residue_pkg_joined": 154,
+   "residue_pkg_total": 157,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "simvastatin": {
+   "n": 111,
+   "residue": 21,
+   "n_m1": 111,
+   "residue_m1": 21,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 21,
+   "residue_m1_c2O": 0,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 21,
+   "residue_m3": 21,
+   "residue_m4": 11,
+   "residue_m1_labelers": 7,
+   "residue_m1_labeler_codes": 8,
+   "residue_pkg_marketed": 69,
+   "residue_pkg_joined": 69,
+   "residue_pkg_total": 69,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  },
+  "ALL": {
+   "n": 747,
+   "residue": 195,
+   "n_m1": 747,
+   "residue_m1": 195,
+   "residue_not_m1": 0,
+   "residue_m1_c2R": 184,
+   "residue_m1_c2O": 11,
+   "residue_notm1_c2R": 0,
+   "residue_notm1_c2O": 0,
+   "residue_m2": 194,
+   "residue_m3": 192,
+   "residue_m4": 125,
+   "residue_m1_labelers": 29,
+   "residue_m1_labeler_codes": 30,
+   "residue_pkg_marketed": 627,
+   "residue_pkg_joined": 627,
+   "residue_pkg_total": 654,
+   "ndc_unjoined_docs": 0,
+   "residue_ndc_unjoined": 0,
+   "ob_unjoined_docs": 0
+  }
+ },
+ "residue_applications": {
+  "ANDA075551": {
+   "residue_docs": 6,
+   "ob_rows": 3,
+   "ob_types": {
+    "RX": 3
+   },
+   "applicants": [
+    "TEVA PHARMACEUTICALS USA INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "LOVASTATIN"
+   ]
+  },
+  "ANDA075991": {
+   "residue_docs": 28,
+   "ob_rows": 3,
+   "ob_types": {
+    "RX": 3
+   },
+   "applicants": [
+    "CARLSBAD TECHNOLOGY INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "LOVASTATIN"
+   ]
+  },
+  "ANDA076056": {
+   "residue_docs": 1,
+   "ob_rows": 3,
+   "ob_types": {
+    "RX": 3
+   },
+   "applicants": [
+    "AUROBINDO PHARMA USA INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "PRAVASTATIN SODIUM"
+   ]
+  },
+  "ANDA076341": {
+   "residue_docs": 10,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "APOTEX INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "PRAVASTATIN SODIUM"
+   ]
+  },
+  "ANDA076477": {
+   "residue_docs": 3,
+   "ob_rows": 4,
+   "ob_types": {
+    "DISCN": 4
+   },
+   "applicants": [
+    "SUN PHARMACEUTICAL INDUSTRIES LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA076714": {
+   "residue_docs": 1,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "DR REDDYS LABORATORIES INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "PRAVASTATIN SODIUM"
+   ]
+  },
+  "ANDA077691": {
+   "residue_docs": 2,
+   "ob_rows": 5,
+   "ob_types": {
+    "RX": 5
+   },
+   "applicants": [
+    "AUROBINDO PHARMA LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "SIMVASTATIN"
+   ]
+  },
+  "ANDA078034": {
+   "residue_docs": 8,
+   "ob_rows": 5,
+   "ob_types": {
+    "RX": 5
+   },
+   "applicants": [
+    "BIOCON PHARMA LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "SIMVASTATIN"
+   ]
+  },
+  "ANDA078103": {
+   "residue_docs": 3,
+   "ob_rows": 5,
+   "ob_types": {
+    "RX": 5
+   },
+   "applicants": [
+    "LUPIN LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "SIMVASTATIN"
+   ]
+  },
+  "ANDA078155": {
+   "residue_docs": 8,
+   "ob_rows": 5,
+   "ob_types": {
+    "RX": 5
+   },
+   "applicants": [
+    "ACCORD HEALTHCARE INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "SIMVASTATIN"
+   ]
+  },
+  "ANDA078296": {
+   "residue_docs": 21,
+   "ob_rows": 3,
+   "ob_types": {
+    "RX": 3
+   },
+   "applicants": [
+    "LUPIN LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "LOVASTATIN"
+   ]
+  },
+  "ANDA078407": {
+   "residue_docs": 6,
+   "ob_rows": 2,
+   "ob_types": {
+    "RX": 2
+   },
+   "applicants": [
+    "TEVA PHARMACEUTICALS USA"
+   ],
+   "forms": [
+    "CAPSULE;ORAL"
+   ],
+   "ingredients": [
+    "FLUVASTATIN SODIUM"
+   ]
+  },
+  "ANDA079170": {
+   "residue_docs": 2,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "AUROBINDO PHARMA LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA079172": {
+   "residue_docs": 2,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "GLENMARK SPECIALTY SA"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA090548": {
+   "residue_docs": 8,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "APOTEX INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA090595": {
+   "residue_docs": 1,
+   "ob_rows": 2,
+   "ob_types": {
+    "RX": 2
+   },
+   "applicants": [
+    "MYLAN PHARMACEUTICALS INC."
+   ],
+   "forms": [
+    "CAPSULE;ORAL"
+   ],
+   "ingredients": [
+    "FLUVASTATIN SODIUM"
+   ]
+  },
+  "ANDA091650": {
+   "residue_docs": 1,
+   "ob_rows": 3,
+   "ob_types": {
+    "RX": 3
+   },
+   "applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA202357": {
+   "residue_docs": 1,
+   "ob_rows": 1,
+   "ob_types": {
+    "RX": 1
+   },
+   "applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA204991": {
+   "residue_docs": 1,
+   "ob_rows": 4,
+   "ob_types": {
+    "DISCN": 4
+   },
+   "applicants": [
+    "LUPIN LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA205300": {
+   "residue_docs": 1,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "TEVA PHARMACEUTICALS USA"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA205519": {
+   "residue_docs": 5,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "SCIEGEN PHARMACEUTICALS INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA206434": {
+   "residue_docs": 10,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "ACCORD HEALTHCARE INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA206465": {
+   "residue_docs": 4,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "ALKEM LABORATORIES LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA207068": {
+   "residue_docs": 2,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "ACCORD HEALTHCARE INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "PRAVASTATIN SODIUM"
+   ]
+  },
+  "ANDA207408": {
+   "residue_docs": 3,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "CHANGZHOU PHARMACEUTICAL FACTORY"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA207616": {
+   "residue_docs": 1,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "HETERO LABS LTD UNIT V"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA207687": {
+   "residue_docs": 7,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "ACCORD HEALTHCARE INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA207752": {
+   "residue_docs": 11,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "BIOCON PHARMA LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA208898": {
+   "residue_docs": 9,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "MSN LABORATORIES PRIVATE LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ROSUVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA209288": {
+   "residue_docs": 4,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "ALKEM LABORATORIES LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA209869": {
+   "residue_docs": 17,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "BIOCON PHARMA INC"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "PRAVASTATIN SODIUM"
+   ]
+  },
+  "ANDA209912": {
+   "residue_docs": 2,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "GRAVITI PHARMACEUTICALS PRIVATE LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA211933": {
+   "residue_docs": 5,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "MSN LABORATORIES PRIVATE LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA213853": {
+   "residue_docs": 1,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "UMEDICA LABORATORIES PRIVATE LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  },
+  "ANDA214659": {
+   "residue_docs": 1,
+   "ob_rows": 4,
+   "ob_types": {
+    "RX": 4
+   },
+   "applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "forms": [
+    "TABLET;ORAL"
+   ],
+   "ingredients": [
+    "ATORVASTATIN CALCIUM"
+   ]
+  }
+ },
+ "residue_distinct_apps": 35,
+ "residue_templates": 37,
+ "anda_nda": {
+  "residue_docs_with_anda": 195,
+  "residue_docs_with_nda": 0,
+  "nda_docs": 8,
+  "nda_residue": 0
+ },
+ "formulation": [
+  {
+   "substance": "atorvastatin",
+   "ndc_dosage_form": "TABLET",
+   "n": 55,
+   "residue": 7,
+   "updated": 47,
+   "neither": 1,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 7,
+   "residue_m2": 7,
+   "residue_m3": 6,
+   "residue_m4": 5,
+   "n_m1": 55,
+   "residue_labelers_m1": 4,
+   "residue_labeler_codes_m1": 3,
+   "multi_form_docs": 1
+  },
+  {
+   "substance": "atorvastatin",
+   "ndc_dosage_form": "TABLET, COATED",
+   "n": 1,
+   "residue": 0,
+   "updated": 1,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 1,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "atorvastatin",
+   "ndc_dosage_form": "TABLET, FILM COATED",
+   "n": 206,
+   "residue": 33,
+   "updated": 173,
+   "neither": 0,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 33,
+   "residue_m2": 33,
+   "residue_m3": 30,
+   "residue_m4": 18,
+   "n_m1": 206,
+   "residue_labelers_m1": 8,
+   "residue_labeler_codes_m1": 8,
+   "multi_form_docs": 1
+  },
+  {
+   "substance": "atorvastatin",
+   "generic_variant": "ATORVASTATIN CALCIUM",
+   "n": 246,
+   "residue": 37,
+   "updated": 208,
+   "neither": 1,
+   "both": 0,
+   "catX": 6,
+   "residue_m1": 37,
+   "residue_m2": 37,
+   "residue_m3": 34,
+   "residue_m4": 20,
+   "n_m1": 246,
+   "residue_labelers_m1": 10,
+   "residue_labeler_codes_m1": 9
+  },
+  {
+   "substance": "atorvastatin",
+   "generic_variant": "ATORVASTATIN CALCIUM, FILM COATED",
+   "n": 15,
+   "residue": 2,
+   "updated": 13,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 2,
+   "residue_m2": 2,
+   "residue_m3": 2,
+   "residue_m4": 2,
+   "n_m1": 15,
+   "residue_labelers_m1": 1,
+   "residue_labeler_codes_m1": 1
+  },
+  {
+   "substance": "fluvastatin",
+   "ndc_dosage_form": "CAPSULE",
+   "n": 7,
+   "residue": 7,
+   "updated": 0,
+   "neither": 0,
+   "both": 0,
+   "catX": 7,
+   "residue_m1": 7,
+   "residue_m2": 7,
+   "residue_m3": 7,
+   "residue_m4": 6,
+   "n_m1": 7,
+   "residue_labelers_m1": 3,
+   "residue_labeler_codes_m1": 5,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "fluvastatin",
+   "ndc_dosage_form": "TABLET, EXTENDED RELEASE",
+   "n": 2,
+   "residue": 0,
+   "updated": 2,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 2,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "fluvastatin",
+   "ndc_dosage_form": "TABLET, FILM COATED, EXTENDED RELEASE",
+   "n": 2,
+   "residue": 0,
+   "updated": 2,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 2,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "fluvastatin",
+   "generic_variant": "FLUVASTATIN",
+   "n": 7,
+   "residue": 7,
+   "updated": 0,
+   "neither": 0,
+   "both": 0,
+   "catX": 7,
+   "residue_m1": 7,
+   "residue_m2": 7,
+   "residue_m3": 7,
+   "residue_m4": 6,
+   "n_m1": 7,
+   "residue_labelers_m1": 3,
+   "residue_labeler_codes_m1": 5
+  },
+  {
+   "substance": "fluvastatin",
+   "generic_variant": "FLUVASTATIN SODIUM",
+   "n": 4,
+   "residue": 0,
+   "updated": 4,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 4,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  {
+   "substance": "lovastatin",
+   "ndc_dosage_form": "TABLET",
+   "n": 55,
+   "residue": 55,
+   "updated": 0,
+   "neither": 0,
+   "both": 0,
+   "catX": 55,
+   "residue_m1": 55,
+   "residue_m2": 55,
+   "residue_m3": 55,
+   "residue_m4": 45,
+   "n_m1": 55,
+   "residue_labelers_m1": 19,
+   "residue_labeler_codes_m1": 22,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "lovastatin",
+   "generic_variant": "LOVASTATIN",
+   "n": 55,
+   "residue": 55,
+   "updated": 0,
+   "neither": 0,
+   "both": 0,
+   "catX": 55,
+   "residue_m1": 55,
+   "residue_m2": 55,
+   "residue_m3": 55,
+   "residue_m4": 45,
+   "n_m1": 55,
+   "residue_labelers_m1": 19,
+   "residue_labeler_codes_m1": 22
+  },
+  {
+   "substance": "pitavastatin",
+   "ndc_dosage_form": "TABLET",
+   "n": 4,
+   "residue": 0,
+   "updated": 3,
+   "neither": 1,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 4,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "pitavastatin",
+   "ndc_dosage_form": "TABLET, FILM COATED",
+   "n": 11,
+   "residue": 0,
+   "updated": 10,
+   "neither": 1,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 11,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "pitavastatin",
+   "generic_variant": "PITAVASTATIN",
+   "n": 3,
+   "residue": 0,
+   "updated": 3,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 3,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  {
+   "substance": "pitavastatin",
+   "generic_variant": "PITAVASTATIN CALCIUM",
+   "n": 10,
+   "residue": 0,
+   "updated": 9,
+   "neither": 1,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 10,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  {
+   "substance": "pitavastatin",
+   "generic_variant": "PITAVASTATIN MAGNESIUM",
+   "n": 2,
+   "residue": 0,
+   "updated": 1,
+   "neither": 1,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 2,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0
+  },
+  {
+   "substance": "pravastatin",
+   "ndc_dosage_form": "TABLET",
+   "n": 118,
+   "residue": 31,
+   "updated": 86,
+   "neither": 1,
+   "both": 0,
+   "catX": 1,
+   "residue_m1": 31,
+   "residue_m2": 30,
+   "residue_m3": 31,
+   "residue_m4": 24,
+   "n_m1": 118,
+   "residue_labelers_m1": 10,
+   "residue_labeler_codes_m1": 11,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "pravastatin",
+   "ndc_dosage_form": "TABLET, FILM COATED",
+   "n": 1,
+   "residue": 0,
+   "updated": 1,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 1,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "pravastatin",
+   "generic_variant": "PRAVASTATIN SODIUM",
+   "n": 119,
+   "residue": 31,
+   "updated": 87,
+   "neither": 1,
+   "both": 0,
+   "catX": 1,
+   "residue_m1": 31,
+   "residue_m2": 30,
+   "residue_m3": 31,
+   "residue_m4": 24,
+   "n_m1": 119,
+   "residue_labelers_m1": 10,
+   "residue_labeler_codes_m1": 11
+  },
+  {
+   "substance": "rosuvastatin",
+   "ndc_dosage_form": "TABLET",
+   "n": 20,
+   "residue": 3,
+   "updated": 17,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 3,
+   "residue_m2": 3,
+   "residue_m3": 3,
+   "residue_m4": 3,
+   "n_m1": 20,
+   "residue_labelers_m1": 2,
+   "residue_labeler_codes_m1": 2,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "rosuvastatin",
+   "ndc_dosage_form": "TABLET, COATED",
+   "n": 4,
+   "residue": 0,
+   "updated": 4,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 0,
+   "residue_m2": 0,
+   "residue_m3": 0,
+   "residue_m4": 0,
+   "n_m1": 4,
+   "residue_labelers_m1": 0,
+   "residue_labeler_codes_m1": 0,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "rosuvastatin",
+   "ndc_dosage_form": "TABLET, FILM COATED",
+   "n": 151,
+   "residue": 39,
+   "updated": 112,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 39,
+   "residue_m2": 39,
+   "residue_m3": 39,
+   "residue_m4": 14,
+   "n_m1": 151,
+   "residue_labelers_m1": 6,
+   "residue_labeler_codes_m1": 7,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "rosuvastatin",
+   "generic_variant": "ROSUVASTATIN",
+   "n": 43,
+   "residue": 4,
+   "updated": 39,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 4,
+   "residue_m2": 4,
+   "residue_m3": 4,
+   "residue_m4": 4,
+   "n_m1": 43,
+   "residue_labelers_m1": 3,
+   "residue_labeler_codes_m1": 3
+  },
+  {
+   "substance": "rosuvastatin",
+   "generic_variant": "ROSUVASTATIN CALCIUM",
+   "n": 133,
+   "residue": 39,
+   "updated": 94,
+   "neither": 0,
+   "both": 0,
+   "catX": 0,
+   "residue_m1": 39,
+   "residue_m2": 39,
+   "residue_m3": 39,
+   "residue_m4": 14,
+   "n_m1": 133,
+   "residue_labelers_m1": 7,
+   "residue_labeler_codes_m1": 8
+  },
+  {
+   "substance": "simvastatin",
+   "ndc_dosage_form": "TABLET, FILM COATED",
+   "n": 111,
+   "residue": 21,
+   "updated": 90,
+   "neither": 0,
+   "both": 0,
+   "catX": 21,
+   "residue_m1": 21,
+   "residue_m2": 21,
+   "residue_m3": 21,
+   "residue_m4": 11,
+   "n_m1": 111,
+   "residue_labelers_m1": 7,
+   "residue_labeler_codes_m1": 8,
+   "multi_form_docs": 0
+  },
+  {
+   "substance": "simvastatin",
+   "generic_variant": "SIMVASTATIN",
+   "n": 111,
+   "residue": 21,
+   "updated": 90,
+   "neither": 0,
+   "both": 0,
+   "catX": 21,
+   "residue_m1": 21,
+   "residue_m2": 21,
+   "residue_m3": 21,
+   "residue_m4": 11,
+   "n_m1": 111,
+   "residue_labelers_m1": 7,
+   "residue_labeler_codes_m1": 8
+  }
+ ],
+ "orange_book_forms": [
+  {
+   "substance": "atorvastatin",
+   "df_route": "SUSPENSION;ORAL",
+   "RX": 1,
+   "DISCN": 0,
+   "OTC": 0,
+   "rld_rx": 1,
+   "rld_discn": 0,
+   "rs_rx": 1,
+   "apps_rx": 1,
+   "apps_discn": 0,
+   "rld_trades": [
+    "ATORVALIQ (N213260, RX)"
+   ]
+  },
+  {
+   "substance": "atorvastatin",
+   "df_route": "TABLET;ORAL",
+   "RX": 96,
+   "DISCN": 34,
+   "OTC": 0,
+   "rld_rx": 4,
+   "rld_discn": 0,
+   "rs_rx": 1,
+   "apps_rx": 25,
+   "apps_discn": 9,
+   "rld_trades": [
+    "LIPITOR (N020702, RX)"
+   ]
+  },
+  {
+   "substance": "fluvastatin",
+   "df_route": "CAPSULE;ORAL",
+   "RX": 4,
+   "DISCN": 2,
+   "OTC": 0,
+   "rld_rx": 0,
+   "rld_discn": 2,
+   "rs_rx": 1,
+   "apps_rx": 2,
+   "apps_discn": 1,
+   "rld_trades": [
+    "LESCOL (N020261, DISCN)"
+   ]
+  },
+  {
+   "substance": "fluvastatin",
+   "df_route": "TABLET, EXTENDED RELEASE;ORAL",
+   "RX": 3,
+   "DISCN": 1,
+   "OTC": 0,
+   "rld_rx": 1,
+   "rld_discn": 0,
+   "rs_rx": 1,
+   "apps_rx": 3,
+   "apps_discn": 1,
+   "rld_trades": [
+    "LESCOL XL (N021192, RX)"
+   ]
+  },
+  {
+   "substance": "lovastatin",
+   "df_route": "TABLET, EXTENDED RELEASE;ORAL",
+   "RX": 0,
+   "DISCN": 4,
+   "OTC": 0,
+   "rld_rx": 0,
+   "rld_discn": 3,
+   "rs_rx": 0,
+   "apps_rx": 0,
+   "apps_discn": 1,
+   "rld_trades": [
+    "ALTOPREV (N021316, DISCN)"
+   ]
+  },
+  {
+   "substance": "lovastatin",
+   "df_route": "TABLET;ORAL",
+   "RX": 21,
+   "DISCN": 12,
+   "OTC": 0,
+   "rld_rx": 0,
+   "rld_discn": 3,
+   "rs_rx": 1,
+   "apps_rx": 7,
+   "apps_discn": 4,
+   "rld_trades": [
+    "MEVACOR (N019643, DISCN)"
+   ]
+  },
+  {
+   "substance": "pitavastatin",
+   "df_route": "TABLET;ORAL",
+   "RX": 29,
+   "DISCN": 4,
+   "OTC": 0,
+   "rld_rx": 5,
+   "rld_discn": 4,
+   "rs_rx": 2,
+   "apps_rx": 10,
+   "apps_discn": 2,
+   "rld_trades": [
+    "LIVALO (N022363, RX)",
+    "NIKITA (N209875, DISCN)",
+    "ZYPITAMAG (N208379, DISCN)",
+    "ZYPITAMAG (N208379, RX)"
+   ]
+  },
+  {
+   "substance": "pravastatin",
+   "df_route": "TABLET;ORAL",
+   "RX": 49,
+   "DISCN": 24,
+   "OTC": 0,
+   "rld_rx": 0,
+   "rld_discn": 4,
+   "rs_rx": 3,
+   "apps_rx": 13,
+   "apps_discn": 7,
+   "rld_trades": [
+    "PRAVACHOL (N019898, DISCN)"
+   ]
+  },
+  {
+   "substance": "rosuvastatin",
+   "df_route": "CAPSULE;ORAL",
+   "RX": 0,
+   "DISCN": 4,
+   "OTC": 0,
+   "rld_rx": 0,
+   "rld_discn": 4,
+   "rs_rx": 0,
+   "apps_rx": 0,
+   "apps_discn": 1,
+   "rld_trades": [
+    "EZALLOR SPRINKLE (N208647, DISCN)"
+   ]
+  },
+  {
+   "substance": "rosuvastatin",
+   "df_route": "TABLET;ORAL",
+   "RX": 80,
+   "DISCN": 40,
+   "OTC": 0,
+   "rld_rx": 4,
+   "rld_discn": 0,
+   "rs_rx": 1,
+   "apps_rx": 20,
+   "apps_discn": 10,
+   "rld_trades": [
+    "CRESTOR (N021366, RX)"
+   ]
+  },
+  {
+   "substance": "simvastatin",
+   "df_route": "SUSPENSION;ORAL",
+   "RX": 2,
+   "DISCN": 0,
+   "OTC": 0,
+   "rld_rx": 2,
+   "rld_discn": 0,
+   "rs_rx": 1,
+   "apps_rx": 1,
+   "apps_discn": 0,
+   "rld_trades": [
+    "FLOLIPID (N206679, RX)"
+   ]
+  },
+  {
+   "substance": "simvastatin",
+   "df_route": "TABLET, ORALLY DISINTEGRATING;ORAL",
+   "RX": 0,
+   "DISCN": 4,
+   "OTC": 0,
+   "rld_rx": 0,
+   "rld_discn": 4,
+   "rs_rx": 0,
+   "apps_rx": 0,
+   "apps_discn": 1,
+   "rld_trades": [
+    "SIMVASTATIN (N021961, DISCN)"
+   ]
+  },
+  {
+   "substance": "simvastatin",
+   "df_route": "TABLET;ORAL",
+   "RX": 53,
+   "DISCN": 31,
+   "OTC": 0,
+   "rld_rx": 4,
+   "rld_discn": 1,
+   "rs_rx": 1,
+   "apps_rx": 11,
+   "apps_discn": 7,
+   "rld_trades": [
+    "ZOCOR (N019766, DISCN)",
+    "ZOCOR (N019766, RX)"
+   ]
+  }
+ ],
+ "ndc_product_level": [
+  {
+   "substance": "atorvastatin",
+   "form": "TABLET",
+   "products_m1": 18,
+   "residue": 1,
+   "updated": 16,
+   "neither": 0,
+   "not_in_census": 1,
+   "residue_labelers": 1,
+   "products_all": 18,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 18
+   },
+   "categories": {
+    "ANDA": 18
+   }
+  },
+  {
+   "substance": "fluvastatin",
+   "form": "CAPSULE",
+   "products_m1": 9,
+   "residue": 9,
+   "updated": 0,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 3,
+   "products_all": 9,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 9
+   },
+   "categories": {
+    "ANDA": 9
+   }
+  },
+  {
+   "substance": "fluvastatin",
+   "form": "TABLET, EXTENDED RELEASE",
+   "products_m1": 2,
+   "residue": 0,
+   "updated": 2,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 0,
+   "products_all": 2,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 2
+   },
+   "categories": {
+    "NDA AUTHORIZED GENERIC": 1,
+    "NDA": 1
+   }
+  },
+  {
+   "substance": "fluvastatin",
+   "form": "TABLET, FILM COATED, EXTENDED RELEASE",
+   "products_m1": 2,
+   "residue": 0,
+   "updated": 2,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 0,
+   "products_all": 2,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 2
+   },
+   "categories": {
+    "ANDA": 2
+   }
+  },
+  {
+   "substance": "lovastatin",
+   "form": "TABLET",
+   "products_m1": 70,
+   "residue": 70,
+   "updated": 0,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 19,
+   "products_all": 70,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 70
+   },
+   "categories": {
+    "ANDA": 70
+   }
+  },
+  {
+   "substance": "pitavastatin",
+   "form": "TABLET",
+   "products_m1": 12,
+   "residue": 0,
+   "updated": 9,
+   "neither": 3,
+   "not_in_census": 0,
+   "residue_labelers": 0,
+   "products_all": 12,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 12
+   },
+   "categories": {
+    "ANDA": 12
+   }
+  },
+  {
+   "substance": "pitavastatin",
+   "form": "TABLET, FILM COATED",
+   "products_m1": 30,
+   "residue": 0,
+   "updated": 28,
+   "neither": 2,
+   "not_in_census": 0,
+   "residue_labelers": 0,
+   "products_all": 30,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 30
+   },
+   "categories": {
+    "ANDA": 23,
+    "NDA": 7
+   }
+  },
+  {
+   "substance": "pravastatin",
+   "form": "TABLET",
+   "products_m1": 177,
+   "residue": 40,
+   "updated": 134,
+   "neither": 2,
+   "not_in_census": 1,
+   "residue_labelers": 10,
+   "products_all": 177,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 177
+   },
+   "categories": {
+    "ANDA": 177
+   }
+  },
+  {
+   "substance": "pravastatin",
+   "form": "TABLET, FILM COATED",
+   "products_m1": 4,
+   "residue": 0,
+   "updated": 4,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 0,
+   "products_all": 4,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 4
+   },
+   "categories": {
+    "ANDA": 4
+   }
+  },
+  {
+   "substance": "rosuvastatin",
+   "form": "TABLET",
+   "products_m1": 35,
+   "residue": 6,
+   "updated": 29,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 2,
+   "products_all": 35,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 35
+   },
+   "categories": {
+    "ANDA": 35
+   }
+  },
+  {
+   "substance": "rosuvastatin",
+   "form": "TABLET, COATED",
+   "products_m1": 10,
+   "residue": 0,
+   "updated": 9,
+   "neither": 0,
+   "not_in_census": 1,
+   "residue_labelers": 0,
+   "products_all": 10,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 10
+   },
+   "categories": {
+    "ANDA": 10
+   }
+  },
+  {
+   "substance": "rosuvastatin",
+   "form": "TABLET, FILM COATED",
+   "products_m1": 239,
+   "residue": 43,
+   "updated": 186,
+   "neither": 0,
+   "not_in_census": 10,
+   "residue_labelers": 6,
+   "products_all": 239,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 239
+   },
+   "categories": {
+    "NDA": 4,
+    "ANDA": 235
+   }
+  },
+  {
+   "substance": "simvastatin",
+   "form": "TABLET, FILM COATED",
+   "products_m1": 159,
+   "residue": 26,
+   "updated": 128,
+   "neither": 0,
+   "not_in_census": 5,
+   "residue_labelers": 7,
+   "products_all": 159,
+   "end_dated": 0,
+   "exclude_flag": {
+    "N": 159
+   },
+   "categories": {
+    "ANDA": 156,
+    "NDA": 3
+   }
+  }
+ ],
+ "ndc_package_level": {
+  "atorvastatin|not_in_census": 8,
+  "atorvastatin|residue": 1,
+  "atorvastatin|updated": 60,
+  "fluvastatin|residue": 13,
+  "fluvastatin|updated": 7,
+  "lovastatin|residue": 192,
+  "pitavastatin|neither": 17,
+  "pitavastatin|updated": 48,
+  "pravastatin|neither": 2,
+  "pravastatin|not_in_census": 3,
+  "pravastatin|residue": 81,
+  "pravastatin|updated": 277,
+  "rosuvastatin|not_in_census": 16,
+  "rosuvastatin|residue": 154,
+  "rosuvastatin|updated": 592,
+  "simvastatin|not_in_census": 5,
+  "simvastatin|residue": 69,
+  "simvastatin|updated": 367
+ },
+ "join_quality": {
+  "docs": 747,
+  "docs_ndc_joined": 747,
+  "docs_ob_joined": 747,
+  "c2_orig_eq_own": 0,
+  "is_original_packager_present": 113,
+  "ndc_products_captured": 1144,
+  "ndc_packages_captured": 2856
+ }
+}

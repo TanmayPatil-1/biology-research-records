@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 119 records (16 Settled, 103 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 120 records (16 Settled, 104 Preliminary)](README.md)
 
-Version v0.63.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.64.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-119 records by Tanmay Patil (16 Settled, 103 Preliminary; Settled is not peer review), made with
+120 records by Tanmay Patil (16 Settled, 104 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 103 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 104 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 103 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 104 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -585,7 +585,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 103 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 104 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -597,7 +597,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 103 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 104 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -736,3 +736,5 @@ public datasets and registries, not clinical guidance.
 - [arthritis-type-code-swap](arthritis-type-code-swap/) — Preliminary. NHANES arthritis type reversed codes in 2011 (pre-2011 1=RA/2=OA; 2011+ 1=OA/2=RA, order flip and longer OA label bundled). Naive code-1 adult share 3.85% (2009–10) → 11.34% (2011–12) is manufactured; harmonised RA flat 3.85% → 3.62%; harmonised OA age-adjusted 9.26% → 12.03% as don't-know falls 8.40% → 5.90%, so OA change is bounded +0.27 to +2.77pp, not a point trend. Census of 32 codable papers pooling across 2011: stated definitions naive 15, harmonised 1, acknowledged-only 2, unstated 14 — 15/16 classifiable (93.8%) naive as stated in a variable-naming-enriched frame, not misuse prevalence, unstated ≠ misuse. Signature audit of the 15 naive-stated papers: 1 proven implemented swap (exact count match), 5 lean swap including one 3-paper duplicate cohort, 5 strong correct, 2 lean correct, 2 indeterminate — implemented range 1–6/15 papers, correct majority, harm minority but real. Dual-coding 32/32 (blind imperfect, disclosed); fresh-download rerun MATCH headline cells. Attacker 22/30 with evidenced flips. No discovery claim; CDC footnote/Foster/Fu prior art credited.
 
 - [ctgov-outcome-tier-not-posted](ctgov-outcome-tier-not-posted/) — Preliminary. Headline is the stale secondary leg: 3,984 NOT_POSTED secondary outcomes (0.90% of 441,049 secondary outcomes, 34.5% of secondary shells, 1,078 trials = 1.40%) in completed trials with results first posted pre-2024 and no anticipated posting date. Tier shell rates: primary 341/174,881 = 0.20%, secondary 11,541/441,049 = 2.62%, other pre-specified 7,763/28,954 = 26.81% (optional reporting, context only). Legs A+C+D+D2 = 52.4% are prestated-rule exclusions. Hand-coding of the 4,405 completed/pre-2024 stale pool (including dated shells, not leg E alone): unexplained 146/160 = 91.3%, second-coder replication 110/120 = 91.7%. NOT_POSTED does not show suppression, non-compliance, switching, or never-collected; applicability not determined, no compliance rate follows. Independent fresh-download rerun MATCH exact headline cells; attacker 20/30 headline-conditional. No first/priority claim; PRS operational use credited.
+
+- [statin-pregnancy-contraindication-persistence](statin-pregnancy-contraindication-persistence/) — Preliminary. 195/747 single-ingredient statin label documents (openFDA snapshot 2026-12-29; 195/743 content-bearing) still list pregnancy in Contraindications ~5.5 years after FDA *requested* removal (2021-07-20, no deadline stated in the Drug Safety Communication; FDA still advises most pregnant patients to stop) — label-text persistence, never noncompliance: 184/195 are structurally repackager/relabeler documents (11 original-packager; 37 normalized whole-Contraindications texts; 35 ANDA numbers), and lovastatin tablets (55/55 documents, 70/70 NDC-listed product rows) and fluvastatin capsules (7/7, 9/9) have no updated immediate-release document in the census, while extended-release counterparts updated (Altoprev ER marketing ended 2025-11-30). "Listed" = NDC-Directory-listed 2026-12-30, not dispensing volume.

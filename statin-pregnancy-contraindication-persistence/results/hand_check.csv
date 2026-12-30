@@ -1,0 +1,15 @@
+substance,labeler,application,spl_set_id,effective_time,checked,class,finding
+atorvastatin,Cipla,ANDA205519,18fe5990-399d-416c-852f-e14974317b8b,20180313,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+atorvastatin,Dr. Reddy,ANDA202357,6ccdb6f3-22c7-5b48-46bc-ce4a4c65eb4d,20201130,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+atorvastatin,Dr. Reddy,ANDA091650,901550e6-22be-68c9-eb86-f85a9c9dd998,20210620,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+fluvastatin,Teva,ANDA078407,aad8b373-0aec-4efb-8e61-3d8114b31127,20250421,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+fluvastatin,Mylan,ANDA090595,d0a7247c-5d83-4bc1-840f-c58314d14195,20200820,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+lovastatin,Carlsbad,ANDA075991,0a680e13-0356-4e08-a7fe-78b96ba51b9d,20250107,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+lovastatin,Teva,ANDA075551,0e15feec-d27e-4861-8152-c5a8b8ccacd4,20200801,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+lovastatin,BluePoint,ANDA078296,7b86160d-74a9-4774-b5b3-5641e686991f,20261007,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+lovastatin,Lupin,ANDA078296,df7ddf4f-d569-431e-81f1-9129d7043150,20261103,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+pravastatin,Dr.Reddy,ANDA076714,99cc0546-bb2d-751e-edfd-1c15a1182e0c,20181121,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+rosuvastatin,PURACAP,ANDA207752,9333c674-5714-41ed-8a16-dc7c3e50b9a4,20250108,2026-12-30,original-packager residue,"pregnancy in Contraindications section (DailyMed SPL XML, LOINC 34070-3)"
+lovastatin,Physicians Total Care (repackager),,8d2199d5-80bd-497f-8c74-f3e613b9800d,,2026-12-30,repackager residue example,"pregnancy/lactation contraindicated (rendered DailyMed, old-format unnumbered section)"
+fluvastatin,Bryant Ranch (repackager),,ccd6bbe1-e293-4e1c-9ec4-e6c217612e77,,2026-12-30,repackager residue example,pregnancy in Contraindications §4.3 (rendered DailyMed)
+fluvastatin ER,Lescol XL (updated control),,726ea2db-f1b0-4b73-a515-02157db88a42,,2026-12-30,updated control,pregnancy/lactation contraindications removed 11/2023 (rendered DailyMed)

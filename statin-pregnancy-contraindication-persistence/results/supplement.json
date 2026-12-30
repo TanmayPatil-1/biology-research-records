@@ -1,0 +1,725 @@
+{
+ "ALL": {
+  "n": 747,
+  "m1_any_product_ndc": 747,
+  "exact_spl_doc_in_ndc_marketed": 745,
+  "exact_spl_doc_certified": 737,
+  "all_product_ndcs_marketed": 739,
+  "exact_miss": [
+   {
+    "substance": "rosuvastatin",
+    "manufacturer": "Northwind Health Company, LLC",
+    "effective": "20260101",
+    "residue": false
+   },
+   {
+    "substance": "simvastatin",
+    "manufacturer": "Quallent Pharmaceuticals Health LLC",
+    "effective": "20240723",
+    "residue": false
+   }
+  ]
+ },
+ "residue": {
+  "n": 195,
+  "m1_any_product_ndc": 195,
+  "exact_spl_doc_in_ndc_marketed": 195,
+  "exact_spl_doc_certified": 194,
+  "all_product_ndcs_marketed": 191,
+  "exact_miss": []
+ },
+ "updated": {
+  "n": 548,
+  "m1_any_product_ndc": 548,
+  "exact_spl_doc_in_ndc_marketed": 546,
+  "exact_spl_doc_certified": 539,
+  "all_product_ndcs_marketed": 544,
+  "exact_miss": [
+   {
+    "substance": "rosuvastatin",
+    "manufacturer": "Northwind Health Company, LLC",
+    "effective": "20260101",
+    "residue": false
+   },
+   {
+    "substance": "simvastatin",
+    "manufacturer": "Quallent Pharmaceuticals Health LLC",
+    "effective": "20240723",
+    "residue": false
+   }
+  ]
+ },
+ "lovastatin": {
+  "n": 55,
+  "m1_any_product_ndc": 55,
+  "exact_spl_doc_in_ndc_marketed": 55,
+  "exact_spl_doc_certified": 55,
+  "all_product_ndcs_marketed": 54,
+  "exact_miss": []
+ },
+ "fluvastatin_ir": {
+  "n": 7,
+  "m1_any_product_ndc": 7,
+  "exact_spl_doc_in_ndc_marketed": 7,
+  "exact_spl_doc_certified": 7,
+  "all_product_ndcs_marketed": 7,
+  "exact_miss": []
+ },
+ "is_original_packager": {
+  "true": 113,
+  "absent": 634,
+  "concordant_with_c2": 747
+ },
+ "ndc_product_level_corrected": [
+  {
+   "substance": "atorvastatin",
+   "products_m1": 397,
+   "residue": 50,
+   "updated": 340,
+   "neither": 4,
+   "not_in_census": 3,
+   "residue_labelers": 10,
+   "forms": {
+    "TABLET, FILM COATED": 307,
+    "TABLET": 85,
+    "SUSPENSION": 1,
+    "TABLET, COATED": 4
+   },
+   "residue_forms": {
+    "TABLET, FILM COATED": 41,
+    "TABLET": 9
+   }
+  },
+  {
+   "substance": "fluvastatin",
+   "products_m1": 13,
+   "residue": 9,
+   "updated": 4,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 3,
+   "forms": {
+    "CAPSULE": 9,
+    "TABLET, FILM COATED, EXTENDED RELEASE": 2,
+    "TABLET, EXTENDED RELEASE": 2
+   },
+   "residue_forms": {
+    "CAPSULE": 9
+   }
+  },
+  {
+   "substance": "lovastatin",
+   "products_m1": 70,
+   "residue": 70,
+   "updated": 0,
+   "neither": 0,
+   "not_in_census": 0,
+   "residue_labelers": 19,
+   "forms": {
+    "TABLET": 70
+   },
+   "residue_forms": {
+    "TABLET": 70
+   }
+  },
+  {
+   "substance": "pitavastatin",
+   "products_m1": 42,
+   "residue": 0,
+   "updated": 37,
+   "neither": 5,
+   "not_in_census": 0,
+   "residue_labelers": 0,
+   "forms": {
+    "TABLET, FILM COATED": 30,
+    "TABLET": 12
+   },
+   "residue_forms": {}
+  },
+  {
+   "substance": "pravastatin",
+   "products_m1": 181,
+   "residue": 40,
+   "updated": 138,
+   "neither": 2,
+   "not_in_census": 1,
+   "residue_labelers": 10,
+   "forms": {
+    "TABLET": 177,
+    "TABLET, FILM COATED": 4
+   },
+   "residue_forms": {
+    "TABLET": 40
+   }
+  },
+  {
+   "substance": "rosuvastatin",
+   "products_m1": 284,
+   "residue": 49,
+   "updated": 224,
+   "neither": 0,
+   "not_in_census": 11,
+   "residue_labelers": 7,
+   "forms": {
+    "TABLET, FILM COATED": 239,
+    "TABLET, COATED": 10,
+    "TABLET": 35
+   },
+   "residue_forms": {
+    "TABLET": 6,
+    "TABLET, FILM COATED": 43
+   }
+  },
+  {
+   "substance": "simvastatin",
+   "products_m1": 159,
+   "residue": 26,
+   "updated": 128,
+   "neither": 0,
+   "not_in_census": 5,
+   "residue_labelers": 7,
+   "forms": {
+    "TABLET, FILM COATED": 159
+   },
+   "residue_forms": {
+    "TABLET, FILM COATED": 26
+   }
+  }
+ ],
+ "ndc_package_level_corrected": {
+  "atorvastatin|neither": 12,
+  "atorvastatin|not_in_census": 15,
+  "atorvastatin|residue": 118,
+  "atorvastatin|updated": 875,
+  "fluvastatin|residue": 13,
+  "fluvastatin|updated": 7,
+  "lovastatin|residue": 192,
+  "pitavastatin|neither": 17,
+  "pitavastatin|updated": 48,
+  "pravastatin|neither": 2,
+  "pravastatin|not_in_census": 3,
+  "pravastatin|residue": 81,
+  "pravastatin|updated": 277,
+  "rosuvastatin|not_in_census": 16,
+  "rosuvastatin|residue": 154,
+  "rosuvastatin|updated": 592,
+  "simvastatin|not_in_census": 5,
+  "simvastatin|residue": 69,
+  "simvastatin|updated": 367
+ },
+ "ndc_product_totals": {
+  "products_m1": 1146,
+  "residue": 244,
+  "updated": 871,
+  "neither": 11,
+  "not_in_census": 20
+ },
+ "c2O_applicant_audit": [
+  {
+   "manufacturer": "Radha Pharmaceuticals, Inc.",
+   "apps": [
+    "ANDA205519"
+   ],
+   "ob_applicants": [
+    "SCIEGEN PHARMACEUTICALS INC"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Cipla USA Inc.,",
+   "apps": [
+    "ANDA205519"
+   ],
+   "ob_applicants": [
+    "SCIEGEN PHARMACEUTICALS INC"
+   ],
+   "residue": true,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "NORTHSTAR RX LLC",
+   "apps": [
+    "ANDA090548"
+   ],
+   "ob_applicants": [
+    "APOTEX INC"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Quallent Pharmaceuticals Health LLC",
+   "apps": [
+    "ANDA214344"
+   ],
+   "ob_applicants": [
+    "HETERO LABS LTD UNIT V"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Dr. Reddy's Laboratories Inc",
+   "apps": [
+    "ANDA214659"
+   ],
+   "ob_applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Dr. Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA202357"
+   ],
+   "ob_applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "residue": true,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Rising Pharma Holdings, Inc.",
+   "apps": [
+    "ANDA209912"
+   ],
+   "ob_applicants": [
+    "GRAVITI PHARMACEUTICALS PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "NIVAGEN PHARMACEUTICALS, INC.",
+   "apps": [
+    "ANDA213853"
+   ],
+   "ob_applicants": [
+    "UMEDICA LABORATORIES PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "NorthStar RxLLC",
+   "apps": [
+    "ANDA217081"
+   ],
+   "ob_applicants": [
+    "MANKIND PHARMA LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Dr. Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA091650"
+   ],
+   "ob_applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "residue": true,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Dr. Reddy's Laboratories Inc",
+   "apps": [
+    "ANDA214659"
+   ],
+   "ob_applicants": [
+    "DR REDDYS LABORATORIES LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Novadoz Pharmaceuticals LLC",
+   "apps": [
+    "ANDA211933"
+   ],
+   "ob_applicants": [
+    "MSN LABORATORIES PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "NorthStar RxLLC",
+   "apps": [
+    "ANDA214344"
+   ],
+   "ob_applicants": [
+    "HETERO LABS LTD UNIT V"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Lifestar Pharma LLC",
+   "apps": [
+    "ANDA217081"
+   ],
+   "ob_applicants": [
+    "MANKIND PHARMA LTD"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Quallent",
+   "apps": [
+    "ANDA090548"
+   ],
+   "ob_applicants": [
+    "APOTEX INC"
+   ],
+   "residue": false,
+   "substance": "atorvastatin"
+  },
+  {
+   "manufacturer": "Lannett Company, Inc.",
+   "apps": [
+    "ANDA209397"
+   ],
+   "ob_applicants": [
+    "BEIJING SCIECURE PHARMACEUTICAL CO LTD"
+   ],
+   "residue": false,
+   "substance": "fluvastatin"
+  },
+  {
+   "manufacturer": "NorthStar RxLLC",
+   "apps": [
+    "ANDA205977"
+   ],
+   "ob_applicants": [
+    "HETERO LABS LTD UNIT V"
+   ],
+   "residue": false,
+   "substance": "pitavastatin"
+  },
+  {
+   "manufacturer": "Upsher-Smith Laboratories, LLC",
+   "apps": [
+    "ANDA205955"
+   ],
+   "ob_applicants": [
+    "SAWAI USA INC"
+   ],
+   "residue": false,
+   "substance": "pitavastatin"
+  },
+  {
+   "manufacturer": "Zydus Lifesciences Limited",
+   "apps": [
+    "NDA208379"
+   ],
+   "ob_applicants": [
+    "MEDICURE INTERNATIONAL INC"
+   ],
+   "residue": false,
+   "substance": "pitavastatin"
+  },
+  {
+   "manufacturer": "XLCare Pharmaceuticals Inc.",
+   "apps": [
+    "ANDA205977"
+   ],
+   "ob_applicants": [
+    "HETERO LABS LTD UNIT V"
+   ],
+   "residue": false,
+   "substance": "pitavastatin"
+  },
+  {
+   "manufacturer": "Teva Pharmaceuticals, Inc.",
+   "apps": [
+    "ANDA205932"
+   ],
+   "ob_applicants": [
+    "ORIENT PHARMA CO LTD"
+   ],
+   "residue": false,
+   "substance": "pitavastatin"
+  },
+  {
+   "manufacturer": "Lupin Pharmaceuticals, Inc.",
+   "apps": [
+    "ANDA077917"
+   ],
+   "ob_applicants": [
+    "CHARTWELL RX SCIENCES LLC"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Havix Group Inc d-b-a Aavis Pharmaceuticals",
+   "apps": [
+    "ANDA077491"
+   ],
+   "ob_applicants": [
+    "SENORES PHARMACEUTICALS INC"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "CIPLA USA INC.",
+   "apps": [
+    "ANDA077987"
+   ],
+   "ob_applicants": [
+    "GLENMARK PHARMACEUTICALS LTD"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Dr.Reddy's Laboratories Limited",
+   "apps": [
+    "ANDA076714"
+   ],
+   "ob_applicants": [
+    "DR REDDYS LABORATORIES INC"
+   ],
+   "residue": true,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Teva Pharmaceuticals USA, Inc.",
+   "apps": [
+    "ANDA076056"
+   ],
+   "ob_applicants": [
+    "AUROBINDO PHARMA USA INC"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "NorthStar RxLLC",
+   "apps": [
+    "ANDA077987"
+   ],
+   "ob_applicants": [
+    "GLENMARK PHARMACEUTICALS LTD"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Amici Pharma, Inc.",
+   "apps": [
+    "ANDA077491"
+   ],
+   "ob_applicants": [
+    "SENORES PHARMACEUTICALS INC"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Quallent",
+   "apps": [
+    "ANDA076341"
+   ],
+   "ob_applicants": [
+    "APOTEX INC"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Teva Pharmaceuticals, Inc.",
+   "apps": [
+    "ANDA077793"
+   ],
+   "ob_applicants": [
+    "AUROBINDO PHARMA USA INC"
+   ],
+   "residue": false,
+   "substance": "pravastatin"
+  },
+  {
+   "manufacturer": "Westminster Pharmaceuticals, LLC",
+   "apps": [
+    "ANDA207062"
+   ],
+   "ob_applicants": [
+    "RENATA PLC"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "Quallent Pharmaceuticals Health LLC",
+   "apps": [
+    "ANDA206465"
+   ],
+   "ob_applicants": [
+    "ALKEM LABORATORIES LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "NorthStar RxLLC",
+   "apps": [
+    "ANDA079172"
+   ],
+   "ob_applicants": [
+    "GLENMARK SPECIALTY SA"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "HEC Pharm USA Inc.",
+   "apps": [
+    "ANDA210667"
+   ],
+   "ob_applicants": [
+    "SUNSHINE LAKE PHARMA CO LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "Rising Pharma Holdings, Inc.",
+   "apps": [
+    "ANDA079170"
+   ],
+   "ob_applicants": [
+    "AUROBINDO PHARMA LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "Cranbury Pharmaceuticals, LLC",
+   "apps": [
+    "ANDA207408"
+   ],
+   "ob_applicants": [
+    "CHANGZHOU PHARMACEUTICAL FACTORY"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "TORRENT PHARMACEUTICALS LIMITED",
+   "apps": [
+    "ANDA207626"
+   ],
+   "ob_applicants": [
+    "UMEDICA LABORATORIES PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "Quallent Pharmaceuticals Health LLC",
+   "apps": [
+    "ANDA208898"
+   ],
+   "ob_applicants": [
+    "MSN LABORATORIES PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "AiPing Pharmaceutical, Inc.",
+   "apps": [
+    "ANDA206513"
+   ],
+   "ob_applicants": [
+    "ZHEJIANG JINGXIN PHARMACEUTICAL CO LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS",
+   "apps": [
+    "ANDA207752"
+   ],
+   "ob_applicants": [
+    "BIOCON PHARMA LTD"
+   ],
+   "residue": true,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "NorthStar Rx, LLC",
+   "apps": [
+    "ANDA207626"
+   ],
+   "ob_applicants": [
+    "UMEDICA LABORATORIES PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "Novadoz Pharmaceuticals LLC",
+   "apps": [
+    "ANDA208898"
+   ],
+   "ob_applicants": [
+    "MSN LABORATORIES PRIVATE LTD"
+   ],
+   "residue": false,
+   "substance": "rosuvastatin"
+  },
+  {
+   "manufacturer": "NorthStar Rx LLC",
+   "apps": [
+    "ANDA077691"
+   ],
+   "ob_applicants": [
+    "AUROBINDO PHARMA LTD"
+   ],
+   "residue": false,
+   "substance": "simvastatin"
+  },
+  {
+   "manufacturer": "Quallent Pharmaceuticals Health LLC",
+   "apps": [
+    "ANDA200895"
+   ],
+   "ob_applicants": [
+    "HETERO LABS LTD UNIT III"
+   ],
+   "residue": false,
+   "substance": "simvastatin"
+  },
+  {
+   "manufacturer": "XLCare Pharmaceuticals Inc.",
+   "apps": [
+    "ANDA200895"
+   ],
+   "ob_applicants": [
+    "HETERO LABS LTD UNIT III"
+   ],
+   "residue": false,
+   "substance": "simvastatin"
+  },
+  {
+   "manufacturer": "Westminster Pharmaceuticals, LLC",
+   "apps": [
+    "ANDA211394"
+   ],
+   "ob_applicants": [
+    "PHARMOBEDIENT CONSULTING LLC"
+   ],
+   "residue": false,
+   "substance": "simvastatin"
+  }
+ ]
+}

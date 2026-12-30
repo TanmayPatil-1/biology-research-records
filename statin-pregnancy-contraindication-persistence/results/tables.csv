@@ -1,0 +1,9 @@
+substance,label_documents,pregnancy_contraindication_docs,residue_pct_docs,updated_docs,neither_docs,category_x_docs,residue_docs_marketed_listed,listed_products,residue_products,residue_pct_products
+atorvastatin,261,39,14.9,221,1,6,39,397,50,12.6
+fluvastatin,11,7,63.6,4,0,7,7,13,9,69.2
+lovastatin,55,55,100.0,0,0,55,55,70,70,100.0
+pitavastatin,15,0,0.0,13,2,0,0,42,0,0.0
+pravastatin,119,31,26.1,87,1,1,31,181,40,22.1
+rosuvastatin,175,42,24.0,133,0,0,42,284,49,17.3
+simvastatin,111,21,18.9,90,0,21,21,159,26,16.4
+ALL,747,195,26.1,548,4,90,195,1146,244,21.3
