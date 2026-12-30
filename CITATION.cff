@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 132 Preliminary).
-# Version v0.93.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 133 Preliminary).
+# Version v0.94.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 132 are Preliminary (single-reading-abi
+  16 records are Settled and 133 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 132 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 133 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  148 records (147 analyses and one synthesis, draw-time-labels; 16 Settled, 132 Preliminary) by Tanmay
+  149 records (148 analyses and one synthesis, draw-time-labels; 16 Settled, 133 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 148 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 149 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.93.0"
+version: "v0.94.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1201,3 +1201,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ada-diabetes-state-sheets"
     abstract: "Preliminary, December 30, 2026, version v0.93.0. Preliminary, AI-assisted, not peer reviewed: ADA June 2026 state fact sheets (51 jurisdictions, extraction independently verified 51/51) sum to the printed national $412.9B within rounding ($413.25B total / $306.98B direct / $106.47B indirect), but printed indirect cost per diagnosed adult ranges $163 in New York (1.6% share) to $68,750 in Vermont (86.8%) versus about $3,200 nationally (25.7% share); 5 jurisdictions print under 10% indirect share, 9 over 40%, and 18 of 51 sit outside 0.5-2x the national rate, while the sorted indirect column matches sorted national-rate expectations within 0.80-1.51x — consistent with a mis-joined indirect-cost column, exact mechanism/permutation not claimed and intent not established. Same values persisted February 2025 to June 2026; traced use is North Dakota legislative testimony citing its sheet verbatim, with no fiscal calculation using a state total as an arithmetic input and no decision consequence shown. National total is not impugned; state indirect figures and affected state totals should not be quoted state by state until ADA explains or corrects them."
+  - type: generic
+    title: "Critical congenital heart disease (CCHD) pulse-oximetry screening: what the published aggregates do and do not show — Preliminary record (cchd-mandate-reporting-gate/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cchd-mandate-reporting-gate"
+    abstract: "Preliminary, December 30, 2026, version v0.94.0. Preliminary, AI-assisted synthesis, not peer reviewed: early infant CCHD deaths fell 33.4% (95% CI 10.6-50.3) in 8 states with implemented mandatory screening by 2013 (Abouk JAMA 2017, policy form not per-newborn receipt); ~120/yr is a 2011-13-era extrapolation only (roughly 37-191/yr with CI), never present-tense and never mixed with the unverified ~152/yr absolute framing. Across five non-harmonised state reports documented receipt ranged 63.6% recomputed in Virginia 2022 (same-births hearing 97.7%, bloodspot 98.59%; true screened only bounded [63.6,95.8]%) to 97.1% in Pennsylvania 2023 — reporting gaps, not unscreened rates, and no national screened rate. No post-2013 deaths DiD replication was found in searches run 2026-12-30, and the national quality-indicator denominator was discontinued from April 2023 (NewSTEPs), so no present-day lives figure is supported."

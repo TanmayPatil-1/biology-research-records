@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 148 records (16 Settled, 132 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 149 records (16 Settled, 133 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 148 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 132 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 149 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 133 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.93.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.94.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.93.0; cite the commit you actually read. No DOI
+status as of v0.94.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 132 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 133 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 148 records itself (e.g. “a collection of
-  research records (16 Settled, 132 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 148 records to support one number.
+  you are referring to the set of 149 records itself (e.g. “a collection of
+  research records (16 Settled, 133 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 149 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 148 records (16 Settled, 132 Preliminary) (147 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 132 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.93.0 (cite the commit you read). Digital research records (16 Settled, 132 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 148 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 149 records (16 Settled, 133 Preliminary) (148 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 133 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.94.0 (cite the commit you read). Digital research records (16 Settled, 133 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 149 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 148 records (16 Settled, 132 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 132 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 149 records (16 Settled, 133 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 133 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {147 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 132 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 148 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {148 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 133 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 149 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 148 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 149 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2277,5 +2277,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (ada-diabetes-state-sheets/), version v0.93.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: ADA June 2026 state fact sheets (51 jurisdictions, extraction independently verified 51/51) sum to the printed national $412.9B within rounding ($413.25B total / $306.98B direct / $106.47B indirect), but printed indirect cost per diagnosed adult ranges $163 in New York (1.6% share) to $68,750 in Vermont (86.8%) versus about $3,200 nationally (25.7% share); 5 jurisdictions print under 10% indirect share, 9 over 40%, and 18 of 51 sit outside 0.5-2x the national rate, while the sorted indirect column matches sorted national-rate expectations within 0.80-1.51x — consistent with a mis-joined indirect-cost column, exact mechanism/permutation not claimed and intent not established. Same values persisted February 2025 to June 2026; traced use is North Dakota legislative testimony citing its sheet verbatim, with no fiscal calculation using a state total as an arithmetic input and no decision consequence shown. National total is not impugned; state indirect figures and affected state totals should not be quoted state by state until ADA explains or corrects them.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ada-diabetes-state-sheets}
+}
+```
+
+### `cchd-mandate-reporting-gate` — Preliminary
+
+> Patil, T. (2026). Critical congenital heart disease (CCHD) pulse-oximetry screening: what the published aggregates do and do not show — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cchd-mandate-reporting-gate/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.94.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Preliminary, AI-assisted synthesis, not peer reviewed: early infant CCHD deaths fell 33.4% (95% CI 10.6-50.3) in 8 states with implemented mandatory screening by 2013 (Abouk JAMA 2017, policy form not per-newborn receipt); ~120/yr is a 2011-13-era extrapolation only (roughly 37-191/yr with CI), never present-tense and never mixed with the unverified ~152/yr absolute framing. Across five non-harmonised state reports documented receipt ranged 63.6% recomputed in Virginia 2022 (same-births hearing 97.7%, bloodspot 98.59%; true screened only bounded [63.6,95.8]%) to 97.1% in Pennsylvania 2023 — reporting gaps, not unscreened rates, and no national screened rate. No post-2013 deaths DiD replication was found in searches run 2026-12-30, and the national quality-indicator denominator was discontinued from April 2023 (NewSTEPs), so no present-day lives figure is supported.
+
+```bibtex
+@misc{patil2026_cchd_mandate_reporting_gate,
+  author       = {Patil, Tanmay},
+  title        = {Critical congenital heart disease (CCHD) pulse-oximetry screening: what the published aggregates do and do not show — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (cchd-mandate-reporting-gate/), version v0.94.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted synthesis, not peer reviewed: early infant CCHD deaths fell 33.4% (95% CI 10.6-50.3) in 8 states with implemented mandatory screening by 2013 (Abouk JAMA 2017, policy form not per-newborn receipt); ~120/yr is a 2011-13-era extrapolation only (roughly 37-191/yr with CI), never present-tense and never mixed with the unverified ~152/yr absolute framing. Across five non-harmonised state reports documented receipt ranged 63.6% recomputed in Virginia 2022 (same-births hearing 97.7%, bloodspot 98.59%; true screened only bounded [63.6,95.8]%) to 97.1% in Pennsylvania 2023 — reporting gaps, not unscreened rates, and no national screened rate. No post-2013 deaths DiD replication was found in searches run 2026-12-30, and the national quality-indicator denominator was discontinued from April 2023 (NewSTEPs), so no present-day lives figure is supported.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/cchd-mandate-reporting-gate}
 }
 ```
