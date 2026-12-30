@@ -197,6 +197,34 @@ downloads before packaging. Responsibility for the work is Tanmay Patil's.
 - `reproduce.sh`, `requirements.txt`, `CHANGELOG.md`
 - `LICENSE-MIT` (code), `LICENSE-CC-BY-4.0` (text, figures, aggregates)
 
+## Appendix: Do published NHANES papers sum PFOS/PFOA isomers? A bounded uptake check
+
+**Status: Preliminary** — appendix to this record, December 30, 2026. Not peer-reviewed. Not clinical guidance. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's.
+
+> **Qualifier (inseparable from every number below): misuse is the minority and most papers handle this correctly. Absence of a statement about isomer handling is not misuse. An internal inconsistency in a paper is not fraud.**
+
+The tier estimates in this record sum linear + branched isomers for PFOS and PFOA. Since 2013 NHANES measures the isomers separately and no longer releases totals. CDC's wording defines the total rather than mandating a method: the 2013–14 surplus-serum file says "To estimate the total (sum of the isomers measured) concentrations of PFOS and PFOA for each participant, sum the concentrations of n-PFOA and Sb-PFOA for PFOA, and those of n-PFOS and Sm-PFOS for PFOS" ([SSPFAS_H](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SSPFAS_H.htm)); the 2015–16 codebook says descriptively that "the calculated sum of isomers … is comparable to the total levels reported in previous cycles" ([PFAS_I](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PFAS_I.htm)); CDC's Environmental Exposure Report says "PFOS and PFOA are calculated by summing the linear and branched isomers for each participant" ([What's New, Mar 2021](https://www.cdc.gov/environmental-exposure-report/whats-new/whats_new_032021.html)). So the defensible concern below is **mislabelling** — calling a linear-only value unqualified "PFOS" — not disobedience or noncompliance.
+
+A bounded, search-based census of 38 codable peer-reviewed papers using NHANES cycles from 2013–14 onward, second-coded on 2026-12-30 (all 3 originally-flagged linear-only papers, all 4 inferred-total papers, and samples of the other categories checked against primary sources; the 4 unstated papers and the 1 originally-inferred linear-only paper full-text checked), found:
+
+| Category | n |
+|---|---|
+| Summed correctly (20 explicit + 2 values-match-total) | 22 |
+| Isomer-separate / correctly labelled linear (never claimed a total) | 9 |
+| Mixed/ambiguous labelling (isomer-only analysis; qualifier dropped in one table, variable codes contradictory) | 1 |
+| Linear-only mislabelled as unqualified "PFOS/PFOA" | 2 |
+| Unstated-indeterminable (absence of statement ≠ misuse) | 4 |
+
+Among the 28 papers claiming a total, 22/28 (78.6%) summed correctly, 2/28 (7.1%; 2/38 = 5.3% of all codable) labelled linear-only values as "PFOS/PFOA", and 4/28 (14.3%) did not state isomer handling checkably. Clean correct handling overall was 31/38 (81.6%), plus the 1 ambiguous case. No paper in the codable set silently dropped the 2013–14 cycle; the one exclusion was explicit and reasoned. The commoner gap is non-reporting: 6/28 total-claiming papers (21.4%) never state isomer handling (4 unstated + 2 whose values match totals), including one reporting summed-PFAS ≥20 ng/mL threshold prevalence — readers cannot tell from its text which quantity enters the sum, though it may well be correct.
+
+The two linear-only cases: one pooled 2003–2018 and disclosed in methods that only linear isomers were included for 2013+ cycles while labelling exposures unqualified "PFOA/PFOS" in abstract/results (pre-2013 cycles contribute totals, so the pooled exposure mixes two quantities); the other entered "PFOA, PFOA isomer, PFOS, and Sm-PFOS" in a mixture model, with the linear components labelled unqualified (branched isomers were modelled separately, not omitted). Neither is a threshold-prevalence paper, and no in-situ reanalysis of their conclusions was done.
+
+**Why this is an appendix, not a standalone record.** The census was pre-stated with a "substantial misuse" bar of linear-only mislabelling in ≥10% of codable papers or ≥3 papers with a threshold/prevalence/trend claim affected. After second coding that bar is not met (5.3% of codable; 0 threshold papers among the linear-only cases), and the search recipe itself biases shares in both directions (variable-name searches enrich linear-only papers; isomer-term searches enrich summed papers), so the percentages describe this bounded census, not literature prevalence. If all 4 unstated papers in fact summed, summed rises to 26/28 (92.9%). Excluding 2 eligibility-flagged summed papers (a review-model and a non-NHANES-primary comparator paper, both values-confirmed totals) gives 20/26 (76.9%) summed. The residue that survives is the non-reporting rate, the two documented examples, and the magnitude below — appendix-grade, stated as such.
+
+The distinction matters numerically for PFOS and barely at all for PFOA. Independent fresh-download rerun (NHANES 2015–16 and 2017–18, age ≥12, subsample weight WTSB2YR): PFOS geometric mean linear-only vs summed 3.198 vs 4.721 ng/mL (2015–16) and 2.944 vs 4.246 ng/mL (2017–18); PFOS ≥10 ng/mL 8.07% linear-only vs 18.88% summed (2015–16) and 5.59% vs 13.41% (2017–18). PFOA total/linear geometric-mean ratio was 1.067–1.073 (clean control). That is why this record's summed definition follows CDC's total definition, and why cross-paper comparisons of "PFOS" levels should check isomer handling before interpreting differences — especially across the pre-2013 (totals released) to 2013+ (isomers only) file-structure break, where a linear-only series manufactures part of an apparent decline.
+
+Limitations: search-bounded census, not a systematic review or PRISMA flow; duplicates across searches were not individually tallied; second coding covered 22/38 papers from primary sources plus full-text checks of the 5 pivotal papers (one unstated paper's full text was inaccessible and rests on its abstract; one supplement could not be opened). Per-paper coding (38 rows: paper, DOI, cycles, category, short evidence quote) is in [`data/coded_papers.csv`](data/coded_papers.csv) and consequence inputs in [`data/consequence_numbers.csv`](data/consequence_numbers.csv), attached with this appendix. No prior published NHANES isomer-handling uptake census was found in a bounded novelty search; no priority claim is made.
+
 ## How to cite
 
 Patil, T. (2026). *The high-PFAS tier shrank about 3.5-fold in one NHANES

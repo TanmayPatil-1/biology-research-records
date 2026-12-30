@@ -1,0 +1,39 @@
+paper,doi,cycles,category,evidence_quote_short
+"Xie et al., Environ Sci Eur 2021",10.1186/s12302-021-00508-9,2015-16,summed_explicit,Summed: sum-PFOA = n-PFOA + Sb-PFOA; sum-PFOS = n-PFOS + Sm-PFOS
+"Bulka et al., Environ Pollut 2021",10.1016/j.envpol.2021.116619,1999-2016,summed_explicit,2013-14/2015-16 isomers summed to calculate total
+"Shao et al., Front Public Health 2025",10.3389/fpubh.2025.1602566,2013-18,summed_explicit,Total concentrations calculated by combining their isomers
+"Liver injury, J Biomed Res 2024",10.7555/JBR.38.20240018,2009-18,summed_explicit,Total concentrations calculated by summing branched and linear isomers (2013-18)
+"Trends teenagers/adults, IJERPH 2023",10.3390/ijerph20216984,1999-2018,summed_explicit,After 2013 geometric means calculated as sum of linear and branched isomers
+"Family income/hypertension, Sci Rep 2024",10.1038/s41598-024-71664-0,2013-16,summed_explicit,"Calculated as sum of isomer concentrations (text also says 2015-2018; internal inconsistency, not isomer-related)"
+"Ye et al. children 3-11, Int J Hyg Environ Health 2018",10.1016/j.ijheh.2017.09.011,2013-14,summed_explicit,Sum-PFOS = Sm-PFOS + n-PFOS; sum-PFOA likewise
+"PFAS exposure US population, Environ Res 2025",10.1016/j.envres.2025.120916,1999-Mar2020,summed_explicit,Summed to calculate total concentrations
+"alpha-Klotho, Front Public Health 2023",10.3389/fpubh.2023.1136454,2013-16,summed_explicit,n-+Sb-PFOA and n-+Sm-PFOS summed to totals
+"Weems-Oluremi et al. obesity, J Fast-Track Health 2026",10.3390/jfth0004606024,2017-18; 2021-23,summed_explicit,Total PFOS calculated as linear plus branched
+HOME burden calculator (PMC11249202),,2015-18,summed_explicit,Calculated PFOS by summing n-PFOS and Sm-PFOS; PFOA likewise
+"Serum PFAS/phthalate bone adolescents, JCEM 2022",10.1210/clinem/dgac228,2011-16,summed_explicit,2013-16 PFOA/PFOS calculated as isomer sums
+"Glucose metabolism, Front Public Health 2024",10.3389/fpubh.2024.1370971,2017-18,summed_explicit,PFOA and PFOS refer to sum of linear and branched
+"Fish consumption, Environ Res 2017;154:145-151 (CDC authors)",,2007-14,summed_explicit,In 2013-2014 PFOA and PFOS calculated as sum of linear and branched isomers
+"Cholesterol/fiber Bayesian, Environ Health 2022",10.1186/s12940-022-00923-2,incl. 2013-16,summed_explicit,Calculated the sum of these isomers
+"PFAS/metal kidney, Environments 2026",10.3390/environments13100535,2017-18,summed_explicit,Obtained as sum of linear and branched isomers (n-PFOA+Sb-PFOA; n-PFOS+Sm-PFOS)
+Measurement-invariance harmonization (PMC13777410),,1999-2020,summed_explicit,"2013-18 summed; notes 208 missing 2013-14 PFOS/PFOA (insufficient serum); DOI in source unverified, omitted"
+"PFAS/NAFLD, Environ Epidemiol",10.1097/EE9.0000000000000284,2003-18 excl. 2013-14,summed_explicit,"Calculated sum equivalent to total levels in previous cycles; 2013-14 excluded explicitly (surplus serum subset), not silent"
+SHOW Wisconsin vs NHANES (PMC10804284),,2015-16,summed_inferred,"No isomer sentence; NHANES adult PFOS GM 4.97 = total (linear GM 3.198; total 4.721); eligibility-flagged (non-NHANES primary, comparator) sensitivity-excludable"
+Obsekov et al. disease burden (PMC10198842),10.1007/s12403-022-00496-y,2017-18,summed_inferred,No isomer mention; adult PFOS 50th/75th/90th 4.7/7.8/12.0 ng/mL = total distribution; eligibility-flagged (review burden model) sensitivity-excludable
+"Jackson-Browne et al. asthma children, Int J Hyg Environ Health 2020",10.1016/j.ijheh.2020.113565,2013-14,summed_explicit,Methods state isomer sum (second coding 2026-12-30; originally inferred from PFOS GM 3.7 age 3-11)
+"Temporal trend comorbidities, Toxics 2024;12:314",10.3390/toxics12050314,1999-2018,summed_explicit,Methods state isomer sum (second coding 2026-12-30; originally inferred from standardised GMs)
+"Iron status, Life 2025",10.3390/life15081274,2013-18,isomer_separate,n-PFOA/n-PFOS/sm-PFOS analysed separately; no total claimed
+"Kidney stone/sleep, Front Public Health 2025",10.3389/fpubh.2025.1606191,2013-16,isomer_separate,n-PFOS + Sm-PFOS named separately
+"Isomer-specific PFOS NHANES/SWAN, Environ Sci Technol 2023",10.1021/acs.est.2c04501,2013-14 onward (NHANES/SWAN),isomer_separate,%n-PFOS = n/total; isomer-specific by design
+"CVD/lipid mediator, Lipids Health Dis 2025",10.1186/s12944-025-02811-3,2015-20,isomer_separate,n-PFOA/n-PFOS/Sm-PFOS named separately
+"MixIRT burden, Environ Sci Technol 2023",10.1021/acs.est.3c00343,2013-18,isomer_separate,"n-PFOA/n-PFOS/Sm-PFOS; Sb-PFOA excluded for low detection, labelled"
+MASLD (PMC11514833),,2017-18,isomer_separate,"n-PFOS etc. named; Sb-PFOA excluded <50% detection, labelled"
+LDL cholesterol (PubMed 40913410),,2017-20,isomer_separate,Linear PFOS + Sm-PFOS named
+Firefighter departments vs NHANES (PMC9859935),,2015-16; 2017-18,isomer_separate,n-PFOS/Sm-PFOS/n-PFOA GMs by sex
+Children lipids (PMID 30170203),,2013-14,isomer_separate,Linear PFOS/PFOA + branched PFOS named
+"Cancer (brain/esophageal/melanoma/prostate/lung), Heliyon 2024",10.1016/j.heliyon.2024.e24337,2003-2018 pooled,linear_only_mislabelled,Methods: only linear isomers included for 2013-14/2015-16/2017-18; abstract/results label unqualified PFOA/PFOS
+"Bone mineral density relative importance, IJERPH 2023",10.3390/ijerph20054539,2013-14,mixed_labelling_ambiguous,"Methods/tables label n-PFOS; Table 2 drops qualifier (PFOS = LBXNFOS) and one equation garbles codes (n-PFOS = LBXMFOS = PFOS, branched code); second coding downgrade from linear-only mislabelled"
+"Emerging PFAS/CVD mixture, Health Sci Rep (PMC13240208)",10.1002/hsr2.72556,2015-2020,linear_only_mislabelled,"Full-text confirmed 2026-12-30: analytes PFOA, PFOA isomer, PFOS, Sm-PFOS; PFOS mean 5.68 consistent with linear-only; branched modelled separately but linear labelled unqualified"
+"Hearing impairment, Environ Res 2020",10.1016/j.envres.2020.109686,2003-04; 2011-12; 2015-16,unstated_indeterminable,No isomer statement; pooled median PFOS 6.2 not checkable. Absence of statement is not misuse.
+"Hearing re-analysis, IJERPH 2020",10.3390/ijerph17165836,1999-2016 incl. 2015-16,unstated_indeterminable,Isomer handling unstated. Absence of statement is not misuse.
+"Veterans/NASEM threshold, Environ Health Perspect 2026",10.1021/EHP.6c00631,2003-2018,unstated_indeterminable,Sum-7PFAS >=20 ng/mL prevalence; isomer handling unstated. Absence of statement is not misuse.
+Kidney damage causal/RDM (PubMed 34252714),,2003-2018,unstated_indeterminable,Cut-off-based eGFR slopes per ln PFOS/PFOA; unstated in abstract. Absence of statement is not misuse.

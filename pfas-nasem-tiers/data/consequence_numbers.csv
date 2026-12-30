@@ -1,0 +1,9 @@
+cycle,analyte,metric,linear_only,summed_total,source_note
+2015-16,PFOS,geometric_mean_ng_ml,3.198,4.721,"Independent rerun fresh download PFAS_I, age >=12, WTSB2YR, measured n=1993"
+2015-16,PFOS,pct_ge_10_ng_ml,8.07,18.88,Independent rerun; measured-only denominator (earlier 7.59/17.75 kept missing rows in denominator)
+2015-16,PFOS,linear_fraction_pct,,68.37,Weighted mean person-level linear/total fraction
+2017-18,PFOS,geometric_mean_ng_ml,2.944,4.246,"Independent rerun fresh download PFAS_J, age >=12, WTSB2YR, measured n=1929"
+2017-18,PFOS,pct_ge_10_ng_ml,5.59,13.41,Independent rerun; measured-only denominator (earlier 5.24/12.56 kept missing rows in denominator)
+2017-18,PFOS,linear_fraction_pct,,69.88,Weighted mean person-level linear/total fraction
+2015-16 to 2017-18,PFOA,total_to_linear_gm_ratio_range,1.067-1.073,,Clean control: PFOA ~94% linear
+2015-16 to 2017-18,PFOA,pct_ge_3_ng_ml_change_pp,within 0.11,,"Clean control, independent rerun"
