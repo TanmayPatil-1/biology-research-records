@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 105 records (16 Settled, 89 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 106 records (16 Settled, 90 Preliminary)](README.md)
 
-Version v0.51.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.52.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-105 research records by Tanmay Patil (16 Settled, 89 Preliminary; Settled is not peer review), made with
+106 research records by Tanmay Patil (16 Settled, 90 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 89 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 90 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 89 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 90 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -575,7 +575,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 89 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 90 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -587,7 +587,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 89 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 90 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -706,3 +706,5 @@ public datasets and registries, not clinical guidance.
 - [maude-jan1-event-date-heap](maude-jan1-event-date-heap/) — Preliminary. In openFDA device/event (MAUDE, snapshot last_updated 2026-12-09), date_of_event heaps on Jan 1 every year 2015-2025: 0.80-1.69% of dated records, 2.56-5.63x the median day (pooled 189,661/17,378,935 = 1.09%); only date_of_event heaps on Jan 1 (received/report/manufacturer fields 0.01-0.60x). The Jan-1 slice is disproportionately death-coded (1.732% vs 0.595% pooled) and long-lag (median lag 259d vs 28d for Jun 15), but product-code standardization shows the death-coded enrichment is compositional at the Jan-1 mix (expected 3,280 vs 3,284 observed, ratio 1.00; MH OR 1.03) — within product code Jan-1 records are not generally more death-coded, and this is not a device/manufacturer safety ranking. Heap is not fabrication; MAUDE cannot support incidence or causality. Full-text census: 0/3 stated event-date users in a convenience census mention heap handling.
 
 - [single-dose-vial-discard-statement](single-dose-vial-discard-statement/) — Preliminary. 191/1,923 (9.9%) Rx original-packager label documents eff. 2024-2026 presenting a single-dose vial carry no discard/single-use instruction in core fields, MedGuide, or PDP transcription (whole-label floor 9.0%; SDV-only 9.1%). Discordance with FDA Oct 2018 nonbinding guidance only, not noncompliance. Documents, not drugs/vials/patients; carton-image spot-check owed. Not clinical guidance.
+
+- [sulfonamide-cross-allergy-discordance](sulfonamide-cross-allergy-discordance/) — Preliminary. Deduped census eff. 2024-2026, original-packager stratum: loop diuretics furosemide 24/33 and bumetanide 22/23 warn while torsemide 0/5 is silent; celecoxib 31/31 and acetazolamide 33/33 contraindication-grade vs sumatriptan 0/29 silent. Updates Ghimire 2013, not a discovery claim. Documents, not drugs/patients; thin denominators flagged; SCAR carve-out, allergist adjudication owed. Not clinical guidance, no rechallenge advice.

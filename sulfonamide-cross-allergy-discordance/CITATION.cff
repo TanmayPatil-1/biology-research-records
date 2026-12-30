@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+  Quote numbers only with README qualifiers; allergist adjudication owed.
+title: "Non-antibiotic sulfonamide cross-allergy warnings in US label documents: persistence and within-class discordance [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Deduped census (single-ingredient, original-packager stratum) of US label documents effective 2024-2026 for 15 non-antibiotic sulfonamides: allergy warnings/contraindications are near-universal for some generics (celecoxib 31/31, acetazolamide 33/33, bumetanide 22/23) and absent for same-class others (torsemide 0/5, sumatriptan 0/29), despite evidence against true cross-reactivity. Updates Ghimire 2013; allergist adjudication owed. Documents, not drugs or patients. Severe-reaction carve-out applies; not clinical guidance, no rechallenge advice.

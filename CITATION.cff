@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 89 Preliminary).
-# Version v0.51.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 90 Preliminary).
+# Version v0.52.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 89 are Preliminary (single-reading-abi
+  16 records are Settled and 90 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 89 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 90 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  105 digital research records (104 analyses and one synthesis, draw-time-labels; 16 Settled, 89 Preliminary) by Tanmay
+  106 digital research records (105 analyses and one synthesis, draw-time-labels; 16 Settled, 90 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 105 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 106 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.51.0"
+version: "v0.52.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -857,3 +857,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/single-dose-vial-discard-statement"
     abstract: "Preliminary, December 30, 2026, version v0.51.0. 191/1,923 (9.9%) Rx original-packager label documents eff. 2024-2026 presenting a single-dose vial carry no discard/single-use instruction in core fields, MedGuide, or PDP transcription (whole-label floor 9.0%; SDV-only 9.1%). Discordance with FDA Oct 2018 nonbinding guidance only, not noncompliance. Documents, not drugs/vials/patients; carton-image spot-check owed. Not clinical guidance."
+  - type: generic
+    title: "Non-antibiotic sulfonamide cross-allergy warnings in US label documents: persistence and within-class discordance (sulfonamide-cross-allergy-discordance/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/sulfonamide-cross-allergy-discordance"
+    abstract: "Preliminary, December 30, 2026, version v0.52.0. Deduped census eff. 2024-2026, original-packager stratum: loop diuretics furosemide 24/33 and bumetanide 22/23 warn while torsemide 0/5 is silent; celecoxib 31/31 and acetazolamide 33/33 contraindication-grade vs sumatriptan 0/29 silent. Updates Ghimire 2013, not a discovery claim. Documents, not drugs/patients; thin denominators flagged; SCAR carve-out, allergist adjudication owed. Not clinical guidance, no rechallenge advice."

@@ -1,0 +1,15 @@
+generic,class,numerator,denominator,pct,in_figure
+furosemide,loop diuretic,24,33,72.7,yes
+bumetanide,loop diuretic,22,23,95.7,yes
+torsemide,loop diuretic,0,5,0.0,yes
+glimepiride,sulfonylurea,8,8,100.0,yes
+glipizide,sulfonylurea,4,14,28.6,yes
+glyburide (thin n=2),sulfonylurea,0,2,0.0,yes
+hydrochlorothiazide,thiazide,16,16,100.0,yes
+chlorthalidone,thiazide-like,14,15,93.3,yes
+acetazolamide,CA inhibitor,33,33,100.0,yes
+dorzolamide,CA inhibitor,10,10,100.0,yes
+zonisamide,antiepileptic,8,9,88.9,yes
+celecoxib,COX-2,31,31,100.0,yes
+sumatriptan,triptan,0,29,0.0,yes
+sotalol,beta blocker,0,8,0.0,yes
