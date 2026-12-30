@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 106 records (16 Settled, 90 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 107 records (16 Settled, 91 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 106 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 90 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 107 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 91 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 90 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 91 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -251,6 +251,8 @@ not direct evidence about trial conduct.
 
 - [`agq030-hay-fever-splice-uptake`](agq030-hay-fever-splice-uptake/) (Preliminary): AGQ030 asked of ever-hay-fever only 2005-06 (59.29% among yes/no respondents / 5.99% counting not-asked as not-yes), all age 1+ 2007-12 (14.44-16.80%), current-asthma only 2013-18 (24.50-32.68% / 2.16-3.06%), all age 1+ with told-diagnosis wording 2021-23 (17.98%); purposive census 15 codable (floor met exactly), naive 9/9 classifiable (Wilson 95% CI 70.1-100%; 60.0% of codable), 0 harmonised, 0 acknowledged-only, 6 unstated not counted as misuse, no naive trend receipt; neither coding is a hay-fever trend.
 
+- [`ira-did-fragility`](ira-did-fragility/) (Preliminary): comparator exact, treated spec unrecovered; 2025 rebound, attenuated DiDs CIs include 0; not a refutation.
+
 ---
 
 ## Theme 4 — Labels and registries often say, in their own text, that a group or outcome is under-described
@@ -456,7 +458,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 90 Preliminary; Settled is not
+carry their own status (16 Settled, 91 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -466,12 +468,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 90 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 91 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.52.0. Guide page (records cited are 16 Settled, 90 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.53.0. Guide page (records cited are 16 Settled, 91 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

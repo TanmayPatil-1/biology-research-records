@@ -1,0 +1,11 @@
+# Defense in depth only -- not the exclusion screen. Raw/per-item data never ships.
+*.zip
+*.jsonl
+*.parquet
+*.dta
+*.xpt
+*.sav
+data/*
+!data/.gitkeep
+!data/README.txt
+__pycache__/

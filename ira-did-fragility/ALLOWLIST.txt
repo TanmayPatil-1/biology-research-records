@@ -1,0 +1,21 @@
+# Allowlist for this record — named files, one by one. Build the staged
+# payload from THIS list, never by sweeping a worker folder or tree.
+# Anything not listed does not ship.
+README.md
+CHANGELOG.md
+DATA_PROVENANCE.md
+SCREEN_LOG.md
+ALLOWLIST.txt
+LICENSE-MIT
+LICENSE-CC-BY-4.0
+reproduce.sh
+requirements.txt
+.gitignore
+code/02_analysis.py
+code/03_figures.py
+results/aggregates.csv
+results/fig1-data.csv
+figures/fig1-ira-did-fragility.png
+figures/fig1-ira-did-fragility.pdf
+data/README.txt
+data/.gitkeep
