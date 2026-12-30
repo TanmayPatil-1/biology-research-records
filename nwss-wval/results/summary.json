@@ -1,0 +1,129 @@
+{
+ "Influenza A virus": {
+  "n": 164485,
+  "share_eq1_pct": 57.23014256619145,
+  "share_lt1_pct": 0.37146244338389517,
+  "max": 690791096.12,
+  "weeks_2024plus": 155,
+  "mean_med_median": 1.8494012319005768,
+  "mean_med_p90": 61.10738928151952,
+  "popw_med_p90": 43.19037936009619,
+  "top1pct_share_median_pct": 17.518127071104757,
+  "top1pct_share_p90_pct": 95.93755148318277,
+  "pinned_weeks": 103,
+  "pinned_pct": 66.45161290322581,
+  "pinned_vh_share_median_pct": 0.43243243243243246,
+  "pinned_vh_share_max_pct": 4.027617951668585,
+  "weekly_mean_cat_ne_median_pct": 43.225806451612904,
+  "weekly_mean_vh_median_not_pct": 26.451612903225808,
+  "state_weeks": 6143,
+  "state_mean_cat_ne_median_pct": 18.964675240110694,
+  "state_mean_vh_median_vl_low_pct": 1.2860166042650172,
+  "state_mean_cat_ge2_above_median_pct": 4.6557056812632265,
+  "state_mean_med_max": 157414.90288695652
+ },
+ "RSV": {
+  "n": 147788,
+  "share_eq1_pct": 59.13673640620348,
+  "share_lt1_pct": 0.5230465261049612,
+  "max": 2.6635229807840566e+21,
+  "weeks_2024plus": 155,
+  "mean_med_median": 2.272863585118377,
+  "mean_med_p90": 32.446143822068095,
+  "popw_med_p90": 11.764624636797107,
+  "top1pct_share_median_pct": 23.41412317894342,
+  "top1pct_share_p90_pct": 94.59323600852454,
+  "pinned_weeks": 107,
+  "pinned_pct": 69.03225806451613,
+  "pinned_vh_share_median_pct": 2.1534320323014806,
+  "pinned_vh_share_max_pct": 14.993804213135068,
+  "weekly_mean_cat_ne_median_pct": 69.6774193548387,
+  "weekly_mean_vh_median_not_pct": 25.806451612903224,
+  "state_weeks": 5674,
+  "state_mean_cat_ne_median_pct": 32.62248854423687,
+  "state_mean_vh_median_vl_low_pct": 4.3531899894254495,
+  "state_mean_cat_ge2_above_median_pct": 12.336975678533662,
+  "state_mean_med_max": 1727006737247.353
+ },
+ "SARS-CoV-2": {
+  "n": 290860,
+  "share_eq1_pct": 13.041325723715877,
+  "share_lt1_pct": 4.222993880217286,
+  "max": 712112.83,
+  "weeks_2024plus": 155,
+  "mean_med_median": 1.4413837692970484,
+  "mean_med_p90": 1.7547463859942507,
+  "popw_med_p90": 2.199276515658362,
+  "top1pct_share_median_pct": 6.817461019501576,
+  "top1pct_share_p90_pct": 11.981535436374568,
+  "pinned_weeks": 11,
+  "pinned_pct": 7.096774193548387,
+  "pinned_vh_share_median_pct": 0.5067567567567568,
+  "pinned_vh_share_max_pct": 1.3973799126637554,
+  "weekly_mean_cat_ne_median_pct": 56.774193548387096,
+  "weekly_mean_vh_median_not_pct": 8.387096774193548,
+  "state_weeks": 6705,
+  "state_mean_cat_ne_median_pct": 34.33258762117823,
+  "state_mean_vh_median_vl_low_pct": 0.3131991051454139,
+  "state_mean_cat_ge2_above_median_pct": 2.058165548098434,
+  "state_mean_med_max": 592.1507449605608
+ },
+ "_recent_2026_12_19": {
+  "Influenza A virus": {
+   "n": 837,
+   "median": 6.33,
+   "mean": 684.5483273596176,
+   "popw_mean": 31.703068811810745,
+   "share_eq1_pct": 21.863799283154123,
+   "share_vh_pct": 15.412186379928317,
+   "max": 560445.97,
+   "mean_drop_top1": 14.977248803827752,
+   "wins99_mean": 11.348796654719225
+  },
+  "RSV": {
+   "n": 807,
+   "median": 1.0,
+   "mean": 2052288638.8198884,
+   "popw_mean": 506051368.5772515,
+   "share_eq1_pct": 53.28376703841388,
+   "share_vh_pct": 14.993804213135068,
+   "max": 1656196924955.12,
+   "mean_drop_top1": 8.154503722084366,
+   "wins99_mean": 7.205127385377937
+  },
+  "SARS-CoV-2": {
+   "n": 919,
+   "median": 12.87,
+   "mean": 795.2771708378672,
+   "popw_mean": 2700.668477022908,
+   "share_eq1_pct": 3.264417845484222,
+   "share_vh_pct": 56.474428726877036,
+   "max": 712112.83,
+   "mean_drop_top1": 20.42144880174292,
+   "wins99_mean": 18.153284004352553
+  }
+ },
+ "_pull": {
+  "rows": 603133,
+  "mismatch": 0,
+  "transitions": {
+   "Influenza A virus": {
+    "p_eq1_next_given_eq1_pct": 86.10004130247927,
+    "n_adjacent": 156229
+   },
+   "RSV": {
+    "p_eq1_next_given_eq1_pct": 86.19704730340464,
+    "n_adjacent": 140243
+   },
+   "SARS-CoV-2": {
+    "p_eq1_next_given_eq1_pct": 65.00646830530401,
+    "n_adjacent": 277392
+   }
+  },
+  "counts": {
+   "SARS-CoV-2": 290860,
+   "Influenza A virus": 164485,
+   "RSV": 147788
+  }
+ }
+}

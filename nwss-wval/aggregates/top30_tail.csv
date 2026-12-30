@@ -1,0 +1,31 @@
+pathogen_target,week_end,state_territory,site_hash,wval,site_wval_category,pop,source
+RSV,2022-10-08,Oklahoma,11974c2d29,2.6635229807840566e+21,Very High,36790,State_Territory
+RSV,2022-10-15,Oklahoma,11974c2d29,1.6565120165261304e+18,Very High,36790,State_Territory
+RSV,2022-10-29,Oklahoma,11974c2d29,1.6565120165261304e+18,Very High,36790,State_Territory
+RSV,2022-09-17,Oklahoma,11974c2d29,1.3560607363188434e+18,Very High,36790,State_Territory
+RSV,2022-11-05,Oklahoma,11974c2d29,8.291986979601318e+17,Very High,36790,State_Territory
+RSV,2022-10-22,Oklahoma,11974c2d29,2.1390947677121568e+17,Very High,36790,State_Territory
+RSV,2022-12-03,Oklahoma,11974c2d29,2.191171141739382e+16,Very High,36790,State_Territory
+RSV,2024-01-06,Oklahoma,11974c2d29,380488993796342.06,Very High,36790,State_Territory
+RSV,2022-09-10,Oklahoma,1c32dbd1ac,233708464647630.0,Very High,36495,State_Territory
+RSV,2022-10-01,Oklahoma,11974c2d29,177434422314579.25,Very High,36790,State_Territory
+RSV,2024-01-20,Oklahoma,11974c2d29,71774432254983.2,Very High,36790,State_Territory
+RSV,2022-11-19,Oklahoma,11974c2d29,62053119751457.58,Very High,36790,State_Territory
+RSV,2022-10-15,Oklahoma,1c32dbd1ac,29313528318902.02,Very High,36495,State_Territory
+RSV,2022-10-22,Oklahoma,1c32dbd1ac,29313528318902.02,Very High,36495,State_Territory
+RSV,2022-11-12,Oklahoma,11974c2d29,18646964824862.68,Very High,36790,State_Territory
+RSV,2022-11-12,Oklahoma,1c32dbd1ac,15472545722238.97,Very High,36495,State_Territory
+RSV,2026-12-19,New York,f036dc5ddc,1656196924955.12,Very High,32501,State_Territory
+RSV,2025-01-25,Maine,392986fd09,171851958149.18,Very High,16000,CDC_Verily
+RSV,2022-10-08,Oklahoma,1c32dbd1ac,133646503164.67,Very High,36495,State_Territory
+RSV,2025-02-08,Maine,392986fd09,125704619448.38,Very High,16000,CDC_Verily
+RSV,2025-02-01,Maine,392986fd09,91434028442.61,Very High,16000,CDC_Verily
+RSV,2022-09-24,Oklahoma,11974c2d29,54984969079.42,Very High,36790,State_Territory
+RSV,2023-12-23,Oklahoma,1c32dbd1ac,23501654092.51,Very High,36495,State_Territory
+RSV,2024-01-06,Oklahoma,1c32dbd1ac,23104734751.9,Very High,36495,State_Territory
+RSV,2022-11-05,Oklahoma,1c32dbd1ac,10999287117.22,Very High,36495,State_Territory
+RSV,2025-03-01,Maine,392986fd09,2180173195.85,Very High,16000,CDC_Verily
+RSV,2022-09-03,Oklahoma,1c32dbd1ac,1067696848.16,Very High,36495,State_Territory
+RSV,2022-10-29,Oklahoma,1c32dbd1ac,888115815.28,Very High,36495,State_Territory
+RSV,2023-12-23,Oklahoma,11974c2d29,770386589.11,Very High,36790,State_Territory
+Influenza A virus,2025-01-25,Virginia,ceb06228a8,690791096.12,Very High,81000,State_Territory

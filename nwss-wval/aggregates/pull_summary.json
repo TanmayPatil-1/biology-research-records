@@ -1,0 +1,23 @@
+{
+ "rows": 603133,
+ "mismatch": 0,
+ "transitions": {
+  "Influenza A virus": {
+   "p_eq1_next_given_eq1_pct": 86.10004130247927,
+   "n_adjacent": 156229
+  },
+  "RSV": {
+   "p_eq1_next_given_eq1_pct": 86.19704730340464,
+   "n_adjacent": 140243
+  },
+  "SARS-CoV-2": {
+   "p_eq1_next_given_eq1_pct": 65.00646830530401,
+   "n_adjacent": 277392
+  }
+ },
+ "counts": {
+  "SARS-CoV-2": 290860,
+  "Influenza A virus": 164485,
+  "RSV": 147788
+ }
+}

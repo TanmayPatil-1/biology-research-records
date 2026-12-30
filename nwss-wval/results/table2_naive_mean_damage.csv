@@ -1,0 +1,4 @@
+pathogen,weekly_mean_med_p90,popw_med_p90,weekly_mean_cat_ne_median_pct,state_weeks,state_mean_cat_ne_median_pct,state_mean_cat_ge2_above_median_pct,state_mean_vh_median_vl_low_pct
+Influenza A virus,61.1,43.2,43.2,6143,19.0,4.7,1.29
+RSV,32.4,11.8,69.7,5674,32.6,12.3,4.35
+SARS-CoV-2,1.8,2.2,56.8,6705,34.3,2.1,0.31

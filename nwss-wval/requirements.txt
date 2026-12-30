@@ -1,0 +1,5 @@
+# reproduce.sh needs Python 3 standard library only; nothing to install.
+# Optional fresh pull (code/02_fresh_pull_aggregate.py) additionally needs:
+# pandas
+# numpy
+# requests
