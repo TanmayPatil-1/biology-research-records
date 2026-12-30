@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 80 records (16 Settled, 64 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 81 records (16 Settled, 65 Preliminary)](README.md)
 
 Version v0.29.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-80 research records by Tanmay Patil (16 Settled, 64 Preliminary; Settled is not peer review), made with
+80 research records by Tanmay Patil (16 Settled, 65 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 64 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 65 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 64 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 65 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -557,7 +557,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 64 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 65 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -569,7 +569,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 64 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 65 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -652,3 +652,5 @@ public datasets and registries, not clinical guidance.
 - [`sexual-identity-spanish-break`](sexual-identity-spanish-break/) (Preliminary): NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed.
 
 - [recumbent-standing-gap](recumbent-standing-gap/) — Preliminary. Paired gap ~0.9 cm through 2013–14, ~1.35 cm 2015–18, 1.64 cm 2021–23 (n=197) vs WHO 0.7 cm; BMI label sensitivity era-dependent. Mechanism inseparable.
+
+- [audiometry-retest-capture](audiometry-retest-capture/) — Preliminary. 55.7% of 3,456 reconstructed crossover triggers captured (61.1% complete exams); substitution impact ≤0.14 pp. Completeness, not prevalence error.

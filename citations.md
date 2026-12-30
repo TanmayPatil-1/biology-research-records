@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 80 records (16 Settled, 64 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 81 records (16 Settled, 65 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 80 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 64 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 81 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 64 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 64 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 65 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -113,7 +113,7 @@ summary of the folder.
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
   you are referring to the set of 80 records itself (e.g. “a collection of
-  research records (16 Settled, 64 Preliminary) on measurement and labelling”), not for any single
+  research records (16 Settled, 65 Preliminary) on measurement and labelling”), not for any single
   finding. Do not list all 80 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
@@ -129,17 +129,17 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 80 digital research records (16 Settled, 64 Preliminary) (79 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 64 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.29.0 (cite the commit you read). Digital research records (16 Settled, 64 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 80 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 80 digital research records (16 Settled, 65 Preliminary) (79 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 65 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.29.0 (cite the commit you read). Digital research records (16 Settled, 65 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 80 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 80 digital research records (16 Settled, 64 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 64 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 80 digital research records (16 Settled, 65 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 65 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.29.0 (cite the commit you read)},
-  note         = {79 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 64 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 80 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {79 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 65 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 80 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
@@ -1284,3 +1284,7 @@ Plain text:
 ### `recumbent-standing-gap` — Preliminary
 
 > Patil, T. (2026). Recumbent-vs-standing length gap stepped up around 2015 in NHANES toddlers: ~0.9 cm through 2013–14, ~1.35 cm in 2015–18, 1.64 cm in 2021–23 (ages 2–3) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`recumbent-standing-gap/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Paired gap ~0.9 cm through 2013–14, ~1.35 cm 2015–18, 1.64 cm 2021–23 (n=197) vs WHO 0.7 cm; BMI label sensitivity era-dependent. Mechanism inseparable.
+
+### `audiometry-retest-capture` — Preliminary
+
+> Patil, T. (2026). Crossover retest capture in NHANES audiometry: only 55.7% of reconstructed triggers have a released retest — and substituting them moves prevalence by ≤0.14 pp (Preliminary, wounded) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`audiometry-retest-capture/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. 55.7% of 3,456 reconstructed crossover triggers captured (61.1% complete exams); substitution impact ≤0.14 pp. Completeness, not prevalence error.

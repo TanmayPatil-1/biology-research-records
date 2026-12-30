@@ -1,0 +1,55 @@
+measure,group,n,est,se
+capture_pct,pooled 9 cycles,3456,55.7,
+captured_earfreq,pooled,3456,1925.0,
+trigger_persons,pooled,,1616.0,
+persons_no_capture,pooled,1616,625.0,
+persons_any_capture,pooled,1616,991.0,
+persons_all_captured,pooled,1616,942.0,
+capture_pct,complete exams,2937,61.08,
+capture_pct,not complete exams,519,25.24,
+capture_pct,strict >threshold sensitivity,,53.47,
+capture_pct,666-inclusive denominator sensitivity,,47.61,
+capture_pct_by_excess,0,976,61.37,
+capture_pct_by_excess,1-5,670,54.78,
+capture_pct_by_excess,6-10,484,52.48,
+capture_pct_by_excess,11-20,699,55.51,
+capture_pct_by_excess,21-40,601,50.58,
+capture_pct_by_excess,41+,26,50.0,
+capture_pct_by_freq,1K,716,51.96,
+capture_pct_by_freq,2K,324,54.32,
+capture_pct_by_freq,3K,354,55.93,
+capture_pct_by_freq,4K,404,58.42,
+capture_pct_by_freq,500,676,56.66,
+capture_pct_by_freq,6K,483,56.31,
+capture_pct_by_freq,8K,499,57.72,
+retests_without_reconstructed_trigger,pooled,1944,19.0,
+capture_pct,1999-2000,314,56.37,
+capture_pct,2001-2002,277,68.95,
+capture_pct,2003-2004,321,55.14,
+capture_pct,2005-2006,404,53.47,
+capture_pct,2007-2008,80,40.0,
+capture_pct,2009-2010,306,44.77,
+capture_pct,2011-2012,630,59.21,
+capture_pct,2015-2016,706,59.07,
+capture_pct,2017-2020pre,418,49.04,
+substitution_shift_pp_better_ear_pta4_ge20,pooled,23549,-0.004,0.004
+substitution_shift_pp_worse_ear_pta4_gt25,pooled,23549,-0.141,0.059
+substitution_shift_pp_asymmetry_1k_ge15,pooled,23918,-0.064,0.035
+context_1khz_second_minus_first_db,pooled synthetic,24156,-0.4182,0.0217
+context_1khz_second_minus_first_db,1999-2000,1683,-0.4676,0.0843
+context_1khz_second_minus_first_db,2001-2002,1882,-0.4414,0.0565
+context_1khz_second_minus_first_db,2003-2004,1769,-0.362,0.0508
+context_1khz_second_minus_first_db,2005-2006,2744,-0.3131,0.0568
+context_1khz_second_minus_first_db,2007-2008,1141,-0.1597,0.0732
+context_1khz_second_minus_first_db,2009-2010,2193,-0.4172,0.0493
+context_1khz_second_minus_first_db,2011-2012,3858,-0.3248,0.0413
+context_1khz_second_minus_first_db,2015-2016,4308,-0.5279,0.0533
+context_1khz_second_minus_first_db,2017-2020pre,4578,-0.497,0.0445
+context_ears_absdiff_ge10_pct,pooled,48061,2.977,
+context_ears_absdiff_gt10_pct,pooled,48061,0.0104,
+context_pta4_ge20_first_pct,ages 20-69,13401,15.1,0.519
+context_pta4_ge20_second_pct,ages 20-69,13410,14.788,0.521
+context_pta4_ge20_shift_pp_pct,ages 20-69,13401,-0.301,0.097
+context_pta4_ge20_first_pct,ages 70+,2864,77.073,1.423
+context_pta4_ge20_second_pct,ages 70+,2863,76.36,1.462
+context_pta4_ge20_shift_pp_pct,ages 70+,2863,-0.706,0.269
