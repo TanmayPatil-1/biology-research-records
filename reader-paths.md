@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 127 records (16 Settled, 111 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 128 records (16 Settled, 112 Preliminary)](README.md)
 
-Version v0.71.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.72.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-127 records by Tanmay Patil (16 Settled, 111 Preliminary; Settled is not peer review), made with
+128 records by Tanmay Patil (16 Settled, 112 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 111 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 112 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 111 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 112 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -589,7 +589,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 111 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 112 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -601,7 +601,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 111 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 112 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -752,3 +752,5 @@ public datasets and registries, not clinical guidance.
 - [alternative-funding-program-erisa-split](alternative-funding-program-erisa-split/) — Preliminary. Preliminary, 2026-12-30, documents and employer counts are not covered lives: enacted alter-terms prohibitions in Indiana (PBM-only, IC 27-1-24.5-27.7(e)), Maryland (terminates 2029-07-01), and New Jersey (self-insured excluded) — none names AFPs, scopes differ — plus Texas AG advisory KP-0555 (non-ERISA, assumed facts) constrain AFP-style coverage alteration only in state-regulated insurance/PBM conduct, not self-funded ERISA plan design (67% of covered workers in self-funded plans, worker share not lives). Vanderbilt receipt, two unreconciled variants never averaged or ranged: cohort 260/500 access 83% vs 95%, median 32 vs 8 days (trade-press); poster 299/547 access 86% vs 97%, median 33 vs 9 days; association not causation, no adjusted estimates, not peer-reviewed full text. AFP exposure in lives unknown; 8-14M figures are illustrative scenarios, not bounds. Attacker 20/30 conditional (documents/respondents-not-lives cap); claims fixes applied in publish lane including Indiana/Maryland enacted-text correction. No first/discovery claim; mechanism, receipt, and state census prior art credited.
 
 - [physionet-records-index-integrity](physionet-records-index-integrity/) — Preliminary. 149 of 324 API dua=false latest-version projects ship top-level RECORDS (339,086 entries, 2026-12-30): 15,421 duplicate-extra entries in 3 projects (grabmyo lists all 15,351 records twice) and 6,489 hard-unresolved entries in 8 projects excluding the credited PTB-XL fused line (6,490/9 incl.); most hard entries have a shipped counterpart under a different path, at least 140 have none. Index integrity only — not data invalidity, no priority claim.
+
+- [esc-2024-bp-labels-us-nhanes](esc-2024-bp-labels-us-nhanes/) — Preliminary. NHANES 2021-2023 adults 20+, single-visit BP: ESC 2024 elevated 57.24%, US-normal-but-ESC-elevated slice 20.59pp, drug-consideration single-visit scenario range 2.30-15.65pp (before confirmation/lifestyle) - a label census, not treatment need or hypertension prevalence.

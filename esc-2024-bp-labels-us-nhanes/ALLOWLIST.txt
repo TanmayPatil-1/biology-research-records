@@ -1,0 +1,22 @@
+# Allowlist for esc-2024-bp-labels-us-nhanes — every file that ships, named one by one.
+# Build the payload from this list only; never sweep a working tree.
+README.md
+CHANGELOG.md
+DATA_PROVENANCE.md
+SCREEN_LOG.md
+ALLOWLIST.txt
+CITATION.cff
+LICENSE-MIT
+LICENSE-CC-BY-4.0
+reproduce.sh
+requirements.txt
+.gitignore
+ACCESSIBILITY.md
+GATES.md
+INDEX-LINE.md
+code/reproduce.py
+code/figures.py
+data/README.txt
+figures/fig1_esc_scenarios.png
+results/aggregates.csv
+results/figure_data.csv

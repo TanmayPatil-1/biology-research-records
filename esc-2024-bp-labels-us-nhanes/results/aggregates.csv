@@ -1,0 +1,76 @@
+section,measure,pct,se_pp,n,denominator_n,weighted_millions
+headline,ESC non-elevated,27.13,0.94,1493.0,5863.0,64.29
+headline,ESC elevated,57.24,0.83,3292.0,5863.0,135.63
+headline,ESC >=140/90,15.63,0.86,1078.0,5863.0,37.05
+headline,US-normal but ESC-elevated (diastolic slice),20.59,0.63,1096.0,5863.0,48.79
+headline,slice as % of US-normal,43.15,1.29,1096.0,2589.0,48.79
+pool,ESC-elevated & >=130/80 (drug band = US stage1),22.64,0.57,1351.0,5863.0,53.65
+pool,drug band & treated (already on BP meds),6.96,0.35,493.0,5863.0,16.5
+pool,drug band & untreated (ceiling scenario, single-visit classification fixed, before confirmation/lifestyle),15.65,0.6,855.0,5863.0,37.09
+pool,drug band & untreated & observable high-risk proxy (diab/CVD/eGFR<60) floor scenario, single-visit fixed,2.3,0.25,147.0,5863.0,5.45
+pool,drug band & untreated & observable high-risk broad CKD (+ACR>=30),2.92,0.26,187.0,5863.0,6.92
+pool,drug band & untreated & NO observable high-risk (SCORE2/HMOD/FH only could qualify),12.73,0.52,668.0,5863.0,30.18
+pool,floor-scenario pool as % of untreated drug band,14.68,1.39,147.0,855.0,5.45
+pool,floor-scenario pool as % of ESC-elevated,4.02,0.42,147.0,3292.0,5.45
+pool_components,drug band & untreated & diabetes,1.37,0.12,89.0,5863.0,3.24
+pool_components,drug band & untreated & established CVD,0.75,0.15,46.0,5863.0,1.79
+pool_components,drug band & untreated & eGFR<60,0.35,0.09,29.0,5863.0,0.83
+pool_components,drug band & untreated & ACR>=30,1.02,0.13,67.0,5863.0,2.42
+pool,"ESC-elevated & <130/80 (does not meet ESC >=130/80 trigger at this visit; lifestyle/monitoring if confirmed)",34.6,0.84,1941.0,5863.0,81.99
+pool,diastolic slice & observable high-risk proxy (still below >=130/80 trigger at this visit),3.85,0.27,240.0,5863.0,9.12
+pool,diastolic slice & treated,2.63,0.14,184.0,5863.0,6.22
+missingness,diabetes proxy missing | untreated drug band,0.0,0.0,0.0,855.0,0.0
+missingness,CVD proxy missing | untreated drug band,0.0,0.0,0.0,855.0,0.0
+missingness,creatinine missing | untreated drug band,9.95,1.42,88.0,855.0,3.69
+missingness,ACR missing | untreated drug band,1.24,0.56,10.0,855.0,0.46
+missingness,any of diab/CVD/creat missing | untreated drug band,9.95,1.42,88.0,855.0,3.69
+risk_profile,diabetes | diastolic slice,9.87,1.16,118.0,1096.0,4.82
+risk_profile,diabetes | ESC non-elevated,9.28,0.83,196.0,1493.0,5.97
+risk_profile,diabetes | US-normal & ESC non-elevated,9.28,0.83,196.0,1493.0,5.97
+risk_profile,established CVD | diastolic slice,4.84,0.7,74.0,1096.0,2.36
+risk_profile,established CVD | ESC non-elevated,8.88,0.93,194.0,1493.0,5.71
+risk_profile,established CVD | US-normal & ESC non-elevated,8.88,0.93,194.0,1493.0,5.71
+risk_profile,eGFR<60 | diastolic slice,3.12,0.58,48.0,1096.0,1.52
+risk_profile,eGFR<60 | ESC non-elevated,4.89,0.54,114.0,1493.0,3.14
+risk_profile,eGFR<60 | US-normal & ESC non-elevated,4.89,0.54,114.0,1493.0,3.14
+risk_profile,observable high-risk broad | diastolic slice,18.69,1.5,240.0,1096.0,9.12
+risk_profile,observable high-risk broad | ESC non-elevated,18.78,1.39,379.0,1493.0,12.08
+risk_profile,observable high-risk broad | US-normal & ESC non-elevated,18.78,1.39,379.0,1493.0,12.08
+risk_profile,age>=60 | diastolic slice,15.02,0.91,278.0,1096.0,7.33
+risk_profile,age>=60 | ESC non-elevated,24.71,1.44,582.0,1493.0,15.89
+fragility,slice with DBP readings2/3 straddling 70 | slice with 2 DBP readings,12.98,1.55,137.0,1093.0,6.32
+fragility,"slice with both DBP2,3 >=70 | slice with 2 DBP readings",87.02,1.55,956.0,1093.0,42.42
+fragility,slice mean DBP 70-74 (within 5 of threshold) | slice,58.51,1.56,657.0,1096.0,28.55
+fragility,ESC category differs reading1 vs protocol | all with reading1,15.11,0.77,921.0,5863.0,35.81
+fragility,protocol-elevated but reading1 non-elevated | protocol-elevated,4.94,0.51,173.0,3292.0,6.7
+fragility,protocol slice but reading1 DBP<70 & SBP<120 (non-elevated) | slice,9.71,0.98,112.0,1096.0,4.74
+risk_profile_untreated,diabetes | slice & untreated,6.18,1.02,60.0,911.0,2.63
+risk_profile_untreated,diabetes | non-elevated & untreated,5.06,0.63,82.0,1171.0,2.76
+risk_profile_untreated,established CVD | slice & untreated,2.42,0.46,31.0,911.0,1.03
+risk_profile_untreated,established CVD | non-elevated & untreated,4.4,0.63,78.0,1171.0,2.4
+risk_profile_untreated,observable high-risk broad | slice & untreated,13.25,1.55,137.0,911.0,5.63
+risk_profile_untreated,observable high-risk broad | non-elevated & untreated,11.72,1.19,176.0,1171.0,6.38
+risk_profile_untreated,treated share | ESC non-elevated,15.2,1.4,320.0,1493.0,9.77
+risk_profile_untreated,treated share | diastolic slice,12.75,0.83,184.0,1096.0,6.22
+pool_age,untreated drug band age 20-39 (% of all adults),5.96,0.55,263.0,5863.0,14.12
+pool_age,"untreated drug band, no observable high-risk, age 20-39 (% of all)",5.54,0.5,238.0,5863.0,13.14
+pool_age,floor-scenario pool age 20-39 (% of all),0.3,0.08,18.0,5863.0,0.72
+pool_age,untreated drug band age 40-59 (% of all adults),6.23,0.31,293.0,5863.0,14.77
+pool_age,"untreated drug band, no observable high-risk, age 40-59 (% of all)",4.93,0.29,232.0,5863.0,11.68
+pool_age,floor-scenario pool age 40-59 (% of all),1.01,0.2,45.0,5863.0,2.39
+pool_age,untreated drug band age 60+ (% of all adults),3.46,0.24,299.0,5863.0,8.2
+pool_age,"untreated drug band, no observable high-risk, age 60+ (% of all)",2.26,0.18,198.0,5863.0,5.36
+pool_age,floor-scenario pool age 60+ (% of all),0.99,0.12,84.0,5863.0,2.34
+cycle2017_20,ESC non-elevated 2017-Mar2020,29.11,0.88,1983.0,7648.0,64.07
+cycle2017_20,ESC elevated 2017-Mar2020,53.43,1.04,3922.0,7648.0,117.58
+cycle2017_20,ESC >=140/90 2017-Mar2020,17.46,0.76,1743.0,7648.0,38.43
+cycle2017_20,diastolic slice 2017-Mar2020,17.69,0.63,1192.0,7648.0,38.93
+cycle2017_20,slice % of US-normal 2017-Mar2020,37.8,1.36,1192.0,3175.0,38.93
+cycle_agestd,elevated age-std 2021-23 (to own age shares),57.24,,,,
+cycle_agestd,elevated age-std 2017-20 (to 2021-23 age shares),53.29,,,,
+cycle_agestd,slice age-std 2021-23 (to own age shares),20.59,,,,
+cycle_agestd,slice age-std 2017-20 (to 2021-23 age shares),17.48,,,,
+cycle_agestd,>=140/90 age-std 2021-23 (to own age shares),15.63,,,,
+cycle_agestd,>=140/90 age-std 2017-20 (to 2021-23 age shares),17.69,,,,
+cycle_agestd,non-elevated age-std 2021-23 (to own age shares),27.13,,,,
+cycle_agestd,non-elevated age-std 2017-20 (to 2021-23 age shares),29.02,,,,

@@ -1,0 +1,1 @@
+No source data ship in this package. Public source files are downloaded to scratch outside this tree by reproduce.sh; only aggregate results are included. Source data remain under their providers' terms and are not relicensed here.

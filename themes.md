@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 127 records (16 Settled, 111 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 128 records (16 Settled, 112 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 127 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 111 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 128 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 112 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 111 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 112 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -472,7 +472,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 111 Preliminary; Settled is not
+carry their own status (16 Settled, 112 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -482,12 +482,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 111 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 112 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.71.0. Guide page (records cited are 16 Settled, 111 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.72.0. Guide page (records cited are 16 Settled, 112 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -599,3 +599,5 @@ record — not this synthesis — for any specific figure.
 - **[alternative-funding-program-erisa-split](alternative-funding-program-erisa-split/)** — Preliminary. Preliminary, 2026-12-30, documents and employer counts are not covered lives: enacted alter-terms prohibitions in Indiana (PBM-only, IC 27-1-24.5-27.7(e)), Maryland (terminates 2029-07-01), and New Jersey (self-insured excluded) — none names AFPs, scopes differ — plus Texas AG advisory KP-0555 (non-ERISA, assumed facts) constrain AFP-style coverage alteration only in state-regulated insurance/PBM conduct, not self-funded ERISA plan design (67% of covered workers in self-funded plans, worker share not lives). Vanderbilt receipt, two unreconciled variants never averaged or ranged: cohort 260/500 access 83% vs 95%, median 32 vs 8 days (trade-press); poster 299/547 access 86% vs 97%, median 33 vs 9 days; association not causation, no adjusted estimates, not peer-reviewed full text. AFP exposure in lives unknown; 8-14M figures are illustrative scenarios, not bounds. Attacker 20/30 conditional (documents/respondents-not-lives cap); claims fixes applied in publish lane including Indiana/Maryland enacted-text correction. No first/discovery claim; mechanism, receipt, and state census prior art credited.
 
 - **[physionet-records-index-integrity](physionet-records-index-integrity/)** — Preliminary. 149 of 324 API dua=false latest-version projects ship top-level RECORDS (339,086 entries, 2026-12-30): 15,421 duplicate-extra entries in 3 projects (grabmyo lists all 15,351 records twice) and 6,489 hard-unresolved entries in 8 projects excluding the credited PTB-XL fused line (6,490/9 incl.); most hard entries have a shipped counterpart under a different path, at least 140 have none. Index integrity only — not data invalidity, no priority claim.
+
+- **[esc-2024-bp-labels-us-nhanes](esc-2024-bp-labels-us-nhanes/)** — Preliminary. NHANES 2021-2023 adults 20+, single-visit BP: ESC 2024 elevated 57.24%, US-normal-but-ESC-elevated slice 20.59pp, drug-consideration single-visit scenario range 2.30-15.65pp (before confirmation/lifestyle) - a label census, not treatment need or hypertension prevalence.
