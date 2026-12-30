@@ -1,0 +1,29 @@
+measure,value,qualifier,source
+denominator_documents,25,OTC ketoconazole SPL documents effective 2024-2026 openFDA vintage 2026-12-29 (= entire OTC corpus; 0 effective <=2023),(reproduce.py) openFDA drug/label
+cite_M005_documents,8,of 25 OTC SPL documents effective 2024-2026,(reproduce.py) openFDA drug/label
+cite_M032_documents,8,of 25 OTC SPL documents effective 2024-2026,(reproduce.py) openFDA drug/label
+cite_505G_a3_documents,3,of 25 OTC SPL documents effective 2024-2026; 2 labelers; eff 2026-08-27..2026-11-30,(reproduce.py) openFDA drug/label
+mono_505G_cited_documents,19,of 25 OTC SPL documents effective 2024-2026 (76.0% of documents not products/sales),(reproduce.py) openFDA drug/label
+cite_NDA020310_documents,5,of 25 OTC SPL documents effective 2024-2026; 1 labeler,(reproduce.py) openFDA drug/label
+no_application_documents,1,of 25 OTC SPL documents effective 2024-2026,(reproduce.py) openFDA drug/label
+cite_ANDA_documents,0,of 25 OTC SPL documents effective 2024-2026,(reproduce.py) openFDA drug/label
+mono_labelers,12,distinct labeler strings among mono-cited documents effective 2024-2026,(reproduce.py) openFDA drug/label
+labelers_with_mono_doc,12/13,labeler grain OTC documents effective 2024-2026,(reproduce.py) openFDA drug/label
+mono_original_packager,19/19,mono-cited documents effective 2024-2026,(reproduce.py) openFDA drug/label
+mono_single_substance,18/19,mono-cited documents effective 2024-2026 (1 +salicylic acid),manual check 2026-12-30 openFDA drug/label
+labelers_spanning_mono_and_NDA_arms,0,no same-labeler approved-application twin among OTC documents effective 2024-2026,(reproduce.py) openFDA drug/label
+mono_mono_median_jaccard,0.280,171 pairs label-text word sets mono-cited documents effective 2024-2026,(reproduce.py) openFDA drug/label
+mono_mono_pairs_ge_0.9,4/171,mono-cited document pairs effective 2024-2026,(reproduce.py) openFDA drug/label
+nda_nda_median_jaccard,0.966,10 pairs comparator documents effective 2024-2026 (1 labeler),(reproduce.py) openFDA drug/label
+mono_nda_median_jaccard,0.408,95 cross-arm pairs documents effective 2024-2026; 0 pairs >=0.9,(reproduce.py) openFDA drug/label
+clusters_ge_0.9_mono_touching,16/18,connected-component text clusters of 25 OTC SPL documents effective 2024-2026 (88.9% of clusters),(reproduce.py) openFDA drug/label
+labeler_brand_collapsed_mono,14/16,labeler+brand units from OTC documents effective 2024-2026 (mono 14 NDA 1 none 1),manual check 2026-12-30 openFDA drug/label
+floor_ge_2026_documents,17/23,OTC SPL documents effective 2026-01-01..2026-12-31,(reproduce.py) openFDA drug/label
+floor_ge_2026_07_documents,15/20,OTC SPL documents effective 2026-07-01..2026-12-31,(reproduce.py) openFDA drug/label
+dailymed_xml_citation_confirmed,19/19,mono-cited documents effective 2024-2026 (same SPL submission mirror),manual check 2026-12-30 DailyMed SPL XML
+ndc_listing_expiration_20271231,25/25,OTC documents effective 2024-2026; listing currency only listed != shipped,manual check 2026-12-30 openFDA drug/ndc
+ndc_marketing_end_none,25/25,OTC documents effective 2024-2026,manual check 2026-12-30 openFDA drug/ndc
+mono_marketing_start_range,2025-03-31..2026-12-09,NDC Directory mono-cited documents effective 2024-2026,manual check 2026-12-30 openFDA drug/ndc
+monograph_ketoconazole_hits_M005,0,full-text search M005 final order PDF,manual check 2026-12-30 FDA order PDF
+monograph_ketoconazole_hits_M032,0,full-text search M032 final order PDF,manual check 2026-12-30 FDA order PDF
+enforcement_receipts_on_pattern,0/10,openFDA drug/enforcement ketoconazole records (2012-2022 all Rx/compound/API; vintage 2026-12-16),manual check 2026-12-30 openFDA drug/enforcement

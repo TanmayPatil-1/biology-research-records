@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 156 records (16 Settled, 140 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 157 records (16 Settled, 141 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 156 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 140 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 157 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 141 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 140 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 141 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -476,7 +476,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 140 Preliminary; Settled is not
+carry their own status (16 Settled, 141 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -486,12 +486,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 140 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 141 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.101.0. Guide page (records cited are 16 Settled, 140 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.102.0. Guide page (records cited are 16 Settled, 141 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -657,3 +657,5 @@ record — not this synthesis — for any specific figure.
 - **[fluoroquinolone-aortic-warning-lag](fluoroquinolone-aortic-warning-lag/)** — Preliminary. Preliminary, AI-assisted, not peer reviewed: eight years after FDA's 2018-12-20 Drug Safety Communication requiring an aortic aneurysm/dissection warning for systemic (oral/intravenous) fluoroquinolones, 215/252 systemic SPL documents carry it in warning fields (effective-2026 documents 114/120; any-section companion 217/252 and 115/120), and 39/41 applications (any-listed) have at least one document carrying it — the 2 all-absent applications are ANDA208682 moxifloxacin tablets (3/3 documents absent) and ANDA076126 ciprofloxacin tablets (15/15 absent; combined 18/18, DailyMed full-text rescue 0/18 for the pair), both with active finished-product listings (listed is not shipped). Documents are not cartons/prescriptions/patients, absence is not proven per-holder noncompliance, all 6 effective-2026 absent documents are not flagged original-packager; never quote the all-routes pooled count bare (ophthalmic/otic excluded by design) or the exact-phrase alias trap.
 
 - **[croatia-cmm-budget-impact](croatia-cmm-budget-impact/)** — Preliminary. Preliminary, AI-assisted, not peer reviewed: in Mucalo et al. Healthcare 2022 (Croatia CMM model), Results-text savings €7,787,765.60 (abstract: €7,787,765) exceed the paper's own tables (€7,757,094) by €30,671.60, and Table 11 contains two reference-type substitutions (consistent with locked spreadsheet references; workbook not seen) — correcting only those, assuming Tables 5/6 inputs were intended, flips the modelled 3-year net from +€92,869 (+€0.67 per patient-year) to −€786,632 (−€5.69 per patient-year) over 138,308 patient-years (not unique patients), dominant in-model versus the discussion's 'not necessarily dominant… modest cost'. This is a model correction, not observed savings; affordability is unchanged either way, amounts are small, inconsistency is not fraud, no budget appropriation on the printed figure was traced, and authors/journal were not contacted.
+
+- **[ketoconazole-monograph-citation-mismatch](ketoconazole-monograph-citation-mismatch/)** — Preliminary. Preliminary, AI-assisted, not peer reviewed: of 25 OTC ketoconazole SPL documents effective 2024-2026 in openFDA (the entire OTC corpus), 19 documents (76.0% of documents) cite M005 (8), M032 (8), or 505G(a)(3) (3), none of which lists ketoconazole; M005+M032 alone are 16/25 documents. Comparator NDA020310 5 documents/1 labeler, no-application 1, ANDA 0. Documents, not products, cartons, patients, shipments, or sales; listed is not shipped; no individual product is asserted unapproved or noncompliant; no labeler contacted.
