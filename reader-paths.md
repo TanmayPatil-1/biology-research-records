@@ -520,6 +520,7 @@ background.
 - [geriatric-label-insufficiency](./geriatric-label-insufficiency/) — Paths 3, 5 — Settled
 - [glp1-function-gap](./glp1-function-gap/) — Paths 1, 3, 5 — Settled
 - [grip-combined-cutoff](./grip-combined-cutoff/) — Path 4 — Preliminary
+- [ckd-screening-frontier](./ckd-screening-frontier/) — Preliminary
 - [certain-agreements](./certain-agreements/) — Path 5 — Preliminary
 
 ## Before you quote anything

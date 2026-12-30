@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 28 records (16 Settled, 12 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 29 records (16 Settled, 13 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 23 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 12 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 23 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 13 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -175,6 +175,7 @@ shows a family resemblance, not a shared cause — and the spirometry
 leg is the weakest, since its headline share change is not
 statistically significant.
 
+- [`ckd-screening-frontier`](ckd-screening-frontier/) — diabetes-only flagging misses 51.7% of high-risk single-measure kidney findings (Preliminary; single-visit ≠ confirmed CKD); broader flags capture more at measurable flagging cost.
 - [`certain-agreements`](certain-agreements/) — among interventional records with results
   first posted 2018–2024 with at least one PI who was not a sponsor employee,
   13,711/25,880 (53.0%) reported a sponsor agreement restricting PI

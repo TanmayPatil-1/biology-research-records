@@ -1,0 +1,9574 @@
+{
+ "meta": {
+  "analysis": "pooled 2011-Aug2023 frontier + diagnosed-only co-primary + treatment layer 2011-Mar2020",
+  "periods_pooled": [
+   "2011-2012",
+   "2013-2014",
+   "2015-2016",
+   "2017-Mar2020",
+   "2021-2023"
+  ],
+  "weight": "MEC weight x years/11.2 (2,2,2,3.2,2); 2017-18 inside P, never double-counted; Mar2020-Aug2021 gap; period-average estimates",
+  "variance": "Taylor linearization, SDMVSTRA/SDMVPSU nested within period; logit CIs for %, log CIs for ratios",
+  "exclusions": "age<18, pregnant, missing eGFR/UACR/MEC weight, known kidney disease KIQ022=1 (frontier only)",
+  "treatment_era_limit": "prescription drug names not collected Aug2021-Aug2023; treatment layer is 2011-Mar2020 (9.2y weights) + eras",
+  "n_analytic_by_period": {
+   "2011-2012": 4888,
+   "2013-2014": 5324,
+   "2015-2016": 5053,
+   "2017-Mar2020": 7734,
+   "2021-2023": 5327
+  },
+  "n_known_kd_excluded_by_period": {
+   "2011-2012": 161,
+   "2013-2014": 156,
+   "2015-2016": 196,
+   "2017-Mar2020": 304,
+   "2021-2023": 189
+  },
+  "questionnaire_missing_in_analytic": {
+   "DIQ010": 0,
+   "BPQ020": 0,
+   "MCQ160B-F_all_missing": 1376,
+   "BPQ050A_unavailable_2021-2023": true,
+   "HbA1c_missing": 26,
+   "BP_missing": 1302
+  }
+ },
+ "pooled_2011_2023": {
+  "n": 28326,
+  "weighted_pop": {
+   "est_millions": 215.91,
+   "ci95_millions": [
+    205.65,
+    226.17
+   ]
+  },
+  "endpoints": {
+   "E1": {
+    "unweighted_events": 4373,
+    "prev_pct": {
+     "est": 12.48,
+     "ci95": [
+      11.91,
+      13.08
+     ],
+     "se": 0.294,
+     "df": 87
+    },
+    "cases": {
+     "est_millions": 26.95,
+     "ci95_millions": [
+      25.37,
+      28.53
+     ]
+    }
+   },
+   "E2": {
+    "unweighted_events": 828,
+    "prev_pct": {
+     "est": 2.05,
+     "ci95": [
+      1.87,
+      2.25
+     ],
+     "se": 0.095,
+     "df": 87
+    },
+    "cases": {
+     "est_millions": 4.43,
+     "ci95_millions": [
+      4.0,
+      4.86
+     ]
+    }
+   },
+   "E3": {
+    "unweighted_events": 704,
+    "prev_pct": {
+     "est": 1.62,
+     "ci95": [
+      1.46,
+      1.81
+     ],
+     "se": 0.089,
+     "df": 87
+    },
+    "cases": {
+     "est_millions": 3.51,
+     "ci95_millions": [
+      3.12,
+      3.89
+     ]
+    }
+   },
+   "E1b_alb_only": {
+    "unweighted_events": 2686,
+    "prev_pct": {
+     "est": 7.96,
+     "ci95": [
+      7.52,
+      8.41
+     ],
+     "se": 0.224,
+     "df": 87
+    },
+    "cases": {
+     "est_millions": 17.18,
+     "ci95_millions": [
+      16.01,
+      18.34
+     ]
+    }
+   }
+  },
+  "rules": {
+   "A_diabetes_exam": {
+    "flagged_pct": {
+     "est": 12.45,
+     "ci95": [
+      11.88,
+      13.04
+     ],
+     "se": 0.292,
+     "df": 87
+    },
+    "unweighted_flagged": 4526,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 32.6,
+      "ci95": [
+       30.79,
+       34.47
+      ],
+      "se": 0.927,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 67.4,
+      "ci95": [
+       65.53,
+       69.21
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 32.68,
+      "ci95": [
+       30.87,
+       34.55
+      ],
+      "se": 0.928,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 3.06,
+      "ci95": [
+       2.89,
+       3.24
+      ],
+      "se": 0.087,
+      "df": 87
+     },
+     "unweighted_cases_captured": 1591,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 48.28,
+      "ci95": [
+       42.96,
+       53.63
+      ],
+      "se": 2.695,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 51.72,
+      "ci95": [
+       46.37,
+       57.04
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 7.95,
+      "ci95": [
+       7.01,
+       9.01
+      ],
+      "se": 0.501,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 12.57,
+      "ci95": [
+       11.09,
+       14.25
+      ],
+      "se": 0.792,
+      "df": 87
+     },
+     "unweighted_cases_captured": 416,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 47.38,
+      "ci95": [
+       42.42,
+       52.39
+      ],
+      "se": 2.516,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 52.62,
+      "ci95": [
+       47.61,
+       57.58
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 6.18,
+      "ci95": [
+       5.43,
+       7.03
+      ],
+      "se": 0.399,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 16.18,
+      "ci95": [
+       14.23,
+       18.39
+      ],
+      "se": 1.045,
+      "df": 87
+     },
+     "unweighted_cases_captured": 350,
+     "unweighted_cases_total": 704
+    }
+   },
+   "B_diab_or_htn140_exam": {
+    "flagged_pct": {
+     "est": 40.21,
+     "ci95": [
+      39.0,
+      41.43
+     ],
+     "se": 0.611,
+     "df": 87
+    },
+    "unweighted_flagged": 12807,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 71.02,
+      "ci95": [
+       69.15,
+       72.82
+      ],
+      "se": 0.922,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 28.98,
+      "ci95": [
+       27.18,
+       30.85
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 22.05,
+      "ci95": [
+       21.23,
+       22.89
+      ],
+      "se": 0.419,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 4.54,
+      "ci95": [
+       4.37,
+       4.71
+      ],
+      "se": 0.086,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3306,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 86.42,
+      "ci95": [
+       83.39,
+       88.97
+      ],
+      "se": 1.4,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 13.58,
+      "ci95": [
+       11.03,
+       16.61
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 4.41,
+      "ci95": [
+       4.03,
+       4.83
+      ],
+      "se": 0.201,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 22.68,
+      "ci95": [
+       20.72,
+       24.83
+      ],
+      "se": 1.034,
+      "df": 87
+     },
+     "unweighted_cases_captured": 732,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 90.56,
+      "ci95": [
+       87.74,
+       92.79
+      ],
+      "se": 1.263,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 9.44,
+      "ci95": [
+       7.21,
+       12.26
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.66,
+      "ci95": [
+       3.32,
+       4.03
+      ],
+      "se": 0.18,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 27.33,
+      "ci95": [
+       24.78,
+       30.14
+      ],
+      "se": 1.346,
+      "df": 87
+     },
+     "unweighted_cases_captured": 646,
+     "unweighted_cases_total": 704
+    }
+   },
+   "B2_diab_or_htn130_exam": {
+    "flagged_pct": {
+     "est": 50.94,
+     "ci95": [
+      49.8,
+      52.08
+     ],
+     "se": 0.574,
+     "df": 87
+    },
+    "unweighted_flagged": 15631,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 76.62,
+      "ci95": [
+       74.85,
+       78.31
+      ],
+      "se": 0.87,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 23.38,
+      "ci95": [
+       21.69,
+       25.15
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 18.78,
+      "ci95": [
+       18.02,
+       19.55
+      ],
+      "se": 0.385,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 5.33,
+      "ci95": [
+       5.11,
+       5.55
+      ],
+      "se": 0.109,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3532,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 89.42,
+      "ci95": [
+       86.57,
+       91.73
+      ],
+      "se": 1.293,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 10.58,
+      "ci95": [
+       8.27,
+       13.43
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.6,
+      "ci95": [
+       3.28,
+       3.95
+      ],
+      "se": 0.167,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 27.77,
+      "ci95": [
+       25.32,
+       30.46
+      ],
+      "se": 1.291,
+      "df": 87
+     },
+     "unweighted_cases_captured": 754,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 93.3,
+      "ci95": [
+       90.8,
+       95.16
+      ],
+      "se": 1.084,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 6.7,
+      "ci95": [
+       4.84,
+       9.2
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 2.98,
+      "ci95": [
+       2.68,
+       3.3
+      ],
+      "se": 0.154,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 33.61,
+      "ci95": [
+       30.32,
+       37.25
+      ],
+      "se": 1.741,
+      "df": 87
+     },
+     "unweighted_cases_captured": 663,
+     "unweighted_cases_total": 704
+    }
+   },
+   "C_KDIGO_core_exam": {
+    "flagged_pct": {
+     "est": 41.8,
+     "ci95": [
+      40.59,
+      43.02
+     ],
+     "se": 0.61,
+     "df": 87
+    },
+    "unweighted_flagged": 13253,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 73.24,
+      "ci95": [
+       71.42,
+       74.99
+      ],
+      "se": 0.9,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 26.76,
+      "ci95": [
+       25.01,
+       28.58
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 21.87,
+      "ci95": [
+       21.04,
+       22.72
+      ],
+      "se": 0.423,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 4.57,
+      "ci95": [
+       4.4,
+       4.75
+      ],
+      "se": 0.089,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3403,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 88.75,
+      "ci95": [
+       85.68,
+       91.23
+      ],
+      "se": 1.388,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 11.25,
+      "ci95": [
+       8.77,
+       14.32
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 4.36,
+      "ci95": [
+       3.97,
+       4.77
+      ],
+      "se": 0.2,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 22.96,
+      "ci95": [
+       20.96,
+       25.15
+      ],
+      "se": 1.054,
+      "df": 87
+     },
+     "unweighted_cases_captured": 749,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 93.46,
+      "ci95": [
+       90.64,
+       95.47
+      ],
+      "se": 1.194,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 6.54,
+      "ci95": [
+       4.53,
+       9.36
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.63,
+      "ci95": [
+       3.29,
+       4.0
+      ],
+      "se": 0.178,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 27.53,
+      "ci95": [
+       24.97,
+       30.35
+      ],
+      "se": 1.352,
+      "df": 87
+     },
+     "unweighted_cases_captured": 663,
+     "unweighted_cases_total": 704
+    }
+   },
+   "D_C_or_age55_exam": {
+    "flagged_pct": {
+     "est": 52.83,
+     "ci95": [
+      51.45,
+      54.2
+     ],
+     "se": 0.69,
+     "df": 87
+    },
+    "unweighted_flagged": 16304,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 81.71,
+      "ci95": [
+       80.06,
+       83.25
+      ],
+      "se": 0.803,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 18.29,
+      "ci95": [
+       16.75,
+       19.94
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 19.31,
+      "ci95": [
+       18.55,
+       20.09
+      ],
+      "se": 0.387,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 5.18,
+      "ci95": [
+       4.98,
+       5.39
+      ],
+      "se": 0.104,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3735,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 92.01,
+      "ci95": [
+       88.99,
+       94.25
+      ],
+      "se": 1.306,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 7.99,
+      "ci95": [
+       5.75,
+       11.01
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.57,
+      "ci95": [
+       3.24,
+       3.93
+      ],
+      "se": 0.173,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 27.99,
+      "ci95": [
+       25.42,
+       30.83
+      ],
+      "se": 1.358,
+      "df": 87
+     },
+     "unweighted_cases_captured": 778,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 98.14,
+      "ci95": [
+       95.81,
+       99.19
+      ],
+      "se": 0.768,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 1.86,
+      "ci95": [
+       0.81,
+       4.19
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.02,
+      "ci95": [
+       2.71,
+       3.35
+      ],
+      "se": 0.161,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 33.13,
+      "ci95": [
+       29.8,
+       36.83
+      ],
+      "se": 1.764,
+      "df": 87
+     },
+     "unweighted_cases_captured": 696,
+     "unweighted_cases_total": 704
+    }
+   },
+   "D2_C_or_age60_exam": {
+    "flagged_pct": {
+     "est": 48.99,
+     "ci95": [
+      47.65,
+      50.32
+     ],
+     "se": 0.672,
+     "df": 87
+    },
+    "unweighted_flagged": 15455,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 79.58,
+      "ci95": [
+       77.85,
+       81.22
+      ],
+      "se": 0.848,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 20.42,
+      "ci95": [
+       18.78,
+       22.15
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 20.28,
+      "ci95": [
+       19.51,
+       21.07
+      ],
+      "se": 0.392,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 4.93,
+      "ci95": [
+       4.75,
+       5.12
+      ],
+      "se": 0.095,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3680,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 91.26,
+      "ci95": [
+       88.22,
+       93.57
+      ],
+      "se": 1.333,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 8.74,
+      "ci95": [
+       6.43,
+       11.78
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.82,
+      "ci95": [
+       3.48,
+       4.2
+      ],
+      "se": 0.181,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 26.17,
+      "ci95": [
+       23.82,
+       28.75
+      ],
+      "se": 1.237,
+      "df": 87
+     },
+     "unweighted_cases_captured": 774,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 97.07,
+      "ci95": [
+       94.43,
+       98.48
+      ],
+      "se": 0.959,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 2.93,
+      "ci95": [
+       1.52,
+       5.57
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.22,
+      "ci95": [
+       2.91,
+       3.56
+      ],
+      "se": 0.165,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 31.06,
+      "ci95": [
+       28.06,
+       34.39
+      ],
+      "se": 1.59,
+      "df": 87
+     },
+     "unweighted_cases_captured": 692,
+     "unweighted_cases_total": 704
+    }
+   },
+   "A_dx_diabetes_only": {
+    "flagged_pct": {
+     "est": 9.76,
+     "ci95": [
+      9.27,
+      10.26
+     ],
+     "se": 0.251,
+     "df": 87
+    },
+    "unweighted_flagged": 3506,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 27.08,
+      "ci95": [
+       25.49,
+       28.73
+      ],
+      "se": 0.814,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 72.92,
+      "ci95": [
+       71.27,
+       74.51
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 34.65,
+      "ci95": [
+       32.67,
+       36.68
+      ],
+      "se": 1.009,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 2.89,
+      "ci95": [
+       2.72,
+       3.06
+      ],
+      "se": 0.084,
+      "df": 87
+     },
+     "unweighted_cases_captured": 1312,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 39.66,
+      "ci95": [
+       34.69,
+       44.85
+      ],
+      "se": 2.564,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 60.34,
+      "ci95": [
+       55.15,
+       65.31
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 8.34,
+      "ci95": [
+       7.24,
+       9.58
+      ],
+      "se": 0.588,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 11.99,
+      "ci95": [
+       10.42,
+       13.79
+      ],
+      "se": 0.845,
+      "df": 87
+     },
+     "unweighted_cases_captured": 349,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 40.55,
+      "ci95": [
+       35.88,
+       45.4
+      ],
+      "se": 2.402,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 59.45,
+      "ci95": [
+       54.6,
+       64.12
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 6.75,
+      "ci95": [
+       5.86,
+       7.78
+      ],
+      "se": 0.482,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 14.81,
+      "ci95": [
+       12.85,
+       17.07
+      ],
+      "se": 1.058,
+      "df": 87
+     },
+     "unweighted_cases_captured": 300,
+     "unweighted_cases_total": 704
+    }
+   },
+   "B_dx_diab_or_htn_dx": {
+    "flagged_pct": {
+     "est": 34.01,
+     "ci95": [
+      32.86,
+      35.18
+     ],
+     "se": 0.585,
+     "df": 87
+    },
+    "unweighted_flagged": 10881,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 63.71,
+      "ci95": [
+       61.91,
+       65.48
+      ],
+      "se": 0.899,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 36.29,
+      "ci95": [
+       34.52,
+       38.09
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 23.38,
+      "ci95": [
+       22.5,
+       24.29
+      ],
+      "se": 0.45,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 4.28,
+      "ci95": [
+       4.12,
+       4.44
+      ],
+      "se": 0.082,
+      "df": 87
+     },
+     "unweighted_cases_captured": 2952,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 80.89,
+      "ci95": [
+       77.81,
+       83.63
+      ],
+      "se": 1.465,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 19.11,
+      "ci95": [
+       16.37,
+       22.19
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 4.88,
+      "ci95": [
+       4.46,
+       5.33
+      ],
+      "se": 0.218,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 20.5,
+      "ci95": [
+       18.76,
+       22.4
+      ],
+      "se": 0.915,
+      "df": 87
+     },
+     "unweighted_cases_captured": 679,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 85.11,
+      "ci95": [
+       81.94,
+       87.81
+      ],
+      "se": 1.473,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 14.89,
+      "ci95": [
+       12.19,
+       18.06
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 4.07,
+      "ci95": [
+       3.69,
+       4.48
+      ],
+      "se": 0.199,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 24.6,
+      "ci95": [
+       22.32,
+       27.11
+      ],
+      "se": 1.205,
+      "df": 87
+     },
+     "unweighted_cases_captured": 605,
+     "unweighted_cases_total": 704
+    }
+   },
+   "C_dx_KDIGO_core_dx": {
+    "flagged_pct": {
+     "est": 35.92,
+     "ci95": [
+      34.78,
+      37.08
+     ],
+     "se": 0.577,
+     "df": 87
+    },
+    "unweighted_flagged": 11450,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 66.71,
+      "ci95": [
+       64.96,
+       68.42
+      ],
+      "se": 0.87,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 33.29,
+      "ci95": [
+       31.58,
+       35.04
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 23.18,
+      "ci95": [
+       22.29,
+       24.09
+      ],
+      "se": 0.452,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 4.31,
+      "ci95": [
+       4.15,
+       4.48
+      ],
+      "se": 0.084,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3093,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 84.45,
+      "ci95": [
+       81.36,
+       87.11
+      ],
+      "se": 1.443,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 15.55,
+      "ci95": [
+       12.89,
+       18.64
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 4.82,
+      "ci95": [
+       4.41,
+       5.27
+      ],
+      "se": 0.214,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 20.74,
+      "ci95": [
+       18.99,
+       22.65
+      ],
+      "se": 0.919,
+      "df": 87
+     },
+     "unweighted_cases_captured": 710,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 89.48,
+      "ci95": [
+       86.35,
+       91.96
+      ],
+      "se": 1.401,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 10.52,
+      "ci95": [
+       8.04,
+       13.65
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 4.05,
+      "ci95": [
+       3.68,
+       4.45
+      ],
+      "se": 0.196,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 24.71,
+      "ci95": [
+       22.45,
+       27.2
+      ],
+      "se": 1.195,
+      "df": 87
+     },
+     "unweighted_cases_captured": 637,
+     "unweighted_cases_total": 704
+    }
+   },
+   "D_dx_Cdx_or_age55": {
+    "flagged_pct": {
+     "est": 49.91,
+     "ci95": [
+      48.51,
+      51.3
+     ],
+     "se": 0.704,
+     "df": 87
+    },
+    "unweighted_flagged": 15481,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 79.34,
+      "ci95": [
+       77.57,
+       81.01
+      ],
+      "se": 0.866,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 20.66,
+      "ci95": [
+       18.99,
+       22.43
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 19.84,
+      "ci95": [
+       19.05,
+       20.66
+      ],
+      "se": 0.405,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 5.04,
+      "ci95": [
+       4.84,
+       5.25
+      ],
+      "se": 0.103,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3633,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 90.57,
+      "ci95": [
+       87.48,
+       92.96
+      ],
+      "se": 1.367,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 9.43,
+      "ci95": [
+       7.04,
+       12.52
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.72,
+      "ci95": [
+       3.38,
+       4.09
+      ],
+      "se": 0.178,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 26.86,
+      "ci95": [
+       24.42,
+       29.55
+      ],
+      "se": 1.288,
+      "df": 87
+     },
+     "unweighted_cases_captured": 765,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 97.54,
+      "ci95": [
+       95.16,
+       98.77
+      ],
+      "se": 0.848,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 2.46,
+      "ci95": [
+       1.23,
+       4.84
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 3.18,
+      "ci95": [
+       2.86,
+       3.53
+      ],
+      "se": 0.168,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 31.49,
+      "ci95": [
+       28.35,
+       34.99
+      ],
+      "se": 1.669,
+      "df": 87
+     },
+     "unweighted_cases_captured": 692,
+     "unweighted_cases_total": 704
+    }
+   },
+   "E_universal40": {
+    "flagged_pct": {
+     "est": 62.25,
+     "ci95": [
+      60.86,
+      63.63
+     ],
+     "se": 0.696,
+     "df": 87
+    },
+    "unweighted_flagged": 18398,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 82.43,
+      "ci95": [
+       80.79,
+       83.96
+      ],
+      "se": 0.798,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 17.57,
+      "ci95": [
+       16.04,
+       19.21
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 16.53,
+      "ci95": [
+       15.79,
+       17.29
+      ],
+      "se": 0.376,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 6.05,
+      "ci95": [
+       5.78,
+       6.33
+      ],
+      "se": 0.138,
+      "df": 87
+     },
+     "unweighted_cases_captured": 3741,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 90.1,
+      "ci95": [
+       86.79,
+       92.66
+      ],
+      "se": 1.465,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 9.9,
+      "ci95": [
+       7.34,
+       13.21
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 2.97,
+      "ci95": [
+       2.7,
+       3.27
+      ],
+      "se": 0.144,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 33.68,
+      "ci95": [
+       30.59,
+       37.09
+      ],
+      "se": 1.634,
+      "df": 87
+     },
+     "unweighted_cases_captured": 764,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 97.01,
+      "ci95": [
+       94.37,
+       98.43
+      ],
+      "se": 0.963,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 2.99,
+      "ci95": [
+       1.57,
+       5.63
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 2.53,
+      "ci95": [
+       2.28,
+       2.81
+      ],
+      "se": 0.133,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 39.5,
+      "ci95": [
+       35.58,
+       43.86
+      ],
+      "se": 2.079,
+      "df": 87
+     },
+     "unweighted_cases_captured": 690,
+     "unweighted_cases_total": 704
+    }
+   },
+   "F_universal18": {
+    "flagged_pct": {
+     "est": 100.0,
+     "ci95": [
+      100.0,
+      100.0
+     ],
+     "se": 0.0,
+     "df": 87
+    },
+    "unweighted_flagged": 28326,
+    "E1": {
+     "sensitivity_pct": {
+      "est": 100.0,
+      "ci95": [
+       100.0,
+       100.0
+      ],
+      "se": 0.0,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 12.48,
+      "ci95": [
+       11.91,
+       13.08
+      ],
+      "se": 0.294,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 8.01,
+      "ci95": [
+       7.64,
+       8.4
+      ],
+      "se": 0.189,
+      "df": 87
+     },
+     "unweighted_cases_captured": 4373,
+     "unweighted_cases_total": 4373
+    },
+    "E2": {
+     "sensitivity_pct": {
+      "est": 100.0,
+      "ci95": [
+       100.0,
+       100.0
+      ],
+      "se": 0.0,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 2.05,
+      "ci95": [
+       1.87,
+       2.25
+      ],
+      "se": 0.095,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 48.75,
+      "ci95": [
+       44.45,
+       53.46
+      ],
+      "se": 2.264,
+      "df": 87
+     },
+     "unweighted_cases_captured": 828,
+     "unweighted_cases_total": 828
+    },
+    "E3": {
+     "sensitivity_pct": {
+      "est": 100.0,
+      "ci95": [
+       100.0,
+       100.0
+      ],
+      "se": 0.0,
+      "df": 87
+     },
+     "missed_pct": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "yield_among_flagged_pct": {
+      "est": 1.62,
+      "ci95": [
+       1.46,
+       1.81
+      ],
+      "se": 0.089,
+      "df": 87
+     },
+     "flagged_per_case_captured": {
+      "est": 61.55,
+      "ci95": [
+       55.2,
+       68.64
+      ],
+      "se": 3.375,
+      "df": 87
+     },
+     "unweighted_cases_captured": 704,
+     "unweighted_cases_total": 704
+    }
+   }
+  },
+  "incremental": [
+   {
+    "from": "A_diabetes_exam",
+    "to": "B_diab_or_htn140_exam",
+    "extra_flagged_pct_pop": {
+     "est": 27.76,
+     "ci95": [
+      26.82,
+      28.71
+     ],
+     "se": 0.475,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 8281,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 38.42,
+      "ci95": [
+       36.44,
+       40.43
+      ],
+      "se": 1.005,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 5.79,
+      "ci95": [
+       5.49,
+       6.1
+      ],
+      "se": 0.154,
+      "df": 87
+     },
+     "unweighted_extra_cases": 1715
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 38.14,
+      "ci95": [
+       33.11,
+       43.43
+      ],
+      "se": 2.605,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 35.48,
+      "ci95": [
+       30.04,
+       41.91
+      ],
+      "se": 2.972,
+      "df": 87
+     },
+     "unweighted_extra_cases": 316
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 43.18,
+      "ci95": [
+       38.26,
+       48.24
+      ],
+      "se": 2.517,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 39.56,
+      "ci95": [
+       33.9,
+       46.17
+      ],
+      "se": 3.073,
+      "df": 87
+     },
+     "unweighted_extra_cases": 296
+    }
+   },
+   {
+    "from": "B_diab_or_htn140_exam",
+    "to": "C_KDIGO_core_exam",
+    "extra_flagged_pct_pop": {
+     "est": 1.59,
+     "ci95": [
+      1.42,
+      1.79
+     ],
+     "se": 0.094,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 446,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 2.22,
+      "ci95": [
+       1.73,
+       2.85
+      ],
+      "se": 0.279,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 5.74,
+      "ci95": [
+       4.58,
+       7.19
+      ],
+      "se": 0.649,
+      "df": 87
+     },
+     "unweighted_extra_cases": 97
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 2.33,
+      "ci95": [
+       1.31,
+       4.12
+      ],
+      "se": 0.674,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 33.26,
+      "ci95": [
+       18.64,
+       59.37
+      ],
+      "se": 9.696,
+      "df": 87
+     },
+     "unweighted_extra_cases": 17
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 2.89,
+      "ci95": [
+       1.62,
+       5.13
+      ],
+      "se": 0.842,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 33.86,
+      "ci95": [
+       18.86,
+       60.81
+      ],
+      "se": 9.974,
+      "df": 87
+     },
+     "unweighted_extra_cases": 17
+    }
+   },
+   {
+    "from": "C_KDIGO_core_exam",
+    "to": "D_C_or_age55_exam",
+    "extra_flagged_pct_pop": {
+     "est": 11.03,
+     "ci95": [
+      10.33,
+      11.76
+     ],
+     "se": 0.36,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 3051,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 8.47,
+      "ci95": [
+       7.39,
+       9.68
+      ],
+      "se": 0.575,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 10.44,
+      "ci95": [
+       9.05,
+       12.03
+      ],
+      "se": 0.748,
+      "df": 87
+     },
+     "unweighted_extra_cases": 332
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 3.26,
+      "ci95": [
+       2.06,
+       5.1
+      ],
+      "se": 0.742,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 165.15,
+      "ci95": [
+       101.88,
+       267.72
+      ],
+      "se": 40.138,
+      "df": 87
+     },
+     "unweighted_extra_cases": 29
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 4.68,
+      "ci95": [
+       3.12,
+       6.98
+      ],
+      "se": 0.952,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 144.91,
+      "ci95": [
+       91.86,
+       228.6
+      ],
+      "se": 33.234,
+      "df": 87
+     },
+     "unweighted_extra_cases": 33
+    }
+   },
+   {
+    "from": "D_C_or_age55_exam",
+    "to": "F_universal18",
+    "extra_flagged_pct_pop": {
+     "est": 47.17,
+     "ci95": [
+      45.8,
+      48.55
+     ],
+     "se": 0.69,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 12022,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 18.29,
+      "ci95": [
+       16.75,
+       19.94
+      ],
+      "se": 0.803,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 20.66,
+      "ci95": [
+       18.53,
+       23.03
+      ],
+      "se": 1.129,
+      "df": 87
+     },
+     "unweighted_extra_cases": 638
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 7.99,
+      "ci95": [
+       5.75,
+       11.01
+      ],
+      "se": 1.306,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 287.64,
+      "ci95": [
+       208.23,
+       397.34
+      ],
+      "se": 46.753,
+      "df": 87
+     },
+     "unweighted_extra_cases": 50
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 1.86,
+      "ci95": [
+       0.81,
+       4.19
+      ],
+      "se": 0.768,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 1562.47,
+      "ci95": [
+       682.6,
+       3576.51
+      ],
+      "se": 650.99,
+      "df": 87
+     },
+     "unweighted_extra_cases": 8
+    }
+   },
+   {
+    "from": "A_dx_diabetes_only",
+    "to": "B_dx_diab_or_htn_dx",
+    "extra_flagged_pct_pop": {
+     "est": 24.26,
+     "ci95": [
+      23.35,
+      25.19
+     ],
+     "se": 0.462,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 7375,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 36.63,
+      "ci95": [
+       35.04,
+       38.26
+      ],
+      "se": 0.811,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 5.3,
+      "ci95": [
+       5.04,
+       5.58
+      ],
+      "se": 0.134,
+      "df": 87
+     },
+     "unweighted_extra_cases": 1640
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 41.23,
+      "ci95": [
+       36.18,
+       46.48
+      ],
+      "se": 2.601,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 28.68,
+      "ci95": [
+       24.65,
+       33.37
+      ],
+      "se": 2.185,
+      "df": 87
+     },
+     "unweighted_extra_cases": 330
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 44.56,
+      "ci95": [
+       39.5,
+       49.73
+      ],
+      "se": 2.581,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 33.51,
+      "ci95": [
+       28.96,
+       38.77
+      ],
+      "se": 2.461,
+      "df": 87
+     },
+     "unweighted_extra_cases": 305
+    }
+   },
+   {
+    "from": "B_dx_diab_or_htn_dx",
+    "to": "C_dx_KDIGO_core_dx",
+    "extra_flagged_pct_pop": {
+     "est": 1.91,
+     "ci95": [
+      1.73,
+      2.12
+     ],
+     "se": 0.098,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 569,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 3.0,
+      "ci95": [
+       2.45,
+       3.66
+      ],
+      "se": 0.302,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 5.11,
+      "ci95": [
+       4.28,
+       6.1
+      ],
+      "se": 0.456,
+      "df": 87
+     },
+     "unweighted_extra_cases": 141
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 3.56,
+      "ci95": [
+       2.35,
+       5.36
+      ],
+      "se": 0.739,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 26.17,
+      "ci95": [
+       17.52,
+       39.1
+      ],
+      "se": 5.287,
+      "df": 87
+     },
+     "unweighted_extra_cases": 31
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 4.37,
+      "ci95": [
+       2.87,
+       6.6
+      ],
+      "se": 0.916,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 26.92,
+      "ci95": [
+       17.84,
+       40.62
+      ],
+      "se": 5.574,
+      "df": 87
+     },
+     "unweighted_extra_cases": 32
+    }
+   },
+   {
+    "from": "C_dx_KDIGO_core_dx",
+    "to": "D_dx_Cdx_or_age55",
+    "extra_flagged_pct_pop": {
+     "est": 13.98,
+     "ci95": [
+      13.21,
+      14.8
+     ],
+     "se": 0.401,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 4031,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 12.64,
+      "ci95": [
+       11.39,
+       14.0
+      ],
+      "se": 0.656,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 8.87,
+      "ci95": [
+       7.93,
+       9.91
+      ],
+      "se": 0.496,
+      "df": 87
+     },
+     "unweighted_extra_cases": 540
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 6.12,
+      "ci95": [
+       4.58,
+       8.14
+      ],
+      "se": 0.886,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 111.35,
+      "ci95": [
+       80.25,
+       154.51
+      ],
+      "se": 18.349,
+      "df": 87
+     },
+     "unweighted_extra_cases": 55
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 8.06,
+      "ci95": [
+       6.11,
+       10.56
+      ],
+      "se": 1.109,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 106.78,
+      "ci95": [
+       76.71,
+       148.65
+      ],
+      "se": 17.77,
+      "df": 87
+     },
+     "unweighted_extra_cases": 55
+    }
+   },
+   {
+    "from": "D_dx_Cdx_or_age55",
+    "to": "F_universal18",
+    "extra_flagged_pct_pop": {
+     "est": 50.09,
+     "ci95": [
+      48.7,
+      51.49
+     ],
+     "se": 0.704,
+     "df": 87
+    },
+    "unweighted_extra_flagged": 12845,
+    "E1": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 20.66,
+      "ci95": [
+       18.99,
+       22.43
+      ],
+      "se": 0.866,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 19.43,
+      "ci95": [
+       17.49,
+       21.58
+      ],
+      "se": 1.028,
+      "df": 87
+     },
+     "unweighted_extra_cases": 740
+    },
+    "E2": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 9.43,
+      "ci95": [
+       7.04,
+       12.52
+      ],
+      "se": 1.367,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 258.99,
+      "ci95": [
+       192.98,
+       347.56
+      ],
+      "se": 38.33,
+      "df": 87
+     },
+     "unweighted_extra_cases": 63
+    },
+    "E3": {
+     "extra_cases_pct_of_all_cases": {
+      "est": 2.46,
+      "ci95": [
+       1.23,
+       4.84
+      ],
+      "se": 0.848,
+      "df": 87
+     },
+     "incremental_flagged_per_extra_case": {
+      "est": 1253.72,
+      "ci95": [
+       627.69,
+       2504.11
+      ],
+      "se": 436.376,
+      "df": 87
+     },
+     "unweighted_extra_cases": 12
+    }
+   }
+  ]
+ },
+ "missed_E2_profile_pooled": [
+  {
+   "rule": "C_KDIGO_core_exam",
+   "unweighted_n": 79,
+   "pct_age_lt55": {
+    "est": 71.07,
+    "ci95": [
+     57.4,
+     81.74
+    ],
+    "se": 6.213,
+    "df": 87
+   },
+   "pct_female": {
+    "est": 74.34,
+    "ci95": [
+     60.68,
+     84.47
+    ],
+    "se": 6.044,
+    "df": 87
+   },
+   "pct_uacr300_egfr_ge45": {
+    "est": 77.68,
+    "ci95": [
+     64.67,
+     86.87
+    ],
+    "se": 5.606,
+    "df": 87
+   },
+   "pct_egfr_lt45_uacr_lt300": {
+    "est": 19.7,
+    "ci95": [
+     10.97,
+     32.82
+    ],
+    "se": 5.482,
+    "df": 87
+   },
+   "pct_obese_bmi30": {
+    "est": 29.43,
+    "ci95": [
+     19.06,
+     42.49
+    ],
+    "se": 5.976,
+    "df": 87
+   },
+   "weighted_mean_age": {
+    "est": 44.23,
+    "ci95": [
+     39.68,
+     49.31
+    ],
+    "se": 2.419,
+    "df": 87
+   }
+  },
+  {
+   "rule": "C_dx_KDIGO_core_dx",
+   "unweighted_n": 118,
+   "pct_age_lt55": {
+    "est": 60.63,
+    "ci95": [
+     49.48,
+     70.78
+    ],
+    "se": 5.438,
+    "df": 87
+   },
+   "pct_female": {
+    "est": 68.85,
+    "ci95": [
+     57.35,
+     78.41
+    ],
+    "se": 5.359,
+    "df": 87
+   },
+   "pct_uacr300_egfr_ge45": {
+    "est": 69.42,
+    "ci95": [
+     58.53,
+     78.51
+    ],
+    "se": 5.077,
+    "df": 87
+   },
+   "pct_egfr_lt45_uacr_lt300": {
+    "est": 28.14,
+    "ci95": [
+     19.34,
+     39.01
+    ],
+    "se": 4.993,
+    "df": 87
+   },
+   "pct_obese_bmi30": {
+    "est": 30.92,
+    "ci95": [
+     22.0,
+     41.52
+    ],
+    "se": 4.961,
+    "df": 87
+   },
+   "weighted_mean_age": {
+    "est": 49.0,
+    "ci95": [
+     44.98,
+     53.38
+    ],
+    "se": 2.111,
+    "df": 87
+   }
+  },
+  {
+   "rule": "A_diabetes_exam",
+   "unweighted_n": 412,
+   "pct_age_lt55": {
+    "est": 25.71,
+    "ci95": [
+     20.42,
+     31.82
+    ],
+    "se": 2.875,
+    "df": 87
+   },
+   "pct_female": {
+    "est": 64.4,
+    "ci95": [
+     58.32,
+     70.05
+    ],
+    "se": 2.964,
+    "df": 87
+   },
+   "pct_uacr300_egfr_ge45": {
+    "est": 42.14,
+    "ci95": [
+     35.78,
+     48.77
+    ],
+    "se": 3.287,
+    "df": 87
+   },
+   "pct_egfr_lt45_uacr_lt300": {
+    "est": 52.56,
+    "ci95": [
+     45.7,
+     59.33
+    ],
+    "se": 3.45,
+    "df": 87
+   },
+   "pct_obese_bmi30": {
+    "est": 33.55,
+    "ci95": [
+     28.08,
+     39.5
+    ],
+    "se": 2.884,
+    "df": 87
+   },
+   "weighted_mean_age": {
+    "est": 64.54,
+    "ci95": [
+     62.4,
+     66.75
+    ],
+    "se": 1.096,
+    "df": 87
+   }
+  }
+ ],
+ "by_period": {
+  "2011-2012": {
+   "n": 4888,
+   "endpoints": {
+    "E1": {
+     "unweighted_events": 762,
+     "prev_pct": {
+      "est": 12.1,
+      "ci95": [
+       10.55,
+       13.84
+      ],
+      "se": 0.778,
+      "df": 17
+     },
+     "cases": {
+      "est_millions": 25.16,
+      "ci95_millions": [
+       20.47,
+       29.85
+      ]
+     }
+    },
+    "E2": {
+     "unweighted_events": 153,
+     "prev_pct": {
+      "est": 2.03,
+      "ci95": [
+       1.55,
+       2.65
+      ],
+      "se": 0.256,
+      "df": 17
+     },
+     "cases": {
+      "est_millions": 4.22,
+      "ci95_millions": [
+       3.08,
+       5.37
+      ]
+     }
+    },
+    "E3": {
+     "unweighted_events": 121,
+     "prev_pct": {
+      "est": 1.5,
+      "ci95": [
+       1.07,
+       2.09
+      ],
+      "se": 0.237,
+      "df": 17
+     },
+     "cases": {
+      "est_millions": 3.12,
+      "ci95_millions": [
+       2.04,
+       4.2
+      ]
+     }
+    },
+    "E1b_alb_only": {
+     "unweighted_events": 454,
+     "prev_pct": {
+      "est": 7.3,
+      "ci95": [
+       6.28,
+       8.48
+      ],
+      "se": 0.522,
+      "df": 17
+     },
+     "cases": {
+      "est_millions": 15.19,
+      "ci95_millions": [
+       12.32,
+       18.06
+      ]
+     }
+    }
+   },
+   "rules": {
+    "A_diabetes_exam": {
+     "flagged_pct": {
+      "est": 10.55,
+      "ci95": [
+       9.04,
+       12.27
+      ],
+      "se": 0.764,
+      "df": 17
+     },
+     "unweighted_flagged": 718,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 29.18,
+       "ci95": [
+        24.72,
+        34.08
+       ],
+       "se": 2.222,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 70.82,
+       "ci95": [
+        65.92,
+        75.28
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 33.47,
+       "ci95": [
+        28.91,
+        38.37
+       ],
+       "se": 2.25,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 2.99,
+       "ci95": [
+        2.59,
+        3.44
+       ],
+       "se": 0.201,
+       "df": 17
+      },
+      "unweighted_cases_captured": 269,
+      "unweighted_cases_total": 762
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 41.19,
+       "ci95": [
+        26.26,
+        57.95
+       ],
+       "se": 7.768,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 58.81,
+       "ci95": [
+        42.05,
+        73.74
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 7.93,
+       "ci95": [
+        5.77,
+        10.8
+       ],
+       "se": 1.178,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 12.61,
+       "ci95": [
+        9.22,
+        17.26
+       ],
+       "se": 1.874,
+       "df": 17
+      },
+      "unweighted_cases_captured": 67,
+      "unweighted_cases_total": 153
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 38.99,
+       "ci95": [
+        22.97,
+        57.81
+       ],
+       "se": 8.596,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 61.01,
+       "ci95": [
+        42.19,
+        77.03
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.55,
+       "ci95": [
+        4.06,
+        7.54
+       ],
+       "se": 0.816,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 18.03,
+       "ci95": [
+        13.22,
+        24.59
+       ],
+       "se": 2.653,
+       "df": 17
+      },
+      "unweighted_cases_captured": 55,
+      "unweighted_cases_total": 121
+     }
+    },
+    "C_KDIGO_core_exam": {
+     "flagged_pct": {
+      "est": 39.45,
+      "ci95": [
+       35.93,
+       43.08
+      ],
+      "se": 1.697,
+      "df": 17
+     },
+     "unweighted_flagged": 2151,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 68.52,
+       "ci95": [
+        62.19,
+        74.23
+       ],
+       "se": 2.864,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 31.48,
+       "ci95": [
+        25.77,
+        37.81
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 21.01,
+       "ci95": [
+        18.94,
+        23.25
+       ],
+       "se": 1.023,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 4.76,
+       "ci95": [
+        4.29,
+        5.27
+       ],
+       "se": 0.232,
+       "df": 17
+      },
+      "unweighted_cases_captured": 576,
+      "unweighted_cases_total": 762
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 87.24,
+       "ci95": [
+        78.16,
+        92.89
+       ],
+       "se": 3.416,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 12.76,
+       "ci95": [
+        7.11,
+        21.84
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.49,
+       "ci95": [
+        3.56,
+        5.65
+       ],
+       "se": 0.493,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 22.28,
+       "ci95": [
+        17.67,
+        28.09
+       ],
+       "se": 2.446,
+       "df": 17
+      },
+      "unweighted_cases_captured": 134,
+      "unweighted_cases_total": 153
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 91.82,
+       "ci95": [
+        82.75,
+        96.33
+       ],
+       "se": 3.028,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 8.18,
+       "ci95": [
+        3.67,
+        17.25
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.49,
+       "ci95": [
+        2.67,
+        4.55
+       ],
+       "se": 0.442,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 28.64,
+       "ci95": [
+        21.93,
+        37.4
+       ],
+       "se": 3.625,
+       "df": 17
+      },
+      "unweighted_cases_captured": 111,
+      "unweighted_cases_total": 121
+     }
+    },
+    "A_dx_diabetes_only": {
+     "flagged_pct": {
+      "est": 8.12,
+      "ci95": [
+       6.95,
+       9.45
+      ],
+      "se": 0.591,
+      "df": 17
+     },
+     "unweighted_flagged": 541,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 23.71,
+       "ci95": [
+        20.51,
+        27.25
+       ],
+       "se": 1.597,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 76.29,
+       "ci95": [
+        72.75,
+        79.49
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 35.35,
+       "ci95": [
+        30.57,
+        40.44
+       ],
+       "se": 2.345,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 2.83,
+       "ci95": [
+        2.46,
+        3.25
+       ],
+       "se": 0.188,
+       "df": 17
+      },
+      "unweighted_cases_captured": 218,
+      "unweighted_cases_total": 762
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 37.3,
+       "ci95": [
+        23.04,
+        54.17
+       ],
+       "se": 7.611,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 62.7,
+       "ci95": [
+        45.83,
+        76.96
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 9.33,
+       "ci95": [
+        6.58,
+        13.05
+       ],
+       "se": 1.516,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 10.72,
+       "ci95": [
+        7.61,
+        15.11
+       ],
+       "se": 1.743,
+       "df": 17
+      },
+      "unweighted_cases_captured": 61,
+      "unweighted_cases_total": 153
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 36.32,
+       "ci95": [
+        21.73,
+        53.95
+       ],
+       "se": 7.89,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 63.68,
+       "ci95": [
+        46.05,
+        78.27
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 6.71,
+       "ci95": [
+        5.0,
+        8.96
+       ],
+       "se": 0.929,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 14.9,
+       "ci95": [
+        11.13,
+        19.94
+       ],
+       "se": 2.06,
+       "df": 17
+      },
+      "unweighted_cases_captured": 51,
+      "unweighted_cases_total": 121
+     }
+    },
+    "C_dx_KDIGO_core_dx": {
+     "flagged_pct": {
+      "est": 33.84,
+      "ci95": [
+       30.33,
+       37.53
+      ],
+      "se": 1.708,
+      "df": 17
+     },
+     "unweighted_flagged": 1851,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 61.94,
+       "ci95": [
+        56.05,
+        67.49
+       ],
+       "se": 2.724,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 38.06,
+       "ci95": [
+        32.51,
+        43.95
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 22.15,
+       "ci95": [
+        20.1,
+        24.34
+       ],
+       "se": 1.005,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 4.52,
+       "ci95": [
+        4.1,
+        4.97
+       ],
+       "se": 0.205,
+       "df": 17
+      },
+      "unweighted_cases_captured": 523,
+      "unweighted_cases_total": 762
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 81.95,
+       "ci95": [
+        74.0,
+        87.87
+       ],
+       "se": 3.273,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 18.05,
+       "ci95": [
+        12.13,
+        26.0
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.92,
+       "ci95": [
+        3.94,
+        6.11
+       ],
+       "se": 0.511,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 20.34,
+       "ci95": [
+        16.34,
+        25.33
+       ],
+       "se": 2.113,
+       "df": 17
+      },
+      "unweighted_cases_captured": 127,
+      "unweighted_cases_total": 153
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 85.75,
+       "ci95": [
+        78.51,
+        90.84
+       ],
+       "se": 2.89,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 14.25,
+       "ci95": [
+        9.16,
+        21.49
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.8,
+       "ci95": [
+        2.9,
+        4.97
+       ],
+       "se": 0.486,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 26.3,
+       "ci95": [
+        20.08,
+        34.44
+       ],
+       "se": 3.361,
+       "df": 17
+      },
+      "unweighted_cases_captured": 105,
+      "unweighted_cases_total": 121
+     }
+    },
+    "D_C_or_age55_exam": {
+     "flagged_pct": {
+      "est": 49.99,
+      "ci95": [
+       46.05,
+       53.92
+      ],
+      "se": 1.868,
+      "df": 17
+     },
+     "unweighted_flagged": 2593,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 78.2,
+       "ci95": [
+        73.01,
+        82.62
+       ],
+       "se": 2.279,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 21.8,
+       "ci95": [
+        17.38,
+        26.99
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 18.93,
+       "ci95": [
+        17.2,
+        20.79
+       ],
+       "se": 0.851,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 5.28,
+       "ci95": [
+        4.81,
+        5.81
+       ],
+       "se": 0.238,
+       "df": 17
+      },
+      "unweighted_cases_captured": 634,
+      "unweighted_cases_total": 762
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 90.62,
+       "ci95": [
+        81.91,
+        95.37
+       ],
+       "se": 3.053,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 9.38,
+       "ci95": [
+        4.63,
+        18.09
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.68,
+       "ci95": [
+        2.87,
+        4.71
+       ],
+       "se": 0.431,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 27.18,
+       "ci95": [
+        21.23,
+        34.8
+       ],
+       "se": 3.184,
+       "df": 17
+      },
+      "unweighted_cases_captured": 139,
+      "unweighted_cases_total": 153
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 98.15,
+       "ci95": [
+        90.78,
+        99.65
+       ],
+       "se": 1.451,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 1.85,
+       "ci95": [
+        0.35,
+        9.22
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.95,
+       "ci95": [
+        2.18,
+        3.97
+       ],
+       "se": 0.42,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 33.95,
+       "ci95": [
+        25.13,
+        45.86
+       ],
+       "se": 4.84,
+       "df": 17
+      },
+      "unweighted_cases_captured": 119,
+      "unweighted_cases_total": 121
+     }
+    },
+    "E_universal40": {
+     "flagged_pct": {
+      "est": 61.67,
+      "ci95": [
+       56.07,
+       66.98
+      ],
+      "se": 2.597,
+      "df": 17
+     },
+     "unweighted_flagged": 2960,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 81.45,
+       "ci95": [
+        76.28,
+        85.71
+       ],
+       "se": 2.23,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 18.55,
+       "ci95": [
+        14.29,
+        23.72
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 15.98,
+       "ci95": [
+        13.97,
+        18.21
+       ],
+       "se": 1.004,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 6.26,
+       "ci95": [
+        5.48,
+        7.15
+       ],
+       "se": 0.393,
+       "df": 17
+      },
+      "unweighted_cases_captured": 642,
+      "unweighted_cases_total": 762
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 90.72,
+       "ci95": [
+        81.66,
+        95.55
+       ],
+       "se": 3.137,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 9.28,
+       "ci95": [
+        4.45,
+        18.34
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.99,
+       "ci95": [
+        2.32,
+        3.84
+       ],
+       "se": 0.356,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 33.49,
+       "ci95": [
+        26.04,
+        43.08
+       ],
+       "se": 3.997,
+       "df": 17
+      },
+      "unweighted_cases_captured": 140,
+      "unweighted_cases_total": 153
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 97.88,
+       "ci95": [
+        90.17,
+        99.57
+       ],
+       "se": 1.588,
+       "df": 17
+      },
+      "missed_pct": {
+       "est": 2.12,
+       "ci95": [
+        0.43,
+        9.83
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.38,
+       "ci95": [
+        1.76,
+        3.21
+       ],
+       "se": 0.337,
+       "df": 17
+      },
+      "flagged_per_case_captured": {
+       "est": 41.99,
+       "ci95": [
+        31.15,
+        56.61
+       ],
+       "se": 5.945,
+       "df": 17
+      },
+      "unweighted_cases_captured": 119,
+      "unweighted_cases_total": 121
+     }
+    }
+   }
+  },
+  "2013-2014": {
+   "n": 5324,
+   "endpoints": {
+    "E1": {
+     "unweighted_events": 815,
+     "prev_pct": {
+      "est": 13.33,
+      "ci95": [
+       12.04,
+       14.73
+      ],
+      "se": 0.63,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 28.96,
+      "ci95_millions": [
+       25.67,
+       32.26
+      ]
+     }
+    },
+    "E2": {
+     "unweighted_events": 160,
+     "prev_pct": {
+      "est": 2.27,
+      "ci95": [
+       1.84,
+       2.8
+      ],
+      "se": 0.224,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 4.93,
+      "ci95_millions": [
+       4.0,
+       5.86
+      ]
+     }
+    },
+    "E3": {
+     "unweighted_events": 132,
+     "prev_pct": {
+      "est": 1.87,
+      "ci95": [
+       1.48,
+       2.36
+      ],
+      "se": 0.204,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 4.07,
+      "ci95_millions": [
+       3.2,
+       4.95
+      ]
+     }
+    },
+    "E1b_alb_only": {
+     "unweighted_events": 487,
+     "prev_pct": {
+      "est": 8.05,
+      "ci95": [
+       6.96,
+       9.3
+      ],
+      "se": 0.547,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 17.5,
+      "ci95_millions": [
+       15.38,
+       19.62
+      ]
+     }
+    }
+   },
+   "rules": {
+    "A_diabetes_exam": {
+     "flagged_pct": {
+      "est": 11.37,
+      "ci95": [
+       10.51,
+       12.3
+      ],
+      "se": 0.42,
+      "df": 15
+     },
+     "unweighted_flagged": 748,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 29.19,
+       "ci95": [
+        25.49,
+        33.19
+       ],
+       "se": 1.81,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 70.81,
+       "ci95": [
+        66.81,
+        74.51
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 34.2,
+       "ci95": [
+        29.84,
+        38.85
+       ],
+       "se": 2.118,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 2.92,
+       "ci95": [
+        2.56,
+        3.34
+       ],
+       "se": 0.181,
+       "df": 15
+      },
+      "unweighted_cases_captured": 266,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 51.88,
+       "ci95": [
+        42.63,
+        60.99
+       ],
+       "se": 4.357,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 48.12,
+       "ci95": [
+        39.01,
+        57.37
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 10.35,
+       "ci95": [
+        8.28,
+        12.86
+       ],
+       "se": 1.07,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 9.67,
+       "ci95": [
+        7.75,
+        12.05
+       ],
+       "se": 1.0,
+       "df": 15
+      },
+      "unweighted_cases_captured": 84,
+      "unweighted_cases_total": 160
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 45.94,
+       "ci95": [
+        39.27,
+        52.75
+       ],
+       "se": 3.18,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 54.06,
+       "ci95": [
+        47.25,
+        60.73
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 7.57,
+       "ci95": [
+        5.85,
+        9.74
+       ],
+       "se": 0.905,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 13.21,
+       "ci95": [
+        10.24,
+        17.05
+       ],
+       "se": 1.581,
+       "df": 15
+      },
+      "unweighted_cases_captured": 65,
+      "unweighted_cases_total": 132
+     }
+    },
+    "C_KDIGO_core_exam": {
+     "flagged_pct": {
+      "est": 42.75,
+      "ci95": [
+       40.63,
+       44.9
+      ],
+      "se": 1.002,
+      "df": 15
+     },
+     "unweighted_flagged": 2413,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 73.49,
+       "ci95": [
+        69.25,
+        77.34
+       ],
+       "se": 1.901,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 26.51,
+       "ci95": [
+        22.66,
+        30.75
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 22.91,
+       "ci95": [
+        20.75,
+        25.22
+       ],
+       "se": 1.049,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.37,
+       "ci95": [
+        3.96,
+        4.81
+       ],
+       "se": 0.2,
+       "df": 15
+      },
+      "unweighted_cases_captured": 618,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 90.71,
+       "ci95": [
+        85.83,
+        94.03
+       ],
+       "se": 1.888,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 9.29,
+       "ci95": [
+        5.97,
+        14.17
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.81,
+       "ci95": [
+        3.95,
+        5.85
+       ],
+       "se": 0.443,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 20.78,
+       "ci95": [
+        17.07,
+        25.29
+       ],
+       "se": 1.914,
+       "df": 15
+      },
+      "unweighted_cases_captured": 142,
+      "unweighted_cases_total": 160
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 91.99,
+       "ci95": [
+        83.39,
+        96.33
+       ],
+       "se": 2.86,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 8.01,
+       "ci95": [
+        3.67,
+        16.61
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.03,
+       "ci95": [
+        3.2,
+        5.06
+       ],
+       "se": 0.433,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 24.8,
+       "ci95": [
+        19.73,
+        31.18
+       ],
+       "se": 2.664,
+       "df": 15
+      },
+      "unweighted_cases_captured": 121,
+      "unweighted_cases_total": 132
+     }
+    },
+    "A_dx_diabetes_only": {
+     "flagged_pct": {
+      "est": 9.01,
+      "ci95": [
+       8.09,
+       10.02
+      ],
+      "se": 0.452,
+      "df": 15
+     },
+     "unweighted_flagged": 582,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 24.54,
+       "ci95": [
+        20.44,
+        29.17
+       ],
+       "se": 2.051,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 75.46,
+       "ci95": [
+        70.83,
+        79.56
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 36.3,
+       "ci95": [
+        30.79,
+        42.18
+       ],
+       "se": 2.683,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 2.76,
+       "ci95": [
+        2.35,
+        3.23
+       ],
+       "se": 0.204,
+       "df": 15
+      },
+      "unweighted_cases_captured": 218,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 42.97,
+       "ci95": [
+        33.17,
+        53.35
+       ],
+       "se": 4.797,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 57.03,
+       "ci95": [
+        46.65,
+        66.83
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 10.82,
+       "ci95": [
+        8.21,
+        14.12
+       ],
+       "se": 1.378,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 9.24,
+       "ci95": [
+        7.05,
+        12.13
+       ],
+       "se": 1.178,
+       "df": 15
+      },
+      "unweighted_cases_captured": 69,
+      "unweighted_cases_total": 160
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 36.77,
+       "ci95": [
+        29.25,
+        45.0
+       ],
+       "se": 3.722,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 63.23,
+       "ci95": [
+        55.0,
+        70.75
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 7.65,
+       "ci95": [
+        5.62,
+        10.33
+       ],
+       "se": 1.094,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 13.08,
+       "ci95": [
+        9.64,
+        17.74
+       ],
+       "se": 1.87,
+       "df": 15
+      },
+      "unweighted_cases_captured": 53,
+      "unweighted_cases_total": 132
+     }
+    },
+    "C_dx_KDIGO_core_dx": {
+     "flagged_pct": {
+      "est": 37.88,
+      "ci95": [
+       35.52,
+       40.3
+      ],
+      "se": 1.124,
+      "df": 15
+     },
+     "unweighted_flagged": 2126,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 67.87,
+       "ci95": [
+        64.1,
+        71.42
+       ],
+       "se": 1.721,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 32.13,
+       "ci95": [
+        28.58,
+        35.9
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 23.88,
+       "ci95": [
+        21.32,
+        26.63
+       ],
+       "se": 1.246,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.19,
+       "ci95": [
+        3.75,
+        4.68
+       ],
+       "se": 0.219,
+       "df": 15
+      },
+      "unweighted_cases_captured": 568,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 88.51,
+       "ci95": [
+        83.22,
+        92.29
+       ],
+       "se": 2.103,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 11.49,
+       "ci95": [
+        7.71,
+        16.78
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.3,
+       "ci95": [
+        4.35,
+        6.44
+       ],
+       "se": 0.486,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 18.87,
+       "ci95": [
+        15.52,
+        22.94
+       ],
+       "se": 1.731,
+       "df": 15
+      },
+      "unweighted_cases_captured": 137,
+      "unweighted_cases_total": 160
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 90.28,
+       "ci95": [
+        82.51,
+        94.81
+       ],
+       "se": 2.789,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 9.72,
+       "ci95": [
+        5.19,
+        17.49
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.47,
+       "ci95": [
+        3.55,
+        5.61
+       ],
+       "se": 0.479,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 22.39,
+       "ci95": [
+        17.81,
+        28.15
+       ],
+       "se": 2.403,
+       "df": 15
+      },
+      "unweighted_cases_captured": 118,
+      "unweighted_cases_total": 132
+     }
+    },
+    "D_C_or_age55_exam": {
+     "flagged_pct": {
+      "est": 52.12,
+      "ci95": [
+       49.71,
+       54.53
+      ],
+      "se": 1.131,
+      "df": 15
+     },
+     "unweighted_flagged": 2893,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 80.13,
+       "ci95": [
+        76.11,
+        83.62
+       ],
+       "se": 1.76,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 19.87,
+       "ci95": [
+        16.38,
+        23.89
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 20.49,
+       "ci95": [
+        18.61,
+        22.51
+       ],
+       "se": 0.915,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.88,
+       "ci95": [
+        4.44,
+        5.37
+       ],
+       "se": 0.218,
+       "df": 15
+      },
+      "unweighted_cases_captured": 672,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 96.04,
+       "ci95": [
+        91.23,
+        98.26
+       ],
+       "se": 1.51,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 3.96,
+       "ci95": [
+        1.74,
+        8.77
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.18,
+       "ci95": [
+        3.42,
+        5.11
+       ],
+       "se": 0.394,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 23.93,
+       "ci95": [
+        19.57,
+        29.25
+       ],
+       "se": 2.257,
+       "df": 15
+      },
+      "unweighted_cases_captured": 153,
+      "unweighted_cases_total": 160
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 97.03,
+       "ci95": [
+        89.14,
+        99.24
+       ],
+       "se": 1.868,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 2.97,
+       "ci95": [
+        0.76,
+        10.86
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.49,
+       "ci95": [
+        2.74,
+        4.43
+       ],
+       "se": 0.392,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 28.67,
+       "ci95": [
+        22.56,
+        36.43
+       ],
+       "se": 3.224,
+       "df": 15
+      },
+      "unweighted_cases_captured": 129,
+      "unweighted_cases_total": 132
+     }
+    },
+    "E_universal40": {
+     "flagged_pct": {
+      "est": 61.61,
+      "ci95": [
+       59.26,
+       63.89
+      ],
+      "se": 1.086,
+      "df": 15
+     },
+     "unweighted_flagged": 3329,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 80.68,
+       "ci95": [
+        77.41,
+        83.58
+       ],
+       "se": 1.446,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 19.32,
+       "ci95": [
+        16.42,
+        22.59
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 17.45,
+       "ci95": [
+        15.64,
+        19.43
+       ],
+       "se": 0.888,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 5.73,
+       "ci95": [
+        5.14,
+        6.39
+       ],
+       "se": 0.292,
+       "df": 15
+      },
+      "unweighted_cases_captured": 678,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 94.57,
+       "ci95": [
+        88.09,
+        97.62
+       ],
+       "se": 2.064,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 5.43,
+       "ci95": [
+        2.38,
+        11.91
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.48,
+       "ci95": [
+        2.85,
+        4.25
+       ],
+       "se": 0.326,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 28.72,
+       "ci95": [
+        23.52,
+        35.07
+       ],
+       "se": 2.691,
+       "df": 15
+      },
+      "unweighted_cases_captured": 151,
+      "unweighted_cases_total": 160
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 95.66,
+       "ci95": [
+        85.52,
+        98.8
+       ],
+       "se": 2.565,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 4.34,
+       "ci95": [
+        1.2,
+        14.48
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.91,
+       "ci95": [
+        2.31,
+        3.66
+       ],
+       "se": 0.315,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 34.37,
+       "ci95": [
+        27.29,
+        43.29
+       ],
+       "se": 3.72,
+       "df": 15
+      },
+      "unweighted_cases_captured": 128,
+      "unweighted_cases_total": 132
+     }
+    }
+   }
+  },
+  "2015-2016": {
+   "n": 5053,
+   "endpoints": {
+    "E1": {
+     "unweighted_events": 734,
+     "prev_pct": {
+      "est": 11.99,
+      "ci95": [
+       10.36,
+       13.83
+      ],
+      "se": 0.814,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 25.89,
+      "ci95_millions": [
+       21.59,
+       30.2
+      ]
+     }
+    },
+    "E2": {
+     "unweighted_events": 170,
+     "prev_pct": {
+      "est": 2.39,
+      "ci95": [
+       1.91,
+       2.99
+      ],
+      "se": 0.252,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 5.16,
+      "ci95_millions": [
+       4.02,
+       6.3
+      ]
+     }
+    },
+    "E3": {
+     "unweighted_events": 148,
+     "prev_pct": {
+      "est": 1.97,
+      "ci95": [
+       1.47,
+       2.63
+      ],
+      "se": 0.27,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 4.26,
+      "ci95_millions": [
+       3.1,
+       5.41
+      ]
+     }
+    },
+    "E1b_alb_only": {
+     "unweighted_events": 474,
+     "prev_pct": {
+      "est": 8.13,
+      "ci95": [
+       6.88,
+       9.59
+      ],
+      "se": 0.635,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 17.57,
+      "ci95_millions": [
+       14.06,
+       21.08
+      ]
+     }
+    }
+   },
+   "rules": {
+    "A_diabetes_exam": {
+     "flagged_pct": {
+      "est": 12.69,
+      "ci95": [
+       10.59,
+       15.14
+      ],
+      "se": 1.066,
+      "df": 15
+     },
+     "unweighted_flagged": 836,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 29.06,
+       "ci95": [
+        23.17,
+        35.76
+       ],
+       "se": 2.964,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 70.94,
+       "ci95": [
+        64.24,
+        76.83
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 27.45,
+       "ci95": [
+        22.46,
+        33.07
+       ],
+       "se": 2.496,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 3.64,
+       "ci95": [
+        3.0,
+        4.42
+       ],
+       "se": 0.331,
+       "df": 15
+      },
+      "unweighted_cases_captured": 263,
+      "unweighted_cases_total": 734
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 44.58,
+       "ci95": [
+        30.0,
+        60.16
+       ],
+       "se": 7.3,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 55.42,
+       "ci95": [
+        39.84,
+        70.0
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 8.39,
+       "ci95": [
+        5.43,
+        12.75
+       ],
+       "se": 1.685,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 11.92,
+       "ci95": [
+        7.77,
+        18.29
+       ],
+       "se": 2.395,
+       "df": 15
+      },
+      "unweighted_cases_captured": 82,
+      "unweighted_cases_total": 170
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 47.72,
+       "ci95": [
+        34.91,
+        60.84
+       ],
+       "se": 6.225,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 52.28,
+       "ci95": [
+        39.16,
+        65.09
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 7.41,
+       "ci95": [
+        4.81,
+        11.24
+       ],
+       "se": 1.479,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 13.5,
+       "ci95": [
+        8.82,
+        20.67
+       ],
+       "se": 2.696,
+       "df": 15
+      },
+      "unweighted_cases_captured": 70,
+      "unweighted_cases_total": 148
+     }
+    },
+    "C_KDIGO_core_exam": {
+     "flagged_pct": {
+      "est": 41.69,
+      "ci95": [
+       38.39,
+       45.05
+      ],
+      "se": 1.564,
+      "df": 15
+     },
+     "unweighted_flagged": 2329,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 74.41,
+       "ci95": [
+        70.01,
+        78.37
+       ],
+       "se": 1.963,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 25.59,
+       "ci95": [
+        21.63,
+        29.99
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 21.4,
+       "ci95": [
+        18.94,
+        24.09
+       ],
+       "se": 1.207,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.67,
+       "ci95": [
+        4.14,
+        5.27
+       ],
+       "se": 0.263,
+       "df": 15
+      },
+      "unweighted_cases_captured": 586,
+      "unweighted_cases_total": 734
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 91.34,
+       "ci95": [
+        81.51,
+        96.19
+       ],
+       "se": 3.238,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 8.66,
+       "ci95": [
+        3.81,
+        18.49
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.23,
+       "ci95": [
+        4.12,
+        6.62
+       ],
+       "se": 0.582,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 19.11,
+       "ci95": [
+        15.08,
+        24.21
+       ],
+       "se": 2.124,
+       "df": 15
+      },
+      "unweighted_cases_captured": 160,
+      "unweighted_cases_total": 170
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 97.55,
+       "ci95": [
+        90.45,
+        99.41
+       ],
+       "se": 1.61,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 2.45,
+       "ci95": [
+        0.59,
+        9.55
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.61,
+       "ci95": [
+        3.54,
+        5.98
+       ],
+       "se": 0.567,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 21.69,
+       "ci95": [
+        16.69,
+        28.18
+       ],
+       "se": 2.665,
+       "df": 15
+      },
+      "unweighted_cases_captured": 144,
+      "unweighted_cases_total": 148
+     }
+    },
+    "A_dx_diabetes_only": {
+     "flagged_pct": {
+      "est": 10.09,
+      "ci95": [
+       8.39,
+       12.1
+      ],
+      "se": 0.868,
+      "df": 15
+     },
+     "unweighted_flagged": 662,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 24.2,
+       "ci95": [
+        19.34,
+        29.82
+       ],
+       "se": 2.46,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 75.8,
+       "ci95": [
+        70.18,
+        80.66
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 28.74,
+       "ci95": [
+        23.11,
+        35.12
+       ],
+       "se": 2.826,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 3.48,
+       "ci95": [
+        2.82,
+        4.29
+       ],
+       "se": 0.342,
+       "df": 15
+      },
+      "unweighted_cases_captured": 214,
+      "unweighted_cases_total": 734
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 35.29,
+       "ci95": [
+        22.99,
+        49.91
+       ],
+       "se": 6.458,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 64.71,
+       "ci95": [
+        50.09,
+        77.01
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 8.35,
+       "ci95": [
+        5.18,
+        13.19
+       ],
+       "se": 1.836,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 11.97,
+       "ci95": [
+        7.49,
+        19.13
+       ],
+       "se": 2.633,
+       "df": 15
+      },
+      "unweighted_cases_captured": 65,
+      "unweighted_cases_total": 170
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 40.28,
+       "ci95": [
+        28.72,
+        53.03
+       ],
+       "se": 5.812,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 59.72,
+       "ci95": [
+        46.97,
+        71.28
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 7.86,
+       "ci95": [
+        4.89,
+        12.4
+       ],
+       "se": 1.719,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 12.72,
+       "ci95": [
+        7.98,
+        20.27
+       ],
+       "se": 2.782,
+       "df": 15
+      },
+      "unweighted_cases_captured": 59,
+      "unweighted_cases_total": 148
+     }
+    },
+    "C_dx_KDIGO_core_dx": {
+     "flagged_pct": {
+      "est": 36.12,
+      "ci95": [
+       33.03,
+       39.32
+      ],
+      "se": 1.478,
+      "df": 15
+     },
+     "unweighted_flagged": 2025,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 67.5,
+       "ci95": [
+        63.36,
+        71.38
+       ],
+       "se": 1.883,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 32.5,
+       "ci95": [
+        28.62,
+        36.64
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 22.41,
+       "ci95": [
+        19.9,
+        25.14
+       ],
+       "se": 1.229,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.46,
+       "ci95": [
+        3.97,
+        5.02
+       ],
+       "se": 0.245,
+       "df": 15
+      },
+      "unweighted_cases_captured": 531,
+      "unweighted_cases_total": 734
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 84.93,
+       "ci95": [
+        77.06,
+        90.43
+       ],
+       "se": 3.106,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 15.07,
+       "ci95": [
+        9.57,
+        22.94
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.62,
+       "ci95": [
+        4.55,
+        6.91
+       ],
+       "se": 0.551,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 17.8,
+       "ci95": [
+        14.45,
+        21.94
+       ],
+       "se": 1.745,
+       "df": 15
+      },
+      "unweighted_cases_captured": 148,
+      "unweighted_cases_total": 170
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 93.45,
+       "ci95": [
+        84.13,
+        97.46
+       ],
+       "se": 2.843,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 6.55,
+       "ci95": [
+        2.54,
+        15.87
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.1,
+       "ci95": [
+        4.01,
+        6.46
+       ],
+       "se": 0.57,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 19.62,
+       "ci95": [
+        15.46,
+        24.89
+       ],
+       "se": 2.192,
+       "df": 15
+      },
+      "unweighted_cases_captured": 139,
+      "unweighted_cases_total": 148
+     }
+    },
+    "D_C_or_age55_exam": {
+     "flagged_pct": {
+      "est": 52.81,
+      "ci95": [
+       49.39,
+       56.2
+      ],
+      "se": 1.6,
+      "df": 15
+     },
+     "unweighted_flagged": 2793,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 83.35,
+       "ci95": [
+        79.85,
+        86.35
+       ],
+       "se": 1.524,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 16.65,
+       "ci95": [
+        13.65,
+        20.15
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 18.92,
+       "ci95": [
+        16.46,
+        21.66
+       ],
+       "se": 1.218,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 5.28,
+       "ci95": [
+        4.61,
+        6.06
+       ],
+       "se": 0.34,
+       "df": 15
+      },
+      "unweighted_cases_captured": 631,
+      "unweighted_cases_total": 734
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 92.61,
+       "ci95": [
+        82.84,
+        97.02
+       ],
+       "se": 3.063,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 7.39,
+       "ci95": [
+        2.98,
+        17.16
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.19,
+       "ci95": [
+        3.24,
+        5.39
+       ],
+       "se": 0.5,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 23.87,
+       "ci95": [
+        18.51,
+        30.79
+       ],
+       "se": 2.85,
+       "df": 15
+      },
+      "unweighted_cases_captured": 162,
+      "unweighted_cases_total": 170
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 99.58,
+       "ci95": [
+        96.66,
+        99.95
+       ],
+       "se": 0.411,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 0.42,
+       "ci95": [
+        0.05,
+        3.34
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.72,
+       "ci95": [
+        2.79,
+        4.92
+       ],
+       "se": 0.494,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 26.92,
+       "ci95": [
+        20.27,
+        35.74
+       ],
+       "se": 3.581,
+       "df": 15
+      },
+      "unweighted_cases_captured": 147,
+      "unweighted_cases_total": 148
+     }
+    },
+    "E_universal40": {
+     "flagged_pct": {
+      "est": 62.8,
+      "ci95": [
+       59.92,
+       65.59
+      ],
+      "se": 1.33,
+      "df": 15
+     },
+     "unweighted_flagged": 3182,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 82.04,
+       "ci95": [
+        77.44,
+        85.87
+       ],
+       "se": 1.973,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 17.96,
+       "ci95": [
+        14.13,
+        22.56
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 15.66,
+       "ci95": [
+        13.41,
+        18.21
+       ],
+       "se": 1.126,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 6.39,
+       "ci95": [
+        5.48,
+        7.44
+       ],
+       "se": 0.459,
+       "df": 15
+      },
+      "unweighted_cases_captured": 618,
+      "unweighted_cases_total": 734
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 85.87,
+       "ci95": [
+        75.03,
+        92.47
+       ],
+       "se": 4.009,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 14.13,
+       "ci95": [
+        7.53,
+        24.97
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.27,
+       "ci95": [
+        2.54,
+        4.19
+       ],
+       "se": 0.382,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 30.62,
+       "ci95": [
+        23.87,
+        39.28
+       ],
+       "se": 3.578,
+       "df": 15
+      },
+      "unweighted_cases_captured": 152,
+      "unweighted_cases_total": 170
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 97.32,
+       "ci95": [
+        92.45,
+        99.08
+       ],
+       "se": 1.331,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 2.68,
+       "ci95": [
+        0.92,
+        7.55
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.05,
+       "ci95": [
+        2.28,
+        4.07
+       ],
+       "se": 0.414,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 32.75,
+       "ci95": [
+        24.54,
+        43.71
+       ],
+       "se": 4.436,
+       "df": 15
+      },
+      "unweighted_cases_captured": 143,
+      "unweighted_cases_total": 148
+     }
+    }
+   }
+  },
+  "2017-Mar2020": {
+   "n": 7734,
+   "endpoints": {
+    "E1": {
+     "unweighted_events": 1247,
+     "prev_pct": {
+      "est": 12.48,
+      "ci95": [
+       11.49,
+       13.54
+      ],
+      "se": 0.499,
+      "df": 25
+     },
+     "cases": {
+      "est_millions": 27.47,
+      "ci95_millions": [
+       24.29,
+       30.66
+      ]
+     }
+    },
+    "E2": {
+     "unweighted_events": 226,
+     "prev_pct": {
+      "est": 1.86,
+      "ci95": [
+       1.56,
+       2.22
+      ],
+      "se": 0.158,
+      "df": 25
+     },
+     "cases": {
+      "est_millions": 4.1,
+      "ci95_millions": [
+       3.24,
+       4.96
+      ]
+     }
+    },
+    "E3": {
+     "unweighted_events": 194,
+     "prev_pct": {
+      "est": 1.36,
+      "ci95": [
+       1.19,
+       1.55
+      ],
+      "se": 0.089,
+      "df": 25
+     },
+     "cases": {
+      "est_millions": 2.99,
+      "ci95_millions": [
+       2.49,
+       3.49
+      ]
+     }
+    },
+    "E1b_alb_only": {
+     "unweighted_events": 796,
+     "prev_pct": {
+      "est": 8.26,
+      "ci95": [
+       7.48,
+       9.1
+      ],
+      "se": 0.393,
+      "df": 25
+     },
+     "cases": {
+      "est_millions": 18.18,
+      "ci95_millions": [
+       15.6,
+       20.75
+      ]
+     }
+    }
+   },
+   "rules": {
+    "A_diabetes_exam": {
+     "flagged_pct": {
+      "est": 13.52,
+      "ci95": [
+       12.77,
+       14.31
+      ],
+      "se": 0.373,
+      "df": 25
+     },
+     "unweighted_flagged": 1369,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 36.52,
+       "ci95": [
+        33.2,
+        39.97
+       ],
+       "se": 1.647,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 63.48,
+       "ci95": [
+        60.03,
+        66.8
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 33.7,
+       "ci95": [
+        30.16,
+        37.44
+       ],
+       "se": 1.77,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 2.97,
+       "ci95": [
+        2.66,
+        3.31
+       ],
+       "se": 0.156,
+       "df": 25
+      },
+      "unweighted_cases_captured": 491,
+      "unweighted_cases_total": 1247
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 49.56,
+       "ci95": [
+        39.43,
+        59.73
+       ],
+       "se": 4.998,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 50.44,
+       "ci95": [
+        40.27,
+        60.57
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 6.83,
+       "ci95": [
+        5.33,
+        8.71
+       ],
+       "se": 0.813,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 14.64,
+       "ci95": [
+        11.46,
+        18.71
+       ],
+       "se": 1.743,
+       "df": 25
+      },
+      "unweighted_cases_captured": 120,
+      "unweighted_cases_total": 226
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 49.81,
+       "ci95": [
+        41.01,
+        58.62
+       ],
+       "se": 4.32,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 50.19,
+       "ci95": [
+        41.38,
+        58.99
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.0,
+       "ci95": [
+        4.05,
+        6.16
+       ],
+       "se": 0.51,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 20.0,
+       "ci95": [
+        16.21,
+        24.67
+       ],
+       "se": 2.04,
+       "df": 25
+      },
+      "unweighted_cases_captured": 103,
+      "unweighted_cases_total": 194
+     }
+    },
+    "C_KDIGO_core_exam": {
+     "flagged_pct": {
+      "est": 43.21,
+      "ci95": [
+       40.72,
+       45.73
+      ],
+      "se": 1.217,
+      "df": 25
+     },
+     "unweighted_flagged": 3808,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 74.8,
+       "ci95": [
+        71.29,
+        78.01
+       ],
+       "se": 1.634,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 25.2,
+       "ci95": [
+        21.99,
+        28.71
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 21.6,
+       "ci95": [
+        20.14,
+        23.14
+       ],
+       "se": 0.729,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 4.63,
+       "ci95": [
+        4.32,
+        4.96
+       ],
+       "se": 0.156,
+       "df": 25
+      },
+      "unweighted_cases_captured": 988,
+      "unweighted_cases_total": 1247
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 86.73,
+       "ci95": [
+        78.7,
+        92.04
+       ],
+       "se": 3.189,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 13.27,
+       "ci95": [
+        7.96,
+        21.3
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.74,
+       "ci95": [
+        3.04,
+        4.59
+       ],
+       "se": 0.374,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 26.74,
+       "ci95": [
+        21.76,
+        32.86
+       ],
+       "se": 2.674,
+       "df": 25
+      },
+      "unweighted_cases_captured": 207,
+      "unweighted_cases_total": 226
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 93.73,
+       "ci95": [
+        84.65,
+        97.59
+       ],
+       "se": 2.845,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 6.27,
+       "ci95": [
+        2.41,
+        15.35
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.94,
+       "ci95": [
+        2.53,
+        3.43
+       ],
+       "se": 0.218,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 33.96,
+       "ci95": [
+        29.16,
+        39.56
+       ],
+       "se": 2.515,
+       "df": 25
+      },
+      "unweighted_cases_captured": 188,
+      "unweighted_cases_total": 194
+     }
+    },
+    "A_dx_diabetes_only": {
+     "flagged_pct": {
+      "est": 10.61,
+      "ci95": [
+       9.87,
+       11.4
+      ],
+      "se": 0.37,
+      "df": 25
+     },
+     "unweighted_flagged": 1061,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 29.99,
+       "ci95": [
+        27.32,
+        32.8
+       ],
+       "se": 1.332,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 70.01,
+       "ci95": [
+        67.2,
+        72.68
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 35.27,
+       "ci95": [
+        31.81,
+        38.9
+       ],
+       "se": 1.724,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 2.83,
+       "ci95": [
+        2.56,
+        3.14
+       ],
+       "se": 0.139,
+       "df": 25
+      },
+      "unweighted_cases_captured": 412,
+      "unweighted_cases_total": 1247
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 38.47,
+       "ci95": [
+        29.21,
+        48.65
+       ],
+       "se": 4.777,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 61.53,
+       "ci95": [
+        51.35,
+        70.79
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 6.76,
+       "ci95": [
+        5.23,
+        8.69
+       ],
+       "se": 0.833,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 14.8,
+       "ci95": [
+        11.48,
+        19.08
+       ],
+       "se": 1.826,
+       "df": 25
+      },
+      "unweighted_cases_captured": 101,
+      "unweighted_cases_total": 226
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 43.37,
+       "ci95": [
+        34.81,
+        52.34
+       ],
+       "se": 4.299,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 56.63,
+       "ci95": [
+        47.66,
+        65.19
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 5.55,
+       "ci95": [
+        4.4,
+        6.98
+       ],
+       "se": 0.623,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 18.02,
+       "ci95": [
+        14.3,
+        22.71
+       ],
+       "se": 2.024,
+       "df": 25
+      },
+      "unweighted_cases_captured": 88,
+      "unweighted_cases_total": 194
+     }
+    },
+    "C_dx_KDIGO_core_dx": {
+     "flagged_pct": {
+      "est": 36.62,
+      "ci95": [
+       34.43,
+       38.87
+      ],
+      "se": 1.078,
+      "df": 25
+     },
+     "unweighted_flagged": 3260,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 68.37,
+       "ci95": [
+        65.16,
+        71.4
+       ],
+       "se": 1.516,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 31.63,
+       "ci95": [
+        28.6,
+        34.84
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 23.29,
+       "ci95": [
+        21.83,
+        24.82
+       ],
+       "se": 0.725,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 4.29,
+       "ci95": [
+        4.03,
+        4.58
+       ],
+       "se": 0.134,
+       "df": 25
+      },
+      "unweighted_cases_captured": 899,
+      "unweighted_cases_total": 1247
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 82.87,
+       "ci95": [
+        74.9,
+        88.69
+       ],
+       "se": 3.331,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 17.13,
+       "ci95": [
+        11.31,
+        25.1
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.22,
+       "ci95": [
+        3.42,
+        5.18
+       ],
+       "se": 0.424,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 23.72,
+       "ci95": [
+        19.28,
+        29.18
+       ],
+       "se": 2.387,
+       "df": 25
+      },
+      "unweighted_cases_captured": 195,
+      "unweighted_cases_total": 226
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 89.62,
+       "ci95": [
+        80.84,
+        94.65
+       ],
+       "se": 3.234,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 10.38,
+       "ci95": [
+        5.35,
+        19.16
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.32,
+       "ci95": [
+        2.87,
+        3.84
+       ],
+       "se": 0.236,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 30.1,
+       "ci95": [
+        26.01,
+        34.83
+       ],
+       "se": 2.134,
+       "df": 25
+      },
+      "unweighted_cases_captured": 179,
+      "unweighted_cases_total": 194
+     }
+    },
+    "D_C_or_age55_exam": {
+     "flagged_pct": {
+      "est": 54.35,
+      "ci95": [
+       51.02,
+       57.63
+      ],
+      "se": 1.607,
+      "df": 25
+     },
+     "unweighted_flagged": 4601,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 82.05,
+       "ci95": [
+        78.49,
+        85.13
+       ],
+       "se": 1.61,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 17.95,
+       "ci95": [
+        14.87,
+        21.51
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 18.84,
+       "ci95": [
+        17.53,
+        20.22
+       ],
+       "se": 0.652,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 5.31,
+       "ci95": [
+        4.94,
+        5.7
+       ],
+       "se": 0.184,
+       "df": 25
+      },
+      "unweighted_cases_captured": 1071,
+      "unweighted_cases_total": 1247
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 88.02,
+       "ci95": [
+        79.9,
+        93.14
+       ],
+       "se": 3.145,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 11.98,
+       "ci95": [
+        6.86,
+        20.1
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.02,
+       "ci95": [
+        2.46,
+        3.7
+       ],
+       "se": 0.299,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 33.14,
+       "ci95": [
+        27.02,
+        40.66
+       ],
+       "se": 3.289,
+       "df": 25
+      },
+      "unweighted_cases_captured": 210,
+      "unweighted_cases_total": 226
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 96.48,
+       "ci95": [
+        86.05,
+        99.18
+       ],
+       "se": 2.461,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 3.52,
+       "ci95": [
+        0.82,
+        13.95
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.41,
+       "ci95": [
+        2.09,
+        2.78
+       ],
+       "se": 0.165,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 41.5,
+       "ci95": [
+        36.03,
+        47.8
+       ],
+       "se": 2.848,
+       "df": 25
+      },
+      "unweighted_cases_captured": 192,
+      "unweighted_cases_total": 194
+     }
+    },
+    "E_universal40": {
+     "flagged_pct": {
+      "est": 62.13,
+      "ci95": [
+       59.41,
+       64.78
+      ],
+      "se": 1.304,
+      "df": 25
+     },
+     "unweighted_flagged": 5111,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 82.66,
+       "ci95": [
+        79.13,
+        85.71
+       ],
+       "se": 1.593,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 17.34,
+       "ci95": [
+        14.29,
+        20.87
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 16.6,
+       "ci95": [
+        15.45,
+        17.82
+       ],
+       "se": 0.575,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 6.02,
+       "ci95": [
+        5.61,
+        6.47
+       ],
+       "se": 0.209,
+       "df": 25
+      },
+      "unweighted_cases_captured": 1070,
+      "unweighted_cases_total": 1247
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 87.3,
+       "ci95": [
+        78.69,
+        92.76
+       ],
+       "se": 3.347,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 12.7,
+       "ci95": [
+        7.24,
+        21.31
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.62,
+       "ci95": [
+        2.13,
+        3.22
+       ],
+       "se": 0.263,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 38.2,
+       "ci95": [
+        31.07,
+        46.97
+       ],
+       "se": 3.833,
+       "df": 25
+      },
+      "unweighted_cases_captured": 208,
+      "unweighted_cases_total": 226
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 96.48,
+       "ci95": [
+        86.05,
+        99.18
+       ],
+       "se": 2.461,
+       "df": 25
+      },
+      "missed_pct": {
+       "est": 3.52,
+       "ci95": [
+        0.82,
+        13.95
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.11,
+       "ci95": [
+        1.86,
+        2.39
+       ],
+       "se": 0.128,
+       "df": 25
+      },
+      "flagged_per_case_captured": {
+       "est": 47.44,
+       "ci95": [
+        41.88,
+        53.73
+       ],
+       "se": 2.871,
+       "df": 25
+      },
+      "unweighted_cases_captured": 192,
+      "unweighted_cases_total": 194
+     }
+    }
+   }
+  },
+  "2021-2023": {
+   "n": 5327,
+   "endpoints": {
+    "E1": {
+     "unweighted_events": 815,
+     "prev_pct": {
+      "est": 12.5,
+      "ci95": [
+       11.16,
+       13.98
+      ],
+      "se": 0.66,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 26.94,
+      "ci95_millions": [
+       23.74,
+       30.14
+      ]
+     }
+    },
+    "E2": {
+     "unweighted_events": 119,
+     "prev_pct": {
+      "est": 1.82,
+      "ci95": [
+       1.41,
+       2.35
+      ],
+      "se": 0.217,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 3.93,
+      "ci95_millions": [
+       2.9,
+       4.96
+      ]
+     }
+    },
+    "E3": {
+     "unweighted_events": 109,
+     "prev_pct": {
+      "est": 1.58,
+      "ci95": [
+       1.12,
+       2.23
+      ],
+      "se": 0.257,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 3.41,
+      "ci95_millions": [
+       2.23,
+       4.59
+      ]
+     }
+    },
+    "E1b_alb_only": {
+     "unweighted_events": 475,
+     "prev_pct": {
+      "est": 7.82,
+      "ci95": [
+       6.93,
+       8.81
+      ],
+      "se": 0.44,
+      "df": 15
+     },
+     "cases": {
+      "est_millions": 16.85,
+      "ci95_millions": [
+       14.52,
+       19.18
+      ]
+     }
+    }
+   },
+   "rules": {
+    "A_diabetes_exam": {
+     "flagged_pct": {
+      "est": 13.38,
+      "ci95": [
+       12.0,
+       14.91
+      ],
+      "se": 0.682,
+      "df": 15
+     },
+     "unweighted_flagged": 855,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 36.48,
+       "ci95": [
+        32.74,
+        40.39
+       ],
+       "se": 1.797,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 63.52,
+       "ci95": [
+        59.61,
+        67.26
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 34.07,
+       "ci95": [
+        30.89,
+        37.41
+       ],
+       "se": 1.53,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 2.93,
+       "ci95": [
+        2.67,
+        3.23
+       ],
+       "se": 0.132,
+       "df": 15
+      },
+      "unweighted_cases_captured": 302,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 54.08,
+       "ci95": [
+        43.69,
+        64.14
+       ],
+       "se": 4.865,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 45.92,
+       "ci95": [
+        35.86,
+        56.31
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 7.37,
+       "ci95": [
+        5.68,
+        9.51
+       ],
+       "se": 0.893,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 13.58,
+       "ci95": [
+        10.49,
+        17.58
+       ],
+       "se": 1.645,
+       "df": 15
+      },
+      "unweighted_cases_captured": 63,
+      "unweighted_cases_total": 119
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 52.95,
+       "ci95": [
+        42.62,
+        63.03
+       ],
+       "se": 4.855,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 47.05,
+       "ci95": [
+        36.97,
+        57.38
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 6.27,
+       "ci95": [
+        4.77,
+        8.19
+       ],
+       "se": 0.797,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 15.96,
+       "ci95": [
+        12.17,
+        20.93
+       ],
+       "se": 2.029,
+       "df": 15
+      },
+      "unweighted_cases_captured": 57,
+      "unweighted_cases_total": 109
+     }
+    },
+    "C_KDIGO_core_exam": {
+     "flagged_pct": {
+      "est": 40.91,
+      "ci95": [
+       38.12,
+       43.76
+      ],
+      "se": 1.323,
+      "df": 15
+     },
+     "unweighted_flagged": 2552,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 73.71,
+       "ci95": [
+        69.65,
+        77.41
+       ],
+       "se": 1.822,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 26.29,
+       "ci95": [
+        22.59,
+        30.35
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 22.53,
+       "ci95": [
+        20.82,
+        24.33
+       ],
+       "se": 0.822,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.44,
+       "ci95": [
+        4.11,
+        4.8
+       ],
+       "se": 0.162,
+       "df": 15
+      },
+      "unweighted_cases_captured": 635,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 87.88,
+       "ci95": [
+        78.8,
+        93.39
+       ],
+       "se": 3.339,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 12.12,
+       "ci95": [
+        6.61,
+        21.2
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.92,
+       "ci95": [
+        3.19,
+        4.79
+       ],
+       "se": 0.373,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 25.54,
+       "ci95": [
+        20.84,
+        31.29
+       ],
+       "se": 2.434,
+       "df": 15
+      },
+      "unweighted_cases_captured": 106,
+      "unweighted_cases_total": 119
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 91.21,
+       "ci95": [
+        84.61,
+        95.15
+       ],
+       "se": 2.391,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 8.79,
+       "ci95": [
+        4.85,
+        15.39
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.53,
+       "ci95": [
+        2.68,
+        4.64
+       ],
+       "se": 0.455,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 28.32,
+       "ci95": [
+        21.52,
+        37.27
+       ],
+       "se": 3.649,
+       "df": 15
+      },
+      "unweighted_cases_captured": 99,
+      "unweighted_cases_total": 109
+     }
+    },
+    "A_dx_diabetes_only": {
+     "flagged_pct": {
+      "est": 10.35,
+      "ci95": [
+       9.16,
+       11.68
+      ],
+      "se": 0.592,
+      "df": 15
+     },
+     "unweighted_flagged": 660,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 30.97,
+       "ci95": [
+        27.19,
+        35.03
+       ],
+       "se": 1.843,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 69.03,
+       "ci95": [
+        64.97,
+        72.81
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 37.41,
+       "ci95": [
+        34.04,
+        40.9
+       ],
+       "se": 1.613,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 2.67,
+       "ci95": [
+        2.44,
+        2.93
+       ],
+       "se": 0.115,
+       "df": 15
+      },
+      "unweighted_cases_captured": 250,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 45.75,
+       "ci95": [
+        36.1,
+        55.73
+       ],
+       "se": 4.665,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 54.25,
+       "ci95": [
+        44.27,
+        63.9
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 8.06,
+       "ci95": [
+        5.75,
+        11.18
+       ],
+       "se": 1.257,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 12.41,
+       "ci95": [
+        8.9,
+        17.31
+       ],
+       "se": 1.936,
+       "df": 15
+      },
+      "unweighted_cases_captured": 53,
+      "unweighted_cases_total": 119
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 45.31,
+       "ci95": [
+        34.64,
+        56.42
+       ],
+       "se": 5.192,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 54.69,
+       "ci95": [
+        43.58,
+        65.36
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 6.93,
+       "ci95": [
+        4.96,
+        9.6
+       ],
+       "se": 1.074,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 14.43,
+       "ci95": [
+        10.37,
+        20.07
+       ],
+       "se": 2.235,
+       "df": 15
+      },
+      "unweighted_cases_captured": 49,
+      "unweighted_cases_total": 109
+     }
+    },
+    "C_dx_KDIGO_core_dx": {
+     "flagged_pct": {
+      "est": 34.63,
+      "ci95": [
+       32.29,
+       37.04
+      ],
+      "se": 1.116,
+      "df": 15
+     },
+     "unweighted_flagged": 2188,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 66.46,
+       "ci95": [
+        62.06,
+        70.58
+       ],
+       "se": 2.002,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 33.54,
+       "ci95": [
+        29.42,
+        37.94
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 23.99,
+       "ci95": [
+        22.04,
+        26.06
+       ],
+       "se": 0.942,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 4.17,
+       "ci95": [
+        3.83,
+        4.53
+       ],
+       "se": 0.164,
+       "df": 15
+      },
+      "unweighted_cases_captured": 572,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 84.04,
+       "ci95": [
+        73.69,
+        90.83
+       ],
+       "se": 3.972,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 15.96,
+       "ci95": [
+        9.17,
+        26.31
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 4.42,
+       "ci95": [
+        3.61,
+        5.42
+       ],
+       "se": 0.422,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 22.6,
+       "ci95": [
+        18.44,
+        27.7
+       ],
+       "se": 2.157,
+       "df": 15
+      },
+      "unweighted_cases_captured": 103,
+      "unweighted_cases_total": 119
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 86.78,
+       "ci95": [
+        77.02,
+        92.79
+       ],
+       "se": 3.619,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 13.22,
+       "ci95": [
+        7.21,
+        22.98
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.97,
+       "ci95": [
+        2.96,
+        5.31
+       ],
+       "se": 0.545,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 25.2,
+       "ci95": [
+        18.8,
+        33.76
+       ],
+       "se": 3.459,
+       "df": 15
+      },
+      "unweighted_cases_captured": 96,
+      "unweighted_cases_total": 109
+     }
+    },
+    "D_C_or_age55_exam": {
+     "flagged_pct": {
+      "est": 53.81,
+      "ci95": [
+       51.25,
+       56.36
+      ],
+      "se": 1.199,
+      "df": 15
+     },
+     "unweighted_flagged": 3424,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 84.54,
+       "ci95": [
+        80.2,
+        88.07
+       ],
+       "se": 1.839,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 15.46,
+       "ci95": [
+        11.93,
+        19.8
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 19.64,
+       "ci95": [
+        18.05,
+        21.33
+       ],
+       "se": 0.769,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 5.09,
+       "ci95": [
+        4.68,
+        5.53
+       ],
+       "se": 0.199,
+       "df": 15
+      },
+      "unweighted_cases_captured": 727,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 94.31,
+       "ci95": [
+        83.09,
+        98.24
+       ],
+       "se": 3.061,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 5.69,
+       "ci95": [
+        1.76,
+        16.91
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 3.19,
+       "ci95": [
+        2.46,
+        4.13
+       ],
+       "se": 0.388,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 31.3,
+       "ci95": [
+        24.17,
+        40.54
+       ],
+       "se": 3.799,
+       "df": 15
+      },
+      "unweighted_cases_captured": 114,
+      "unweighted_cases_total": 119
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 100.0,
+       "ci95": [
+        100.0,
+        100.0
+       ],
+       "se": 0.0,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.94,
+       "ci95": [
+        2.12,
+        4.07
+       ],
+       "se": 0.45,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 33.98,
+       "ci95": [
+        24.53,
+        47.08
+       ],
+       "se": 5.197,
+       "df": 15
+      },
+      "unweighted_cases_captured": 109,
+      "unweighted_cases_total": 109
+     }
+    },
+    "E_universal40": {
+     "flagged_pct": {
+      "est": 63.13,
+      "ci95": [
+       60.45,
+       65.73
+      ],
+      "se": 1.239,
+      "df": 15
+     },
+     "unweighted_flagged": 3816,
+     "E1": {
+      "sensitivity_pct": {
+       "est": 85.22,
+       "ci95": [
+        81.03,
+        88.62
+       ],
+       "se": 1.776,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 14.78,
+       "ci95": [
+        11.38,
+        18.97
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 16.88,
+       "ci95": [
+        15.37,
+        18.5
+       ],
+       "se": 0.733,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 5.93,
+       "ci95": [
+        5.4,
+        6.5
+       ],
+       "se": 0.257,
+       "df": 15
+      },
+      "unweighted_cases_captured": 733,
+      "unweighted_cases_total": 815
+     },
+     "E2": {
+      "sensitivity_pct": {
+       "est": 94.08,
+       "ci95": [
+        84.91,
+        97.82
+       ],
+       "se": 2.714,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 5.92,
+       "ci95": [
+        2.18,
+        15.09
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.72,
+       "ci95": [
+        2.09,
+        3.52
+       ],
+       "se": 0.331,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 36.81,
+       "ci95": [
+        28.39,
+        47.73
+       ],
+       "se": 4.485,
+       "df": 15
+      },
+      "unweighted_cases_captured": 113,
+      "unweighted_cases_total": 119
+     },
+     "E3": {
+      "sensitivity_pct": {
+       "est": 98.16,
+       "ci95": [
+        85.09,
+        99.8
+       ],
+       "se": 1.892,
+       "df": 15
+      },
+      "missed_pct": {
+       "est": 1.84,
+       "ci95": [
+        0.2,
+        14.91
+       ]
+      },
+      "yield_among_flagged_pct": {
+       "est": 2.46,
+       "ci95": [
+        1.76,
+        3.44
+       ],
+       "se": 0.387,
+       "df": 15
+      },
+      "flagged_per_case_captured": {
+       "est": 40.61,
+       "ci95": [
+        29.05,
+        56.78
+       ],
+       "se": 6.385,
+       "df": 15
+      },
+      "unweighted_cases_captured": 108,
+      "unweighted_cases_total": 109
+     }
+    }
+   }
+  }
+ },
+ "treatment": {
+  "pooled_2011_Mar2020": {
+   "E2_high_risk": {
+    "unweighted_denom_rx_known": 708,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 4.54,
+     "ci95_millions": [
+      4.06,
+      5.01
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 365,
+      "use_pct": {
+       "est": 50.5,
+       "ci95": [
+        45.49,
+        55.51
+       ],
+       "se": 2.521,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 0.85,
+       "ci95": [
+        0.21,
+        3.41
+       ],
+       "se": 0.597,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 319,
+      "use_pct": {
+       "est": 44.93,
+       "ci95": [
+        39.6,
+        50.37
+       ],
+       "se": 2.713,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.11,
+     "ci95": [
+      1.0,
+      4.4
+     ],
+     "se": 0.787,
+     "df": 72
+    }
+   },
+   "E3_sglt2_like": {
+    "unweighted_denom_rx_known": 594,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 3.53,
+     "ci95_millions": [
+      3.12,
+      3.93
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 348,
+      "use_pct": {
+       "est": 58.43,
+       "ci95": [
+        52.19,
+        64.4
+       ],
+       "se": 3.078,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 1.09,
+       "ci95": [
+        0.26,
+        4.38
+       ],
+       "se": 0.77,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 300,
+      "use_pct": {
+       "est": 52.29,
+       "ci95": [
+        46.39,
+        58.13
+       ],
+       "se": 2.956,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.41,
+     "ci95": [
+      1.05,
+      5.45
+     ],
+     "se": 1.001,
+     "df": 72
+    }
+   },
+   "E3_and_diabetes_exam": {
+    "unweighted_denom_rx_known": 293,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.63,
+     "ci95_millions": [
+      1.36,
+      1.9
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 194,
+      "use_pct": {
+       "est": 68.83,
+       "ci95": [
+        58.55,
+        77.53
+       ],
+       "se": 4.809,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 2.36,
+       "ci95": [
+        0.55,
+        9.5
+       ],
+       "se": 1.697,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 180,
+      "use_pct": {
+       "est": 63.29,
+       "ci95": [
+        54.04,
+        71.66
+       ],
+       "se": 4.463,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 4.59,
+     "ci95": [
+      1.75,
+      11.52
+     ],
+     "se": 2.187,
+     "df": 72
+    }
+   },
+   "E3_and_diabetes_dx": {
+    "unweighted_denom_rx_known": 251,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.4,
+     "ci95_millions": [
+      1.15,
+      1.65
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 172,
+      "use_pct": {
+       "est": 69.56,
+       "ci95": [
+        58.73,
+        78.58
+       ],
+       "se": 5.028,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 2.75,
+       "ci95": [
+        0.64,
+        11.07
+       ],
+       "se": 1.989,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 160,
+      "use_pct": {
+       "est": 64.69,
+       "ci95": [
+        55.23,
+        73.11
+       ],
+       "se": 4.529,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 5.02,
+     "ci95": [
+      1.84,
+      12.97
+     ],
+     "se": 2.479,
+     "df": 72
+    }
+   },
+   "E2_missed_by_diabetes_exam": {
+    "unweighted_denom_rx_known": 355,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 2.39,
+     "ci95_millions": [
+      2.0,
+      2.79
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 153,
+      "use_pct": {
+       "est": 40.87,
+       "ci95": [
+        33.79,
+        48.35
+       ],
+       "se": 3.676,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 117,
+      "use_pct": {
+       "est": 32.68,
+       "ci95": [
+        27.48,
+        38.35
+       ],
+       "se": 2.734,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.26,
+     "ci95": [
+      0.52,
+      3.03
+     ],
+     "se": 0.558,
+     "df": 72
+    }
+   },
+   "E2_captured_by_core_exam_missed_by_diabetes": {
+    "unweighted_denom_rx_known": 289,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 1.89,
+     "ci95_millions": [
+      1.55,
+      2.23
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 148,
+      "use_pct": {
+       "est": 49.97,
+       "ci95": [
+        41.59,
+        58.34
+       ],
+       "se": 4.242,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 113,
+      "use_pct": {
+       "est": 40.65,
+       "ci95": [
+        34.21,
+        47.43
+       ],
+       "se": 3.334,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.6,
+     "ci95": [
+      0.66,
+      3.81
+     ],
+     "se": 0.702,
+     "df": 72
+    }
+   },
+   "E2_missed_by_core_exam": {
+    "unweighted_denom_rx_known": 66,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.5,
+     "ci95_millions": [
+      0.36,
+      0.65
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 5,
+      "use_pct": {
+       "est": 6.68,
+       "ci95": [
+        1.98,
+        20.24
+       ],
+       "se": 3.957,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 4,
+      "use_pct": {
+       "est": 2.71,
+       "ci95": [
+        1.28,
+        5.65
+       ],
+       "se": 1.011,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 72
+    }
+   },
+   "E2_missed_by_core_dx": {
+    "unweighted_denom_rx_known": 102,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.7,
+     "ci95_millions": [
+      0.54,
+      0.86
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 9,
+      "use_pct": {
+       "est": 8.49,
+       "ci95": [
+        3.78,
+        17.98
+       ],
+       "se": 3.352,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 9,
+      "use_pct": {
+       "est": 5.98,
+       "ci95": [
+        2.75,
+        12.51
+       ],
+       "se": 2.284,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 72
+    }
+   },
+   "uacr_ge300": {
+    "unweighted_denom_rx_known": 395,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 2.54,
+     "ci95_millions": [
+      2.2,
+      2.89
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 166,
+      "use_pct": {
+       "est": 39.82,
+       "ci95": [
+        33.7,
+        46.27
+       ],
+       "se": 3.169,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 1.51,
+       "ci95": [
+        0.37,
+        5.89
+       ],
+       "se": 1.05,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 154,
+      "use_pct": {
+       "est": 37.49,
+       "ci95": [
+        30.89,
+        44.58
+       ],
+       "se": 3.454,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 3.44,
+     "ci95": [
+      1.52,
+      7.61
+     ],
+     "se": 1.396,
+     "df": 72
+    }
+   },
+   "E2_and_htn_dx_or_uacr300": {
+    "unweighted_denom_rx_known": 645,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 4.14,
+     "ci95_millions": [
+      3.7,
+      4.58
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 341,
+      "use_pct": {
+       "est": 52.17,
+       "ci95": [
+        46.88,
+        57.41
+       ],
+       "se": 2.651,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 0.93,
+       "ci95": [
+        0.23,
+        3.73
+       ],
+       "se": 0.655,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 293,
+      "use_pct": {
+       "est": 45.99,
+       "ci95": [
+        40.74,
+        51.34
+       ],
+       "se": 2.668,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.23,
+     "ci95": [
+      1.02,
+      4.8
+     ],
+     "se": 0.867,
+     "df": 72
+    }
+   },
+   "E1_age_ge50": {
+    "unweighted_denom_rx_known": 2655,
+    "unweighted_denom_rx_unknown_or_no_names": 5,
+    "weighted_denom": {
+     "est_millions": 19.13,
+     "ci95_millions": [
+      17.65,
+      20.6
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 1345,
+      "use_pct": {
+       "est": 49.67,
+       "ci95": [
+        47.35,
+        52.0
+       ],
+       "se": 1.167,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 23,
+      "use_pct": {
+       "est": 1.01,
+       "ci95": [
+        0.45,
+        2.26
+       ],
+       "se": 0.41,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 1224,
+      "use_pct": {
+       "est": 44.79,
+       "ci95": [
+        41.43,
+        48.2
+       ],
+       "se": 1.7,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.45,
+     "ci95": [
+      1.0,
+      2.12
+     ],
+     "se": 0.276,
+     "df": 72
+    }
+   },
+   "known_kidney_disease_and_E1": {
+    "unweighted_denom_rx_known": 534,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 3.5,
+     "ci95_millions": [
+      3.07,
+      3.92
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 293,
+      "use_pct": {
+       "est": 53.69,
+       "ci95": [
+        47.77,
+        59.51
+       ],
+       "se": 2.958,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 5,
+      "use_pct": {
+       "est": 0.44,
+       "ci95": [
+        0.17,
+        1.14
+       ],
+       "se": 0.211,
+       "df": 72
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 277,
+      "use_pct": {
+       "est": 49.76,
+       "ci95": [
+        44.27,
+        55.26
+       ],
+       "se": 2.768,
+       "df": 72
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.74,
+     "ci95": [
+      1.37,
+      5.38
+     ],
+     "se": 0.939,
+     "df": 72
+    }
+   }
+  },
+  "2011-2014": {
+   "E2_high_risk": {
+    "unweighted_denom_rx_known": 313,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 4.58,
+     "ci95_millions": [
+      3.87,
+      5.28
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 159,
+      "use_pct": {
+       "est": 52.34,
+       "ci95": [
+        43.88,
+        60.67
+       ],
+       "se": 4.16,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 140,
+      "use_pct": {
+       "est": 48.44,
+       "ci95": [
+        39.55,
+        57.43
+       ],
+       "se": 4.436,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.54,
+     "ci95": [
+      1.01,
+      6.29
+     ],
+     "se": 1.149,
+     "df": 32
+    }
+   },
+   "E3_sglt2_like": {
+    "unweighted_denom_rx_known": 253,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 3.6,
+     "ci95_millions": [
+      2.93,
+      4.27
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 144,
+      "use_pct": {
+       "est": 59.86,
+       "ci95": [
+        50.35,
+        68.68
+       ],
+       "se": 4.55,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 124,
+      "use_pct": {
+       "est": 52.93,
+       "ci95": [
+        42.16,
+        63.43
+       ],
+       "se": 5.304,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.18,
+     "ci95": [
+      0.65,
+      7.05
+     ],
+     "se": 1.283,
+     "df": 32
+    }
+   },
+   "E3_and_diabetes_exam": {
+    "unweighted_denom_rx_known": 120,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.54,
+     "ci95_millions": [
+      1.23,
+      1.85
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 77,
+      "use_pct": {
+       "est": 67.52,
+       "ci95": [
+        49.55,
+        81.49
+       ],
+       "se": 8.073,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 72,
+      "use_pct": {
+       "est": 63.89,
+       "ci95": [
+        47.0,
+        77.92
+       ],
+       "se": 7.823,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 4.63,
+     "ci95": [
+      1.22,
+      16.03
+     ],
+     "se": 2.969,
+     "df": 32
+    }
+   },
+   "E3_and_diabetes_dx": {
+    "unweighted_denom_rx_known": 104,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.32,
+     "ci95_millions": [
+      1.01,
+      1.62
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 68,
+      "use_pct": {
+       "est": 67.13,
+       "ci95": [
+        49.09,
+        81.22
+       ],
+       "se": 8.128,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 64,
+      "use_pct": {
+       "est": 63.93,
+       "ci95": [
+        47.3,
+        77.77
+       ],
+       "se": 7.7,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 5.03,
+     "ci95": [
+      1.28,
+      17.76
+     ],
+     "se": 3.296,
+     "df": 32
+    }
+   },
+   "E2_missed_by_diabetes_exam": {
+    "unweighted_denom_rx_known": 162,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 2.43,
+     "ci95_millions": [
+      1.79,
+      3.06
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 68,
+      "use_pct": {
+       "est": 45.11,
+       "ci95": [
+        32.69,
+        58.18
+       ],
+       "se": 6.396,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 53,
+      "use_pct": {
+       "est": 38.56,
+       "ci95": [
+        29.86,
+        48.07
+       ],
+       "se": 4.516,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.85,
+     "ci95": [
+      0.53,
+      6.3
+     ],
+     "se": 1.134,
+     "df": 32
+    }
+   },
+   "E2_captured_by_core_exam_missed_by_diabetes": {
+    "unweighted_denom_rx_known": 125,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.93,
+     "ci95_millions": [
+      1.36,
+      2.5
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 64,
+      "use_pct": {
+       "est": 55.08,
+       "ci95": [
+        39.83,
+        69.42
+       ],
+       "se": 7.485,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 50,
+      "use_pct": {
+       "est": 47.23,
+       "ci95": [
+        37.3,
+        57.39
+       ],
+       "se": 5.001,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.33,
+     "ci95": [
+      0.67,
+      7.75
+     ],
+     "se": 1.407,
+     "df": 32
+    }
+   },
+   "E2_missed_by_core_exam": {
+    "unweighted_denom_rx_known": 37,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.5,
+     "ci95_millions": [
+      0.32,
+      0.68
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 4,
+      "use_pct": {
+       "est": 6.54,
+       "ci95": [
+        2.26,
+        17.49
+       ],
+       "se": 3.326,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 5.0,
+       "ci95": [
+        2.08,
+        11.52
+       ],
+       "se": 2.112,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 32
+    }
+   },
+   "E2_missed_by_core_dx": {
+    "unweighted_denom_rx_known": 49,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.66,
+     "ci95_millions": [
+      0.47,
+      0.86
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 5,
+      "use_pct": {
+       "est": 8.71,
+       "ci95": [
+        3.09,
+        22.23
+       ],
+       "se": 4.283,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 5,
+      "use_pct": {
+       "est": 10.67,
+       "ci95": [
+        3.93,
+        25.85
+       ],
+       "se": 5.013,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 32
+    }
+   },
+   "uacr_ge300": {
+    "unweighted_denom_rx_known": 162,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 2.24,
+     "ci95_millions": [
+      1.78,
+      2.69
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 67,
+      "use_pct": {
+       "est": 38.77,
+       "ci95": [
+        30.88,
+        47.31
+       ],
+       "se": 4.068,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 67,
+      "use_pct": {
+       "est": 45.6,
+       "ci95": [
+        34.83,
+        56.79
+       ],
+       "se": 5.479,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 4.87,
+     "ci95": [
+      1.8,
+      12.52
+     ],
+     "se": 2.338,
+     "df": 32
+    }
+   },
+   "E2_and_htn_dx_or_uacr300": {
+    "unweighted_denom_rx_known": 277,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 4.09,
+     "ci95_millions": [
+      3.45,
+      4.72
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 146,
+      "use_pct": {
+       "est": 54.84,
+       "ci95": [
+        45.4,
+        63.96
+       ],
+       "se": 4.608,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 124,
+      "use_pct": {
+       "est": 49.4,
+       "ci95": [
+        40.92,
+        57.91
+       ],
+       "se": 4.21,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.67,
+     "ci95": [
+      0.97,
+      7.12
+     ],
+     "se": 1.312,
+     "df": 32
+    }
+   },
+   "E1_age_ge50": {
+    "unweighted_denom_rx_known": 1162,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 18.77,
+     "ci95_millions": [
+      16.49,
+      21.05
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 579,
+      "use_pct": {
+       "est": 47.89,
+       "ci95": [
+        44.27,
+        51.53
+       ],
+       "se": 1.786,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 538,
+      "use_pct": {
+       "est": 46.51,
+       "ci95": [
+        41.86,
+        51.21
+       ],
+       "se": 2.301,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.83,
+     "ci95": [
+      1.04,
+      3.18
+     ],
+     "se": 0.5,
+     "df": 32
+    }
+   },
+   "known_kidney_disease_and_E1": {
+    "unweighted_denom_rx_known": 188,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 2.82,
+     "ci95_millions": [
+      2.22,
+      3.41
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 100,
+      "use_pct": {
+       "est": 53.51,
+       "ci95": [
+        44.6,
+        62.2
+       ],
+       "se": 4.365,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 1,
+      "use_pct": {
+       "est": 0.38,
+       "ci95": [
+        0.05,
+        2.78
+       ],
+       "se": 0.374,
+       "df": 32
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 100,
+      "use_pct": {
+       "est": 51.96,
+       "ci95": [
+        42.64,
+        61.14
+       ],
+       "se": 4.595,
+       "df": 32
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 3.25,
+     "ci95": [
+      1.24,
+      8.28
+     ],
+     "se": 1.527,
+     "df": 32
+    }
+   }
+  },
+  "2017-Mar2020": {
+   "E2_high_risk": {
+    "unweighted_denom_rx_known": 226,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 4.1,
+     "ci95_millions": [
+      3.24,
+      4.96
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 121,
+      "use_pct": {
+       "est": 52.8,
+       "ci95": [
+        44.38,
+        61.06
+       ],
+       "se": 4.088,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 2.69,
+       "ci95": [
+        0.59,
+        11.36
+       ],
+       "se": 1.95,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 106,
+      "use_pct": {
+       "est": 42.57,
+       "ci95": [
+        32.26,
+        53.58
+       ],
+       "se": 5.255,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.74,
+     "ci95": [
+      0.3,
+      1.82
+     ],
+     "se": 0.325,
+     "df": 25
+    }
+   },
+   "E3_sglt2_like": {
+    "unweighted_denom_rx_known": 194,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 2.99,
+     "ci95_millions": [
+      2.49,
+      3.49
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 117,
+      "use_pct": {
+       "est": 58.91,
+       "ci95": [
+        50.64,
+        66.7
+       ],
+       "se": 3.933,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 3.7,
+       "ci95": [
+        0.81,
+        15.37
+       ],
+       "se": 2.686,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 100,
+      "use_pct": {
+       "est": 50.2,
+       "ci95": [
+        40.38,
+        60.0
+       ],
+       "se": 4.825,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.59,
+     "ci95": [
+      0.49,
+      5.07
+     ],
+     "se": 0.908,
+     "df": 25
+    }
+   },
+   "E3_and_diabetes_exam": {
+    "unweighted_denom_rx_known": 103,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.49,
+     "ci95_millions": [
+      1.11,
+      1.86
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 75,
+      "use_pct": {
+       "est": 81.1,
+       "ci95": [
+        70.22,
+        88.65
+       ],
+       "se": 4.458,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 7.42,
+       "ci95": [
+        1.45,
+        30.47
+       ],
+       "se": 5.667,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 66,
+      "use_pct": {
+       "est": 63.4,
+       "ci95": [
+        49.37,
+        75.48
+       ],
+       "se": 6.473,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.72,
+     "ci95": [
+      0.71,
+      9.86
+     ],
+     "se": 1.752,
+     "df": 25
+    }
+   },
+   "E3_and_diabetes_dx": {
+    "unweighted_denom_rx_known": 88,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.3,
+     "ci95_millions": [
+      0.94,
+      1.65
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 67,
+      "use_pct": {
+       "est": 84.16,
+       "ci95": [
+        72.1,
+        91.62
+       ],
+       "se": 4.665,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 8.53,
+       "ci95": [
+        1.62,
+        34.49
+       ],
+       "se": 6.556,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 58,
+      "use_pct": {
+       "est": 64.94,
+       "ci95": [
+        48.8,
+        78.26
+       ],
+       "se": 7.344,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 3.12,
+     "ci95": [
+      0.8,
+      11.44
+     ],
+     "se": 2.038,
+     "df": 25
+    }
+   },
+   "E2_missed_by_diabetes_exam": {
+    "unweighted_denom_rx_known": 106,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 2.07,
+     "ci95_millions": [
+      1.42,
+      2.72
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 41,
+      "use_pct": {
+       "est": 35.17,
+       "ci95": [
+        23.06,
+        49.54
+       ],
+       "se": 6.569,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 32,
+      "use_pct": {
+       "est": 24.77,
+       "ci95": [
+        17.21,
+        34.28
+       ],
+       "se": 4.161,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.83,
+     "ci95": [
+      0.18,
+      3.72
+     ],
+     "se": 0.612,
+     "df": 25
+    }
+   },
+   "E2_captured_by_core_exam_missed_by_diabetes": {
+    "unweighted_denom_rx_known": 87,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.52,
+     "ci95_millions": [
+      0.95,
+      2.1
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 40,
+      "use_pct": {
+       "est": 44.06,
+       "ci95": [
+        31.15,
+        57.82
+       ],
+       "se": 6.632,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 32,
+      "use_pct": {
+       "est": 33.61,
+       "ci95": [
+        23.18,
+        45.94
+       ],
+       "se": 5.609,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.13,
+     "ci95": [
+      0.24,
+      5.12
+     ],
+     "se": 0.842,
+     "df": 25
+    }
+   },
+   "E2_missed_by_core_exam": {
+    "unweighted_denom_rx_known": 19,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.54,
+     "ci95_millions": [
+      0.26,
+      0.83
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 1,
+      "use_pct": {
+       "est": 10.27,
+       "ci95": [
+        1.34,
+        49.03
+       ],
+       "se": 9.525,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 25
+    }
+   },
+   "E2_missed_by_core_dx": {
+    "unweighted_denom_rx_known": 31,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.7,
+     "ci95_millions": [
+      0.39,
+      1.01
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 11.88,
+       "ci95": [
+        2.9,
+        37.8
+       ],
+       "se": 7.655,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 2.63,
+       "ci95": [
+        0.37,
+        16.32
+       ],
+       "se": 2.457,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 25
+    }
+   },
+   "uacr_ge300": {
+    "unweighted_denom_rx_known": 133,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 2.59,
+     "ci95_millions": [
+      1.93,
+      3.26
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 59,
+      "use_pct": {
+       "est": 46.13,
+       "ci95": [
+        32.96,
+        59.87
+       ],
+       "se": 6.695,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 4.26,
+       "ci95": [
+        0.99,
+        16.53
+       ],
+       "se": 2.958,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 53,
+      "use_pct": {
+       "est": 33.48,
+       "ci95": [
+        21.63,
+        47.85
+       ],
+       "se": 6.496,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.91,
+     "ci95": [
+      0.29,
+      2.79
+     ],
+     "se": 0.499,
+     "df": 25
+    }
+   },
+   "E2_and_htn_dx_or_uacr300": {
+    "unweighted_denom_rx_known": 211,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 3.81,
+     "ci95_millions": [
+      2.99,
+      4.63
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 114,
+      "use_pct": {
+       "est": 54.66,
+       "ci95": [
+        46.19,
+        62.87
+       ],
+       "se": 4.088,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 2.9,
+       "ci95": [
+        0.64,
+        12.27
+       ],
+       "se": 2.112,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 101,
+      "use_pct": {
+       "est": 44.45,
+       "ci95": [
+        33.71,
+        55.73
+       ],
+       "se": 5.432,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.8,
+     "ci95": [
+      0.32,
+      1.97
+     ],
+     "se": 0.352,
+     "df": 25
+    }
+   },
+   "E1_age_ge50": {
+    "unweighted_denom_rx_known": 949,
+    "unweighted_denom_rx_unknown_or_no_names": 2,
+    "weighted_denom": {
+     "est_millions": 19.69,
+     "ci95_millions": [
+      17.1,
+      22.28
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 486,
+      "use_pct": {
+       "est": 53.24,
+       "ci95": [
+        48.68,
+        57.74
+       ],
+       "se": 2.204,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 17,
+      "use_pct": {
+       "est": 2.58,
+       "ci95": [
+        1.01,
+        6.42
+       ],
+       "se": 1.161,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 456,
+      "use_pct": {
+       "est": 45.81,
+       "ci95": [
+        38.82,
+        52.97
+       ],
+       "se": 3.46,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.8,
+     "ci95": [
+      0.47,
+      1.36
+     ],
+     "se": 0.207,
+     "df": 25
+    }
+   },
+   "known_kidney_disease_and_E1": {
+    "unweighted_denom_rx_known": 219,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 4.11,
+     "ci95_millions": [
+      3.31,
+      4.91
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 123,
+      "use_pct": {
+       "est": 53.56,
+       "ci95": [
+        43.29,
+        63.53
+       ],
+       "se": 4.982,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 4,
+      "use_pct": {
+       "est": 0.74,
+       "ci95": [
+        0.24,
+        2.29
+       ],
+       "se": 0.409,
+       "df": 25
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 113,
+      "use_pct": {
+       "est": 48.68,
+       "ci95": [
+        39.98,
+        57.45
+       ],
+       "se": 4.285,
+       "df": 25
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.71,
+     "ci95": [
+      0.65,
+      10.61
+     ],
+     "se": 1.855,
+     "df": 25
+    }
+   }
+  },
+  "2015-2018": {
+   "E2_high_risk": {
+    "unweighted_denom_rx_known": 319,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 4.75,
+     "ci95_millions": [
+      4.0,
+      5.51
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 160,
+      "use_pct": {
+       "est": 47.82,
+       "ci95": [
+        40.87,
+        54.86
+       ],
+       "se": 3.449,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 1.79,
+       "ci95": [
+        0.28,
+        10.48
+       ],
+       "se": 1.599,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 140,
+      "use_pct": {
+       "est": 40.52,
+       "ci95": [
+        33.38,
+        48.08
+       ],
+       "se": 3.623,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.28,
+     "ci95": [
+      0.69,
+      7.22
+     ],
+     "se": 1.314,
+     "df": 30
+    }
+   },
+   "E3_sglt2_like": {
+    "unweighted_denom_rx_known": 278,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 3.7,
+     "ci95_millions": [
+      3.1,
+      4.3
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 160,
+      "use_pct": {
+       "est": 57.17,
+       "ci95": [
+        47.41,
+        66.4
+       ],
+       "se": 4.706,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 2.29,
+       "ci95": [
+        0.36,
+        13.16
+       ],
+       "se": 2.047,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 140,
+      "use_pct": {
+       "est": 51.41,
+       "ci95": [
+        43.91,
+        58.84
+       ],
+       "se": 3.681,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 3.04,
+     "ci95": [
+      0.89,
+      9.89
+     ],
+     "se": 1.807,
+     "df": 30
+    }
+   },
+   "E3_and_diabetes_exam": {
+    "unweighted_denom_rx_known": 139,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.86,
+     "ci95_millions": [
+      1.35,
+      2.36
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 90,
+      "use_pct": {
+       "est": 66.95,
+       "ci95": [
+        52.78,
+        78.59
+       ],
+       "se": 6.443,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 4.57,
+       "ci95": [
+        0.68,
+        25.2
+       ],
+       "se": 4.166,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 84,
+      "use_pct": {
+       "est": 59.47,
+       "ci95": [
+        46.58,
+        71.17
+       ],
+       "se": 6.14,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 5.0,
+     "ci95": [
+      1.08,
+      20.2
+     ],
+     "se": 3.652,
+     "df": 30
+    }
+   },
+   "E3_and_diabetes_dx": {
+    "unweighted_denom_rx_known": 115,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 1.58,
+     "ci95_millions": [
+      1.12,
+      2.03
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 78,
+      "use_pct": {
+       "est": 68.29,
+       "ci95": [
+        52.56,
+        80.72
+       ],
+       "se": 7.049,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 5.38,
+       "ci95": [
+        0.79,
+        28.96
+       ],
+       "se": 4.912,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 73,
+      "use_pct": {
+       "est": 61.01,
+       "ci95": [
+        46.9,
+        73.49
+       ],
+       "se": 6.662,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 5.52,
+     "ci95": [
+      1.12,
+      23.27
+     ],
+     "se": 4.206,
+     "df": 30
+    }
+   },
+   "E2_missed_by_diabetes_exam": {
+    "unweighted_denom_rx_known": 157,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 2.46,
+     "ci95_millions": [
+      1.92,
+      3.0
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 69,
+      "use_pct": {
+       "est": 38.22,
+       "ci95": [
+        29.96,
+        47.22
+       ],
+       "se": 4.265,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 53,
+      "use_pct": {
+       "est": 29.19,
+       "ci95": [
+        21.91,
+        37.72
+       ],
+       "se": 3.894,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.16,
+     "ci95": [
+      0.4,
+      3.29
+     ],
+     "se": 0.597,
+     "df": 30
+    }
+   },
+   "E2_captured_by_core_exam_missed_by_diabetes": {
+    "unweighted_denom_rx_known": 135,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 1.92,
+     "ci95_millions": [
+      1.48,
+      2.37
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 68,
+      "use_pct": {
+       "est": 47.24,
+       "ci95": [
+        37.42,
+        57.27
+       ],
+       "se": 4.925,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 52,
+      "use_pct": {
+       "est": 37.04,
+       "ci95": [
+        27.35,
+        47.89
+       ],
+       "se": 5.096,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.49,
+     "ci95": [
+      0.51,
+      4.23
+     ],
+     "se": 0.77,
+     "df": 30
+    }
+   },
+   "E2_missed_by_core_exam": {
+    "unweighted_denom_rx_known": 22,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.54,
+     "ci95_millions": [
+      0.26,
+      0.82
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 1,
+      "use_pct": {
+       "est": 6.04,
+       "ci95": [
+        0.77,
+        34.72
+       ],
+       "se": 5.873,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 1,
+      "use_pct": {
+       "est": 1.21,
+       "ci95": [
+        0.16,
+        8.36
+       ],
+       "se": 1.175,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 30
+    }
+   },
+   "E2_missed_by_core_dx": {
+    "unweighted_denom_rx_known": 41,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 0.74,
+     "ci95_millions": [
+      0.45,
+      1.03
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 3,
+      "use_pct": {
+       "est": 6.98,
+       "ci95": [
+        1.71,
+        24.44
+       ],
+       "se": 4.645,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "sglt2": {
+      "unweighted_users": 0,
+      "use_pct": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "se": 0.0,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 1.47,
+       "ci95": [
+        0.34,
+        6.21
+       ],
+       "se": 1.058,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "se": 0.0,
+     "df": 30
+    }
+   },
+   "uacr_ge300": {
+    "unweighted_denom_rx_known": 185,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 2.93,
+     "ci95_millions": [
+      2.31,
+      3.55
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 77,
+      "use_pct": {
+       "est": 39.6,
+       "ci95": [
+        30.6,
+        49.37
+       ],
+       "se": 4.648,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 2.9,
+       "ci95": [
+        0.47,
+        16.0
+       ],
+       "se": 2.554,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 65,
+      "use_pct": {
+       "est": 29.86,
+       "ci95": [
+        21.97,
+        39.15
+       ],
+       "se": 4.237,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 3.2,
+     "ci95": [
+      0.8,
+      11.93
+     ],
+     "se": 2.139,
+     "df": 30
+    }
+   },
+   "E2_and_htn_dx_or_uacr300": {
+    "unweighted_denom_rx_known": 298,
+    "unweighted_denom_rx_unknown_or_no_names": 1,
+    "weighted_denom": {
+     "est_millions": 4.45,
+     "ci95_millions": [
+      3.75,
+      5.14
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 152,
+      "use_pct": {
+       "est": 48.74,
+       "ci95": [
+        41.71,
+        55.82
+       ],
+       "se": 3.476,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 1.91,
+       "ci95": [
+        0.3,
+        11.18
+       ],
+       "se": 1.711,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 132,
+      "use_pct": {
+       "est": 41.38,
+       "ci95": [
+        34.28,
+        48.87
+       ],
+       "se": 3.598,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 2.43,
+     "ci95": [
+      0.74,
+      7.68
+     ],
+     "se": 1.4,
+     "df": 30
+    }
+   },
+   "E1_age_ge50": {
+    "unweighted_denom_rx_known": 1176,
+    "unweighted_denom_rx_unknown_or_no_names": 3,
+    "weighted_denom": {
+     "est_millions": 19.67,
+     "ci95_millions": [
+      17.5,
+      21.84
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 586,
+      "use_pct": {
+       "est": 50.32,
+       "ci95": [
+        47.15,
+        53.47
+       ],
+       "se": 1.55,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 13,
+      "use_pct": {
+       "est": 1.64,
+       "ci95": [
+        0.51,
+        5.18
+       ],
+       "se": 0.938,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 514,
+      "use_pct": {
+       "est": 40.85,
+       "ci95": [
+        36.04,
+        45.84
+       ],
+       "se": 2.405,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 1.51,
+     "ci95": [
+      0.91,
+      2.48
+     ],
+     "se": 0.37,
+     "df": 30
+    }
+   },
+   "known_kidney_disease_and_E1": {
+    "unweighted_denom_rx_known": 259,
+    "unweighted_denom_rx_unknown_or_no_names": 0,
+    "weighted_denom": {
+     "est_millions": 3.78,
+     "ci95_millions": [
+      3.01,
+      4.55
+     ]
+    },
+    "drugs": {
+     "ace_arb": {
+      "unweighted_users": 149,
+      "use_pct": {
+       "est": 54.62,
+       "ci95": [
+        45.79,
+        63.17
+       ],
+       "se": 4.299,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     },
+     "sglt2": {
+      "unweighted_users": 2,
+      "use_pct": {
+       "est": 0.79,
+       "ci95": [
+        0.18,
+        3.38
+       ],
+       "se": 0.569,
+       "df": 30
+      },
+      "small_numerator_lt30": true
+     },
+     "statin": {
+      "unweighted_users": 134,
+      "use_pct": {
+       "est": 49.52,
+       "ci95": [
+        41.23,
+        57.84
+       ],
+       "se": 4.105,
+       "df": 30
+      },
+      "small_numerator_lt30": false
+     }
+    },
+    "rx_unknown_drug_name_pct": {
+     "est": 4.08,
+     "ci95": [
+      1.07,
+      14.37
+     ],
+     "se": 2.63,
+     "df": 30
+    }
+   }
+  }
+ },
+ "validation_2015_2018_replication": {
+  "n_IJ": 9882,
+  "max_abs_diff_vs_original_pct_points": 0.05,
+  "original_n": 9882
+ }
+}

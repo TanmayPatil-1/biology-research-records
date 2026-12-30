@@ -4,7 +4,7 @@ Version v0.5.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 202
 
 ## Plain-language summary
 
-Twenty-eight research records — twenty-seven analyses and one synthesis of
+Twenty-nine research records — twenty-eight analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 28 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 12 are Preliminary.** Settled means a record has met everything that
+> **16 of 29 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 13 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 28 records with one-line findings](#records), or the
+- Browse [all 29 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-28 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+29 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -216,6 +216,13 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   Variable–cutoff mismatch only — not a sarcopenia prevalence estimate and not a claim about
   which cutoff is clinically correct; dominant-hand-only 7.35% at age ≥60; independent re-run and claims audit logged 2026-12-30, no promotion logged.
 
+- **[ckd-screening-frontier](ckd-screening-frontier/)** — **Preliminary** · NHANES 2011–Aug 2023
+  CKD screening eligibility frontier: diabetes-only flagging misses 51.7% [46.4, 57.0] of high-risk
+  single-measure findings (UACR≥300 or eGFR<45; single-visit ≠ confirmed CKD), a KDIGO-core subset
+  flags 41.8% and captures 88.7% [85.7, 91.2], core-or-age≥55 captures 92.0% at 165 [102, 268]
+  incremental flags per extra case. Diagnosed-only core captures 84.5% [81.4, 87.1]. Preliminary,
+  not peer reviewed, no screening recommendation.
+
 - **[certain-agreements](certain-agreements/)** — **Preliminary** · ClinicalTrials.gov
   Sponsor restrictions on PI publication rights in results-posted trials (2018–2024) are common — and mostly
   filed as "Other": among interventional records with results first posted
@@ -275,7 +282,7 @@ cited alongside any session record when selection is at issue.
 One family, eight packaged members. Start with the bundle for the
 plain-language synthesis, cite the component record (or panel) for any
 analyte-specific number, and read the bundle's nulls panel before quoting
-any of them — it is the falsification check the whole family must carry. 7 of the eight members are Settled and 12 are Preliminary;
+any of them — it is the falsification check the whole family must carry. 7 of the eight members are Settled and 13 are Preliminary;
 attended session is not assigned session in every member.
 Checking recorded per member (2026-12-29): the TSH record's
 `CHANGELOG.md` records both Settled checks (independent re-run +
@@ -295,7 +302,7 @@ record for its numbers. **Panel** means a packaged supporting or methods
 record (here WBC and pulse): its status is whatever its own label says and it is cited
 the same way, but it is presented as supporting context or measurement
 methods rather than as a standalone headline claim. Role is not a status:
-7 member(s) below are Settled and 12 are Preliminary, whatever their role.
+7 member(s) below are Settled and 13 are Preliminary, whatever their role.
 
 Quote a number only with its qualifiers — read the member record first.
 
@@ -376,7 +383,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 28 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 29 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 13 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -506,7 +513,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 28 records (16 Settled, 12 Preliminary);
+They group, explain, or collect the same 29 records (16 Settled, 13 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -518,7 +525,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 28 records for different readers.
+  through the 29 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -659,7 +666,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 28 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 29 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -684,7 +691,8 @@ are under Records above):
 [geriatric-label-insufficiency — detail on this page](#geriatric-label-insufficiency) ·
 [glp1-function-gap — detail on this page](#glp1-function-gap) ·
 [grip-combined-cutoff — detail on this page](#grip-combined-cutoff)
-- [certain-agreements — detail on this page](#certain-agreements)
+- [ckd-screening-frontier — detail on this page](#ckd-screening-frontier) ·
+[certain-agreements — detail on this page](#certain-agreements)
 - [curcumin-meta-unit-audit — detail on this page](#curcumin-meta-unit-audit)
 - [nhanes-weight-identifiability — detail on this page](#nhanes-weight-identifiability)
 - [urine-creatinine-correction-uptake — detail on this page](#urine-creatinine-correction-uptake)
@@ -1063,6 +1071,19 @@ audit are logged in its CHANGELOG, with no promotion logged. No prior
 correction/audit paper was found in searches dated 2026-12-30 — a
 search-bounded statement, not a priority claim.
 
+<a id="ckd-screening-frontier"></a>
+
+### ckd-screening-frontier — Preliminary
+
+[ckd-screening-frontier](ckd-screening-frontier/) — *Preliminary.*
+Pooled NHANES 2011–Aug 2023 (n=28,326, known kidney disease excluded): diabetes-only
+flagging misses 51.7% [46.4, 57.0] of high-risk single-measure findings
+(UACR≥300 or eGFR<45; single-visit ≠ confirmed CKD, persistence unmeasured);
+KDIGO-core subset flags 41.8% [40.6, 43.0], captures 88.7% [85.7, 91.2];
+core-or-age≥55 captures 92.0% at 165 [102, 268] incremental flags per extra
+case. Diagnosed-only core captures 84.5% [81.4, 87.1]. E3 is a lab-criteria-like
+phenotype, not SGLT2 eligibility. Prevalent yield only, no screening recommendation.
+
 <a id="certain-agreements"></a>
 
 ### certain-agreements — Preliminary
@@ -1174,7 +1195,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 28 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 29 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
@@ -1457,6 +1478,7 @@ Why the remaining records are Preliminary today (Settled records keep their limi
   prevalence only, no outcomes. The no-prior-correction statement is
   bounded to searches dated 2026-12-30, not a priority claim.
 
+- **ckd-screening-frontier** — explicitly Preliminary. Pooled frontier with design CIs, diagnosed-only co-primary, treatment-use layer, independent re-run of original analysis exact, claims/novelty and adversarial audits recorded at publish; transient-albuminuria bounds, pre-registered tiers, and external review still owed.
 - **certain-agreements** — explicitly Preliminary. Census with independent re-run exact, claims/novelty audit, hand-coding validation
   (ClinicalTrials.gov API v2, snapshot 2026-12-30) recorded at publish; human second coder and external review still owed, so it cannot be Settled. Limits: registry summary is not contract text; 665 OTHER records have no text; regex shares are keyword mentions, not hand-coded truth; lead-sponsor class is not funder and OTHER sponsor class is heterogeneous; results-posted survivorship and era composition confound trend reading; per-PI variation is invisible (most restrictive agreement). Prevalence and category opacity only — not suppression, censorship, or proof any publication was delayed. No priority claim (2009 poster, Stretton 2016, Chen et al. 2026 precede it).
 
@@ -1537,7 +1559,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 12 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 13 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

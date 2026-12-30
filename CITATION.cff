@@ -271,3 +271,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/qt-torsade-monitoring-language"
     abstract: "Preliminary, December 30, 2026. Documents, not drugs; string absence is not proof monitoring was required or omitted in error. openFDA snapshot 2026-12-29."
+  - type: generic
+    title: "CKD screening eligibility frontier (ckd-screening-frontier/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ckd-screening-frontier"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Pooled NHANES 2011-Aug 2023: diabetes-only flagging misses 51.7% of high-risk single-measure findings (single-visit is not confirmed CKD); diagnosed-only core captures 84.5%. No screening recommendation."
