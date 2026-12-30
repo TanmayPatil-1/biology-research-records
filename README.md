@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 38 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 20 are Preliminary.** Settled means a record has met everything that
+> **17 of 38 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 21 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 34
-records (16 Settled, 22 Preliminary; not peer-reviewed, not clinical guidance;
+records (17 Settled, 21 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-38 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 22 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+38 records: 17 **Settled** (1 core-only, exploratory appendix still Preliminary), 21 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -416,7 +416,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 38 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 20 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 17 of 38 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 20 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -546,7 +546,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 36 records (16 Settled, 22 Preliminary);
+They group, explain, or collect the same 36 records (17 Settled, 21 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -566,7 +566,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 22 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (17 Settled, 21 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -1274,7 +1274,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 38 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 17 of 38 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
