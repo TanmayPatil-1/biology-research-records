@@ -255,3 +255,10 @@ references:
       - family-names: Patil
         given-names: Tanmay
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/urine-creatinine-correction-uptake"
+
+  - type: dataset
+    title: "In most sampled NHANES subsample-domain papers, readers cannot tell which survey weight was used"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/nhanes-weight-identifiability"

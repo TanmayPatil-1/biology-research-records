@@ -1,0 +1,19 @@
+{
+  "eligible": 52,
+  "counts": {
+    "ambiguous_intersection": 3,
+    "explicitly_unweighted": 3,
+    "generic_weighted_only": 25,
+    "identifiably_correct": 9,
+    "none_stated": 11,
+    "wrong_explicit": 1
+  },
+  "percent": {
+    "ambiguous_intersection": 5.8,
+    "explicitly_unweighted": 5.8,
+    "generic_weighted_only": 48.1,
+    "identifiably_correct": 17.3,
+    "none_stated": 21.2,
+    "wrong_explicit": 1.9
+  }
+}

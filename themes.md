@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 25 records (16 Settled, 9 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 26 records (16 Settled, 10 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 23 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 9 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 23 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 10 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -401,3 +401,6 @@ record — not this synthesis — for any specific figure.
 
 
 - [urine-creatinine-correction-uptake](urine-creatinine-correction-uptake/) — Preliminary. 1/33 full primary + 1/33 partial stated urine correction; 2005-06 albuminuria 9.62% raw to 10.08% corrected (+0.457pp SE 0.126). Trend difference is not statistically significant; stated is not done.
+
+
+- [nhanes-weight-identifiability](nhanes-weight-identifiability/) — Preliminary. Only 9/52 (17.3%) identifiably stated the correct weight; 25/52 generic, 11/52 none. Reporting audit only; generic/unstated does not prove wrong, and most papers predate Jan 2026 guidance.
