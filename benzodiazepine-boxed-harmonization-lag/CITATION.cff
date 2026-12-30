@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+title: "Benzodiazepine boxed-warning harmonization lag across US label documents after FDA's 2020 class update [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Census of US prescription label documents for 11 core oral/systemic
+  benzodiazepine generics (openFDA, frozen 2026-12-30; documents, not
+  drugs or patients): harmonized-2020 boxed-warning text in 414/496
+  documents, residue 82/496 (41 no boxed warning, 41 older opioid-only
+  boxed); original packagers 121/126 harmonized, repackager residue
+  77/370, top-4 repackager labelers 62/82 of residue. Anchor: FDA
+  2020-09-23 class Boxed Warning update. Absence is not by itself
+  named-holder noncompliance; dependence language elsewhere in 81/82
+  residue labels; listed NDCs are not dispensing.

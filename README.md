@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.81.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.82.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-136 records — 135 analyses and one synthesis of
+137 records — 136 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 136 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 120 are Preliminary.** Settled means a record has met everything that
+> **16 of 137 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 121 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 135 of the 136 records carry a `CHANGELOG.md` recording fixes and
+> 136 of the 137 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -50,7 +50,7 @@ limits.
 
 ## Start here
 
-New here? Pick a route — every route leads to the same 136 records (16 Settled, 120 Preliminary; not peer-reviewed, not clinical guidance;
+New here? Pick a route — every route leads to the same 137 records (16 Settled, 121 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -62,7 +62,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 136 records with one-line findings](#records), or the
+- Browse [all 137 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -77,7 +77,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-136 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 120 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+137 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 121 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -644,6 +644,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[brfss-scd-wording-break](brfss-scd-wording-break/)** — **Preliminary** · BRFSS subjective cognitive decline module, 2019–2025 (main + split-sample version files)
   Adjacent balanced 2022→2023 (8 jurisdictions) 11.00%→17.67%, +6.68pp (SE 0.57), ratio 1.61; pooled era 2019–22 vs 2023–24 (39 jurisdictions) +5.79pp (0.22), ratio 1.53. Nine unchanged core items barely moved (placebo DiDs +5.88 to +7.48pp); dilution −8.51pp. Measurement break, not a surge — do not trend/pool across 2022→2023 without an era indicator; no universal bridge. Predicted by randomized split-sample; no discovery claim. Mirror lacks OH/OK/NY 2023; canonical CDC rerun owed before Settled.
 
+- **[benzodiazepine-boxed-harmonization-lag](benzodiazepine-boxed-harmonization-lag/)** — **Preliminary** · FDA label documents, boxed-warning propagation
+  Harmonized-2020 boxed text in 414/496 label documents for 11 core benzodiazepine generics (clobazam outside frame); residue 82/496 concentrated in repackager documents (77/370) vs original packagers (5/126), top-4 repackagers 62/82; dependence language elsewhere 81/82; documents not patients, absence not by itself named-holder noncompliance.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -798,7 +801,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 136 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 120 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 137 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 121 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -820,8 +823,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 126 of the 136 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 134 of the 136 records, recording
+  `reproduce.sh`; 127 of the 137 records carry a `requirements.txt`.
+- `CHANGELOG.md` — present in 136 of the 137 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -927,7 +930,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 136 records (16 Settled, 120 Preliminary);
+They group, explain, or collect the same 137 records (16 Settled, 121 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -939,7 +942,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 136 records for different readers.
+  through the 137 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -947,7 +950,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 120 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 121 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -1080,10 +1083,11 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 136 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 120 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 137 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 121 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
+[benzodiazepine-boxed-harmonization-lag — detail on this page](#benzodiazepine-boxed-harmonization-lag) ·
 [ctgov-arm-title-join-cost — detail on this page](#ctgov-arm-title-join-cost) ·
 [levothyroxine-biotin-lag — detail on this page](#levothyroxine-biotin-lag) ·
 [hctz-nmsc-label-lag — detail on this page](#hctz-nmsc-label-lag) ·
@@ -2245,6 +2249,12 @@ No structured allocation, model, masking, or purpose value encodes cluster-rando
 
 [brfss-scd-wording-break](brfss-scd-wording-break/) — *Preliminary.* BRFSS subjective cognitive decline (age 45+) jumped at the 2023 module wording revision: adjacent balanced 2022-2023 (8 jurisdictions) 11.00% to 17.67%, +6.68pp (SE 0.57), ratio 1.61; pooled era 2019-22 vs 2023-24 (39 jurisdictions) +5.79pp (SE 0.22), ratio 1.53; nine unchanged core items barely moved (placebo DiDs +5.88 to +7.48pp); DECIDE-positive among SCD-positive fell 51.67% to 43.16% (-8.51pp), consistent with milder cases captured. Measurement break, not a surge: do not trend or pool across 2022-2023 without an era indicator; no universal bridge factor (state jumps +3.50 to +8.61pp). Wording effect was predicted by a randomized split-sample experiment; no discovery claim. Mirror 2023 version files lack OH/OK/NY; canonical CDC rerun owed before Settled; 2024-2025 same-wording +3.20pp unexplained, do not trend either. Independent fresh-download rerun exact on point estimates (caught and fixed a float32 PSU SE distortion; corrected SEs shipped); reproduce.sh FULL observed. Not peer-reviewed.
 
+<a id="benzodiazepine-boxed-harmonization-lag"></a>
+
+### benzodiazepine-boxed-harmonization-lag — Preliminary
+
+[benzodiazepine-boxed-harmonization-lag](benzodiazepine-boxed-harmonization-lag/) — *Preliminary.* Harmonized-2020 boxed text in 414/496 label documents for 11 core benzodiazepine generics (clobazam outside frame); residue 82/496 concentrated in repackager documents (77/370) vs original packagers (5/126), top-4 repackagers 62/82; dependence language elsewhere 81/82; documents not patients, absence not by itself named-holder noncompliance.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -2263,11 +2273,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 135 of the 136 records carry a `CHANGELOG.md` recording fixes
+  by record: 136 of the 137 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 136 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 120 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 137 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 121 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -2284,7 +2294,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 136 records does not).
+  does not have one yet (currently 1 of the 137 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2634,7 +2644,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 120 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 121 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

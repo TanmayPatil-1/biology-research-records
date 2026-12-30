@@ -1,0 +1,137 @@
+{
+ "record": "benzodiazepine-boxed-harmonization-lag",
+ "status": "Preliminary",
+ "snapshot": "2026-12-30",
+ "aggregates": {
+  "harmonized_2020_boxed_headline": {
+   "numerator": 414,
+   "denominator": 496,
+   "note": "documents not patients; residue split below inseparable"
+  },
+  "residue_total": {
+   "numerator": 82,
+   "denominator": 496,
+   "note": "41 no boxed + 41 boxed without dependence language"
+  },
+  "residue_no_boxed_warning": {
+   "numerator": 41,
+   "denominator": 496,
+   "note": ""
+  },
+  "residue_boxed_without_dependence": {
+   "numerator": 41,
+   "denominator": 496,
+   "note": "older opioid co-use boxed language (2016 tier)"
+  },
+  "original_packager_harmonized": {
+   "numerator": 121,
+   "denominator": 126,
+   "note": "residue 5/126"
+  },
+  "original_packager_residue": {
+   "numerator": 5,
+   "denominator": 126,
+   "note": ""
+  },
+  "repackager_residue": {
+   "numerator": 77,
+   "denominator": 370,
+   "note": "non-original packager SPLs"
+  },
+  "repackager_harmonized_derived": {
+   "numerator": 293,
+   "denominator": 370,
+   "note": "derived: 370-77"
+  },
+  "top4_repackager_share_of_residue": {
+   "numerator": 62,
+   "denominator": 82,
+   "note": "four repackager labelers; template drift framing"
+  },
+  "residue_clonazepam": {
+   "numerator": 24,
+   "denominator": 97,
+   "note": ""
+  },
+  "residue_lorazepam": {
+   "numerator": 21,
+   "denominator": 105,
+   "note": ""
+  },
+  "residue_diazepam": {
+   "numerator": 11,
+   "denominator": 91,
+   "note": ""
+  },
+  "residue_alprazolam": {
+   "numerator": 10,
+   "denominator": 81,
+   "note": ""
+  },
+  "residue_temazepam": {
+   "numerator": 9,
+   "denominator": 55,
+   "note": ""
+  },
+  "residue_chlordiazepoxide": {
+   "numerator": 5,
+   "denominator": 35,
+   "note": ""
+  },
+  "residue_triazolam": {
+   "numerator": 2,
+   "denominator": 10,
+   "note": ""
+  },
+  "residue_clorazepate": {
+   "numerator": 0,
+   "denominator": 12,
+   "note": ""
+  },
+  "residue_oxazepam": {
+   "numerator": 0,
+   "denominator": 6,
+   "note": ""
+  },
+  "residue_estazolam": {
+   "numerator": 0,
+   "denominator": 3,
+   "note": ""
+  },
+  "residue_flurazepam": {
+   "numerator": 0,
+   "denominator": 1,
+   "note": ""
+  },
+  "residue_content_bearing": {
+   "numerator": 81,
+   "denominator": 82,
+   "note": "indications+warnings+contraindications present"
+  },
+  "residue_dependence_language_elsewhere": {
+   "numerator": 81,
+   "denominator": 82,
+   "note": "relocation conceded; boxed prominence is the estimand"
+  },
+  "residue_ndc_listed": {
+   "numerator": 82,
+   "denominator": 82,
+   "note": "product+package NDC in SPL; listed not dispensing"
+  },
+  "residue_effective_2022_2026": {
+   "numerator": 63,
+   "denominator": 82,
+   "note": "2024 alone 35/82"
+  },
+  "excluded_midazolam_harmonized_never_pooled": {
+   "numerator": 2,
+   "denominator": 46,
+   "note": "injectable anesthesia stratum"
+  },
+  "excluded_remimazolam_harmonized_never_pooled": {
+   "numerator": 0,
+   "denominator": 1,
+   "note": "injectable anesthesia stratum"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+Harmonized-2020 boxed warning present, benzodiazepine label documents (frozen 2026-12-30)
+All 11 core generics 414/496
+Original packagers 121/126
+Repackager documents 293/370 (derived)
+Residue 82/496 = 41 no boxed warning + 41 boxed without dependence language.
+Documents, not patients; absence is not by itself named-holder noncompliance.

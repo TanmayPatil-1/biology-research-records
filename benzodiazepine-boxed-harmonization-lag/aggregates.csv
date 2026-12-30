@@ -1,0 +1,27 @@
+stratum,numerator,denominator,note
+harmonized_2020_boxed_headline,414,496,documents not patients; residue split below inseparable
+residue_total,82,496,41 no boxed + 41 boxed without dependence language
+residue_no_boxed_warning,41,496,
+residue_boxed_without_dependence,41,496,older opioid co-use boxed language (2016 tier)
+original_packager_harmonized,121,126,residue 5/126
+original_packager_residue,5,126,
+repackager_residue,77,370,non-original packager SPLs
+repackager_harmonized_derived,293,370,derived: 370-77
+top4_repackager_share_of_residue,62,82,four repackager labelers; template drift framing
+residue_clonazepam,24,97,
+residue_lorazepam,21,105,
+residue_diazepam,11,91,
+residue_alprazolam,10,81,
+residue_temazepam,9,55,
+residue_chlordiazepoxide,5,35,
+residue_triazolam,2,10,
+residue_clorazepate,0,12,
+residue_oxazepam,0,6,
+residue_estazolam,0,3,
+residue_flurazepam,0,1,
+residue_content_bearing,81,82,indications+warnings+contraindications present
+residue_dependence_language_elsewhere,81,82,relocation conceded; boxed prominence is the estimand
+residue_ndc_listed,82,82,product+package NDC in SPL; listed not dispensing
+residue_effective_2022_2026,63,82,2024 alone 35/82
+excluded_midazolam_harmonized_never_pooled,2,46,injectable anesthesia stratum
+excluded_remimazolam_harmonized_never_pooled,0,1,injectable anesthesia stratum
