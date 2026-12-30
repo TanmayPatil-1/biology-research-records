@@ -1,0 +1,14 @@
+ALLOWLIST.txt
+CHANGELOG.md
+DATA_PROVENANCE.md
+LICENSE-CC-BY-4.0
+LICENSE-MIT
+README.md
+code/reproduce.py
+figures/figure_zero_tie_share.png
+reproduce.sh
+requirements.txt
+results/aggregates_counterfactual_2022.csv
+results/aggregates_tie_census_2022.csv
+results/aggregates_uptake_cutoffs.csv
+results/aggregates_vintages.csv

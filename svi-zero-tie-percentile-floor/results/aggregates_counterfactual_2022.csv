@@ -1,0 +1,20 @@
+scope,n_tracts,mean_abs_delta_rpl,crossings_or_changes,pct_of_ranked,population_in_crossing_tracts,up,down,up_population,down_population,net_tracts_above,net_population_above,notes
+overall_quartile_change,83342,0.0154,4545,5.45,17803166,,,,,,,"zero-only midrank counterfactual, exact integer scores"
+overall_quintile_change,83342,0.0154,5847,7.02,22675940,,,,,,,
+overall_decile_change,83342,0.0154,12453,14.94,48579561,,,,,,,
+overall_cross_0.5,83342,0.0154,1654,1.98,6371806,825,829,2815617,3556189,-4,-740572,above cutoff 41675 -> 41671 tracts
+overall_cross_0.5001,83342,0.0154,1652,1.98,6369269,824,828,2816678,3552591,-4,-735913,above cutoff 41667 -> 41663 tracts
+overall_cross_0.6,83342,0.0154,1564,1.88,5966260,780,784,2607496,3358764,-4,-751268,above cutoff 33341 -> 33337 tracts
+overall_cross_0.75,83342,0.0154,1326,1.59,5049637,661,665,2188507,2861130,-4,-672623,above cutoff 20840 -> 20836 tracts
+overall_cross_0.7501,83342,0.0154,1325,1.59,5042209,661,664,2185825,2856384,-3,-670559,above cutoff 20830 -> 20827 tracts
+overall_cross_0.8,83342,0.0154,1233,1.48,4578557,615,618,1969512,2609045,-3,-639533,above cutoff 16672 -> 16669 tracts
+overall_cross_0.9,83342,0.0154,882,1.06,3398000,439,443,1515847,1882153,-4,-366306,above cutoff 8339 -> 8335 tracts
+theme1_cross_0.75,83342,0.0002,10,0.01,,2,8,,,,,
+theme1_cross_0.90,83342,0.0002,2,0.0,,,,,,,,
+theme2_cross_0.75,83342,0.01719,1269,1.52,,632,637,,,,,
+theme2_cross_0.90,83342,0.01719,379,0.45,,,,,,,,
+theme3_cross_0.75,83342,0.00056,59,0.07,,59,0,,,,,
+theme3_cross_0.90,83342,0.00056,0,0.0,,,,,,,,
+theme4_cross_0.75,83342,0.03512,3836,4.6,,1915,1921,,,,,
+theme4_cross_0.90,83342,0.03512,2262,2.71,,,,,,,,
+full_midrank_all_ties_sensitivity,83342,0.01453,4297,5.16,,,,,,,,"quartile change; decile 11760; cross 0.90 = 854; rounded-EP ties, sensitivity only"
