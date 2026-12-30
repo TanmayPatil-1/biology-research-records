@@ -1,0 +1,38 @@
+estimand,numerator,denominator,percent,ci_low,ci_high,note
+p_only_all_p_bearing,50001,145564,34.35,34.11,34.59,"permitted route (42 CFR 11.48); interventional results first posted 2018-2025; snapshot 2026-12-30"
+no_ci_all_p_bearing,59312,145564,40.75,40.49,41.00,
+ci_without_estimate,0,145564,0.00,,,0 observed in this census; no-estimate set equals p-only set in this snapshot
+p_only_clean_broad,28480,100805,28.25,27.98,28.53,"primary/secondary >=2 groups NI type not NON_INFERIORITY/EQUIVALENCE/OTHER non-descriptive"
+p_only_clean_strict,7070,18834,37.54,36.85,38.23,"primary >=2 groups SUPERIORITY"
+p_only_primary,14210,33695,42.17,41.65,42.70,
+p_only_clean_primary,,,37.38,,,"percent as reported in census; denominator not in frozen package"
+p_only_clean_secondary,,,25.96,,,"percent as reported in census; denominator not in frozen package"
+p_only_excluded_from_clean,21521,44759,48.08,,,
+trials_any_p_only,6023,43605,13.81,,,
+trials_any_clean_p_only_of_any_clean,3647,8292,43.98,,,
+trials_primary_p_only_of_all,4584,43605,10.51,,,
+p_only_clean_other_sponsor,13785,25293,54.50,,,"descriptive only; never a quality ranking"
+p_only_clean_nih_sponsor,1036,2069,50.07,,,"descriptive only"
+p_only_clean_fed_sponsor,,,39.67,,,"percent as reported; descriptive only"
+p_only_clean_network_sponsor,,,41.94,,,"percent as reported; descriptive only"
+p_only_clean_industry_sponsor,12463,70653,17.64,,,"NA-phase INDUSTRY ~50.3% exception disclosed"
+standardized_other_clean_percent,,,49.21,,,"direct standardization to all-sponsor clean-broad phase x status x size; descriptive only; corrected from 49.36"
+standardized_industry_clean_percent,,,23.52,,,"difference vs OTHER 25.70pp; corrected from 23.33/26.03"
+na_phase_other_clean_percent,,,52.6,,,"NA-phase parity exception"
+na_phase_industry_clean_percent,,,50.3,,,"NA-phase parity exception"
+era_clean_2018_19_percent,,,31.11,,,"descriptive only; no causal era claim"
+era_clean_2020_21_percent,,,21.82,,,"descriptive only; no causal era claim"
+era_clean_2022_23_percent,,,28.04,,,"descriptive only; no causal era claim"
+era_clean_2024_25_percent,,,34.29,,,"descriptive only; no causal era claim"
+phase_na_clean_percent,,,51.20,,,
+phase4_clean_percent,,,48.45,,,
+phase1_clean_percent,,,36.08,,,
+phase2_clean_percent,,,23.62,,,
+phase3_clean_percent,,,15.64,,,
+size_lt100_clean_percent,,,49.49,,,
+size_100_499_clean_percent,,,24.08,,,
+size_ge500_clean_percent,,,15.31,,,
+derivability_exact_classifier,1184,3171,37.3,35.7,39.0,"hand-adjusted exact ~27%; report both"
+derivability_approximate_classifier,1674,3171,52.8,51.1,54.5,"hand-adjusted ~57%"
+derivability_not_derivable_classifier,313,3171,9.9,8.9,11.0,"hand-adjusted ~16%"
+hand_validation_free_text_values,0,60,0.0,,,"free-text check: no estimate/CI values in checked text fields (sample check)"

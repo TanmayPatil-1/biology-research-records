@@ -1,0 +1,37 @@
+estimand,numerator,denominator,percent,note
+p_only_all_fresh_either_def,49979,145564,34.33,"estimate present if paramType OR paramValue; CI if either limit"
+p_only_all_packaged_def,50001,145564,34.35,"estimate present iff paramType AND paramValue; CI iff both limits; exact package match"
+clean_broad_V0,28468,100805,28.24,"package 28480/100805=28.25 under packaged def (+12)"
+clean_minus_legacy_V1,26530,91370,29.04,"excl SUPERIORITY_OR_OTHER and SUPERIORITY_OR_OTHER_LEGACY"
+clean_superiority_only_V2,26489,91158,29.06,"also excl NON_INFERIORITY_OR_EQUIVALENCE(_LEGACY); no ABSENT NI type exists"
+clean_strict_V4_primary_superiority,7062,18834,37.50,"package 7070 under packaged def (+8)"
+clean_broad_exactly2_V5,25855,97230,26.59,"omnibus >2 groups excluded"
+hardclean_V6_superiority_exactly2,24068,87798,27.41,
+primary_clean_V2,7062,18834,37.50,
+secondary_clean_V2,19427,72324,26.86,
+primary_all_p_bearing,14197,33695,42.13,
+secondary_all_p_bearing,34054,107555,31.66,
+legacy_frame_p_only,1938,9435,20.54,"SUPERIORITY_OR_OTHER(_LEGACY) in prim/sec >=2 nondescriptive frame; 6.8% of clean numerator"
+ni_frame_p_only,562,1986,28.30,"NON_INFERIORITY excluded from clean"
+equivalence_frame_p_only,1271,3289,38.64,"EQUIVALENCE excluded from clean"
+other_ni_frame_p_only,7198,18279,39.38,"OTHER NI type excluded from clean"
+frame_any_ni_type,37499,124359,30.15,"prim/sec >=2 nondescriptive any NI type"
+clean_other_V0,13776,25293,54.47,
+clean_industry_V0,12460,70653,17.64,
+clean_other_V2,13145,24360,53.96,
+clean_industry_V2,11147,62083,17.95,
+clean_other_V6,11169,21740,51.38,
+clean_industry_V6,10882,61641,17.65,
+standardized_diff_V0_pp,,,25.82,"OTHER 49.02 vs INDUSTRY 23.20 phase x status x size pooled OTHER+INDUSTRY; package corrected to 25.70 headline convention"
+standardized_diff_V2_pp,,,24.17,"OTHER 48.14 vs INDUSTRY 23.97"
+standardized_diff_V6_pp,,,23.26,"OTHER 46.42 vs INDUSTRY 23.16"
+freetext_numeric_pattern_clean_ponly,21,28468,0.07,"regex upper bound attached fields; mentions only 1111/28468=3.90%"
+freetext_values_hand_fresh,0,60,0.00,"hash sample; Wilson upper 6.0%"
+derivability_hand_fresh_exact,9,60,15.00,"strict class-mapping rules; Wilson 8.1-26.1"
+derivability_hand_fresh_approximate,42,60,70.00,
+derivability_hand_fresh_not,9,60,15.00,
+clean_ponly_significant_rate,8556,39227,21.81,"p<0.05 determinable"
+clean_ponly_nonsignificant_rate,19854,61434,32.32,
+trials_clean_ponly_of_clean_pb,3647,8292,43.98,"exact package match"
+trials_any_clean_ponly_other,2025,3306,61.25,"per-trial gradient; descriptive only"
+trials_any_clean_ponly_industry,1313,4421,29.70,"per-trial gradient; descriptive only"

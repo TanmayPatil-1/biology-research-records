@@ -1,0 +1,7 @@
+estimand,numerator,denominator,percent,note
+derivability_hand_fresh_exact,9,60,15.00,"fresh hash sample strict class-mapping; original hand ~27%; exact pinned ~15-27%"
+derivability_hand_fresh_approximate,42,60,70.00,"original hand ~57%"
+derivability_hand_fresh_not_derivable,9,60,15.00,"original hand ~16%; robust"
+free_text_values_hand_fresh,0,60,0.00,"checked text fields; sample check not census proof"
+free_text_numeric_pattern_clean_ponly,21,28468,0.07,"census regex upper bound; mentions only 3.90%"
+legacy_in_hand_fresh,4,60,6.67,"SUPERIORITY_OR_OTHER(_LEGACY) in fresh sample"

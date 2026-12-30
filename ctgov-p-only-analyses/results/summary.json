@@ -1,0 +1,129 @@
+{
+ "analyses": 179855,
+ "derivability_sample_clean_broad_p_only": {
+  "classifier_percent": {
+   "approximate": 52.8,
+   "exact": 37.3,
+   "not_derivable": 9.9
+  },
+  "free_text_estimate_or_ci_values": "0/60",
+  "hand_adjusted_percent_approx": {
+   "approximate": 57,
+   "exact": 27,
+   "not_derivable": 16
+  },
+  "hand_validation_n": 60,
+  "n": 3171,
+  "note": "Report classifier and hand-adjusted together; never quote classifier-exact alone."
+ },
+ "era_clean_broad_percent_descriptive_only_no_causal_claim": {
+  "2018-19": 31.11,
+  "2020-21": 21.82,
+  "2022-23": 28.04,
+  "2024-25": 34.29
+ },
+ "headline": {
+  "ci_without_estimate": {
+   "denominator": 145564,
+   "note": "0 observed in this census; no-estimate set equals p-only set in this snapshot",
+   "numerator": 0,
+   "percent": 0.0
+  },
+  "no_ci_all_p_bearing": {
+   "denominator": 145564,
+   "numerator": 59312,
+   "percent": 40.75,
+   "wilson95": [
+    40.49,
+    41.0
+   ]
+  },
+  "p_only_all_p_bearing": {
+   "denominator": 145564,
+   "numerator": 50001,
+   "percent": 34.35,
+   "wilson95": [
+    34.11,
+    34.59
+   ]
+  },
+  "p_only_clean_broad": {
+   "definition": "primary/secondary, >=2 groups, NI type not NON_INFERIORITY/EQUIVALENCE/OTHER, non-descriptive method",
+   "denominator": 100805,
+   "numerator": 28480,
+   "percent": 28.25,
+   "wilson95": [
+    27.98,
+    28.53
+   ]
+  },
+  "p_only_clean_strict": {
+   "definition": "primary, >=2 groups, SUPERIORITY",
+   "denominator": 18834,
+   "numerator": 7070,
+   "percent": 37.54,
+   "wilson95": [
+    36.85,
+    38.23
+   ]
+  },
+  "p_only_primary": {
+   "denominator": 33695,
+   "numerator": 14210,
+   "percent": 42.17,
+   "wilson95": [
+    41.65,
+    42.7
+   ]
+  },
+  "trials_any_p_only": {
+   "denominator": 43605,
+   "numerator": 6023,
+   "percent": 13.81
+  }
+ },
+ "intervals_note": "Wilson 95% intervals are descriptive; analysis rows within trials are clustered, not cluster-adjusted.",
+ "outcome_measures": 388924,
+ "p_bearing_analyses": 145564,
+ "pending_gates": [
+  "cluster-adjusted uncertainty",
+  "per-trial-weighted sponsor gradient",
+  "reproducible derivability classifier + hand trace with seed/list",
+  "fresh-environment end-to-end rerun of shipped reproduce code"
+ ],
+ "qualifier": "P-only is expressly permitted for applicable clinical trials' primary/secondary required analyses under 42 CFR 11.48(a)(3)(v)(B)(2) (p-value + procedure, or estimation parameter + estimated value + CI if calculated); census universe is broader, so p-only by itself is not evidence of non-compliance. Completeness/reader-burden gap only. Trial-level: 13.81% of trials have >=1 p-only row; rows cluster within trials. Quote headline numbers only with this qualifier.",
+ "record": "ctgov-p-only-analyses",
+ "sensitivities": "results/sensitivities.csv",
+ "snapshot": "2026-12-30",
+ "source": "ClinicalTrials.gov API v2 (public)",
+ "sponsor_clean_broad_descriptive_only_not_a_quality_ranking": {
+  "INDUSTRY": {
+   "denominator": 70653,
+   "numerator": 12463,
+   "percent": 17.64
+  },
+  "NIH": {
+   "denominator": 2069,
+   "numerator": 1036,
+   "percent": 50.07
+  },
+  "OTHER": {
+   "denominator": 25293,
+   "numerator": 13785,
+   "percent": 54.5
+  },
+  "na_phase_exception_percent": {
+   "INDUSTRY": 50.3,
+   "OTHER": 52.6
+  },
+  "standardized_phase_status_size_percent": {
+   "INDUSTRY": 23.52,
+   "OTHER": 49.21,
+   "convention": "direct standardization to all-sponsor clean-broad phase x status x size distribution; corrected from non-reproducing 49.36/23.33/26.03",
+   "difference_pp": 25.7
+  }
+ },
+ "status": "Preliminary",
+ "trials": 43605,
+ "universe": "Interventional, HasResults=true, results first posted 2018-01-01..2025-12-31; records as currently posted (later updates included)"
+}
