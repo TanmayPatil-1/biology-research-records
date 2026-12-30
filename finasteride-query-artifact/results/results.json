@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "source": "openFDA drug/event (FAERS)",
+  "snapshot_last_updated": "2026-10-28",
+  "broad_retrieval_query": "patient.drug.medicinalproduct:FINASTERIDE AND (patient.drug.drugadministrationroute:\"061\" OR patient.drug.drugadministrationroute:\"003\" OR patient.drug.drugadministrationroute:\"062\") AND receivedate:[20190101 TO 20261231]",
+  "broad_superset_n": 1671,
+  "date_basis": "receivedate (date FDA received the report)",
+  "route_codes": {
+   "061": "topical",
+   "003": "cutaneous",
+   "062": "transdermal",
+   "048": "oral"
+  },
+  "suspect_role": "drugcharacterization=\"1\"",
+  "aggregates_only": true
+ },
+ "mention_level_count_queries": {
+  "naive061_2019_2024": {
+   "search": "patient.drug.medicinalproduct:FINASTERIDE AND patient.drug.drugadministrationroute:\"061\" AND receivedate:[20190101 TO 20241231]",
+   "total": 749,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct%3AFINASTERIDE+AND+patient.drug.drugadministrationroute%3A%22061%22+AND+receivedate%3A%5B20190101+TO+20241231%5D&limit=1"
+  },
+  "naive061_plus_suspect_mention_2019_2024": {
+   "search": "patient.drug.medicinalproduct:FINASTERIDE AND patient.drug.drugadministrationroute:\"061\" AND patient.drug.drugcharacterization:\"1\" AND receivedate:[20190101 TO 20241231]",
+   "total": 749,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct%3AFINASTERIDE+AND+patient.drug.drugadministrationroute%3A%22061%22+AND+patient.drug.drugcharacterization%3A%221%22+AND+receivedate%3A%5B20190101+TO+20241231%5D&limit=1"
+  },
+  "activesubstance061_2019_2024": {
+   "search": "patient.drug.activesubstance.activesubstancename:FINASTERIDE AND patient.drug.drugadministrationroute:\"061\" AND receivedate:[20190101 TO 20241231]",
+   "total": 851,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.activesubstance.activesubstancename%3AFINASTERIDE+AND+patient.drug.drugadministrationroute%3A%22061%22+AND+receivedate%3A%5B20190101+TO+20241231%5D&limit=1"
+  },
+  "openfda_generic061_2019_2024": {
+   "search": "patient.drug.openfda.generic_name:FINASTERIDE AND patient.drug.drugadministrationroute:\"061\" AND receivedate:[20190101 TO 20241231]",
+   "total": 817,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.openfda.generic_name%3AFINASTERIDE+AND+patient.drug.drugadministrationroute%3A%22061%22+AND+receivedate%3A%5B20190101+TO+20241231%5D&limit=1"
+  },
+  "broad_routes_2019_2024": {
+   "search": "patient.drug.medicinalproduct:FINASTERIDE AND (patient.drug.drugadministrationroute:\"061\" OR patient.drug.drugadministrationroute:\"003\" OR patient.drug.drugadministrationroute:\"062\") AND receivedate:[20190101 TO 20241231]",
+   "total": 938,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct%3AFINASTERIDE+AND+%28patient.drug.drugadministrationroute%3A%22061%22+OR+patient.drug.drugadministrationroute%3A%22003%22+OR+patient.drug.drugadministrationroute%3A%22062%22%29+AND+receivedate%3A%5B20190101+TO+20241231%5D&limit=1"
+  },
+  "naive061_2025": {
+   "search": "patient.drug.medicinalproduct:FINASTERIDE AND patient.drug.drugadministrationroute:\"061\" AND receivedate:[20250101 TO 20251231]",
+   "total": 144,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct%3AFINASTERIDE+AND+patient.drug.drugadministrationroute%3A%22061%22+AND+receivedate%3A%5B20250101+TO+20251231%5D&limit=1"
+  },
+  "naive061_2026": {
+   "search": "patient.drug.medicinalproduct:FINASTERIDE AND patient.drug.drugadministrationroute:\"061\" AND receivedate:[20260101 TO 20261231]",
+   "total": 569,
+   "last_updated": "2026-10-28",
+   "url": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct%3AFINASTERIDE+AND+patient.drug.drugadministrationroute%3A%22061%22+AND+receivedate%3A%5B20260101+TO+20261231%5D&limit=1"
+  }
+ },
+ "headline_2019_2024": {
+  "naive061_n": 749,
+  "decomposition_route061": {
+   "contaminant_no_topical_finasteride_entry": 678,
+   "suspect_topical_same_entry": 61,
+   "nonsuspect_topical_same_entry": 10
+  },
+  "contaminant_share_pct": 90.5,
+  "inflation_naive_over_suspect061": 12.3,
+  "suspect_broad_routes_n": 66,
+  "suspect61_primarysourcecountry": {
+   "US": 28,
+   "GB": 13,
+   "EU": 10,
+   "IT": 3,
+   "None": 2,
+   "JP": 2,
+   "FR": 2,
+   "CA": 1
+  },
+  "suspect_broad_primarysourcecountry": {
+   "US": 30,
+   "GB": 13,
+   "EU": 10,
+   "IT": 5,
+   "None": 2,
+   "JP": 2,
+   "FR": 2,
+   "CA": 1,
+   "ES": 1
+  },
+  "suspect61_occurcountry": {
+   "None": 31,
+   "GB": 13,
+   "EU": 9,
+   "IT": 3,
+   "US": 2,
+   "FR": 2,
+   "CA": 1
+  },
+  "suspect61_sex": {
+   "1": 55,
+   "None": 4,
+   "2": 2
+  },
+  "suspect61_reporter_qualification": {
+   "5": 48,
+   "1": 10,
+   "2": 2,
+   "3": 1
+  },
+  "us_ladder": {
+   "naive061": 749,
+   "suspect_topical061_same_entry": 61,
+   "of_which_primarysource_US": 28
+  }
+ },
+ "contaminant_anatomy_2019_2024": {
+  "n": 678,
+  "finasteride_no_suspect_entry": 541,
+  "finasteride_oral_route048_entry": 314,
+  "topical_minoxidil_entry": 220,
+  "topical_ketoconazole_entry": 33,
+  "topical_clobetasol_entry": 23,
+  "topical_diclofenac_entry": 30,
+  "topical_flumist_entry": 17
+ },
+ "negative_control_application_site_2019_2024": {
+  "suspect_broad": {
+   "n_with": 0,
+   "n": 66
+  },
+  "contaminant": {
+   "n_with": 118,
+   "n": 678
+  }
+ },
+ "yearly": [
+  {
+   "year_received": 2019,
+   "naive061_n": 97,
+   "suspect061": 2,
+   "nonsuspect061": 0,
+   "contaminant": 95,
+   "suspect_broad_routes": 2,
+   "max_receivedate": "20191231"
+  },
+  {
+   "year_received": 2020,
+   "naive061_n": 130,
+   "suspect061": 6,
+   "nonsuspect061": 3,
+   "contaminant": 121,
+   "suspect_broad_routes": 6,
+   "max_receivedate": "20201231"
+  },
+  {
+   "year_received": 2021,
+   "naive061_n": 130,
+   "suspect061": 0,
+   "nonsuspect061": 1,
+   "contaminant": 129,
+   "suspect_broad_routes": 0,
+   "max_receivedate": "20211220"
+  },
+  {
+   "year_received": 2022,
+   "naive061_n": 121,
+   "suspect061": 13,
+   "nonsuspect061": 1,
+   "contaminant": 107,
+   "suspect_broad_routes": 13,
+   "max_receivedate": "20221227"
+  },
+  {
+   "year_received": 2023,
+   "naive061_n": 135,
+   "suspect061": 20,
+   "nonsuspect061": 3,
+   "contaminant": 112,
+   "suspect_broad_routes": 22,
+   "max_receivedate": "20231219"
+  },
+  {
+   "year_received": 2024,
+   "naive061_n": 136,
+   "suspect061": 20,
+   "nonsuspect061": 2,
+   "contaminant": 114,
+   "suspect_broad_routes": 23,
+   "max_receivedate": "20241231"
+  },
+  {
+   "year_received": 2025,
+   "naive061_n": 144,
+   "suspect061": 44,
+   "nonsuspect061": 16,
+   "contaminant": 84,
+   "suspect_broad_routes": 44,
+   "max_receivedate": "20251231"
+  },
+  {
+   "year_received": 2026,
+   "naive061_n": 569,
+   "suspect061": 143,
+   "nonsuspect061": 58,
+   "contaminant": 368,
+   "suspect_broad_routes": 144,
+   "max_receivedate": "20260930"
+  }
+ ],
+ "periods_broad_suspect": {
+  "2019_2024": {
+   "n": 66,
+   "fingerprint_unique": 53,
+   "fingerprint_excess": 13,
+   "largest_fingerprint_cluster": 5,
+   "fingerprint_age_reaction_unique": 52,
+   "fingerprint_age_reaction_excess": 14,
+   "largest_age_reaction_cluster": 7,
+   "clean_screen_n": 51,
+   "clean_screen_primarysource_US": 27,
+   "primarysourcecountry_top": {
+    "US": 30,
+    "GB": 13,
+    "EU": 10,
+    "IT": 5,
+    "None": 2,
+    "JP": 2
+   },
+   "reporter_qualification": {
+    "5": 53,
+    "1": 10,
+    "2": 2,
+    "3": 1
+   }
+  },
+  "2025_pre_alert": {
+   "n": 13,
+   "fingerprint_unique": 12,
+   "fingerprint_excess": 1,
+   "largest_fingerprint_cluster": 2,
+   "fingerprint_age_reaction_unique": 12,
+   "fingerprint_age_reaction_excess": 1,
+   "largest_age_reaction_cluster": 2,
+   "clean_screen_n": 8,
+   "clean_screen_primarysource_US": 6,
+   "primarysourcecountry_top": {
+    "US": 8,
+    "GB": 2,
+    "AU": 1,
+    "None": 1,
+    "FR": 1
+   },
+   "reporter_qualification": {
+    "5": 9,
+    "1": 3,
+    "2": 1
+   }
+  },
+  "2025_post_alert": {
+   "n": 31,
+   "fingerprint_unique": 30,
+   "fingerprint_excess": 1,
+   "largest_fingerprint_cluster": 2,
+   "fingerprint_age_reaction_unique": 30,
+   "fingerprint_age_reaction_excess": 1,
+   "largest_age_reaction_cluster": 2,
+   "clean_screen_n": 19,
+   "clean_screen_primarysource_US": 10,
+   "primarysourcecountry_top": {
+    "US": 11,
+    "EU": 11,
+    "GB": 6,
+    "NL": 1,
+    "CA": 1,
+    "CN": 1
+   },
+   "reporter_qualification": {
+    "5": 21,
+    "2": 4,
+    "3": 3,
+    "1": 2,
+    "None": 1
+   }
+  },
+  "2026": {
+   "n": 144,
+   "fingerprint_unique": 98,
+   "fingerprint_excess": 46,
+   "largest_fingerprint_cluster": 14,
+   "fingerprint_age_reaction_unique": 93,
+   "fingerprint_age_reaction_excess": 51,
+   "largest_age_reaction_cluster": 16,
+   "clean_screen_n": 66,
+   "clean_screen_primarysource_US": 14,
+   "primarysourcecountry_top": {
+    "EU": 61,
+    "US": 36,
+    "GB": 21,
+    "None": 12,
+    "JP": 8,
+    "CN": 6
+   },
+   "reporter_qualification": {
+    "5": 65,
+    "1": 46,
+    "2": 21,
+    "3": 12
+   }
+  }
+ },
+ "2025_pre_alert_naive061": {
+  "n": 38,
+  "decomposition_route061": {
+   "contaminant_no_topical_finasteride_entry": 22,
+   "suspect_topical_same_entry": 13,
+   "nonsuspect_topical_same_entry": 3
+  }
+ },
+ "2025_post_alert_naive061": {
+  "n": 106,
+  "decomposition_route061": {
+   "suspect_topical_same_entry": 31,
+   "contaminant_no_topical_finasteride_entry": 62,
+   "nonsuspect_topical_same_entry": 13
+  }
+ },
+ "contaminant_anatomy_2026": {
+  "n": 368,
+  "finasteride_no_suspect_entry": 341,
+  "topical_minoxidil_entry": 14,
+  "top_topical_route061_entry_names": {
+   "NUPLAZID": 112,
+   "JAKAFI": 29,
+   "BRINSUPRI": 21,
+   "MINOXIDIL": 14,
+   "ACALABRUTINIB": 11,
+   "FIRDAPSE": 7,
+   "DAPAGLIFLOZIN": 7,
+   "VOQUEZNA": 6,
+   "OXAZEPAM": 6,
+   "ADEMPAS": 5,
+   "REVUFORJ": 5,
+   "FUROSEMIDE": 5
+  },
+  "top_sender_organizations": {
+   "ACADIA PHARMACEUTICALS": 113,
+   "INCYTE": 29,
+   "INSMED": 21,
+   "ALEXION PHARMACEUTICALS": 17,
+   "BAYER": 12,
+   "SANOFI AVENTIS": 12,
+   "AUROBINDO": 11,
+   "MYLAN": 10
+  }
+ },
+ "duplicates_2026": {
+  "largest_identical_reaction_set_n": 16,
+  "completed_suicide_reports": 12,
+  "completed_suicide_fingerprint_unique": 8,
+  "received_2026_09_15_broad_suspect_n": 11,
+  "received_2026_09_15_senders": {
+   "ORGANON": 11
+  }
+ }
+}

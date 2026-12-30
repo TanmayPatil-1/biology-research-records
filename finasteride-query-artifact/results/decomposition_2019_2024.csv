@@ -1,0 +1,4 @@
+stratum,n,share_of_naive061_pct,definition
+contaminant_no_topical_finasteride_entry,678,90.5,no finasteride entry with route 061 (route 061 belongs to another drug entry)
+suspect_topical_same_entry,61,8.1,one drug entry: finasteride in medicinalproduct AND route 061 AND drugcharacterization=1
+nonsuspect_topical_same_entry,10,1.3,"finasteride entry with route 061, none suspect"

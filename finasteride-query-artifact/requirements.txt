@@ -1,0 +1,2 @@
+# No third-party dependencies: stdlib-only Python >=3.9 (urllib/json/csv).
+# Figure generation is also stdlib-only (hand-written SVG).
