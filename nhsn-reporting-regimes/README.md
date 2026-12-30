@@ -23,6 +23,7 @@ Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); 
 - [AI-use disclosure](#ai-use-disclosure)
 - [License](#license)
 - [Repository layout](#repository-layout)
+- [Appendix: who kept reporting?](appendix-who-kept-reporting/README.md)
 
 ## Plain-language summary
 
@@ -79,6 +80,11 @@ RSV weekly values at the boundary: headline rate 0.14 (week ending 2024-10-26, 4
 - **Week-to-week elasticity** in the voluntary period: slope of Δlog(headline rate) on Δlog(% reporting) is 0.68 for COVID-19 (r=0.73, 25 week-pairs) and 0.68 for influenza (r=0.64) — headline moves track reporting moves week to week, not only at the boundaries. (In mandated periods reporting barely moves, so this slope is unstable there and is not headlined.)
 - **State-level exposure (2026 file):** in `vdzy-6i9v` (weeks ending 2026-04-18–2026-12-19), of 1,848 non-USA jurisdiction-weeks with a reported % reporting, the median is 79.8%, **50.5% are below CDC's 80% flag threshold** and 5.1% below 50%. (168 further jurisdiction-weeks — the first three weeks for every jurisdiction — carry no % reporting at all and are excluded from those shares.)
 - **Two official files, two vintages.** Over the 33 USA weeks where both files carry % reporting (2026-05-09–2026-12-19), median % reporting is 79.6% in `vdzy-6i9v` vs 88.4% in `ua7e-t2fy`, with the same implied roster (~5,758) in both. `vdzy-6i9v` states it is not revised or backfilled; `ua7e-t2fy` is revised as late reports arrive. The gap is reporting vintage (hospitals counted by publication cutoff), not a different denominator definition — do not mix the two % series.
+
+
+### Appendix: who kept reporting (selection audit)
+
+[Appendix](appendix-who-kept-reporting/README.md) — Preliminary appendix, 2026-12-30. 2024 voluntary-period retention varied 0.00-0.97 across 52 jurisdictions (median 0.36, IQR 0.24-0.54; era-median count ratio, aggregates cannot show individual hospitals persisted) while reporter size barely changed (beds/reporting hospital +3.8%; median jurisdiction ratio 0.99). Applying the host record's single national rescale factor to an individual jurisdiction's series would misstate it in opposite directions at the extremes; rescale is a scenario, not a corrected rate; no corrected rate estimated; reporting regime is not disease burden. Mandated-era placebo steps <=0.62%. Status does not transfer between appendix and host.
 
 ## Estimands and methods
 

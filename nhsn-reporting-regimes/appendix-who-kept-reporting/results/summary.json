@@ -1,0 +1,353 @@
+{
+ "pull_date": "2026-12-30",
+ "source": "CDC Socrata ua7e-t2fy",
+ "sha256_of_pull": "079a0eabda50b5fa12b1eb2939f6c36053abcaaea98d1e5c419669c047c8529b",
+ "n_rows": 10452,
+ "jurisdictions": [
+  "AK",
+  "AL",
+  "AR",
+  "AS",
+  "AZ",
+  "CA",
+  "CO",
+  "CT",
+  "DC",
+  "DE",
+  "FL",
+  "GA",
+  "GU",
+  "HI",
+  "IA",
+  "ID",
+  "IL",
+  "IN",
+  "KS",
+  "KY",
+  "LA",
+  "MA",
+  "MD",
+  "ME",
+  "MI",
+  "MN",
+  "MO",
+  "MP",
+  "MS",
+  "MT",
+  "NC",
+  "ND",
+  "NE",
+  "NH",
+  "NJ",
+  "NM",
+  "NV",
+  "NY",
+  "OH",
+  "OK",
+  "OR",
+  "PA",
+  "PR",
+  "RI",
+  "Region 1",
+  "Region 10",
+  "Region 2",
+  "Region 3",
+  "Region 4",
+  "Region 5",
+  "Region 6",
+  "Region 7",
+  "Region 8",
+  "Region 9",
+  "SC",
+  "SD",
+  "TN",
+  "TX",
+  "USA",
+  "UT",
+  "VA",
+  "VI",
+  "VT",
+  "WA",
+  "WI",
+  "WV",
+  "WY"
+ ],
+ "usa_era_medians": {
+  "mandated_pre": {
+   "weeks": 17,
+   "beds_reporting": 5386.0,
+   "covid_adm_reporting": 5387.0,
+   "flu_adm_reporting": 5387.0,
+   "rsv_adm_reporting": 464.0,
+   "beds_occ_reporting": 5386.0,
+   "inpt_beds_per_reporting_hosp": 128.4086764432894,
+   "icu_beds_per_reporting_hosp": 18.242609987005753,
+   "ped_bed_share": 0.05445842913836668,
+   "pct_beds_occupied": 76.69,
+   "total_inpt_beds_reported": 690872.55,
+   "covid_adm_per_reporting_hosp": 3.1800631149062557,
+   "covid_per100k": 5.08,
+   "flu_adm_per_reporting_hosp": 2.0014850566177835,
+   "flu_per100k": 3.19,
+   "rsv_adm_per_reporting_hosp": 0.2349137931034483,
+   "rsv_per100k": 0.03
+  },
+  "voluntary": {
+   "weeks": 25,
+   "beds_reporting": 2006.0,
+   "covid_adm_reporting": 1950.0,
+   "flu_adm_reporting": 1944.0,
+   "rsv_adm_reporting": 327.0,
+   "beds_occ_reporting": 2009.0,
+   "inpt_beds_per_reporting_hosp": 133.26265681003585,
+   "icu_beds_per_reporting_hosp": 18.90686116700201,
+   "ped_bed_share": 0.05826601410967336,
+   "pct_beds_occupied": 74.06,
+   "total_inpt_beds_reported": 268273.42,
+   "covid_adm_per_reporting_hosp": 2.3887832699619773,
+   "covid_per100k": 1.49,
+   "flu_adm_per_reporting_hosp": 0.1683377308707124,
+   "flu_per100k": 0.1,
+   "rsv_adm_per_reporting_hosp": 0.015479876160990712,
+   "rsv_per100k": 0.0
+  },
+  "mandated_post": {
+   "weeks": 16,
+   "beds_reporting": 5322.5,
+   "covid_adm_reporting": 5377.0,
+   "flu_adm_reporting": 5377.0,
+   "rsv_adm_reporting": 5376.5,
+   "beds_occ_reporting": 5322.5,
+   "inpt_beds_per_reporting_hosp": 140.12418656478178,
+   "icu_beds_per_reporting_hosp": 20.502130125867385,
+   "ped_bed_share": 0.10799925276594538,
+   "pct_beds_occupied": 74.93,
+   "total_inpt_beds_reported": 743980.0,
+   "covid_adm_per_reporting_hosp": 2.2504327771918264,
+   "covid_per100k": 3.505,
+   "flu_adm_per_reporting_hosp": 5.600382569613168,
+   "flu_per100k": 8.96,
+   "rsv_adm_per_reporting_hosp": 1.6518561464990036,
+   "rsv_per100k": 2.64
+  }
+ },
+ "cliff_rebound_pct": {
+  "beds_reporting": {
+   "cliff_pre_to_vol": -62.755291496472346,
+   "rebound_vol_to_post": 165.32901296111663
+  },
+  "covid_adm_reporting": {
+   "cliff_pre_to_vol": -63.8017449415259,
+   "rebound_vol_to_post": 175.74358974358972
+  },
+  "flu_adm_reporting": {
+   "cliff_pre_to_vol": -63.91312418785966,
+   "rebound_vol_to_post": 176.59465020576133
+  },
+  "rsv_adm_reporting": {
+   "cliff_pre_to_vol": -29.525862068965512,
+   "rebound_vol_to_post": 1544.1896024464831
+  },
+  "beds_occ_reporting": {
+   "cliff_pre_to_vol": -62.69959153360565,
+   "rebound_vol_to_post": 164.93280238924837
+  }
+ },
+ "selection_pct_vol_vs_pre": {
+  "inpt_beds_per_reporting_hosp": 3.780103106109167,
+  "icu_beds_per_reporting_hosp": 3.641206935133745,
+  "ped_bed_share": 6.991727509496193,
+  "pct_beds_occupied": -3.4293910548963247,
+  "total_inpt_beds_reported": -61.168898663002324
+ },
+ "selection_pct_post_vs_vol": {
+  "inpt_beds_per_reporting_hosp": 5.148876601287444,
+  "icu_beds_per_reporting_hosp": 8.437513476058012,
+  "ped_bed_share": 85.35548452423704,
+  "pct_beds_occupied": 1.1747231974075234
+ },
+ "bed_retention_vol": 0.3883110133699768,
+ "hosp_retention_vol": 0.3724470850352766,
+ "state_retention": {
+  "n_jurisdictions_pre_ge5": 52,
+  "median": 0.3605859590934218,
+  "q1": 0.24378109452736318,
+  "q3": 0.5445544554455446,
+  "min": 0.0,
+  "max": 0.96875,
+  "n_lt_25pct": 15,
+  "n_gt_75pct": 6,
+  "lowest": [
+   {
+    "jurisdiction": "MN",
+    "pre": 128.0,
+    "vol": 0.0,
+    "post": 127.0,
+    "retention": 0.0,
+    "rebound": null
+   },
+   {
+    "jurisdiction": "MA",
+    "pre": 81.0,
+    "vol": 1.0,
+    "post": 81.0,
+    "retention": 0.012345679012345678,
+    "rebound": 81.0
+   },
+   {
+    "jurisdiction": "NC",
+    "pre": 123.0,
+    "vol": 3.0,
+    "post": 126.0,
+    "retention": 0.024390243902439025,
+    "rebound": 42.0
+   },
+   {
+    "jurisdiction": "NV",
+    "pre": 47.0,
+    "vol": 3.0,
+    "post": 49.0,
+    "retention": 0.06382978723404255,
+    "rebound": 16.333333333333332
+   },
+   {
+    "jurisdiction": "TX",
+    "pre": 488.0,
+    "vol": 38.0,
+    "post": 456.5,
+    "retention": 0.0778688524590164,
+    "rebound": 12.013157894736842
+   },
+   {
+    "jurisdiction": "PR",
+    "pre": 53.0,
+    "vol": 5.0,
+    "post": 34.5,
+    "retention": 0.09433962264150944,
+    "rebound": 6.9
+   },
+   {
+    "jurisdiction": "AL",
+    "pre": 95.0,
+    "vol": 10.0,
+    "post": 93.0,
+    "retention": 0.10526315789473684,
+    "rebound": 9.3
+   },
+   {
+    "jurisdiction": "VT",
+    "pre": 15.0,
+    "vol": 2.0,
+    "post": 14.0,
+    "retention": 0.13333333333333333,
+    "rebound": 7.0
+   }
+  ],
+  "highest": [
+   {
+    "jurisdiction": "WA",
+    "pre": 96.0,
+    "vol": 93.0,
+    "post": 96.0,
+    "retention": 0.96875,
+    "rebound": 1.032258064516129
+   },
+   {
+    "jurisdiction": "NJ",
+    "pre": 84.0,
+    "vol": 80.0,
+    "post": 83.0,
+    "retention": 0.9523809523809523,
+    "rebound": 1.0375
+   },
+   {
+    "jurisdiction": "CT",
+    "pre": 32.0,
+    "vol": 29.0,
+    "post": 32.0,
+    "retention": 0.90625,
+    "rebound": 1.103448275862069
+   },
+   {
+    "jurisdiction": "WV",
+    "pre": 58.0,
+    "vol": 50.0,
+    "post": 59.0,
+    "retention": 0.8620689655172413,
+    "rebound": 1.18
+   },
+   {
+    "jurisdiction": "WY",
+    "pre": 26.0,
+    "vol": 21.0,
+    "post": 23.0,
+    "retention": 0.8076923076923077,
+    "rebound": 1.0952380952380953
+   },
+   {
+    "jurisdiction": "DC",
+    "pre": 9.0,
+    "vol": 7.0,
+    "post": 9.0,
+    "retention": 0.7777777777777778,
+    "rebound": 1.2857142857142858
+   },
+   {
+    "jurisdiction": "MI",
+    "pre": 149.0,
+    "vol": 111.0,
+    "post": 142.5,
+    "retention": 0.7449664429530202,
+    "rebound": 1.2837837837837838
+   },
+   {
+    "jurisdiction": "WI",
+    "pre": 144.0,
+    "vol": 97.0,
+    "post": 141.5,
+    "retention": 0.6736111111111112,
+    "rebound": 1.458762886597938
+   }
+  ],
+  "rebound_median": 2.816326530612245
+ },
+ "state_beds_per_hosp_vol_over_pre": {
+  "n": 51,
+  "median": 0.9851420258372051,
+  "q1": 0.8061413440067693,
+  "q3": 1.0899549233525734,
+  "share_gt_1": 0.45098039215686275
+ },
+ "placebo_steps": {
+  "2023_may_mandated": {
+   "before": 5398.5,
+   "after": 5392.0,
+   "pct": -0.1204038158747811
+  },
+  "2023_nov_mandated": {
+   "before": 5400.5,
+   "after": 5401.0,
+   "pct": 0.009258401999812094
+  },
+  "2025_may_mandated": {
+   "before": 5214.5,
+   "after": 5182.0,
+   "pct": -0.6232620577236503
+  },
+  "2025_nov_mandated": {
+   "before": 5259.5,
+   "after": 5242.5,
+   "pct": -0.3232246411255857
+  },
+  "2024_may_real": {
+   "before": 5361.5,
+   "after": 2181.5,
+   "pct": -59.31175976872144
+  },
+  "2024_nov_real": {
+   "before": 1907.0,
+   "after": 5286.0,
+   "pct": 177.18930256948084
+  }
+ }
+}

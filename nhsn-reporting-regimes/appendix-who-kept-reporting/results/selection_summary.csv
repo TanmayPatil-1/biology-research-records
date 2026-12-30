@@ -1,0 +1,14 @@
+measure,value
+beds_per_reporting_hosp_pre,128.4
+beds_per_reporting_hosp_voluntary,133.3
+beds_per_hosp_change_pct,3.8
+bed_retention,0.388
+hospital_retention,0.372
+state_beds_per_hosp_ratio_median,0.985
+state_beds_per_hosp_ratio_q1,0.806
+state_beds_per_hosp_ratio_q3,1.09
+state_beds_per_hosp_ratio_n,51
+state_beds_per_hosp_share_gt_1,0.451
+pct_beds_occupied_pre,76.69
+pct_beds_occupied_voluntary,74.06
+pct_beds_occupied_post,74.93

@@ -11,3 +11,6 @@
 # Changelog
 
 - 2026-12-30: Preliminary package built by TEAM PUBLISH-D3 worker 2 (independent rerun from fresh CDC downloads; two sub-claims from the HUNT-D3 worker corrected — state-week <80% share denominator and two-file vintage interpretation). `bash reproduce.sh` asserts headline numbers.
+
+## 2026-12-30 — Preliminary appendix added
+- appendix-who-kept-reporting/: jurisdiction retention distribution, reporter-size null, placebo steps. Record count unchanged.
