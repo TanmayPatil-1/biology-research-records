@@ -1,0 +1,236 @@
+[
+ {
+  "measure": "ACCESS2",
+  "gap_2024rel": -3.149,
+  "gap_2025rel": -0.532,
+  "abs_change": 2.617
+ },
+ {
+  "measure": "BPMED",
+  "gap_2024rel": 19.33,
+  "gap_2025rel": 19.832,
+  "abs_change": 0.502
+ },
+ {
+  "measure": "BPHIGH",
+  "gap_2024rel": 4.957,
+  "gap_2025rel": 5.182,
+  "abs_change": 0.225
+ },
+ {
+  "measure": "CSMOKING",
+  "gap_2024rel": -0.741,
+  "gap_2025rel": -0.524,
+  "abs_change": 0.217
+ },
+ {
+  "measure": "FOODINSECU",
+  "gap_2024rel": -0.866,
+  "gap_2025rel": -1.031,
+  "abs_change": 0.165
+ },
+ {
+  "measure": "COGNITION",
+  "gap_2024rel": -0.746,
+  "gap_2025rel": -0.889,
+  "abs_change": 0.142
+ },
+ {
+  "measure": "LPA",
+  "gap_2024rel": 1.323,
+  "gap_2025rel": 1.432,
+  "abs_change": 0.109
+ },
+ {
+  "measure": "EMOTIONSPT",
+  "gap_2024rel": -0.769,
+  "gap_2025rel": -0.877,
+  "abs_change": 0.108
+ },
+ {
+  "measure": "CHECKUP",
+  "gap_2024rel": 2.742,
+  "gap_2025rel": 2.849,
+  "abs_change": 0.107
+ },
+ {
+  "measure": "DIABETES",
+  "gap_2024rel": 2.373,
+  "gap_2025rel": 2.47,
+  "abs_change": 0.098
+ },
+ {
+  "measure": "HIGHCHOL",
+  "gap_2024rel": 6.231,
+  "gap_2025rel": 6.148,
+  "abs_change": 0.083
+ },
+ {
+  "measure": "OBESITY",
+  "gap_2024rel": -0.283,
+  "gap_2025rel": -0.204,
+  "abs_change": 0.079
+ },
+ {
+  "measure": "CHD",
+  "gap_2024rel": 1.898,
+  "gap_2025rel": 1.819,
+  "abs_change": 0.079
+ },
+ {
+  "measure": "MOBILITY",
+  "gap_2024rel": 2.74,
+  "gap_2025rel": 2.816,
+  "abs_change": 0.076
+ },
+ {
+  "measure": "FOODSTAMP",
+  "gap_2024rel": -0.944,
+  "gap_2025rel": -0.868,
+  "abs_change": 0.076
+ },
+ {
+  "measure": "GHLTH",
+  "gap_2024rel": 1.401,
+  "gap_2025rel": 1.327,
+  "abs_change": 0.074
+ },
+ {
+  "measure": "MHLTH",
+  "gap_2024rel": -1.409,
+  "gap_2025rel": -1.482,
+  "abs_change": 0.073
+ },
+ {
+  "measure": "CANCER",
+  "gap_2024rel": 2.008,
+  "gap_2025rel": 2.078,
+  "abs_change": 0.07
+ },
+ {
+  "measure": "INDEPLIVE",
+  "gap_2024rel": 0.311,
+  "gap_2025rel": 0.252,
+  "abs_change": 0.059
+ },
+ {
+  "measure": "HEARING",
+  "gap_2024rel": 1.59,
+  "gap_2025rel": 1.641,
+  "abs_change": 0.052
+ },
+ {
+  "measure": "HOUSINSECU",
+  "gap_2024rel": -1.46,
+  "gap_2025rel": -1.505,
+  "abs_change": 0.045
+ },
+ {
+  "measure": "DEPRESSION",
+  "gap_2024rel": -1.118,
+  "gap_2025rel": -1.159,
+  "abs_change": 0.041
+ },
+ {
+  "measure": "PHLTH",
+  "gap_2024rel": 1.076,
+  "gap_2025rel": 1.116,
+  "abs_change": 0.04
+ },
+ {
+  "measure": "LACKTRPT",
+  "gap_2024rel": -0.664,
+  "gap_2025rel": -0.7,
+  "abs_change": 0.036
+ },
+ {
+  "measure": "CHOLSCREEN",
+  "gap_2024rel": 2.554,
+  "gap_2025rel": 2.518,
+  "abs_change": 0.036
+ },
+ {
+  "measure": "DISABILITY",
+  "gap_2024rel": 2.283,
+  "gap_2025rel": 2.248,
+  "abs_change": 0.034
+ },
+ {
+  "measure": "ARTHRITIS",
+  "gap_2024rel": 5.125,
+  "gap_2025rel": 5.159,
+  "abs_change": 0.034
+ },
+ {
+  "measure": "SELFCARE",
+  "gap_2024rel": 0.472,
+  "gap_2025rel": 0.498,
+  "abs_change": 0.026
+ },
+ {
+  "measure": "MAMMOUSE",
+  "gap_2024rel": 0.701,
+  "gap_2025rel": 0.682,
+  "abs_change": 0.019
+ },
+ {
+  "measure": "VISION",
+  "gap_2024rel": 0.485,
+  "gap_2025rel": 0.472,
+  "abs_change": 0.013
+ },
+ {
+  "measure": "COPD",
+  "gap_2024rel": 1.497,
+  "gap_2025rel": 1.485,
+  "abs_change": 0.012
+ },
+ {
+  "measure": "CASTHMA",
+  "gap_2024rel": -0.122,
+  "gap_2025rel": -0.111,
+  "abs_change": 0.011
+ },
+ {
+  "measure": "BINGE",
+  "gap_2024rel": -2.14,
+  "gap_2025rel": -2.151,
+  "abs_change": 0.011
+ },
+ {
+  "measure": "COLON_SCREEN",
+  "gap_2024rel": 6.335,
+  "gap_2025rel": 6.332,
+  "abs_change": 0.003
+ },
+ {
+  "measure": "TEETHLOST",
+  "gap_2024rel": -0.31,
+  "gap_2025rel": -0.311,
+  "abs_change": 0.001
+ },
+ {
+  "measure": "SLEEP",
+  "gap_2024rel": -1.287,
+  "gap_2025rel": -1.289,
+  "abs_change": 0.001
+ },
+ {
+  "measure": "SHUTUTILITY",
+  "gap_2024rel": -1.029,
+  "gap_2025rel": -1.027,
+  "abs_change": 0.001
+ },
+ {
+  "measure": "DENTAL",
+  "gap_2024rel": 0.932,
+  "gap_2025rel": 0.931,
+  "abs_change": 0.001
+ },
+ {
+  "measure": "STROKE",
+  "gap_2024rel": 0.829,
+  "gap_2025rel": 0.828,
+  "abs_change": 0.0
+ }
+]

@@ -1,0 +1,13 @@
+ALLOWLIST.txt
+CHANGELOG.md
+DATA_PROVENANCE.md
+LICENSE-CC-BY-4.0
+LICENSE-MIT
+README.md
+code/reproduce.py
+figures/figure-places-access2-gap.png
+reproduce.sh
+requirements.txt
+results/all_measure_change_2024_2025.json
+results/gap_change_by_measure.json
+results/results.json

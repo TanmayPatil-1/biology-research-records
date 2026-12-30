@@ -1,0 +1,83 @@
+{
+ "2022rel_data2020": {
+  "CrdPrv": {
+   "mean": 16.142,
+   "median": 14.4,
+   "n": 3143
+  },
+  "AgeAdjPrv": {
+   "mean": 16.798,
+   "median": 15.0,
+   "n": 3143
+  },
+  "gap_mean": -0.657,
+  "gap_median": -0.6,
+  "ratio_mean": 0.958,
+  "ratio_median": 0.958
+ },
+ "2023rel_data2021": {
+  "CrdPrv": {
+   "mean": 11.683,
+   "median": 10.1,
+   "n": 3076
+  },
+  "AgeAdjPrv": {
+   "mean": 12.258,
+   "median": 10.65,
+   "n": 3076
+  },
+  "gap_mean": -0.575,
+  "gap_median": -0.5,
+  "ratio_mean": 0.949,
+  "ratio_median": 0.949
+ },
+ "2024rel_data2022": {
+  "CrdPrv": {
+   "mean": 8.737,
+   "median": 7.6,
+   "n": 3144
+  },
+  "AgeAdjPrv": {
+   "mean": 11.886,
+   "median": 10.5,
+   "n": 3144
+  },
+  "gap_mean": -3.149,
+  "gap_median": -2.9,
+  "ratio_mean": 0.735,
+  "ratio_median": 0.727
+ },
+ "2025rel_data2023": {
+  "CrdPrv": {
+   "mean": 11.142,
+   "median": 9.9,
+   "n": 2956
+  },
+  "AgeAdjPrv": {
+   "mean": 11.674,
+   "median": 10.4,
+   "n": 2956
+  },
+  "gap_mean": -0.532,
+  "gap_median": -0.5,
+  "ratio_mean": 0.951,
+  "ratio_median": 0.951
+ },
+ "delta_2024_2025_CrdPrv": {
+  "n": 2956,
+  "mean": 2.226,
+  "median": 2.2,
+  "share_up_pct": 94.6
+ },
+ "delta_2024_2025_AgeAdjPrv": {
+  "n": 2956,
+  "mean": -0.453,
+  "median": -0.2,
+  "share_up_pct": 43.2
+ },
+ "sign_disagree": {
+  "big": 2176,
+  "disagree": 1136,
+  "pct": 52.2
+ }
+}
