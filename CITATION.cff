@@ -1,5 +1,5 @@
 # CITATION.cff for Biology Research Records (16 Settled, 35 Preliminary).
-# Version v0.13.0, date-released 2026-12-30 (first released
+# Version v0.14.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -39,13 +39,13 @@ abstract: >-
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 53 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 54 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.13.0"
+version: "v0.14.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -440,4 +440,13 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/nhsn-reporting-regimes"
-    abstract: "Preliminary, December 30, 2026, version v0.13.0. Voluntary median reporting 34.3% vs 92.8% mandated-pre / 90.7% mandated-post; median rescale uplift +191.6% vs +7.7%/+10.2% (sensitivity scenario, bounds nothing); Nov 2024 4-week medians per-100k 0.77 → 2.35 (×3.1; ×2.5 dropping transition week) while admissions/reporting hospital fell 1.64 → 1.48 (window-dependent). CDC flags <80% reporting itself — quantification/consolidation, not discovery or CDC error. No priority claim."
+    abstract: "Preliminary, December 30, 2026, version v0.14.0. Voluntary median reporting 34.3% vs 92.8% mandated-pre / 90.7% mandated-post; median rescale uplift +191.6% vs +7.7%/+10.2% (sensitivity scenario, bounds nothing); Nov 2024 4-week medians per-100k 0.77 → 2.35 (×3.1; ×2.5 dropping transition week) while admissions/reporting hospital fell 1.64 → 1.48 (window-dependent). CDC flags <80% reporting itself — quantification/consolidation, not discovery or CDC error. No priority claim."
+  - type: generic
+            title: "FibroScan wand mix in NHANES: CAP runs higher with the XL wand; LSM labels cross by threshold (fibroscan-wand-mix/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+            authors:
+              - family-names: Patil
+                given-names: Tanmay
+            year: 2026
+            url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/fibroscan-wand-mix"
+            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.14.0. Also: Overlap band only; pooled log-LSM -0.057 borderline; 274 provenance and sex heterogeneity shown."
+        

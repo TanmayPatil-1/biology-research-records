@@ -1,0 +1,68 @@
+{
+ "2017-Mar2020": {
+  "valid_n": 8034,
+  "xl_n": 2115,
+  "xl_wtd_pct": 25.6,
+  "overlap_n": 2551,
+  "overlap_xl_wtd_pct": 45.03,
+  "pregnant_valid": 0,
+  "ps_n": 2483,
+  "ps_auc": 0.786,
+  "ps_frac_outside_05_95": 0.0153,
+  "cap_wlsB_men": [
+   16.1,
+   9.2,
+   22.9
+  ],
+  "cap_wlsB_women": [
+   18.6,
+   6.9,
+   30.4
+  ],
+  "cap_iqr_mean_M": 29.8,
+  "cap_iqr_lt30_pct_M": 58.3,
+  "cap_iqr_mean_XL": 41.8,
+  "cap_iqr_lt30_pct_XL": 27.2,
+  "cap274_prev_xl_shift_0": 41.77,
+  "cap274_prev_xl_shift_-10": 40.34,
+  "cap274_prev_xl_shift_-15": 39.69,
+  "cap274_prev_xl_shift_-20": 38.83,
+  "lsm8_prev_xl_scale_1.0": 9.29,
+  "lsm8_prev_xl_scale_1.05": 9.98,
+  "lsm8_prev_xl_scale_1.1": 10.55,
+  "lsm8_prev_xl_scale_1.2": 12.01
+ },
+ "2021-23": {
+  "valid_n": 5638,
+  "xl_n": 1324,
+  "xl_wtd_pct": 22.62,
+  "overlap_n": 1709,
+  "overlap_xl_wtd_pct": 41.37,
+  "pregnant_valid": 0,
+  "ps_n": 1670,
+  "ps_auc": 0.718,
+  "ps_frac_outside_05_95": 0.0,
+  "cap_wlsB_men": [
+   4.3,
+   -6.8,
+   15.5
+  ],
+  "cap_wlsB_women": [
+   20.3,
+   9.1,
+   31.5
+  ],
+  "cap_iqr_mean_M": 29.8,
+  "cap_iqr_lt30_pct_M": 58.2,
+  "cap_iqr_mean_XL": 44.4,
+  "cap_iqr_lt30_pct_XL": 26.8,
+  "cap274_prev_xl_shift_0": 39.73,
+  "cap274_prev_xl_shift_-10": 38.74,
+  "cap274_prev_xl_shift_-15": 38.22,
+  "cap274_prev_xl_shift_-20": 37.6,
+  "lsm8_prev_xl_scale_1.0": 11.68,
+  "lsm8_prev_xl_scale_1.05": 12.16,
+  "lsm8_prev_xl_scale_1.1": 12.91,
+  "lsm8_prev_xl_scale_1.2": 14.08
+ }
+}

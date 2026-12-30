@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 53 records (16 Settled, 35 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 54 records (16 Settled, 35 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 53 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 36 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 54 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 36 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -225,6 +225,8 @@ not direct evidence about trial conduct.
 - [`beers-2019-2023-reclassification`](beers-2019-2023-reclassification/) (Preliminary): who is flagged depends on the definition — strictest unconditional Beers delta 0.00pp, initiation-aware 2.54–2.79pp, naive prevalent-use 3.80pp; about one-third is prevalent users the 2023 text permits to continue.
 
 - [`sex-steroid-label-instability`](sex-steroid-label-instability/) (Preliminary): calibration equation, assay-era step, and recorded session each flip sex-steroid labels — women T<30 69.8%→8.7% under bridging, SHBG −9…−17% at 2017, men T<300 18.4% morning vs 31.9% later sessions.
+
+- [`fibroscan-wand-mix`](fibroscan-wand-mix/) (Preliminary): wand mix changes who crosses liver cutoffs — CAP +17.0/+13.1 dB/m with XL in BMI 30–<40 overlap, LSM labels cross by threshold (≥6 depressed, ≥12 inflated).
 
 ---
 

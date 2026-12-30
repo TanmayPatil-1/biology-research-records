@@ -1,0 +1,4 @@
+# Changelog
+
+- 2026-12-30: Preliminary package built (not yet published). Taylor + propensity overlap-band analysis replicated across 2017-Mar 2020 and Aug 2021-Aug 2023; bounded uptake census (16-paper convenience sample) added; complete-exam and age-20-plus sensitivities included. Reproduce script verified clean-run from fresh CDC downloads with headline asserts passing. AI-assisted; not peer reviewed.
+- 2026-12-30: Publish-lane corrections before first publication: valid-exam definition fixed (true stored IQR/median zeros kept; n=8,034/5,638), pooled log-LSM corrected to -0.057 borderline, asymmetry framing killed by adversarial threshold-ladder check and rewritten as LSM distribution crossing (ge6 depressed, ge12 inflated), CAP threshold ladder + 274 provenance + sex heterogeneity + CAP-IQR quality asymmetry added. Independent rerun, claims/novelty, accessibility checks logged. Preliminary; not peer reviewed.

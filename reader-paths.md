@@ -1,8 +1,8 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 53 records (16 Settled, 35 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 54 records (16 Settled, 35 Preliminary)](README.md)
 
-Version v0.13.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.14.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 Forty-two research records by Tanmay Patil (16 Settled, 35 Preliminary; Settled is not peer review), made with
@@ -491,7 +491,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 53 records appear in at least one path (16 Settled,
+All 54 records appear in at least one path (16 Settled,
 36 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
@@ -530,6 +530,8 @@ background.
 - [beers-2019-2023-reclassification](./beers-2019-2023-reclassification/) — Path 4 — Preliminary
 
 - [sex-steroid-label-instability](./sex-steroid-label-instability/) — Path 4 — Preliminary
+
+- [fibroscan-wand-mix](./fibroscan-wand-mix/) — Path 4 — Preliminary
 
 ## Before you quote anything
 

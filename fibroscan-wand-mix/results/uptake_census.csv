@@ -1,0 +1,17 @@
+paper,cycles,probe_handling,evidence,url
+"Unalp-Arida & Ruhl, Hepatology 2025 (MASLD/fibrosis prevalence)","2017-Mar2020 + 2021-23",share_reported_only,"Full text: M 74% of participants; no probe adjustment/stratification found",https://pmc.ncbi.nlm.nih.gov/articles/PMC12185777/
+"Unalp-Arida & Ruhl 2023 (prepandemic fatty liver/fibrosis)","2017-Mar2020",share_reported_only,"Full text: M 72% of participants; no adjustment found",https://pmc.ncbi.nlm.nih.gov/articles/PMC9521005/
+"Zou et al. 2024 (NAFLD/MAFLD/MASLD comparison)","2017-2020",no_mention,"Full-text find: no 'probe' match",https://pmc.ncbi.nlm.nih.gov/articles/PMC11260733/
+"Kim et al. 2025 (current burden SLD/fibrosis)","2017-2023",mention_limitation_only,"Full text: XL probe named only in limitations; no share/adjustment",https://pmc.ncbi.nlm.nih.gov/articles/PMC12016658/
+"Ciardullo et al. 2021 (BP/glycemic status/fibrosis)","2017-2018",protocol_only,"Full text: M initially unless machine indicated XL",https://pmc.ncbi.nlm.nih.gov/articles/PMC9904436/
+"Kalligeros et al. 2023 (lean NAFLD)","2017-2020",protocol_only,"Full text: equipped with M or XL probe; no share/adjustment",https://pmc.ncbi.nlm.nih.gov/articles/PMC10662062/
+"Bril et al. 2025 (MASLD in diabetes trend)","2017-2020 + 2021-23",no_mention,"Full-text find: no 'XL' match",https://pmc.ncbi.nlm.nih.gov/articles/PMC12210375/
+"van Kleef et al. 2025 (body composition markers)","2017-2023",protocol_only,"Full text: M/XL per device instructions; discussion notes CAP may be falsely elevated with XL; no adjustment",https://pmc.ncbi.nlm.nih.gov/articles/PMC13225109/
+"Du et al. 2023 (marijuana/steatosis)","2017-2018",protocol_only,"Search-result full-text snippet: M initially unless machine indicated XL",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0284859
+"Zhang et al. 2021 (NAFLD prevalence/factors)","2017-2018",share_reported_only,"Snippet: 73% M / 27% XL in final population; no adjustment in snippet",https://pmc.ncbi.nlm.nih.gov/articles/PMC8174685/
+"Shen et al. (uric acid steatosis/fibrosis)","2017-2018",protocol_only,"Snippet: M first unless manufacturer recommends XL",https://rcastoragev2.blob.core.windows.net/2ee78ebdef243433e07168c18f53f330/PMC9259838.pdf
+"VOC exposure steatosis/fibrosis 2025","2017-2020",protocol_only,"Snippet: M initially; XL if manufacturer recommended",https://pmc.ncbi.nlm.nih.gov/articles/PMC11782259/
+"Non-obese NAFLD clinical factors 2022","2017-2018",share_reported_only,"Snippet: M probe applied for 97% of selected participants",https://mdpi-res.com/d_attachment/jcm/jcm-11-04260/article_deploy/jcm-11-04260.pdf?version=1658481938
+"Elevated liver stiffness bariatric candidates 2022","2017-2018",share_reported_only,"Snippet: XL 84.3% within MAFLD subgroup descriptively; no adjustment in snippet",https://d-nb.info/1258442078/34
+"Ciardullo et al. 2023 (SLD landscape Liver Int)","2017-2020",protocol_only,"Prior team scout: probes protocol-only; CAP>=274 LSM>=8 single cutoffs",https://www.ovid.com/journals/livri/fulltext/10.1111/liv.15695~exploring-the-landscape-of-steatotic-liver-disease-in-the
+"Normal ALT steatosis/stiffness Cureus","2017-Mar2020",covariate_sensitivity,"Prior team scout: only LUAPNME use found, as sensitivity covariate not stratified labels",https://www.cureus.com/articles/555070-normal-alanine-aminotransferase-levels-among-us-adults-with-steatosis-cardiometabolic-risk-and-elevated-liver-stiffness-national-health-and-nutrition-examination-survey-2017-march-2020
