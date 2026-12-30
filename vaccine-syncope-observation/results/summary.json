@@ -1,0 +1,66 @@
+{
+  "adolescent_platform": {
+    "brands": [
+      "GARDASIL 9",
+      "BOOSTRIX",
+      "ADACEL TDAP",
+      "MENVEO",
+      "MENQUADFI",
+      "PENBRAYA",
+      "PENMENVY",
+      "TRUMENBA",
+      "BEXSERO"
+    ],
+    "denominator": 9,
+    "syncope_named": 9,
+    "timed_15min_instruction": 1
+  },
+  "ai_assisted": true,
+  "broad_youth_sensitivity": {
+    "denominator": 29,
+    "postmarketing_only": 4,
+    "syncope_named": 27,
+    "timed_15min_instruction": 1,
+    "warnings_template": 23
+  },
+  "caveats": [
+    "ACIP 'should consider' is an external standard, not an FDA mandate",
+    "absence != noncompliance",
+    "documents != practice",
+    "three-document divergence: label template vague / VIS timed sentence absent in current editions / standing-order templates retain it",
+    "template effective-n: warnings template spans 10 labeler names; VIS faint sentence is 1 template; standing-order sentence is 1 template"
+  ],
+  "content_bearing": {
+    "denominator": 80,
+    "syncope_named": 62,
+    "timed_15min_instruction": 2
+  },
+  "current_vis": {
+    "checked": 34,
+    "faint_named": 28,
+    "with_15min_or_sit_lie": 0
+  },
+  "marketed_sensitivity": {
+    "denominator": 72,
+    "named_without_timed_denominator": 55,
+    "named_without_timed_numerator": 54,
+    "postmarketing_only": 8,
+    "syncope_named": 55,
+    "timed_15min_instruction": 1,
+    "timed_brand": "Gardasil 9",
+    "warnings_template": 47
+  },
+  "name_frame_replication": {
+    "denominator": 57,
+    "syncope_named": 38,
+    "timed_15min_instruction": 2
+  },
+  "peer_reviewed": false,
+  "snapshot": "2026-12-30",
+  "source": "DailyMed doctype 53404-0 census, hand-validated 87/87 SPLs; CDC current VIS census (34); Immunize.org standing-order templates checked (8)",
+  "standing_order_templates_checked": {
+    "checked": 8,
+    "with_timed_sentence": 8
+  },
+  "status": "Preliminary"
+}

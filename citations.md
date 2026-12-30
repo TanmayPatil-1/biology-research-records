@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 121 records (16 Settled, 105 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 122 records (16 Settled, 106 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 121 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 105 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 122 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 106 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.65.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.66.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.65.0; cite the commit you actually read. No DOI
+status as of v0.66.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 105 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 106 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 121 records itself (e.g. “a collection of
-  research records (16 Settled, 105 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 121 records to support one number.
+  you are referring to the set of 122 records itself (e.g. “a collection of
+  research records (16 Settled, 106 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 122 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 121 records (16 Settled, 105 Preliminary) (120 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 105 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.65.0 (cite the commit you read). Digital research records (16 Settled, 105 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 121 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 122 records (16 Settled, 106 Preliminary) (121 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 106 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.66.0 (cite the commit you read). Digital research records (16 Settled, 106 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 122 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 121 records (16 Settled, 105 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 105 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 122 records (16 Settled, 106 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 106 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.65.0 (cite the commit you read)},
-  note         = {120 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 105 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 121 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.66.0 (cite the commit you read)},
+  note         = {121 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 106 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 122 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 121 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 122 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1872,5 +1872,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (step-therapy-exception-denials/), version v0.65.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. Virginia HD10 2026 executive summary (2023-2025 pooled, exact denominator not stated, >100,000 requests): 33,722 denied, about 31% across surveyed specialties; 1,473 appealed (4.37% of denied), 750 reversed (50.9% of appeals). Massachusetts DRAFT Oct 2026 (accepted as final Oct 9 but still labeled DRAFT; 14 carriers, non-uniform definition): 2024 22,240/64,972 not authorized (34.2%), appeals 5.7%; 2025 39,586/111,148 (35.6%), appeals 11.0%, 42.8% medical/surgical authorized on appeal as reported. Combined count only with period decomposition (VA 2023-2025 + MA 2024 + MA 2025 = 95,548 denied/not-authorized requests); no pooled rate, requests not patients, state-regulated fully-insured only (Virginia scope inference), replication directional only. Coded 21-state subset (11 template families; California may-include, Connecticut boundary, some codings unresolved): annual exception reporting coded yes only Kentucky and Massachusetts; Virginia was a one-off data call; no third denominated state aggregate found 2026-12-30. Aggregates cannot prove statutory non-compliance (no denial-reason/timeliness coding). Independent rerun MATCH; attacker 20/30 conditional at documents-not-lives cap. Audit/synthesis, no discovery claim; regulators and Aimed Alliance credited.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/step-therapy-exception-denials}
+}
+```
+
+### `vaccine-syncope-observation` — Preliminary
+
+> Patil, T. (2026). Vaccine labels name fainting (syncope) but almost never say to observe for 15 minutes — a three-document divergence [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`vaccine-syncope-observation/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.66.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Three-document divergence, Preliminary, US only, 2026-12-30 snapshot: marketed-sensitivity label documents named syncope 55/72 (47 warnings-template, 8 postmarketing-only) but timed 15-minute observation instruction 1/72 (Gardasil 9, FDA-requested Merck text 2009); 54/55 named without timed, most carrying untimed 'procedures should be in place' template (10 labeler names — template effective-n, not independent omissions). Adolescent platform 9/9 named, 1/9 timed; broad youth sensitivity 27/29, 1/29. Current VISs 28/34 faint-named, 0/34 timed (present through 2018 editions, absent 2019 onward checked). Immunize.org standing-order templates checked 8/8 carry timed sentence verbatim. ACIP 'should consider' external standard, CDC guidance quoted separately, no generally applicable FDA mandate found; absence is not noncompliance or harm; documents are not practice. Independent rerun MATCH; attacker 20/30 after evidenced flip conditions (documents-only ceiling). No first/discovery claim; 2009 only-HPV-label prior art credited.
+
+```bibtex
+@misc{patil2026_vaccine_syncope_observation,
+  author       = {Patil, Tanmay},
+  title        = {Vaccine labels name fainting (syncope) but almost never say to observe for 15 minutes — a three-document divergence [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (vaccine-syncope-observation/), version v0.66.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Three-document divergence, Preliminary, US only, 2026-12-30 snapshot: marketed-sensitivity label documents named syncope 55/72 (47 warnings-template, 8 postmarketing-only) but timed 15-minute observation instruction 1/72 (Gardasil 9, FDA-requested Merck text 2009); 54/55 named without timed, most carrying untimed 'procedures should be in place' template (10 labeler names — template effective-n, not independent omissions). Adolescent platform 9/9 named, 1/9 timed; broad youth sensitivity 27/29, 1/29. Current VISs 28/34 faint-named, 0/34 timed (present through 2018 editions, absent 2019 onward checked). Immunize.org standing-order templates checked 8/8 carry timed sentence verbatim. ACIP 'should consider' external standard, CDC guidance quoted separately, no generally applicable FDA mandate found; absence is not noncompliance or harm; documents are not practice. Independent rerun MATCH; attacker 20/30 after evidenced flip conditions (documents-only ceiling). No first/discovery claim; 2009 only-HPV-label prior art credited.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/vaccine-syncope-observation}
 }
 ```

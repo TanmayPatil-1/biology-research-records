@@ -1,0 +1,9 @@
+template,item,edition_date,url,timed_sentence_present,checked
+HPV children/teens,P3090,2026-02-16,https://www.immunize.org/catg.d/p3090.pdf,True,2026-12-30
+MenACWY adults,P3081,2025-05-30,https://www.immunize.org/catg.d/p3081.pdf,True,2026-12-30
+Tdap/Td adults,P3078,,https://www.immunize.org/catg.d/p3078.pdf,True,2026-12-30
+Influenza adults,P3074,,https://www.immunize.org/catg.d/p3074.pdf,True,2026-12-30
+MMR adults,P3079,2026-12-11,https://www.immunize.org/catg.d/p3079.pdf,True,2026-12-30
+Hepatitis B adults,P3076,2025-01-23,https://www.immunize.org/catg.d/p3076.pdf,True,2026-12-30
+IPV infants/children,P3071,2026-02-16,https://www.immunize.org/catg.d/p3071.pdf,True,2026-12-30
+RSV Abrysvo pregnancy,P3096,2026-09-14,https://www.immunize.org/catg.d/p3096.pdf,True,2026-12-30

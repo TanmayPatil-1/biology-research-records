@@ -1,0 +1,35 @@
+vis,edition_date,faint_named,timed_15min_or_sit_lie,checked
+HPV,2021-08-06,True,False,2026-12-30
+Influenza inactivated,2025-01-31,True,False,2026-12-30
+Tdap,2025-01-31,True,False,2026-12-30
+MenACWY,2025-01-31,True,False,2026-12-30
+MenB,2025-01-31,True,False,2026-12-30
+MMRV,2025-01-31,True,False,2026-12-30
+Varicella,2025-01-31,True,False,2026-12-30
+Hepatitis A,2025-01-31,True,False,2026-12-30
+Hepatitis B,2025-01-31,True,False,2026-12-30
+MMR,2025-01-31,True,False,2026-12-30
+PCV,2025-05-29,True,False,2026-12-30
+PPSV23,2025-05-29,True,False,2026-12-30
+Anthrax,2020-01-08,True,False,2026-12-30
+Yellow fever,2020-04-01,True,False,2026-12-30
+Typhoid,2019-10-30,True,False,2026-12-30
+Japanese encephalitis,2019-08-15,True,False,2026-12-30
+Td,2021-08-06,True,False,2026-12-30
+Hib,2021-08-06,True,False,2026-12-30
+Polio (IPV),2025-01-31,True,False,2026-12-30
+Zoster (shingles),2022-02-04,True,False,2026-12-30
+Rabies,2022-06-02,True,False,2026-12-30
+Multi-vaccine,2023-07-24,True,False,2026-12-30
+Tick-borne encephalitis,2023-12-07,True,False,2026-12-30
+COVID-19,2025-01-31,True,False,2026-12-30
+Dengue,2025-01-31,True,False,2026-12-30
+Ebola,2025-01-31,True,False,2026-12-30
+RSV vaccine,2025-01-31,True,False,2026-12-30
+Smallpox/monkeypox,2025-01-31,True,False,2026-12-30
+Adenovirus (oral),2020-01-08,False,False,2026-12-30
+Cholera (oral),2025-01-31,False,False,2026-12-30
+DTaP (<7y),2021-08-06,False,False,2026-12-30
+Influenza live intranasal,2025-01-31,False,False,2026-12-30
+Rotavirus (oral),2021-10-15,False,False,2026-12-30
+RSV preventive antibody IIS (infant),2023-09-25,False,False,2026-12-30
