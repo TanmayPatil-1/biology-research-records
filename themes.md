@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 57 records (16 Settled, 41 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 58 records (16 Settled, 42 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 57 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 41 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 41 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 42 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -159,6 +159,8 @@ of any change in the person.
 - [`aldosteronism-screening-discordance`](aldosteronism-screening-discordance/) (Preliminary): two 2025 guidelines, two gates — Endocrine-only share of diagnosed hypertensives is a range (13.3–51.1% after OSA proxy, depending on stage-2 reading; 71.6% outside Class 1 alone), upper bounds pending unobservable gates.
 
 - [`lung-screening-heaping`](lung-screening-heaping/) (Preliminary): reports heap on the cliff values themselves — exactly 20/day 28.0–29.8% (neighbours ≈0), quit-exactly-15y 5.8% of modern NHANES eligible; excess-15 ≤4.0% upper bound, flips illustrative not misclassification.
+
+- [`supplement-assigned-labels`](supplement-assigned-labels/) (Preliminary): the label behind the total is often a stand-in — 31.2% of NHANES supplement users have a reasonable/default/no-match label, carrying ~17–20% of supplement selenium/iron/zinc; UL classification dependence 0.7–0.9pp, assigned ≠ wrong.
 
 **What this does not prove.** It does not prove the anaemia cutoff
 should change (a 5th centile is not a clinical cutoff), that any
@@ -404,7 +406,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 41 Preliminary; Settled is not
+carry their own status (16 Settled, 42 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.

@@ -383,6 +383,14 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lung-screening-heaping"
     abstract: "Preliminary, December 30, 2026. Preliminary. Exactly 20/day 28.0% NHANES 2013-18 / 29.8% BRFSS vs ~0% neighbours; exact-15 quitters 5.8% of eligible; fragile band 18.8%/21.9%/17.3% pooled (bar failure disclosed); flips are perturbation sensitivity; ACS count already published."
+  - type: generic
+    title: "About 1 in 6 supplement reports in NHANES 2021-23 rests on a reasonable, default, or no-match label: 16.9% of supplement reports, 31.2% of supplement users (supplement-assigned-labels/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/supplement-assigned-labels"
+    abstract: "Preliminary, December 30, 2026. Preliminary. Supplement-only denominator; reasonable/default 28.9% of users, no-match 4.1%; nutrient shares and UL dependence with qualifiers; report share replicates NCHS whitepaper."
 # Additional record (Preliminary): sleep-instrument-uptake — Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 # Additional record (Preliminary): cotinine-pool-composition — Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
   - type: generic

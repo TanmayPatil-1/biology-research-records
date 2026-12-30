@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 57 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 41 are Preliminary.** Settled means a record has met everything that
+> **16 of 58 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 42 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 55 of the 57 records carry a `CHANGELOG.md` recording fixes and
+> 57 of the 58 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 56
-records (16 Settled, 41 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 42 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 57 records with one-line findings](#records), or the
+- Browse [all 58 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-57 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 40 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+58 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 42 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -370,6 +370,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[mandated-excipient-warnings](mandated-excipient-warnings/)** — **Preliminary** · openFDA labels, snapshot 2026-12-29
   Mandated excipient warnings: tartrazine warning present 89/110 (80.9%) composition-captured original-packager documents, SPL-genuine absence 17/110 (15.5%, 13 substance-sets) after relocation/stub checks; sulfite contrast 240/258 present, route-present genuine absence 6/245 (2.4%); phenylalanine contrast absent anywhere 2/171 (1.2%). Label documents, not drugs; SPL absence is not proof of regulatory error (approved-PI/carton caveats in record). Preliminary, not peer reviewed, no priority claim.
 
+- **[supplement-assigned-labels](supplement-assigned-labels/)** — **Preliminary** · NHANES 2011–2023, five DSQ cycles; 2021–23 primary (3,762 supplement users)
+  16.9% of supplement reports and 31.2% of supplement users (32.7% at 60+, 32.3% of adult users) rest on a reasonable, default, or no-match label; reasonable/default alone reach 28.9% of users, no-match 4.1% (~0 nutrients). Assigned labels carry 19.7% of supplement selenium, 19.1% of iron, 17.1% of zinc (supplement-only denominator); dropping them reclassifies 0.7pp (iron) / 0.9pp (zinc) of adult users on supplement-alone UL classification — dependence, not excess prevalence. Report share replicates NCHS Mar 2025 whitepaper Fig. 3; era drop is a confounded association. Assigned ≠ wrong.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -511,7 +514,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 57 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 41 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 58 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 42 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -641,7 +644,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 57 records (16 Settled, 41 Preliminary);
+They group, explain, or collect the same 58 records (16 Settled, 42 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -653,7 +656,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 57 records for different readers.
+  through the 58 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -661,7 +664,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 41 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 42 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -794,7 +797,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 57 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 58 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1444,6 +1447,12 @@ and heterogeneity decomposition pending.
 
 [lung-screening-heaping](lung-screening-heaping/) — *Preliminary.* Heap-at-cliff audit of USPSTF 2021 lung-screening gates (age 50–80, ≥20 pack-years, quit ≤15y): intensity heap at exactly 20/day (28.0% NHANES 2013–18, 29.8% BRFSS 2022, neighbours ≈0), quit-exactly-15y = 5.8% of NHANES 2013–18 eligible (5.5% pooled); fragile 15–25 pack-years 18.8% modern / 21.9% BRFSS / 17.3% pooled (pooled fails ≥20% bar); ±5 cig/day flips are perturbation sensitivity, not misclassification. Excess-15 4.0% of USPSTF-eligible is an upper bound (generic 5y rounding, net plausibly ~half); ACS 2023 is quit-heap-invariant but pack-year-fragile at its added margin; ACS-vs-USPSTF counts scooped (Landy/Liu/Manful), not claimed. Independent rerun exact (11/11).
 
+<a id="supplement-assigned-labels"></a>
+
+### supplement-assigned-labels — Preliminary
+
+[supplement-assigned-labels](supplement-assigned-labels/) — *Preliminary.* NHANES dietary-supplement label matching audited across five cycles (2011–2023): in Aug 2021–Aug 2023, 31.2% (SE 1.7) of supplement users (n=3,762) had at least one reasonable/default/no-match label (codes 4–6), 28.9% reasonable/default alone, 4.1% no-match alone; 16.9% of supplement reports assigned. Assigned labels carry about one-sixth to one-fifth of mean-daily supplement nutrient intake (selenium 19.7%, iron 19.1% with top-product concentration disclosed, zinc 17.1%, folate 16.8%, iodine 16.6%; B6 20.4% wide CI, not ranked). Supplement-alone UL classification dependence: iron 3.8%→3.2%, zinc 4.5%→3.6% under the extreme drop bound — not excess-intake prevalence (ULs are total-intake). Report-level distribution and era break already published by NCHS (Mar 2025 whitepaper Fig. 3); residue is user rates, nutrient shares with SEs, and UL sensitivity, search-bounded, no priority claim. Independent fresh-download rerun exact; claims/novelty/accessibility/attacker audits at publish.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1462,11 +1471,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 55 of the 57 records carry a `CHANGELOG.md` recording fixes
+  by record: 57 of the 58 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 57 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 41 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 58 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 41 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1833,7 +1842,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 41 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 42 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,
