@@ -1,0 +1,25 @@
+{
+  "status": "Preliminary",
+  "not_peer_reviewed": true,
+  "date": "2026-12-30",
+  "observed_ca": {
+    "eligible": 165,
+    "n": 903,
+    "eligible_share_percent": 18.3,
+    "misreported_no_coverage": 42,
+    "assessable_eligible": 149,
+    "misreported_share_percent": 28.2,
+    "misreporting_is_not_denial": true,
+    "gonadotropin_confirmed": "0/37"
+  },
+  "modeled_percent": {
+    "mandate_state_indiv_group_no_medicaid": 27.0,
+    "group_only": 19.1,
+    "medicaid_inclusive": 48.7,
+    "ca_population": 25.7,
+    "national_young_cancer_patients_approx": 14
+  },
+  "census_documents": 26,
+  "eligibility_is_not_coverage": true,
+  "voluntary_self_insured_coverage": "unmeasured_but_bounded_generic_state_cap_65.7pct_at_100pct_voluntary"
+}

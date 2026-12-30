@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.70.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.71.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-126 records — 123 analyses and one synthesis of
+127 records — 126 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 126 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 110 are Preliminary.** Settled means a record has met everything that
+> **16 of 127 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 111 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 125 of the 126 records carry a `CHANGELOG.md` recording fixes and
+> 126 of the 127 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 88
-records (16 Settled, 110 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 111 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 126 records with one-line findings](#records), or the
+- Browse [all 127 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-126 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 110 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+127 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 111 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -189,7 +189,7 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   75.3% of 8,281 trials coded both "randomized" and "single group" list two
   or more arms (exact census). Single-group overall: no census — a
   non-random sample (n=1,000) found 10.1% multi-arm, which may not represent
-  all 126,495 — not a registry-wide rate.
+  all 127,495 — not a registry-wide rate.
 - **[pllr-pregnancy-letter-persistence](pllr-pregnancy-letter-persistence/)** — **Settled** · DailyMed / FDA NDC Directory
   492 of 3,481 marketed generic names (14.1% rounded, conservative phrase-based floor)
   have a label revised in 2024 or later still carrying "Pregnancy Category" in its
@@ -612,6 +612,13 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[physionet-records-index-integrity](physionet-records-index-integrity/)** — **Preliminary** · platform-wide RECORDS-vs-SHA256SUMS census
   149 of 324 API dua=false latest-version projects ship top-level RECORDS (339,086 entries, 2026-12-30): 15,421 duplicate-extra entries in 3 projects (grabmyo lists all 15,351 records twice) and 6,489 hard-unresolved entries in 8 projects excluding the credited PTB-XL fused line (6,490/9 incl.); most hard entries have a shipped counterpart under a different path, at least 140 have none. Index integrity only — not data invalidity, no priority claim.
 
+- **[fertility-preservation-mandate-reach](fertility-preservation-mandate-reach/)** — **Preliminary** · JCO 2026 cohort + Dec 2026 statute census
+  Mandate-eligible 165/903 (18.3%) at one CA center; insurers
+  inaccurately reported no FP coverage in 42/149 assessable eligible
+  (28.2%, misreporting not denial). Modeled eligibility ~27% generic
+  mandate state, ~11-16% national; eligibility is not coverage,
+  voluntary self-insured coverage unmeasured but bounded.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -766,7 +773,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 126 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 110 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 127 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 111 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -788,8 +795,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 118 of the 126 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 125 of the 126 records, recording
+  `reproduce.sh`; 120 of the 127 records carry a `requirements.txt`.
+- `CHANGELOG.md` — present in 125 of the 127 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -896,7 +903,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 
 Three companion pages and one citation file sit beside this index.
 They group, explain, or collect the same 88
-records (16 Settled, 110 Preliminary);
+records (16 Settled, 111 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -908,7 +915,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 126 records for different readers.
+  through the 127 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -916,7 +923,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 110 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 111 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -1049,7 +1056,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 126 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 110 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 127 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 111 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1124,6 +1131,8 @@ are under Records above):
 - [svi-zero-tie-percentile-floor — detail on this page](#svi-zero-tie-percentile-floor)
 
 - [noaa-storm-events-join-deletion — detail on this page](#noaa-storm-events-join-deletion)
+
+- [fertility-preservation-mandate-reach — detail on this page](#fertility-preservation-mandate-reach)
 
 <a id="draw-time-labels"></a>
 
@@ -2141,6 +2150,12 @@ sex-ratio panels. External review and next fielded-year replication pending.
 
 [physionet-records-index-integrity](physionet-records-index-integrity/) — *Preliminary.* 149 of 324 API dua=false latest-version projects ship top-level RECORDS (339,086 entries, 2026-12-30): 15,421 duplicate-extra entries in 3 projects (grabmyo lists all 15,351 records twice) and 6,489 hard-unresolved entries in 8 projects excluding the credited PTB-XL fused line (6,490/9 incl.); most hard entries have a shipped counterpart under a different path, at least 140 have none. Index integrity only — not data invalidity, no priority claim.
 
+<a id="fertility-preservation-mandate-reach"></a>
+
+### fertility-preservation-mandate-reach — Preliminary
+
+[fertility-preservation-mandate-reach](fertility-preservation-mandate-reach/) — *Preliminary.* State fertility-preservation mandates reach a minority: 165/903 (18.3%) mandate-eligible at one California NCI center (2021-2024); insurers inaccurately reported no FP coverage in 42/149 assessable eligible cases (28.2%, misreporting not wrongful denial). Dated Dec 2026 census of 26 documents (19 current general mandates of 22 states+DC coded; FL partial, NV/HI future, NY Medicaid submitted-not-observed, UT Medicaid waiver observed). Modeled eligibility ~27% in a generic non-Medicaid mandate state at US-average mix and ~11-16% nationally. Eligibility is not coverage: voluntary self-insured coverage unmeasured but bounded (generic-state cap ~65.7% covered even at 100% voluntary). Derivative policy record, attacker 20/30 conditional. Owed before Settled: second-state cohort or measured self-insured audit, full-text exact counts, census dual-coding.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -2159,11 +2174,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 125 of the 126 records carry a `CHANGELOG.md` recording fixes
+  by record: 126 of the 127 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 126 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 110 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 127 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 111 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -2180,7 +2195,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 126 records does not).
+  does not have one yet (currently 1 of the 127 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2399,7 +2414,7 @@ Why the remaining records are Preliminary today (Settled records keep their limi
   randomized-plus-single-group records list ≥2 arms) is census-grade,
   but the wider ~1-in-10 figure is only what a non-random
   era-stratified sample (first 250 API-returned per era, n=1,000)
-  showed; it is not a measured rate for all 126,495 single-group
+  showed; it is not a measured rate for all 127,495 single-group
   records, and a full census of that group has not been done.
   Its package now records both Settled checks — an independent
   re-run and a claims-audit pass (Team A7, 2026-12-29; logged
@@ -2530,7 +2545,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 110 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 111 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

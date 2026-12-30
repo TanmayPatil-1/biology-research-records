@@ -1,0 +1,15 @@
+measure,numerator,denominator,share_percent,kind,note
+mandate_eligible_ca_cohort,165,903,18.3,observed,Chacon et al JCO 2026 single center 2021-2024
+ineligible_medicaid_share_of_ineligible,,738 ineligible,49.5,observed share,count about 365 derived from rounded percent; 40.5% of cohort
+ineligible_commercial_share_of_ineligible,,738 ineligible,36.9,observed share,count about 272 derived from rounded percent; 30.2% of cohort
+insurer_inaccurately_reported_no_fp_coverage,42,149,28.2,observed,misreporting not wrongful denial; assessable eligible of 165 eligible
+misreporting_persisted_after_escalation,about 13,42,30.2,derived,30.2% of 42
+gonadotropin_coverage_confirmed,0,37,0.0,observed,assessable eligible females ASCO Post
+modeled_mandate_state_indiv_group_no_medicaid,,nonelderly age 0-64,27.0,model,57.8% x 33% + 7.9%
+modeled_group_only,,nonelderly age 0-64,19.1,model,57.8% x 33%
+modeled_medicaid_inclusive,,nonelderly age 0-64,48.7,model,27.0% + 21.7%
+modeled_ca_population,,CA age 0-64,25.7,model,54.8% x 33% + 7.6%
+modeled_national_young_cancer_patients,,young cancer patients,14,model approx,about 51% population share x 27.0%
+aya_diagnoses_per_year,85480,ages 15-39,,input,NCI 2025
+modeled_mandate_eligible_per_year,about 11773,AYA diagnoses,,model,85480 x about 51% x 27.0%
+census_documents,26,23 statute/regulator + 3 payer,,census,results/census.csv
