@@ -1,0 +1,481 @@
+{
+ "sm7_counts": {
+  "Yes": 2242,
+  "Not Applicable (our hospital does not provide inpatient labor/delivery care)": 1342,
+  "Not Available": 1018,
+  "No": 53
+ },
+ "pass_rate_pct": 97.69,
+ "conditioned_verify_match": 53,
+ "conditioned_verify_n": 53,
+ "no_general_flag_census": {
+  "": 53
+ },
+ "yes_general_flag_census": {
+  "Y": 2242
+ },
+ "metastore": {
+  "title": "Maternal Health - Hospital",
+  "modified": "2026-10-29",
+  "distributions": [
+   {
+    "title": null,
+    "downloadURL": null,
+    "mediaType": null
+   }
+  ]
+ },
+ "csv_check": {
+  "attempted": false
+ },
+ "measures": {
+  "PC_07b": {
+   "rows": 4430,
+   "scored": 2360,
+   "groups": {
+    "Yes": {
+     "rows": 2242,
+     "scored": 2174,
+     "coverage_pct": 97.0,
+     "bottom": 571,
+     "bottom_pct": 26.3,
+     "bottom_wilson95": [
+      24.5,
+      28.2
+     ],
+     "top": 569,
+     "top_pct": 26.2,
+     "median": 64.0,
+     "p10": 45.0,
+     "p25": 53.0,
+     "p75": 84.0,
+     "p90": 112.0,
+     "median_volume": 933.0
+    },
+    "No": {
+     "rows": 53,
+     "scored": 38,
+     "coverage_pct": 71.7,
+     "bottom": 5,
+     "bottom_pct": 13.2,
+     "bottom_wilson95": [
+      5.8,
+      27.3
+     ],
+     "top": 10,
+     "top_pct": 26.3,
+     "median": 63.0,
+     "p10": 45.4,
+     "p25": 53.25,
+     "p75": 71.0,
+     "p90": 83.30000000000001,
+     "median_volume": 466.5
+    },
+    "Not Available": {
+     "rows": 793,
+     "scored": 140,
+     "coverage_pct": 17.7,
+     "bottom": 19,
+     "bottom_pct": 13.6,
+     "bottom_wilson95": [
+      8.9,
+      20.2
+     ],
+     "top": 11,
+     "top_pct": 7.9,
+     "median": 64.0,
+     "p10": 55.9,
+     "p25": 60.0,
+     "p75": 67.25,
+     "p90": 84.10000000000001,
+     "median_volume": 115.5
+    }
+   },
+   "fisher_table_yes_no_bottom_not": [
+    [
+     571,
+     1603
+    ],
+    [
+     5,
+     33
+    ]
+   ],
+   "fisher_OR": 2.35,
+   "fisher_p": 0.091,
+   "mwu_p": 0.257,
+   "P_yes_score_lower": 0.446,
+   "all_scored_bottom": 596,
+   "all_scored_bottom_pct": 25.3,
+   "bottom_and_yes": 571,
+   "pct_of_bottom_labelled": 95.8,
+   "yes_share_scored_pct": 92.1,
+   "volume_bins": {
+    "<250": {
+     "all": {
+      "n": 444,
+      "bottom": 51,
+      "bottom_pct": 11.5
+     },
+     "Yes": {
+      "n": 308,
+      "bottom": 33,
+      "bottom_pct": 10.7
+     },
+     "No": {
+      "n": 14,
+      "bottom": 2,
+      "bottom_pct": 14.3
+     }
+    },
+    "250-499": {
+     "all": {
+      "n": 404,
+      "bottom": 76,
+      "bottom_pct": 18.8
+     },
+     "Yes": {
+      "n": 380,
+      "bottom": 73,
+      "bottom_pct": 19.2
+     },
+     "No": {
+      "n": 5,
+      "bottom": 0,
+      "bottom_pct": 0.0
+     }
+    },
+    "500-999": {
+     "all": {
+      "n": 464,
+      "bottom": 96,
+      "bottom_pct": 20.7
+     },
+     "Yes": {
+      "n": 448,
+      "bottom": 92,
+      "bottom_pct": 20.5
+     },
+     "No": {
+      "n": 12,
+      "bottom": 3,
+      "bottom_pct": 25.0
+     }
+    },
+    "1000-1999": {
+     "all": {
+      "n": 509,
+      "bottom": 144,
+      "bottom_pct": 28.3
+     },
+     "Yes": {
+      "n": 501,
+      "bottom": 144,
+      "bottom_pct": 28.7
+     },
+     "No": {
+      "n": 5,
+      "bottom": 0,
+      "bottom_pct": 0.0
+     }
+    },
+    ">=2000": {
+     "all": {
+      "n": 539,
+      "bottom": 229,
+      "bottom_pct": 42.5
+     },
+     "Yes": {
+      "n": 537,
+      "bottom": 229,
+      "bottom_pct": 42.6
+     },
+     "No": {
+      "n": 2,
+      "bottom": 0,
+      "bottom_pct": 0.0
+     }
+    }
+   }
+  },
+  "PC_07a": {
+   "rows": 4430,
+   "scored": 2360,
+   "groups": {
+    "Yes": {
+     "rows": 2242,
+     "scored": 2174,
+     "coverage_pct": 97.0,
+     "bottom": 546,
+     "bottom_pct": 25.1,
+     "bottom_wilson95": [
+      23.3,
+      27.0
+     ],
+     "top": 541,
+     "top_pct": 24.9,
+     "median": 310.5,
+     "p10": 115.30000000000001,
+     "p25": 208.25,
+     "p75": 420.0,
+     "p90": 549.7,
+     "median_volume": 933.0
+    },
+    "No": {
+     "rows": 53,
+     "scored": 38,
+     "coverage_pct": 71.7,
+     "bottom": 7,
+     "bottom_pct": 18.4,
+     "bottom_wilson95": [
+      9.2,
+      33.4
+     ],
+     "top": 13,
+     "top_pct": 34.2,
+     "median": 254.0,
+     "p10": 82.1,
+     "p25": 128.5,
+     "p75": 385.5,
+     "p90": 586.5000000000001,
+     "median_volume": 466.5
+    },
+    "Not Available": {
+     "rows": 793,
+     "scored": 140,
+     "coverage_pct": 17.7,
+     "bottom": 38,
+     "bottom_pct": 27.1,
+     "bottom_wilson95": [
+      20.5,
+      35.0
+     ],
+     "top": 33,
+     "top_pct": 23.6,
+     "median": 292.5,
+     "p10": 181.9,
+     "p25": 208.75,
+     "p75": 427.25,
+     "p90": 630.3000000000002,
+     "median_volume": 115.5
+    }
+   },
+   "fisher_table_yes_no_bottom_not": [
+    [
+     546,
+     1628
+    ],
+    [
+     7,
+     31
+    ]
+   ],
+   "fisher_OR": 1.49,
+   "fisher_p": 0.45,
+   "mwu_p": 0.073,
+   "P_yes_score_lower": 0.415,
+   "all_scored_bottom": 592,
+   "all_scored_bottom_pct": 25.1,
+   "bottom_and_yes": 546,
+   "pct_of_bottom_labelled": 92.2,
+   "yes_share_scored_pct": 92.1,
+   "volume_bins": {
+    "<250": {
+     "all": {
+      "n": 444,
+      "bottom": 114,
+      "bottom_pct": 25.7
+     },
+     "Yes": {
+      "n": 308,
+      "bottom": 81,
+      "bottom_pct": 26.3
+     },
+     "No": {
+      "n": 14,
+      "bottom": 3,
+      "bottom_pct": 21.4
+     }
+    },
+    "250-499": {
+     "all": {
+      "n": 404,
+      "bottom": 91,
+      "bottom_pct": 22.5
+     },
+     "Yes": {
+      "n": 380,
+      "bottom": 82,
+      "bottom_pct": 21.6
+     },
+     "No": {
+      "n": 5,
+      "bottom": 2,
+      "bottom_pct": 40.0
+     }
+    },
+    "500-999": {
+     "all": {
+      "n": 464,
+      "bottom": 98,
+      "bottom_pct": 21.1
+     },
+     "Yes": {
+      "n": 448,
+      "bottom": 95,
+      "bottom_pct": 21.2
+     },
+     "No": {
+      "n": 12,
+      "bottom": 1,
+      "bottom_pct": 8.3
+     }
+    },
+    "1000-1999": {
+     "all": {
+      "n": 509,
+      "bottom": 120,
+      "bottom_pct": 23.6
+     },
+     "Yes": {
+      "n": 501,
+      "bottom": 119,
+      "bottom_pct": 23.8
+     },
+     "No": {
+      "n": 5,
+      "bottom": 1,
+      "bottom_pct": 20.0
+     }
+    },
+    ">=2000": {
+     "all": {
+      "n": 539,
+      "bottom": 169,
+      "bottom_pct": 31.4
+     },
+     "Yes": {
+      "n": 537,
+      "bottom": 169,
+      "bottom_pct": 31.5
+     },
+     "No": {
+      "n": 2,
+      "bottom": 0,
+      "bottom_pct": 0.0
+     }
+    }
+   }
+  },
+  "PC_02": {
+   "rows": 4430,
+   "scored": 2182,
+   "groups": {
+    "Yes": {
+     "rows": 2242,
+     "scored": 2068,
+     "coverage_pct": 92.2,
+     "bottom": 0,
+     "bottom_pct": 0.0,
+     "bottom_wilson95": [
+      0.0,
+      0.2
+     ],
+     "top": 0,
+     "top_pct": 0.0,
+     "median": 25.0,
+     "p10": 17.0,
+     "p25": 21.0,
+     "p75": 29.0,
+     "p90": 33.0,
+     "median_volume": 314.5
+    },
+    "No": {
+     "rows": 53,
+     "scored": 32,
+     "coverage_pct": 60.4,
+     "bottom": 0,
+     "bottom_pct": 0.0,
+     "bottom_wilson95": [
+      0.0,
+      10.7
+     ],
+     "top": 0,
+     "top_pct": 0.0,
+     "median": 25.5,
+     "p10": 15.0,
+     "p25": 19.75,
+     "p75": 29.25,
+     "p90": 31.900000000000002,
+     "median_volume": 164.5
+    },
+    "Not Available": {
+     "rows": 793,
+     "scored": 79,
+     "coverage_pct": 10.0,
+     "bottom": 0,
+     "bottom_pct": 0.0,
+     "bottom_wilson95": [
+      0.0,
+      4.6
+     ],
+     "top": 0,
+     "top_pct": 0.0,
+     "median": 25.0,
+     "p10": 12.8,
+     "p25": 16.0,
+     "p75": 33.0,
+     "p90": 41.400000000000006,
+     "median_volume": 63.0
+    }
+   },
+   "mwu_p": 0.572,
+   "P_yes_lower": 0.471,
+   "yes_ge30_pct": 22.6,
+   "no_ge30_pct": 25.0
+  }
+ },
+ "no_composition": {
+  "states": {
+   "WI": 7,
+   "GA": 6,
+   "WY": 5,
+   "OR": 4,
+   "TX": 4,
+   "VA": 4,
+   "TN": 3,
+   "CA": 2,
+   "ND": 2,
+   "NM": 2,
+   "LA": 1,
+   "KY": 1,
+   "FL": 1,
+   "AL": 1,
+   "KS": 1,
+   "ID": 1,
+   "PA": 1,
+   "NY": 1,
+   "MO": 1,
+   "NE": 1,
+   "MI": 1,
+   "RI": 1,
+   "PR": 1,
+   "UT": 1
+  },
+  "ownership": {
+   "Voluntary non-profit - Private": 19,
+   "Proprietary": 12,
+   "Government - Hospital District or Authority": 10,
+   "Voluntary non-profit - Church": 3,
+   "Government - Local": 3,
+   "Voluntary non-profit - Other": 2,
+   "Physician": 2,
+   "Government - Federal": 2
+  },
+  "type": {
+   "Acute Care Hospitals": 43,
+   "Critical Access Hospitals": 10
+  },
+  "in_general": 53
+ }
+}

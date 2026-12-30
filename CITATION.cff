@@ -31,7 +31,7 @@ message: >-
 title: "Biology Research Records [16 Settled, 41 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  56 digital research records (60 analyses and one
+  56 digital research records (61 analyses and one
   synthesis, draw-time-labels; 16 Settled, 41 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
@@ -505,3 +505,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/isp-ecg-renumbering"
     abstract: "Preliminary, December 30, 2026. 432/475 (90.9%) renumbered under same split+file_name, 475/475 exact v1 match; undocumented in version descriptions, latest-version currency unresolved; CC BY-ND aggregates only."
+  - type: generic
+    title: "CMS Birthing-Friendly designation in CY2025: a near-universal attestation that does not sort hospitals out of the Bottom Performer quartile (descriptive audit) (birthing-friendly-descriptive/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/birthing-friendly-descriptive"
+    abstract: "Preliminary, December 30, 2026. 97.7% Yes (2,242/53); designated Bottom share 26.3% vs 25.3% base; descriptive only, no safety claim either direction; Bonheur 2025 credited."
