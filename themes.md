@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 59 records (16 Settled, 43 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 60 records (16 Settled, 44 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 57 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 41 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 43 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 44 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -372,6 +372,8 @@ deadline, or no prespecified strength/function outcome at all.
   adverse fetal-outcome adverse-event terms in
   409/1,549 = 26.4% in that same adverse-event-term search.
 
+- [`hrsa-presence-capacity`](hrsa-presence-capacity/) (Preliminary): presence is not capacity — 56.5% of 18,491 listed HRSA sites are permanent/freestanding/≥40h, 135 CHR counties have a listed site but no full-tier site, and school sites are 26.3% of sites vs 3.58% of patients (UDS 2024); no disparity claim.
+
 **What this does not prove.** A label saying "not enough patients
 65+" (216/535 = 40.4% in [`geriatric-label-insufficiency`](geriatric-label-insufficiency/)) is not
 evidence a drug is unsafe or ineffective in older patients, and
@@ -408,7 +410,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 43 Preliminary; Settled is not
+carry their own status (16 Settled, 44 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.

@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 59 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 43 are Preliminary.** Settled means a record has met everything that
+> **16 of 60 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 44 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 58 of the 59 records carry a `CHANGELOG.md` recording fixes and
+> 59 of the 60 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 56
-records (16 Settled, 43 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 44 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 59 records with one-line findings](#records), or the
+- Browse [all 60 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-59 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 42 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+60 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 44 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -376,6 +376,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[bariatric-payer-discordance](bariatric-payer-discordance/)** — **Preliminary** · NHANES 2021–23, n=6,235 adults with measured BMI
   Among insured adults with known payer, 33.3M (95% CI 29.0–37.6) met ASMBS 2022 criteria but not their payer-template rule (medium comorbidity definition) — 20.6M recommend tier, 12.6M consider tier; Medicare discordant 12.2M exceeds template-eligible 8.7M, the only one of the three large payers where discordant exceeds template-eligible. Discordant-with-template is not a denial, not unmet demand, and not a recommendation for surgery; uninsured reported separately; 2021–23 era, pre-mass-GLP-1.
 
+- **[hrsa-presence-capacity](hrsa-presence-capacity/)** — **Preliminary** · HRSA register snapshot Dec 29, 2026 (18,491 sites) + UDS 2024 volume (disclosed; UDS 2025 now public)
+  Only 56.5% of listed sites are full-tier (permanent + freestanding + ≥40 h/week); under that same definition 135 CHR counties with a listed site have no full-tier site (4.61M residents; broader permanent-≥40h floor: 114 / 4.00M, wedge = 1,402 permanent school ≥40h sites). UDS 2024 frame: school sites 26.3% of sites vs school-based patients 3.58% of patients (share ratio ~0.14, allocation not measured volume). Hours-weighting deflates only 1.03–1.06×. No disparity claim (rural gradient collapses in population strata).
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -517,7 +520,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 59 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 43 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 60 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 44 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -647,7 +650,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 59 records (16 Settled, 43 Preliminary);
+They group, explain, or collect the same 60 records (16 Settled, 44 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -659,7 +662,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 59 records for different readers.
+  through the 60 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -667,7 +670,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 43 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 44 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -800,7 +803,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 59 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 60 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1462,6 +1465,12 @@ and heterogeneity decomposition pending.
 
 [bariatric-payer-discordance](bariatric-payer-discordance/) — *Preliminary.* NHANES 2021–23 person-level census crossing measured BMI × payer-as-administered × ASMBS 2022 tier × NIH/CMS payer template: insured discordant 33.26M [28.98–37.55] (recommend tier 20.64M + consider tier 12.63M, medium comorbidity definition), 51.4% of insured ASMBS-any; Medicare 12.15M / 58.2% vs template-eligible 8.73M (only one of the three large payers where discordant exceeds template-eligible; small other-gov/military also exceeds, sensitivity-only). Tier flip under crossed definitions, plan-mix bounds, pooled-cycle sensitivity; plain ASMBS-vs-NIH expansion already published (STEPS 2026), not claimed. Independent fresh-download rerun 189/189 cells exact; attacker re-score 21/30 conditional. Discordant ≠ denied, demand, or recommendation for surgery; not clinical or coverage guidance.
 
+<a id="hrsa-presence-capacity"></a>
+
+### hrsa-presence-capacity — Preliminary
+
+[hrsa-presence-capacity](hrsa-presence-capacity/) — *Preliminary.* HRSA health-center register (warehouse Dec 29, 2026; 18,491 active sites) tier census joined to UDS 2024 volume and CHR 2025 counties: full-tier (permanent + freestanding + ≥40 h/week) 10,443 = 56.5%; permanent ≥40h any setting 64.5%, permanent ≥30h 69.3%. Thin presence under the headline full-tier definition: 135 CHR counties / 4.61M residents with a listed site but no full-tier site (broader floor 114 / 4.00M; all-FIPS counts in CSV). Volume translation (UDS 2024, newer UDS 2025 disclosed): school sites 26.3% of 17,074 sites vs school-based patients 3.58% of 33.85M, share ratio ~0.14 by allocation with overlap/suppression caveats; hours deflation only 1.03–1.06×; org gradient demoted as largely mechanical (elasticities 0.83 vs 0.13). School share/seasonal counts/missingness already published Dec 2026 (Factbook; AcademyHealth May 2026; gov.house/KFF on UDS 2025) — residue is tier census, thin counties with strata collapse, and the volume join. No rural/poverty/race disparity claim. Independent fresh-download rerun exact; claims/novelty/accessibility/attacker audits at publish.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1480,11 +1489,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 58 of the 59 records carry a `CHANGELOG.md` recording fixes
+  by record: 59 of the 60 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 59 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 41 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 60 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 44 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1851,7 +1860,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 43 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 44 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,
