@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.37.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.38.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-89 research records — 88 analyses and one synthesis of
+90 research records — 89 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 89 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 73 are Preliminary.** Settled means a record has met everything that
+> **16 of 90 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 74 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 88 of the 89 records carry a `CHANGELOG.md` recording fixes and
+> 89 of the 90 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 88
-records (16 Settled, 73 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 74 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 89 records with one-line findings](#records), or the
+- Browse [all 90 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-89 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 73 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+90 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 73 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -488,6 +488,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[dpq-mode-break-uptake](dpq-mode-break-uptake/)** — **Preliminary** · NHANES PHQ-9 CAPI-to-ACASI mode break: literature uptake census + prevalence recomputation
   9/16 codable items naive-unstated (56.3% floor; 9/12 = 75.0% classifiable), 3 acknowledged-only (top outlets bury it in Methods/supplement), 0 harmonised, 4 abstract-only not counted as misuse; PHQ-9 >=10 age 18+ 8.54% (2017-Mar 2020) -> 12.64% (Aug 2021-Aug 2023). Non-identification inseparable: mode, pandemic period, response collapse and eligibility changed together; no causal mode or pandemic effect claimed. Targeted census, not field-wide rate.
 
+- **[cephalosporin-10pct-persistence](cephalosporin-10pct-persistence/)** — **Preliminary** · Cephalosporin label "up to 10%" cross-hypersensitivity figure census (snapshot 2026-12-30)
+  312/388 US prescription cephalosporin label documents (SPLs effective 2024-01-01 to 2026-12-30, openFDA snapshot 2026-12-30) carry the 'up to 10%' penicillin cross-hypersensitivity sentence, but the split is by ingredient template: 9/19 ingredients at 100% of documents, 2 partial, 8 at 0% with hypersensitivity caution retained and no number; no document states an alternative figure and none is silent. Dissimilar/unique-R1 carriers 119/121 documents (original-packager 54/56); identical-R1 aminocephalosporins 190/190, where the critique is the undifferentiated 'history of' framing, not the number alone. Documents, not drugs, prescriptions, or patients (cephalexin alone 140/388 documents); presence is not proof of regulatory error or noncompliance, absence of the number with caution retained is not a safety gap; zeros are 2024-floor-bound (older cefuroxime/ceftriaxone documents carry the figure). Not clinical guidance.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -642,7 +645,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 89 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 73 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 90 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 74 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -664,8 +667,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 84 of the 89 records have a `requirements.txt`.
-- `CHANGELOG.md` — present in 88 of the 89 records, recording
+  `reproduce.sh`; 85 of the 90 records have a `requirements.txt`.
+- `CHANGELOG.md` — present in 89 of the 90 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -772,7 +775,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 
 Three companion pages and one citation file sit beside this index.
 They group, explain, or collect the same 88
-records (16 Settled, 73 Preliminary);
+records (16 Settled, 74 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -784,7 +787,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 89 records for different readers.
+  through the 90 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -792,7 +795,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 73 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 74 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -925,10 +928,11 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 89 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 73 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 90 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 74 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
+[cephalosporin-10pct-persistence — detail on this page](#cephalosporin-10pct-persistence) ·
 [draw-time-labels — detail on this page](#draw-time-labels) ·
 [afternoon-tsh-nhanes — detail on this page](#afternoon-tsh-nhanes) ·
 [iron-tsat-session — detail on this page](#iron-tsat-session) ·
@@ -1767,6 +1771,12 @@ coder pending.
 
 [dpq-mode-break-uptake](dpq-mode-break-uptake/) — *Preliminary.* 9/16 codable items naive-unstated (56.3% floor; 9/12 = 75.0% classifiable), 3 acknowledged-only (top outlets bury it in Methods/supplement), 0 harmonised, 4 abstract-only not counted as misuse; PHQ-9 >=10 age 18+ 8.54% (2017-Mar 2020) -> 12.64% (Aug 2021-Aug 2023). Non-identification inseparable: mode, pandemic period, response collapse and eligibility changed together; no causal mode or pandemic effect claimed. Targeted census, not field-wide rate.
 
+<a id="cephalosporin-10pct-persistence"></a>
+
+### cephalosporin-10pct-persistence — Preliminary
+
+[cephalosporin-10pct-persistence](cephalosporin-10pct-persistence/) — *Preliminary.* 312/388 US prescription cephalosporin label documents (SPLs effective 2024-01-01 to 2026-12-30, openFDA snapshot 2026-12-30) carry the 'up to 10%' penicillin cross-hypersensitivity sentence, but the split is by ingredient template: 9/19 ingredients at 100% of documents, 2 partial, 8 at 0% with hypersensitivity caution retained and no number; no document states an alternative figure and none is silent. Dissimilar/unique-R1 carriers 119/121 documents (original-packager 54/56); identical-R1 aminocephalosporins 190/190, where the critique is the undifferentiated 'history of' framing, not the number alone. Documents, not drugs, prescriptions, or patients (cephalexin alone 140/388 documents); presence is not proof of regulatory error or noncompliance, absence of the number with caution retained is not a safety gap; zeros are 2024-floor-bound (older cefuroxime/ceftriaxone documents carry the figure). Not clinical guidance.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1785,11 +1795,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 88 of the 89 records carry a `CHANGELOG.md` recording fixes
+  by record: 89 of the 90 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 89 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 73 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 90 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 74 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1806,7 +1816,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 89 records does not).
+  does not have one yet (currently 1 of the 90 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2156,7 +2166,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 73 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 74 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

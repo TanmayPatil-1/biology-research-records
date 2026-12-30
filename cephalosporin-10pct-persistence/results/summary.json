@@ -1,0 +1,119 @@
+{
+ "snapshot": "2026-12-30",
+ "queries": {
+  "substance": {
+   "query": "openfda.product_type:\"HUMAN PRESCRIPTION DRUG\" AND effective_time:[20240101 TO 20261230] AND (openfda.substance_name:CEF* OR openfda.substance_name:CEPH*)",
+   "total": 389,
+   "api_last_updated": "2026-12-29"
+  },
+  "generic": {
+   "query": "openfda.product_type:\"HUMAN PRESCRIPTION DRUG\" AND effective_time:[20240101 TO 20261230] AND (openfda.generic_name:CEF* OR openfda.generic_name:CEPH*)",
+   "total": 390,
+   "api_last_updated": "2026-12-29"
+  }
+ },
+ "rxclass_ingredients_enumerated": [
+  "cefaclor",
+  "cefadroxil",
+  "cefazolin",
+  "cefdinir",
+  "cefditoren",
+  "cefepime",
+  "cefiderocol",
+  "cefixime",
+  "cefotaxime",
+  "cefotetan",
+  "cefoxitin",
+  "cefpodoxime",
+  "cefprozil",
+  "ceftaroline",
+  "ceftazidime",
+  "ceftibuten",
+  "ceftizoxime",
+  "ceftobiprole",
+  "ceftolozane",
+  "ceftriaxone",
+  "cefuroxime",
+  "cephalexin"
+ ],
+ "docs_fetched_union": 390,
+ "docs_unmapped": 0,
+ "unmapped_generic_names": [],
+ "stubs_excluded": 2,
+ "primary": {
+  "n_docs": 388,
+  "numeric_10": 312,
+  "numeric_other": 0,
+  "warning_no_number": 76,
+  "no_mention": 0,
+  "pct_numeric_10": 80.4
+ },
+ "primary_incl_stubs": {
+  "n_docs": 390,
+  "numeric_10": 312,
+  "numeric_other": 0,
+  "warning_no_number": 76,
+  "no_mention": 2,
+  "pct_numeric_10": 80.0
+ },
+ "primary_original_packager": {
+  "n_docs": 136,
+  "numeric_10": 98,
+  "numeric_other": 0,
+  "warning_no_number": 38,
+  "no_mention": 0,
+  "pct_numeric_10": 72.1
+ },
+ "primary_repackager_or_unflagged": {
+  "n_docs": 252,
+  "numeric_10": 214,
+  "numeric_other": 0,
+  "warning_no_number": 38,
+  "no_mention": 0,
+  "pct_numeric_10": 84.9
+ },
+ "up_to_10_anywhere_primary": 312,
+ "pct10_anywhere_primary": 388,
+ "category_changes_incl_pde": 0,
+ "subtypes_primary": {
+  "up_to_10": 329,
+  "other_number": 2
+ },
+ "figure_sections_primary": {
+  "warnings": 148,
+  "warnings_and_cautions": 164
+ },
+ "ingredients_with_docs": [
+  "cefaclor",
+  "cefadroxil",
+  "cefazolin",
+  "cefdinir",
+  "cefepime",
+  "cefiderocol",
+  "cefixime",
+  "cefotaxime",
+  "cefotetan",
+  "cefoxitin",
+  "cefpodoxime",
+  "cefprozil",
+  "ceftaroline",
+  "ceftazidime",
+  "ceftobiprole",
+  "ceftolozane",
+  "ceftriaxone",
+  "cefuroxime",
+  "cephalexin"
+ ],
+ "ingredients_zero_docs": [
+  "cefditoren",
+  "ceftibuten",
+  "ceftizoxime"
+ ],
+ "multi_ingredient_docs": 0,
+ "dedup_ingredient_x_manufacturer": {
+  "units": 166,
+  "units_any_numeric_10": 125,
+  "units_all_numeric_10": 125
+ },
+ "cephalexin_share_of_primary": 0.361
+}

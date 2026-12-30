@@ -1,0 +1,5 @@
+route,n_docs,numeric_10,numeric_other,warning_no_number,no_mention,pct_numeric_10
+ORAL,310,274,0,36,0,88.4
+INTRAMUSCULAR;INTRAVENOUS,41,21,0,20,0,51.2
+INTRAVENOUS,36,16,0,20,0,44.4
+INTRAMUSCULAR;INTRAVENOUS;PARENTERAL,1,1,0,0,0,100.0

@@ -1,0 +1,23 @@
+ingredient,generation,n_docs,numeric_10,numeric_other,warning_no_number,no_mention,pct_numeric_10,n_original_packager,numeric_10_original_packager,routes,n_manufacturers
+cefaclor,2nd,2,2,0,0,0,100.0,1,1,ORAL,2
+cefadroxil,1st,36,36,0,0,0,100.0,10,10,ORAL,19
+cefazolin,1st,21,21,0,0,0,100.0,17,17,INTRAMUSCULAR;INTRAVENOUS;INTRAMUSCULAR;INTRAVENOUS;PARENTERAL;INTRAVENOUS,11
+cefdinir,3rd,59,59,0,0,0,100.0,9,9,ORAL,24
+cefditoren,3rd,0,0,0,0,0,,0,0,,0
+cefepime,4th,10,9,0,1,0,90.0,10,9,INTRAMUSCULAR;INTRAVENOUS;INTRAVENOUS,8
+cefiderocol,5th/other (siderophore),1,0,0,1,0,0.0,1,0,INTRAVENOUS,1
+cefixime,3rd,9,9,0,0,0,100.0,5,5,ORAL,6
+cefotaxime,3rd,3,0,0,3,0,0.0,3,0,INTRAMUSCULAR;INTRAVENOUS;INTRAVENOUS,2
+cefotetan,2nd (cephamycin),3,3,0,0,0,100.0,3,3,INTRAMUSCULAR;INTRAVENOUS,3
+cefoxitin,2nd (cephamycin),5,0,0,5,0,0.0,5,0,INTRAVENOUS,3
+cefpodoxime,3rd,16,16,0,0,0,100.0,9,9,ORAL,10
+cefprozil,2nd,12,12,0,0,0,100.0,10,10,ORAL,6
+ceftaroline,5th/other,3,0,0,3,0,0.0,3,0,INTRAVENOUS,2
+ceftazidime,3rd,6,5,0,1,0,83.3,6,5,INTRAMUSCULAR;INTRAVENOUS;INTRAVENOUS,4
+ceftibuten,3rd,0,0,0,0,0,,0,0,,0
+ceftizoxime,3rd,0,0,0,0,0,,0,0,,0
+ceftobiprole,5th/other,1,0,0,1,0,0.0,1,0,INTRAVENOUS,1
+ceftolozane,5th/other,1,0,0,1,0,0.0,1,0,INTRAVENOUS,1
+ceftriaxone,3rd,23,0,0,23,0,0.0,14,0,INTRAMUSCULAR;INTRAVENOUS;INTRAVENOUS,11
+cefuroxime,2nd,37,0,0,37,0,0.0,8,0,INTRAMUSCULAR;INTRAVENOUS;ORAL,18
+cephalexin,1st,140,140,0,0,0,100.0,20,20,ORAL,34

@@ -1,0 +1,20 @@
+ingredient,r1_stratum,n_with_up_to_10pct,N_documents,pct,n_original_packager_with_figure,N_original_packager_documents
+cephalexin,identical-R1 aminocephalosporin,140,140,100.0,20,20
+cefadroxil,identical-R1 aminocephalosporin,36,36,100.0,10,10
+cefprozil,identical-R1 aminocephalosporin,12,12,100.0,10,10
+cefaclor,identical-R1 aminocephalosporin,2,2,100.0,1,1
+cefazolin,dissimilar/unique R1,21,21,100.0,17,17
+cefdinir,dissimilar/unique R1,59,59,100.0,9,9
+cefpodoxime,dissimilar/unique R1,16,16,100.0,9,9
+cefixime,dissimilar/unique R1,9,9,100.0,5,5
+cefepime,dissimilar/unique R1,9,10,90.0,9,10
+ceftazidime,dissimilar/unique R1,5,6,83.3,5,6
+cefotetan,other carrier (cefotetan; R1 not classified here),3,3,100.0,3,3
+cefuroxime,caution without number in window,0,37,0.0,0,8
+ceftriaxone,caution without number in window,0,23,0.0,0,14
+cefoxitin,caution without number in window,0,5,0.0,0,5
+cefotaxime,caution without number in window,0,3,0.0,0,3
+ceftaroline,caution without number in window,0,3,0.0,0,3
+cefiderocol,caution without number in window,0,1,0.0,0,1
+ceftobiprole,caution without number in window,0,1,0.0,0,1
+ceftolozane,caution without number in window,0,1,0.0,0,1

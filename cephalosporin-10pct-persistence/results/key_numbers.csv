@@ -1,0 +1,13 @@
+measure,n,N,pct
+all documents in window carrying 'up to 10%',312,388,80.4
+identical-R1 aminocephalosporins (cephalexin/cefadroxil/cefprozil/cefaclor),190,190,100.0
+dissimilar/unique-R1 carriers (cefazolin/cefdinir/cefpodoxime/cefixime/cefepime/ceftazidime),119,121,98.3
+"dissimilar/unique-R1, original-packager stratum",54,56,96.4
+cefotetan (R1 not classified here),3,3,100.0
+"eight zero-in-window ingredients (caution, no number)",0,74,0.0
+"caution without any number, all ingredients",76,388,19.6
+alternative numeric figure in context,0,388,0.0
+no penicillin/beta-lactam hypersensitivity mention,0,388,0.0
+original-packager documents carrying figure,98,136,72.1
+repackager/unflagged documents carrying figure,214,252,84.9
+ingredients at 100% / partial / 0% (of 19 with documents),9 / 2 / 8,19,

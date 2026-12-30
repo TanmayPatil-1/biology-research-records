@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+title: "Persistence of the 'up to 10%' penicillin cross-hypersensitivity figure in US cephalosporin label documents [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Census of 388 US cephalosporin label documents (SPLs effective
+  2024-01-01 to 2026-12-30; documents, not drugs or patients): 312
+  (80.4%) carry the 'up to 10%' penicillin cross-hypersensitivity
+  figure, but the split is by ingredient template: 9 of 19 ingredients
+  at 100%, 2 partial, 8 at 0% with caution retained and no number.
+  Dissimilar/unique-R1 carriers 119/121 documents (original-packager
+  54/56). Presence is not proof of regulatory error; absence of the
+  number with caution retained is not a safety gap.
