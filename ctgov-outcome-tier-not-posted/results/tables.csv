@@ -1,0 +1,74 @@
+estimand,numerator,denominator,pct,universe
+trials_interventional_hasResults,76903,76903,100.0,CT.gov API v2 freeze 2026-12-30
+trials_any_not_posted_outcome,4106,76903,5.339,trials
+primary_outcomes_total,174881,174881,100.0,outcomes in results module
+primary_outcomes_not_posted,341,174881,0.195,outcomes
+trials_any_primary_not_posted,185,76903,0.241,trials
+primary_np_leg_A_future_due,24,341,7.038,NP outcomes of tier
+primary_np_leg_B_past_due_date,34,341,9.971,NP outcomes of tier
+primary_np_leg_C_nodate_notcompleted,3,341,0.88,NP outcomes of tier
+primary_np_leg_D_nodate_completed_recent,5,341,1.466,NP outcomes of tier
+primary_np_leg_D2_nodate_terminated_recent,4,341,1.173,NP outcomes of tier
+primary_np_leg_E_nodate_completed_stale,195,341,57.185,NP outcomes of tier
+primary_np_leg_F_nodate_terminated_stale,76,341,22.287,NP outcomes of tier
+secondary_outcomes_total,441049,441049,100.0,outcomes in results module
+secondary_outcomes_not_posted,11541,441049,2.617,outcomes
+trials_any_secondary_not_posted,2471,76903,3.213,trials
+secondary_np_leg_A_future_due,2516,11541,21.801,NP outcomes of tier
+secondary_np_leg_B_past_due_date,820,11541,7.105,NP outcomes of tier
+secondary_np_leg_C_nodate_notcompleted,1468,11541,12.72,NP outcomes of tier
+secondary_np_leg_D_nodate_completed_recent,1720,11541,14.903,NP outcomes of tier
+secondary_np_leg_D2_nodate_terminated_recent,340,11541,2.946,NP outcomes of tier
+secondary_np_leg_E_nodate_completed_stale,3984,11541,34.52,NP outcomes of tier
+secondary_np_leg_F_nodate_terminated_stale,693,11541,6.005,NP outcomes of tier
+other_pre_specified_outcomes_total,28954,28954,100.0,outcomes in results module
+other_pre_specified_outcomes_not_posted,7763,28954,26.811,outcomes
+trials_any_other_pre_specified_not_posted,1788,76903,2.325,trials
+other_pre_specified_np_leg_A_future_due,129,7763,1.662,NP outcomes of tier
+other_pre_specified_np_leg_B_past_due_date,107,7763,1.378,NP outcomes of tier
+other_pre_specified_np_leg_C_nodate_notcompleted,660,7763,8.502,NP outcomes of tier
+other_pre_specified_np_leg_D_nodate_completed_recent,2807,7763,36.159,NP outcomes of tier
+other_pre_specified_np_leg_D2_nodate_terminated_recent,418,7763,5.385,NP outcomes of tier
+other_pre_specified_np_leg_E_nodate_completed_stale,3116,7763,40.139,NP outcomes of tier
+other_pre_specified_np_leg_F_nodate_terminated_stale,526,7763,6.776,NP outcomes of tier
+post_hoc_outcomes_total,2200,2200,100.0,outcomes in results module
+post_hoc_outcomes_not_posted,39,2200,1.773,outcomes
+trials_any_post_hoc_not_posted,25,76903,0.033,trials
+post_hoc_np_leg_A_future_due,12,39,30.769,NP outcomes of tier
+post_hoc_np_leg_B_past_due_date,5,39,12.821,NP outcomes of tier
+post_hoc_np_leg_C_nodate_notcompleted,1,39,2.564,NP outcomes of tier
+post_hoc_np_leg_D_nodate_completed_recent,9,39,23.077,NP outcomes of tier
+post_hoc_np_leg_D2_nodate_terminated_recent,4,39,10.256,NP outcomes of tier
+post_hoc_np_leg_E_nodate_completed_stale,7,39,17.949,NP outcomes of tier
+post_hoc_np_leg_F_nodate_terminated_stale,1,39,2.564,NP outcomes of tier
+secondary_np_rate_era_<=2018,3222,170376,1.891,"secondary outcomes, results-first-post era"
+trials_secondary_np_era_<=2018,1022,32180,3.176,trials
+secondary_np_rate_era_2019-21,1425,103119,1.382,"secondary outcomes, results-first-post era"
+trials_secondary_np_era_2019-21,288,17234,1.671,trials
+secondary_np_rate_era_2022-23,1232,55076,2.237,"secondary outcomes, results-first-post era"
+trials_secondary_np_era_2022-23,192,8813,2.179,trials
+secondary_np_rate_era_2024-25,3486,78210,4.457,"secondary outcomes, results-first-post era"
+trials_secondary_np_era_2024-25,577,13078,4.412,trials
+secondary_np_rate_era_2026,2176,34268,6.35,"secondary outcomes, results-first-post era"
+trials_secondary_np_era_2026,392,5598,7.003,trials
+secondary_np_rate_sponsor_INDUSTRY,4462,278970,1.599,secondary outcomes
+secondary_np_rate_sponsor_OTHER,6146,136664,4.497,secondary outcomes
+secondary_np_rate_sponsor_NIH,359,14021,2.56,secondary outcomes
+secondary_np_rate_sponsor_FED,201,5580,3.602,secondary outcomes
+secondary_np_rate_sponsor_NETWORK,264,4519,5.842,secondary outcomes
+secondary_np_rate_phase_PHASE1,700,38039,1.84,secondary outcomes
+secondary_np_rate_phase_PHASE2,3160,143315,2.205,secondary outcomes
+secondary_np_rate_phase_PHASE3,2817,127363,2.212,secondary outcomes
+secondary_np_rate_phase_PHASE4,823,41677,1.975,secondary outcomes
+secondary_np_rate_phase_OTHER_PHASE,4033,90386,4.462,secondary outcomes
+secondary_np_rate_status_COMPLETED,7039,368121,1.912,secondary outcomes
+secondary_np_rate_status_TERMINATED,1174,61889,1.897,secondary outcomes
+secondary_np_rate_status_ACTIVE_NOT_RECRUITING,3035,10331,29.378,secondary outcomes
+secondary_np_stale_completed_pre2024_total,4405,11541,38.168,secondary NP outcomes
+secondary_np_legE_completion_pre2024,3821,3984,95.909,leg E outcomes
+secondary_np_legE_completion_le2019,3152,3984,79.117,leg E outcomes
+trials_secondary_np_legE,1078,76903,1.402,trials
+hand_stale_secondary_np_unexplained_pass1,146,160,91.25,hash sample completed+results pre-2024 secondary NP
+hand_documented_pass1,14,160,8.75,hand sample
+hand_documented_notyetdue_or_notcollected,3,160,1.875,hand sample: 2 future anticipated date + 1 not evaluated
+hand_dual_agreement,157,160,98.125,pass1 manual vs pass2 lexical rule; kappa 0.886

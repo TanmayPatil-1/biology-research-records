@@ -1,0 +1,11 @@
+Figure 1 alt text. Horizontal bar chart of NOT_POSTED
+shells as a percentage of outcomes in each tier, in
+76,903 interventional trials with posted results on
+ClinicalTrials.gov, snapshot 2026-12-30. Values, shortest
+bar to longest: Primary 0.20% (341 of 174,881 outcomes).
+Post-hoc 1.77% (39 of 2,200). Secondary 2.62%
+(11,541 of 441,049). Other pre-specified 26.81%
+(7,763 of 28,954), where reporting is optional, so that
+bar is context only and not a completeness failure.
+Every plotted value matches results/tables.csv and
+results/summary.json.

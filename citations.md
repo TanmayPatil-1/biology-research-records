@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 118 records (16 Settled, 102 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 119 records (16 Settled, 103 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 118 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 102 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 119 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 103 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.62.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.63.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.62.0; cite the commit you actually read. No DOI
+status as of v0.63.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 102 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 103 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 118 records itself (e.g. “a collection of
-  research records (16 Settled, 102 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 118 records to support one number.
+  you are referring to the set of 119 records itself (e.g. “a collection of
+  research records (16 Settled, 103 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 119 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 118 records (16 Settled, 102 Preliminary) (117 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 102 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.62.0 (cite the commit you read). Digital research records (16 Settled, 102 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 118 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 119 records (16 Settled, 103 Preliminary) (118 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 103 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.63.0 (cite the commit you read). Digital research records (16 Settled, 103 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 119 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 118 records (16 Settled, 102 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 102 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 119 records (16 Settled, 103 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 103 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.62.0 (cite the commit you read)},
-  note         = {117 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 102 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 118 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.63.0 (cite the commit you read)},
+  note         = {118 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 103 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 119 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 118 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 119 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1827,5 +1827,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (svi-zero-tie-percentile-floor/), version v0.62.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Also: Also: SVI zero-tie percentile floor re-use audit (zero-groups-only midrank counterfactual, not a correction; national tract ranking, SVI 2022).},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/svi-zero-tie-percentile-floor}
+}
+```
+
+### `ctgov-outcome-tier-not-posted` — Preliminary
+
+> Patil, T. (2026). Empty outcome shells inside posted ClinicalTrials.gov results, by outcome tier [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`ctgov-outcome-tier-not-posted/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.63.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Headline is the stale secondary leg: 3,984 NOT_POSTED secondary outcomes (0.90% of 441,049 secondary outcomes, 34.5% of secondary shells, 1,078 trials = 1.40%) in completed trials with results first posted pre-2024 and no anticipated posting date. Tier shell rates: primary 341/174,881 = 0.20%, secondary 11,541/441,049 = 2.62%, other pre-specified 7,763/28,954 = 26.81% (optional reporting, context only). Legs A+C+D+D2 = 52.4% are prestated-rule exclusions. Hand-coding of the 4,405 completed/pre-2024 stale pool (including dated shells, not leg E alone): unexplained 146/160 = 91.3%, second-coder replication 110/120 = 91.7%. NOT_POSTED does not show suppression, non-compliance, switching, or never-collected; applicability not determined, no compliance rate follows. Independent fresh-download rerun MATCH exact headline cells; attacker 20/30 headline-conditional. No first/priority claim; PRS operational use credited.
+
+```bibtex
+@misc{patil2026_ctgov_outcome_tier_not_posted,
+  author       = {Patil, Tanmay},
+  title        = {Empty outcome shells inside posted ClinicalTrials.gov results, by outcome tier [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ctgov-outcome-tier-not-posted/), version v0.63.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Headline is the stale secondary leg: 3,984 NOT_POSTED secondary outcomes (0.90% of 441,049 secondary outcomes, 34.5% of secondary shells, 1,078 trials = 1.40%) in completed trials with results first posted pre-2024 and no anticipated posting date. Tier shell rates: primary 341/174,881 = 0.20%, secondary 11,541/441,049 = 2.62%, other pre-specified 7,763/28,954 = 26.81% (optional reporting, context only). Legs A+C+D+D2 = 52.4% are prestated-rule exclusions. Hand-coding of the 4,405 completed/pre-2024 stale pool (including dated shells, not leg E alone): unexplained 146/160 = 91.3%, second-coder replication 110/120 = 91.7%. NOT_POSTED does not show suppression, non-compliance, switching, or never-collected; applicability not determined, no compliance rate follows. Independent fresh-download rerun MATCH exact headline cells; attacker 20/30 headline-conditional. No first/priority claim; PRS operational use credited.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-outcome-tier-not-posted}
 }
 ```

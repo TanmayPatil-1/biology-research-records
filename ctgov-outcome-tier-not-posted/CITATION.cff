@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Empty outcome shells inside posted ClinicalTrials.gov results, by outcome tier"
+message: "Preliminary record; cite the commit you read, with status and qualifiers attached."
+type: dataset
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: 2026-12-30
+abstract: "Census of NOT_POSTED outcome shells by tier in 76,903 interventional trials with posted results (snapshot 2026-12-30). Stale-undocumented secondary shells: 3,984 (0.90% of secondary outcomes; 1,078 trials). NOT_POSTED is not suppression or non-compliance; other pre-specified reporting is optional."
+keywords:
+  - ClinicalTrials.gov
+  - reportingStatus
+  - NOT_POSTED
+  - outcome measures
+  - registry completeness
+license: CC-BY-4.0

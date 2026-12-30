@@ -1,0 +1,8 @@
+# Pinned for a clean install (Python 3.12.3).
+# requests: ClinicalTrials.gov API v2 fetch (census code).
+# matplotlib: figure only; does not affect any number.
+# The committed figure was made with matplotlib 3.6.3;
+# 3.8.4 is pinned because 3.6.3 has no Python 3.12 wheel,
+# so a regenerated figure may differ in bytes, same values.
+requests==2.31.0
+matplotlib==3.8.4

@@ -1,0 +1,445 @@
+{
+  "snapshot": "2026-12-30",
+  "source": "ClinicalTrials.gov API v2",
+  "status": "Preliminary",
+  "aggregates": {
+    "trials_interventional_hasResults": {
+      "numerator": 76903,
+      "denominator": 76903,
+      "pct": 100.0,
+      "universe": "CT.gov API v2 freeze 2026-12-30"
+    },
+    "trials_any_not_posted_outcome": {
+      "numerator": 4106,
+      "denominator": 76903,
+      "pct": 5.339,
+      "universe": "trials"
+    },
+    "primary_outcomes_total": {
+      "numerator": 174881,
+      "denominator": 174881,
+      "pct": 100.0,
+      "universe": "outcomes in results module"
+    },
+    "primary_outcomes_not_posted": {
+      "numerator": 341,
+      "denominator": 174881,
+      "pct": 0.195,
+      "universe": "outcomes"
+    },
+    "trials_any_primary_not_posted": {
+      "numerator": 185,
+      "denominator": 76903,
+      "pct": 0.241,
+      "universe": "trials"
+    },
+    "primary_np_leg_A_future_due": {
+      "numerator": 24,
+      "denominator": 341,
+      "pct": 7.038,
+      "universe": "NP outcomes of tier"
+    },
+    "primary_np_leg_B_past_due_date": {
+      "numerator": 34,
+      "denominator": 341,
+      "pct": 9.971,
+      "universe": "NP outcomes of tier"
+    },
+    "primary_np_leg_C_nodate_notcompleted": {
+      "numerator": 3,
+      "denominator": 341,
+      "pct": 0.88,
+      "universe": "NP outcomes of tier"
+    },
+    "primary_np_leg_D_nodate_completed_recent": {
+      "numerator": 5,
+      "denominator": 341,
+      "pct": 1.466,
+      "universe": "NP outcomes of tier"
+    },
+    "primary_np_leg_D2_nodate_terminated_recent": {
+      "numerator": 4,
+      "denominator": 341,
+      "pct": 1.173,
+      "universe": "NP outcomes of tier"
+    },
+    "primary_np_leg_E_nodate_completed_stale": {
+      "numerator": 195,
+      "denominator": 341,
+      "pct": 57.185,
+      "universe": "NP outcomes of tier"
+    },
+    "primary_np_leg_F_nodate_terminated_stale": {
+      "numerator": 76,
+      "denominator": 341,
+      "pct": 22.287,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_outcomes_total": {
+      "numerator": 441049,
+      "denominator": 441049,
+      "pct": 100.0,
+      "universe": "outcomes in results module"
+    },
+    "secondary_outcomes_not_posted": {
+      "numerator": 11541,
+      "denominator": 441049,
+      "pct": 2.617,
+      "universe": "outcomes"
+    },
+    "trials_any_secondary_not_posted": {
+      "numerator": 2471,
+      "denominator": 76903,
+      "pct": 3.213,
+      "universe": "trials"
+    },
+    "secondary_np_leg_A_future_due": {
+      "numerator": 2516,
+      "denominator": 11541,
+      "pct": 21.801,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_leg_B_past_due_date": {
+      "numerator": 820,
+      "denominator": 11541,
+      "pct": 7.105,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_leg_C_nodate_notcompleted": {
+      "numerator": 1468,
+      "denominator": 11541,
+      "pct": 12.72,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_leg_D_nodate_completed_recent": {
+      "numerator": 1720,
+      "denominator": 11541,
+      "pct": 14.903,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_leg_D2_nodate_terminated_recent": {
+      "numerator": 340,
+      "denominator": 11541,
+      "pct": 2.946,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_leg_E_nodate_completed_stale": {
+      "numerator": 3984,
+      "denominator": 11541,
+      "pct": 34.52,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_leg_F_nodate_terminated_stale": {
+      "numerator": 693,
+      "denominator": 11541,
+      "pct": 6.005,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_outcomes_total": {
+      "numerator": 28954,
+      "denominator": 28954,
+      "pct": 100.0,
+      "universe": "outcomes in results module"
+    },
+    "other_pre_specified_outcomes_not_posted": {
+      "numerator": 7763,
+      "denominator": 28954,
+      "pct": 26.811,
+      "universe": "outcomes"
+    },
+    "trials_any_other_pre_specified_not_posted": {
+      "numerator": 1788,
+      "denominator": 76903,
+      "pct": 2.325,
+      "universe": "trials"
+    },
+    "other_pre_specified_np_leg_A_future_due": {
+      "numerator": 129,
+      "denominator": 7763,
+      "pct": 1.662,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_np_leg_B_past_due_date": {
+      "numerator": 107,
+      "denominator": 7763,
+      "pct": 1.378,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_np_leg_C_nodate_notcompleted": {
+      "numerator": 660,
+      "denominator": 7763,
+      "pct": 8.502,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_np_leg_D_nodate_completed_recent": {
+      "numerator": 2807,
+      "denominator": 7763,
+      "pct": 36.159,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_np_leg_D2_nodate_terminated_recent": {
+      "numerator": 418,
+      "denominator": 7763,
+      "pct": 5.385,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_np_leg_E_nodate_completed_stale": {
+      "numerator": 3116,
+      "denominator": 7763,
+      "pct": 40.139,
+      "universe": "NP outcomes of tier"
+    },
+    "other_pre_specified_np_leg_F_nodate_terminated_stale": {
+      "numerator": 526,
+      "denominator": 7763,
+      "pct": 6.776,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_outcomes_total": {
+      "numerator": 2200,
+      "denominator": 2200,
+      "pct": 100.0,
+      "universe": "outcomes in results module"
+    },
+    "post_hoc_outcomes_not_posted": {
+      "numerator": 39,
+      "denominator": 2200,
+      "pct": 1.773,
+      "universe": "outcomes"
+    },
+    "trials_any_post_hoc_not_posted": {
+      "numerator": 25,
+      "denominator": 76903,
+      "pct": 0.033,
+      "universe": "trials"
+    },
+    "post_hoc_np_leg_A_future_due": {
+      "numerator": 12,
+      "denominator": 39,
+      "pct": 30.769,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_np_leg_B_past_due_date": {
+      "numerator": 5,
+      "denominator": 39,
+      "pct": 12.821,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_np_leg_C_nodate_notcompleted": {
+      "numerator": 1,
+      "denominator": 39,
+      "pct": 2.564,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_np_leg_D_nodate_completed_recent": {
+      "numerator": 9,
+      "denominator": 39,
+      "pct": 23.077,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_np_leg_D2_nodate_terminated_recent": {
+      "numerator": 4,
+      "denominator": 39,
+      "pct": 10.256,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_np_leg_E_nodate_completed_stale": {
+      "numerator": 7,
+      "denominator": 39,
+      "pct": 17.949,
+      "universe": "NP outcomes of tier"
+    },
+    "post_hoc_np_leg_F_nodate_terminated_stale": {
+      "numerator": 1,
+      "denominator": 39,
+      "pct": 2.564,
+      "universe": "NP outcomes of tier"
+    },
+    "secondary_np_rate_era_<=2018": {
+      "numerator": 3222,
+      "denominator": 170376,
+      "pct": 1.891,
+      "universe": "secondary outcomes, results-first-post era"
+    },
+    "trials_secondary_np_era_<=2018": {
+      "numerator": 1022,
+      "denominator": 32180,
+      "pct": 3.176,
+      "universe": "trials"
+    },
+    "secondary_np_rate_era_2019-21": {
+      "numerator": 1425,
+      "denominator": 103119,
+      "pct": 1.382,
+      "universe": "secondary outcomes, results-first-post era"
+    },
+    "trials_secondary_np_era_2019-21": {
+      "numerator": 288,
+      "denominator": 17234,
+      "pct": 1.671,
+      "universe": "trials"
+    },
+    "secondary_np_rate_era_2022-23": {
+      "numerator": 1232,
+      "denominator": 55076,
+      "pct": 2.237,
+      "universe": "secondary outcomes, results-first-post era"
+    },
+    "trials_secondary_np_era_2022-23": {
+      "numerator": 192,
+      "denominator": 8813,
+      "pct": 2.179,
+      "universe": "trials"
+    },
+    "secondary_np_rate_era_2024-25": {
+      "numerator": 3486,
+      "denominator": 78210,
+      "pct": 4.457,
+      "universe": "secondary outcomes, results-first-post era"
+    },
+    "trials_secondary_np_era_2024-25": {
+      "numerator": 577,
+      "denominator": 13078,
+      "pct": 4.412,
+      "universe": "trials"
+    },
+    "secondary_np_rate_era_2026": {
+      "numerator": 2176,
+      "denominator": 34268,
+      "pct": 6.35,
+      "universe": "secondary outcomes, results-first-post era"
+    },
+    "trials_secondary_np_era_2026": {
+      "numerator": 392,
+      "denominator": 5598,
+      "pct": 7.003,
+      "universe": "trials"
+    },
+    "secondary_np_rate_sponsor_INDUSTRY": {
+      "numerator": 4462,
+      "denominator": 278970,
+      "pct": 1.599,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_sponsor_OTHER": {
+      "numerator": 6146,
+      "denominator": 136664,
+      "pct": 4.497,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_sponsor_NIH": {
+      "numerator": 359,
+      "denominator": 14021,
+      "pct": 2.56,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_sponsor_FED": {
+      "numerator": 201,
+      "denominator": 5580,
+      "pct": 3.602,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_sponsor_NETWORK": {
+      "numerator": 264,
+      "denominator": 4519,
+      "pct": 5.842,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_phase_PHASE1": {
+      "numerator": 700,
+      "denominator": 38039,
+      "pct": 1.84,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_phase_PHASE2": {
+      "numerator": 3160,
+      "denominator": 143315,
+      "pct": 2.205,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_phase_PHASE3": {
+      "numerator": 2817,
+      "denominator": 127363,
+      "pct": 2.212,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_phase_PHASE4": {
+      "numerator": 823,
+      "denominator": 41677,
+      "pct": 1.975,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_phase_OTHER_PHASE": {
+      "numerator": 4033,
+      "denominator": 90386,
+      "pct": 4.462,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_status_COMPLETED": {
+      "numerator": 7039,
+      "denominator": 368121,
+      "pct": 1.912,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_status_TERMINATED": {
+      "numerator": 1174,
+      "denominator": 61889,
+      "pct": 1.897,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_rate_status_ACTIVE_NOT_RECRUITING": {
+      "numerator": 3035,
+      "denominator": 10331,
+      "pct": 29.378,
+      "universe": "secondary outcomes"
+    },
+    "secondary_np_stale_completed_pre2024_total": {
+      "numerator": 4405,
+      "denominator": 11541,
+      "pct": 38.168,
+      "universe": "secondary NP outcomes"
+    },
+    "secondary_np_legE_completion_pre2024": {
+      "numerator": 3821,
+      "denominator": 3984,
+      "pct": 95.909,
+      "universe": "leg E outcomes"
+    },
+    "secondary_np_legE_completion_le2019": {
+      "numerator": 3152,
+      "denominator": 3984,
+      "pct": 79.117,
+      "universe": "leg E outcomes"
+    },
+    "trials_secondary_np_legE": {
+      "numerator": 1078,
+      "denominator": 76903,
+      "pct": 1.402,
+      "universe": "trials"
+    },
+    "hand_stale_secondary_np_unexplained_pass1": {
+      "numerator": 146,
+      "denominator": 160,
+      "pct": 91.25,
+      "universe": "hash sample completed+results pre-2024 secondary NP"
+    },
+    "hand_documented_pass1": {
+      "numerator": 14,
+      "denominator": 160,
+      "pct": 8.75,
+      "universe": "hand sample"
+    },
+    "hand_documented_notyetdue_or_notcollected": {
+      "numerator": 3,
+      "denominator": 160,
+      "pct": 1.875,
+      "universe": "hand sample: 2 future anticipated date + 1 not evaluated"
+    },
+    "hand_dual_agreement": {
+      "numerator": 157,
+      "denominator": 160,
+      "pct": 98.125,
+      "universe": "pass1 manual vs pass2 lexical rule; kappa 0.886"
+    }
+  }
+}
