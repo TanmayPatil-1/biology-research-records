@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 144 records (16 Settled, 128 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 145 records (16 Settled, 129 Preliminary)](README.md)
 
-Version v0.89.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.90.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-144 records by Tanmay Patil (16 Settled, 128 Preliminary; Settled is not peer review), made with
+145 records by Tanmay Patil (16 Settled, 129 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 128 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 129 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 128 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 129 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 128 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 129 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 128 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 129 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -786,3 +786,5 @@ public datasets and registries, not clinical guidance.
 - [medqa-answer-key-imbalance](medqa-answer-key-imbalance/) — Preliminary. USMLE 4-option key: test A27.7/B24.3/C27.2/D20.8 (n=1,273), train D23.4, dev D21.5, pooled D23.0 — a whole-dataset last-position deficit, worst in test (heterogeneity p=0.050); 5-option pooled E17.7, released files show order-preserving deletion contrary to Jin et al.'s stated shuffle (unresolved provenance discrepancy); canonical release verified 2026-12-30; no model evaluated and no published score shown wrong, frontier impact small and sign-dependent.
 
 - [cdc-art-diagnosis-cell-sparsity](cdc-art-diagnosis-cell-sparsity/) — Preliminary. 2023 own-eggs intended-retrieval headline question: no-diagnosis-filter age cells 76.9% plain percentages vs diagnosis-filtered cells 18.8% plain of 14,784 (461 clinics + National; 24.5% of reported; uterine 6.0% raw/9.2% reported vs male factor 40.5%/45.7%); 57.9% fraction-form denominator-under-20, by-design CDC suppression quantified not concealment; 2023 encoding splice (no-cycle 0.0 to N/A/blank, cycle_count dropped, data_value_num zero-share 76.3% to 0.6%) makes naive pooled parseable mean jump +10.1pp; no splice victim or misranking traced.
+
+- [tka-bmi40-cutoff-turned-away](tka-bmi40-cutoff-turned-away/) — Preliminary. Wilson 2022 (pre-guideline, single centre): 136/256 (53.1% of complete follow-up; 47.2% of 288 enrolled) neither underwent TKA nor became eligible within 2 years — not permanent denial — while 64/256 (25.0%) received TKA above BMI 40 anyway (variable enforcement); Springer 2019 hip+knee pooled corroborates low conversion (58/289, 20.1% operated) and is not pooled; survey/policy percentages count respondents/documents, not patients; waiting harm inferred, not measured.

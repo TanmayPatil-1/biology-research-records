@@ -1,0 +1,19 @@
+Figure 1 alt text (also embedded in README.md)
+
+Preliminary horizontal bar chart: What happened within 2 years to patients
+turned away under one centre's BMI-40 knee-replacement cutoff (Wilson et
+al. 2022). Of 256 patients with complete 2-year follow-up (of 288 enrolled):
+136 of 256 (53.1%) had neither knee replacement nor became eligible at
+2 years; 64 of 256 (25.0%) had knee replacement at BMI above 40 despite the
+cutoff; 37 of 256 (14.5%, published as 14.4%) became eligible with BMI below
+40 but had no knee replacement; 12 of 256 (4.7%) had knee replacement at BMI
+below 40; 7 of 256 (2.7%) had surgery at an outside hospital. Single centre,
+2-year window only — not permanent denial. Aggregates transcribed from the
+published paper; no patient-level data. This record is not peer reviewed.
+
+Long description: The five bars sum to all 256 patients. The largest group
+(just over half) neither received surgery nor reached BMI below 40 within
+2 years. The second-largest group (one quarter) received surgery above
+BMI 40 anyway, showing the cutoff was not applied inflexibly in practice.
+Only 49 of 256 (19.1%) reached BMI below 40 in total. Full numbers with
+qualifiers are in data/key-numbers.csv.

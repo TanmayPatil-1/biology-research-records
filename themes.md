@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 144 records (16 Settled, 128 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 145 records (16 Settled, 129 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 144 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 128 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 145 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 129 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 128 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 129 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -476,7 +476,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 128 Preliminary; Settled is not
+carry their own status (16 Settled, 129 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -486,12 +486,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 128 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 129 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.89.0. Guide page (records cited are 16 Settled, 128 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.90.0. Guide page (records cited are 16 Settled, 129 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -633,3 +633,5 @@ record — not this synthesis — for any specific figure.
 - **[medqa-answer-key-imbalance](medqa-answer-key-imbalance/)** — Preliminary. USMLE 4-option key: test A27.7/B24.3/C27.2/D20.8 (n=1,273), train D23.4, dev D21.5, pooled D23.0 — a whole-dataset last-position deficit, worst in test (heterogeneity p=0.050); 5-option pooled E17.7, released files show order-preserving deletion contrary to Jin et al.'s stated shuffle (unresolved provenance discrepancy); canonical release verified 2026-12-30; no model evaluated and no published score shown wrong, frontier impact small and sign-dependent.
 
 - **[cdc-art-diagnosis-cell-sparsity](cdc-art-diagnosis-cell-sparsity/)** — Preliminary. 2023 own-eggs intended-retrieval headline question: no-diagnosis-filter age cells 76.9% plain percentages vs diagnosis-filtered cells 18.8% plain of 14,784 (461 clinics + National; 24.5% of reported; uterine 6.0% raw/9.2% reported vs male factor 40.5%/45.7%); 57.9% fraction-form denominator-under-20, by-design CDC suppression quantified not concealment; 2023 encoding splice (no-cycle 0.0 to N/A/blank, cycle_count dropped, data_value_num zero-share 76.3% to 0.6%) makes naive pooled parseable mean jump +10.1pp; no splice victim or misranking traced.
+
+- **[tka-bmi40-cutoff-turned-away](tka-bmi40-cutoff-turned-away/)** — Preliminary. Wilson 2022 (pre-guideline, single centre): 136/256 (53.1% of complete follow-up; 47.2% of 288 enrolled) neither underwent TKA nor became eligible within 2 years — not permanent denial — while 64/256 (25.0%) received TKA above BMI 40 anyway (variable enforcement); Springer 2019 hip+knee pooled corroborates low conversion (58/289, 20.1% operated) and is not pooled; survey/policy percentages count respondents/documents, not patients; waiting harm inferred, not measured.
