@@ -1,11 +1,11 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 44 records (16 Settled, 28 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 45 records (16 Settled, 29 Preliminary)](README.md)
 
 Version v0.9.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Forty-two research records by Tanmay Patil (16 Settled, 28 Preliminary; Settled is not peer review), made with
+Forty-two research records by Tanmay Patil (16 Settled, 29 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -541,7 +541,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 28 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 29 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -580,3 +580,5 @@ public datasets and registries, not clinical guidance.
 - [`total-arsenic-reflex-speciation`](total-arsenic-reflex-speciation/) (Preliminary): NHANES adults n=4,765: reflex ≥10 triggers 31.34%, 97.7% toxic <35; total ≥35 n=508, 91.7% toxic <35 but 23.4% ≥20. No abstinence; analytic stratum not lab flag.
 
 - [`stic-breakpoint-tables-retained`](stic-breakpoint-tables-retained/) (Preliminary): 179/2,664 (6.7%) marker-defined labels retain zone-diameter text; any-field sensitivity 184/2,810=6.5%. Not population noncompliance.
+
+- [`chapman-shaoxing-qtc-bazett-provenance`](chapman-shaoxing-qtc-bazett-provenance/) (Preliminary): Bazett within 2ms 100%; adults prolonged 21.7% vs 8.7% Fridericia, restricted 12.7% vs 6.0%. Cohort prevalence not generalisable.

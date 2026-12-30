@@ -1,4 +1,4 @@
-# CITATION.cff for Biology Research Records (16 Settled, 28 Preliminary).
+# CITATION.cff for Biology Research Records (16 Settled, 29 Preliminary).
 # Version v0.9.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
@@ -28,11 +28,11 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 28 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 29 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
   Forty-two digital research records (forty-one analyses and one
-  synthesis, draw-time-labels; 16 Settled, 28 Preliminary) by Tanmay
+  synthesis, draw-time-labels; 16 Settled, 29 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
@@ -343,6 +343,14 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/stic-breakpoint-tables-retained"
     abstract: "Preliminary, December 30, 2026. 179/2,664 (6.7%) marker-defined labels retain zone-diameter text; any-field sensitivity 184/2,810=6.5%. Not population noncompliance."
+  - type: generic
+    title: "Chapman–Shaoxing shipped QTc matches undisclosed Bazett correction — 21.7% of adults labelled prolonged vs 8.7% by Fridericia (chapman-shaoxing-qtc-bazett-provenance/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/chapman-shaoxing-qtc-bazett-provenance"
+    abstract: "Preliminary, December 30, 2026. Bazett within 2ms 100%; adults prolonged 21.7% vs 8.7% Fridericia, restricted 12.7% vs 6.0%. Cohort prevalence not generalisable."
 # Additional record (Preliminary): sleep-instrument-uptake — Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 # Additional record (Preliminary): cotinine-pool-composition — Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
   - type: generic

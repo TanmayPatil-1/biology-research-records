@@ -1,0 +1,194 @@
+{
+  "n_records": 10646,
+  "n_analysable": 10646,
+  "dictionary_names_formula_word": {
+    "bazett": false,
+    "fridericia": false,
+    "framingham": false,
+    "hodges": false,
+    "sqrt": false,
+    "formula": false
+  },
+  "qtie_in_condition_names": true,
+  "bazett": {
+    "bias_ms": -0.8799208372173573,
+    "mae_ms": 0.8799208372173573,
+    "median_abs_ms": 0.8742592821527353,
+    "p95_abs_ms": 1.4785271370679425,
+    "max_abs_ms": 1.7823526296222099,
+    "pct_within_2ms": 100.0,
+    "pct_within_5ms": 100.0,
+    "pct_residual_negative": 99.0888596656021
+  },
+  "fridericia": {
+    "prolonged_n": 910,
+    "prolonged_pct": 8.54781138455758,
+    "ge500_n": 172,
+    "ge500_pct": 1.6156302836746195
+  },
+  "framingham": {
+    "prolonged_n": 723,
+    "prolonged_pct": 6.7912831110276155,
+    "ge500_n": 129,
+    "ge500_pct": 1.2117227127559647
+  },
+  "hodges": {
+    "prolonged_n": 1505,
+    "prolonged_pct": 14.136764982152922,
+    "ge500_n": 258,
+    "ge500_pct": 2.4234454255119293
+  },
+  "implied_hr_minus_shipped_rate_bpm": {
+    "mae": 0.3265691138737393,
+    "median": -0.3046250000000015,
+    "p95_abs": 0.6406249999999858,
+    "max_abs": 1.4521362898864538,
+    "pct_within_2bpm": 100.0
+  },
+  "shipped": {
+    "prolonged_n": 2275,
+    "prolonged_pct": 21.369528461393948,
+    "ge500_n": 577,
+    "ge500_pct": 5.419876009768927
+  },
+  "bazett_recalc": {
+    "prolonged_n": 2361,
+    "prolonged_pct": 22.17734360323126,
+    "ge500_n": 584,
+    "ge500_pct": 5.485628405034755
+  },
+  "shipped_vs_fridericia_prolonged": {
+    "both": 792,
+    "shipped_only": 1483,
+    "fridericia_only": 118,
+    "neither": 8253
+  },
+  "ge500_discordance": {
+    "shipped_only": 423,
+    "fridericia_only": 18
+  },
+  "rate_strata": [
+    {
+      "ventricular_rate_bpm": "<60",
+      "n": 4003,
+      "shipped_prolonged_n": 263,
+      "shipped_prolonged_pct": 6.57007244566575,
+      "fridericia_prolonged_n": 381,
+      "fridericia_prolonged_pct": 9.517861603797153,
+      "shipped_only_n": 0,
+      "fridericia_only_n": 118,
+      "median_shipped_minus_fridericia_ms": -5.860103439795978
+    },
+    {
+      "ventricular_rate_bpm": "60-100",
+      "n": 3473,
+      "shipped_prolonged_n": 666,
+      "shipped_prolonged_pct": 19.17650446300029,
+      "fridericia_prolonged_n": 280,
+      "fridericia_prolonged_pct": 8.06219406852865,
+      "shipped_only_n": 386,
+      "fridericia_only_n": 0,
+      "median_shipped_minus_fridericia_ms": 16.37042550176733
+    },
+    {
+      "ventricular_rate_bpm": "101-120",
+      "n": 1720,
+      "shipped_prolonged_n": 656,
+      "shipped_prolonged_pct": 38.139534883720934,
+      "fridericia_prolonged_n": 124,
+      "fridericia_prolonged_pct": 7.209302325581396,
+      "shipped_only_n": 532,
+      "fridericia_only_n": 0,
+      "median_shipped_minus_fridericia_ms": 40.90842577020908
+    },
+    {
+      "ventricular_rate_bpm": ">120",
+      "n": 1450,
+      "shipped_prolonged_n": 690,
+      "shipped_prolonged_pct": 47.58620689655172,
+      "fridericia_prolonged_n": 125,
+      "fridericia_prolonged_pct": 8.620689655172415,
+      "shipped_only_n": 565,
+      "fridericia_only_n": 0,
+      "median_shipped_minus_fridericia_ms": 65.28565281494394
+    }
+  ],
+  "cohort": {
+    "pct_rate_lt60": 37.60097689272966,
+    "pct_rate_gt100": 29.776441856096188,
+    "rhythm_counts": {
+      "SB": 3889,
+      "SR": 1826,
+      "AFIB": 1780,
+      "ST": 1568,
+      "SVT": 587,
+      "AF": 445,
+      "SA": 399,
+      "AT": 121,
+      "AVNRT": 16,
+      "AVRT": 8,
+      "SAAWR": 7
+    },
+    "rhythm_pct": {
+      "SB": 36.530152169829044,
+      "SR": 17.1519819650573,
+      "AFIB": 16.719894796167576,
+      "ST": 14.72853653954537,
+      "SVT": 5.513808003005824,
+      "AF": 4.179973699041894,
+      "SA": 3.7478865301521695,
+      "AT": 1.1365771181664475,
+      "AVNRT": 0.1502911891790344,
+      "AVRT": 0.0751455945895172,
+      "SAAWR": 0.06575239526582755
+    },
+    "n_age_lt18": 265,
+    "sex_counts": {
+      "MALE": 5956,
+      "FEMALE": 4690
+    }
+  },
+  "adult_ge18": {
+    "n": 10381,
+    "shipped_prolonged_n": 2251,
+    "shipped_prolonged_pct": 21.683845486947305,
+    "fridericia_prolonged_n": 907,
+    "fridericia_prolonged_pct": 8.73711588478952,
+    "shipped_only_n": 1462,
+    "fridericia_only_n": 118
+  },
+  "sinus_SR_SB_SA_ST": {
+    "n": 7682,
+    "shipped_prolonged_n": 1048,
+    "shipped_prolonged_pct": 13.642280656079144,
+    "fridericia_prolonged_n": 533,
+    "fridericia_prolonged_pct": 6.938297318406665,
+    "shipped_only_n": 621,
+    "fridericia_only_n": 106
+  },
+  "qtie": {
+    "n_records": 58,
+    "of_which_shipped_prolonged": 54,
+    "of_which_fridericia_prolonged": 46
+  },
+  "fiducial": {
+    "qt_exact_x2ms_n": 10646,
+    "qrs_exact_x2ms_n": 10646,
+    "n": 10646
+  },
+  "axes": {
+    "raxis_min": -89.0,
+    "raxis_max": 270.0,
+    "raxis_gt180_n": 54,
+    "taxis_min": -89.0,
+    "taxis_max": 270.0,
+    "taxis_gt180_n": 477
+  },
+  "implausible_counts": {
+    "ventricular_rate_gt200": 61,
+    "qt_gt600": 11,
+    "qtc_gt600": 29,
+    "qrs_gt200": 13,
+    "qt_le_qrs": 2
+  }
+}
