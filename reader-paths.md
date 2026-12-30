@@ -1,11 +1,11 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 47 records (16 Settled, 31 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 48 records (16 Settled, 32 Preliminary)](README.md)
 
-Version v0.9.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.10.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Forty-two research records by Tanmay Patil (16 Settled, 29 Preliminary; Settled is not peer review), made with
+Forty-two research records by Tanmay Patil (16 Settled, 32 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -527,6 +527,8 @@ background.
 
 - [tianeptine-faers](./tianeptine-faers/) — Path 5 — Preliminary
 
+- [beers-2019-2023-reclassification](./beers-2019-2023-reclassification/) — Path 4 — Preliminary
+
 ## Before you quote anything
 
 17 records are Settled and 26 are Preliminary, not peer-reviewed, and not
@@ -541,7 +543,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 29 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 32 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.

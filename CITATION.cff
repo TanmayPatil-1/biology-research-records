@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 29 Preliminary).
-# Version v0.9.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 32 Preliminary).
+# Version v0.10.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -45,7 +45,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.9.0"
+version: "v0.10.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -286,7 +286,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/smartwatch-ecg"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.9.0. Also: 32 healthy volunteers, 647 windows; yield only, no AFib accuracy or recovery-time claim."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.10.0. Also: 32 healthy volunteers, 647 windows; yield only, no AFib accuracy or recovery-time claim."
   - type: generic
     title: "A quarter of typed ClinicalTrials.gov interventional trials with results posted 2018-2024 label every typed AE row non-systematic (nonsystematic-ae/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -376,7 +376,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/tianeptine-faers"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.9.0. Also: Snapshot 2026-10-28; 2021 batch 26/54 flagged; no capture ratio, not incidence/causality."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.10.0. Also: Snapshot 2026-10-28; 2021 batch 26/54 flagged; no capture ratio, not incidence/causality."
   - type: generic
     title: "ADA 2027 "at risk for ASCVD" — how the SGLT2 denominator moves across readings (ada-2027-sglt2-at-risk/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -384,7 +384,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ada-2027-sglt2-at-risk"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.9.0. Also: ADA 2027 Rec. 11.5 "at risk for ASCVD" has no operational threshold; ADA-anchored readings capture 47.0% (ADA/EASD age ≥55 + ≥2 risk factors) vs 78.6% ("multiple risk factors", any age; 64.6–90.8% by factor list) of the no-CKD, no-established-ASCVD denominator (NHANES 2017–Mar 2020, n=512, 10.67M complete-case; replicated 2021–2023). Implementation ambiguity only; most of the larger group was already Rec. 10.42-recommended; no benefit/overtreatment claim."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.10.0. Also: ADA 2027 Rec. 11.5 "at risk for ASCVD" has no operational threshold; ADA-anchored readings capture 47.0% (ADA/EASD age ≥55 + ≥2 risk factors) vs 78.6% ("multiple risk factors", any age; 64.6–90.8% by factor list) of the no-CKD, no-established-ASCVD denominator (NHANES 2017–Mar 2020, n=512, 10.67M complete-case; replicated 2021–2023). Implementation ambiguity only; most of the larger group was already Rec. 10.42-recommended; no benefit/overtreatment claim."
   - type: generic
     title: "Boxed-warning discordance in US labels mostly decomposes into artifacts — with a small real residue (boxed-warning-discordance-decomposition/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -392,4 +392,12 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/boxed-warning-discordance-decomposition"
-    abstract: "Preliminary, December 30, 2026, version v0.9.0. 121/758 raw boxed-warning field discordance decomposes into artifacts; 8 real of 68 hand-validated post-stub units (format-era definition attached). Label documents and units, not drugs; discordance is not proof of noncompliance, fraud, or misconduct. No priority claim."
+    abstract: "Preliminary, December 30, 2026, version v0.10.0. 121/758 raw boxed-warning field discordance decomposes into artifacts; 8 real of 68 hand-validated post-stub units (format-era definition attached). Label documents and units, not drugs; discordance is not proof of noncompliance, fraud, or misconduct. No priority claim."
+  - type: generic
+    title: "Beers Criteria 2019 to 2023 reclassification: strictest delta zero, initiation-aware 2.54-2.79pp, naive 3.80pp (MEPS 2021-2023) (beers-2019-2023-reclassification/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/beers-2019-2023-reclassification"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.10.0. Also: Definition ladder inseparable: 0.00pp unconditional; 2.54-2.79pp initiation-aware; 3.80pp naive (glipizide 1.79/warfarin 1.00/rivaroxaban 1.01). Not a prescribing-quality finding."

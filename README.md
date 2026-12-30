@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.9.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.10.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 47 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 31 are Preliminary.** Settled means a record has met everything that
+> **16 of 48 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 32 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 41 of the 42 records carry a `CHANGELOG.md` recording fixes and
+> 47 of the 48 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 34
-records (16 Settled, 29 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 32 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 47 records with one-line findings](#records), or the
+- Browse [all 48 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-47 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 31 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+48 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 32 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -325,6 +325,14 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[ckm-gates](ckm-gates/)** — **Preliminary** · NHANES 1999–2004 era yield (corrected n=7,307) + modern 2017–2023 burden, never same dataset
   PREVENT-HF ≥5% gate at guideline NT-proBNP ≥125: yield 41.2% vs flag-matched age ≥62 43.5% (paired −2.3pp, CI excl. 0); at age-adjusted/≥250–450 cutoffs gate nominally ahead (+1.8 to +3.2pp sensitivity, all CIs include 0). ADA 2027 narrows vs 2026 universal consider-screening: ~5.0M diagnosed diabetics (6.15M/6.35M incl. undiagnosed) outside explicit recommendation, PREVENT-applicable denominator inseparable. Biomarker sorting ≠ incident-HF validation.
 
+- **[beers-2019-2023-reclassification](beers-2019-2023-reclassification/)** — **Preliminary** · MEPS pooled 2021–2023, age 65+
+  Definition ladder, no single delta: strictest unconditional
+  **0.00pp** (every 2023 addition is conditional); initiation-aware
+  newly flagged **2.54–2.79pp**; naive prevalent-use **3.80pp**
+  (glipizide 1.79 / warfarin 1.00 / rivaroxaban 1.01), about
+  one-third prevalent-user artefact. Not a prescribing-quality
+  finding; nobody's prescribing changed in the calculation.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -451,7 +459,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 47 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 31 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 48 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 32 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -581,7 +589,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 47 records (16 Settled, 31 Preliminary);
+They group, explain, or collect the same 48 records (16 Settled, 32 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -593,7 +601,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 47 records for different readers.
+  through the 48 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -601,7 +609,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 29 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 32 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -734,7 +742,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 47 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 48 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1337,6 +1345,15 @@ review) remain open.
 
 [ckm-gates](ckm-gates/) — *Preliminary.* PREVENT-HF ≥5% biomarker gate audited both-halves: era NHANES 1999–2004 corrected n=7,307 (truncated-MCQ flaw disclosed, flawed numbers retired), gate yield at NT-proBNP ≥125 is 41.2% vs age ≥62 43.5% (paired −2.3pp, −4.2 to −0.4); at age-adjusted/≥250–450 endpoints gate sensitivity +1.8 to +3.2pp with every paired CI including 0. Modern leg: ADA 2027 Rec 10.40 narrows ADA 2026 universal consider-screening, leaving 5.06M/5.03M diagnosed diabetics (6.15M/6.35M including undiagnosed) outside the explicit recommendation among PREVENT-applicable diabetics (~64% of diabetics 30–79), hs-cTn/BNP offsets stated. Era yield × modern burden is a labelled scenario only; NT+ ≠ incident HF. Independent rerun exact; claims/novelty/accessibility/attacker audits at publish.
 
+### beers-2019-2023-reclassification — Preliminary
+
+[beers-2019-2023-reclassification](beers-2019-2023-reclassification/) — *Preliminary.*
+MEPS 2021–2023, civilian non-institutionalized adults 65+: strictest
+unconditional Beers 2019→2023 delta 0.00pp; initiation-aware newly
+flagged 2.54–2.79pp vs naive prevalent-use 3.80pp, glipizide-led
+(upper-bound proxy, barriers exception unobservable). Aspirin
+scenario-only. Qualified-baseline primary and external review pending.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1355,11 +1372,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 41 of the 42 records carry a `CHANGELOG.md` recording fixes
+  by record: 47 of the 48 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 47 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 48 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
@@ -1751,7 +1768,7 @@ Cite the repository, the specific record, and the date you accessed it —
 and, because numbers may change and statuses are dated, the
 commit you read and the record's status (Preliminary, Settled, or Settled (core); exploratory appendix Preliminary). For example:
 
-> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.9.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.10.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
 
 In short: author, year, record title and folder, this repository,
 "Preliminary/Settled research record" (as labeled), commit hash, and access date.
