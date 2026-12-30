@@ -1,4 +1,4 @@
-# CITATION.cff for Biology Research Records (16 Settled, 39 Preliminary).
+# CITATION.cff for Biology Research Records (16 Settled, 40 Preliminary).
 # Version v0.14.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 39 are Preliminary (single-reading-abi
+  16 records are Settled and 40 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,18 +28,18 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 39 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 40 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  55 digital research records (54 analyses and one
-  synthesis, draw-time-labels; 16 Settled, 39 Preliminary) by Tanmay
+  56 digital research records (55 analyses and one
+  synthesis, draw-time-labels; 16 Settled, 40 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 55 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 56 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
@@ -375,6 +375,14 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/aldosteronism-screening-discordance"
     abstract: "Preliminary, December 30, 2026. Preliminary. Diagnosed-only range 13.3% [10.4-16.1] to 51.1% [48.6-53.5] after OSA symptom proxy; 71.6% outside Class 1 alone; upper bounds (adrenal/family-history unobservable); gate flag is not a screening recommendation."
+  - type: generic
+    title: "Lung-screening heaping: smoking reports heap exactly on the USPSTF cliffs - 20 cigarettes/day and quit 15 years ago (NHANES 2013-18 and BRFSS 2022) (lung-screening-heaping/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lung-screening-heaping"
+    abstract: "Preliminary, December 30, 2026. Preliminary. Exactly 20/day 28.0% NHANES 2013-18 / 29.8% BRFSS vs ~0% neighbours; exact-15 quitters 5.8% of eligible; fragile band 18.8%/21.9%/17.3% pooled (bar failure disclosed); flips are perturbation sensitivity; ACS count already published."
 # Additional record (Preliminary): sleep-instrument-uptake — Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 # Additional record (Preliminary): cotinine-pool-composition — Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
   - type: generic

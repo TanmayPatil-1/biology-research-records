@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 55 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 39 are Preliminary.** Settled means a record has met everything that
+> **16 of 56 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 40 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 54 of the 55 records carry a `CHANGELOG.md` recording fixes and
+> 55 of the 56 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 34
-records (16 Settled, 39 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 40 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 55 records with one-line findings](#records), or the
+- Browse [all 56 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-55 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 39 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+56 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 40 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -365,6 +365,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[aldosteronism-screening-discordance](aldosteronism-screening-discordance/)** — **Preliminary** · NHANES 2017–Mar 2020, diagnosed hypertension n=2,980 (72.6M)
   Endocrine Society 2025 screen-all (conditional, low certainty) vs AHA/ACC 2025 targeted gates: Endocrine-only share is a bounded range, not a single number — 71.6% [68.3–74.8] (52.0M) outside observable Class 1 + OSA symptom proxy; 51.1% [48.6–53.5] (37.1M) adding Class 2b as measured stage-2; 13.3% [10.4–16.1] (9.6M) under the broadest stage-2-or-medicated reading. Adrenal/family-history gates unobservable (upper bounds); ESC 2024 aligns with Endocrine, AHA/ACC is the outlier; adjacent sizing already published (Flack/CCJM/Quest). Gate flag ≠ recommendation to screen any individual.
 
+- **[lung-screening-heaping](lung-screening-heaping/)** — **Preliminary** · NHANES 2013–18 (n=2,337) + BRFSS 2022 (n=46,544), pooled 1999–2018 appendix
+  Smoking reports heap exactly on the USPSTF lung-screening cliffs: exactly 20 cigarettes/day 28.0% NHANES 2013–18 (19/day 0.06%) and 29.8% BRFSS (19/day 0.04%); quit exactly 15y = 5.8% of NHANES-eligible. Fragile 15–25 pack-years 18.8% modern NHANES, 21.9% BRFSS, 17.3% pooled (fails pre-stated ≥20% bar pooled, co-headlined); ±5 cig/day flip 31.3%/36.6% is illustrative perturbation, not misclassification. Excess-15 ≤4.0% of USPSTF-eligible is an upper bound (net ~half, generic rounding); ACS quit-heap-invariant but pack-year-fragile; ACS-vs-USPSTF count already published (Landy/Liu/Manful), not claimed.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -501,7 +504,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 55 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 39 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 56 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 40 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -523,9 +526,9 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 52 of the 55 records have a `requirements.txt` (the
+  `reproduce.sh`; 53 of the 56 records have a `requirements.txt` (the
   synthesis record, draw-time-labels, has none — it needs no installs).
-- `CHANGELOG.md` — present in 54 of the 55 records only, recording
+- `CHANGELOG.md` — present in 55 of the 56 records only, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -631,7 +634,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 55 records (16 Settled, 39 Preliminary);
+They group, explain, or collect the same 56 records (16 Settled, 40 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -643,7 +646,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 55 records for different readers.
+  through the 56 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -651,7 +654,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 39 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 40 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -784,7 +787,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 55 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 56 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1428,6 +1431,12 @@ and heterogeneity decomposition pending.
 
 [aldosteronism-screening-discordance](aldosteronism-screening-discordance/) — *Preliminary.* Endocrine Society 2025 screen-all-hypertensives (conditional, low certainty, no numeric threshold) vs AHA/ACC 2025 targeted Class 1 / stage-2 Class 2b gates, NHANES 2017–Mar 2020 diagnosed hypertensives (n=2,980, 72.6M): Endocrine-only 71.6% [68.3–74.8] vs observable Class 1 + witnessed-apnea OSA proxy, 51.1% [48.6–53.5] adding measured stage-2 Class 2b, 13.3% [10.4–16.1] under stage-2-or-medicated reading — quote the range, never a single number. Combination pills split into classes; adrenal/family-history unobservable so figures are upper bounds; ESC 2024 broadly aligns with Endocrine. Independent rerun exact; no priority claim; not clinical guidance.
 
+<a id="lung-screening-heaping"></a>
+
+### lung-screening-heaping — Preliminary
+
+[lung-screening-heaping](lung-screening-heaping/) — *Preliminary.* Heap-at-cliff audit of USPSTF 2021 lung-screening gates (age 50–80, ≥20 pack-years, quit ≤15y): intensity heap at exactly 20/day (28.0% NHANES 2013–18, 29.8% BRFSS 2022, neighbours ≈0), quit-exactly-15y = 5.8% of NHANES 2013–18 eligible (5.5% pooled); fragile 15–25 pack-years 18.8% modern / 21.9% BRFSS / 17.3% pooled (pooled fails ≥20% bar); ±5 cig/day flips are perturbation sensitivity, not misclassification. Excess-15 4.0% of USPSTF-eligible is an upper bound (generic 5y rounding, net plausibly ~half); ACS 2023 is quit-heap-invariant but pack-year-fragile at its added margin; ACS-vs-USPSTF counts scooped (Landy/Liu/Manful), not claimed. Independent rerun exact (11/11).
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1446,11 +1455,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 54 of the 55 records carry a `CHANGELOG.md` recording fixes
+  by record: 55 of the 56 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 55 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 39 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 56 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 40 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1467,7 +1476,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 55 records does not).
+  does not have one yet (currently 1 of the 56 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.

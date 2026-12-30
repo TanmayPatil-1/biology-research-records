@@ -1,0 +1,85 @@
+{
+ "row_counts": {
+  "DEMO": 9965,
+  "SMQ": 4880,
+  "DEMO_B": 11039,
+  "SMQ_B": 5411,
+  "DEMO_C": 10122,
+  "SMQ_C": 5041,
+  "DEMO_D": 10348,
+  "SMQ_D": 7186,
+  "DEMO_E": 10149,
+  "SMQ_E": 7145,
+  "DEMO_F": 10537,
+  "SMQ_F": 7528,
+  "DEMO_G": 9756,
+  "SMQ_G": 6790,
+  "DEMO_H": 10175,
+  "SMQ_H": 7168,
+  "DEMO_I": 9971,
+  "SMQ_I": 7001,
+  "DEMO_J": 9254,
+  "SMQ_J": 6724,
+  "LLCP2022": 445132
+ },
+ "construction_nhanes": {
+  "1999-00": {
+   "age_recency_n": 711,
+   "py_constructible": 645,
+   "py_missing_pct": 9.3
+  },
+  "2001-02": {
+   "age_recency_n": 714,
+   "py_constructible": 637,
+   "py_missing_pct": 10.8
+  },
+  "2003-04": {
+   "age_recency_n": 705,
+   "py_constructible": 644,
+   "py_missing_pct": 8.7
+  },
+  "2005-06": {
+   "age_recency_n": 640,
+   "py_constructible": 593,
+   "py_missing_pct": 7.3
+  },
+  "2007-08": {
+   "age_recency_n": 903,
+   "py_constructible": 832,
+   "py_missing_pct": 7.9
+  },
+  "2009-10": {
+   "age_recency_n": 850,
+   "py_constructible": 776,
+   "py_missing_pct": 8.7
+  },
+  "2011-12": {
+   "age_recency_n": 745,
+   "py_constructible": 678,
+   "py_missing_pct": 9.0
+  },
+  "2013-14": {
+   "age_recency_n": 796,
+   "py_constructible": 768,
+   "py_missing_pct": 3.5
+  },
+  "2015-16": {
+   "age_recency_n": 830,
+   "py_constructible": 803,
+   "py_missing_pct": 3.3
+  },
+  "2017-18": {
+   "age_recency_n": 795,
+   "py_constructible": 766,
+   "py_missing_pct": 3.6
+  }
+ },
+ "construction_brfss2022": {
+  "age_recency_n": 49667,
+  "py_constructible": 46544,
+  "py_missing_pct": 6.29
+ },
+ "python": "3.12.3",
+ "pandas": "2.1.4",
+ "numpy": "1.26.4"
+}

@@ -1,0 +1,5 @@
+# Pinned versions (Python 3.12.3 verified for this record).
+# matplotlib only draws the figure; it does not affect numbers in results/.
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.4

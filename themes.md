@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 55 records (16 Settled, 39 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 56 records (16 Settled, 40 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 55 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 39 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 56 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 40 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 39 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 40 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -157,6 +157,8 @@ of any change in the person.
 - [`ckm-gates`](ckm-gates/) (Preliminary): score gate vs birthday — PREVENT-HF ≥5% yield 41.2% vs age ≥62 43.5% at NT-proBNP ≥125, nominally ahead at higher cutoffs (CIs include 0); ADA 2027 narrows screening scope for ~5.0M diagnosed diabetics.
 
 - [`aldosteronism-screening-discordance`](aldosteronism-screening-discordance/) (Preliminary): two 2025 guidelines, two gates — Endocrine-only share of diagnosed hypertensives is a range (13.3–51.1% after OSA proxy, depending on stage-2 reading; 71.6% outside Class 1 alone), upper bounds pending unobservable gates.
+
+- [`lung-screening-heaping`](lung-screening-heaping/) (Preliminary): reports heap on the cliff values themselves — exactly 20/day 28.0–29.8% (neighbours ≈0), quit-exactly-15y 5.8% of modern NHANES eligible; excess-15 ≤4.0% upper bound, flips illustrative not misclassification.
 
 **What this does not prove.** It does not prove the anaemia cutoff
 should change (a 5th centile is not a clinical cutoff), that any
@@ -401,7 +403,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 39 Preliminary; Settled is not
+carry their own status (16 Settled, 40 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -411,12 +413,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 39 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 40 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.11.0. Guide page (records cited are 16 Settled, 39 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.11.0. Guide page (records cited are 16 Settled, 40 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
