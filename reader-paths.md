@@ -1,0 +1,508 @@
+# Reader paths: where to start
+
+[Back to Biology Research Records — index of all 20 Preliminary records](README.md)
+
+Version v0.1.0-preliminary · Released 2026-12-29 · https://github.com/TanmayPatil-1/biology-research-records · commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8 · No DOI assigned — cite the repository URL, version, and the commit you read.
+
+
+Twenty Preliminary research records by Tanmay Patil, made with
+substantial AI assistance directed by Tanmay Patil.
+Responsibility for the work is Tanmay Patil's.
+No record here is peer-reviewed, and none is clinical guidance.
+No first, discovery, or priority claim is made for any record.
+Numbers may change as checking continues.
+
+**Status does not transfer.** Every record named in these paths is
+Preliminary, not peer-reviewed, and not clinical guidance, and was
+produced with substantial AI assistance directed by Tanmay Patil; no
+first, discovery, or priority claim is made for any of them. Being
+grouped, linked, cited, or summarized here does not promote a record,
+and no record inherits another record's checking or status. The
+`draw-time-labels` synthesis bundle neither inherits its component
+records' status or checking nor confers its own on them: cite the
+component record for any number, and if these paths and a component
+record disagree, the component record wins. All eight session-family
+members, bundle included, are Preliminary (8/8) — including
+`afternoon-tsh-nhanes`, where both Settled checks are recorded: that
+is not Settled, not a promotion, and it lends no status to the other
+seven. Session results are by attended session, not assigned session
+(fasting is bundled with session; blood-pressure and pulse results
+are by exam time, not blood-draw time).
+
+**Contents:** [Pick a path](#pick-a-path-in-30-seconds) ·
+[How the reading times work](#how-the-reading-times-work) ·
+[Patient or curious reader](#path-1--patient-or-curious-reader) ·
+[Clinician](#path-2--clinician) ·
+[Med student or pre-med](#path-3--med-student-or-pre-med) ·
+[Data or methods reader](#path-4--data-or-methods-reader) ·
+[Researcher or reproducer](#path-5--researcher-or-reproducer) ·
+[Every record, and where it appears](#every-record-and-where-it-appears) ·
+[Before you quote anything](#before-you-quote-anything)
+
+Most records ask one plain question: how do the labels people
+and trials end up with differ across measurement and reporting choices?
+
+Pick the path that sounds like you. You do not need to read
+all twenty, and you do not need to finish a path in one sitting.
+
+## Pick a path in 30 seconds
+
+- **Patient or curious reader:** "Do labels differ by the time of a test, or
+  by how a trial form was filled in?"
+  Start with Path 1.
+- **Clinician:** "Which near-cutoff labels look least stable,
+  and what are the limits before I quote any of this?"
+  Start with Path 2. These records do not tell you to change
+  ordering, timing, or treatment.
+- **Med student or pre-med:** "How do cutoffs and missing
+  outcomes shape what I am taught to see?"
+  Start with Path 3.
+- **Data or methods reader:** "How were these claims stress-
+  tested, and where do the designs break?"
+  Start with Path 4.
+- **Researcher or reproducer:** "What can I actually see in
+  trial registries and drug labels, and what is missing?"
+  Start with Path 5.
+
+## How the reading times work
+
+Each record starts with a plain-language summary, then an
+exact claim and its limits.
+
+- **Guided time** means the summary, exact claim, limits,
+  and headline table or figure only.
+- **Full time** means the whole record README at a normal
+  reading pace. Code and results files are extra.
+
+On a first pass, guided time is enough. Read the limits
+before quoting any number: a number without its qualifiers
+is not the finding.
+
+Three words used everywhere:
+
+- **Preliminary** — not yet through all the checks and gates
+  needed to be called Settled. Treat every number as
+  provisional.
+- **Session** — the exam session a person actually attended
+  (morning, afternoon, or evening), not one they were
+  assigned to. People could switch, so session is not
+  randomly assigned.
+- **pp** — percentage points, the plain difference between
+  two percentages. A rise from 3.5% to 6.9% is about
+  +3.4 pp, not +3.4%.
+
+---
+
+## Path 1 — Patient or curious reader
+
+**Question:** do labels attached to a person or a drug differ
+by when a test happens, or by how a form is filled in?
+
+**Time:** about 28 minutes guided, about 95 minutes for the
+full READMEs. Five records.
+
+**Words to know first:**
+
+- **Cutoff** — a line drawn on a measurement. Just above
+  and just below the line can mean different labels for
+  very similar people.
+- **Screening** — a first check that flags people for a
+  closer look. A screening result is not a diagnosis.
+- **NHANES** — a large, nationally representative U.S.
+  health survey. Several records use its exam sessions.
+- **Prespecified** — planned in advance, before results
+  were known.
+
+**Read in this order:**
+
+1. [draw-time-labels](./draw-time-labels/) — the plain-
+   language map of the whole time-of-day family: several
+   common labels are more or less common by attended exam
+   session, while comparison markers stay flat. It is a
+   Preliminary synthesis bundle, not a substitute for the
+   component records: cite a component for any number, and
+   the bundle neither inherits nor confers status.
+2. [afternoon-tsh-nhanes](./afternoon-tsh-nhanes/) — one
+   concrete example: subclinical hypothyroidism prevalence
+   was 4.15% in morning attended sessions, 2.07% in
+   afternoon attended sessions, and 4.21% in evening
+   attended sessions — an afternoon dip with an evening
+   rebound back to the morning level (attended session is
+   not assigned session). Preliminary, even though both
+   Settled checks are recorded for this record.
+3. [htn-session-screening](./htn-session-screening/) —
+   more people screen positive for high blood pressure in
+   evening attended exams than morning ones; a screening
+   number, not a diagnosis.
+4. [pllr-pregnancy-letter-persistence](./pllr-pregnancy-letter-persistence/)
+   — the retired words "Pregnancy Category" still appear in
+   some recently revised drug labels, years after they were
+   due to be removed.
+5. [glp1-function-gap](./glp1-function-gap/) — in 56
+   large, long weight-loss drug trials, no named strength
+   or walking test was planned in advance, so a
+   basic question — can people do more, not just weigh
+   less? — is hard to answer from the registry.
+
+**What to skip on a first pass:** every code folder,
+results table, and sensitivity analysis. Skip the exact
+percentages until you have read each record's limits.
+
+**What not to do with this path:** do not reschedule a
+test, change a medicine, or judge your own result from
+these records. They describe patterns in large public
+datasets, not what any one person's result means.
+
+---
+
+## Path 2 — Clinician
+
+**Question:** which near-threshold labels differ by
+attended exam session or by cutoff choice, and how far can each
+claim actually go?
+
+**Time:** about 32 minutes guided, about 130 minutes for
+the full READMEs. Six records. If you already read
+`draw-time-labels` in Path 1, start at step 2.
+
+**Words to know first:**
+
+- **TSAT** — transferrin saturation, an iron measure.
+  **Ferritin** — a stored-iron marker; in this record it
+  stays flat while TSAT moves.
+- **Hypokalemia label** — a single potassium value below
+  3.5. A label, not by itself a diagnosis.
+- **5th centile** — the value below which 5% of a
+  healthy-reference group falls. It is not automatically
+  a clinical cutoff.
+- **FIB-4** — a score built from age and routine labs,
+  used to sort liver-fibrosis risk.
+
+**Read in this order:**
+
+1. [draw-time-labels](./draw-time-labels/) — the synthesis
+   and its nulls panel: which labels differ by attended
+   session, which comparison markers do not, and why no
+   single pooled number is claimed.
+2. [htn-session-screening](./htn-session-screening/) —
+   single-visit blood-pressure screening prevalence is
+   higher in evening attended exams; screening only, never
+   a diagnosis claim.
+3. [iron-tsat-session](./iron-tsat-session/) — far more
+   evening attendees fall below one iron cutoff in two
+   eras about 18 years apart, while ferritin stays flat:
+   the iron-deficiency label differs by attended session,
+   which is not a claim about iron-deficiency anemia.
+4. [evening-hypokalemia-session](./evening-hypokalemia-session/)
+   — a low-potassium label (K < 3.5 mmol/L) was 3.49% in
+   morning attended exams and 6.90% in evening attended
+   exams in 2011–2018 (attended session is not assigned
+   session), with the same pattern in held-out earlier
+   years.
+5. [anaemia-cutoff-over65](./anaemia-cutoff-over65/) — the
+   standard anaemia cutoff was only evidenced up to age
+   65; past the mid-70s the healthy-reference low end sits
+   below the carried-over cutoff in men, while the
+   women's result does not exclude the cutoff.
+6. [fib4-prediabetes](./fib4-prediabetes/) — in people
+   with prediabetes, FIB-4's intermediate band had about
+   the same rate of elevated liver stiffness (LSM ≥ 8 kPa,
+   an elastography surrogate outcome, not biopsy) as its
+   reassuring low band, so the score barely sorts risk
+   there. Quote LSM ≥ 8 kPa only as that surrogate, never
+   as biopsy-proven fibrosis.
+
+**What to skip on a first pass:** code, full sensitivity
+tables, and any number you cannot attach its qualifier to.
+Do not skip the limits sections — attended session is not
+assigned session, and fasting is bundled with session.
+
+**What not to do with this path:** do not change test
+timing, repeat-testing, referral, or treatment decisions
+on the basis of these Preliminary records. At most, they
+are a prompt to notice how close a value sits to a cutoff.
+
+---
+
+## Path 3 — Med student or pre-med
+
+**Question:** how do cutoffs, test rules, and missing
+outcomes shape the picture medicine works from, across a
+whole lifespan?
+
+**Time:** about 30 minutes guided, about 115 minutes for
+the full READMEs. Six records.
+
+**Words to know first:**
+
+- **Leukocytosis / leukopenia** — white-blood-cell counts
+  above / below the usual range. Labels, not diagnoses.
+- **FEV1/FVC** — air blown out in the first second divided
+  by total air blown out, in a lung-function test.
+- **Reference range** — values seen in a defined healthy
+  group. Who counts as "healthy" changes the range.
+- **Objective performance test** — a measured task such
+  as grip strength or walking speed, as opposed to asking
+  people how they feel they function.
+
+**Read in this order:**
+
+1. [afternoon-tsh-nhanes](./afternoon-tsh-nhanes/) —
+   subclinical hypothyroidism prevalence was 4.15% in
+   morning attended sessions, 2.07% in afternoon attended
+   sessions, and 4.21% in evening attended sessions (an
+   evening rebound to the morning level; attended session
+   is not assigned session) while a comparison hormone
+   stays flat: a clean first example of label instability.
+   Preliminary, even though both Settled checks are
+   recorded for this record; no status transfers to the
+   other session records.
+2. [wbc-session-labels](./wbc-session-labels/) — "too
+   high" white-cell labels rise and "too low" labels fall
+   from morning to evening attended sessions in every cycle
+   studied, with an analyzer change you must not pool across.
+3. [spirometry-age11-cliff](./spirometry-age11-cliff/) —
+   at age 11 the lung test suddenly requires blowing out
+   twice as long, and one ratio dips just after that
+   birthday in most windows but not all: a protocol rule
+   can look like a body change.
+4. [anaemia-cutoff-over65](./anaemia-cutoff-over65/) — a
+   cutoff evidenced only to age 65 is carried into older
+   ages where the healthy-reference range has moved;
+   the men's and women's results differ, and both are
+   conditional on exclusion choices.
+5. [geriatric-label-insufficiency](./geriatric-label-insufficiency/)
+   — about 4 in 10 recent drug labels say studies did not
+   include enough patients aged 65+ to tell whether they
+   respond differently.
+6. [glp1-function-gap](./glp1-function-gap/) — large,
+   long weight-loss trials rarely prespecified strength
+   or walking outcomes, and the share aged 65+ could not
+   be worked out from the registry in any trial with
+   posted results.
+
+**What to skip on a first pass:** code and appendices.
+In the spirometry record, do not skip the bandwidth
+warning — the size of the dip depends on the age window,
+and one quality-filtered estimate is near zero.
+
+**What not to do with this path:** do not carry these
+numbers into teaching, presentations, or patient
+conversations as settled facts. Cite them, if at all, as
+Preliminary records with their qualifiers attached.
+
+---
+
+## Path 4 — Data or methods reader
+
+**Question:** how do you tell a real measurement pattern
+from selection, confounding, or a rule change — and how
+did these records try?
+
+**Time:** about 30 minutes guided, about 100 minutes for
+the full READMEs. Six records.
+
+**Words to know first:**
+
+- **Falsification control** — something that should not
+  move if your story is right. If it moves anyway, your
+  story is in trouble.
+- **Equivalence bound** — a pre-stated "close enough to
+  zero" range. Passing it is stronger than merely failing
+  to find a difference.
+- **Confounded** — two things travel together so closely
+  that the data cannot separate their effects.
+- **Census vs sample** — a census counts every record in a
+  defined group; a sample counts some and may not
+  represent the rest.
+
+**Read in this order:**
+
+1. [pulse-session-panel](./pulse-session-panel/) — the
+   simplest panel first: pulse runs higher in afternoon
+   and evening attended sessions than in morning attended
+   sessions (attended session is not assigned session; by
+   exam time) while weight and BMI do not detectably
+   differ, showing the session-comparison setup in
+   miniature.
+2. [session-falsification-nulls](./session-falsification-nulls/)
+   — the controls battery behind the whole session
+   family: most trait-like markers pass pre-stated
+   bounds, two labels are inconclusive, and one cell
+   exceeds its bound and is printed, not hidden.
+3. [single-reading-abi](./single-reading-abi/) — judging
+   leg circulation from one reading instead of the
+   average of two flags extra people, mostly because the
+   first arm reading runs high: averaging is a design
+   choice with label consequences. Quote the pair together:
+   42.9% of single-reading PAD/borderline flags change any
+   category (reclassify) under the mean, while 32.2% of
+   flagged exit PAD/borderline entirely — never quote 42.9% alone
+   as false positives or as not PAD/borderline.
+4. [spirometry-age11-cliff](./spirometry-age11-cliff/) —
+   a birthday discontinuity created by a protocol rule,
+   where the estimate is bandwidth-sensitive and the
+   headline share change is not statistically
+   significant: a lesson in quoting ranges, not points.
+5. [ptbxl-label-source-audit](./ptbxl-label-source-audit/)
+   — in a popular ECG dataset, records not certainly
+   human-validated come from essentially one site and
+   device and sit in training data but not in validation
+   or test data: label source and domain shift are the
+   same variable here.
+6. [ctgov-design-field-census](./ctgov-design-field-census/)
+   — three quarters of trials coded both "randomized"
+   and "single group" list two or more arms, an exact
+   census; the wider one-in-ten figure is only a
+   non-random sample and must not be quoted as a
+   registry-wide rate.
+
+**What to skip on a first pass:** raw result files until
+you have read each claim and its non-claims. In the ECG
+record, skip any model-performance reading — none is
+claimed, and none can be read off label source alone.
+
+**What not to do with this path:** do not upgrade
+"no material selection detected" to "selection excluded,"
+and do not treat a sample figure as a census figure.
+Those two upgrades are exactly what these records warn
+against.
+
+---
+
+## Path 5 — Researcher or reproducer
+
+**Question:** what does the public trial and label record
+actually let an outsider see — on time, interpretable,
+and complete — and what stays invisible?
+
+**Time:** about 33 minutes guided, about 115 minutes for
+the full READMEs. Six records. The pregnancy record is
+the longest; give it its own sitting.
+
+**Words to know first:**
+
+- **Registry** — here, ClinicalTrials.gov, where trials
+  post designs and results. What is absent from the
+  registry may still exist elsewhere.
+- **Adverse-event term** — the standardized wording used
+  in a trial's safety table. Searching terms finds
+  wording, not everything that happened.
+- **Limitations field** — the registry box where trialists
+  can state caveats. Empty does not mean none exist.
+- **Snapshot** — a count taken on one day from a source
+  that keeps changing. Re-running later will move it.
+
+**Read in this order:**
+
+1. [deadline-bunching-on-time-invisible](./deadline-bunching-on-time-invisible/)
+   — industry results bunch at the 12-month reporting
+   deadline, and many legally on-time submissions are
+   not yet publicly posted at one year: submitted is not
+   the same as visible.
+2. [ctgov-posted-but-uninterpretable](./ctgov-posted-but-uninterpretable/)
+   — posted results often cannot be interpreted from the
+   registry alone: missing statistical analyses, empty
+   limitations fields, and almost no demographic
+   breakouts found by the search used.
+3. [pregnancy-registry-silence](./pregnancy-registry-silence/)
+   — pregnancy is recorded as a reason for leaving
+   trials at an audited rate, yet a live-birth
+   adverse-event term appears in 0/1,549 adjusted trials'
+   safety tables (0/1,571 unadjusted;
+   adverse-event-term search only — other registry fields
+   were not searched cohort-wide for normal outcomes, so
+   normal outcomes recorded elsewhere would not appear)
+   while adverse
+   fetal-outcome adverse-event terms appear in
+   409/1,549 = 26.4% in that same adverse-event-term
+   search. In the 24 sampled located publications, 9/24
+   report a pregnancy count on material searched as of
+   2026-12-29, with supplement rows checked 9/13 for the
+   other full-text rows (unsearched supplements are not
+   counted as silent). At most ≤726/4,731 (≤15.35%) of
+   maximum-period pregnancy-withdrawal events are accounted for in the
+   adverse-event tables — an accounted upper bound, not
+   an estimate. A visibility finding, not proof about
+   follow-up outside the registry.
+4. [pllr-pregnancy-letter-persistence](./pllr-pregnancy-letter-persistence/)
+   — labels revised in 2024 or later still carry the retired
+   words "Pregnancy Category" for 492/3,481 marketed
+   generic names (14.1%, a phrase-based floor — a
+   phrase-based count, not a count of labels with a letter), years after
+   their removal deadlines.
+5. [geriatric-label-insufficiency](./geriatric-label-insufficiency/)
+   — about 4 in 10 labels for drugs approved in
+   2012–2025 say studies lacked enough patients aged 65+
+   to tell if they respond differently, with no detected
+   improvement over time.
+6. [glp1-function-gap](./glp1-function-gap/) — named
+   strength and walking outcomes were prespecified in
+   none of 56 large, long weight-loss trials, and the
+   older-adult share was not extractable from any posted
+   result: a prespecification and reporting gap, not
+   proof function was never measured.
+
+**What to skip on a first pass:** frozen extracts and
+code until you have read each record's reproduction
+notes. Two records cannot be fully re-run offline from
+what ships: the pregnancy record's hand coding is
+verified, not redone, by its script, and the GLP-1
+record's trial selection cannot be re-run from its
+shipped tables. A live re-pull of any registry or label
+snapshot will differ as the source changes.
+
+**What not to do with this path:** do not read registry
+silence as noncompliance, intent, or proof something
+never happened. Every record here claims visibility in
+the public record, and only that.
+
+---
+
+## Every record, and where it appears
+
+All twenty records appear in at least one path. Every one
+of them is Preliminary, not peer-reviewed, and not clinical
+guidance, and was produced with substantial AI assistance
+directed by Tanmay Patil; appearing in a path together
+transfers no status between records. None is
+specialist-only, though Path 4 and Path 5 assume the most
+background.
+
+- [draw-time-labels](./draw-time-labels/) — Paths 1, 2
+- [afternoon-tsh-nhanes](./afternoon-tsh-nhanes/) — Paths 1, 3
+- [iron-tsat-session](./iron-tsat-session/) — Path 2
+- [wbc-session-labels](./wbc-session-labels/) — Path 3
+- [htn-session-screening](./htn-session-screening/) — Paths 1, 2
+- [evening-hypokalemia-session](./evening-hypokalemia-session/) — Path 2
+- [pulse-session-panel](./pulse-session-panel/) — Path 4
+- [session-falsification-nulls](./session-falsification-nulls/) — Path 4
+- [anaemia-cutoff-over65](./anaemia-cutoff-over65/) — Paths 2, 3
+- [fib4-prediabetes](./fib4-prediabetes/) — Path 2
+- [single-reading-abi](./single-reading-abi/) — Path 4
+- [spirometry-age11-cliff](./spirometry-age11-cliff/) — Paths 3, 4
+- [ptbxl-label-source-audit](./ptbxl-label-source-audit/) — Path 4
+- [pregnancy-registry-silence](./pregnancy-registry-silence/) — Path 5
+- [deadline-bunching-on-time-invisible](./deadline-bunching-on-time-invisible/) — Path 5
+- [ctgov-posted-but-uninterpretable](./ctgov-posted-but-uninterpretable/) — Path 5
+- [ctgov-design-field-census](./ctgov-design-field-census/) — Path 4
+- [pllr-pregnancy-letter-persistence](./pllr-pregnancy-letter-persistence/) — Paths 1, 5
+- [geriatric-label-insufficiency](./geriatric-label-insufficiency/) — Paths 3, 5
+- [glp1-function-gap](./glp1-function-gap/) — Paths 1, 3, 5
+
+## Before you quote anything
+
+Every record is Preliminary, not peer-reviewed, and not
+clinical guidance, and was produced with substantial AI
+assistance directed by Tanmay Patil. Quote a number only
+with its qualifiers (for session records, that includes
+attended session, not assigned), cite the component record
+rather than the synthesis bundle for any single-test
+number — the bundle neither inherits nor confers status —
+and carry the record's limits into the citation. Independent checking is welcomed and
+should come before any citation or clinical use. Nothing
+here is a basis to change test timing or ordering,
+repeat-testing, referral, prescribing, or treatment, to
+reschedule or skip a test, or to judge an individual
+result: these are Preliminary records of patterns in
+public datasets and registries, not clinical guidance.

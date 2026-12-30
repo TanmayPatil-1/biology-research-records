@@ -41,15 +41,44 @@ limits.
 > correction note.
 
 **Contents:** [Plain-language summary](#plain-language-summary) ·
-[Records](#records) ·
+[Start here](#start-here) · [Records](#records) ·
 [Session / draw-time family](#session--draw-time-family-index) ·
 [How to read](#how-to-read-3-steps) ·
+[Guides and companions](#guides-and-companions) ·
 [Words used](#words-used-across-these-records) ·
 [Records in detail](#records-in-detail) ·
 [Status labels](#status-labels-preliminary-vs-settled) ·
 [AI-use disclosure](#ai-use-disclosure) ·
 [How to cite](#how-to-cite) · [Licensing](#licensing) ·
 [Contact](#contact)
+
+## Start here
+
+New here? Pick a route — every route leads to the same 20
+**Preliminary** records (not peer-reviewed, not clinical guidance;
+numbers may change), made with substantial AI assistance directed by
+Tanmay Patil. No claim of being first, a discovery, or priority is
+made. For the exam-session records, label rates differ by attended
+time of day; attended session is not assigned session, and no causal
+claim is made.
+
+**Read any record in 3 steps:** (1) its plain-language summary;
+(2) its exact claim and limits, before quoting any number; (3) its
+status. More, including reproducing a record:
+[How to read (3 steps)](#how-to-read-3-steps).
+
+- Browse [all 20 records with one-line findings](#records), or the
+  [exam-session / draw-time family](#session--draw-time-family-index)
+  (eight members, all Preliminary).
+- Read by theme or starting point:
+  [themes across these records](themes.md) ·
+  [reader paths: where to start](reader-paths.md).
+- Look up a term in
+  [Words used across these records](#words-used-across-these-records).
+- Reuse: [how to cite](#how-to-cite) and the full
+  [citation bundle](citations.md) — cite the component record, not a
+  synthesis, theme, or guide page, for any specific number ·
+  [licensing (MIT code; CC BY 4.0 writing/figures)](#licensing).
 
 ## Records
 
@@ -407,7 +436,33 @@ and may fail —
 the scripts expect Unix paths such as `.venv/bin/python` — and native
 Windows shells (PowerShell, cmd) will not run them at all.
 
+## Guides and companions
+
+Three companion pages and one citation file sit beside this index.
+They group, explain, or collect the same 20 Preliminary records;
+they add no new claims.
+Status does not transfer or inherit through citation, grouping, or linking.
+Being grouped, linked, or summarized
+in a companion does not promote a record, and no record inherits
+another record's checking. If a companion and a component record
+disagree, the component record wins, and any specific number should
+be cited to its component record.
+
+- [Themes across these records](themes.md) — the patterns the records
+  share, each with its qualifiers.
+- [Reader paths: where to start](reader-paths.md) — suggested routes
+  through the 20 records for different readers.
+- [Citation bundle](citations.md) — a ready-to-copy citation for the
+  collection and for each record, with each record's qualifiers
+  attached; [`CITATION.cff`](CITATION.cff) carries the same entries
+  for citation tools.
+
 ## Words used across these records
+
+Plain-language meanings as used in these Preliminary records. This
+list adds no new claims: numbers in it are definitions (a cutoff, a
+band, or a scale anchor), not results — for any result, read and cite
+the record itself, with its qualifiers.
 
 - **Preliminary** — at least one Settled requirement is still
   outstanding: not yet through both Settled checks (independent
@@ -426,18 +481,51 @@ Windows shells (PowerShell, cmd) will not run them at all.
   record, cited the same way but not presented as a standalone headline
   claim. Neither word is a status — every record here is Preliminary.
 - **Session** — the examination session a person actually attended
-  (morning, afternoon, or evening), not a session they were assigned to.
-  People could switch, so session is not randomly assigned.
+  (morning, afternoon, or evening), not a session they were assigned
+  to: attended session is not assigned session. People could switch,
+  so session is not randomly assigned, and a difference by attended
+  session is not by itself proof that time of day caused it.
 - **Draw time** — the time of day blood was drawn. A label that changes with draw time is not, by itself, a
   diagnosis or proof anyone was misdiagnosed.
+- **Label / screening** — most records count labels (crossing a fixed
+  cutoff on one measurement) or screening results (for example a
+  single-visit blood-pressure reading), not diagnoses, which are
+  clinical determinations. "Label" also has other senses here — a
+  drug's official prescribing information, and the annotation codes
+  attached to an ECG record — so say which sense you mean when quoting.
+- **Adjusted** — used in two senses, and the sense must travel with
+  the number. Usually it means an estimate after statistically
+  accounting for measured differences between groups (the exact set
+  of factors differs by record). In the pregnancy-registry record,
+  "contamination-adjusted" instead means trials judged definite
+  contamination, plus a duplicate, were removed before counting —
+  no statistical model is involved in that sense.
+- **Borderline** — also two senses: a defined ankle-brachial index
+  category (0.90–1.00, in the ABI record only), and the generic
+  "near a cutoff" (for example a borderline thyroid label). Do not
+  carry the 0.90–1.00 range into records that use the generic sense.
 - **NHANES** — the National Health and Nutrition Examination Survey, a
   nationally representative U.S. health survey.
 - **pp** — percentage points, the arithmetic difference between two
-  percentages (3.49% vs 6.90% is a difference of about 3.4 pp,
-  not 3.4%).
-- **CI** — confidence interval, a range of values compatible with
-  the data; **SE** — standard error, a measure of uncertainty in an
-  estimate; **OR** — odds ratio. **WBC** — white blood cells.
+  percentages (40% vs 50% is a difference of 10 pp, not 10%).
+- **AUC** — how well a score sorts higher-risk from lower-risk
+  people: 0.50 is no better than chance and 1.00 is perfect sorting.
+  Those anchors are definitions, not results; a sorting score alone
+  does not show a test is clinically useful.
+- **Odds ratio (OR) / confidence interval (CI)** — an OR compares
+  the odds of a label between groups; odds are not probabilities, so
+  an OR is not a percentage-point difference. A CI is an uncertainty
+  range around an estimate; if it includes the no-difference value
+  (0 for differences, 1 for ratios), the data do not rule out no
+  difference. The CI level and method vary by record, so quote them
+  with the range rather than citing a bare "CI".
+- **Centile** — the value below which a stated share of a group
+  falls; the 5th centile is the value below which 5% fall. A centile
+  of a healthy-reference group is not itself a clinical cutoff, and
+  in the anaemia record it depends on exclusion codings that record
+  flags as unverified.
+- **SE** — standard error, a measure of uncertainty in an
+  estimate. **WBC** — white blood cells.
   **bpm** — beats per minute. **mmHg** — millimetres of mercury,
   the unit blood pressure is measured in.
 - **Analyte** — the substance a lab test measures (for example TSH,
@@ -445,6 +533,57 @@ Windows shells (PowerShell, cmd) will not run them at all.
 - **TSAT** — transferrin saturation, an iron measure. **HbA1c** — a
   longer-term blood-sugar measure. **MCV** — average red-blood-cell size.
   **Anti-TPO** — thyroid antibodies. **CKD** — chronic kidney disease.
+- **FIB-4 / LSM** — FIB-4 is a liver-scarring (fibrosis) risk score
+  computed from age and routine blood tests, grouped in that record
+  into low, intermediate, and high bands. LSM (liver stiffness
+  measurement, from an elastography scan) is the outcome it is
+  checked against there — a surrogate (stand-in) for scarring, not
+  a biopsy result.
+- **ABI / PAD** — ABI (ankle-brachial index) is ankle blood pressure
+  divided by arm blood pressure, a leg-circulation measure. PAD
+  (peripheral artery disease, poor leg circulation) is flagged in
+  that record by ABI category from the readings taken, so the
+  category depends on whether one reading or the average of two
+  is used.
+- **PLLR / Pregnancy Category** — the PLLR (Pregnancy and Lactation
+  Labeling Rule) is the FDA rule that replaced pregnancy letter
+  categories with written summaries; the letters were due for
+  removal in 2018–2020. Counts of the retired phrase "Pregnancy
+  Category" in that record are a phrase-based floor — labels still
+  carrying the phrase in a recently revised pregnancy section —
+  not a count of labels with a readable letter, and not by itself
+  proof of noncompliance.
+- **MedDRA** — the standard dictionary of medical terms used to code
+  adverse events in trial safety tables. A MedDRA search finds the
+  coded terms that were searched for, and only those.
+- **AE / SAE** — an adverse event is a harmful or unwanted medical
+  occurrence recorded in a trial's safety tables; SAE means serious
+  adverse event. Finding no matching AE term is a statement about
+  the safety-table terms searched (AE-term search only), not proof
+  the outcome never happened.
+- **Census vs sample** — a census counts every record matching a
+  stated query, so it is exact for that query and snapshot, not for
+  all time. A sample counts only some records; where a record uses
+  a non-random sample, its rate may not represent the whole
+  registry and is not a registry-wide rate.
+- **Held-out** — data not used to spot a pattern, kept back to check
+  it. The data where a pattern was first estimated are sometimes
+  called the discovery set; that is a sample label, not a claim
+  that the phenomenon is new or a priority claim.
+- **Falsification control / equivalence bound** — a control measure
+  that should stay flat if a headline pattern is real; if it moved
+  too, the headline would be suspect. An equivalence bound is a
+  limit, written down in advance, for how large a difference still
+  counts as flat; an estimate inside the bound but too imprecise to
+  prove flatness is inconclusive, not proven flat. Passing controls
+  support "no material selection detected," never "selection
+  excluded."
+- **Prespecified / post-hoc** — prespecified (or pre-stated) means
+  written down in advance, before the checking analysis; in registry
+  records it can mean listed in the current registry record when it
+  was pulled, which does not prove it was in the original protocol.
+  Post-hoc means decided or looked at after seeing the data, so it
+  is descriptive and is not the headline test.
 - **Anaemia / haemoglobin** — British spellings of anemia / hemoglobin,
   used in the anaemia record following WHO wording; other records use
   the U.S. spellings. They mean the same thing.
@@ -1235,6 +1374,11 @@ commit you read and the record's Preliminary status. For example:
 
 In short: author, year, record title and folder, this repository,
 "Preliminary research record", commit hash, and access date.
+
+Ready-to-copy citations for the collection and every record, with
+qualifiers attached, are in the [citation bundle](citations.md);
+[`CITATION.cff`](CITATION.cff) carries the same entries for citation
+tools.
 
 Carry the record's load-bearing qualifiers (the "read before citing"
 limits in each package README) into any citation. Do not cite a synthesis

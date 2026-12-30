@@ -1,0 +1,320 @@
+# Themes across these records
+
+[Back to Biology Research Records — index of all 20 Preliminary records](README.md)
+
+
+> **Preliminary — read this first.** Every record below is Preliminary,
+> not peer-reviewed, and not clinical guidance. These records were made
+> with substantial AI assistance directed by Tanmay Patil.
+> Responsibility for the work is Tanmay Patil's. This page
+> makes no first, discovery, or priority claim. It only groups findings
+> the individual records already state, with their qualifiers. Quote a
+> number only together with its record's limits, and cite the component
+> record — not this synthesis — for any specific figure.
+>
+> **Status does not transfer.** Every record named on this page is
+> Preliminary, not peer-reviewed, and not clinical guidance, and was
+> produced with substantial AI assistance directed by Tanmay Patil; no
+> first, discovery, or priority claim is made for any of them. Being
+> grouped, linked, cited, or summarized here does not promote a record,
+> and no record inherits another record's checking or status. The
+> [`draw-time-labels`](draw-time-labels/) synthesis bundle neither inherits its component
+> records' status or checking nor confers its own on them: cite the
+> component record for any number, and if this page and a component
+> record disagree, the component record wins. All eight session-family
+> members, bundle included, are Preliminary (8/8) — including
+> [`afternoon-tsh-nhanes`](afternoon-tsh-nhanes/), where both Settled checks are recorded: that
+> is not Settled, not a promotion, and it lends no status to the other
+> seven. Session results are by attended session, not assigned session
+> (fasting is bundled with session; blood-pressure and pulse results
+> are by exam time, not blood-draw time).
+
+**Contents:** [Near a cutoff, label rates differ by attended time of day](#theme-1--near-a-cutoff-label-rates-differ-by-attended-time-of-day) ·
+[Who is flagged differs with the cutoff, score, or protocol step used](#theme-2--who-is-flagged-differs-with-the-cutoff-score-or-protocol-step-used) ·
+[Posted, on-time, or filled-in does not mean visible or interpretable](#theme-3--posted-on-time-or-filled-in-does-not-mean-visible-or-interpretable) ·
+[Labels and registries often say, in their own text, that a group or outcome is under-described](#theme-4--labels-and-registries-often-say-in-their-own-text-that-a-group-or-outcome-is-under-described) ·
+[A fifth pattern, flagged as not yet a theme](#a-fifth-pattern-flagged-as-not-yet-a-theme) ·
+[How to read these themes](#how-to-read-these-themes)
+
+Most of these records ask one plain question: **how do the labels people and trials end up with differ
+across measurement and reporting choices?**
+Four themes recur. They are patterns across separate analyses, not a
+pooled result, and no theme adds up numbers from different records into
+a single effect.
+
+---
+
+## Theme 1 — Near a cutoff, label rates differ by attended time of day
+
+**In plain language.** Several common lab and screening labels are much
+more, or much less, common in people who attended an exam session at
+one time of day than another, while a comparison marker for the same
+condition stays flat. That pattern points to the *label* differing by
+attended session, not necessarily to the underlying condition differing.
+
+**Records that support it** (each Preliminary, not peer-reviewed, not
+clinical guidance, produced with substantial AI assistance directed by
+Tanmay Patil; session figures are by attended session, not assigned)
+
+- [`afternoon-tsh-nhanes`](afternoon-tsh-nhanes/) — subclinical hypothyroidism label 4.15%
+  in morning attended sessions vs 2.07% afternoon (4.21% evening —
+  back near the morning level), free T4 flat. Preliminary even though
+  both Settled checks are recorded for this record; that status does
+  not transfer to any other record here.
+- [`iron-tsat-session`](iron-tsat-session/) — TSAT <20% 20.2% morning to 39.8% evening in
+  2017–Mar 2020 (adjusted evening +19.14 pp; +21.73 pp in 1999–2002),
+  ferritin flat in both eras. The iron-deficiency *label* differs
+  by attended session; this is not a claim about iron-deficiency anemia.
+- [`wbc-session-labels`](wbc-session-labels/) — leukocytosis 2.41% → 6.89% morning-to-evening
+  in 2011–12 (3.46–5.06% → 9.69–11.05% in 2013–18 cycles) while
+  leukopenia falls 3.93% → 1.07% in 2011–12 (2.55–3.59% → 0.36–0.88%
+  in 2013–18 cycles); era-split because the analyzer changed after
+  2011–12.
+- [`htn-session-screening`](htn-session-screening/) — single-visit BP ≥130/80 screening
+  prevalence, adjusted evening +6.49 pp among people not on BP
+  medication (+6.67 pp overall). Screening only, never a diagnosis.
+- [`evening-hypokalemia-session`](evening-hypokalemia-session/) — K <3.5 label 3.49% morning to 6.90%
+  evening in 2011–2018 (adjusted evening +3.64 pp; replicated at
+  +2.90 pp in held-out 1999–2010).
+- [`pulse-session-panel`](pulse-session-panel/) — pulse about +1.88 bpm afternoon/evening vs
+  morning (adjusted); ≥90 bpm 7.0% morning to 10.9% evening, while
+  weight/BMI show no detectable session difference.
+- [`draw-time-labels`](draw-time-labels/) — the synthesis bundle for this family; it has no
+  single pooled number, so cite the component records above. The
+  bundle is itself Preliminary and neither inherits the components'
+  checking nor promotes them.
+
+**The check that must travel with it.** [`session-falsification-nulls`](session-falsification-nulls/)
+tested controls that should not differ by attended session: HbA1c, sodium,
+MCV, and height pass pre-stated bounds, two binary labels are
+inconclusive, and evening-attendee anti-TPO (−2.28 pp) exceeds its ±2.0 pp
+bound. The licensed wording is "no material selection detected,"
+never "selection excluded."
+
+**What this does not prove.** It does not prove anyone was
+misdiagnosed, that one session is the "right" one, or that changing
+appointment times would change health outcomes. Attended session is
+not assigned session, and fasting state is bundled with session.
+
+**Strongest counterargument / limit.** People who attend evening exams
+differ from morning attendees (evening attendees are younger, SMD
+−0.27 in [`session-falsification-nulls`](session-falsification-nulls/)), so selection cannot be fully
+ruled out — the anti-TPO cell (−2.28 pp vs its ±2.0 pp bound) is a
+standing reminder of that.
+
+---
+
+## Theme 2 — Who is flagged differs with the cutoff, score, or protocol step used
+
+**In plain language.** Sometimes the rule itself — a fixed cutoff
+carried into a group it was not evidenced in, a score that barely
+sorts risk, a single reading instead of an average, or a protocol
+that changes at a birthday — decides who gets flagged, independently
+of any change in the person.
+
+**Records that support it**
+
+- [`anaemia-cutoff-over65`](anaemia-cutoff-over65/) — the standard anaemia cutoff was only
+  evidenced up to age 65; by ages 76–80 the healthy-reference
+  haemoglobin 5th centile is 116.5 g/L in men vs the carried-over
+  130 g/L cutoff, while in women 118.4 g/L does not exclude the
+  120 g/L cutoff (interval includes 120). Conditional on unverified
+  exclusion codings.
+- [`fib4-prediabetes`](fib4-prediabetes/) — the FIB-4 intermediate band had essentially the
+  same rate of elevated liver stiffness as its "reassuring" low band
+  (10.0% vs 9.9%; AUC 0.522 for LSM ≥ 8 kPa, an elastography
+  surrogate outcome, not biopsy) in prediabetes.
+- [`single-reading-abi`](single-reading-abi/) — at ages 40–59, of those flagged PAD or
+  borderline by a single ankle-brachial reading, 42.9% change category
+  under the average of two readings, but only 32.2% leave
+  PAD/borderline entirely; consistent with the first arm reading
+  running high (+1.89 mmHg weighted).
+- [`spirometry-age11-cliff`](spirometry-age11-cliff/) — at age 11 the minimum exhalation time
+  doubles (3 s at ages 6–10 → 6 s at ages 11–79) and FEV1/FVC is lower
+  by about 0.01–0.02 just after that birthday in most windows, but
+  near zero (−0.0005) in quality-A/B tests at ±24 months; the share at
+  or below the 0.80 line rises +6.2 pp at ±36 months, not
+  statistically significant (p = 0.097).
+
+**What this does not prove.** It does not prove the anaemia cutoff
+should change (a 5th centile is not a clinical cutoff), that FIB-4 is
+useless in other populations, that single-reading ABI flags are
+harmless or harmful, or that children are being misclassified for
+asthma — [`spirometry-age11-cliff`](spirometry-age11-cliff/) makes no asthma-control claim.
+
+**Strongest counterargument / limit.** This is the most heterogeneous
+theme: a reference-range question ([`anaemia-cutoff-over65`](anaemia-cutoff-over65/),
+116.5 g/L vs 130 g/L in men aged 76–80), a risk-sorting failure
+([`fib4-prediabetes`](fib4-prediabetes/), 10.0% vs 9.9%), a measurement-averaging artifact
+([`single-reading-abi`](single-reading-abi/), 42.9% changing category,
+only 32.2% leaving PAD/borderline entirely), and a
+bandwidth-sensitive protocol discontinuity ([`spirometry-age11-cliff`](spirometry-age11-cliff/),
++6.2 pp at p = 0.097) are four different mechanisms. Grouping them
+shows a family resemblance, not a shared cause — and the spirometry
+leg is the weakest, since its headline share change is not
+statistically significant.
+
+---
+
+## Theme 3 — Posted, on-time, or filled-in does not mean visible or interpretable
+
+**In plain language.** In trial registries, a result can be submitted
+on time yet not publicly posted, posted yet carry no statistical
+analysis, or coded in a way its own arm list contradicts. The public
+record and the underlying trial are not the same thing.
+
+**Records that support it**
+
+- [`deadline-bunching-on-time-invisible`](deadline-bunching-on-time-invisible/) — in the 2024 held-out cohort,
+  40.6% of industry trials submitted results in days 331–365 vs 29.2%
+  of other sponsors (+11.42 pp), and of on-time submissions only 25.0%
+  of industry vs 39.9% of other sponsors were publicly posted by
+  day 365 (−14.88 pp). **Attenuation qualifier (must travel with these
+  numbers):** in the most recent cohort, primary completion in the
+  first half of 2025 (2025H1, descriptive only, n=889), the bunching
+  gap shrank to +1.23 pp (33.6%, 157/467 industry vs 32.4%, 126/389
+  other). Of the roughly 10.2 pp shrinkage from the 2024 gap, about
+  69% is industry bunching falling (40.6% → 33.6%) and about 31% is
+  other sponsors bunching more (29.2% → 32.4%). Whether that is real
+  convergence or an artefact of recent-cohort censoring cannot be
+  separated in that record, so the confirmed claim is the 2018–2024
+  pattern, not a claim that the 2024 gap persists at that size.
+- [`ctgov-posted-but-uninterpretable`](ctgov-posted-but-uninterpretable/) — 28.4% of phase 3 randomized
+  trials with a multi-group primary outcome post that result with zero
+  statistical analyses (99/349); the limitations field is empty in
+  89.6% (pooled n=1,200).
+- [`ctgov-design-field-census`](ctgov-design-field-census/) — 75.3% of 8,281 records coded both
+  "randomized" and "single group" list two or more arms (an exact
+  census of that subset). For single-group records overall there is
+  no census: a non-random sample (n=1,000) found 10.1% multi-arm,
+  which is not a registry-wide rate.
+- [`pregnancy-registry-silence`](pregnancy-registry-silence/) — pregnancy was recorded as a reason
+  for leaving trials at an audited 7.20 per 1,000 women enrolled
+  (4,700/652,907); in those trials' safety tables a live-birth
+  adverse-event term appears in 0/1,549 adjusted trials
+  (0/1,571 unadjusted; adverse-event-term search only — other
+  registry fields were not searched cohort-wide for normal
+  outcomes, so normal outcomes recorded elsewhere would not
+  appear), while adverse fetal-outcome adverse-event terms
+  appear in 409/1,549 = 26.4% in that same adverse-event-term
+  search. By the record's accounted upper bound (not an estimate),
+  at most 726/4,731 (≤15.35% accounted; at least 84.65% not accounted for by an adverse outcome in AE tables) of maximum-period
+  pregnancy-withdrawal events can be accounted for by an
+  adverse-outcome AE count. In the located-publication sample,
+  pregnancy count 9/24, fetal outcome 0/24, and live-birth count
+  0/24 on material searched as of 2026-12-29, with 9/13 supplement
+  rows checked; unsearched supplements are not counted as silent.
+
+**What this does not prove.** It does not prove rule-breaking,
+noncompliance, or that follow-up never happened outside the registry.
+[`deadline-bunching-on-time-invisible`](deadline-bunching-on-time-invisible/) is about submission timing;
+[`pregnancy-registry-silence`](pregnancy-registry-silence/) searched adverse-event terms only, so
+normal outcomes recorded elsewhere would not appear.
+
+**Strongest counterargument / limit.** The deadline-bunching leg
+attenuated in the most recent cohort: the bunching gap was +1.23 pp
+in 2025H1 (descriptive only) vs +11.42 pp in the 2024 held-out cohort
+(posted-by-day-365 gap −14.88 pp in 2024), with about 69% of the
+shrinkage from industry bunching falling and about 31% from other
+sponsors bunching more; real convergence vs recent-cohort censoring
+cannot be separated there, and the confirmed claim is the 2018–2024
+pattern. Registry fields are also only
+conditionally required in places, and some legs replicate long-known
+findings ([`ctgov-posted-but-uninterpretable`](ctgov-posted-but-uninterpretable/), 28.4% with zero
+analyses, describes its no-analysis leg as a decade-old finding being
+replicated). A visibility gap in a form is evidence about the form,
+not direct evidence about trial conduct.
+
+---
+
+## Theme 4 — Labels and registries often say, in their own text, that a group or outcome is under-described
+
+**In plain language.** For older adults, pregnancy, and physical
+function, the gap is frequently stated inside the label or registry
+record itself — "not enough patients aged 65+ to tell," the retired
+words "Pregnancy Category" still printed years after their removal
+deadline, or no prespecified strength/function outcome at all.
+
+**Records that support it**
+
+- [`geriatric-label-insufficiency`](geriatric-label-insufficiency/) — 216 of 535 labels (40.4%) for
+  drugs approved in 2012–2025 with a geriatric-use section say studies
+  did not include enough patients aged 65+ to tell if they respond
+  differently, with no detected improvement over time (42.9% for
+  2021–2025 vs 38.3% for 2012–2019; difference +4.6 pp, 95% CI
+  −4.2 to +13.4); only 13 of 535 (2.4%) mention age 85 at all.
+- [`glp1-function-gap`](glp1-function-gap/) — in 56 large, long semaglutide/tirzepatide
+  obesity trials, named grip, chair-stand, walking-speed, and
+  strength outcomes were prespecified in 0 of 56 (any objective
+  performance test in 5 of 56), and in 0 of 20 with posted results
+  could the share aged 65+ be worked out from the registry.
+- [`pllr-pregnancy-letter-persistence`](pllr-pregnancy-letter-persistence/) — the retired phrase
+  "Pregnancy Category" (from the old FDA letter categories, due for
+  removal in 2018–2020) still appears in the pregnancy section of
+  labels revised in 2024 or later for 492 of 3,481 marketed generic
+  names (14.1%, a conservative floor; a phrase-based count, not a
+  count of labels with a letter the parser could read).
+- [`pregnancy-registry-silence`](pregnancy-registry-silence/) — see Theme 3: a live-birth
+  adverse-event term in 0/1,549 adjusted trials recording
+  pregnancy as a reason for non-completion
+  (0/1,571 unadjusted; adverse-event-term search only —
+  other registry fields were not searched cohort-wide for
+  normal outcomes, so
+  normal outcomes recorded elsewhere would not appear), vs
+  adverse fetal-outcome adverse-event terms in
+  409/1,549 = 26.4% in that same adverse-event-term search.
+
+**What this does not prove.** A label saying "not enough patients
+65+" (216/535 = 40.4% in [`geriatric-label-insufficiency`](geriatric-label-insufficiency/)) is not
+evidence a drug is unsafe or ineffective in older patients, and
+absence of a prespecified outcome in a registry record
+(0 of 56 in [`glp1-function-gap`](glp1-function-gap/)) does not prove function was never
+measured. Phrase persistence — the words "Pregnancy Category"
+(492/3,481 = 14.1%, a conservative phrase-based floor, in [`pllr-pregnancy-letter-persistence`](pllr-pregnancy-letter-persistence/)) — is not
+proof of noncompliance; exemptions or listing artifacts may explain
+individual labels.
+
+**Strongest counterargument / limit.** These are snapshot censuses of
+text (for example the 2026-12-29 label snapshots behind
+[`geriatric-label-insufficiency`](geriatric-label-insufficiency/) at 40.4% and the
+[`pllr-pregnancy-letter-persistence`](pllr-pregnancy-letter-persistence/) phrase-based floor at 14.1%), so they
+describe what the public text says on that date — not what sponsors,
+regulators, or
+clinicians knew or did elsewhere.
+
+---
+
+## A fifth pattern, flagged as not yet a theme
+
+[`ptbxl-label-source-audit`](ptbxl-label-source-audit/) finds 26.3% of ECG records (5,743/21,799)
+are not certainly human-validated, that this group comes from
+essentially one site and device, and that it is 33.0% of training
+folds but 0% of validation/test folds. That is a dataset-provenance
+caveat — a benchmark-composition warning, not evidence of label
+error. It rhymes with Theme 3 (the public record hides composition),
+but a single record is not a cross-record theme, so it is listed here
+rather than promoted to one.
+
+---
+
+## How to read these themes
+
+Each theme is only as strong as its weakest qualifier. All records
+are Preliminary, not peer-reviewed, and not clinical guidance, and
+were produced with substantial AI assistance directed by Tanmay
+Patil; checking differs by record, numbers may change, and no theme,
+bundle, or family grouping transfers status between records.
+If a theme and a component record ever disagree, the component
+record — with its exact claim, limits, and results files — wins.
+
+---
+
+**How to cite this page.** Patil, T. (2026). Themes across these
+records [Preliminary, not peer-reviewed; produced with substantial
+AI assistance (Muse agents directed by Tanmay Patil); licenses:
+code MIT, written notes/figures/derived aggregate results/data
+CC BY 4.0]. Biology Research Records, GitHub repository
+https://github.com/TanmayPatil-1/biology-research-records, commit
+0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version v0.1.0-preliminary. Preliminary digital
+research record (not peer-reviewed), 2026-12-29. Cite the component
+record — not this synthesis — for any specific figure.

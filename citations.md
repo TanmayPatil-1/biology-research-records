@@ -1,0 +1,572 @@
+# Citation bundle
+
+[Back to Biology Research Records — index of all 20 Preliminary records](README.md)
+
+> **Preliminary — not peer-reviewed, not clinical guidance.** Every record
+> in this collection is Preliminary and was produced with substantial AI
+> assistance (Muse agents directed by Tanmay Patil). No first, discovery,
+> or priority claim is made for any record. Status does not transfer or
+> inherit through citation, grouping, or linking: citing the collection or
+> a bundle promotes no component record, and no record inherits another
+> record's checking or status.
+
+Repository: https://github.com/TanmayPatil-1/biology-research-records
+(version v0.1.0-preliminary, 2026-12-29). Citation entries pin the first-published snapshot commit
+`0f1d006855f0049dd4a7d3cb0f47dc6979069af8` (tag v0.1.0-preliminary). No DOI exists and none is implied.
+
+**Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
+[Which citation do I use? (plain language)](#2-which-citation-do-i-use-plain-language) ·
+[Whole-collection citation](#3-whole-collection-citation) ·
+[Canonical citation for each record](#4-canonical-citation-for-each-record)
+
+## 1. The one rule that matters
+
+Every record is **Preliminary**, **not peer-reviewed**, and **not
+clinical guidance**, and every record was produced with **substantial
+AI assistance (Muse agents directed by Tanmay Patil)**. No first,
+discovery, or priority claim is made for any record, and no citation
+form below may be used to imply one. That disclosure is part of the citation, not a footnote you
+may drop. A citation that makes a record look like a journal article, or
+that omits Preliminary / not-peer-reviewed / AI assistance, is a miscitation
+of this collection. Numbers may change as checking continues, which is why
+each citation carries the commit: it pins down exactly
+which version you read. Add the date you accessed the record when
+you cite it.
+
+Canonical disclosure line (used verbatim in every citation below):
+
+> Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's.
+
+Canonical license summary (used verbatim below):
+
+> Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+
+In plain terms: reuse the code under MIT; reuse the writing, figures, and
+derived aggregate results with credit under CC BY 4.0; the underlying
+datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA sources, linked mortality)
+are not ours to license — credit the original provider as the record says,
+and any frozen extract of public trial- or label-level records stays under
+its provider's terms, outside the CC BY 4.0 grant.
+
+**Why the bracketed suffix travels:** BibTeX styles and GitHub's generated citation
+routinely drop `note`/`howpublished`/`abstract` fields, so every copyable
+form below ALSO carries this bracketed suffix immediately after the exact
+record title (the title itself is unchanged, verbatim from the package H1;
+the suffix is not part of the title and must not be stripped when copying):
+
+> [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]
+
+The full disclosure + license sentences remain in the body of every plain
+citation, BibTeX `note`, and CITATION.cff `abstract` as well - the suffix is
+the part that survives even a title-only rendering.
+
+**Status does not transfer through citation.** Citing the collection
+or the `draw-time-labels` bundle does not promote any component
+record, citing a component does not promote the bundle, and no record
+inherits another record's checking or status by being cited alongside
+it. All eight session-family members, bundle included, are
+Preliminary (8/8) — including `afternoon-tsh-nhanes`, where both
+Settled checks are recorded: that is not Settled, not a promotion,
+and lends no status to the other seven. Session figures are by
+attended session, not assigned session, and that qualifier must
+travel with any session number you quote.
+
+## 2. Which citation do I use? (plain language)
+
+Think of the collection as a box of 20 labelled folders. Cite the folder
+you actually took the number or claim from — not the whole box, and not a
+summary of the folder.
+
+- **One specific number or claim → cite that one record.** Example: the
+  thyroid figures by attended session (4.15% morning, 2.07% afternoon,
+  4.21% evening) come from the Preliminary record
+  `afternoon-tsh-nhanes`, so cite that record (§4), with its
+  attended-session qualifier — not the bundle, and not as a
+  morning-vs-afternoon contrast with the evening rebound dropped.
+- **The pattern across several labels → cite the synthesis
+  `draw-time-labels`, plus the component record for each number you quote.**
+  `draw-time-labels` is a plain-language synthesis of the exam-session
+  records (thyroid, iron, white blood cells, blood-pressure screening,
+  potassium, plus a nulls panel). It has no analysis code or pooled number
+  of its own; its numbers come from its components. The bundle is
+  itself Preliminary: it neither inherits its components' status or
+  checking nor confers its own on them, and it promotes last — a
+  bundle citation never substitutes for the component citation.
+- **No double-counting.** The synthesis and its components are the *same
+  evidence at two zoom levels*, not independent confirmations of each
+  other. Do not cite `draw-time-labels` *and* `afternoon-tsh-nhanes` as if
+  two separate studies found the thyroid result, and do not add up
+  label counts across components as if they were one pooled effect (eras
+  and analytes differ; the synthesis itself says counterfactual counts are
+  not summable). One finding, one primary citation; add the synthesis only
+  when you are making the cross-label point.
+- **Selection worries about the session records → also cite
+  `session-falsification-nulls`.** It is the controls battery behind the
+  whole session family; cite it alongside any session record when whether
+  evening attendees are simply different people is at issue, keeping its
+  exact wording (“no material selection detected in-cohort”, never
+  “selection excluded”) and its one flagged anti-TPO exception.
+- **The collection as a whole → cite the bundle (§3), once.** Use this when
+  you are referring to the set of 20 records itself (e.g. “a collection of
+  Preliminary records on measurement and labelling”), not for any single
+  finding. Do not list all 20 records to support one number.
+- **Panels cite the same way as records.** `wbc-session-labels` and
+  `pulse-session-panel` are supporting/methods panels within the session
+  family, but they are still Preliminary records and are cited with the
+  same format; “panel” describes their role, not a lower status,
+  and panel membership transfers no status to or from the family.
+- **GitHub's “Cite this repository” button** (from `CITATION.cff`)
+  always cites the whole collection, even if you arrived via a
+  subfolder. For a single record, copy that record's plain-text or BibTeX
+  citation from §4 instead.
+
+## 3. Whole-collection citation
+
+Plain text:
+
+> Patil, T. (2026). Biology Research Records: twenty Preliminary digital research records (nineteen analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research records (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 20 records itself, carries no pooled number, and no record inherits another record's status.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_biology_research_records,
+  author       = {Patil, Tanmay},
+  title        = {Biology Research Records: twenty Preliminary digital research records on how clinical and population-health labels differ across measurement and reporting choices [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {GitHub repository, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Nineteen analyses and one synthesis (draw-time-labels). Preliminary digital research records (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 20 records itself, carries no pooled number, and no record inherits another record's status.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8}
+}
+```
+
+Also: cite the component record for any single number or claim; this collection citation is for the set of 20 records itself, carries no pooled number, and no record inherits another record's status.
+
+## 4. Canonical citation for each record
+
+Titles below are copied from each package README's first heading, so a
+citation can be matched back to its folder without guessing. Where a
+package requires extra credit or qualifier-carrying, that instruction is
+kept under “Also” — it is part of citing that record correctly, and
+the same Also text is embedded at the end of the plain-text citation, the
+BibTeX `note`, and the CITATION.cff reference `abstract`, so copying any
+one form carries the qualifier. All 20 records have an Also note.
+
+### `draw-time-labels`
+
+Plain text:
+
+> Patil, T. (2026). Several labels are more or less common by attended exam session [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`draw-time-labels/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES public-use files (CDC/NCHS), cycles as stated for each member record. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Synthesis record: cite this only for the cross-label pattern; for any single label's number cite the component record instead (see section 2), never both as independent confirmations and never as a pooled/summable count. Sessions were attended, not assigned; session is not clock/draw time for every measure (blood pressure and pulse are exam-session measures).
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_draw_time_labels,
+  author       = {Patil, Tanmay},
+  title        = {Several labels are more or less common by attended exam session [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (draw-time-labels/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES public-use files (CDC/NCHS), cycles as stated for each member record. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Synthesis record: cite this only for the cross-label pattern; for any single label's number cite the component record instead (see section 2), never both as independent confirmations and never as a pooled/summable count. Sessions were attended, not assigned; session is not clock/draw time for every measure (blood pressure and pulse are exam-session measures).},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/draw-time-labels}
+}
+```
+
+Also: Synthesis record: cite this only for the cross-label pattern; for any single label's number cite the component record instead (see section 2), never both as independent confirmations and never as a pooled/summable count. Sessions were attended, not assigned; session is not clock/draw time for every measure (blood pressure and pulse are exam-session measures).
+
+### `afternoon-tsh-nhanes`
+
+Plain text:
+
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended examination session, not assigned: quote 4.15% morning, 2.07% afternoon and the 4.21% evening rebound together -- never the afternoon-vs-morning pair alone without the evening rebound. Also cite the NHANES source data and the predecessor work named in the package (Razvi et al. 2020; Andersen et al. 2015; Zhang et al. 2021; Pearce et al. 2013 ETA guideline); do not present the timing gradient itself as new.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_afternoon_tsh_nhanes,
+  author       = {Patil, Tanmay},
+  title        = {Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (afternoon-tsh-nhanes/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended examination session, not assigned: quote 4.15\% morning, 2.07\% afternoon and the 4.21\% evening rebound together -- never the afternoon-vs-morning pair alone without the evening rebound. Also cite the NHANES source data and the predecessor work named in the package (Razvi et al. 2020; Andersen et al. 2015; Zhang et al. 2021; Pearce et al. 2013 ETA guideline); do not present the timing gradient itself as new.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/afternoon-tsh-nhanes}
+}
+```
+
+Also: Attended examination session, not assigned: quote 4.15% morning, 2.07% afternoon and the 4.21% evening rebound together -- never the afternoon-vs-morning pair alone without the evening rebound. Also cite the NHANES source data and the predecessor work named in the package (Razvi et al. 2020; Andersen et al. 2015; Zhang et al. 2021; Pearce et al. 2013 ETA guideline); do not present the timing gradient itself as new.
+
+### `iron-tsat-session`
+
+Plain text:
+
+> Patil, T. (2026). Iron-deficiency label (TSAT) differs by attended exam session, 1999–2002 and 2017–2020: ferritin stays flat, the anemia label barely moves [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`iron-tsat-session/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES public-use files (CDC/NCHS): 1999–2006 (primary adults 1999–2002; confirmatory women 20–49 pooled 1999–2006), 2017–March 2020 (modern replication), and 2021–23 iron-only (no TSAT file). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended session, not assigned; era-split (1999-2002 and 2017-2020): the iron-deficiency label (TSAT) moves by session while ferritin stays flat in both eras and the anemia label barely moves -- label instability, not iron-deficiency anemia. Also cite the NHANES source data and the predecessor work named in the package (e.g. Looker et al. 1995; JAMA 2025 review / Tawfik et al. 2024 for the label definition); do not present daily iron variation itself as new.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_iron_tsat_session,
+  author       = {Patil, Tanmay},
+  title        = {Iron-deficiency label (TSAT) differs by attended exam session, 1999–2002 and 2017–2020: ferritin stays flat, the anemia label barely moves [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (iron-tsat-session/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES public-use files (CDC/NCHS): 1999–2006 (primary adults 1999–2002; confirmatory women 20–49 pooled 1999–2006), 2017–March 2020 (modern replication), and 2021–23 iron-only (no TSAT file). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended session, not assigned; era-split (1999-2002 and 2017-2020): the iron-deficiency label (TSAT) moves by session while ferritin stays flat in both eras and the anemia label barely moves -- label instability, not iron-deficiency anemia. Also cite the NHANES source data and the predecessor work named in the package (e.g. Looker et al. 1995; JAMA 2025 review / Tawfik et al. 2024 for the label definition); do not present daily iron variation itself as new.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/iron-tsat-session}
+}
+```
+
+Also: Attended session, not assigned; era-split (1999-2002 and 2017-2020): the iron-deficiency label (TSAT) moves by session while ferritin stays flat in both eras and the anemia label barely moves -- label instability, not iron-deficiency anemia. Also cite the NHANES source data and the predecessor work named in the package (e.g. Looker et al. 1995; JAMA 2025 review / Tawfik et al. 2024 for the label definition); do not present daily iron variation itself as new.
+
+### `wbc-session-labels`
+
+Plain text:
+
+> Patil, T. (2026). White-blood-cell labels at both tails differ by attended exam session (NHANES 2011–2018) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`wbc-session-labels/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended session, not assigned; era-split because the analyzer changed after 2011-12, and quote both tails (too-high more common in evening attendees, too-low less common) rather than one tail alone. Also cite the NHANES source data and the prior diurnal-WBC / reference-interval literature named in the package; do not present the time-of-day gradient itself as new.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_wbc_session_labels,
+  author       = {Patil, Tanmay},
+  title        = {White-blood-cell labels at both tails differ by attended exam session (NHANES 2011–2018) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (wbc-session-labels/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended session, not assigned; era-split because the analyzer changed after 2011-12, and quote both tails (too-high more common in evening attendees, too-low less common) rather than one tail alone. Also cite the NHANES source data and the prior diurnal-WBC / reference-interval literature named in the package; do not present the time-of-day gradient itself as new.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/wbc-session-labels}
+}
+```
+
+Also: Attended session, not assigned; era-split because the analyzer changed after 2011-12, and quote both tails (too-high more common in evening attendees, too-low less common) rather than one tail alone. Also cite the NHANES source data and the prior diurnal-WBC / reference-interval literature named in the package; do not present the time-of-day gradient itself as new.
+
+### `htn-session-screening`
+
+Plain text:
+
+> Patil, T. (2026). Measured hypertension screening prevalence differs by attended exam session (NHANES) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`htn-session-screening/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018 and August 2021–August 2023 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended exam session (blood pressure is an exam-time measure, not a draw-time measure), not assigned. Also cite Thomas et al. (2008) for the prior primary-care time-of-day result; do not present time-of-day blood-pressure variation itself as new. Carry the qualifiers: screening prevalence only, not diagnosis; untreated headline; 2021-23 attenuation; selection not excluded.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_htn_session_screening,
+  author       = {Patil, Tanmay},
+  title        = {Measured hypertension screening prevalence differs by attended exam session (NHANES) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (htn-session-screening/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018 and August 2021–August 2023 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended exam session (blood pressure is an exam-time measure, not a draw-time measure), not assigned. Also cite Thomas et al. (2008) for the prior primary-care time-of-day result; do not present time-of-day blood-pressure variation itself as new. Carry the qualifiers: screening prevalence only, not diagnosis; untreated headline; 2021-23 attenuation; selection not excluded.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/htn-session-screening}
+}
+```
+
+Also: Attended exam session (blood pressure is an exam-time measure, not a draw-time measure), not assigned. Also cite Thomas et al. (2008) for the prior primary-care time-of-day result; do not present time-of-day blood-pressure variation itself as new. Carry the qualifiers: screening prevalence only, not diagnosis; untreated headline; 2021-23 attenuation; selection not excluded.
+
+### `evening-hypokalemia-session`
+
+Plain text:
+
+> Patil, T. (2026). A low-potassium label is about twice as common in attended evening exams (NHANES) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`evening-hypokalemia-session/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018, with held-out 1999–2010, public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended session, not assigned; retain the label-not-diagnosis framing: K below 3.5 in 3.49% of morning vs 6.90% of evening attendees (2011-2018), adjusted evening +3.64 pp, replicated at +2.90 pp in held-out 1999-2010.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_evening_hypokalemia_session,
+  author       = {Patil, Tanmay},
+  title        = {A low-potassium label is about twice as common in attended evening exams (NHANES) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (evening-hypokalemia-session/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018, with held-out 1999–2010, public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Attended session, not assigned; retain the label-not-diagnosis framing: K below 3.5 in 3.49\% of morning vs 6.90\% of evening attendees (2011-2018), adjusted evening +3.64 pp, replicated at +2.90 pp in held-out 1999-2010.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/evening-hypokalemia-session}
+}
+```
+
+Also: Attended session, not assigned; retain the label-not-diagnosis framing: K below 3.5 in 3.49% of morning vs 6.90% of evening attendees (2011-2018), adjusted evening +3.64 pp, replicated at +2.90 pp in held-out 1999-2010.
+
+### `pulse-session-panel`
+
+Plain text:
+
+> Patil, T. (2026). Pulse is higher in attended afternoon/evening exam sessions — a methods panel (NHANES 2011–2018) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`pulse-session-panel/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Methods panel, not a standalone diagnosis claim and not new biology: attended exam session, not assigned, and pulse is an exam-time measure, not a draw-time measure. Quote about 1.9 bpm higher adjusted pulse in afternoon/evening attendees with the round-number cutoff label (at least 90 bpm: 7.0% morning to 10.9% evening) and the null that weight/BMI show no detectable session difference; a single-visit threshold crossing is a label, not a diagnosis.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_pulse_session_panel,
+  author       = {Patil, Tanmay},
+  title        = {Pulse is higher in attended afternoon/evening exam sessions — a methods panel (NHANES 2011–2018) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (pulse-session-panel/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2011–2018 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Methods panel, not a standalone diagnosis claim and not new biology: attended exam session, not assigned, and pulse is an exam-time measure, not a draw-time measure. Quote about 1.9 bpm higher adjusted pulse in afternoon/evening attendees with the round-number cutoff label (at least 90 bpm: 7.0\% morning to 10.9\% evening) and the null that weight/BMI show no detectable session difference; a single-visit threshold crossing is a label, not a diagnosis.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/pulse-session-panel}
+}
+```
+
+Also: Methods panel, not a standalone diagnosis claim and not new biology: attended exam session, not assigned, and pulse is an exam-time measure, not a draw-time measure. Quote about 1.9 bpm higher adjusted pulse in afternoon/evening attendees with the round-number cutoff label (at least 90 bpm: 7.0% morning to 10.9% evening) and the null that weight/BMI show no detectable session difference; a single-visit threshold crossing is a label, not a diagnosis.
+
+### `session-falsification-nulls`
+
+Plain text:
+
+> Patil, T. (2026). What did not move: falsification and nulls for the attended exam-session records (NHANES) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`session-falsification-nulls/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES public-use files (CDC/NCHS), 2011–2018 and 2007–2012 (anti-TPO) [cycles made explicit here from the root index; package citation says only “cycles as stated above”]. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Retain the anti-TPO cell (-2.28 pp against its +/-2.0 pp bound) with its decomposition and the exact wording 'no material selection detected in-cohort' (never 'selection excluded'); labels reported as inconclusive did not pass their bounds. Cite alongside a session record when selection is at issue. Retain the attended-session qualifier (attended, not assigned) with any figure quoted from this record.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_session_falsification_nulls,
+  author       = {Patil, Tanmay},
+  title        = {What did not move: falsification and nulls for the attended exam-session records (NHANES) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (session-falsification-nulls/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES public-use files (CDC/NCHS), 2011–2018 and 2007–2012 (anti-TPO) [cycles made explicit here from the root index; package citation says only “cycles as stated above”]. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Retain the anti-TPO cell (-2.28 pp against its +/-2.0 pp bound) with its decomposition and the exact wording 'no material selection detected in-cohort' (never 'selection excluded'); labels reported as inconclusive did not pass their bounds. Cite alongside a session record when selection is at issue. Retain the attended-session qualifier (attended, not assigned) with any figure quoted from this record.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/session-falsification-nulls}
+}
+```
+
+Also: Retain the anti-TPO cell (-2.28 pp against its +/-2.0 pp bound) with its decomposition and the exact wording 'no material selection detected in-cohort' (never 'selection excluded'); labels reported as inconclusive did not pass their bounds. Cite alongside a session record when selection is at issue. Retain the attended-session qualifier (attended, not assigned) with any figure quoted from this record.
+
+### `anaemia-cutoff-over65`
+
+Plain text:
+
+> Patil, T. (2026). Anaemia haemoglobin cutoffs above age 65 — NHANES healthy-reference check [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`anaemia-cutoff-over65/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2015–2023 public-use data (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Age-graded only, conditional on unverified exclusion codings: quote the 76-80 figures with their intervals (men 116.5 g/L vs the 130 cutoff; women 118.4 g/L, interval includes 120, so the cutoff is not excluded in women) and the Braat-inspired / mmc1-unverified labels as the package instructs; do not quote the withdrawn pooled headline.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_anaemia_cutoff_over65,
+  author       = {Patil, Tanmay},
+  title        = {Anaemia haemoglobin cutoffs above age 65 — NHANES healthy-reference check [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (anaemia-cutoff-over65/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2015–2023 public-use data (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Age-graded only, conditional on unverified exclusion codings: quote the 76-80 figures with their intervals (men 116.5 g/L vs the 130 cutoff; women 118.4 g/L, interval includes 120, so the cutoff is not excluded in women) and the Braat-inspired / mmc1-unverified labels as the package instructs; do not quote the withdrawn pooled headline.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/anaemia-cutoff-over65}
+}
+```
+
+Also: Age-graded only, conditional on unverified exclusion codings: quote the 76-80 figures with their intervals (men 116.5 g/L vs the 130 cutoff; women 118.4 g/L, interval includes 120, so the cutoff is not excluded in women) and the Braat-inspired / mmc1-unverified labels as the package instructs; do not quote the withdrawn pooled headline.
+
+### `fib4-prediabetes`
+
+Plain text:
+
+> Patil, T. (2026). Does the ADA FIB-4 pathway sort fibrosis risk in prediabetes? A referral-burden analysis in NHANES elastography data [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`fib4-prediabetes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2017–March 2020 public-use elastography data (CDC/NCHS) [cycle made explicit here from the root index; package citation omits it]. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Quote with the surrogate and the gates: AUC 0.522 (0.50 = no discrimination) for LSM at least 8 kPa, an elastography surrogate, not biopsy; LSM at least 8 kPa in 9.9% / 10.0% / 30.2% across the low / intermediate / high FIB-4 bands. Stays Preliminary: Semmler/Liang supplements not yet directly retrieved, independent clinical/methods review and the codebook checklist still open; passing recorded checks alone is not promotion.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_fib4_prediabetes,
+  author       = {Patil, Tanmay},
+  title        = {Does the ADA FIB-4 pathway sort fibrosis risk in prediabetes? A referral-burden analysis in NHANES elastography data [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (fib4-prediabetes/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2017–March 2020 public-use elastography data (CDC/NCHS) [cycle made explicit here from the root index; package citation omits it]. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Quote with the surrogate and the gates: AUC 0.522 (0.50 = no discrimination) for LSM at least 8 kPa, an elastography surrogate, not biopsy; LSM at least 8 kPa in 9.9\% / 10.0\% / 30.2\% across the low / intermediate / high FIB-4 bands. Stays Preliminary: Semmler/Liang supplements not yet directly retrieved, independent clinical/methods review and the codebook checklist still open; passing recorded checks alone is not promotion.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/fib4-prediabetes}
+}
+```
+
+Also: Quote with the surrogate and the gates: AUC 0.522 (0.50 = no discrimination) for LSM at least 8 kPa, an elastography surrogate, not biopsy; LSM at least 8 kPa in 9.9% / 10.0% / 30.2% across the low / intermediate / high FIB-4 bands. Stays Preliminary: Semmler/Liang supplements not yet directly retrieved, independent clinical/methods review and the codebook checklist still open; passing recorded checks alone is not promotion.
+
+### `single-reading-abi`
+
+Plain text:
+
+> Patil, T. (2026). Single-reading ABI inflates PAD flags, consistent with first-reading brachial elevation [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`single-reading-abi/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 1999–2004 public-use data (CDC/NCHS), with linked mortality as stated in the record. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Ages 40-59: quote the 42.9% category-change and 32.2% exit-PAD/borderline figures together (the rest move between PAD and borderline), the brachial-averaging figure with its weighting label, and the hazard ratio as the labelled 0.92-1.00 range, as the package instructs.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_single_reading_abi,
+  author       = {Patil, Tanmay},
+  title        = {Single-reading ABI inflates PAD flags, consistent with first-reading brachial elevation [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (single-reading-abi/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 1999–2004 public-use data (CDC/NCHS), with linked mortality as stated in the record. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Ages 40-59: quote the 42.9\% category-change and 32.2\% exit-PAD/borderline figures together (the rest move between PAD and borderline), the brachial-averaging figure with its weighting label, and the hazard ratio as the labelled 0.92-1.00 range, as the package instructs.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/single-reading-abi}
+}
+```
+
+Also: Ages 40-59: quote the 42.9% category-change and 32.2% exit-PAD/borderline figures together (the rest move between PAD and borderline), the brachial-averaging figure with its weighting label, and the hazard ratio as the labelled 0.92-1.00 range, as the package instructs.
+
+### `spirometry-age11-cliff`
+
+Plain text:
+
+> Patil, T. (2026). At age 11 NHANES doubles the minimum exhalation time — FEV1/FVC is lower just after the birthday in most windows, but near zero in quality-A/B tests at ±24 months [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`spirometry-age11-cliff/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2010 public-use data (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Quote exhalation +1.37 s and classification +6.2 pp (p = 0.097, not statistically significant) together, with bandwidth-sensitivity, the near-zero quality-A/B result at +/-24 months and no FEV1 jump; never as an asthma-control claim.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_spirometry_age11_cliff,
+  author       = {Patil, Tanmay},
+  title        = {At age 11 NHANES doubles the minimum exhalation time — FEV1/FVC is lower just after the birthday in most windows, but near zero in quality-A/B tests at ±24 months [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (spirometry-age11-cliff/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2010 public-use data (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Quote exhalation +1.37 s and classification +6.2 pp (p = 0.097, not statistically significant) together, with bandwidth-sensitivity, the near-zero quality-A/B result at +/-24 months and no FEV1 jump; never as an asthma-control claim.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/spirometry-age11-cliff}
+}
+```
+
+Also: Quote exhalation +1.37 s and classification +6.2 pp (p = 0.097, not statistically significant) together, with bandwidth-sensitivity, the near-zero quality-A/B result at +/-24 months and no FEV1 jump; never as an asthma-control claim.
+
+### `ptbxl-label-source-audit`
+
+Plain text:
+
+> Patil, T. (2026). One in four PTB-XL records is not certainly human-validated — and that quarter is essentially one site, one device, and absent from the official test fold [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`ptbxl-label-source-audit/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: PTB-XL v1.0.3 public metadata (PhysioNet). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: 26.3% (5,743/21,799) are not certainly human-validated -- that is not 'certainly machine-only' and not proof the labels are wrong; that group is essentially one site and one device (confounded, effects not separable) and is 0% of the validation/test folds. Metadata audit only: no waveforms analysed, no model trained.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_ptbxl_label_source_audit,
+  author       = {Patil, Tanmay},
+  title        = {One in four PTB-XL records is not certainly human-validated — and that quarter is essentially one site, one device, and absent from the official test fold [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ptbxl-label-source-audit/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: PTB-XL v1.0.3 public metadata (PhysioNet). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: 26.3\% (5,743/21,799) are not certainly human-validated -- that is not 'certainly machine-only' and not proof the labels are wrong; that group is essentially one site and one device (confounded, effects not separable) and is 0\% of the validation/test folds. Metadata audit only: no waveforms analysed, no model trained.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/ptbxl-label-source-audit}
+}
+```
+
+Also: 26.3% (5,743/21,799) are not certainly human-validated -- that is not 'certainly machine-only' and not proof the labels are wrong; that group is essentially one site and one device (confounded, effects not separable) and is 0% of the validation/test folds. Metadata audit only: no waveforms analysed, no model trained.
+
+### `pregnancy-registry-silence`
+
+Plain text:
+
+> Patil, T. (2026). Pregnancy is recorded as a reason for leaving trials, but a live-birth adverse-event term appears in 0 of 1,549 contamination-adjusted trials' safety tables (adverse-event-term search only) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`pregnancy-registry-silence/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Adverse-event-term search only: a live-birth adverse-event term appears in 0/1,549 contamination-adjusted trials (0/1,571 unadjusted) while refined adverse fetal-outcome adverse-event terms appear in 409/1,549 = 26.4% -- never 'normal outcomes are absent' from the registry. The 7.20 per 1,000 women enrolled rate (4,700/652,907; sensitivity 7.0-7.4) is a cohort-mix average, not a per-trial rate. Accounted-outcome bound ≤726/4,731 (≤15.35%): at most 726 of 4,731 maximum-period pregnancy-withdrawal events can be accounted for by a refined adverse-outcome AE count (an accounted upper bound, not an estimate), so at least 84.65% (≥4,005/4,731) are not accounted for by an adverse outcome in AE tables. In the 24 sampled located primary publications, 9/24 reported a pregnancy count, 0/24 any fetal outcome, and 0/24 a live-birth count, on material searched as of 2026-12-29 (supplement rows checked 9/13, unsearched not silent).
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_pregnancy_registry_silence,
+  author       = {Patil, Tanmay},
+  title        = {Pregnancy is recorded as a reason for leaving trials, but a live-birth adverse-event term appears in 0 of 1,549 contamination-adjusted trials' safety tables (adverse-event-term search only) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (pregnancy-registry-silence/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Adverse-event-term search only: a live-birth adverse-event term appears in 0/1,549 contamination-adjusted trials (0/1,571 unadjusted) while refined adverse fetal-outcome adverse-event terms appear in 409/1,549 = 26.4\% -- never 'normal outcomes are absent' from the registry. The 7.20 per 1,000 women enrolled rate (4,700/652,907; sensitivity 7.0-7.4) is a cohort-mix average, not a per-trial rate. Accounted-outcome bound ≤726/4,731 (≤15.35\%): at most 726 of 4,731 maximum-period pregnancy-withdrawal events can be accounted for by a refined adverse-outcome AE count (an accounted upper bound, not an estimate), so at least 84.65\% (≥4,005/4,731) are not accounted for by an adverse outcome in AE tables. In the 24 sampled located primary publications, 9/24 reported a pregnancy count, 0/24 any fetal outcome, and 0/24 a live-birth count, on material searched as of 2026-12-29 (supplement rows checked 9/13, unsearched not silent).},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/pregnancy-registry-silence}
+}
+```
+
+Also: Adverse-event-term search only: a live-birth adverse-event term appears in 0/1,549 contamination-adjusted trials (0/1,571 unadjusted) while refined adverse fetal-outcome adverse-event terms appear in 409/1,549 = 26.4% -- never 'normal outcomes are absent' from the registry. The 7.20 per 1,000 women enrolled rate (4,700/652,907; sensitivity 7.0-7.4) is a cohort-mix average, not a per-trial rate. Accounted-outcome bound ≤726/4,731 (≤15.35%): at most 726 of 4,731 maximum-period pregnancy-withdrawal events can be accounted for by a refined adverse-outcome AE count (an accounted upper bound, not an estimate), so at least 84.65% (≥4,005/4,731) are not accounted for by an adverse outcome in AE tables. In the 24 sampled located primary publications, 9/24 reported a pregnancy count, 0/24 any fetal outcome, and 0/24 a live-birth count, on material searched as of 2026-12-29 (supplement rows checked 9/13, unsearched not silent).
+
+### `deadline-bunching-on-time-invisible`
+
+Plain text:
+
+> Patil, T. (2026). On time but invisible: industry trial results bunch at the FDAAA deadline, so legal compliance and public availability diverge [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`deadline-bunching-on-time-invisible/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Quote the attenuation with the bunching: 2024 held-out cohort +11.42 pp in days 331-365 (40.6% industry vs 29.2% other sponsors; posted by day 365, 25.0% vs 39.9%, -14.88 pp), attenuating to +1.23 pp in the descriptive 2025H1 cohort (157/467 vs 126/389, n=889). Submission is not posting; no rule-breaking claim, and convergence vs recent-cohort censoring is unresolved.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_deadline_bunching_on_time_invisible,
+  author       = {Patil, Tanmay},
+  title        = {On time but invisible: industry trial results bunch at the FDAAA deadline, so legal compliance and public availability diverge [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (deadline-bunching-on-time-invisible/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Quote the attenuation with the bunching: 2024 held-out cohort +11.42 pp in days 331-365 (40.6\% industry vs 29.2\% other sponsors; posted by day 365, 25.0\% vs 39.9\%, -14.88 pp), attenuating to +1.23 pp in the descriptive 2025H1 cohort (157/467 vs 126/389, n=889). Submission is not posting; no rule-breaking claim, and convergence vs recent-cohort censoring is unresolved.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/deadline-bunching-on-time-invisible}
+}
+```
+
+Also: Quote the attenuation with the bunching: 2024 held-out cohort +11.42 pp in days 331-365 (40.6% industry vs 29.2% other sponsors; posted by day 365, 25.0% vs 39.9%, -14.88 pp), attenuating to +1.23 pp in the descriptive 2025H1 cohort (157/467 vs 126/389, n=889). Submission is not posting; no rule-breaking claim, and convergence vs recent-cohort censoring is unresolved.
+
+### `ctgov-posted-but-uninterpretable`
+
+Plain text:
+
+> Patil, T. (2026). ClinicalTrials.gov results are posted, but often not interpretable from the registry alone [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`ctgov-posted-but-uninterpretable/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Carry every denominator: 28.4% (99/349) is phase 3 randomized trials with a multi-group primary outcome posting zero statistical analyses; limitations field empty in 89.6% of the pooled sample (n=1,200); subgroup proxy hits 0.7% (8/1,200), hand-checking to true demographic breakouts in 0.3% of the validation sample (2/600, among proxy hits -- not a census true rate, as the proxy can miss breakouts in outcome titles). Visibility in the public record only, never noncompliance; the limitations field is optional.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_ctgov_posted_but_uninterpretable,
+  author       = {Patil, Tanmay},
+  title        = {ClinicalTrials.gov results are posted, but often not interpretable from the registry alone [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ctgov-posted-but-uninterpretable/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Carry every denominator: 28.4\% (99/349) is phase 3 randomized trials with a multi-group primary outcome posting zero statistical analyses; limitations field empty in 89.6\% of the pooled sample (n=1,200); subgroup proxy hits 0.7\% (8/1,200), hand-checking to true demographic breakouts in 0.3\% of the validation sample (2/600, among proxy hits -- not a census true rate, as the proxy can miss breakouts in outcome titles). Visibility in the public record only, never noncompliance; the limitations field is optional.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/ctgov-posted-but-uninterpretable}
+}
+```
+
+Also: Carry every denominator: 28.4% (99/349) is phase 3 randomized trials with a multi-group primary outcome posting zero statistical analyses; limitations field empty in 89.6% of the pooled sample (n=1,200); subgroup proxy hits 0.7% (8/1,200), hand-checking to true demographic breakouts in 0.3% of the validation sample (2/600, among proxy hits -- not a census true rate, as the proxy can miss breakouts in outcome titles). Visibility in the public record only, never noncompliance; the limitations field is optional.
+
+### `ctgov-design-field-census`
+
+Plain text:
+
+> Patil, T. (2026). Three quarters of trials coded both "randomized" and "single group" list two or more arms [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`ctgov-design-field-census/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Keep census and sample apart: 75.3% of 8,281 'randomized' + 'single group' records listing two or more arms is an exact census; do not cite the sampled about-10.1% / about-12,855 figure as a registry-wide rate -- it is a non-random sample (n=1,000), not a census of all 126,495 single-group records.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_ctgov_design_field_census,
+  author       = {Patil, Tanmay},
+  title        = {Three quarters of trials coded both "randomized" and "single group" list two or more arms [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ctgov-design-field-census/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Keep census and sample apart: 75.3\% of 8,281 'randomized' + 'single group' records listing two or more arms is an exact census; do not cite the sampled about-10.1\% / about-12,855 figure as a registry-wide rate -- it is a non-random sample (n=1,000), not a census of all 126,495 single-group records.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/ctgov-design-field-census}
+}
+```
+
+Also: Keep census and sample apart: 75.3% of 8,281 'randomized' + 'single group' records listing two or more arms is an exact census; do not cite the sampled about-10.1% / about-12,855 figure as a registry-wide rate -- it is a non-random sample (n=1,000), not a census of all 126,495 single-group records.
+
+### `pllr-pregnancy-letter-persistence`
+
+Plain text:
+
+> Patil, T. (2026). The retired phrase "Pregnancy Category" still appears in recently revised US prescription labels [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`pllr-pregnancy-letter-persistence/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: openFDA public label/NDC data (FDA). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: The number attaches to the phrase, not to a letter: 492/3,481 = 14.1% is a phrase-based conservative floor counting labels revised in 2024 or later that still carry the words 'Pregnancy Category' in the pregnancy section (2024-or-later numerator, all marketed generic names in the denominator), not a count of labels with a letter the parser could read (13 of the 492 generics had the phrase without a parser-readable letter). Phrase presence alone is not proof of noncompliance. The citation title reproduces the package heading verbatim; this note is part of citing the record.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_pllr_pregnancy_letter_persistence,
+  author       = {Patil, Tanmay},
+  title        = {The retired phrase "Pregnancy Category" still appears in recently revised US prescription labels [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (pllr-pregnancy-letter-persistence/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: openFDA public label/NDC data (FDA). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: The number attaches to the phrase, not to a letter: 492/3,481 = 14.1\% is a phrase-based conservative floor counting labels revised in 2024 or later that still carry the words 'Pregnancy Category' in the pregnancy section (2024-or-later numerator, all marketed generic names in the denominator), not a count of labels with a letter the parser could read (13 of the 492 generics had the phrase without a parser-readable letter). Phrase presence alone is not proof of noncompliance. The citation title reproduces the package heading verbatim; this note is part of citing the record.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/pllr-pregnancy-letter-persistence}
+}
+```
+
+Also: The number attaches to the phrase, not to a letter: 492/3,481 = 14.1% is a phrase-based conservative floor counting labels revised in 2024 or later that still carry the words 'Pregnancy Category' in the pregnancy section (2024-or-later numerator, all marketed generic names in the denominator), not a count of labels with a letter the parser could read (13 of the 492 generics had the phrase without a parser-readable letter). Phrase presence alone is not proof of noncompliance. The citation title reproduces the package heading verbatim; this note is part of citing the record.
+
+### `geriatric-label-insufficiency`
+
+Plain text:
+
+> Patil, T. (2026). Geriatric insufficiency statements in FDA labels show no detected improvement [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`geriatric-label-insufficiency/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: FDA Drugs@FDA approvals and Structured Product Labels via openFDA, snapshot December 29, 2026. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Carry the qualifiers: current-label text by approval cohort, December 29, 2026 snapshot; 216/535 = 40.4% say studies did not include enough patients aged 65+; an insufficiency statement is not a safety finding; era difference +4.6 pp, 95% CI -4.2 to +13.4, includes no change (no detected improvement, not proof of no change).
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_geriatric_label_insufficiency,
+  author       = {Patil, Tanmay},
+  title        = {Geriatric insufficiency statements in FDA labels show no detected improvement [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (geriatric-label-insufficiency/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: FDA Drugs@FDA approvals and Structured Product Labels via openFDA, snapshot December 29, 2026. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Carry the qualifiers: current-label text by approval cohort, December 29, 2026 snapshot; 216/535 = 40.4\% say studies did not include enough patients aged 65+; an insufficiency statement is not a safety finding; era difference +4.6 pp, 95\% CI -4.2 to +13.4, includes no change (no detected improvement, not proof of no change).},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/geriatric-label-insufficiency}
+}
+```
+
+Also: Carry the qualifiers: current-label text by approval cohort, December 29, 2026 snapshot; 216/535 = 40.4% say studies did not include enough patients aged 65+; an insufficiency statement is not a safety finding; era difference +4.6 pp, 95% CI -4.2 to +13.4, includes no change (no detected improvement, not proof of no change).
+
+### `glp1-function-gap`
+
+Plain text:
+
+> Patil, T. (2026). Objective strength and physical performance are rarely prespecified in flagship incretin obesity trials, and older enrollment cannot be audited from the registry [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`glp1-function-gap/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Headline denominator is 56, not 50: named grip, chair-stand, walking-speed and strength outcomes prespecified in 0/56 large, long semaglutide/tirzepatide obesity trials, any objective performance test in 5/56; 0/50 after excluding all 6 heart-failure/kidney trials is a post-hoc descriptive subset (headline 0/56), not the headline. In 0/20 with posted results could the share aged 65+ be derived from the registry. Registry prespecification/visibility only -- not proof strength was never measured.
+
+BibTeX:
+
+```bibtex
+@misc{patil2026_glp1_function_gap,
+  author       = {Patil, Tanmay},
+  title        = {Objective strength and physical performance are rarely prespecified in flagship incretin obesity trials, and older enrollment cannot be audited from the registry [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (glp1-function-gap/), commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version/snapshot v0.1.0-preliminary},
+  note         = {Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: ClinicalTrials.gov public registry data (API v2). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Also: Headline denominator is 56, not 50: named grip, chair-stand, walking-speed and strength outcomes prespecified in 0/56 large, long semaglutide/tirzepatide obesity trials, any objective performance test in 5/56; 0/50 after excluding all 6 heart-failure/kidney trials is a post-hoc descriptive subset (headline 0/56), not the headline. In 0/20 with posted results could the share aged 65+ be derived from the registry. Registry prespecification/visibility only -- not proof strength was never measured.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/0f1d006855f0049dd4a7d3cb0f47dc6979069af8/glp1-function-gap}
+}
+```
+
+Also: Headline denominator is 56, not 50: named grip, chair-stand, walking-speed and strength outcomes prespecified in 0/56 large, long semaglutide/tirzepatide obesity trials, any objective performance test in 5/56; 0/50 after excluding all 6 heart-failure/kidney trials is a post-hoc descriptive subset (headline 0/56), not the headline. In 0/20 with posted results could the share aged 65+ be derived from the registry. Registry prespecification/visibility only -- not proof strength was never measured.
