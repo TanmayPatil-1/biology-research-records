@@ -1,0 +1,1489 @@
+{
+ "snapshot_note": "API v2 live query; record snapshot date at run time",
+ "multi_broad": {
+  "label": "broad (incl. multi-center hyphen)",
+  "total_fetched": 31318,
+  "completed_by_era": {
+   "2005-2009": {
+    "n": 5042,
+    "flagged": 1364
+   },
+   "2010-2014": {
+    "n": 5455,
+    "flagged": 1105
+   },
+   "2015-2019": {
+    "n": 5487,
+    "flagged": 1202
+   },
+   "2020-2022": {
+    "n": 2959,
+    "flagged": 776
+   },
+   "2023-2025": {
+    "n": 1552,
+    "flagged": 513
+   }
+  },
+  "era_x_results_completed": {
+   "2005-2009|False": {
+    "n": 2584,
+    "flagged": 855
+   },
+   "2005-2009|True": {
+    "n": 2458,
+    "flagged": 509
+   },
+   "2010-2014|False": {
+    "n": 2605,
+    "flagged": 721
+   },
+   "2010-2014|True": {
+    "n": 2850,
+    "flagged": 384
+   },
+   "2015-2019|False": {
+    "n": 2689,
+    "flagged": 934
+   },
+   "2015-2019|True": {
+    "n": 2798,
+    "flagged": 268
+   },
+   "2020-2022|False": {
+    "n": 1887,
+    "flagged": 704
+   },
+   "2020-2022|True": {
+    "n": 1072,
+    "flagged": 72
+   },
+   "2023-2025|False": {
+    "n": 1328,
+    "flagged": 495
+   },
+   "2023-2025|True": {
+    "n": 224,
+    "flagged": 18
+   }
+  },
+  "completed_by_year_2015_2025": {
+   "2015": {
+    "n": 1093,
+    "flagged": 248
+   },
+   "2016": {
+    "n": 1129,
+    "flagged": 258
+   },
+   "2017": {
+    "n": 1136,
+    "flagged": 231
+   },
+   "2018": {
+    "n": 1105,
+    "flagged": 256
+   },
+   "2019": {
+    "n": 1024,
+    "flagged": 209
+   },
+   "2020": {
+    "n": 986,
+    "flagged": 226
+   },
+   "2021": {
+    "n": 1105,
+    "flagged": 306
+   },
+   "2022": {
+    "n": 868,
+    "flagged": 244
+   },
+   "2023": {
+    "n": 733,
+    "flagged": 240
+   },
+   "2024": {
+    "n": 534,
+    "flagged": 175
+   },
+   "2025": {
+    "n": 285,
+    "flagged": 98
+   }
+  },
+  "start2020_2025_by_status": {
+   "ACTIVE_NOT_RECRUITING": {
+    "n": 1715,
+    "flagged": 338
+   },
+   "COMPLETED": {
+    "n": 4511,
+    "flagged": 1289
+   },
+   "ENROLLING_BY_INVITATION": {
+    "n": 118,
+    "flagged": 60
+   },
+   "NOT_YET_RECRUITING": {
+    "n": 921,
+    "flagged": 795
+   },
+   "RECRUITING": {
+    "n": 3788,
+    "flagged": 1540
+   },
+   "SUSPENDED": {
+    "n": 65,
+    "flagged": 23
+   },
+   "TERMINATED": {
+    "n": 1129,
+    "flagged": 181
+   },
+   "UNKNOWN": {
+    "n": 2648,
+    "flagged": 1861
+   },
+   "WITHDRAWN": {
+    "n": 439,
+    "flagged": 305
+   }
+  },
+  "completed2020_2025": {
+   "n": 4511,
+   "le1": 1289,
+   "exactly1": 1287,
+   "zero": 2,
+   "ge2": 3222,
+   "loc_distribution": {
+    "1": 1287,
+    "11-20": 642,
+    "21-50": 625,
+    ">50": 450,
+    "3-5": 617,
+    "2": 286,
+    "6-10": 602,
+    "0": 2
+   },
+   "loc_median": 6,
+   "loc_mean": 19.2,
+   "loc_median_ge2": 12.0,
+   "by_sponsor": {
+    "FED": {
+     "n": 5,
+     "flagged": 1
+    },
+    "INDUSTRY": {
+     "n": 3310,
+     "flagged": 751
+    },
+    "NETWORK": {
+     "n": 29,
+     "flagged": 11
+    },
+    "NIH": {
+     "n": 19,
+     "flagged": 0
+    },
+    "OTHER": {
+     "n": 1087,
+     "flagged": 497
+    },
+    "OTHER_GOV": {
+     "n": 61,
+     "flagged": 29
+    }
+   },
+   "by_phase": {
+    "EARLY_PHASE1": {
+     "n": 12,
+     "flagged": 7
+    },
+    "MISSING": {
+     "n": 7,
+     "flagged": 7
+    },
+    "NA": {
+     "n": 1041,
+     "flagged": 403
+    },
+    "PHASE1": {
+     "n": 385,
+     "flagged": 72
+    },
+    "PHASE1+PHASE2": {
+     "n": 166,
+     "flagged": 40
+    },
+    "PHASE2": {
+     "n": 1178,
+     "flagged": 299
+    },
+    "PHASE2+PHASE3": {
+     "n": 98,
+     "flagged": 30
+    },
+    "PHASE3": {
+     "n": 1279,
+     "flagged": 340
+    },
+    "PHASE4": {
+     "n": 345,
+     "flagged": 91
+    }
+   },
+   "by_enrollment": {
+    "100-499": {
+     "n": 2154,
+     "flagged": 698
+    },
+    "50-99": {
+     "n": 822,
+     "flagged": 202
+    },
+    "<50": {
+     "n": 924,
+     "flagged": 196
+    },
+    ">=500": {
+     "n": 611,
+     "flagged": 193
+    }
+   },
+   "by_has_results": {
+    "False": {
+     "n": 3215,
+     "flagged": 1199
+    },
+    "True": {
+     "n": 1296,
+     "flagged": 90
+    }
+   },
+   "sponsor_x_results": {
+    "FED|False": {
+     "n": 2,
+     "flagged": 1
+    },
+    "FED|True": {
+     "n": 3,
+     "flagged": 0
+    },
+    "INDUSTRY|False": {
+     "n": 2132,
+     "flagged": 679
+    },
+    "INDUSTRY|True": {
+     "n": 1178,
+     "flagged": 72
+    },
+    "NETWORK|False": {
+     "n": 24,
+     "flagged": 11
+    },
+    "NETWORK|True": {
+     "n": 5,
+     "flagged": 0
+    },
+    "NIH|False": {
+     "n": 1,
+     "flagged": 0
+    },
+    "NIH|True": {
+     "n": 18,
+     "flagged": 0
+    },
+    "OTHER_GOV|False": {
+     "n": 58,
+     "flagged": 29
+    },
+    "OTHER_GOV|True": {
+     "n": 3,
+     "flagged": 0
+    },
+    "OTHER|False": {
+     "n": 998,
+     "flagged": 479
+    },
+    "OTHER|True": {
+     "n": 89,
+     "flagged": 18
+    }
+   },
+   "phase_x_results": {
+    "EARLY_PHASE1|False": {
+     "n": 12,
+     "flagged": 7
+    },
+    "MISSING|True": {
+     "n": 7,
+     "flagged": 7
+    },
+    "NA|False": {
+     "n": 906,
+     "flagged": 387
+    },
+    "NA|True": {
+     "n": 135,
+     "flagged": 16
+    },
+    "PHASE1+PHASE2|False": {
+     "n": 124,
+     "flagged": 36
+    },
+    "PHASE1+PHASE2|True": {
+     "n": 42,
+     "flagged": 4
+    },
+    "PHASE1|False": {
+     "n": 338,
+     "flagged": 68
+    },
+    "PHASE1|True": {
+     "n": 47,
+     "flagged": 4
+    },
+    "PHASE2+PHASE3|False": {
+     "n": 67,
+     "flagged": 28
+    },
+    "PHASE2+PHASE3|True": {
+     "n": 31,
+     "flagged": 2
+    },
+    "PHASE2|False": {
+     "n": 757,
+     "flagged": 274
+    },
+    "PHASE2|True": {
+     "n": 421,
+     "flagged": 25
+    },
+    "PHASE3|False": {
+     "n": 787,
+     "flagged": 318
+    },
+    "PHASE3|True": {
+     "n": 492,
+     "flagged": 22
+    },
+    "PHASE4|False": {
+     "n": 224,
+     "flagged": 81
+    },
+    "PHASE4|True": {
+     "n": 121,
+     "flagged": 10
+    }
+   },
+   "by_enr_type": {
+    "ACTUAL": {
+     "n": 4511,
+     "flagged": 1289
+    }
+   },
+   "flagged_enrollment_median": 176,
+   "flagged_ge100_enrollment": 891
+  }
+ },
+ "multi_plain_only": {
+  "label": "plain multicenter/multicentre",
+  "total_fetched": 22320,
+  "completed_by_era": {
+   "2005-2009": {
+    "n": 3191,
+    "flagged": 921
+   },
+   "2010-2014": {
+    "n": 3638,
+    "flagged": 744
+   },
+   "2015-2019": {
+    "n": 3819,
+    "flagged": 798
+   },
+   "2020-2022": {
+    "n": 2127,
+    "flagged": 514
+   },
+   "2023-2025": {
+    "n": 1182,
+    "flagged": 411
+   }
+  },
+  "era_x_results_completed": {
+   "2005-2009|False": {
+    "n": 1633,
+    "flagged": 583
+   },
+   "2005-2009|True": {
+    "n": 1558,
+    "flagged": 338
+   },
+   "2010-2014|False": {
+    "n": 1669,
+    "flagged": 471
+   },
+   "2010-2014|True": {
+    "n": 1969,
+    "flagged": 273
+   },
+   "2015-2019|False": {
+    "n": 1776,
+    "flagged": 612
+   },
+   "2015-2019|True": {
+    "n": 2043,
+    "flagged": 186
+   },
+   "2020-2022|False": {
+    "n": 1309,
+    "flagged": 468
+   },
+   "2020-2022|True": {
+    "n": 818,
+    "flagged": 46
+   },
+   "2023-2025|False": {
+    "n": 1025,
+    "flagged": 399
+   },
+   "2023-2025|True": {
+    "n": 157,
+    "flagged": 12
+   }
+  },
+  "completed_by_year_2015_2025": {
+   "2015": {
+    "n": 761,
+    "flagged": 164
+   },
+   "2016": {
+    "n": 789,
+    "flagged": 176
+   },
+   "2017": {
+    "n": 793,
+    "flagged": 149
+   },
+   "2018": {
+    "n": 765,
+    "flagged": 170
+   },
+   "2019": {
+    "n": 711,
+    "flagged": 139
+   },
+   "2020": {
+    "n": 707,
+    "flagged": 143
+   },
+   "2021": {
+    "n": 793,
+    "flagged": 205
+   },
+   "2022": {
+    "n": 627,
+    "flagged": 166
+   },
+   "2023": {
+    "n": 551,
+    "flagged": 191
+   },
+   "2024": {
+    "n": 405,
+    "flagged": 140
+   },
+   "2025": {
+    "n": 226,
+    "flagged": 80
+   }
+  },
+  "start2020_2025_by_status": {
+   "ACTIVE_NOT_RECRUITING": {
+    "n": 1341,
+    "flagged": 271
+   },
+   "COMPLETED": {
+    "n": 3309,
+    "flagged": 925
+   },
+   "ENROLLING_BY_INVITATION": {
+    "n": 100,
+    "flagged": 52
+   },
+   "NOT_YET_RECRUITING": {
+    "n": 765,
+    "flagged": 664
+   },
+   "RECRUITING": {
+    "n": 3038,
+    "flagged": 1265
+   },
+   "SUSPENDED": {
+    "n": 47,
+    "flagged": 15
+   },
+   "TERMINATED": {
+    "n": 834,
+    "flagged": 115
+   },
+   "UNKNOWN": {
+    "n": 1928,
+    "flagged": 1383
+   },
+   "WITHDRAWN": {
+    "n": 310,
+    "flagged": 216
+   }
+  },
+  "completed2020_2025": {
+   "n": 3309,
+   "le1": 925,
+   "exactly1": 924,
+   "zero": 1,
+   "ge2": 2384,
+   "loc_distribution": {
+    "1": 924,
+    "11-20": 469,
+    "21-50": 488,
+    ">50": 368,
+    "3-5": 414,
+    "6-10": 447,
+    "2": 198,
+    "0": 1
+   },
+   "loc_median": 7,
+   "loc_mean": 20.91,
+   "loc_median_ge2": 13.0,
+   "by_sponsor": {
+    "FED": {
+     "n": 4,
+     "flagged": 0
+    },
+    "INDUSTRY": {
+     "n": 2360,
+     "flagged": 494
+    },
+    "NETWORK": {
+     "n": 27,
+     "flagged": 11
+    },
+    "NIH": {
+     "n": 19,
+     "flagged": 0
+    },
+    "OTHER": {
+     "n": 853,
+     "flagged": 399
+    },
+    "OTHER_GOV": {
+     "n": 46,
+     "flagged": 21
+    }
+   },
+   "by_phase": {
+    "EARLY_PHASE1": {
+     "n": 9,
+     "flagged": 4
+    },
+    "MISSING": {
+     "n": 5,
+     "flagged": 5
+    },
+    "NA": {
+     "n": 763,
+     "flagged": 319
+    },
+    "PHASE1": {
+     "n": 259,
+     "flagged": 35
+    },
+    "PHASE1+PHASE2": {
+     "n": 109,
+     "flagged": 26
+    },
+    "PHASE2": {
+     "n": 839,
+     "flagged": 202
+    },
+    "PHASE2+PHASE3": {
+     "n": 80,
+     "flagged": 28
+    },
+    "PHASE3": {
+     "n": 980,
+     "flagged": 238
+    },
+    "PHASE4": {
+     "n": 265,
+     "flagged": 68
+    }
+   },
+   "by_enrollment": {
+    "100-499": {
+     "n": 1612,
+     "flagged": 505
+    },
+    "50-99": {
+     "n": 582,
+     "flagged": 141
+    },
+    "<50": {
+     "n": 648,
+     "flagged": 133
+    },
+    ">=500": {
+     "n": 467,
+     "flagged": 146
+    }
+   },
+   "by_has_results": {
+    "False": {
+     "n": 2334,
+     "flagged": 867
+    },
+    "True": {
+     "n": 975,
+     "flagged": 58
+    }
+   },
+   "sponsor_x_results": {
+    "FED|False": {
+     "n": 1,
+     "flagged": 0
+    },
+    "FED|True": {
+     "n": 3,
+     "flagged": 0
+    },
+    "INDUSTRY|False": {
+     "n": 1476,
+     "flagged": 451
+    },
+    "INDUSTRY|True": {
+     "n": 884,
+     "flagged": 43
+    },
+    "NETWORK|False": {
+     "n": 23,
+     "flagged": 11
+    },
+    "NETWORK|True": {
+     "n": 4,
+     "flagged": 0
+    },
+    "NIH|False": {
+     "n": 1,
+     "flagged": 0
+    },
+    "NIH|True": {
+     "n": 18,
+     "flagged": 0
+    },
+    "OTHER_GOV|False": {
+     "n": 44,
+     "flagged": 21
+    },
+    "OTHER_GOV|True": {
+     "n": 2,
+     "flagged": 0
+    },
+    "OTHER|False": {
+     "n": 789,
+     "flagged": 384
+    },
+    "OTHER|True": {
+     "n": 64,
+     "flagged": 15
+    }
+   },
+   "phase_x_results": {
+    "EARLY_PHASE1|False": {
+     "n": 9,
+     "flagged": 4
+    },
+    "MISSING|True": {
+     "n": 5,
+     "flagged": 5
+    },
+    "NA|False": {
+     "n": 678,
+     "flagged": 309
+    },
+    "NA|True": {
+     "n": 85,
+     "flagged": 10
+    },
+    "PHASE1+PHASE2|False": {
+     "n": 82,
+     "flagged": 23
+    },
+    "PHASE1+PHASE2|True": {
+     "n": 27,
+     "flagged": 3
+    },
+    "PHASE1|False": {
+     "n": 223,
+     "flagged": 32
+    },
+    "PHASE1|True": {
+     "n": 36,
+     "flagged": 3
+    },
+    "PHASE2+PHASE3|False": {
+     "n": 58,
+     "flagged": 27
+    },
+    "PHASE2+PHASE3|True": {
+     "n": 22,
+     "flagged": 1
+    },
+    "PHASE2|False": {
+     "n": 530,
+     "flagged": 191
+    },
+    "PHASE2|True": {
+     "n": 309,
+     "flagged": 11
+    },
+    "PHASE3|False": {
+     "n": 579,
+     "flagged": 223
+    },
+    "PHASE3|True": {
+     "n": 401,
+     "flagged": 15
+    },
+    "PHASE4|False": {
+     "n": 175,
+     "flagged": 58
+    },
+    "PHASE4|True": {
+     "n": 90,
+     "flagged": 10
+    }
+   },
+   "by_enr_type": {
+    "ACTUAL": {
+     "n": 3309,
+     "flagged": 925
+    }
+   },
+   "flagged_enrollment_median": 180,
+   "flagged_ge100_enrollment": 651
+  }
+ },
+ "multi_hyphen_only": {
+  "label": "hyphen/space multi-center only",
+  "total_fetched": 8998,
+  "completed_by_era": {
+   "2005-2009": {
+    "n": 1851,
+    "flagged": 443
+   },
+   "2010-2014": {
+    "n": 1817,
+    "flagged": 361
+   },
+   "2015-2019": {
+    "n": 1668,
+    "flagged": 404
+   },
+   "2020-2022": {
+    "n": 832,
+    "flagged": 262
+   },
+   "2023-2025": {
+    "n": 370,
+    "flagged": 102
+   }
+  },
+  "era_x_results_completed": {
+   "2005-2009|False": {
+    "n": 951,
+    "flagged": 272
+   },
+   "2005-2009|True": {
+    "n": 900,
+    "flagged": 171
+   },
+   "2010-2014|False": {
+    "n": 936,
+    "flagged": 250
+   },
+   "2010-2014|True": {
+    "n": 881,
+    "flagged": 111
+   },
+   "2015-2019|False": {
+    "n": 913,
+    "flagged": 322
+   },
+   "2015-2019|True": {
+    "n": 755,
+    "flagged": 82
+   },
+   "2020-2022|False": {
+    "n": 578,
+    "flagged": 236
+   },
+   "2020-2022|True": {
+    "n": 254,
+    "flagged": 26
+   },
+   "2023-2025|False": {
+    "n": 303,
+    "flagged": 96
+   },
+   "2023-2025|True": {
+    "n": 67,
+    "flagged": 6
+   }
+  },
+  "completed_by_year_2015_2025": {
+   "2015": {
+    "n": 332,
+    "flagged": 84
+   },
+   "2016": {
+    "n": 340,
+    "flagged": 82
+   },
+   "2017": {
+    "n": 343,
+    "flagged": 82
+   },
+   "2018": {
+    "n": 340,
+    "flagged": 86
+   },
+   "2019": {
+    "n": 313,
+    "flagged": 70
+   },
+   "2020": {
+    "n": 279,
+    "flagged": 83
+   },
+   "2021": {
+    "n": 312,
+    "flagged": 101
+   },
+   "2022": {
+    "n": 241,
+    "flagged": 78
+   },
+   "2023": {
+    "n": 182,
+    "flagged": 49
+   },
+   "2024": {
+    "n": 129,
+    "flagged": 35
+   },
+   "2025": {
+    "n": 59,
+    "flagged": 18
+   }
+  },
+  "start2020_2025_by_status": {
+   "ACTIVE_NOT_RECRUITING": {
+    "n": 374,
+    "flagged": 67
+   },
+   "COMPLETED": {
+    "n": 1202,
+    "flagged": 364
+   },
+   "ENROLLING_BY_INVITATION": {
+    "n": 18,
+    "flagged": 8
+   },
+   "NOT_YET_RECRUITING": {
+    "n": 156,
+    "flagged": 131
+   },
+   "RECRUITING": {
+    "n": 750,
+    "flagged": 275
+   },
+   "SUSPENDED": {
+    "n": 18,
+    "flagged": 8
+   },
+   "TERMINATED": {
+    "n": 295,
+    "flagged": 66
+   },
+   "UNKNOWN": {
+    "n": 720,
+    "flagged": 478
+   },
+   "WITHDRAWN": {
+    "n": 129,
+    "flagged": 89
+   }
+  },
+  "completed2020_2025": {
+   "n": 1202,
+   "le1": 364,
+   "exactly1": 363,
+   "zero": 1,
+   "ge2": 838,
+   "loc_distribution": {
+    "11-20": 173,
+    "2": 88,
+    "1": 363,
+    "3-5": 203,
+    "21-50": 137,
+    "6-10": 155,
+    ">50": 82,
+    "0": 1
+   },
+   "loc_median": 4.0,
+   "loc_mean": 14.49,
+   "loc_median_ge2": 9.0,
+   "by_sponsor": {
+    "FED": {
+     "n": 1,
+     "flagged": 1
+    },
+    "INDUSTRY": {
+     "n": 950,
+     "flagged": 257
+    },
+    "NETWORK": {
+     "n": 2,
+     "flagged": 0
+    },
+    "OTHER": {
+     "n": 234,
+     "flagged": 98
+    },
+    "OTHER_GOV": {
+     "n": 15,
+     "flagged": 8
+    }
+   },
+   "by_phase": {
+    "EARLY_PHASE1": {
+     "n": 3,
+     "flagged": 3
+    },
+    "MISSING": {
+     "n": 2,
+     "flagged": 2
+    },
+    "NA": {
+     "n": 278,
+     "flagged": 84
+    },
+    "PHASE1": {
+     "n": 126,
+     "flagged": 37
+    },
+    "PHASE1+PHASE2": {
+     "n": 57,
+     "flagged": 14
+    },
+    "PHASE2": {
+     "n": 339,
+     "flagged": 97
+    },
+    "PHASE2+PHASE3": {
+     "n": 18,
+     "flagged": 2
+    },
+    "PHASE3": {
+     "n": 299,
+     "flagged": 102
+    },
+    "PHASE4": {
+     "n": 80,
+     "flagged": 23
+    }
+   },
+   "by_enrollment": {
+    "100-499": {
+     "n": 542,
+     "flagged": 193
+    },
+    "50-99": {
+     "n": 240,
+     "flagged": 61
+    },
+    "<50": {
+     "n": 276,
+     "flagged": 63
+    },
+    ">=500": {
+     "n": 144,
+     "flagged": 47
+    }
+   },
+   "by_has_results": {
+    "False": {
+     "n": 881,
+     "flagged": 332
+    },
+    "True": {
+     "n": 321,
+     "flagged": 32
+    }
+   },
+   "sponsor_x_results": {
+    "FED|False": {
+     "n": 1,
+     "flagged": 1
+    },
+    "INDUSTRY|False": {
+     "n": 656,
+     "flagged": 228
+    },
+    "INDUSTRY|True": {
+     "n": 294,
+     "flagged": 29
+    },
+    "NETWORK|False": {
+     "n": 1,
+     "flagged": 0
+    },
+    "NETWORK|True": {
+     "n": 1,
+     "flagged": 0
+    },
+    "OTHER_GOV|False": {
+     "n": 14,
+     "flagged": 8
+    },
+    "OTHER_GOV|True": {
+     "n": 1,
+     "flagged": 0
+    },
+    "OTHER|False": {
+     "n": 209,
+     "flagged": 95
+    },
+    "OTHER|True": {
+     "n": 25,
+     "flagged": 3
+    }
+   },
+   "phase_x_results": {
+    "EARLY_PHASE1|False": {
+     "n": 3,
+     "flagged": 3
+    },
+    "MISSING|True": {
+     "n": 2,
+     "flagged": 2
+    },
+    "NA|False": {
+     "n": 228,
+     "flagged": 78
+    },
+    "NA|True": {
+     "n": 50,
+     "flagged": 6
+    },
+    "PHASE1+PHASE2|False": {
+     "n": 42,
+     "flagged": 13
+    },
+    "PHASE1+PHASE2|True": {
+     "n": 15,
+     "flagged": 1
+    },
+    "PHASE1|False": {
+     "n": 115,
+     "flagged": 36
+    },
+    "PHASE1|True": {
+     "n": 11,
+     "flagged": 1
+    },
+    "PHASE2+PHASE3|False": {
+     "n": 9,
+     "flagged": 1
+    },
+    "PHASE2+PHASE3|True": {
+     "n": 9,
+     "flagged": 1
+    },
+    "PHASE2|False": {
+     "n": 227,
+     "flagged": 83
+    },
+    "PHASE2|True": {
+     "n": 112,
+     "flagged": 14
+    },
+    "PHASE3|False": {
+     "n": 208,
+     "flagged": 95
+    },
+    "PHASE3|True": {
+     "n": 91,
+     "flagged": 7
+    },
+    "PHASE4|False": {
+     "n": 49,
+     "flagged": 23
+    },
+    "PHASE4|True": {
+     "n": 31,
+     "flagged": 0
+    }
+   },
+   "by_enr_type": {
+    "ACTUAL": {
+     "n": 1202,
+     "flagged": 364
+    }
+   },
+   "flagged_enrollment_median": 165.0,
+   "flagged_ge100_enrollment": 240
+  }
+ },
+ "single_reverse": {
+  "completed_by_era_ge2": {
+   "2005-2009": {
+    "n": 589,
+    "flagged": 17
+   },
+   "2010-2014": {
+    "n": 900,
+    "flagged": 21
+   },
+   "2015-2019": {
+    "n": 987,
+    "flagged": 21
+   },
+   "2020-2022": {
+    "n": 675,
+    "flagged": 19
+   },
+   "2023-2025": {
+    "n": 477,
+    "flagged": 10
+   }
+  },
+  "completed2020_2025": {
+   "n": 1152,
+   "ge2": 29,
+   "exactly1": 1122,
+   "zero": 1,
+   "loc_distribution": {
+    "1": 1122,
+    "2": 26,
+    "0": 1,
+    "3-5": 2,
+    "6-10": 1
+   },
+   "by_sponsor_ge2": {
+    "FED": {
+     "n": 1,
+     "flagged": 0
+    },
+    "INDUSTRY": {
+     "n": 680,
+     "flagged": 14
+    },
+    "NETWORK": {
+     "n": 11,
+     "flagged": 0
+    },
+    "OTHER": {
+     "n": 443,
+     "flagged": 14
+    },
+    "OTHER_GOV": {
+     "n": 17,
+     "flagged": 1
+    }
+   },
+   "by_phase_ge2": {
+    "EARLY_PHASE1": {
+     "n": 20,
+     "flagged": 1
+    },
+    "MISSING": {
+     "n": 2,
+     "flagged": 0
+    },
+    "NA": {
+     "n": 402,
+     "flagged": 12
+    },
+    "PHASE1": {
+     "n": 519,
+     "flagged": 5
+    },
+    "PHASE1+PHASE2": {
+     "n": 30,
+     "flagged": 2
+    },
+    "PHASE2": {
+     "n": 104,
+     "flagged": 2
+    },
+    "PHASE2+PHASE3": {
+     "n": 7,
+     "flagged": 1
+    },
+    "PHASE3": {
+     "n": 18,
+     "flagged": 3
+    },
+    "PHASE4": {
+     "n": 50,
+     "flagged": 3
+    }
+   },
+   "also_multi_titled": 2
+  },
+  "start2020_2025_by_status_ge2": {
+   "ACTIVE_NOT_RECRUITING": {
+    "n": 154,
+    "flagged": 5
+   },
+   "COMPLETED": {
+    "n": 1152,
+    "flagged": 29
+   },
+   "ENROLLING_BY_INVITATION": {
+    "n": 31,
+    "flagged": 2
+   },
+   "NOT_YET_RECRUITING": {
+    "n": 192,
+    "flagged": 2
+   },
+   "RECRUITING": {
+    "n": 498,
+    "flagged": 29
+   },
+   "SUSPENDED": {
+    "n": 8,
+    "flagged": 0
+   },
+   "TERMINATED": {
+    "n": 85,
+    "flagged": 2
+   },
+   "UNKNOWN": {
+    "n": 769,
+    "flagged": 19
+   },
+   "WITHDRAWN": {
+    "n": 60,
+    "flagged": 1
+   }
+  }
+ },
+ "observational_completed2020_2025_multi_broad": {
+  "n": 1066,
+  "le1": 512,
+  "plain_n": 816,
+  "plain_le1": 411
+ },
+ "summary_only_completed2020_2025": {
+  "n": 968,
+  "le1": 321
+ },
+ "population_completed_2015_2019": {
+  "n": 69428,
+  "facility": {
+   "exactly1": 47222,
+   "ge2": 18019,
+   "zero": 4187
+  },
+  "title": {
+   "neither": 62955,
+   "multi_title": 5486,
+   "single_title": 986,
+   "both": 1
+  },
+  "cross_title_x_facility": {
+   "both|ge2": 1,
+   "multi_title|exactly1": 1063,
+   "multi_title|ge2": 4284,
+   "multi_title|zero": 139,
+   "neither|exactly1": 45241,
+   "neither|ge2": 13714,
+   "neither|zero": 4000,
+   "single_title|exactly1": 918,
+   "single_title|ge2": 20,
+   "single_title|zero": 48
+  },
+  "loc_distribution": {
+   "1": 47222,
+   ">50": 1916,
+   "3-5": 4105,
+   "0": 4187,
+   "21-50": 2319,
+   "11-20": 2386,
+   "6-10": 2732,
+   "2": 4561
+  }
+ },
+ "population_completed_2020_2025": {
+  "n": 74568,
+  "facility": {
+   "exactly1": 60069,
+   "ge2": 14472,
+   "zero": 27
+  },
+  "title": {
+   "neither": 68907,
+   "multi_title": 4509,
+   "single_title": 1150,
+   "both": 2
+  },
+  "cross_title_x_facility": {
+   "both|ge2": 2,
+   "multi_title|exactly1": 1287,
+   "multi_title|ge2": 3220,
+   "multi_title|zero": 2,
+   "neither|exactly1": 57660,
+   "neither|ge2": 11223,
+   "neither|zero": 24,
+   "single_title|exactly1": 1122,
+   "single_title|ge2": 27,
+   "single_title|zero": 1
+  },
+  "loc_distribution": {
+   "1": 60069,
+   "11-20": 1701,
+   "3-5": 3402,
+   "6-10": 1991,
+   "2": 4666,
+   "21-50": 1600,
+   ">50": 1112,
+   "0": 27
+  },
+  "by_sponsor": {
+   "FED": {
+    "n": 434,
+    "facility_exactly1": 351,
+    "facility_ge2": 83,
+    "multi_title_le1": 1,
+    "single_title_ge2": 0
+   },
+   "INDIV": {
+    "n": 13,
+    "facility_exactly1": 11,
+    "facility_ge2": 2,
+    "multi_title_le1": 0,
+    "single_title_ge2": 0
+   },
+   "INDUSTRY": {
+    "n": 17082,
+    "facility_exactly1": 9321,
+    "facility_ge2": 7743,
+    "multi_title_le1": 751,
+    "single_title_ge2": 14
+   },
+   "NETWORK": {
+    "n": 267,
+    "facility_exactly1": 196,
+    "facility_ge2": 71,
+    "multi_title_le1": 11,
+    "single_title_ge2": 0
+   },
+   "NIH": {
+    "n": 220,
+    "facility_exactly1": 109,
+    "facility_ge2": 111,
+    "multi_title_le1": 0,
+    "single_title_ge2": 0
+   },
+   "OTHER": {
+    "n": 54711,
+    "facility_exactly1": 48449,
+    "facility_ge2": 6253,
+    "multi_title_le1": 497,
+    "single_title_ge2": 14
+   },
+   "OTHER_GOV": {
+    "n": 1838,
+    "facility_exactly1": 1630,
+    "facility_ge2": 208,
+    "multi_title_le1": 29,
+    "single_title_ge2": 1
+   },
+   "UNKNOWN": {
+    "n": 3,
+    "facility_exactly1": 2,
+    "facility_ge2": 1,
+    "multi_title_le1": 0,
+    "single_title_ge2": 0
+   }
+  },
+  "by_phase": {
+   "EARLY_PHASE1": {
+    "n": 875,
+    "facility_exactly1": 775,
+    "multi_title_n": 12,
+    "multi_title_le1": 7
+   },
+   "MISSING": {
+    "n": 46,
+    "facility_exactly1": 30,
+    "multi_title_n": 7,
+    "multi_title_le1": 7
+   },
+   "NA": {
+    "n": 52255,
+    "facility_exactly1": 45842,
+    "multi_title_n": 1041,
+    "multi_title_le1": 403
+   },
+   "PHASE1": {
+    "n": 7453,
+    "facility_exactly1": 5662,
+    "multi_title_n": 385,
+    "multi_title_le1": 72
+   },
+   "PHASE1+PHASE2": {
+    "n": 1267,
+    "facility_exactly1": 721,
+    "multi_title_n": 166,
+    "multi_title_le1": 40
+   },
+   "PHASE2": {
+    "n": 5172,
+    "facility_exactly1": 2598,
+    "multi_title_n": 1178,
+    "multi_title_le1": 299
+   },
+   "PHASE2+PHASE3": {
+    "n": 644,
+    "facility_exactly1": 416,
+    "multi_title_n": 98,
+    "multi_title_le1": 30
+   },
+   "PHASE3": {
+    "n": 3538,
+    "facility_exactly1": 1454,
+    "multi_title_n": 1279,
+    "multi_title_le1": 340
+   },
+   "PHASE4": {
+    "n": 3318,
+    "facility_exactly1": 2571,
+    "multi_title_n": 345,
+    "multi_title_le1": 91
+   }
+  }
+ },
+ "hand_sample": {
+  "plain_flagged_pool": 925,
+  "hyphen_flagged_pool": 364,
+  "sampled": 150,
+  "seed": 20261230
+ }
+}

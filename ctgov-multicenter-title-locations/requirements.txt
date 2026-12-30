@@ -1,0 +1,3 @@
+# census (code/01_fetch_and_analyze.py): Python 3 standard library only
+# figure (code/make_figures.py) only:
+matplotlib==3.6.3

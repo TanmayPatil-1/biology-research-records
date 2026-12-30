@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 107 records (16 Settled, 91 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 108 records (16 Settled, 92 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 107 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 91 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 108 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 92 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,7 +11,7 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.53.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.54.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
 status as of v0.47.0; cite the commit you actually read. No DOI
 exists and none is implied.
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 91 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 92 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 107 records itself (e.g. “a collection of
-  research records (16 Settled, 91 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 107 records to support one number.
+  you are referring to the set of 108 records itself (e.g. “a collection of
+  research records (16 Settled, 92 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 108 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 106 digital research records (16 Settled, 91 Preliminary) (105 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 91 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.53.0 (cite the commit you read). Digital research records (16 Settled, 91 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 107 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 108 digital research records (16 Settled, 92 Preliminary) (107 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 92 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.54.0 (cite the commit you read). Digital research records (16 Settled, 92 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 108 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 106 digital research records (16 Settled, 91 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 91 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 108 digital research records (16 Settled, 92 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 92 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.53.0 (cite the commit you read)},
-  note         = {105 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 91 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 107 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.54.0 (cite the commit you read)},
+  note         = {107 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 92 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 108 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 107 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 108 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1669,3 +1669,18 @@ Plain text:
 ### `ira-did-fragility` — Preliminary
 
 > Patil, T. (2026). IRA cost-related nonadherence: fragility audit and 2025 NHIS extension in declared reconstructions [Preliminary, not peer-reviewed; AI-assisted] (`ira-did-fragility/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records, version v0.53.0. Also: Independent rerun exact all 37 specs; claims/attacker audits applied; supplement retrieval open gate.
+
+### `ctgov-multicenter-title-locations` — Preliminary
+
+> Patil, T. (2026). "Multicenter" in the official title, ≤1 listed location (ClinicalTrials.gov) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`ctgov-multicenter-title-locations/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.54.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. 1,289/4,511 (28.57%) of completed interventional trials starting 2020-2025 with a multicenter title (four captured spellings) list ≤1 location at the 2026-12-30 snapshot; multicenter-titled trials are 6.05% of the completed population and the flagged 1,289 are 1.73% of it, so the conditional denominator must travel with the headline. Discordance between two record fields only — it does not show which field is wrong (title overclaim vs location-list under-listing unresolved; two independent hand codings n=150 each found explicit multiple-site text in 15.07% weighted / 16.00% of sampled flagged records, a floor not a bound). Concentrated without posted results (37.29% vs 6.94% with results; association, confounded). Never false multicenter claims, non-compliance, or sponsor misconduct. Independent rerun exact; attacker 20.5/30.
+
+```bibtex
+@misc{patil2026_ctgov_multicenter_title_locations,
+  author       = {Patil, Tanmay},
+  title        = {"Multicenter" in the official title, ≤1 listed location (ClinicalTrials.gov) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ctgov-multicenter-title-locations/), version v0.54.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. 1,289/4,511 (28.57%) of completed interventional trials starting 2020-2025 with a multicenter title (four captured spellings) list ≤1 location at the 2026-12-30 snapshot; multicenter-titled trials are 6.05% of the completed population and the flagged 1,289 are 1.73% of it, so the conditional denominator must travel with the headline. Discordance between two record fields only — it does not show which field is wrong (title overclaim vs location-list under-listing unresolved; two independent hand codings n=150 each found explicit multiple-site text in 15.07% weighted / 16.00% of sampled flagged records, a floor not a bound). Concentrated without posted results (37.29% vs 6.94% with results; association, confounded). Never false multicenter claims, non-compliance, or sponsor misconduct. Independent rerun exact; attacker 20.5/30.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-multicenter-title-locations}
+}
+```

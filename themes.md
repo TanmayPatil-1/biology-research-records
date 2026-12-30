@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 107 records (16 Settled, 91 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 108 records (16 Settled, 92 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 107 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 91 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 108 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 92 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 91 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 92 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -458,7 +458,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 91 Preliminary; Settled is not
+carry their own status (16 Settled, 92 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -468,12 +468,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 91 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 92 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.53.0. Guide page (records cited are 16 Settled, 91 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.54.0. Guide page (records cited are 16 Settled, 92 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -559,3 +559,5 @@ record — not this synthesis — for any specific figure.
 - **[single-dose-vial-discard-statement](single-dose-vial-discard-statement/)** — Preliminary. 191/1,923 (9.9%) Rx original-packager label documents eff. 2024-2026 presenting a single-dose vial carry no discard/single-use instruction in core fields, MedGuide, or PDP transcription (whole-label floor 9.0%; SDV-only 9.1%). Discordance with FDA Oct 2018 nonbinding guidance only, not noncompliance. Documents, not drugs/vials/patients; carton-image spot-check owed. Not clinical guidance.
 
 - **[sulfonamide-cross-allergy-discordance](sulfonamide-cross-allergy-discordance/)** — Preliminary. Deduped census eff. 2024-2026, original-packager stratum: loop diuretics furosemide 24/33 and bumetanide 22/23 warn while torsemide 0/5 is silent; celecoxib 31/31 and acetazolamide 33/33 contraindication-grade vs sumatriptan 0/29 silent. Updates Ghimire 2013, not a discovery claim. Documents, not drugs/patients; thin denominators flagged; SCAR carve-out, allergist adjudication owed. Not clinical guidance, no rechallenge advice.
+
+- **[ctgov-multicenter-title-locations](ctgov-multicenter-title-locations/)** — Preliminary. 1,289/4,511 (28.57%) of completed interventional trials starting 2020-2025 with a multicenter title (four captured spellings) list ≤1 location at the 2026-12-30 snapshot; multicenter-titled trials are 6.05% of the completed population and the flagged 1,289 are 1.73% of it, so the conditional denominator must travel with the headline. Discordance between two record fields only — it does not show which field is wrong (title overclaim vs location-list under-listing unresolved; two independent hand codings n=150 each found explicit multiple-site text in 15.07% weighted / 16.00% of sampled flagged records, a floor not a bound). Concentrated without posted results (37.29% vs 6.94% with results; association, confounded). Never false multicenter claims, non-compliance, or sponsor misconduct. Independent rerun exact; attacker 20.5/30.

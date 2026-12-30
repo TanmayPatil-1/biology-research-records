@@ -1,0 +1,150 @@
+slice,numerator,denominator,percent,definition
+multi_broad_completed_2020_2025_le1,1289,4511,28.57,interventional COMPLETED start2020-2025 broad multicenter title locations<=1
+multi_broad_completed_era_2005-2009_le1,1364,5042,27.05,completed era split
+multi_broad_completed_era_2010-2014_le1,1105,5455,20.26,completed era split
+multi_broad_completed_era_2015-2019_le1,1202,5487,21.91,completed era split
+multi_broad_completed_era_2020-2022_le1,776,2959,26.23,completed era split
+multi_broad_completed_era_2023-2025_le1,513,1552,33.05,completed era split
+multi_broad_start2020_2025_status_ACTIVE_NOT_RECRUITING_le1,338,1715,19.71,status split start2020-2025
+multi_broad_start2020_2025_status_COMPLETED_le1,1289,4511,28.57,status split start2020-2025
+multi_broad_start2020_2025_status_ENROLLING_BY_INVITATION_le1,60,118,50.85,status split start2020-2025
+multi_broad_start2020_2025_status_NOT_YET_RECRUITING_le1,795,921,86.32,status split start2020-2025
+multi_broad_start2020_2025_status_RECRUITING_le1,1540,3788,40.65,status split start2020-2025
+multi_broad_start2020_2025_status_SUSPENDED_le1,23,65,35.38,status split start2020-2025
+multi_broad_start2020_2025_status_TERMINATED_le1,181,1129,16.03,status split start2020-2025
+multi_broad_start2020_2025_status_UNKNOWN_le1,1861,2648,70.28,status split start2020-2025
+multi_broad_start2020_2025_status_WITHDRAWN_le1,305,439,69.48,status split start2020-2025
+multi_plain_completed_2020_2025_le1,925,3309,27.95,interventional COMPLETED start2020-2025 plain multicenter title locations<=1
+multi_plain_completed_era_2005-2009_le1,921,3191,28.86,completed era split
+multi_plain_completed_era_2010-2014_le1,744,3638,20.45,completed era split
+multi_plain_completed_era_2015-2019_le1,798,3819,20.9,completed era split
+multi_plain_completed_era_2020-2022_le1,514,2127,24.17,completed era split
+multi_plain_completed_era_2023-2025_le1,411,1182,34.77,completed era split
+multi_plain_start2020_2025_status_ACTIVE_NOT_RECRUITING_le1,271,1341,20.21,status split start2020-2025
+multi_plain_start2020_2025_status_COMPLETED_le1,925,3309,27.95,status split start2020-2025
+multi_plain_start2020_2025_status_ENROLLING_BY_INVITATION_le1,52,100,52.0,status split start2020-2025
+multi_plain_start2020_2025_status_NOT_YET_RECRUITING_le1,664,765,86.8,status split start2020-2025
+multi_plain_start2020_2025_status_RECRUITING_le1,1265,3038,41.64,status split start2020-2025
+multi_plain_start2020_2025_status_SUSPENDED_le1,15,47,31.91,status split start2020-2025
+multi_plain_start2020_2025_status_TERMINATED_le1,115,834,13.79,status split start2020-2025
+multi_plain_start2020_2025_status_UNKNOWN_le1,1383,1928,71.73,status split start2020-2025
+multi_plain_start2020_2025_status_WITHDRAWN_le1,216,310,69.68,status split start2020-2025
+multi_hyphen_completed_2020_2025_le1,364,1202,30.28,interventional COMPLETED start2020-2025 hyphen multicenter title locations<=1
+multi_hyphen_completed_era_2005-2009_le1,443,1851,23.93,completed era split
+multi_hyphen_completed_era_2010-2014_le1,361,1817,19.87,completed era split
+multi_hyphen_completed_era_2015-2019_le1,404,1668,24.22,completed era split
+multi_hyphen_completed_era_2020-2022_le1,262,832,31.49,completed era split
+multi_hyphen_completed_era_2023-2025_le1,102,370,27.57,completed era split
+multi_hyphen_start2020_2025_status_ACTIVE_NOT_RECRUITING_le1,67,374,17.91,status split start2020-2025
+multi_hyphen_start2020_2025_status_COMPLETED_le1,364,1202,30.28,status split start2020-2025
+multi_hyphen_start2020_2025_status_ENROLLING_BY_INVITATION_le1,8,18,44.44,status split start2020-2025
+multi_hyphen_start2020_2025_status_NOT_YET_RECRUITING_le1,131,156,83.97,status split start2020-2025
+multi_hyphen_start2020_2025_status_RECRUITING_le1,275,750,36.67,status split start2020-2025
+multi_hyphen_start2020_2025_status_SUSPENDED_le1,8,18,44.44,status split start2020-2025
+multi_hyphen_start2020_2025_status_TERMINATED_le1,66,295,22.37,status split start2020-2025
+multi_hyphen_start2020_2025_status_UNKNOWN_le1,478,720,66.39,status split start2020-2025
+multi_hyphen_start2020_2025_status_WITHDRAWN_le1,89,129,68.99,status split start2020-2025
+multi_broad_completed2020_2025_sponsor_FED_le1,1,5,20.0,lead sponsor class
+multi_broad_completed2020_2025_sponsor_INDUSTRY_le1,751,3310,22.69,lead sponsor class
+multi_broad_completed2020_2025_sponsor_NETWORK_le1,11,29,37.93,lead sponsor class
+multi_broad_completed2020_2025_sponsor_NIH_le1,0,19,0.0,lead sponsor class
+multi_broad_completed2020_2025_sponsor_OTHER_le1,497,1087,45.72,lead sponsor class
+multi_broad_completed2020_2025_sponsor_OTHER_GOV_le1,29,61,47.54,lead sponsor class
+multi_broad_completed2020_2025_phase_EARLY_PHASE1_le1,7,12,58.33,phase
+multi_broad_completed2020_2025_phase_MISSING_le1,7,7,100.0,phase
+multi_broad_completed2020_2025_phase_NA_le1,403,1041,38.71,phase
+multi_broad_completed2020_2025_phase_PHASE1_le1,72,385,18.7,phase
+multi_broad_completed2020_2025_phase_PHASE1+PHASE2_le1,40,166,24.1,phase
+multi_broad_completed2020_2025_phase_PHASE2_le1,299,1178,25.38,phase
+multi_broad_completed2020_2025_phase_PHASE2+PHASE3_le1,30,98,30.61,phase
+multi_broad_completed2020_2025_phase_PHASE3_le1,340,1279,26.58,phase
+multi_broad_completed2020_2025_phase_PHASE4_le1,91,345,26.38,phase
+multi_broad_completed2020_2025_enrollment_100-499_le1,698,2154,32.4,enrollment band
+multi_broad_completed2020_2025_enrollment_50-99_le1,202,822,24.57,enrollment band
+multi_broad_completed2020_2025_enrollment_<50_le1,196,924,21.21,enrollment band
+multi_broad_completed2020_2025_enrollment_>=500_le1,193,611,31.59,enrollment band
+multi_broad_completed2020_2025_hasresults_False_le1,1199,3215,37.29,posted results split
+multi_broad_completed2020_2025_hasresults_True_le1,90,1296,6.94,posted results split
+"multi_broad_sponsor_x_results_('FED', False)",1,2,50.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('FED', True)",0,3,0.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('INDUSTRY', False)",679,2132,31.85,sponsor x hasResults
+"multi_broad_sponsor_x_results_('INDUSTRY', True)",72,1178,6.11,sponsor x hasResults
+"multi_broad_sponsor_x_results_('NETWORK', False)",11,24,45.83,sponsor x hasResults
+"multi_broad_sponsor_x_results_('NETWORK', True)",0,5,0.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('NIH', False)",0,1,0.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('NIH', True)",0,18,0.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('OTHER', False)",479,998,48.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('OTHER', True)",18,89,20.22,sponsor x hasResults
+"multi_broad_sponsor_x_results_('OTHER_GOV', False)",29,58,50.0,sponsor x hasResults
+"multi_broad_sponsor_x_results_('OTHER_GOV', True)",0,3,0.0,sponsor x hasResults
+"multi_broad_era_x_results_('2015-19', False)",934,2689,34.73,era x hasResults completed
+"multi_broad_era_x_results_('2015-19', True)",268,2798,9.58,era x hasResults completed
+"multi_broad_era_x_results_('2020-22', False)",704,1887,37.31,era x hasResults completed
+"multi_broad_era_x_results_('2020-22', True)",72,1072,6.72,era x hasResults completed
+"multi_broad_era_x_results_('2023-25', False)",495,1328,37.27,era x hasResults completed
+"multi_broad_era_x_results_('2023-25', True)",18,224,8.04,era x hasResults completed
+multi_broad_completed2020_2025_locband_1,1287,4511,28.53,location-count distribution
+multi_broad_completed2020_2025_locband_11-20,642,4511,14.23,location-count distribution
+multi_broad_completed2020_2025_locband_21-50,625,4511,13.86,location-count distribution
+multi_broad_completed2020_2025_locband_>50,450,4511,9.98,location-count distribution
+multi_broad_completed2020_2025_locband_3-5,617,4511,13.68,location-count distribution
+multi_broad_completed2020_2025_locband_2,286,4511,6.34,location-count distribution
+multi_broad_completed2020_2025_locband_6-10,602,4511,13.35,location-count distribution
+multi_broad_completed2020_2025_locband_0,2,4511,0.04,location-count distribution
+single_title_completed2020_2025_ge2,29,1152,2.52,reverse single-center title locations>=2
+single_title_completed_era_2005-2009_ge2,17,589,2.89,reverse era
+single_title_completed_era_2010-2014_ge2,21,900,2.33,reverse era
+single_title_completed_era_2015-2019_ge2,21,987,2.13,reverse era
+single_title_completed_era_2020-2022_ge2,19,675,2.81,reverse era
+single_title_completed_era_2023-2025_ge2,10,477,2.1,reverse era
+observational_multi_broad_completed2020_2025_le1,512,1066,48.03,observational secondary
+observational_multi_plain_completed2020_2025_le1,411,816,50.37,observational plain
+summary_only_multicenter_completed2020_2025_le1,321,968,33.16,"brief summary multicenter, broad title excluded"
+population_2015_2019_facility_exactly1,47222,69428,68.02,all completed interventional facility exactly1
+population_2015_2019_facility_ge2,18019,69428,25.95,facility >=2
+population_2015_2019_facility_zero,4187,69428,6.03,facility zero
+population_2015_2019_cross_both|ge2,1,69428,0.0,title class x facility class
+population_2015_2019_cross_multi_title|exactly1,1063,69428,1.53,title class x facility class
+population_2015_2019_cross_multi_title|ge2,4284,69428,6.17,title class x facility class
+population_2015_2019_cross_multi_title|zero,139,69428,0.2,title class x facility class
+population_2015_2019_cross_neither|exactly1,45241,69428,65.16,title class x facility class
+population_2015_2019_cross_neither|ge2,13714,69428,19.75,title class x facility class
+population_2015_2019_cross_neither|zero,4000,69428,5.76,title class x facility class
+population_2015_2019_cross_single_title|exactly1,918,69428,1.32,title class x facility class
+population_2015_2019_cross_single_title|ge2,20,69428,0.03,title class x facility class
+population_2015_2019_cross_single_title|zero,48,69428,0.07,title class x facility class
+population_2020_2025_facility_exactly1,60069,74568,80.56,all completed interventional facility exactly1
+population_2020_2025_facility_ge2,14472,74568,19.41,facility >=2
+population_2020_2025_facility_zero,27,74568,0.04,facility zero
+population_2020_2025_cross_both|ge2,2,74568,0.0,title class x facility class
+population_2020_2025_cross_multi_title|exactly1,1287,74568,1.73,title class x facility class
+population_2020_2025_cross_multi_title|ge2,3220,74568,4.32,title class x facility class
+population_2020_2025_cross_multi_title|zero,2,74568,0.0,title class x facility class
+population_2020_2025_cross_neither|exactly1,57660,74568,77.33,title class x facility class
+population_2020_2025_cross_neither|ge2,11223,74568,15.05,title class x facility class
+population_2020_2025_cross_neither|zero,24,74568,0.03,title class x facility class
+population_2020_2025_cross_single_title|exactly1,1122,74568,1.5,title class x facility class
+population_2020_2025_cross_single_title|ge2,27,74568,0.04,title class x facility class
+population_2020_2025_cross_single_title|zero,1,74568,0.0,title class x facility class
+population_2020_2025_sponsor_FED_facility_exactly1,351,434,80.88,sponsor facility-single share
+population_2020_2025_sponsor_FED_multi_title_le1_of_facility_single,1,351,0.28,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_INDIV_facility_exactly1,11,13,84.62,sponsor facility-single share
+population_2020_2025_sponsor_INDIV_multi_title_le1_of_facility_single,0,11,0.0,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_INDUSTRY_facility_exactly1,9321,17082,54.57,sponsor facility-single share
+population_2020_2025_sponsor_INDUSTRY_multi_title_le1_of_facility_single,751,9321,8.06,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_NETWORK_facility_exactly1,196,267,73.41,sponsor facility-single share
+population_2020_2025_sponsor_NETWORK_multi_title_le1_of_facility_single,11,196,5.61,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_NIH_facility_exactly1,109,220,49.55,sponsor facility-single share
+population_2020_2025_sponsor_NIH_multi_title_le1_of_facility_single,0,109,0.0,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_OTHER_facility_exactly1,48449,54711,88.55,sponsor facility-single share
+population_2020_2025_sponsor_OTHER_multi_title_le1_of_facility_single,497,48449,1.03,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_OTHER_GOV_facility_exactly1,1630,1838,88.68,sponsor facility-single share
+population_2020_2025_sponsor_OTHER_GOV_multi_title_le1_of_facility_single,29,1630,1.78,flagged as share of sponsor facility-single
+population_2020_2025_sponsor_UNKNOWN_facility_exactly1,2,3,66.67,sponsor facility-single share
+population_2020_2025_sponsor_UNKNOWN_multi_title_le1_of_facility_single,0,2,0.0,flagged as share of sponsor facility-single
+hand_self_reference_AplusB,148,150,98.67,hand n=150 stratified flagged; title self-reference (unexplained+explicit underlisting evidence)
+hand_unexplained_discordance,128,150,85.33,hand unexplained (unweighted; weighted 84.17%)
+hand_explicit_underlisting_evidence,20,150,13.33,hand explicit multiple-site text (weighted 15.07%)
+hand_generic_historical,2,150,1.33,hand generic/historical (weighted 0.75%)
+hand_network_consortium,0,150,0.0,hand network/consortium
+hand_rule_agreement,134,150,89.33,rule-vs-hand agreement kappa=0.53
