@@ -1,0 +1,109 @@
+{
+ "record": "polysorbate-vaccine-own-naming",
+ "status": "Preliminary",
+ "snapshot": "2026-12-30",
+ "source": "DailyMed SPL census, database published 2026-12-29",
+ "frame": "DailyMed drug_name=vaccine search: 81 hits - 21 repackager - 3 homeopathic = 57 original-packager documents, 54 brands (name-search frame, not exhaustive)",
+ "unit": "label documents (SPLs), not vaccine products, doses, or patients",
+ "figure_title": "Polysorbate naming in US vaccine labels (2026-12-30)",
+ "counts": {
+  "poly_containing": {
+   "n": 25,
+   "N": 57,
+   "pct": 43.9
+  },
+  "own_named": {
+   "n": 0,
+   "N": 25,
+   "pct": 0.0
+  },
+  "generic_substitute": {
+   "n": 22,
+   "N": 25,
+   "pct": 88.0
+  },
+  "amount_stated_hand_checked": {
+   "n": 22,
+   "N": 25,
+   "pct": 88.0
+  },
+  "latex_anywhere": {
+   "n": 48,
+   "N": 57,
+   "pct": 84.2
+  },
+  "latex_warning_sections": {
+   "n": 3,
+   "N": 57,
+   "pct": 5.3
+  }
+ },
+ "brand_level": {
+  "documents": 57,
+  "brands": 54,
+  "polysorbate_brands": "24/54",
+  "own_named_brands": "0/24",
+  "amount_brands": "22/24"
+ },
+ "stub_excluded": {
+  "documents": 54,
+  "polysorbate": 24,
+  "own_named": "0/24",
+  "generic": "22/24",
+  "amount": "22/24",
+  "latex_anywhere": "48/54",
+  "latex_warning_sections": "3/54"
+ },
+ "expanded_audit_frame": {
+  "documents": 79,
+  "polysorbate": 30,
+  "own_named": "0/30",
+  "generic": "27/30",
+  "amount_hand": "27/30"
+ },
+ "section_matched_named_components_in_polysorbate_documents": {
+  "yeast": "5/25",
+  "neomycin": "4/25",
+  "polysorbate": "0/25"
+ },
+ "hand_validation": "own-naming 32/32 + fresh 32/32; generic 31/32 then repair, fresh 30/32",
+ "independent_rerun": "frame/own-naming/generic/latex MATCH exact; amount hand-checked 22/25",
+ "gates_open": [
+  "allergist adjudication: none yet, nobody contacted",
+  "marketed-status join",
+  "exhaustive licensed-vaccine frame"
+ ],
+ "note": "Generic substitute 22/25 (88%, one document from 90%) and amount 22/25 are inseparable counterweights; never quote a statement+amount gap for vaccines, never describe patients as unwarned. Screen-stage amount 25/25 was falsified by hand-check; never quote it.",
+ "figure_rows": [
+  {
+   "label": "Vaccine label documents containing polysorbate",
+   "n": 25,
+   "N": 57
+  },
+  {
+   "label": "Polysorbate documents naming polysorbate in Contraindications/Warnings/Precautions",
+   "n": 0,
+   "N": 25
+  },
+  {
+   "label": "Polysorbate documents with generic any-component language in those sections",
+   "n": 22,
+   "N": 25
+  },
+  {
+   "label": "Polysorbate documents stating the polysorbate amount (hand-checked)",
+   "n": 22,
+   "N": 25
+  },
+  {
+   "label": "All frame documents naming latex closure status anywhere in the label",
+   "n": 48,
+   "N": 57
+  },
+  {
+   "label": "All frame documents naming latex in Contraindications/Warnings/Precautions",
+   "n": 3,
+   "N": 57
+  }
+ ]
+}

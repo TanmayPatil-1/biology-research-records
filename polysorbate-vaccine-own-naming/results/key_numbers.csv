@@ -1,0 +1,7 @@
+measure,n,N,pct,snapshot
+Vaccine label documents containing polysorbate,25,57,43.9,2026-12-30
+Polysorbate documents naming polysorbate in Contraindications/Warnings/Precautions,0,25,0.0,2026-12-30
+Polysorbate documents with generic any-component language in those sections,22,25,88.0,2026-12-30
+Polysorbate documents stating the polysorbate amount (hand-checked),22,25,88.0,2026-12-30
+All frame documents naming latex closure status anywhere in the label,48,57,84.2,2026-12-30
+All frame documents naming latex in Contraindications/Warnings/Precautions,3,57,5.3,2026-12-30

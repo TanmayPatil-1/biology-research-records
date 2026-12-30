@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 110 records (16 Settled, 94 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 111 records (16 Settled, 95 Preliminary)](README.md)
 
-Version v0.56.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.57.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-110 research records by Tanmay Patil (16 Settled, 94 Preliminary; Settled is not peer review), made with
+111 research records by Tanmay Patil (16 Settled, 95 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 94 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 95 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 94 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 95 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -579,7 +579,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 94 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 95 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -591,7 +591,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 94 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 95 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -718,3 +718,5 @@ public datasets and registries, not clinical guidance.
 - [lactose-galactose-warning](lactose-galactose-warning/) — Preliminary. Among 2,864 modern (effective 2024-2026) original-packager US prescription oral label documents whose description lists lactose (lactulose-active excluded; documents, not drugs or patients), 38 (1.3%) mention galactose in warnings/contraindications/precautions and 18 (0.6%, hand-adjudicated) state a lactose amount. For the rare hereditary conditions the EU annex names at zero threshold (galactose intolerance, total lactase deficiency, glucose-galactose malabsorption; not common lactose intolerance), US labeling usually neither warns nor states the dose. No US mandate found (search-bounded; >5 g/day antacid milk-allergy statement excepted), so absence is not noncompliance. No metabolic adjudication has been done; clinical significance at real doses is unjudged.
 
 - [`aqi-breakpoint-restatement`](aqi-breakpoint-restatement/) (Preliminary): 15.08% of 177,542 monitored PM2.5 county-days in 2019 (15.97% of 200,832 in 2023) change AQI category under EPA's documented 2024 breakpoints applied to history; 18.66%/18.74% of population-weighted person-days. Documented mechanism, labels not concentrations, orange USG boundary unmoved, monitored counties only; four-pollutant variant 12.79%/13.39% on PM county-days. Not an EPA-error or air-quality-trend claim.
+
+- [polysorbate-vaccine-own-naming](polysorbate-vaccine-own-naming/) — Preliminary. In a DailyMed name-search frame of 57 original-packager US vaccine label documents (54 brands; documents, not doses or patients), the 25 polysorbate-containing documents never name polysorbate in Contraindications/Warnings/Precautions (0/25) - but 22/25 carry generic any-component allergy language in those sections and 22/25 state the polysorbate amount elsewhere, while yeast (5/25) and neomycin (4/25) are own-named in the same sections. Against EU zero-threshold parenteral policy text (2024 annex entry, phased implementation) this is a naming-placement asymmetry only: no US own-naming mandate found (search-bounded; 21 CFR 610.61 can be met via the enclosed circular), so it is not noncompliance. No allergist adjudication has been done.

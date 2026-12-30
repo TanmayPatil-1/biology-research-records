@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+title: "Polysorbate own-naming in contraindications and warnings of US vaccine labels: a label-document census [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Census of original-packager US vaccine label documents on DailyMed (57 documents / 54 brands, 2026-12-30; documents, not products or patients): polysorbate-containing 25/57 (43.9%), own-named in Contraindications/Warnings/Precautions 0/25 (0.0%), generic any-component language 22/25 (88.0%), amount stated hand-checked 22/25 (88.0%), latex named anywhere 48/57 (84.2%) but in warning sections 3/57 (5.3%). EU policy text carries a zero-threshold polysorbate statement (2024 annex entry, phased implementation); no US own-naming mandate was found (search-bounded), so absence is not noncompliance. No allergist adjudication has been done.
