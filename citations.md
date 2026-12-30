@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 88 records (16 Settled, 72 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 89 records (16 Settled, 73 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 86 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 72 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 86 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 73 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,7 +11,7 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.36.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.37.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
 status as of v0.36.0; cite the commit you actually read. No DOI
 exists and none is implied.
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 72 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 73 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -113,8 +113,8 @@ summary of the folder.
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
   you are referring to the set of 86 records itself (e.g. “a collection of
-  research records (16 Settled, 72 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 88 records to support one number.
+  research records (16 Settled, 73 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 89 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,17 +129,17 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 84 digital research records (16 Settled, 72 Preliminary) (87 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 72 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.36.0 (cite the commit you read). Digital research records (16 Settled, 72 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 86 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 89 digital research records (16 Settled, 73 Preliminary) (88 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 73 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.37.0 (cite the commit you read). Digital research records (16 Settled, 73 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 86 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 84 digital research records (16 Settled, 72 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 72 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 89 digital research records (16 Settled, 73 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 73 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.36.0 (cite the commit you read)},
-  note         = {87 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 72 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 86 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.37.0 (cite the commit you read)},
+  note         = {87 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 73 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 86 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
@@ -1383,5 +1383,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (chemistry-analyzer-splice/), version v0.36.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Stated CDC bridging adjustment 1/20 codable papers; no stated handling 15/20 (second coder 17/20 analyte-specific). Convenience census; per-paper conclusions untested; not corrected prevalence.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/chemistry-analyzer-splice}
+}
+```
+
+### `dpq-mode-break-uptake` — Preliminary
+
+> Patil, T. (2026). 9 of 16 codable papers/reports trending NHANES depression across the 2021 interview-mode change never mention the mode change (9 of 12 classifiable), and none adjust for it; screen-positive prevalence (PHQ-9 >= 10, age 18+) was 8.54% in 2017-Mar 2020 and 12.64% in Aug 2021-Aug 2023 [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`dpq-mode-break-uptake/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.37.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. 9/16 codable items naive-unstated (56.3% floor; 9/12 = 75.0% classifiable), 3 acknowledged-only (top outlets bury it in Methods/supplement), 0 harmonised, 4 abstract-only not counted as misuse; PHQ-9 >=10 age 18+ 8.54% (2017-Mar 2020) -> 12.64% (Aug 2021-Aug 2023). Non-identification inseparable: mode, pandemic period, response collapse and eligibility changed together; no causal mode or pandemic effect claimed. Targeted census, not field-wide rate.
+
+```bibtex
+@misc{patil2026_dpq_mode_break_uptake,
+  author       = {Patil, Tanmay},
+  title        = {9 of 16 codable papers/reports trending NHANES depression across the 2021 interview-mode change never mention the mode change (9 of 12 classifiable), and none adjust for it; screen-positive prevalence (PHQ-9 >= 10, age 18+) was 8.54% in 2017-Mar 2020 and 12.64% in Aug 2021-Aug 2023 [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (dpq-mode-break-uptake/), version v0.37.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. 9/16 codable items naive-unstated (56.3% floor; 9/12 = 75.0% classifiable), 3 acknowledged-only (top outlets bury it in Methods/supplement), 0 harmonised, 4 abstract-only not counted as misuse; PHQ-9 >=10 age 18+ 8.54% (2017-Mar 2020) -> 12.64% (Aug 2021-Aug 2023). Non-identification inseparable: mode, pandemic period, response collapse and eligibility changed together; no causal mode or pandemic effect claimed. Targeted census, not field-wide rate.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/dpq-mode-break-uptake}
 }
 ```
