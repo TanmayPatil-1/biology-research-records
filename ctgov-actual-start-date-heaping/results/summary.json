@@ -1,0 +1,47 @@
+{
+  "slug": "ctgov-actual-start-date-heaping",
+  "status": "Preliminary",
+  "snapshot": "2026-12-30",
+  "registry_records": 618020,
+  "primary": {
+    "n_day1": 55099,
+    "N_actual_day_precision_interventional_starts": 260630,
+    "pct_day1": 21.14,
+    "wilson95": [
+      20.98,
+      21.3
+    ],
+    "uniform_pct": 3.29,
+    "ratio_to_uniform": 6.43,
+    "excess_pp_uniform": 17.9
+  },
+  "month_only_actual_pct_of_typed": 5.86,
+  "sponsor_day1_pct": {
+    "FED": 34.25,
+    "OTHER_GOV": 30.91,
+    "OTHER": 25.64,
+    "NETWORK": 13.59,
+    "INDUSTRY": 7.01,
+    "NIH": 4.12
+  },
+  "era_2023_2026_day1_pct": 20.48,
+  "flip_zone": {
+    "n": 5232,
+    "pct_of_primary": 2.01,
+    "pct_of_day1": 9.5,
+    "excess_pp": 1.49,
+    "first_submitted_clock": {
+      "n": 4765,
+      "pct_of_primary": 1.83,
+      "excess_pp": 1.34
+    }
+  },
+  "observational_day1_pct": 32.71,
+  "estimated_start_day1_pct": 47.59,
+  "sponsor_era_standardized_pct": {
+    "OTHER": 25.63,
+    "INDUSTRY": 6.71,
+    "NIH": 3.52
+  },
+  "independent_rerun_2026_12_30": "exact, zero snapshot drift"
+}

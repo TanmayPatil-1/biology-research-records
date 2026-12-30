@@ -1,0 +1,10 @@
+# scratch / raw data / bytecode — never commit
+__pycache__/
+*.py[cod]
+.venv/
+scratch/
+.DS_Store
+# census outputs if the analysis is run in-tree instead of via reproduce.sh
+code/aggregates.json
+code/day_of_month.csv
+code/strata_start_actual_interv.csv

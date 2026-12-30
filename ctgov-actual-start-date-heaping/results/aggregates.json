@@ -1,0 +1,3739 @@
+{
+ "snapshot_date": "2026-12-30",
+ "grand_total_unfiltered": 618020,
+ "partition_sum": 618020,
+ "records_fetched": 618020,
+ "unique_nct": 618020,
+ "partitions": {
+  "1999": 1056,
+  "2000": 1063,
+  "2001": 1773,
+  "2002": 1378,
+  "2003": 3588,
+  "2004": 3166,
+  "2005": 12797,
+  "2006": 10917,
+  "2007": 12549,
+  "2008": 17563,
+  "2009": 17008,
+  "2010": 17344,
+  "2011": 17815,
+  "2012": 19462,
+  "2013": 20427,
+  "2014": 23307,
+  "2015": 24103,
+  "2016": 27785,
+  "2017": 29175,
+  "2018": 30945,
+  "2019": 32508,
+  "2020": 36718,
+  "2021": 37010,
+  "2022": 38021,
+  "2023": 39701,
+  "2024": 43667,
+  "2025": 42962,
+  "2026": 54212
+ },
+ "by_study_type": {
+  "INTERVENTIONAL": 471652,
+  "OBSERVATIONAL": 144288,
+  "EXPANDED_ACCESS": 1086,
+  "null": 994
+ },
+ "anomalies": {
+  "start": {
+   "missing_date_all_types": 5392,
+   "actual_before_1950": 2
+  },
+  "pcd": {
+   "missing_date_all_types": 21894,
+   "actual_before_1950": 1
+  },
+  "completion": {
+   "missing_date_all_types": 16693,
+   "actual_before_1950": 1
+  }
+ },
+ "field_summary": {
+  "completion|ACTUAL|ALL": {
+   "n_records_with_type": 365938,
+   "precision": {
+    "month": 142323,
+    "day": 223615
+   },
+   "month_only_share_of_typed_pct": 38.893,
+   "n_day_precision": 223615,
+   "day1_n": 27252,
+   "day1_pct": 12.187,
+   "day1_wilson95": [
+    12.052,
+    12.323
+   ],
+   "day1_uniform_expected_pct": 3.282,
+   "day1_excess_pp": 8.905,
+   "day1_ratio_to_uniform": 3.713,
+   "mean_share_days2_28_pct": 2.33,
+   "day15_pct": 5.442,
+   "lastday_n": 41174,
+   "lastday_pct": 18.413,
+   "lastday_uniform_expected_pct": 3.282,
+   "jan_share_pct": 7.846,
+   "jan1_n": 2223,
+   "jan1_pct_of_jan": 12.67,
+   "jan1_pct_of_all": 0.994,
+   "chi2_vs_uniform_df30": 229321.5
+  },
+  "completion|ACTUAL|INTERVENTIONAL": {
+   "n_records_with_type": 289554,
+   "precision": {
+    "month": 116228,
+    "day": 173326
+   },
+   "month_only_share_of_typed_pct": 40.14,
+   "n_day_precision": 173326,
+   "day1_n": 19240,
+   "day1_pct": 11.1,
+   "day1_wilson95": [
+    10.953,
+    11.249
+   ],
+   "day1_uniform_expected_pct": 3.282,
+   "day1_excess_pp": 7.818,
+   "day1_ratio_to_uniform": 3.382,
+   "mean_share_days2_28_pct": 2.434,
+   "day15_pct": 5.391,
+   "lastday_n": 29009,
+   "lastday_pct": 16.737,
+   "lastday_uniform_expected_pct": 3.282,
+   "jan_share_pct": 7.782,
+   "jan1_n": 1421,
+   "jan1_pct_of_jan": 10.535,
+   "jan1_pct_of_all": 0.82,
+   "chi2_vs_uniform_df30": 141722.9
+  },
+  "completion|ACTUAL|OBSERVATIONAL": {
+   "n_records_with_type": 76361,
+   "precision": {
+    "day": 50289,
+    "month": 26072
+   },
+   "month_only_share_of_typed_pct": 34.143,
+   "n_day_precision": 50289,
+   "day1_n": 8012,
+   "day1_pct": 15.932,
+   "day1_wilson95": [
+    15.615,
+    16.254
+   ],
+   "day1_uniform_expected_pct": 3.281,
+   "day1_excess_pp": 12.651,
+   "day1_ratio_to_uniform": 4.857,
+   "mean_share_days2_28_pct": 1.972,
+   "day15_pct": 5.62,
+   "lastday_n": 12165,
+   "lastday_pct": 24.19,
+   "lastday_uniform_expected_pct": 3.281,
+   "jan_share_pct": 8.067,
+   "jan1_n": 802,
+   "jan1_pct_of_jan": 19.768,
+   "jan1_pct_of_all": 1.595,
+   "chi2_vs_uniform_df30": 97400.8
+  },
+  "completion|ESTIMATED|ALL": {
+   "n_records_with_type": 228657,
+   "precision": {
+    "month": 87442,
+    "day": 141215
+   },
+   "month_only_share_of_typed_pct": 38.242,
+   "n_day_precision": 141215,
+   "day1_n": 33788,
+   "day1_pct": 23.927,
+   "day1_wilson95": [
+    23.705,
+    24.15
+   ],
+   "day1_uniform_expected_pct": 3.27,
+   "day1_excess_pp": 20.657,
+   "day1_ratio_to_uniform": 7.316,
+   "mean_share_days2_28_pct": 0.963,
+   "day15_pct": 4.999,
+   "lastday_n": 58270,
+   "lastday_pct": 41.263,
+   "lastday_uniform_expected_pct": 3.27,
+   "jan_share_pct": 6.616,
+   "jan1_n": 3259,
+   "jan1_pct_of_jan": 34.882,
+   "jan1_pct_of_all": 2.308,
+   "chi2_vs_uniform_df30": 844133.0
+  },
+  "completion|ESTIMATED|INTERVENTIONAL": {
+   "n_records_with_type": 165996,
+   "precision": {
+    "month": 64788,
+    "day": 101208
+   },
+   "month_only_share_of_typed_pct": 39.03,
+   "n_day_precision": 101208,
+   "day1_n": 23404,
+   "day1_pct": 23.125,
+   "day1_wilson95": [
+    22.866,
+    23.385
+   ],
+   "day1_uniform_expected_pct": 3.271,
+   "day1_excess_pp": 19.854,
+   "day1_ratio_to_uniform": 7.069,
+   "mean_share_days2_28_pct": 1.004,
+   "day15_pct": 5.159,
+   "lastday_n": 41147,
+   "lastday_pct": 40.656,
+   "lastday_uniform_expected_pct": 3.271,
+   "jan_share_pct": 6.566,
+   "jan1_n": 2145,
+   "jan1_pct_of_jan": 32.28,
+   "jan1_pct_of_all": 2.119,
+   "chi2_vs_uniform_df30": 581035.9
+  },
+  "completion|ESTIMATED|OBSERVATIONAL": {
+   "n_records_with_type": 62640,
+   "precision": {
+    "month": 22633,
+    "day": 40007
+   },
+   "month_only_share_of_typed_pct": 36.132,
+   "n_day_precision": 40007,
+   "day1_n": 10384,
+   "day1_pct": 25.955,
+   "day1_wilson95": [
+    25.528,
+    26.387
+   ],
+   "day1_uniform_expected_pct": 3.268,
+   "day1_excess_pp": 22.687,
+   "day1_ratio_to_uniform": 7.943,
+   "mean_share_days2_28_pct": 0.858,
+   "day15_pct": 4.594,
+   "lastday_n": 17123,
+   "lastday_pct": 42.8,
+   "lastday_uniform_expected_pct": 3.268,
+   "jan_share_pct": 6.744,
+   "jan1_n": 1114,
+   "jan1_pct_of_jan": 41.29,
+   "jan1_pct_of_all": 2.785,
+   "chi2_vs_uniform_df30": 265300.5
+  },
+  "completion|None|ALL": {
+   "n_records_with_type": 23425,
+   "precision": {
+    "missing": 16693,
+    "month": 5742,
+    "day": 990
+   },
+   "month_only_share_of_typed_pct": 24.512,
+   "n_day_precision": 990,
+   "day1_n": 28,
+   "day1_pct": 2.828,
+   "day1_wilson95": [
+    1.964,
+    4.057
+   ],
+   "day1_uniform_expected_pct": 3.287,
+   "day1_excess_pp": -0.459,
+   "day1_ratio_to_uniform": 0.86,
+   "mean_share_days2_28_pct": 3.191,
+   "day15_pct": 4.242,
+   "lastday_n": 43,
+   "lastday_pct": 4.343,
+   "lastday_uniform_expected_pct": 3.287,
+   "jan_share_pct": 7.475,
+   "jan1_n": 0,
+   "jan1_pct_of_jan": 0.0,
+   "jan1_pct_of_all": 0.0,
+   "chi2_vs_uniform_df30": 60.8
+  },
+  "pcd|ACTUAL|ALL": {
+   "n_records_with_type": 381210,
+   "precision": {
+    "month": 146123,
+    "day": 235087
+   },
+   "month_only_share_of_typed_pct": 38.331,
+   "n_day_precision": 235087,
+   "day1_n": 30914,
+   "day1_pct": 13.15,
+   "day1_wilson95": [
+    13.014,
+    13.287
+   ],
+   "day1_uniform_expected_pct": 3.282,
+   "day1_excess_pp": 9.868,
+   "day1_ratio_to_uniform": 4.006,
+   "mean_share_days2_28_pct": 2.314,
+   "day15_pct": 5.537,
+   "lastday_n": 42553,
+   "lastday_pct": 18.101,
+   "lastday_uniform_expected_pct": 3.282,
+   "jan_share_pct": 7.808,
+   "jan1_n": 2717,
+   "jan1_pct_of_jan": 14.803,
+   "jan1_pct_of_all": 1.156,
+   "chi2_vs_uniform_df30": 246555.5
+  },
+  "pcd|ACTUAL|INTERVENTIONAL": {
+   "n_records_with_type": 301235,
+   "precision": {
+    "month": 119649,
+    "day": 181586
+   },
+   "month_only_share_of_typed_pct": 39.719,
+   "n_day_precision": 181586,
+   "day1_n": 21677,
+   "day1_pct": 11.938,
+   "day1_wilson95": [
+    11.789,
+    12.088
+   ],
+   "day1_uniform_expected_pct": 3.283,
+   "day1_excess_pp": 8.655,
+   "day1_ratio_to_uniform": 3.636,
+   "mean_share_days2_28_pct": 2.433,
+   "day15_pct": 5.522,
+   "lastday_n": 29326,
+   "lastday_pct": 16.15,
+   "lastday_uniform_expected_pct": 3.283,
+   "jan_share_pct": 7.691,
+   "jan1_n": 1701,
+   "jan1_pct_of_jan": 12.18,
+   "jan1_pct_of_all": 0.937,
+   "chi2_vs_uniform_df30": 147209.3
+  },
+  "pcd|ACTUAL|OBSERVATIONAL": {
+   "n_records_with_type": 79945,
+   "precision": {
+    "day": 53501,
+    "month": 26444
+   },
+   "month_only_share_of_typed_pct": 33.078,
+   "n_day_precision": 53501,
+   "day1_n": 9237,
+   "day1_pct": 17.265,
+   "day1_wilson95": [
+    16.947,
+    17.588
+   ],
+   "day1_uniform_expected_pct": 3.28,
+   "day1_excess_pp": 13.985,
+   "day1_ratio_to_uniform": 5.264,
+   "mean_share_days2_28_pct": 1.91,
+   "day15_pct": 5.587,
+   "lastday_n": 13227,
+   "lastday_pct": 24.723,
+   "lastday_uniform_expected_pct": 3.28,
+   "jan_share_pct": 8.205,
+   "jan1_n": 1016,
+   "jan1_pct_of_jan": 23.144,
+   "jan1_pct_of_all": 1.899,
+   "chi2_vs_uniform_df30": 112576.8
+  },
+  "pcd|ESTIMATED|ALL": {
+   "n_records_with_type": 214853,
+   "precision": {
+    "month": 83681,
+    "day": 131172
+   },
+   "month_only_share_of_typed_pct": 38.948,
+   "n_day_precision": 131172,
+   "day1_n": 33961,
+   "day1_pct": 25.89,
+   "day1_wilson95": [
+    25.654,
+    26.128
+   ],
+   "day1_uniform_expected_pct": 3.272,
+   "day1_excess_pp": 22.618,
+   "day1_ratio_to_uniform": 7.912,
+   "mean_share_days2_28_pct": 1.002,
+   "day15_pct": 5.405,
+   "lastday_n": 51169,
+   "lastday_pct": 39.009,
+   "lastday_uniform_expected_pct": 3.272,
+   "jan_share_pct": 7.077,
+   "jan1_n": 3649,
+   "jan1_pct_of_jan": 39.308,
+   "jan1_pct_of_all": 2.782,
+   "chi2_vs_uniform_df30": 746294.2
+  },
+  "pcd|ESTIMATED|INTERVENTIONAL": {
+   "n_records_with_type": 155897,
+   "precision": {
+    "month": 61962,
+    "day": 93935
+   },
+   "month_only_share_of_typed_pct": 39.745,
+   "n_day_precision": 93935,
+   "day1_n": 23580,
+   "day1_pct": 25.102,
+   "day1_wilson95": [
+    24.826,
+    25.381
+   ],
+   "day1_uniform_expected_pct": 3.273,
+   "day1_excess_pp": 21.829,
+   "day1_ratio_to_uniform": 7.669,
+   "mean_share_days2_28_pct": 1.039,
+   "day15_pct": 5.588,
+   "lastday_n": 36132,
+   "lastday_pct": 38.465,
+   "lastday_uniform_expected_pct": 3.273,
+   "jan_share_pct": 6.975,
+   "jan1_n": 2394,
+   "jan1_pct_of_jan": 36.538,
+   "jan1_pct_of_all": 2.549,
+   "chi2_vs_uniform_df30": 513908.6
+  },
+  "pcd|ESTIMATED|OBSERVATIONAL": {
+   "n_records_with_type": 58931,
+   "precision": {
+    "month": 21694,
+    "day": 37237
+   },
+   "month_only_share_of_typed_pct": 36.813,
+   "n_day_precision": 37237,
+   "day1_n": 10381,
+   "day1_pct": 27.878,
+   "day1_wilson95": [
+    27.425,
+    28.336
+   ],
+   "day1_uniform_expected_pct": 3.27,
+   "day1_excess_pp": 24.608,
+   "day1_ratio_to_uniform": 8.525,
+   "mean_share_days2_28_pct": 0.908,
+   "day15_pct": 4.944,
+   "lastday_n": 15037,
+   "lastday_pct": 40.382,
+   "lastday_uniform_expected_pct": 3.27,
+   "jan_share_pct": 7.334,
+   "jan1_n": 1255,
+   "jan1_pct_of_jan": 45.954,
+   "jan1_pct_of_all": 3.37,
+   "chi2_vs_uniform_df30": 234416.1
+  },
+  "pcd|None|ALL": {
+   "n_records_with_type": 21957,
+   "precision": {
+    "missing": 21894,
+    "month": 62,
+    "day": 1
+   },
+   "month_only_share_of_typed_pct": 0.282,
+   "n_day_precision": 1,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    79.345
+   ],
+   "day1_uniform_expected_pct": 3.226,
+   "day1_excess_pp": -3.226,
+   "day1_ratio_to_uniform": 0.0,
+   "mean_share_days2_28_pct": 0.0,
+   "day15_pct": 0.0,
+   "lastday_n": 1,
+   "lastday_pct": 100.0,
+   "lastday_uniform_expected_pct": 3.226,
+   "jan_share_pct": 100.0,
+   "jan1_n": 0,
+   "jan1_pct_of_jan": 0.0,
+   "jan1_pct_of_all": 0.0,
+   "chi2_vs_uniform_df30": 30.0
+  },
+  "start|ACTUAL|ALL": {
+   "n_records_with_type": 368137,
+   "precision": {
+    "day": 346413,
+    "month": 21724
+   },
+   "month_only_share_of_typed_pct": 5.901,
+   "n_day_precision": 346413,
+   "day1_n": 83162,
+   "day1_pct": 24.007,
+   "day1_wilson95": [
+    23.865,
+    24.149
+   ],
+   "day1_uniform_expected_pct": 3.286,
+   "day1_excess_pp": 20.721,
+   "day1_ratio_to_uniform": 7.305,
+   "mean_share_days2_28_pct": 2.571,
+   "day15_pct": 5.467,
+   "lastday_n": 10971,
+   "lastday_pct": 3.167,
+   "lastday_uniform_expected_pct": 3.286,
+   "jan_share_pct": 11.19,
+   "jan1_n": 13422,
+   "jan1_pct_of_jan": 34.624,
+   "jan1_pct_of_all": 3.875,
+   "chi2_vs_uniform_df30": 481481.3
+  },
+  "start|ACTUAL|INTERVENTIONAL": {
+   "n_records_with_type": 276862,
+   "precision": {
+    "day": 260630,
+    "month": 16232
+   },
+   "month_only_share_of_typed_pct": 5.863,
+   "n_day_precision": 260630,
+   "day1_n": 55099,
+   "day1_pct": 21.141,
+   "day1_wilson95": [
+    20.984,
+    21.298
+   ],
+   "day1_uniform_expected_pct": 3.287,
+   "day1_excess_pp": 17.854,
+   "day1_ratio_to_uniform": 6.432,
+   "mean_share_days2_28_pct": 2.67,
+   "day15_pct": 5.448,
+   "lastday_n": 8383,
+   "lastday_pct": 3.216,
+   "lastday_uniform_expected_pct": 3.287,
+   "jan_share_pct": 10.118,
+   "jan1_n": 6907,
+   "jan1_pct_of_jan": 26.192,
+   "jan1_pct_of_all": 2.65,
+   "chi2_vs_uniform_df30": 270815.0
+  },
+  "start|ACTUAL|OBSERVATIONAL": {
+   "n_records_with_type": 91275,
+   "precision": {
+    "day": 85783,
+    "month": 5492
+   },
+   "month_only_share_of_typed_pct": 6.017,
+   "n_day_precision": 85783,
+   "day1_n": 28063,
+   "day1_pct": 32.714,
+   "day1_wilson95": [
+    32.401,
+    33.029
+   ],
+   "day1_uniform_expected_pct": 3.284,
+   "day1_excess_pp": 29.43,
+   "day1_ratio_to_uniform": 9.961,
+   "mean_share_days2_28_pct": 2.272,
+   "day15_pct": 5.526,
+   "lastday_n": 2588,
+   "lastday_pct": 3.017,
+   "lastday_uniform_expected_pct": 3.284,
+   "jan_share_pct": 14.448,
+   "jan1_n": 6515,
+   "jan1_pct_of_jan": 52.566,
+   "jan1_pct_of_all": 7.595,
+   "chi2_vs_uniform_df30": 238055.9
+  },
+  "start|ESTIMATED|ALL": {
+   "n_records_with_type": 63866,
+   "precision": {
+    "day": 44492,
+    "month": 19374
+   },
+   "month_only_share_of_typed_pct": 30.335,
+   "n_day_precision": 44492,
+   "day1_n": 21788,
+   "day1_pct": 48.971,
+   "day1_wilson95": [
+    48.506,
+    49.435
+   ],
+   "day1_uniform_expected_pct": 3.282,
+   "day1_excess_pp": 45.689,
+   "day1_ratio_to_uniform": 14.921,
+   "mean_share_days2_28_pct": 1.521,
+   "day15_pct": 10.267,
+   "lastday_n": 2803,
+   "lastday_pct": 6.3,
+   "lastday_uniform_expected_pct": 3.282,
+   "jan_share_pct": 11.512,
+   "jan1_n": 2700,
+   "jan1_pct_of_jan": 52.714,
+   "jan1_pct_of_all": 6.069,
+   "chi2_vs_uniform_df30": 311566.8
+  },
+  "start|ESTIMATED|INTERVENTIONAL": {
+   "n_records_with_type": 47369,
+   "precision": {
+    "day": 32661,
+    "month": 14708
+   },
+   "month_only_share_of_typed_pct": 31.05,
+   "n_day_precision": 32661,
+   "day1_n": 15543,
+   "day1_pct": 47.589,
+   "day1_wilson95": [
+    47.048,
+    48.131
+   ],
+   "day1_uniform_expected_pct": 3.282,
+   "day1_excess_pp": 44.307,
+   "day1_ratio_to_uniform": 14.5,
+   "mean_share_days2_28_pct": 1.555,
+   "day15_pct": 10.483,
+   "lastday_n": 2190,
+   "lastday_pct": 6.705,
+   "lastday_uniform_expected_pct": 3.282,
+   "jan_share_pct": 11.699,
+   "jan1_n": 1953,
+   "jan1_pct_of_jan": 51.112,
+   "jan1_pct_of_all": 5.98,
+   "chi2_vs_uniform_df30": 216493.2
+  },
+  "start|ESTIMATED|OBSERVATIONAL": {
+   "n_records_with_type": 16497,
+   "precision": {
+    "month": 4666,
+    "day": 11831
+   },
+   "month_only_share_of_typed_pct": 28.284,
+   "n_day_precision": 11831,
+   "day1_n": 6245,
+   "day1_pct": 52.785,
+   "day1_wilson95": [
+    51.885,
+    53.684
+   ],
+   "day1_uniform_expected_pct": 3.282,
+   "day1_excess_pp": 49.503,
+   "day1_ratio_to_uniform": 16.083,
+   "mean_share_days2_28_pct": 1.428,
+   "day15_pct": 9.67,
+   "lastday_n": 613,
+   "lastday_pct": 5.181,
+   "lastday_uniform_expected_pct": 3.282,
+   "jan_share_pct": 10.997,
+   "jan1_n": 747,
+   "jan1_pct_of_jan": 57.417,
+   "jan1_pct_of_all": 6.314,
+   "chi2_vs_uniform_df30": 95882.5
+  },
+  "start|None|ALL": {
+   "n_records_with_type": 186017,
+   "precision": {
+    "month": 177686,
+    "day": 2939,
+    "missing": 5392
+   },
+   "month_only_share_of_typed_pct": 95.521,
+   "n_day_precision": 2939,
+   "day1_n": 513,
+   "day1_pct": 17.455,
+   "day1_wilson95": [
+    16.125,
+    18.869
+   ],
+   "day1_uniform_expected_pct": 3.285,
+   "day1_excess_pp": 14.17,
+   "day1_ratio_to_uniform": 5.314,
+   "mean_share_days2_28_pct": 2.785,
+   "day15_pct": 3.641,
+   "lastday_n": 99,
+   "lastday_pct": 3.368,
+   "lastday_uniform_expected_pct": 3.285,
+   "jan_share_pct": 10.65,
+   "jan1_n": 87,
+   "jan1_pct_of_jan": 27.796,
+   "jan1_pct_of_all": 2.96,
+   "chi2_vs_uniform_df30": 1887.2
+  }
+ },
+ "completion_ACTUAL_interv_by_era": {
+  "2005-09": {
+   "n_typed": 28415,
+   "n_dayprec": 2051,
+   "day1_n": 266,
+   "day1_pct": 12.969,
+   "day1_wilson95": [
+    11.584,
+    14.493
+   ],
+   "lastday_pct": 11.312,
+   "month_only_n": 26364,
+   "month_only_pct_of_typed": 92.782
+  },
+  "2010-14": {
+   "n_typed": 54003,
+   "n_dayprec": 4742,
+   "day1_n": 506,
+   "day1_pct": 10.671,
+   "day1_wilson95": [
+    9.823,
+    11.581
+   ],
+   "lastday_pct": 12.294,
+   "month_only_n": 49261,
+   "month_only_pct_of_typed": 91.219
+  },
+  "2015-19": {
+   "n_typed": 76551,
+   "n_dayprec": 43519,
+   "day1_n": 4534,
+   "day1_pct": 10.418,
+   "day1_wilson95": [
+    10.135,
+    10.709
+   ],
+   "lastday_pct": 16.482,
+   "month_only_n": 33032,
+   "month_only_pct_of_typed": 43.15
+  },
+  "2020-22": {
+   "n_typed": 52166,
+   "n_dayprec": 49831,
+   "day1_n": 5752,
+   "day1_pct": 11.543,
+   "day1_wilson95": [
+    11.265,
+    11.827
+   ],
+   "lastday_pct": 17.678,
+   "month_only_n": 2335,
+   "month_only_pct_of_typed": 4.476
+  },
+  "2023-26": {
+   "n_typed": 73280,
+   "n_dayprec": 72776,
+   "day1_n": 8132,
+   "day1_pct": 11.174,
+   "day1_wilson95": [
+    10.947,
+    11.405
+   ],
+   "lastday_pct": 16.717,
+   "month_only_n": 504,
+   "month_only_pct_of_typed": 0.688
+  },
+  "<=2004": {
+   "n_typed": 5139,
+   "n_dayprec": 407,
+   "day1_n": 50,
+   "day1_pct": 12.285,
+   "day1_wilson95": [
+    9.444,
+    15.831
+   ],
+   "lastday_pct": 11.302,
+   "month_only_n": 4732,
+   "month_only_pct_of_typed": 92.08
+  }
+ },
+ "completion_ACTUAL_interv_by_sponsor": {
+  "AMBIG": {
+   "n_typed": 3,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 3,
+   "month_only_pct_of_typed": 100.0
+  },
+  "FED": {
+   "n_typed": 3111,
+   "n_dayprec": 1510,
+   "day1_n": 175,
+   "day1_pct": 11.589,
+   "day1_wilson95": [
+    10.071,
+    13.302
+   ],
+   "lastday_pct": 35.762,
+   "month_only_n": 1601,
+   "month_only_pct_of_typed": 51.463
+  },
+  "INDIV": {
+   "n_typed": 302,
+   "n_dayprec": 72,
+   "day1_n": 9,
+   "day1_pct": 12.5,
+   "day1_wilson95": [
+    6.718,
+    22.081
+   ],
+   "lastday_pct": 16.667,
+   "month_only_n": 230,
+   "month_only_pct_of_typed": 76.159
+  },
+  "INDUSTRY": {
+   "n_typed": 83713,
+   "n_dayprec": 46398,
+   "day1_n": 2220,
+   "day1_pct": 4.785,
+   "day1_wilson95": [
+    4.594,
+    4.983
+   ],
+   "lastday_pct": 8.459,
+   "month_only_n": 37315,
+   "month_only_pct_of_typed": 44.575
+  },
+  "NETWORK": {
+   "n_typed": 2110,
+   "n_dayprec": 1076,
+   "day1_n": 91,
+   "day1_pct": 8.457,
+   "day1_wilson95": [
+    6.939,
+    10.271
+   ],
+   "lastday_pct": 17.286,
+   "month_only_n": 1034,
+   "month_only_pct_of_typed": 49.005
+  },
+  "NIH": {
+   "n_typed": 4643,
+   "n_dayprec": 2018,
+   "day1_n": 84,
+   "day1_pct": 4.163,
+   "day1_wilson95": [
+    3.375,
+    5.125
+   ],
+   "lastday_pct": 9.167,
+   "month_only_n": 2625,
+   "month_only_pct_of_typed": 56.537
+  },
+  "OTHER": {
+   "n_typed": 189991,
+   "n_dayprec": 118707,
+   "day1_n": 16074,
+   "day1_pct": 13.541,
+   "day1_wilson95": [
+    13.347,
+    13.737
+   ],
+   "lastday_pct": 19.693,
+   "month_only_n": 71284,
+   "month_only_pct_of_typed": 37.52
+  },
+  "OTHER_GOV": {
+   "n_typed": 5640,
+   "n_dayprec": 3529,
+   "day1_n": 583,
+   "day1_pct": 16.52,
+   "day1_wilson95": [
+    15.332,
+    17.782
+   ],
+   "lastday_pct": 22.159,
+   "month_only_n": 2111,
+   "month_only_pct_of_typed": 37.429
+  },
+  "UNKNOWN": {
+   "n_typed": 41,
+   "n_dayprec": 16,
+   "day1_n": 4,
+   "day1_pct": 25.0,
+   "day1_wilson95": [
+    10.182,
+    49.498
+   ],
+   "lastday_pct": 12.5,
+   "month_only_n": 25,
+   "month_only_pct_of_typed": 60.976
+  }
+ },
+ "completion_ACTUAL_interv_by_status": {
+  "COMPLETED": {
+   "n_typed": 255669,
+   "n_dayprec": 153211,
+   "day1_n": 17386,
+   "day1_pct": 11.348,
+   "day1_wilson95": [
+    11.19,
+    11.508
+   ],
+   "lastday_pct": 17.366,
+   "month_only_n": 102458,
+   "month_only_pct_of_typed": 40.074
+  },
+  "TERMINATED": {
+   "n_typed": 28975,
+   "n_dayprec": 17287,
+   "day1_n": 1406,
+   "day1_pct": 8.133,
+   "day1_wilson95": [
+    7.735,
+    8.55
+   ],
+   "lastday_pct": 11.969,
+   "month_only_n": 11688,
+   "month_only_pct_of_typed": 40.338
+  },
+  "UNKNOWN": {
+   "n_typed": 1,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 100.0
+  },
+  "WITHDRAWN": {
+   "n_typed": 4909,
+   "n_dayprec": 2828,
+   "day1_n": 448,
+   "day1_pct": 15.842,
+   "day1_wilson95": [
+    14.542,
+    17.234
+   ],
+   "lastday_pct": 11.81,
+   "month_only_n": 2081,
+   "month_only_pct_of_typed": 42.392
+  }
+ },
+ "pcd_ACTUAL_interv_by_era": {
+  "2005-09": {
+   "n_typed": 29856,
+   "n_dayprec": 2261,
+   "day1_n": 415,
+   "day1_pct": 18.355,
+   "day1_wilson95": [
+    16.813,
+    20.004
+   ],
+   "lastday_pct": 11.367,
+   "month_only_n": 27595,
+   "month_only_pct_of_typed": 92.427
+  },
+  "2010-14": {
+   "n_typed": 57543,
+   "n_dayprec": 5560,
+   "day1_n": 704,
+   "day1_pct": 12.662,
+   "day1_wilson95": [
+    11.813,
+    13.562
+   ],
+   "lastday_pct": 13.345,
+   "month_only_n": 51983,
+   "month_only_pct_of_typed": 90.338
+  },
+  "2015-19": {
+   "n_typed": 79828,
+   "n_dayprec": 46931,
+   "day1_n": 5253,
+   "day1_pct": 11.193,
+   "day1_wilson95": [
+    10.911,
+    11.481
+   ],
+   "lastday_pct": 15.996,
+   "month_only_n": 32897,
+   "month_only_pct_of_typed": 41.21
+  },
+  "2020-22": {
+   "n_typed": 53906,
+   "n_dayprec": 51978,
+   "day1_n": 6260,
+   "day1_pct": 12.044,
+   "day1_wilson95": [
+    11.767,
+    12.326
+   ],
+   "lastday_pct": 17.159,
+   "month_only_n": 1928,
+   "month_only_pct_of_typed": 3.577
+  },
+  "2023-26": {
+   "n_typed": 74705,
+   "n_dayprec": 74348,
+   "day1_n": 8968,
+   "day1_pct": 12.062,
+   "day1_wilson95": [
+    11.83,
+    12.298
+   ],
+   "lastday_pct": 15.925,
+   "month_only_n": 357,
+   "month_only_pct_of_typed": 0.478
+  },
+  "<=2004": {
+   "n_typed": 5397,
+   "n_dayprec": 508,
+   "day1_n": 77,
+   "day1_pct": 15.157,
+   "day1_wilson95": [
+    12.301,
+    18.537
+   ],
+   "lastday_pct": 12.008,
+   "month_only_n": 4889,
+   "month_only_pct_of_typed": 90.587
+  }
+ },
+ "pcd_ACTUAL_interv_by_sponsor": {
+  "AMBIG": {
+   "n_typed": 3,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 3,
+   "month_only_pct_of_typed": 100.0
+  },
+  "FED": {
+   "n_typed": 3052,
+   "n_dayprec": 1584,
+   "day1_n": 201,
+   "day1_pct": 12.689,
+   "day1_wilson95": [
+    11.14,
+    14.419
+   ],
+   "lastday_pct": 32.702,
+   "month_only_n": 1468,
+   "month_only_pct_of_typed": 48.1
+  },
+  "INDIV": {
+   "n_typed": 295,
+   "n_dayprec": 74,
+   "day1_n": 9,
+   "day1_pct": 12.162,
+   "day1_wilson95": [
+    6.532,
+    21.527
+   ],
+   "lastday_pct": 17.568,
+   "month_only_n": 221,
+   "month_only_pct_of_typed": 74.915
+  },
+  "INDUSTRY": {
+   "n_typed": 85981,
+   "n_dayprec": 48023,
+   "day1_n": 2649,
+   "day1_pct": 5.516,
+   "day1_wilson95": [
+    5.315,
+    5.724
+   ],
+   "lastday_pct": 8.45,
+   "month_only_n": 37958,
+   "month_only_pct_of_typed": 44.147
+  },
+  "NETWORK": {
+   "n_typed": 2636,
+   "n_dayprec": 1143,
+   "day1_n": 114,
+   "day1_pct": 9.974,
+   "day1_wilson95": [
+    8.368,
+    11.847
+   ],
+   "lastday_pct": 17.673,
+   "month_only_n": 1493,
+   "month_only_pct_of_typed": 56.639
+  },
+  "NIH": {
+   "n_typed": 4858,
+   "n_dayprec": 2322,
+   "day1_n": 156,
+   "day1_pct": 6.718,
+   "day1_wilson95": [
+    5.77,
+    7.81
+   ],
+   "lastday_pct": 10.853,
+   "month_only_n": 2536,
+   "month_only_pct_of_typed": 52.203
+  },
+  "OTHER": {
+   "n_typed": 198490,
+   "n_dayprec": 124694,
+   "day1_n": 17893,
+   "day1_pct": 14.35,
+   "day1_wilson95": [
+    14.156,
+    14.545
+   ],
+   "lastday_pct": 18.849,
+   "month_only_n": 73796,
+   "month_only_pct_of_typed": 37.179
+  },
+  "OTHER_GOV": {
+   "n_typed": 5879,
+   "n_dayprec": 3730,
+   "day1_n": 654,
+   "day1_pct": 17.534,
+   "day1_wilson95": [
+    16.347,
+    18.787
+   ],
+   "lastday_pct": 20.858,
+   "month_only_n": 2149,
+   "month_only_pct_of_typed": 36.554
+  },
+  "UNKNOWN": {
+   "n_typed": 41,
+   "n_dayprec": 16,
+   "day1_n": 1,
+   "day1_pct": 6.25,
+   "day1_wilson95": [
+    1.112,
+    28.329
+   ],
+   "lastday_pct": 12.5,
+   "month_only_n": 25,
+   "month_only_pct_of_typed": 60.976
+  }
+ },
+ "pcd_ACTUAL_interv_by_status": {
+  "ACTIVE_NOT_RECRUITING": {
+   "n_typed": 5949,
+   "n_dayprec": 5769,
+   "day1_n": 590,
+   "day1_pct": 10.227,
+   "day1_wilson95": [
+    9.471,
+    11.036
+   ],
+   "lastday_pct": 17.559,
+   "month_only_n": 180,
+   "month_only_pct_of_typed": 3.026
+  },
+  "COMPLETED": {
+   "n_typed": 255159,
+   "n_dayprec": 151741,
+   "day1_n": 18443,
+   "day1_pct": 12.154,
+   "day1_wilson95": [
+    11.991,
+    12.32
+   ],
+   "lastday_pct": 16.562,
+   "month_only_n": 103418,
+   "month_only_pct_of_typed": 40.531
+  },
+  "ENROLLING_BY_INVITATION": {
+   "n_typed": 197,
+   "n_dayprec": 197,
+   "day1_n": 34,
+   "day1_pct": 17.259,
+   "day1_wilson95": [
+    12.622,
+    23.149
+   ],
+   "lastday_pct": 14.213,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "NOT_YET_RECRUITING": {
+   "n_typed": 7,
+   "n_dayprec": 7,
+   "day1_n": 1,
+   "day1_pct": 14.286,
+   "day1_wilson95": [
+    2.568,
+    51.313
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "RECRUITING": {
+   "n_typed": 762,
+   "n_dayprec": 757,
+   "day1_n": 151,
+   "day1_pct": 19.947,
+   "day1_wilson95": [
+    17.255,
+    22.942
+   ],
+   "lastday_pct": 19.155,
+   "month_only_n": 5,
+   "month_only_pct_of_typed": 0.656
+  },
+  "SUSPENDED": {
+   "n_typed": 192,
+   "n_dayprec": 132,
+   "day1_n": 20,
+   "day1_pct": 15.152,
+   "day1_wilson95": [
+    10.027,
+    22.247
+   ],
+   "lastday_pct": 24.242,
+   "month_only_n": 60,
+   "month_only_pct_of_typed": 31.25
+  },
+  "TERMINATED": {
+   "n_typed": 29180,
+   "n_dayprec": 17166,
+   "day1_n": 1431,
+   "day1_pct": 8.336,
+   "day1_wilson95": [
+    7.932,
+    8.759
+   ],
+   "lastday_pct": 11.779,
+   "month_only_n": 12014,
+   "month_only_pct_of_typed": 41.172
+  },
+  "UNKNOWN": {
+   "n_typed": 4787,
+   "n_dayprec": 3066,
+   "day1_n": 551,
+   "day1_pct": 17.971,
+   "day1_wilson95": [
+    16.653,
+    19.37
+   ],
+   "lastday_pct": 20.091,
+   "month_only_n": 1721,
+   "month_only_pct_of_typed": 35.952
+  },
+  "WITHDRAWN": {
+   "n_typed": 5002,
+   "n_dayprec": 2751,
+   "day1_n": 456,
+   "day1_pct": 16.576,
+   "day1_wilson95": [
+    15.233,
+    18.012
+   ],
+   "lastday_pct": 12.323,
+   "month_only_n": 2251,
+   "month_only_pct_of_typed": 45.002
+  }
+ },
+ "start_ACTUAL_interv_by_era_post": {
+  "2005-09": {
+   "n_typed": 5331,
+   "n_dayprec": 3739,
+   "day1_n": 604,
+   "day1_pct": 16.154,
+   "day1_wilson95": [
+    15.009,
+    17.368
+   ],
+   "lastday_pct": 6.553,
+   "month_only_n": 1592,
+   "month_only_pct_of_typed": 29.863
+  },
+  "2010-14": {
+   "n_typed": 15777,
+   "n_dayprec": 10128,
+   "day1_n": 1274,
+   "day1_pct": 12.579,
+   "day1_wilson95": [
+    11.947,
+    13.239
+   ],
+   "lastday_pct": 5.036,
+   "month_only_n": 5649,
+   "month_only_pct_of_typed": 35.805
+  },
+  "2015-19": {
+   "n_typed": 81229,
+   "n_dayprec": 72908,
+   "day1_n": 14829,
+   "day1_pct": 20.339,
+   "day1_wilson95": [
+    20.049,
+    20.633
+   ],
+   "lastday_pct": 3.181,
+   "month_only_n": 8321,
+   "month_only_pct_of_typed": 10.244
+  },
+  "2020-22": {
+   "n_typed": 72054,
+   "n_dayprec": 71662,
+   "day1_n": 15535,
+   "day1_pct": 21.678,
+   "day1_wilson95": [
+    21.378,
+    21.981
+   ],
+   "lastday_pct": 3.117,
+   "month_only_n": 392,
+   "month_only_pct_of_typed": 0.544
+  },
+  "2023-26": {
+   "n_typed": 101716,
+   "n_dayprec": 101603,
+   "day1_n": 22771,
+   "day1_pct": 22.412,
+   "day1_wilson95": [
+    22.156,
+    22.669
+   ],
+   "lastday_pct": 2.995,
+   "month_only_n": 113,
+   "month_only_pct_of_typed": 0.111
+  },
+  "<=2004": {
+   "n_typed": 755,
+   "n_dayprec": 590,
+   "day1_n": 86,
+   "day1_pct": 14.576,
+   "day1_wilson95": [
+    11.958,
+    17.653
+   ],
+   "lastday_pct": 5.424,
+   "month_only_n": 165,
+   "month_only_pct_of_typed": 21.854
+  }
+ },
+ "start_ACTUAL_interv_by_era_start": {
+  "2005-09": {
+   "n_typed": 5286,
+   "n_dayprec": 3727,
+   "day1_n": 647,
+   "day1_pct": 17.36,
+   "day1_wilson95": [
+    16.178,
+    18.609
+   ],
+   "lastday_pct": 5.93,
+   "month_only_n": 1559,
+   "month_only_pct_of_typed": 29.493
+  },
+  "2010-14": {
+   "n_typed": 18039,
+   "n_dayprec": 11814,
+   "day1_n": 2064,
+   "day1_pct": 17.471,
+   "day1_wilson95": [
+    16.797,
+    18.166
+   ],
+   "lastday_pct": 4.537,
+   "month_only_n": 6225,
+   "month_only_pct_of_typed": 34.509
+  },
+  "2015-19": {
+   "n_typed": 84731,
+   "n_dayprec": 76814,
+   "day1_n": 16951,
+   "day1_pct": 22.068,
+   "day1_wilson95": [
+    21.776,
+    22.362
+   ],
+   "lastday_pct": 3.114,
+   "month_only_n": 7917,
+   "month_only_pct_of_typed": 9.344
+  },
+  "2020-22": {
+   "n_typed": 71863,
+   "n_dayprec": 71861,
+   "day1_n": 15656,
+   "day1_pct": 21.787,
+   "day1_wilson95": [
+    21.486,
+    22.09
+   ],
+   "lastday_pct": 3.05,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 0.003
+  },
+  "2023-26": {
+   "n_typed": 95073,
+   "n_dayprec": 95072,
+   "day1_n": 19471,
+   "day1_pct": 20.48,
+   "day1_wilson95": [
+    20.225,
+    20.738
+   ],
+   "lastday_pct": 3.119,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 0.001
+  },
+  "<=2004": {
+   "n_typed": 1870,
+   "n_dayprec": 1342,
+   "day1_n": 310,
+   "day1_pct": 23.1,
+   "day1_wilson95": [
+    20.924,
+    25.43
+   ],
+   "lastday_pct": 5.738,
+   "month_only_n": 528,
+   "month_only_pct_of_typed": 28.235
+  }
+ },
+ "start_ACTUAL_interv_by_phase": {
+  "EARLY_PHASE1": {
+   "n_typed": 4066,
+   "n_dayprec": 3885,
+   "day1_n": 848,
+   "day1_pct": 21.828,
+   "day1_wilson95": [
+    20.557,
+    23.154
+   ],
+   "lastday_pct": 2.857,
+   "month_only_n": 181,
+   "month_only_pct_of_typed": 4.452
+  },
+  "NA": {
+   "n_typed": 163585,
+   "n_dayprec": 154626,
+   "day1_n": 40908,
+   "day1_pct": 26.456,
+   "day1_wilson95": [
+    26.237,
+    26.677
+   ],
+   "lastday_pct": 2.745,
+   "month_only_n": 8959,
+   "month_only_pct_of_typed": 5.477
+  },
+  "PHASE1": {
+   "n_typed": 26817,
+   "n_dayprec": 25697,
+   "day1_n": 2043,
+   "day1_pct": 7.95,
+   "day1_wilson95": [
+    7.626,
+    8.287
+   ],
+   "lastday_pct": 3.716,
+   "month_only_n": 1120,
+   "month_only_pct_of_typed": 4.176
+  },
+  "PHASE1|PHASE2": {
+   "n_typed": 9729,
+   "n_dayprec": 9059,
+   "day1_n": 1155,
+   "day1_pct": 12.75,
+   "day1_wilson95": [
+    12.079,
+    13.452
+   ],
+   "lastday_pct": 4.018,
+   "month_only_n": 670,
+   "month_only_pct_of_typed": 6.887
+  },
+  "PHASE2": {
+   "n_typed": 33550,
+   "n_dayprec": 31294,
+   "day1_n": 3927,
+   "day1_pct": 12.549,
+   "day1_wilson95": [
+    12.186,
+    12.92
+   ],
+   "lastday_pct": 4.317,
+   "month_only_n": 2256,
+   "month_only_pct_of_typed": 6.724
+  },
+  "PHASE2|PHASE3": {
+   "n_typed": 3594,
+   "n_dayprec": 3278,
+   "day1_n": 671,
+   "day1_pct": 20.47,
+   "day1_wilson95": [
+    19.124,
+    21.885
+   ],
+   "lastday_pct": 3.569,
+   "month_only_n": 316,
+   "month_only_pct_of_typed": 8.792
+  },
+  "PHASE3": {
+   "n_typed": 20064,
+   "n_dayprec": 18735,
+   "day1_n": 2227,
+   "day1_pct": 11.887,
+   "day1_wilson95": [
+    11.431,
+    12.358
+   ],
+   "lastday_pct": 4.302,
+   "month_only_n": 1329,
+   "month_only_pct_of_typed": 6.624
+  },
+  "PHASE4": {
+   "n_typed": 15457,
+   "n_dayprec": 14056,
+   "day1_n": 3320,
+   "day1_pct": 23.62,
+   "day1_wilson95": [
+    22.925,
+    24.329
+   ],
+   "lastday_pct": 3.095,
+   "month_only_n": 1401,
+   "month_only_pct_of_typed": 9.064
+  }
+ },
+ "start_ACTUAL_interv_by_reg_timing": {
+  "post_after_start_month": {
+   "n_typed": 113979,
+   "n_dayprec": 105948,
+   "day1_n": 29568,
+   "day1_pct": 27.908,
+   "day1_wilson95": [
+    27.639,
+    28.179
+   ],
+   "lastday_pct": 3.277,
+   "month_only_n": 8031,
+   "month_only_pct_of_typed": 7.046
+  },
+  "post_before_start_month": {
+   "n_typed": 117665,
+   "n_dayprec": 112255,
+   "day1_n": 20001,
+   "day1_pct": 17.817,
+   "day1_wilson95": [
+    17.595,
+    18.042
+   ],
+   "lastday_pct": 2.961,
+   "month_only_n": 5410,
+   "month_only_pct_of_typed": 4.598
+  },
+  "post_same_month": {
+   "n_typed": 45218,
+   "n_dayprec": 42427,
+   "day1_n": 5530,
+   "day1_pct": 13.034,
+   "day1_wilson95": [
+    12.717,
+    13.358
+   ],
+   "lastday_pct": 3.741,
+   "month_only_n": 2791,
+   "month_only_pct_of_typed": 6.172
+  }
+ },
+ "start_ACTUAL_interv_by_sponsor": {
+  "FED": {
+   "n_typed": 2201,
+   "n_dayprec": 2064,
+   "day1_n": 707,
+   "day1_pct": 34.254,
+   "day1_wilson95": [
+    32.238,
+    36.329
+   ],
+   "lastday_pct": 2.955,
+   "month_only_n": 137,
+   "month_only_pct_of_typed": 6.224
+  },
+  "INDIV": {
+   "n_typed": 87,
+   "n_dayprec": 71,
+   "day1_n": 22,
+   "day1_pct": 30.986,
+   "day1_wilson95": [
+    21.44,
+    42.484
+   ],
+   "lastday_pct": 8.451,
+   "month_only_n": 16,
+   "month_only_pct_of_typed": 18.391
+  },
+  "INDUSTRY": {
+   "n_typed": 64200,
+   "n_dayprec": 61683,
+   "day1_n": 4321,
+   "day1_pct": 7.005,
+   "day1_wilson95": [
+    6.806,
+    7.209
+   ],
+   "lastday_pct": 4.536,
+   "month_only_n": 2517,
+   "month_only_pct_of_typed": 3.921
+  },
+  "NETWORK": {
+   "n_typed": 1869,
+   "n_dayprec": 1744,
+   "day1_n": 237,
+   "day1_pct": 13.589,
+   "day1_wilson95": [
+    12.061,
+    15.278
+   ],
+   "lastday_pct": 3.211,
+   "month_only_n": 125,
+   "month_only_pct_of_typed": 6.688
+  },
+  "NIH": {
+   "n_typed": 2467,
+   "n_dayprec": 2377,
+   "day1_n": 98,
+   "day1_pct": 4.123,
+   "day1_wilson95": [
+    3.395,
+    4.999
+   ],
+   "lastday_pct": 3.618,
+   "month_only_n": 90,
+   "month_only_pct_of_typed": 3.648
+  },
+  "OTHER": {
+   "n_typed": 199598,
+   "n_dayprec": 186627,
+   "day1_n": 47843,
+   "day1_pct": 25.636,
+   "day1_wilson95": [
+    25.438,
+    25.834
+   ],
+   "lastday_pct": 2.801,
+   "month_only_n": 12971,
+   "month_only_pct_of_typed": 6.499
+  },
+  "OTHER_GOV": {
+   "n_typed": 6408,
+   "n_dayprec": 6037,
+   "day1_n": 1866,
+   "day1_pct": 30.909,
+   "day1_wilson95": [
+    29.756,
+    32.087
+   ],
+   "lastday_pct": 2.452,
+   "month_only_n": 371,
+   "month_only_pct_of_typed": 5.79
+  },
+  "UNKNOWN": {
+   "n_typed": 32,
+   "n_dayprec": 27,
+   "day1_n": 5,
+   "day1_pct": 18.519,
+   "day1_wilson95": [
+    8.181,
+    36.699
+   ],
+   "lastday_pct": 3.704,
+   "month_only_n": 5,
+   "month_only_pct_of_typed": 15.625
+  }
+ },
+ "start_ACTUAL_interv_by_status": {
+  "ACTIVE_NOT_RECRUITING": {
+   "n_typed": 17170,
+   "n_dayprec": 16834,
+   "day1_n": 2527,
+   "day1_pct": 15.011,
+   "day1_wilson95": [
+    14.48,
+    15.559
+   ],
+   "lastday_pct": 3.392,
+   "month_only_n": 336,
+   "month_only_pct_of_typed": 1.957
+  },
+  "COMPLETED": {
+   "n_typed": 157000,
+   "n_dayprec": 144577,
+   "day1_n": 31476,
+   "day1_pct": 21.771,
+   "day1_wilson95": [
+    21.559,
+    21.985
+   ],
+   "lastday_pct": 3.115,
+   "month_only_n": 12423,
+   "month_only_pct_of_typed": 7.913
+  },
+  "ENROLLING_BY_INVITATION": {
+   "n_typed": 3109,
+   "n_dayprec": 3092,
+   "day1_n": 777,
+   "day1_pct": 25.129,
+   "day1_wilson95": [
+    23.632,
+    26.688
+   ],
+   "lastday_pct": 2.652,
+   "month_only_n": 17,
+   "month_only_pct_of_typed": 0.547
+  },
+  "RECRUITING": {
+   "n_typed": 44897,
+   "n_dayprec": 44752,
+   "day1_n": 7929,
+   "day1_pct": 17.718,
+   "day1_wilson95": [
+    17.367,
+    18.074
+   ],
+   "lastday_pct": 3.392,
+   "month_only_n": 145,
+   "month_only_pct_of_typed": 0.323
+  },
+  "SUSPENDED": {
+   "n_typed": 918,
+   "n_dayprec": 874,
+   "day1_n": 162,
+   "day1_pct": 18.535,
+   "day1_wilson95": [
+    16.099,
+    21.247
+   ],
+   "lastday_pct": 3.661,
+   "month_only_n": 44,
+   "month_only_pct_of_typed": 4.793
+  },
+  "TERMINATED": {
+   "n_typed": 17526,
+   "n_dayprec": 15817,
+   "day1_n": 1884,
+   "day1_pct": 11.911,
+   "day1_wilson95": [
+    11.416,
+    12.425
+   ],
+   "lastday_pct": 3.989,
+   "month_only_n": 1709,
+   "month_only_pct_of_typed": 9.751
+  },
+  "UNKNOWN": {
+   "n_typed": 32584,
+   "n_dayprec": 31446,
+   "day1_n": 9446,
+   "day1_pct": 30.039,
+   "day1_wilson95": [
+    29.535,
+    30.548
+   ],
+   "lastday_pct": 2.881,
+   "month_only_n": 1138,
+   "month_only_pct_of_typed": 3.493
+  },
+  "WITHDRAWN": {
+   "n_typed": 3658,
+   "n_dayprec": 3238,
+   "day1_n": 898,
+   "day1_pct": 27.733,
+   "day1_wilson95": [
+    26.218,
+    29.301
+   ],
+   "lastday_pct": 4.324,
+   "month_only_n": 420,
+   "month_only_pct_of_typed": 11.482
+  }
+ },
+ "start_ACTUAL_interv_by_year_start": {
+  "1916": {
+   "n_typed": 1,
+   "n_dayprec": 1,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    79.345
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "1917": {
+   "n_typed": 1,
+   "n_dayprec": 1,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    79.345
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "1977": {
+   "n_typed": 2,
+   "n_dayprec": 2,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    65.762
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "1979": {
+   "n_typed": 1,
+   "n_dayprec": 1,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    79.345
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "1981": {
+   "n_typed": 1,
+   "n_dayprec": 1,
+   "day1_n": 1,
+   "day1_pct": 100.0,
+   "day1_wilson95": [
+    20.655,
+    100.0
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "1987": {
+   "n_typed": 2,
+   "n_dayprec": 1,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    79.345
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 50.0
+  },
+  "1988": {
+   "n_typed": 4,
+   "n_dayprec": 1,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    79.345
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 3,
+   "month_only_pct_of_typed": 75.0
+  },
+  "1989": {
+   "n_typed": 7,
+   "n_dayprec": 5,
+   "day1_n": 2,
+   "day1_pct": 40.0,
+   "day1_wilson95": [
+    11.762,
+    76.928
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 28.571
+  },
+  "1990": {
+   "n_typed": 6,
+   "n_dayprec": 4,
+   "day1_n": 0,
+   "day1_pct": 0.0,
+   "day1_wilson95": [
+    0.0,
+    48.989
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 33.333
+  },
+  "1991": {
+   "n_typed": 12,
+   "n_dayprec": 5,
+   "day1_n": 1,
+   "day1_pct": 20.0,
+   "day1_wilson95": [
+    3.622,
+    62.447
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 7,
+   "month_only_pct_of_typed": 58.333
+  },
+  "1992": {
+   "n_typed": 6,
+   "n_dayprec": 4,
+   "day1_n": 2,
+   "day1_pct": 50.0,
+   "day1_wilson95": [
+    15.004,
+    84.996
+   ],
+   "lastday_pct": 25.0,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 33.333
+  },
+  "1993": {
+   "n_typed": 18,
+   "n_dayprec": 14,
+   "day1_n": 3,
+   "day1_pct": 21.429,
+   "day1_wilson95": [
+    7.571,
+    47.589
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 4,
+   "month_only_pct_of_typed": 22.222
+  },
+  "1994": {
+   "n_typed": 23,
+   "n_dayprec": 14,
+   "day1_n": 1,
+   "day1_pct": 7.143,
+   "day1_wilson95": [
+    1.272,
+    31.469
+   ],
+   "lastday_pct": 7.143,
+   "month_only_n": 9,
+   "month_only_pct_of_typed": 39.13
+  },
+  "1995": {
+   "n_typed": 31,
+   "n_dayprec": 21,
+   "day1_n": 4,
+   "day1_pct": 19.048,
+   "day1_wilson95": [
+    7.668,
+    40.001
+   ],
+   "lastday_pct": 9.524,
+   "month_only_n": 10,
+   "month_only_pct_of_typed": 32.258
+  },
+  "1996": {
+   "n_typed": 52,
+   "n_dayprec": 44,
+   "day1_n": 2,
+   "day1_pct": 4.545,
+   "day1_wilson95": [
+    1.256,
+    15.135
+   ],
+   "lastday_pct": 2.273,
+   "month_only_n": 8,
+   "month_only_pct_of_typed": 15.385
+  },
+  "1997": {
+   "n_typed": 62,
+   "n_dayprec": 46,
+   "day1_n": 5,
+   "day1_pct": 10.87,
+   "day1_wilson95": [
+    4.733,
+    23.038
+   ],
+   "lastday_pct": 10.87,
+   "month_only_n": 16,
+   "month_only_pct_of_typed": 25.806
+  },
+  "1998": {
+   "n_typed": 75,
+   "n_dayprec": 55,
+   "day1_n": 8,
+   "day1_pct": 14.545,
+   "day1_wilson95": [
+    7.559,
+    26.161
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 20,
+   "month_only_pct_of_typed": 26.667
+  },
+  "1999": {
+   "n_typed": 120,
+   "n_dayprec": 86,
+   "day1_n": 15,
+   "day1_pct": 17.442,
+   "day1_wilson95": [
+    10.865,
+    26.803
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 34,
+   "month_only_pct_of_typed": 28.333
+  },
+  "2000": {
+   "n_typed": 158,
+   "n_dayprec": 114,
+   "day1_n": 30,
+   "day1_pct": 26.316,
+   "day1_wilson95": [
+    19.1,
+    35.076
+   ],
+   "lastday_pct": 6.14,
+   "month_only_n": 44,
+   "month_only_pct_of_typed": 27.848
+  },
+  "2001": {
+   "n_typed": 186,
+   "n_dayprec": 139,
+   "day1_n": 33,
+   "day1_pct": 23.741,
+   "day1_wilson95": [
+    17.434,
+    31.461
+   ],
+   "lastday_pct": 6.475,
+   "month_only_n": 47,
+   "month_only_pct_of_typed": 25.269
+  },
+  "2002": {
+   "n_typed": 234,
+   "n_dayprec": 175,
+   "day1_n": 48,
+   "day1_pct": 27.429,
+   "day1_wilson95": [
+    21.357,
+    34.47
+   ],
+   "lastday_pct": 2.857,
+   "month_only_n": 59,
+   "month_only_pct_of_typed": 25.214
+  },
+  "2003": {
+   "n_typed": 365,
+   "n_dayprec": 250,
+   "day1_n": 67,
+   "day1_pct": 26.8,
+   "day1_wilson95": [
+    21.691,
+    32.611
+   ],
+   "lastday_pct": 5.6,
+   "month_only_n": 115,
+   "month_only_pct_of_typed": 31.507
+  },
+  "2004": {
+   "n_typed": 503,
+   "n_dayprec": 358,
+   "day1_n": 88,
+   "day1_pct": 24.581,
+   "day1_wilson95": [
+    20.406,
+    29.295
+   ],
+   "lastday_pct": 8.939,
+   "month_only_n": 145,
+   "month_only_pct_of_typed": 28.827
+  },
+  "2005": {
+   "n_typed": 608,
+   "n_dayprec": 429,
+   "day1_n": 85,
+   "day1_pct": 19.814,
+   "day1_wilson95": [
+    16.317,
+    23.846
+   ],
+   "lastday_pct": 4.895,
+   "month_only_n": 179,
+   "month_only_pct_of_typed": 29.441
+  },
+  "2006": {
+   "n_typed": 812,
+   "n_dayprec": 578,
+   "day1_n": 124,
+   "day1_pct": 21.453,
+   "day1_wilson95": [
+    18.301,
+    24.983
+   ],
+   "lastday_pct": 6.574,
+   "month_only_n": 234,
+   "month_only_pct_of_typed": 28.818
+  },
+  "2007": {
+   "n_typed": 1017,
+   "n_dayprec": 735,
+   "day1_n": 127,
+   "day1_pct": 17.279,
+   "day1_wilson95": [
+    14.718,
+    20.18
+   ],
+   "lastday_pct": 4.898,
+   "month_only_n": 282,
+   "month_only_pct_of_typed": 27.729
+  },
+  "2008": {
+   "n_typed": 1261,
+   "n_dayprec": 886,
+   "day1_n": 128,
+   "day1_pct": 14.447,
+   "day1_wilson95": [
+    12.285,
+    16.915
+   ],
+   "lastday_pct": 5.982,
+   "month_only_n": 375,
+   "month_only_pct_of_typed": 29.738
+  },
+  "2009": {
+   "n_typed": 1588,
+   "n_dayprec": 1099,
+   "day1_n": 183,
+   "day1_pct": 16.652,
+   "day1_wilson95": [
+    14.566,
+    18.969
+   ],
+   "lastday_pct": 6.642,
+   "month_only_n": 489,
+   "month_only_pct_of_typed": 30.793
+  },
+  "2010": {
+   "n_typed": 1942,
+   "n_dayprec": 1326,
+   "day1_n": 235,
+   "day1_pct": 17.722,
+   "day1_wilson95": [
+    15.761,
+    19.87
+   ],
+   "lastday_pct": 5.128,
+   "month_only_n": 616,
+   "month_only_pct_of_typed": 31.72
+  },
+  "2011": {
+   "n_typed": 2382,
+   "n_dayprec": 1626,
+   "day1_n": 269,
+   "day1_pct": 16.544,
+   "day1_wilson95": [
+    14.817,
+    18.428
+   ],
+   "lastday_pct": 5.474,
+   "month_only_n": 756,
+   "month_only_pct_of_typed": 31.738
+  },
+  "2012": {
+   "n_typed": 3212,
+   "n_dayprec": 2112,
+   "day1_n": 372,
+   "day1_pct": 17.614,
+   "day1_wilson95": [
+    16.048,
+    19.297
+   ],
+   "lastday_pct": 4.214,
+   "month_only_n": 1100,
+   "month_only_pct_of_typed": 34.247
+  },
+  "2013": {
+   "n_typed": 4380,
+   "n_dayprec": 2829,
+   "day1_n": 477,
+   "day1_pct": 16.861,
+   "day1_wilson95": [
+    15.527,
+    18.285
+   ],
+   "lastday_pct": 4.03,
+   "month_only_n": 1551,
+   "month_only_pct_of_typed": 35.411
+  },
+  "2014": {
+   "n_typed": 6123,
+   "n_dayprec": 3921,
+   "day1_n": 711,
+   "day1_pct": 18.133,
+   "day1_wilson95": [
+    16.959,
+    19.37
+   ],
+   "lastday_pct": 4.489,
+   "month_only_n": 2202,
+   "month_only_pct_of_typed": 35.963
+  },
+  "2015": {
+   "n_typed": 9038,
+   "n_dayprec": 5896,
+   "day1_n": 1239,
+   "day1_pct": 21.014,
+   "day1_wilson95": [
+    19.993,
+    22.073
+   ],
+   "lastday_pct": 3.918,
+   "month_only_n": 3142,
+   "month_only_pct_of_typed": 34.764
+  },
+  "2016": {
+   "n_typed": 12916,
+   "n_dayprec": 8653,
+   "day1_n": 2010,
+   "day1_pct": 23.229,
+   "day1_wilson95": [
+    22.351,
+    24.13
+   ],
+   "lastday_pct": 3.386,
+   "month_only_n": 4263,
+   "month_only_pct_of_typed": 33.006
+  },
+  "2017": {
+   "n_typed": 19728,
+   "n_dayprec": 19216,
+   "day1_n": 4244,
+   "day1_pct": 22.086,
+   "day1_wilson95": [
+    21.505,
+    22.678
+   ],
+   "lastday_pct": 3.133,
+   "month_only_n": 512,
+   "month_only_pct_of_typed": 2.595
+  },
+  "2018": {
+   "n_typed": 21187,
+   "n_dayprec": 21187,
+   "day1_n": 4652,
+   "day1_pct": 21.957,
+   "day1_wilson95": [
+    21.405,
+    22.519
+   ],
+   "lastday_pct": 2.903,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "2019": {
+   "n_typed": 21862,
+   "n_dayprec": 21862,
+   "day1_n": 4806,
+   "day1_pct": 21.983,
+   "day1_wilson95": [
+    21.439,
+    22.537
+   ],
+   "lastday_pct": 2.978,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "2020": {
+   "n_typed": 21126,
+   "n_dayprec": 21126,
+   "day1_n": 4264,
+   "day1_pct": 20.184,
+   "day1_wilson95": [
+    19.648,
+    20.73
+   ],
+   "lastday_pct": 2.973,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "2021": {
+   "n_typed": 25584,
+   "n_dayprec": 25584,
+   "day1_n": 5701,
+   "day1_pct": 22.283,
+   "day1_wilson95": [
+    21.778,
+    22.798
+   ],
+   "lastday_pct": 2.924,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "2022": {
+   "n_typed": 25153,
+   "n_dayprec": 25151,
+   "day1_n": 5691,
+   "day1_pct": 22.627,
+   "day1_wilson95": [
+    22.114,
+    23.149
+   ],
+   "lastday_pct": 3.244,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 0.008
+  },
+  "2023": {
+   "n_typed": 26082,
+   "n_dayprec": 26081,
+   "day1_n": 5943,
+   "day1_pct": 22.787,
+   "day1_wilson95": [
+    22.282,
+    23.3
+   ],
+   "lastday_pct": 3.182,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 0.004
+  },
+  "2024": {
+   "n_typed": 25857,
+   "n_dayprec": 25857,
+   "day1_n": 5555,
+   "day1_pct": 21.484,
+   "day1_wilson95": [
+    20.987,
+    21.988
+   ],
+   "lastday_pct": 3.094,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "2025": {
+   "n_typed": 25137,
+   "n_dayprec": 25137,
+   "day1_n": 4946,
+   "day1_pct": 19.676,
+   "day1_wilson95": [
+    19.189,
+    20.172
+   ],
+   "lastday_pct": 3.151,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "2026": {
+   "n_typed": 17997,
+   "n_dayprec": 17997,
+   "day1_n": 3027,
+   "day1_pct": 16.819,
+   "day1_wilson95": [
+    16.28,
+    17.373
+   ],
+   "lastday_pct": 3.017,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  }
+ },
+ "start_ACTUAL_interv_sponsor_x_era": {
+  "FED|2005-09": {
+   "n_typed": 70,
+   "n_dayprec": 44,
+   "day1_n": 19,
+   "day1_pct": 43.182,
+   "day1_wilson95": [
+    29.683,
+    57.776
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 26,
+   "month_only_pct_of_typed": 37.143
+  },
+  "FED|2010-14": {
+   "n_typed": 271,
+   "n_dayprec": 231,
+   "day1_n": 104,
+   "day1_pct": 45.022,
+   "day1_wilson95": [
+    38.739,
+    51.467
+   ],
+   "lastday_pct": 5.628,
+   "month_only_n": 40,
+   "month_only_pct_of_typed": 14.76
+  },
+  "FED|2015-19": {
+   "n_typed": 842,
+   "n_dayprec": 777,
+   "day1_n": 266,
+   "day1_pct": 34.234,
+   "day1_wilson95": [
+    30.983,
+    37.641
+   ],
+   "lastday_pct": 2.059,
+   "month_only_n": 65,
+   "month_only_pct_of_typed": 7.72
+  },
+  "FED|2020-22": {
+   "n_typed": 497,
+   "n_dayprec": 497,
+   "day1_n": 149,
+   "day1_pct": 29.98,
+   "day1_wilson95": [
+    26.118,
+    34.149
+   ],
+   "lastday_pct": 1.408,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "FED|2023-26": {
+   "n_typed": 509,
+   "n_dayprec": 509,
+   "day1_n": 167,
+   "day1_pct": 32.809,
+   "day1_wilson95": [
+    28.873,
+    37.004
+   ],
+   "lastday_pct": 4.912,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "FED|<=2004": {
+   "n_typed": 12,
+   "n_dayprec": 6,
+   "day1_n": 2,
+   "day1_pct": 33.333,
+   "day1_wilson95": [
+    9.677,
+    70.001
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 6,
+   "month_only_pct_of_typed": 50.0
+  },
+  "INDIV|2005-09": {
+   "n_typed": 2,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 100.0
+  },
+  "INDIV|2010-14": {
+   "n_typed": 11,
+   "n_dayprec": 5,
+   "day1_n": 2,
+   "day1_pct": 40.0,
+   "day1_wilson95": [
+    11.762,
+    76.928
+   ],
+   "lastday_pct": 20.0,
+   "month_only_n": 6,
+   "month_only_pct_of_typed": 54.545
+  },
+  "INDIV|2015-19": {
+   "n_typed": 53,
+   "n_dayprec": 46,
+   "day1_n": 14,
+   "day1_pct": 30.435,
+   "day1_wilson95": [
+    19.08,
+    44.806
+   ],
+   "lastday_pct": 10.87,
+   "month_only_n": 7,
+   "month_only_pct_of_typed": 13.208
+  },
+  "INDIV|2020-22": {
+   "n_typed": 15,
+   "n_dayprec": 15,
+   "day1_n": 4,
+   "day1_pct": 26.667,
+   "day1_wilson95": [
+    10.897,
+    51.95
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "INDIV|2023-26": {
+   "n_typed": 5,
+   "n_dayprec": 5,
+   "day1_n": 2,
+   "day1_pct": 40.0,
+   "day1_wilson95": [
+    11.762,
+    76.928
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "INDIV|<=2004": {
+   "n_typed": 1,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 100.0
+  },
+  "INDUSTRY|2005-09": {
+   "n_typed": 2332,
+   "n_dayprec": 2084,
+   "day1_n": 305,
+   "day1_pct": 14.635,
+   "day1_wilson95": [
+    13.183,
+    16.218
+   ],
+   "lastday_pct": 8.829,
+   "month_only_n": 248,
+   "month_only_pct_of_typed": 10.635
+  },
+  "INDUSTRY|2010-14": {
+   "n_typed": 5637,
+   "n_dayprec": 4735,
+   "day1_n": 354,
+   "day1_pct": 7.476,
+   "day1_wilson95": [
+    6.761,
+    8.26
+   ],
+   "lastday_pct": 7.497,
+   "month_only_n": 902,
+   "month_only_pct_of_typed": 16.001
+  },
+  "INDUSTRY|2015-19": {
+   "n_typed": 19452,
+   "n_dayprec": 18140,
+   "day1_n": 1210,
+   "day1_pct": 6.67,
+   "day1_wilson95": [
+    6.316,
+    7.043
+   ],
+   "lastday_pct": 4.223,
+   "month_only_n": 1312,
+   "month_only_pct_of_typed": 6.745
+  },
+  "INDUSTRY|2020-22": {
+   "n_typed": 16376,
+   "n_dayprec": 16376,
+   "day1_n": 1164,
+   "day1_pct": 7.108,
+   "day1_wilson95": [
+    6.724,
+    7.512
+   ],
+   "lastday_pct": 4.152,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "INDUSTRY|2023-26": {
+   "n_typed": 19795,
+   "n_dayprec": 19795,
+   "day1_n": 1136,
+   "day1_pct": 5.739,
+   "day1_wilson95": [
+    5.423,
+    6.071
+   ],
+   "lastday_pct": 3.875,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "INDUSTRY|<=2004": {
+   "n_typed": 608,
+   "n_dayprec": 553,
+   "day1_n": 152,
+   "day1_pct": 27.486,
+   "day1_wilson95": [
+    23.93,
+    31.353
+   ],
+   "lastday_pct": 8.318,
+   "month_only_n": 55,
+   "month_only_pct_of_typed": 9.046
+  },
+  "NETWORK|2005-09": {
+   "n_typed": 129,
+   "n_dayprec": 115,
+   "day1_n": 4,
+   "day1_pct": 3.478,
+   "day1_wilson95": [
+    1.361,
+    8.603
+   ],
+   "lastday_pct": 2.609,
+   "month_only_n": 14,
+   "month_only_pct_of_typed": 10.853
+  },
+  "NETWORK|2010-14": {
+   "n_typed": 217,
+   "n_dayprec": 161,
+   "day1_n": 18,
+   "day1_pct": 11.18,
+   "day1_wilson95": [
+    7.19,
+    16.98
+   ],
+   "lastday_pct": 2.484,
+   "month_only_n": 56,
+   "month_only_pct_of_typed": 25.806
+  },
+  "NETWORK|2015-19": {
+   "n_typed": 465,
+   "n_dayprec": 427,
+   "day1_n": 67,
+   "day1_pct": 15.691,
+   "day1_wilson95": [
+    12.549,
+    19.445
+   ],
+   "lastday_pct": 3.747,
+   "month_only_n": 38,
+   "month_only_pct_of_typed": 8.172
+  },
+  "NETWORK|2020-22": {
+   "n_typed": 384,
+   "n_dayprec": 384,
+   "day1_n": 66,
+   "day1_pct": 17.188,
+   "day1_wilson95": [
+    13.744,
+    21.281
+   ],
+   "lastday_pct": 3.125,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "NETWORK|2023-26": {
+   "n_typed": 484,
+   "n_dayprec": 484,
+   "day1_n": 72,
+   "day1_pct": 14.876,
+   "day1_wilson95": [
+    11.983,
+    18.322
+   ],
+   "lastday_pct": 2.893,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "NETWORK|<=2004": {
+   "n_typed": 190,
+   "n_dayprec": 173,
+   "day1_n": 10,
+   "day1_pct": 5.78,
+   "day1_wilson95": [
+    3.17,
+    10.312
+   ],
+   "lastday_pct": 4.046,
+   "month_only_n": 17,
+   "month_only_pct_of_typed": 8.947
+  },
+  "NIH|2005-09": {
+   "n_typed": 208,
+   "n_dayprec": 178,
+   "day1_n": 8,
+   "day1_pct": 4.494,
+   "day1_wilson95": [
+    2.295,
+    8.617
+   ],
+   "lastday_pct": 4.494,
+   "month_only_n": 30,
+   "month_only_pct_of_typed": 14.423
+  },
+  "NIH|2010-14": {
+   "n_typed": 466,
+   "n_dayprec": 447,
+   "day1_n": 23,
+   "day1_pct": 5.145,
+   "day1_wilson95": [
+    3.453,
+    7.602
+   ],
+   "lastday_pct": 3.579,
+   "month_only_n": 19,
+   "month_only_pct_of_typed": 4.077
+  },
+  "NIH|2015-19": {
+   "n_typed": 800,
+   "n_dayprec": 790,
+   "day1_n": 31,
+   "day1_pct": 3.924,
+   "day1_wilson95": [
+    2.778,
+    5.516
+   ],
+   "lastday_pct": 3.924,
+   "month_only_n": 10,
+   "month_only_pct_of_typed": 1.25
+  },
+  "NIH|2020-22": {
+   "n_typed": 404,
+   "n_dayprec": 404,
+   "day1_n": 10,
+   "day1_pct": 2.475,
+   "day1_wilson95": [
+    1.35,
+    4.496
+   ],
+   "lastday_pct": 3.218,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "NIH|2023-26": {
+   "n_typed": 464,
+   "n_dayprec": 464,
+   "day1_n": 17,
+   "day1_pct": 3.664,
+   "day1_wilson95": [
+    2.3,
+    5.789
+   ],
+   "lastday_pct": 2.586,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "NIH|<=2004": {
+   "n_typed": 125,
+   "n_dayprec": 94,
+   "day1_n": 9,
+   "day1_pct": 9.574,
+   "day1_wilson95": [
+    5.119,
+    17.204
+   ],
+   "lastday_pct": 6.383,
+   "month_only_n": 31,
+   "month_only_pct_of_typed": 24.8
+  },
+  "OTHER_GOV|2005-09": {
+   "n_typed": 56,
+   "n_dayprec": 34,
+   "day1_n": 10,
+   "day1_pct": 29.412,
+   "day1_wilson95": [
+    16.835,
+    46.169
+   ],
+   "lastday_pct": 2.941,
+   "month_only_n": 22,
+   "month_only_pct_of_typed": 39.286
+  },
+  "OTHER_GOV|2010-14": {
+   "n_typed": 322,
+   "n_dayprec": 186,
+   "day1_n": 71,
+   "day1_pct": 38.172,
+   "day1_wilson95": [
+    31.497,
+    45.326
+   ],
+   "lastday_pct": 2.688,
+   "month_only_n": 136,
+   "month_only_pct_of_typed": 42.236
+  },
+  "OTHER_GOV|2015-19": {
+   "n_typed": 1917,
+   "n_dayprec": 1714,
+   "day1_n": 558,
+   "day1_pct": 32.555,
+   "day1_wilson95": [
+    30.378,
+    34.811
+   ],
+   "lastday_pct": 2.159,
+   "month_only_n": 203,
+   "month_only_pct_of_typed": 10.589
+  },
+  "OTHER_GOV|2020-22": {
+   "n_typed": 1709,
+   "n_dayprec": 1709,
+   "day1_n": 537,
+   "day1_pct": 31.422,
+   "day1_wilson95": [
+    29.265,
+    33.662
+   ],
+   "lastday_pct": 2.575,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "OTHER_GOV|2023-26": {
+   "n_typed": 2387,
+   "n_dayprec": 2387,
+   "day1_n": 686,
+   "day1_pct": 28.739,
+   "day1_wilson95": [
+    26.959,
+    30.587
+   ],
+   "lastday_pct": 2.556,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "OTHER_GOV|<=2004": {
+   "n_typed": 17,
+   "n_dayprec": 7,
+   "day1_n": 4,
+   "day1_pct": 57.143,
+   "day1_wilson95": [
+    25.046,
+    84.178
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 10,
+   "month_only_pct_of_typed": 58.824
+  },
+  "OTHER|2005-09": {
+   "n_typed": 2486,
+   "n_dayprec": 1272,
+   "day1_n": 301,
+   "day1_pct": 23.664,
+   "day1_wilson95": [
+    21.409,
+    26.076
+   ],
+   "lastday_pct": 1.965,
+   "month_only_n": 1214,
+   "month_only_pct_of_typed": 48.833
+  },
+  "OTHER|2010-14": {
+   "n_typed": 11113,
+   "n_dayprec": 6049,
+   "day1_n": 1492,
+   "day1_pct": 24.665,
+   "day1_wilson95": [
+    23.595,
+    25.767
+   ],
+   "lastday_pct": 2.347,
+   "month_only_n": 5064,
+   "month_only_pct_of_typed": 45.568
+  },
+  "OTHER|2015-19": {
+   "n_typed": 61186,
+   "n_dayprec": 54904,
+   "day1_n": 14803,
+   "day1_pct": 26.962,
+   "day1_wilson95": [
+    26.592,
+    27.334
+   ],
+   "lastday_pct": 2.768,
+   "month_only_n": 6282,
+   "month_only_pct_of_typed": 10.267
+  },
+  "OTHER|2020-22": {
+   "n_typed": 52471,
+   "n_dayprec": 52469,
+   "day1_n": 13724,
+   "day1_pct": 26.156,
+   "day1_wilson95": [
+    25.782,
+    26.534
+   ],
+   "lastday_pct": 2.737,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 0.004
+  },
+  "OTHER|2023-26": {
+   "n_typed": 71425,
+   "n_dayprec": 71424,
+   "day1_n": 17390,
+   "day1_pct": 24.348,
+   "day1_wilson95": [
+    24.034,
+    24.664
+   ],
+   "lastday_pct": 2.921,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 0.001
+  },
+  "OTHER|<=2004": {
+   "n_typed": 917,
+   "n_dayprec": 509,
+   "day1_n": 133,
+   "day1_pct": 26.13,
+   "day1_wilson95": [
+    22.502,
+    30.115
+   ],
+   "lastday_pct": 3.536,
+   "month_only_n": 408,
+   "month_only_pct_of_typed": 44.493
+  },
+  "UNKNOWN|2005-09": {
+   "n_typed": 3,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 3,
+   "month_only_pct_of_typed": 100.0
+  },
+  "UNKNOWN|2010-14": {
+   "n_typed": 2,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 100.0
+  },
+  "UNKNOWN|2015-19": {
+   "n_typed": 16,
+   "n_dayprec": 16,
+   "day1_n": 2,
+   "day1_pct": 12.5,
+   "day1_wilson95": [
+    3.498,
+    36.023
+   ],
+   "lastday_pct": 6.25,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "UNKNOWN|2020-22": {
+   "n_typed": 7,
+   "n_dayprec": 7,
+   "day1_n": 2,
+   "day1_pct": 28.571,
+   "day1_wilson95": [
+    8.222,
+    64.107
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  },
+  "UNKNOWN|2023-26": {
+   "n_typed": 4,
+   "n_dayprec": 4,
+   "day1_n": 1,
+   "day1_pct": 25.0,
+   "day1_wilson95": [
+    4.559,
+    69.936
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  }
+ },
+ "start_ACTUAL_obs_by_sponsor": {
+  "FED": {
+   "n_typed": 258,
+   "n_dayprec": 226,
+   "day1_n": 92,
+   "day1_pct": 40.708,
+   "day1_wilson95": [
+    34.51,
+    47.217
+   ],
+   "lastday_pct": 4.425,
+   "month_only_n": 32,
+   "month_only_pct_of_typed": 12.403
+  },
+  "INDIV": {
+   "n_typed": 30,
+   "n_dayprec": 25,
+   "day1_n": 12,
+   "day1_pct": 48.0,
+   "day1_wilson95": [
+    30.031,
+    66.501
+   ],
+   "lastday_pct": 4.0,
+   "month_only_n": 5,
+   "month_only_pct_of_typed": 16.667
+  },
+  "INDUSTRY": {
+   "n_typed": 11571,
+   "n_dayprec": 11020,
+   "day1_n": 1248,
+   "day1_pct": 11.325,
+   "day1_wilson95": [
+    10.747,
+    11.93
+   ],
+   "lastday_pct": 5.544,
+   "month_only_n": 551,
+   "month_only_pct_of_typed": 4.762
+  },
+  "NETWORK": {
+   "n_typed": 827,
+   "n_dayprec": 750,
+   "day1_n": 170,
+   "day1_pct": 22.667,
+   "day1_wilson95": [
+    19.814,
+    25.798
+   ],
+   "lastday_pct": 2.4,
+   "month_only_n": 77,
+   "month_only_pct_of_typed": 9.311
+  },
+  "NIH": {
+   "n_typed": 1198,
+   "n_dayprec": 1184,
+   "day1_n": 90,
+   "day1_pct": 7.601,
+   "day1_wilson95": [
+    6.225,
+    9.252
+   ],
+   "lastday_pct": 3.463,
+   "month_only_n": 14,
+   "month_only_pct_of_typed": 1.169
+  },
+  "OTHER": {
+   "n_typed": 74144,
+   "n_dayprec": 69476,
+   "day1_n": 25285,
+   "day1_pct": 36.394,
+   "day1_wilson95": [
+    36.037,
+    36.752
+   ],
+   "lastday_pct": 2.656,
+   "month_only_n": 4668,
+   "month_only_pct_of_typed": 6.296
+  },
+  "OTHER_GOV": {
+   "n_typed": 3241,
+   "n_dayprec": 3096,
+   "day1_n": 1164,
+   "day1_pct": 37.597,
+   "day1_wilson95": [
+    35.907,
+    39.317
+   ],
+   "lastday_pct": 2.003,
+   "month_only_n": 145,
+   "month_only_pct_of_typed": 4.474
+  },
+  "UNKNOWN": {
+   "n_typed": 6,
+   "n_dayprec": 6,
+   "day1_n": 2,
+   "day1_pct": 33.333,
+   "day1_wilson95": [
+    9.677,
+    70.001
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 0,
+   "month_only_pct_of_typed": 0.0
+  }
+ },
+ "start_ESTIMATED_interv_by_era_start": {
+  "2005-09": {
+   "n_typed": 48,
+   "n_dayprec": 11,
+   "day1_n": 6,
+   "day1_pct": 54.545,
+   "day1_wilson95": [
+    28.009,
+    78.729
+   ],
+   "lastday_pct": 9.091,
+   "month_only_n": 37,
+   "month_only_pct_of_typed": 77.083
+  },
+  "2010-14": {
+   "n_typed": 109,
+   "n_dayprec": 26,
+   "day1_n": 7,
+   "day1_pct": 26.923,
+   "day1_wilson95": [
+    13.704,
+    46.083
+   ],
+   "lastday_pct": 15.385,
+   "month_only_n": 83,
+   "month_only_pct_of_typed": 76.147
+  },
+  "2015-19": {
+   "n_typed": 4903,
+   "n_dayprec": 2894,
+   "day1_n": 1533,
+   "day1_pct": 52.972,
+   "day1_wilson95": [
+    51.15,
+    54.785
+   ],
+   "lastday_pct": 5.01,
+   "month_only_n": 2009,
+   "month_only_pct_of_typed": 40.975
+  },
+  "2020-22": {
+   "n_typed": 8328,
+   "n_dayprec": 5515,
+   "day1_n": 2852,
+   "day1_pct": 51.714,
+   "day1_wilson95": [
+    50.394,
+    53.031
+   ],
+   "lastday_pct": 6.419,
+   "month_only_n": 2813,
+   "month_only_pct_of_typed": 33.778
+  },
+  "2023-26": {
+   "n_typed": 29922,
+   "n_dayprec": 21565,
+   "day1_n": 9557,
+   "day1_pct": 44.317,
+   "day1_wilson95": [
+    43.655,
+    44.981
+   ],
+   "lastday_pct": 7.234,
+   "month_only_n": 8357,
+   "month_only_pct_of_typed": 27.929
+  },
+  "<=2004": {
+   "n_typed": 2,
+   "n_dayprec": 0,
+   "day1_n": 0,
+   "day1_pct": null,
+   "day1_wilson95": [
+    null,
+    null
+   ],
+   "lastday_pct": null,
+   "month_only_n": 2,
+   "month_only_pct_of_typed": 100.0
+  },
+  ">=2027": {
+   "n_typed": 4057,
+   "n_dayprec": 2650,
+   "day1_n": 1588,
+   "day1_pct": 59.925,
+   "day1_wilson95": [
+    58.046,
+    61.775
+   ],
+   "lastday_pct": 4.755,
+   "month_only_n": 1407,
+   "month_only_pct_of_typed": 34.681
+  }
+ },
+ "start_ESTIMATED_interv_by_sponsor": {
+  "FED": {
+   "n_typed": 210,
+   "n_dayprec": 163,
+   "day1_n": 113,
+   "day1_pct": 69.325,
+   "day1_wilson95": [
+    61.869,
+    75.892
+   ],
+   "lastday_pct": 3.681,
+   "month_only_n": 47,
+   "month_only_pct_of_typed": 22.381
+  },
+  "INDIV": {
+   "n_typed": 14,
+   "n_dayprec": 10,
+   "day1_n": 6,
+   "day1_pct": 60.0,
+   "day1_wilson95": [
+    31.267,
+    83.182
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 4,
+   "month_only_pct_of_typed": 28.571
+  },
+  "INDUSTRY": {
+   "n_typed": 6362,
+   "n_dayprec": 3797,
+   "day1_n": 1030,
+   "day1_pct": 27.127,
+   "day1_wilson95": [
+    25.736,
+    28.563
+   ],
+   "lastday_pct": 14.064,
+   "month_only_n": 2565,
+   "month_only_pct_of_typed": 40.318
+  },
+  "NETWORK": {
+   "n_typed": 213,
+   "n_dayprec": 150,
+   "day1_n": 60,
+   "day1_pct": 40.0,
+   "day1_wilson95": [
+    32.504,
+    47.995
+   ],
+   "lastday_pct": 6.667,
+   "month_only_n": 63,
+   "month_only_pct_of_typed": 29.577
+  },
+  "NIH": {
+   "n_typed": 127,
+   "n_dayprec": 124,
+   "day1_n": 12,
+   "day1_pct": 9.677,
+   "day1_wilson95": [
+    5.623,
+    16.155
+   ],
+   "lastday_pct": 7.258,
+   "month_only_n": 3,
+   "month_only_pct_of_typed": 2.362
+  },
+  "OTHER": {
+   "n_typed": 38942,
+   "n_dayprec": 27372,
+   "day1_n": 13801,
+   "day1_pct": 50.42,
+   "day1_wilson95": [
+    49.828,
+    51.012
+   ],
+   "lastday_pct": 5.743,
+   "month_only_n": 11570,
+   "month_only_pct_of_typed": 29.711
+  },
+  "OTHER_GOV": {
+   "n_typed": 1493,
+   "n_dayprec": 1038,
+   "day1_n": 518,
+   "day1_pct": 49.904,
+   "day1_wilson95": [
+    46.868,
+    52.94
+   ],
+   "lastday_pct": 5.684,
+   "month_only_n": 455,
+   "month_only_pct_of_typed": 30.476
+  },
+  "UNKNOWN": {
+   "n_typed": 8,
+   "n_dayprec": 7,
+   "day1_n": 3,
+   "day1_pct": 42.857,
+   "day1_wilson95": [
+    15.822,
+    74.954
+   ],
+   "lastday_pct": 0.0,
+   "month_only_n": 1,
+   "month_only_pct_of_typed": 12.5
+  }
+ },
+ "weekday_start_ACTUAL_interv": {
+  "n_dayprec": 260630,
+  "day1_pct_when_1st_weekend": 18.736,
+  "n_1st_weekend": 73061,
+  "day1_pct_when_1st_weekday": 22.077,
+  "n_1st_weekday": 187569,
+  "weekend_share_days2_28_pct": 8.101,
+  "jan1_pct_of_jan_when_jan1_weekend": 27.302,
+  "n_jan_jan1_weekend": 7058,
+  "jan1_pct_of_jan_when_jan1_weekday": 25.786,
+  "n_jan_jan1_weekday": 19313,
+  "day1_pct_by_month": {
+   "1": 26.192,
+   "2": 19.987,
+   "3": 20.797,
+   "4": 20.919,
+   "5": 18.754,
+   "6": 22.108,
+   "7": 21.411,
+   "8": 21.033,
+   "9": 22.618,
+   "10": 20.337,
+   "11": 18.021,
+   "12": 20.114
+  }
+ },
+ "weekday_start_ACTUAL_all": {
+  "n_dayprec": 346413,
+  "day1_pct_when_1st_weekend": 21.887,
+  "n_1st_weekend": 97131,
+  "day1_pct_when_1st_weekday": 24.833,
+  "n_1st_weekday": 249282,
+  "weekend_share_days2_28_pct": 8.35,
+  "jan1_pct_of_jan_when_jan1_weekend": 36.371,
+  "n_jan_jan1_weekend": 10426,
+  "jan1_pct_of_jan_when_jan1_weekday": 33.981,
+  "n_jan_jan1_weekday": 28339,
+  "day1_pct_by_month": {
+   "1": 34.624,
+   "2": 21.693,
+   "3": 22.83,
+   "4": 22.952,
+   "5": 20.628,
+   "6": 24.658,
+   "7": 23.94,
+   "8": 22.929,
+   "9": 25.144,
+   "10": 22.314,
+   "11": 19.87,
+   "12": 22.11
+  }
+ },
+ "weekday_pcd_ACTUAL_interv": {
+  "n_dayprec": 181586,
+  "day1_pct_when_1st_weekend": 10.99,
+  "n_1st_weekend": 52301,
+  "day1_pct_when_1st_weekday": 12.321,
+  "n_1st_weekday": 129285,
+  "weekend_share_days2_28_pct": 11.973,
+  "jan1_pct_of_jan_when_jan1_weekend": 12.088,
+  "n_jan_jan1_weekend": 3797,
+  "jan1_pct_of_jan_when_jan1_weekday": 12.215,
+  "n_jan_jan1_weekday": 10168,
+  "day1_pct_by_month": {
+   "1": 12.18,
+   "2": 11.811,
+   "3": 11.836,
+   "4": 12.127,
+   "5": 11.073,
+   "6": 13.165,
+   "7": 13.377,
+   "8": 11.671,
+   "9": 12.622,
+   "10": 11.663,
+   "11": 10.995,
+   "12": 10.893
+  }
+ },
+ "weekday_completion_ACTUAL_interv": {
+  "n_dayprec": 173326,
+  "day1_pct_when_1st_weekend": 10.069,
+  "n_1st_weekend": 50183,
+  "day1_pct_when_1st_weekday": 11.521,
+  "n_1st_weekday": 123143,
+  "weekend_share_days2_28_pct": 11.302,
+  "jan1_pct_of_jan_when_jan1_weekend": 10.551,
+  "n_jan_jan1_weekend": 3649,
+  "jan1_pct_of_jan_when_jan1_weekday": 10.53,
+  "n_jan_jan1_weekday": 9839,
+  "day1_pct_by_month": {
+   "1": 10.535,
+   "2": 11.337,
+   "3": 11.466,
+   "4": 10.993,
+   "5": 10.548,
+   "6": 11.855,
+   "7": 12.28,
+   "8": 11.107,
+   "9": 11.677,
+   "10": 11.197,
+   "11": 10.014,
+   "12": 10.324
+  }
+ },
+ "flip_interv_post": {
+  "n_actual_dayprec_with_post": 260630,
+  "day1_n": 55099,
+  "flip_zone_n": 5232,
+  "flip_pct_of_actual_dayprec": 2.007,
+  "flip_pct_of_day1": 9.496,
+  "same_month_cohort_n": 41114,
+  "flip_uniform_expected_n": 1340.8,
+  "flip_excess_n": 3891.2,
+  "flip_excess_pct_of_actual_dayprec": 1.493,
+  "recorded_order": {
+   "start_before_post": 127728,
+   "start_equals_post": 2639,
+   "start_after_post": 130263
+  },
+  "recorded_prospective_pct": 50.993,
+  "month_only_actual_n": 16232,
+  "month_only_post_same_month_n": 2791,
+  "month_only_ambiguous_pct_of_month_only": 17.194
+ },
+ "flip_all_post": {
+  "n_actual_dayprec_with_post": 346413,
+  "day1_n": 83162,
+  "flip_zone_n": 7530,
+  "flip_pct_of_actual_dayprec": 2.174,
+  "flip_pct_of_day1": 9.055,
+  "same_month_cohort_n": 52937,
+  "flip_uniform_expected_n": 1726.4,
+  "flip_excess_n": 5803.6,
+  "flip_excess_pct_of_actual_dayprec": 1.675,
+  "recorded_order": {
+   "start_before_post": 186506,
+   "start_equals_post": 3370,
+   "start_after_post": 156537
+  },
+  "recorded_prospective_pct": 46.161,
+  "month_only_actual_n": 21724,
+  "month_only_post_same_month_n": 3499,
+  "month_only_ambiguous_pct_of_month_only": 16.107
+ },
+ "flip_obs_post": {
+  "n_actual_dayprec_with_post": 85783,
+  "day1_n": 28063,
+  "flip_zone_n": 2298,
+  "flip_pct_of_actual_dayprec": 2.679,
+  "flip_pct_of_day1": 8.189,
+  "same_month_cohort_n": 11823,
+  "flip_uniform_expected_n": 385.6,
+  "flip_excess_n": 1912.4,
+  "flip_excess_pct_of_actual_dayprec": 2.229,
+  "recorded_order": {
+   "start_before_post": 58778,
+   "start_equals_post": 731,
+   "start_after_post": 26274
+  },
+  "recorded_prospective_pct": 31.481,
+  "month_only_actual_n": 5492,
+  "month_only_post_same_month_n": 708,
+  "month_only_ambiguous_pct_of_month_only": 12.891
+ },
+ "flip_interv_submit": {
+  "n_actual_dayprec_with_post": 260630,
+  "day1_n": 55099,
+  "flip_zone_n": 4765,
+  "flip_pct_of_actual_dayprec": 1.828,
+  "flip_pct_of_day1": 8.648,
+  "same_month_cohort_n": 39317,
+  "flip_uniform_expected_n": 1282.2,
+  "flip_excess_n": 3482.8,
+  "flip_excess_pct_of_actual_dayprec": 1.336,
+  "recorded_order": {
+   "start_before_post": 104855,
+   "start_equals_post": 4246,
+   "start_after_post": 151529
+  },
+  "recorded_prospective_pct": 59.769,
+  "month_only_actual_n": 16232,
+  "month_only_post_same_month_n": 2833,
+  "month_only_ambiguous_pct_of_month_only": 17.453
+ },
+ "flip_interv_by_sponsor": {
+  "INDUSTRY": {
+   "n_actual_dayprec_with_post": 61683,
+   "day1_n": 4321,
+   "flip_zone_n": 598,
+   "flip_pct_of_actual_dayprec": 0.969,
+   "flip_pct_of_day1": 13.839,
+   "same_month_cohort_n": 12940,
+   "flip_uniform_expected_n": 421.8,
+   "flip_excess_n": 176.2,
+   "flip_excess_pct_of_actual_dayprec": 0.286,
+   "recorded_order": {
+    "start_before_post": 24472,
+    "start_equals_post": 747,
+    "start_after_post": 36464
+   },
+   "recorded_prospective_pct": 60.326,
+   "month_only_actual_n": 2517,
+   "month_only_post_same_month_n": 548,
+   "month_only_ambiguous_pct_of_month_only": 21.772
+  },
+  "OTHER": {
+   "n_actual_dayprec_with_post": 186627,
+   "day1_n": 47843,
+   "flip_zone_n": 4424,
+   "flip_pct_of_actual_dayprec": 2.371,
+   "flip_pct_of_day1": 9.247,
+   "same_month_cohort_n": 26641,
+   "flip_uniform_expected_n": 869.1,
+   "flip_excess_n": 3554.9,
+   "flip_excess_pct_of_actual_dayprec": 1.905,
+   "recorded_order": {
+    "start_before_post": 97810,
+    "start_equals_post": 1782,
+    "start_after_post": 87035
+   },
+   "recorded_prospective_pct": 47.591,
+   "month_only_actual_n": 12971,
+   "month_only_post_same_month_n": 2137,
+   "month_only_ambiguous_pct_of_month_only": 16.475
+  },
+  "OTHER_GOV": {
+   "n_actual_dayprec_with_post": 6037,
+   "day1_n": 1866,
+   "flip_zone_n": 148,
+   "flip_pct_of_actual_dayprec": 2.452,
+   "flip_pct_of_day1": 7.931,
+   "same_month_cohort_n": 939,
+   "flip_uniform_expected_n": 30.6,
+   "flip_excess_n": 117.4,
+   "flip_excess_pct_of_actual_dayprec": 1.944,
+   "recorded_order": {
+    "start_before_post": 3789,
+    "start_equals_post": 70,
+    "start_after_post": 2178
+   },
+   "recorded_prospective_pct": 37.237,
+   "month_only_actual_n": 371,
+   "month_only_post_same_month_n": 53,
+   "month_only_ambiguous_pct_of_month_only": 14.286
+  },
+  "FED": {
+   "n_actual_dayprec_with_post": 2064,
+   "day1_n": 707,
+   "flip_zone_n": 39,
+   "flip_pct_of_actual_dayprec": 1.89,
+   "flip_pct_of_day1": 5.516,
+   "same_month_cohort_n": 152,
+   "flip_uniform_expected_n": 4.9,
+   "flip_excess_n": 34.1,
+   "flip_excess_pct_of_actual_dayprec": 1.65,
+   "recorded_order": {
+    "start_before_post": 529,
+    "start_equals_post": 7,
+    "start_after_post": 1528
+   },
+   "recorded_prospective_pct": 74.37,
+   "month_only_actual_n": 137,
+   "month_only_post_same_month_n": 21,
+   "month_only_ambiguous_pct_of_month_only": 15.328
+  }
+ },
+ "flip_interv_by_era_start": {
+  "<=2004": {
+   "n_actual_dayprec_with_post": 1342,
+   "day1_n": 310,
+   "flip_zone_n": 8,
+   "flip_pct_of_actual_dayprec": 0.596,
+   "flip_pct_of_day1": 2.581,
+   "same_month_cohort_n": 41,
+   "flip_uniform_expected_n": 1.3,
+   "flip_excess_n": 6.7,
+   "flip_excess_pct_of_actual_dayprec": 0.497,
+   "recorded_order": {
+    "start_before_post": 1249,
+    "start_equals_post": 2,
+    "start_after_post": 91
+   },
+   "recorded_prospective_pct": 6.93,
+   "month_only_actual_n": 528,
+   "month_only_post_same_month_n": 9,
+   "month_only_ambiguous_pct_of_month_only": 1.705
+  },
+  "2005-09": {
+   "n_actual_dayprec_with_post": 3727,
+   "day1_n": 647,
+   "flip_zone_n": 72,
+   "flip_pct_of_actual_dayprec": 1.932,
+   "flip_pct_of_day1": 11.128,
+   "same_month_cohort_n": 639,
+   "flip_uniform_expected_n": 20.8,
+   "flip_excess_n": 51.2,
+   "flip_excess_pct_of_actual_dayprec": 1.373,
+   "recorded_order": {
+    "start_before_post": 2333,
+    "start_equals_post": 37,
+    "start_after_post": 1357
+   },
+   "recorded_prospective_pct": 37.403,
+   "month_only_actual_n": 1559,
+   "month_only_post_same_month_n": 238,
+   "month_only_ambiguous_pct_of_month_only": 15.266
+  },
+  "2010-14": {
+   "n_actual_dayprec_with_post": 11814,
+   "day1_n": 2064,
+   "flip_zone_n": 202,
+   "flip_pct_of_actual_dayprec": 1.71,
+   "flip_pct_of_day1": 9.787,
+   "same_month_cohort_n": 1822,
+   "flip_uniform_expected_n": 59.3,
+   "flip_excess_n": 142.7,
+   "flip_excess_pct_of_actual_dayprec": 1.208,
+   "recorded_order": {
+    "start_before_post": 6024,
+    "start_equals_post": 102,
+    "start_after_post": 5688
+   },
+   "recorded_prospective_pct": 49.01,
+   "month_only_actual_n": 6225,
+   "month_only_post_same_month_n": 1085,
+   "month_only_ambiguous_pct_of_month_only": 17.43
+  },
+  "2015-19": {
+   "n_actual_dayprec_with_post": 76814,
+   "day1_n": 16951,
+   "flip_zone_n": 1429,
+   "flip_pct_of_actual_dayprec": 1.86,
+   "flip_pct_of_day1": 8.43,
+   "same_month_cohort_n": 11455,
+   "flip_uniform_expected_n": 373.7,
+   "flip_excess_n": 1055.3,
+   "flip_excess_pct_of_actual_dayprec": 1.374,
+   "recorded_order": {
+    "start_before_post": 38684,
+    "start_equals_post": 728,
+    "start_after_post": 37402
+   },
+   "recorded_prospective_pct": 49.639,
+   "month_only_actual_n": 7917,
+   "month_only_post_same_month_n": 1459,
+   "month_only_ambiguous_pct_of_month_only": 18.429
+  },
+  "2020-22": {
+   "n_actual_dayprec_with_post": 71861,
+   "day1_n": 15656,
+   "flip_zone_n": 1431,
+   "flip_pct_of_actual_dayprec": 1.991,
+   "flip_pct_of_day1": 9.14,
+   "same_month_cohort_n": 11073,
+   "flip_uniform_expected_n": 361.0,
+   "flip_excess_n": 1070.0,
+   "flip_excess_pct_of_actual_dayprec": 1.489,
+   "recorded_order": {
+    "start_before_post": 33780,
+    "start_equals_post": 697,
+    "start_after_post": 37384
+   },
+   "recorded_prospective_pct": 52.993,
+   "month_only_actual_n": 2,
+   "month_only_post_same_month_n": 0,
+   "month_only_ambiguous_pct_of_month_only": 0.0
+  },
+  "2023-26": {
+   "n_actual_dayprec_with_post": 95072,
+   "day1_n": 19471,
+   "flip_zone_n": 2090,
+   "flip_pct_of_actual_dayprec": 2.198,
+   "flip_pct_of_day1": 10.734,
+   "same_month_cohort_n": 16084,
+   "flip_uniform_expected_n": 524.7,
+   "flip_excess_n": 1565.3,
+   "flip_excess_pct_of_actual_dayprec": 1.646,
+   "recorded_order": {
+    "start_before_post": 45658,
+    "start_equals_post": 1073,
+    "start_after_post": 48341
+   },
+   "recorded_prospective_pct": 51.975,
+   "month_only_actual_n": 1,
+   "month_only_post_same_month_n": 0,
+   "month_only_ambiguous_pct_of_month_only": 0.0
+  }
+ },
+ "sensitivities": {
+  "completed_only": {
+   "n_typed": 157000,
+   "n_dayprec": 144577,
+   "day1_n": 31476,
+   "day1_pct": 21.771,
+   "day1_wilson95": [
+    21.559,
+    21.985
+   ],
+   "lastday_pct": 3.115,
+   "month_only_n": 12423,
+   "month_only_pct_of_typed": 7.913
+  },
+  "excl_unknown_status": {
+   "n_typed": 244278,
+   "n_dayprec": 229184,
+   "day1_n": 45653,
+   "day1_pct": 19.92,
+   "day1_wilson95": [
+    19.757,
+    20.084
+   ],
+   "lastday_pct": 3.262,
+   "month_only_n": 15094,
+   "month_only_pct_of_typed": 6.179
+  },
+  "excl_withdrawn": {
+   "n_typed": 273204,
+   "n_dayprec": 257392,
+   "day1_n": 54201,
+   "day1_pct": 21.058,
+   "day1_wilson95": [
+    20.901,
+    21.216
+   ],
+   "lastday_pct": 3.203,
+   "month_only_n": 15812,
+   "month_only_pct_of_typed": 5.788
+  },
+  "post_after_start_month_only": {
+   "n_typed": 113979,
+   "n_dayprec": 105948,
+   "day1_n": 29568,
+   "day1_pct": 27.908,
+   "day1_wilson95": [
+    27.639,
+    28.179
+   ],
+   "lastday_pct": 3.277,
+   "month_only_n": 8031,
+   "month_only_pct_of_typed": 7.046
+  },
+  "post_before_start_month_only": {
+   "n_typed": 117665,
+   "n_dayprec": 112255,
+   "day1_n": 20001,
+   "day1_pct": 17.817,
+   "day1_wilson95": [
+    17.595,
+    18.042
+   ],
+   "lastday_pct": 2.961,
+   "month_only_n": 5410,
+   "month_only_pct_of_typed": 4.598
+  },
+  "primary_all_interv": {
+   "n_typed": 276862,
+   "n_dayprec": 260630,
+   "day1_n": 55099,
+   "day1_pct": 21.141,
+   "day1_wilson95": [
+    20.984,
+    21.298
+   ],
+   "lastday_pct": 3.216,
+   "month_only_n": 16232,
+   "month_only_pct_of_typed": 5.863
+  },
+  "start_2000_2026": {
+   "n_typed": 276438,
+   "n_dayprec": 260324,
+   "day1_n": 55055,
+   "day1_pct": 21.149,
+   "day1_wilson95": [
+    20.992,
+    21.306
+   ],
+   "lastday_pct": 3.216,
+   "month_only_n": 16114,
+   "month_only_pct_of_typed": 5.829
+  },
+  "start_2015_2022_era": {
+   "n_typed": 156594,
+   "n_dayprec": 148675,
+   "day1_n": 32607,
+   "day1_pct": 21.932,
+   "day1_wilson95": [
+    21.722,
+    22.143
+   ],
+   "lastday_pct": 3.083,
+   "month_only_n": 7919,
+   "month_only_pct_of_typed": 5.057
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# Exact == pins only. Verified 2026-12-30 with Python 3.12.3;
+# direct pins exact, transitive deps unpinned.
+# code/01_fetch_and_analyze.py: requests (ClinicalTrials.gov API v2)
+# code/make_figures.py: matplotlib
+requests==2.31.0
+matplotlib==3.6.3
