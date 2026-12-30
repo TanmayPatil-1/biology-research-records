@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 119 Preliminary).
-# Version v0.80.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 120 Preliminary).
+# Version v0.81.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 119 are Preliminary (single-reading-abi
+  16 records are Settled and 120 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 119 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 120 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  135 records (134 analyses and one synthesis, draw-time-labels; 16 Settled, 119 Preliminary) by Tanmay
+  136 records (135 analyses and one synthesis, draw-time-labels; 16 Settled, 120 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 135 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 136 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.80.0"
+version: "v0.81.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1097,3 +1097,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-arm-title-join-cost"
     abstract: "Preliminary, 2026-12-30, version v0.79.0. In 80,410 ClinicalTrials.gov trials with posted results and both protocol arms and participant-flow groups (2026-12-30 snapshot), arm title sets matched flow title sets exactly in 36.5% as written and 60.5% after case/punctuation/spacing normalization; normalized-exact or same-count fuzzy (word-overlap ≥0.5) still left 25,607 (31.8%) unjoined by that procedure, including all 10,904 different-count trials where regrouping may be legitimate — failure of the stated procedure, not proof arms cannot be joined, and join-cost/missing-identifier only, never sponsor error or non-compliance. Set-exact-but-reordered trials (2,097; 4.3% of 48,672 set-exact same-count) would be misassigned by a positional join; modeled positional-join exposure ~7,826 (9.7%) using pooled AI-coded MATERIAL share 55/200 same-count mismatches (AI-vs-rule, same-count kappa 0.655, human second coder owed, MATERIAL includes title-indeterminable). No peer-reviewed wrong published number demonstrated; title inconsistency previously documented (Shi & Du 2024; Yazdani et al. 2025), census quantification search-bounded."
+  - type: generic
+    title: "BRFSS subjective cognitive decline: do not trend across the 2023 wording break (brfss-scd-wording-break/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/brfss-scd-wording-break"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.81.0. Also: BRFSS subjective cognitive decline (age 45+) jumped at the 2023 module wording revision: adjacent balanced 2022-2023 (8 jurisdictions) 11.00% to 17.67%, +6.68pp (SE 0.57), ratio 1.61; pooled era 2019-22 vs 2023-24 (39 jurisdictions) +5.79pp (SE 0.22), ratio 1.53; nine unchanged core items barely moved (placebo DiDs +5.88 to +7.48pp); DECIDE-positive among SCD-positive fell 51.67% to 43.16% (-8.51pp), consistent with milder cases captured. Measurement break, not a surge: do not trend or pool across 2022-2023 without an era indicator; no universal bridge factor (state jumps +3.50 to +8.61pp). Wording effect was predicted by a randomized split-sample experiment; no discovery claim. Mirror 2023 version files lack OH/OK/NY; canonical CDC rerun owed before Settled; 2024-2025 same-wording +3.20pp unexplained, do not trend either."

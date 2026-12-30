@@ -1,0 +1,112 @@
+{
+ "LLCP19V1.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2019%20Annual%20Survey%20Data/Data%20Information/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%201%20Data/LLCP19V1.XPT",
+  "bytes": 181885600,
+  "sha256": "ebe3836445e4b3969b9bc74caa10733a1beffb05f1588698e38c9a093a299869"
+ },
+ "LLCP19V2.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2019%20Annual%20Survey%20Data/Data%20Information/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%202%20Data/LLCP19V2.XPT",
+  "bytes": 119031840,
+  "sha256": "bd7abf9a0c2f59740ddecd0095321491542815f91970fa6e01f42f689b118ed0"
+ },
+ "LLCP19V3.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2019%20Annual%20Survey%20Data/Data%20Information/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%203%20Data/LLCP19V3.XPT",
+  "bytes": 28375680,
+  "sha256": "f7aaafeb07e01f4eb6f04e50b6c723e7fa9981b57948f363dc417e0d09759dc6"
+ },
+ "LLCP20V1.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2020%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%201%20Data/LLCP20V1.XPT",
+  "bytes": 101534080,
+  "sha256": "695c7e9e8aeec7fe8f432e3da5973785d2844a1f4c69ea133d164fe4f4b526bc"
+ },
+ "LLCP20V2.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2020%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%202%20Data/LLCP20V2.XPT",
+  "bytes": 100597520,
+  "sha256": "502d5e3c96fc4b94b6ef67efec53dde116396b6042dc705ca48dc632f7b4becf"
+ },
+ "LLCP20V3.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2020%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%203%20Data/LLCP20V3.XPT",
+  "bytes": 26063200,
+  "sha256": "6e1b73b4d3609e6f10e68204eb938e616aefa82c1eddf2a763da9d36fe9e034d"
+ },
+ "LLCP21V1.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2021%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%201%20Data/LLCP21V1.XPT",
+  "bytes": 159137600,
+  "sha256": "2408e9f37551f8cd5e0531335c9e5ea2429949ac3173899f25b8bc45e0d430fe"
+ },
+ "LLCP21V2.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2021%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%202%20Data/LLCP21V2.XPT",
+  "bytes": 100498560,
+  "sha256": "f3a15ee7ae97b7c218a19dce8d1bbcc9af0da716c1e093def170c61b8c243605"
+ },
+ "LLCP21V3.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2021%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%203%20Data/LLCP21V3.XPT",
+  "bytes": 56791120,
+  "sha256": "316acf72a09313345433a3142cabbe00d08062fe27c4cae5b8e4aaffda81823b"
+ },
+ "LLCP22V1.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2022%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%201%20Data/LLCP22V1.XPT",
+  "bytes": 149175678,
+  "sha256": "f34486394f5ddb377ed41470cd2ddbd930b50a20398ad21ddcb6582bb5ef96b4"
+ },
+ "LLCP22V2.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2022%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%202%20Data/LLCP22V2.XPT",
+  "bytes": 131023678,
+  "sha256": "b43fd338631cec506fcc7a26688610a096a22a4c28b9df35e0a4d9bf1629e2c1"
+ },
+ "LLCP22V3.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2022%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%203%20Data/LLCP22V3.XPT",
+  "bytes": 52278960,
+  "sha256": "ddcb73d79c83c376f7d9e3d30d53b1ae3d883b36a820effe39825566ad156d90"
+ },
+ "LLCP23V1.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2023%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%201%20Data/LLCP23V1.XPT",
+  "bytes": 78687678,
+  "sha256": "1cef633f3fe2fd5ac52192027fd5837352ae9e217e3005a166856a9b181c72cb"
+ },
+ "LLCP23V2.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2023%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%202%20Data/LLCP23V2.XPT",
+  "bytes": 72599678,
+  "sha256": "b6779b907ef28e9b61c6284097d4a7f3a9ff02c7291bd9998ce3e805b11fe415"
+ },
+ "LLCP23V3.XPT": {
+  "url": "https://topofire.dbs.umt.edu/public_data/federal_public_datasets/CDC%20Behavioral%20Risk%20Factor%20Surveillance%20System%20/2023%20Annual%20Survey%20Data/Data%20Files/The%20Combined%20Landline%20and%20Cellular%20Telephone%20Survey%20Multiple%20Questionnaire%20Version%20Data%e2%80%93includes%20Optional%20Modules/Version%203%20Data/LLCP23V3.XPT",
+  "bytes": 24823679,
+  "sha256": "b2a24fd3dc4b20006be63822e73dcc33222fa0869367395e3d48bdcbbbd6379d"
+ },
+ "brfss_2019.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2019/brfss_2019.parquet",
+  "bytes": 32618442,
+  "sha256": "bdff1093ad27be10dc9e32371bbaaefd510c0d32d203d235e02a217b7e564b55"
+ },
+ "brfss_2020.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2020/brfss_2020.parquet",
+  "bytes": 21434090,
+  "sha256": "dc4139ae9c0c0010e0971867ad7255013be1ad7d0e270ded447567c5aab1f5e2"
+ },
+ "brfss_2021.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2021/brfss_2021.parquet",
+  "bytes": 26033879,
+  "sha256": "cd57d48bcbca2a8d5572776100c67dbf3a29b80d81e5fbfa7e0235958779a7c7"
+ },
+ "brfss_2022.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2022/brfss_2022.parquet",
+  "bytes": 26280485,
+  "sha256": "303e456bc19183e9a06acbc66b78ea4f20d6c7554634df0218a7d0b6c35b27f8"
+ },
+ "brfss_2023.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2023/brfss_2023.parquet",
+  "bytes": 29077288,
+  "sha256": "128ef26a1c0a84e271e1e35e6584f3c7bfd7690c8cd7ba602313c0d738021ffe"
+ },
+ "brfss_2024.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2024/brfss_2024.parquet",
+  "bytes": 25575620,
+  "sha256": "00c40d2c741bc5594b5a146b433249dd02b30c4963c85a9133f35d91fc70829b"
+ },
+ "brfss_2025.parquet": {
+  "url": "https://github.com/muntasirmasum/brfssdata/releases/download/data-2025/brfss_2025.parquet",
+  "bytes": 20713241,
+  "sha256": "6cd8bd7137b69d15f3d08d8739a14f820df0af71d7d2b0eddeefa1eb50d754d7"
+ }
+}

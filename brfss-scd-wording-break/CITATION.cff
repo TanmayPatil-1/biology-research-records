@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it as below."
+title: "BRFSS subjective cognitive decline: do not trend across the 2023 wording break (brfss-scd-wording-break/) [Preliminary, not peer-reviewed; AI-assisted]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+year: 2026
+url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/brfss-scd-wording-break"
+abstract: "Preliminary, December 30, 2026. Adjacent balanced 2022 to 2023 SCD +6.68pp (SE 0.57), era pooled +5.79pp (SE 0.22); placebo DiDs +5.88 to +7.48pp; no universal bridge; do not trend across the 2023 wording break. Independent rerun exact on point estimates; canonical CDC rerun owed before Settled."

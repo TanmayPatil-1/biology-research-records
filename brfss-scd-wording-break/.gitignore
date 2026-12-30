@@ -1,0 +1,5 @@
+.scratch/
+__pycache__/
+*.part
+*.chunk*
+extract_*.parquet
