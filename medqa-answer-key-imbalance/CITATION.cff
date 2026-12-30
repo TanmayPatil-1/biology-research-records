@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+title: "MedQA (USMLE) answer-key imbalance: last-position deficit in every split, worst in the test split [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Exact answer-key census of MedQA USMLE (canonical release verified
+  2026-12-30; aggregates only, no questions redistributed): 4-option
+  test A27.7/B24.3/C27.2/D20.8 (n=1,273), train D23.4, dev D21.5,
+  pooled D23.0 (n=12,723); 5-option pooled E17.7. Released files show
+  order-preserving deletion carrying the E deficit into D, contrary
+  to the shuffle procedure stated by Jin et al. (unresolved provenance
+  discrepancy). No model evaluated; no published score shown wrong;
+  frontier impact small and sign-dependent. Preliminary, not peer
+  reviewed.

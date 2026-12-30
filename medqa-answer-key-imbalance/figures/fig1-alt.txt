@@ -1,0 +1,1 @@
+Grouped bar chart of correct-answer shares by option position in MedQA USMLE 4-option: test split A 27.7%, B 24.3%, C 27.2%, D 20.8%; all splits pooled A 25.7%, B 25.8%, C 25.6%, D 23.0%; dashed line at 25% even spread. D is below the line in both series. Preliminary, not peer reviewed.

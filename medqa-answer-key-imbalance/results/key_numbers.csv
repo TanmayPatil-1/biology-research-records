@@ -1,0 +1,8 @@
+quantity,n,A_pct,B_pct,C_pct,D_pct,note
+usmle_4option_train,10178,25.4,26.1,25.1,23.4,canonical verified 2026-12-30
+usmle_4option_dev,1272,25.9,24.8,27.7,21.5,canonical verified
+usmle_4option_test,1273,27.7,24.3,27.2,20.8,counts A353 B309 C346 D265; chi2 15.39 p 0.0015
+usmle_4option_pooled,12723,25.7,25.8,25.6,23.0,whole-dataset deficit; heterogeneity p 0.050
+usmle_5option_pooled_E,12723,,,,17.7,E share vs 20 even; test E 15.9 (202/1273)
+always_A_test,1273,27.7,,,,post-hoc max letter; uniform guessing expects 25
+always_D_test,1273,,,,20.8,-4.2 points vs uniform guessing

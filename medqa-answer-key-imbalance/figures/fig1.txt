@@ -1,0 +1,4 @@
+Correct-answer share by option position, MedQA USMLE 4-option (canonical census 2026-12-30)
+Test (n=1,273): A27.7 B24.3 C27.2 D20.8
+Pooled (n=12,723): A25.7 B25.8 C25.6 D23.0
+Even spread = 25% each. Whole-dataset last-position deficit; no model evaluated, no published score shown wrong.
