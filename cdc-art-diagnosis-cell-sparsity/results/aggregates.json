@@ -1,0 +1,2034 @@
+{
+ "2020": {
+  "dataset": "3x54-3thk",
+  "has_cycle_count_column": true,
+  "all": {
+   "n": 16236,
+   "plain_percent": 7142,
+   "fraction_plain": 1889,
+   "fraction_suppressed": 7205,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3614,
+   "plain_corrected": 3528,
+   "plain_of_reported_pct": 28.0,
+   "plain_raw_pct": 44.0
+  },
+  "all_excl_national": {
+   "n": 16164,
+   "plain_percent": 7070,
+   "fraction_plain": 1889,
+   "fraction_suppressed": 7205,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3614,
+   "plain_corrected": 3456,
+   "plain_of_reported_pct": 27.5,
+   "plain_raw_pct": 43.7
+  },
+  "no_filter": {
+   "n": 1804,
+   "plain_percent": 1346,
+   "fraction_plain": 164,
+   "fraction_suppressed": 294,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 59,
+   "plain_corrected": 1287,
+   "plain_of_reported_pct": 73.8,
+   "plain_raw_pct": 74.6
+  },
+  "diagnosis_filtered": {
+   "n": 14432,
+   "plain_percent": 5796,
+   "fraction_plain": 1725,
+   "fraction_suppressed": 6911,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3555,
+   "plain_corrected": 2241,
+   "plain_of_reported_pct": 20.6,
+   "plain_raw_pct": 40.2
+  },
+  "diagnosis_filtered_excl_national": {
+   "n": 14368,
+   "plain_percent": 5732,
+   "fraction_plain": 1725,
+   "fraction_suppressed": 6911,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3555,
+   "plain_corrected": 2177,
+   "plain_of_reported_pct": 20.1,
+   "plain_raw_pct": 39.9
+  },
+  "diagnosis_open": {
+   "n": 13632,
+   "plain_percent": 5410,
+   "fraction_plain": 1643,
+   "fraction_suppressed": 6579,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3263,
+   "plain_corrected": 2147,
+   "plain_of_reported_pct": 20.7,
+   "plain_raw_pct": 39.7
+  },
+  "per_filter": {
+   "Diminished ovarian reserve": {
+    "n": 1804,
+    "plain_percent": 823,
+    "fraction_plain": 241,
+    "fraction_suppressed": 740,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 221,
+    "plain_corrected": 602,
+    "plain_of_reported_pct": 38.0,
+    "plain_raw_pct": 45.6
+   },
+   "Endometriosis": {
+    "n": 1804,
+    "plain_percent": 668,
+    "fraction_plain": 205,
+    "fraction_suppressed": 931,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 547,
+    "plain_corrected": 121,
+    "plain_of_reported_pct": 9.6,
+    "plain_raw_pct": 37.0
+   },
+   "Male factor": {
+    "n": 1804,
+    "plain_percent": 807,
+    "fraction_plain": 267,
+    "fraction_suppressed": 730,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 181,
+    "plain_corrected": 626,
+    "plain_of_reported_pct": 38.6,
+    "plain_raw_pct": 44.7
+   },
+   "No filter": {
+    "n": 1804,
+    "plain_percent": 1346,
+    "fraction_plain": 164,
+    "fraction_suppressed": 294,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 59,
+    "plain_corrected": 1287,
+    "plain_of_reported_pct": 73.8,
+    "plain_raw_pct": 74.6
+   },
+   "Ovulatory dysfunction": {
+    "n": 1804,
+    "plain_percent": 693,
+    "fraction_plain": 245,
+    "fraction_suppressed": 866,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 423,
+    "plain_corrected": 270,
+    "plain_of_reported_pct": 19.6,
+    "plain_raw_pct": 38.4
+   },
+   "Recurrent pregnancy loss": {
+    "n": 1804,
+    "plain_percent": 673,
+    "fraction_plain": 148,
+    "fraction_suppressed": 983,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 582,
+    "plain_corrected": 91,
+    "plain_of_reported_pct": 7.4,
+    "plain_raw_pct": 37.3
+   },
+   "Tubal factor": {
+    "n": 1804,
+    "plain_percent": 521,
+    "fraction_plain": 293,
+    "fraction_suppressed": 990,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 312,
+    "plain_corrected": 209,
+    "plain_of_reported_pct": 14.0,
+    "plain_raw_pct": 28.9
+   },
+   "Unexplained factor": {
+    "n": 1804,
+    "plain_percent": 869,
+    "fraction_plain": 179,
+    "fraction_suppressed": 756,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 638,
+    "plain_corrected": 231,
+    "plain_of_reported_pct": 19.8,
+    "plain_raw_pct": 48.2
+   },
+   "Uterine factor": {
+    "n": 1804,
+    "plain_percent": 742,
+    "fraction_plain": 147,
+    "fraction_suppressed": 915,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 651,
+    "plain_corrected": 91,
+    "plain_of_reported_pct": 7.9,
+    "plain_raw_pct": 41.1
+   }
+  },
+  "per_age_diagnosis": {
+   "35-37": {
+    "n": 3608,
+    "plain_percent": 1275,
+    "fraction_plain": 411,
+    "fraction_suppressed": 1922,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 757,
+    "plain_corrected": 518,
+    "plain_of_reported_pct": 18.2,
+    "plain_raw_pct": 35.3
+   },
+   "38-40": {
+    "n": 3608,
+    "plain_percent": 1370,
+    "fraction_plain": 310,
+    "fraction_suppressed": 1928,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 898,
+    "plain_corrected": 472,
+    "plain_of_reported_pct": 17.4,
+    "plain_raw_pct": 38.0
+   },
+   "<35": {
+    "n": 3608,
+    "plain_percent": 1485,
+    "fraction_plain": 620,
+    "fraction_suppressed": 1503,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 606,
+    "plain_corrected": 879,
+    "plain_of_reported_pct": 29.3,
+    "plain_raw_pct": 41.2
+   },
+   ">40": {
+    "n": 3608,
+    "plain_percent": 1666,
+    "fraction_plain": 384,
+    "fraction_suppressed": 1558,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 1294,
+    "plain_corrected": 372,
+    "plain_of_reported_pct": 16.1,
+    "plain_raw_pct": 46.2
+   }
+  },
+  "per_age_no_filter": {
+   "35-37": {
+    "n": 451,
+    "plain_percent": 346,
+    "fraction_plain": 43,
+    "fraction_suppressed": 62,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 15,
+    "plain_corrected": 331,
+    "plain_of_reported_pct": 75.9,
+    "plain_raw_pct": 76.7
+   },
+   "38-40": {
+    "n": 451,
+    "plain_percent": 330,
+    "fraction_plain": 34,
+    "fraction_suppressed": 87,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 15,
+    "plain_corrected": 315,
+    "plain_of_reported_pct": 72.2,
+    "plain_raw_pct": 73.2
+   },
+   "<35": {
+    "n": 451,
+    "plain_percent": 393,
+    "fraction_plain": 32,
+    "fraction_suppressed": 26,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 13,
+    "plain_corrected": 380,
+    "plain_of_reported_pct": 86.8,
+    "plain_raw_pct": 87.1
+   },
+   ">40": {
+    "n": 451,
+    "plain_percent": 277,
+    "fraction_plain": 55,
+    "fraction_suppressed": 119,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 16,
+    "plain_corrected": 261,
+    "plain_of_reported_pct": 60.0,
+    "plain_raw_pct": 61.4
+   }
+  },
+  "naive_parseable_mean_pct": 19.59,
+  "corrected_mean_pct": 32.65,
+  "parseable_n": 9031,
+  "data_value_num_zero_n": 12766
+ },
+ "2021": {
+  "dataset": "ey8b-ejrf",
+  "has_cycle_count_column": true,
+  "all": {
+   "n": 16344,
+   "plain_percent": 7322,
+   "fraction_plain": 1762,
+   "fraction_suppressed": 7260,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3929,
+   "plain_corrected": 3393,
+   "plain_of_reported_pct": 27.3,
+   "plain_raw_pct": 44.8
+  },
+  "all_excl_national": {
+   "n": 16308,
+   "plain_percent": 7286,
+   "fraction_plain": 1762,
+   "fraction_suppressed": 7260,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3929,
+   "plain_corrected": 3357,
+   "plain_of_reported_pct": 27.1,
+   "plain_raw_pct": 44.7
+  },
+  "no_filter": {
+   "n": 1816,
+   "plain_percent": 1406,
+   "fraction_plain": 137,
+   "fraction_suppressed": 273,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 116,
+   "plain_corrected": 1290,
+   "plain_of_reported_pct": 75.9,
+   "plain_raw_pct": 77.4
+  },
+  "diagnosis_filtered": {
+   "n": 14528,
+   "plain_percent": 5916,
+   "fraction_plain": 1625,
+   "fraction_suppressed": 6987,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3813,
+   "plain_corrected": 2103,
+   "plain_of_reported_pct": 19.6,
+   "plain_raw_pct": 40.7
+  },
+  "diagnosis_filtered_excl_national": {
+   "n": 14496,
+   "plain_percent": 5884,
+   "fraction_plain": 1625,
+   "fraction_suppressed": 6987,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3813,
+   "plain_corrected": 2071,
+   "plain_of_reported_pct": 19.4,
+   "plain_raw_pct": 40.6
+  },
+  "diagnosis_open": {
+   "n": 13696,
+   "plain_percent": 5572,
+   "fraction_plain": 1531,
+   "fraction_suppressed": 6593,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3551,
+   "plain_corrected": 2021,
+   "plain_of_reported_pct": 19.9,
+   "plain_raw_pct": 40.7
+  },
+  "per_filter": {
+   "Diminished ovarian reserve": {
+    "n": 1816,
+    "plain_percent": 843,
+    "fraction_plain": 206,
+    "fraction_suppressed": 767,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 245,
+    "plain_corrected": 598,
+    "plain_of_reported_pct": 38.1,
+    "plain_raw_pct": 46.4
+   },
+   "Endometriosis": {
+    "n": 1816,
+    "plain_percent": 670,
+    "fraction_plain": 193,
+    "fraction_suppressed": 953,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 562,
+    "plain_corrected": 108,
+    "plain_of_reported_pct": 8.6,
+    "plain_raw_pct": 36.9
+   },
+   "Male factor": {
+    "n": 1816,
+    "plain_percent": 816,
+    "fraction_plain": 238,
+    "fraction_suppressed": 762,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 204,
+    "plain_corrected": 612,
+    "plain_of_reported_pct": 38.0,
+    "plain_raw_pct": 44.9
+   },
+   "No filter": {
+    "n": 1816,
+    "plain_percent": 1406,
+    "fraction_plain": 137,
+    "fraction_suppressed": 273,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 116,
+    "plain_corrected": 1290,
+    "plain_of_reported_pct": 75.9,
+    "plain_raw_pct": 77.4
+   },
+   "Ovulatory dysfunction": {
+    "n": 1816,
+    "plain_percent": 698,
+    "fraction_plain": 244,
+    "fraction_suppressed": 874,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 451,
+    "plain_corrected": 247,
+    "plain_of_reported_pct": 18.1,
+    "plain_raw_pct": 38.4
+   },
+   "Recurrent pregnancy loss": {
+    "n": 1816,
+    "plain_percent": 711,
+    "fraction_plain": 150,
+    "fraction_suppressed": 955,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 624,
+    "plain_corrected": 87,
+    "plain_of_reported_pct": 7.3,
+    "plain_raw_pct": 39.2
+   },
+   "Tubal factor": {
+    "n": 1816,
+    "plain_percent": 565,
+    "fraction_plain": 282,
+    "fraction_suppressed": 969,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 372,
+    "plain_corrected": 193,
+    "plain_of_reported_pct": 13.4,
+    "plain_raw_pct": 31.1
+   },
+   "Unexplained factor": {
+    "n": 1816,
+    "plain_percent": 846,
+    "fraction_plain": 186,
+    "fraction_suppressed": 784,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 658,
+    "plain_corrected": 188,
+    "plain_of_reported_pct": 16.2,
+    "plain_raw_pct": 46.6
+   },
+   "Uterine factor": {
+    "n": 1816,
+    "plain_percent": 767,
+    "fraction_plain": 126,
+    "fraction_suppressed": 923,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 697,
+    "plain_corrected": 70,
+    "plain_of_reported_pct": 6.3,
+    "plain_raw_pct": 42.2
+   }
+  },
+  "per_age_diagnosis": {
+   "35-37": {
+    "n": 3632,
+    "plain_percent": 1333,
+    "fraction_plain": 388,
+    "fraction_suppressed": 1911,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 839,
+    "plain_corrected": 494,
+    "plain_of_reported_pct": 17.7,
+    "plain_raw_pct": 36.7
+   },
+   "38-40": {
+    "n": 3632,
+    "plain_percent": 1396,
+    "fraction_plain": 280,
+    "fraction_suppressed": 1956,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 951,
+    "plain_corrected": 445,
+    "plain_of_reported_pct": 16.6,
+    "plain_raw_pct": 38.4
+   },
+   "<35": {
+    "n": 3632,
+    "plain_percent": 1495,
+    "fraction_plain": 574,
+    "fraction_suppressed": 1563,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 676,
+    "plain_corrected": 819,
+    "plain_of_reported_pct": 27.7,
+    "plain_raw_pct": 41.2
+   },
+   ">40": {
+    "n": 3632,
+    "plain_percent": 1692,
+    "fraction_plain": 383,
+    "fraction_suppressed": 1557,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 1347,
+    "plain_corrected": 345,
+    "plain_of_reported_pct": 15.1,
+    "plain_raw_pct": 46.6
+   }
+  },
+  "per_age_no_filter": {
+   "35-37": {
+    "n": 454,
+    "plain_percent": 352,
+    "fraction_plain": 44,
+    "fraction_suppressed": 58,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 27,
+    "plain_corrected": 325,
+    "plain_of_reported_pct": 76.1,
+    "plain_raw_pct": 77.5
+   },
+   "38-40": {
+    "n": 454,
+    "plain_percent": 351,
+    "fraction_plain": 26,
+    "fraction_suppressed": 77,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 31,
+    "plain_corrected": 320,
+    "plain_of_reported_pct": 75.7,
+    "plain_raw_pct": 77.3
+   },
+   "<35": {
+    "n": 454,
+    "plain_percent": 407,
+    "fraction_plain": 22,
+    "fraction_suppressed": 25,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 27,
+    "plain_corrected": 380,
+    "plain_of_reported_pct": 89.0,
+    "plain_raw_pct": 89.6
+   },
+   ">40": {
+    "n": 454,
+    "plain_percent": 296,
+    "fraction_plain": 45,
+    "fraction_suppressed": 113,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 31,
+    "plain_corrected": 265,
+    "plain_of_reported_pct": 62.6,
+    "plain_raw_pct": 65.2
+   }
+  },
+  "naive_parseable_mean_pct": 18.02,
+  "corrected_mean_pct": 31.75,
+  "parseable_n": 9084,
+  "data_value_num_zero_n": 13026
+ },
+ "2022": {
+  "dataset": "6b72-bttu",
+  "has_cycle_count_column": true,
+  "all": {
+   "n": 16488,
+   "plain_percent": 7462,
+   "fraction_plain": 1824,
+   "fraction_suppressed": 7202,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3471,
+   "plain_corrected": 3991,
+   "plain_of_reported_pct": 30.7,
+   "plain_raw_pct": 45.3
+  },
+  "all_excl_national": {
+   "n": 16452,
+   "plain_percent": 7426,
+   "fraction_plain": 1824,
+   "fraction_suppressed": 7202,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3471,
+   "plain_corrected": 3955,
+   "plain_of_reported_pct": 30.5,
+   "plain_raw_pct": 45.1
+  },
+  "no_filter": {
+   "n": 1832,
+   "plain_percent": 1483,
+   "fraction_plain": 113,
+   "fraction_suppressed": 236,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 97,
+   "plain_corrected": 1386,
+   "plain_of_reported_pct": 79.9,
+   "plain_raw_pct": 80.9
+  },
+  "diagnosis_filtered": {
+   "n": 14656,
+   "plain_percent": 5979,
+   "fraction_plain": 1711,
+   "fraction_suppressed": 6966,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3374,
+   "plain_corrected": 2605,
+   "plain_of_reported_pct": 23.1,
+   "plain_raw_pct": 40.8
+  },
+  "diagnosis_filtered_excl_national": {
+   "n": 14624,
+   "plain_percent": 5947,
+   "fraction_plain": 1711,
+   "fraction_suppressed": 6966,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3374,
+   "plain_corrected": 2573,
+   "plain_of_reported_pct": 22.9,
+   "plain_raw_pct": 40.7
+  },
+  "diagnosis_open": {
+   "n": 13536,
+   "plain_percent": 5510,
+   "fraction_plain": 1594,
+   "fraction_suppressed": 6432,
+   "no_cycles_NA": 0,
+   "blank": 0,
+   "star_only": 0,
+   "no_cycle_footnote": 3052,
+   "plain_corrected": 2458,
+   "plain_of_reported_pct": 23.4,
+   "plain_raw_pct": 40.7
+  },
+  "per_filter": {
+   "Diminished ovarian reserve": {
+    "n": 1832,
+    "plain_percent": 882,
+    "fraction_plain": 202,
+    "fraction_suppressed": 748,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 223,
+    "plain_corrected": 659,
+    "plain_of_reported_pct": 41.0,
+    "plain_raw_pct": 48.1
+   },
+   "Endometriosis": {
+    "n": 1832,
+    "plain_percent": 660,
+    "fraction_plain": 177,
+    "fraction_suppressed": 995,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 505,
+    "plain_corrected": 155,
+    "plain_of_reported_pct": 11.7,
+    "plain_raw_pct": 36.0
+   },
+   "Male factor": {
+    "n": 1832,
+    "plain_percent": 914,
+    "fraction_plain": 261,
+    "fraction_suppressed": 657,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 204,
+    "plain_corrected": 710,
+    "plain_of_reported_pct": 43.6,
+    "plain_raw_pct": 49.9
+   },
+   "No filter": {
+    "n": 1832,
+    "plain_percent": 1483,
+    "fraction_plain": 113,
+    "fraction_suppressed": 236,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 97,
+    "plain_corrected": 1386,
+    "plain_of_reported_pct": 79.9,
+    "plain_raw_pct": 80.9
+   },
+   "Ovulatory dysfunction": {
+    "n": 1832,
+    "plain_percent": 690,
+    "fraction_plain": 239,
+    "fraction_suppressed": 903,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 377,
+    "plain_corrected": 313,
+    "plain_of_reported_pct": 21.5,
+    "plain_raw_pct": 37.7
+   },
+   "Recurrent pregnancy loss": {
+    "n": 1832,
+    "plain_percent": 662,
+    "fraction_plain": 179,
+    "fraction_suppressed": 991,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 530,
+    "plain_corrected": 132,
+    "plain_of_reported_pct": 10.1,
+    "plain_raw_pct": 36.1
+   },
+   "Tubal factor": {
+    "n": 1832,
+    "plain_percent": 571,
+    "fraction_plain": 289,
+    "fraction_suppressed": 972,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 306,
+    "plain_corrected": 265,
+    "plain_of_reported_pct": 17.4,
+    "plain_raw_pct": 31.2
+   },
+   "Unexplained factor": {
+    "n": 1832,
+    "plain_percent": 860,
+    "fraction_plain": 213,
+    "fraction_suppressed": 759,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 593,
+    "plain_corrected": 267,
+    "plain_of_reported_pct": 21.5,
+    "plain_raw_pct": 46.9
+   },
+   "Uterine factor": {
+    "n": 1832,
+    "plain_percent": 740,
+    "fraction_plain": 151,
+    "fraction_suppressed": 941,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 636,
+    "plain_corrected": 104,
+    "plain_of_reported_pct": 8.7,
+    "plain_raw_pct": 40.4
+   }
+  },
+  "per_age_diagnosis": {
+   "35-37": {
+    "n": 3664,
+    "plain_percent": 1401,
+    "fraction_plain": 403,
+    "fraction_suppressed": 1860,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 763,
+    "plain_corrected": 638,
+    "plain_of_reported_pct": 22.0,
+    "plain_raw_pct": 38.2
+   },
+   "38-40": {
+    "n": 3664,
+    "plain_percent": 1425,
+    "fraction_plain": 298,
+    "fraction_suppressed": 1941,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 827,
+    "plain_corrected": 598,
+    "plain_of_reported_pct": 21.1,
+    "plain_raw_pct": 38.9
+   },
+   "<35": {
+    "n": 3664,
+    "plain_percent": 1544,
+    "fraction_plain": 603,
+    "fraction_suppressed": 1517,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 605,
+    "plain_corrected": 939,
+    "plain_of_reported_pct": 30.7,
+    "plain_raw_pct": 42.1
+   },
+   ">40": {
+    "n": 3664,
+    "plain_percent": 1609,
+    "fraction_plain": 407,
+    "fraction_suppressed": 1648,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 1179,
+    "plain_corrected": 430,
+    "plain_of_reported_pct": 17.3,
+    "plain_raw_pct": 43.9
+   }
+  },
+  "per_age_no_filter": {
+   "35-37": {
+    "n": 458,
+    "plain_percent": 375,
+    "fraction_plain": 30,
+    "fraction_suppressed": 53,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 24,
+    "plain_corrected": 351,
+    "plain_of_reported_pct": 80.9,
+    "plain_raw_pct": 81.9
+   },
+   "38-40": {
+    "n": 458,
+    "plain_percent": 375,
+    "fraction_plain": 21,
+    "fraction_suppressed": 62,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 26,
+    "plain_corrected": 349,
+    "plain_of_reported_pct": 80.8,
+    "plain_raw_pct": 81.9
+   },
+   "<35": {
+    "n": 458,
+    "plain_percent": 411,
+    "fraction_plain": 24,
+    "fraction_suppressed": 23,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 23,
+    "plain_corrected": 388,
+    "plain_of_reported_pct": 89.2,
+    "plain_raw_pct": 89.7
+   },
+   ">40": {
+    "n": 458,
+    "plain_percent": 322,
+    "fraction_plain": 38,
+    "fraction_suppressed": 98,
+    "no_cycles_NA": 0,
+    "blank": 0,
+    "star_only": 0,
+    "no_cycle_footnote": 24,
+    "plain_corrected": 298,
+    "plain_of_reported_pct": 68.7,
+    "plain_raw_pct": 70.3
+   }
+  },
+  "naive_parseable_mean_pct": 19.4,
+  "corrected_mean_pct": 30.98,
+  "parseable_n": 9286,
+  "data_value_num_zero_n": 12581
+ },
+ "2023": {
+  "dataset": "cchw-gdwa",
+  "has_cycle_count_column": false,
+  "all": {
+   "n": 16632,
+   "plain_percent": 4196,
+   "fraction_plain": 1876,
+   "fraction_suppressed": 7015,
+   "no_cycles_NA": 2753,
+   "blank": 792,
+   "star_only": 0,
+   "no_cycle_footnote": 3545,
+   "plain_corrected": 4196,
+   "plain_of_reported_pct": 32.1,
+   "plain_raw_pct": 25.2
+  },
+  "all_excl_national": {
+   "n": 16596,
+   "plain_percent": 4160,
+   "fraction_plain": 1876,
+   "fraction_suppressed": 7015,
+   "no_cycles_NA": 2753,
+   "blank": 792,
+   "star_only": 0,
+   "no_cycle_footnote": 3545,
+   "plain_corrected": 4160,
+   "plain_of_reported_pct": 31.9,
+   "plain_raw_pct": 25.1
+  },
+  "no_filter": {
+   "n": 1848,
+   "plain_percent": 1422,
+   "fraction_plain": 106,
+   "fraction_suppressed": 221,
+   "no_cycles_NA": 11,
+   "blank": 88,
+   "star_only": 0,
+   "no_cycle_footnote": 99,
+   "plain_corrected": 1422,
+   "plain_of_reported_pct": 81.3,
+   "plain_raw_pct": 76.9
+  },
+  "diagnosis_filtered": {
+   "n": 14784,
+   "plain_percent": 2774,
+   "fraction_plain": 1770,
+   "fraction_suppressed": 6794,
+   "no_cycles_NA": 2742,
+   "blank": 704,
+   "star_only": 0,
+   "no_cycle_footnote": 3446,
+   "plain_corrected": 2774,
+   "plain_of_reported_pct": 24.5,
+   "plain_raw_pct": 18.8
+  },
+  "diagnosis_filtered_excl_national": {
+   "n": 14752,
+   "plain_percent": 2742,
+   "fraction_plain": 1770,
+   "fraction_suppressed": 6794,
+   "no_cycles_NA": 2742,
+   "blank": 704,
+   "star_only": 0,
+   "no_cycle_footnote": 3446,
+   "plain_corrected": 2742,
+   "plain_of_reported_pct": 24.3,
+   "plain_raw_pct": 18.6
+  },
+  "diagnosis_open": {
+   "n": 13696,
+   "plain_percent": 2614,
+   "fraction_plain": 1646,
+   "fraction_suppressed": 6261,
+   "no_cycles_NA": 2503,
+   "blank": 672,
+   "star_only": 0,
+   "no_cycle_footnote": 3175,
+   "plain_corrected": 2614,
+   "plain_of_reported_pct": 24.8,
+   "plain_raw_pct": 19.1
+  },
+  "per_filter": {
+   "Diminished ovarian reserve": {
+    "n": 1848,
+    "plain_percent": 708,
+    "fraction_plain": 208,
+    "fraction_suppressed": 697,
+    "no_cycles_NA": 147,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 235,
+    "plain_corrected": 708,
+    "plain_of_reported_pct": 43.9,
+    "plain_raw_pct": 38.3
+   },
+   "Endometriosis": {
+    "n": 1848,
+    "plain_percent": 155,
+    "fraction_plain": 212,
+    "fraction_suppressed": 979,
+    "no_cycles_NA": 414,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 502,
+    "plain_corrected": 155,
+    "plain_of_reported_pct": 11.5,
+    "plain_raw_pct": 8.4
+   },
+   "Male factor": {
+    "n": 1848,
+    "plain_percent": 748,
+    "fraction_plain": 235,
+    "fraction_suppressed": 654,
+    "no_cycles_NA": 123,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 211,
+    "plain_corrected": 748,
+    "plain_of_reported_pct": 45.7,
+    "plain_raw_pct": 40.5
+   },
+   "No filter": {
+    "n": 1848,
+    "plain_percent": 1422,
+    "fraction_plain": 106,
+    "fraction_suppressed": 221,
+    "no_cycles_NA": 11,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 99,
+    "plain_corrected": 1422,
+    "plain_of_reported_pct": 81.3,
+    "plain_raw_pct": 76.9
+   },
+   "Ovulatory dysfunction": {
+    "n": 1848,
+    "plain_percent": 317,
+    "fraction_plain": 261,
+    "fraction_suppressed": 865,
+    "no_cycles_NA": 317,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 405,
+    "plain_corrected": 317,
+    "plain_of_reported_pct": 22.0,
+    "plain_raw_pct": 17.2
+   },
+   "Recurrent pregnancy loss": {
+    "n": 1848,
+    "plain_percent": 156,
+    "fraction_plain": 195,
+    "fraction_suppressed": 986,
+    "no_cycles_NA": 423,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 511,
+    "plain_corrected": 156,
+    "plain_of_reported_pct": 11.7,
+    "plain_raw_pct": 8.4
+   },
+   "Tubal factor": {
+    "n": 1848,
+    "plain_percent": 274,
+    "fraction_plain": 277,
+    "fraction_suppressed": 965,
+    "no_cycles_NA": 244,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 332,
+    "plain_corrected": 274,
+    "plain_of_reported_pct": 18.1,
+    "plain_raw_pct": 14.8
+   },
+   "Unexplained factor": {
+    "n": 1848,
+    "plain_percent": 305,
+    "fraction_plain": 212,
+    "fraction_suppressed": 724,
+    "no_cycles_NA": 519,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 607,
+    "plain_corrected": 305,
+    "plain_of_reported_pct": 24.6,
+    "plain_raw_pct": 16.5
+   },
+   "Uterine factor": {
+    "n": 1848,
+    "plain_percent": 111,
+    "fraction_plain": 170,
+    "fraction_suppressed": 924,
+    "no_cycles_NA": 555,
+    "blank": 88,
+    "star_only": 0,
+    "no_cycle_footnote": 643,
+    "plain_corrected": 111,
+    "plain_of_reported_pct": 9.2,
+    "plain_raw_pct": 6.0
+   }
+  },
+  "per_age_diagnosis": {
+   "35\u201337": {
+    "n": 3696,
+    "plain_percent": 657,
+    "fraction_plain": 416,
+    "fraction_suppressed": 1851,
+    "no_cycles_NA": 596,
+    "blank": 176,
+    "star_only": 0,
+    "no_cycle_footnote": 772,
+    "plain_corrected": 657,
+    "plain_of_reported_pct": 22.5,
+    "plain_raw_pct": 17.8
+   },
+   "38\u201340": {
+    "n": 3696,
+    "plain_percent": 634,
+    "fraction_plain": 318,
+    "fraction_suppressed": 1887,
+    "no_cycles_NA": 681,
+    "blank": 176,
+    "star_only": 0,
+    "no_cycle_footnote": 857,
+    "plain_corrected": 634,
+    "plain_of_reported_pct": 22.3,
+    "plain_raw_pct": 17.2
+   },
+   "<35": {
+    "n": 3696,
+    "plain_percent": 988,
+    "fraction_plain": 573,
+    "fraction_suppressed": 1454,
+    "no_cycles_NA": 505,
+    "blank": 176,
+    "star_only": 0,
+    "no_cycle_footnote": 681,
+    "plain_corrected": 988,
+    "plain_of_reported_pct": 32.8,
+    "plain_raw_pct": 26.7
+   },
+   ">40": {
+    "n": 3696,
+    "plain_percent": 495,
+    "fraction_plain": 463,
+    "fraction_suppressed": 1602,
+    "no_cycles_NA": 960,
+    "blank": 176,
+    "star_only": 0,
+    "no_cycle_footnote": 1136,
+    "plain_corrected": 495,
+    "plain_of_reported_pct": 19.3,
+    "plain_raw_pct": 13.4
+   }
+  },
+  "per_age_no_filter": {
+   "35\u201337": {
+    "n": 462,
+    "plain_percent": 360,
+    "fraction_plain": 25,
+    "fraction_suppressed": 51,
+    "no_cycles_NA": 4,
+    "blank": 22,
+    "star_only": 0,
+    "no_cycle_footnote": 26,
+    "plain_corrected": 360,
+    "plain_of_reported_pct": 82.6,
+    "plain_raw_pct": 77.9
+   },
+   "38\u201340": {
+    "n": 462,
+    "plain_percent": 359,
+    "fraction_plain": 17,
+    "fraction_suppressed": 61,
+    "no_cycles_NA": 3,
+    "blank": 22,
+    "star_only": 0,
+    "no_cycle_footnote": 25,
+    "plain_corrected": 359,
+    "plain_of_reported_pct": 82.2,
+    "plain_raw_pct": 77.7
+   },
+   "<35": {
+    "n": 462,
+    "plain_percent": 388,
+    "fraction_plain": 25,
+    "fraction_suppressed": 25,
+    "no_cycles_NA": 2,
+    "blank": 22,
+    "star_only": 0,
+    "no_cycle_footnote": 24,
+    "plain_corrected": 388,
+    "plain_of_reported_pct": 88.6,
+    "plain_raw_pct": 84.0
+   },
+   ">40": {
+    "n": 462,
+    "plain_percent": 315,
+    "fraction_plain": 39,
+    "fraction_suppressed": 84,
+    "no_cycles_NA": 2,
+    "blank": 22,
+    "star_only": 0,
+    "no_cycle_footnote": 24,
+    "plain_corrected": 315,
+    "plain_of_reported_pct": 71.9,
+    "plain_raw_pct": 68.2
+   }
+  },
+  "naive_parseable_mean_pct": 29.46,
+  "corrected_mean_pct": 29.46,
+  "parseable_n": 6072,
+  "data_value_num_zero_n": 98
+ },
+ "clinic_size_bins_2022_cycle_count": {
+  "<100": 115,
+  "300-999": 129,
+  "100-299": 173,
+  ">=1000": 39
+ },
+ "size_partition_2022": {
+  "100-299|Diminished ovarian reserve": {
+   "n": 692,
+   "plain_percent": 181,
+   "fraction_suppressed": 407,
+   "no_cycle_footnote": 35,
+   "plain_of_reported_pct": 22.2
+  },
+  "100-299|Endometriosis": {
+   "n": 692,
+   "plain_percent": 187,
+   "fraction_suppressed": 460,
+   "no_cycle_footnote": 174,
+   "plain_of_reported_pct": 2.5
+  },
+  "100-299|Male factor": {
+   "n": 692,
+   "plain_percent": 188,
+   "fraction_suppressed": 339,
+   "no_cycle_footnote": 21,
+   "plain_of_reported_pct": 24.9
+  },
+  "100-299|No filter": {
+   "n": 692,
+   "plain_percent": 624,
+   "fraction_suppressed": 45,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 90.2
+  },
+  "100-299|Ovulatory dysfunction": {
+   "n": 692,
+   "plain_percent": 173,
+   "fraction_suppressed": 421,
+   "no_cycle_footnote": 112,
+   "plain_of_reported_pct": 10.5
+  },
+  "100-299|Recurrent pregnancy loss": {
+   "n": 692,
+   "plain_percent": 157,
+   "fraction_suppressed": 491,
+   "no_cycle_footnote": 157,
+   "plain_of_reported_pct": 0.0
+  },
+  "100-299|Tubal factor": {
+   "n": 692,
+   "plain_percent": 91,
+   "fraction_suppressed": 465,
+   "no_cycle_footnote": 61,
+   "plain_of_reported_pct": 4.8
+  },
+  "100-299|Unexplained factor": {
+   "n": 692,
+   "plain_percent": 217,
+   "fraction_suppressed": 372,
+   "no_cycle_footnote": 191,
+   "plain_of_reported_pct": 5.2
+  },
+  "100-299|Uterine factor": {
+   "n": 692,
+   "plain_percent": 252,
+   "fraction_suppressed": 402,
+   "no_cycle_footnote": 245,
+   "plain_of_reported_pct": 1.6
+  },
+  "100-299|diagnosis": {
+   "n": 5536,
+   "plain_percent": 1446,
+   "fraction_suppressed": 3357,
+   "no_cycle_footnote": 996,
+   "plain_of_reported_pct": 9.9
+  },
+  "100-299|no_filter": {
+   "n": 692,
+   "plain_percent": 624,
+   "fraction_suppressed": 45,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 90.2
+  },
+  "300-999|Diminished ovarian reserve": {
+   "n": 516,
+   "plain_percent": 366,
+   "fraction_suppressed": 108,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": 70.7
+  },
+  "300-999|Endometriosis": {
+   "n": 516,
+   "plain_percent": 111,
+   "fraction_suppressed": 307,
+   "no_cycle_footnote": 47,
+   "plain_of_reported_pct": 13.6
+  },
+  "300-999|Male factor": {
+   "n": 516,
+   "plain_percent": 386,
+   "fraction_suppressed": 92,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 74.8
+  },
+  "300-999|No filter": {
+   "n": 516,
+   "plain_percent": 514,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 99.6
+  },
+  "300-999|Ovulatory dysfunction": {
+   "n": 516,
+   "plain_percent": 160,
+   "fraction_suppressed": 242,
+   "no_cycle_footnote": 19,
+   "plain_of_reported_pct": 28.4
+  },
+  "300-999|Recurrent pregnancy loss": {
+   "n": 516,
+   "plain_percent": 72,
+   "fraction_suppressed": 343,
+   "no_cycle_footnote": 38,
+   "plain_of_reported_pct": 7.1
+  },
+  "300-999|Tubal factor": {
+   "n": 516,
+   "plain_percent": 138,
+   "fraction_suppressed": 259,
+   "no_cycle_footnote": 14,
+   "plain_of_reported_pct": 24.7
+  },
+  "300-999|Unexplained factor": {
+   "n": 516,
+   "plain_percent": 236,
+   "fraction_suppressed": 191,
+   "no_cycle_footnote": 86,
+   "plain_of_reported_pct": 34.9
+  },
+  "300-999|Uterine factor": {
+   "n": 516,
+   "plain_percent": 100,
+   "fraction_suppressed": 344,
+   "no_cycle_footnote": 68,
+   "plain_of_reported_pct": 7.1
+  },
+  "300-999|diagnosis": {
+   "n": 4128,
+   "plain_percent": 1569,
+   "fraction_suppressed": 1886,
+   "no_cycle_footnote": 276,
+   "plain_of_reported_pct": 33.6
+  },
+  "300-999|no_filter": {
+   "n": 516,
+   "plain_percent": 514,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 99.6
+  },
+  "<100|Diminished ovarian reserve": {
+   "n": 460,
+   "plain_percent": 180,
+   "fraction_suppressed": 227,
+   "no_cycle_footnote": 176,
+   "plain_of_reported_pct": 1.4
+  },
+  "<100|Endometriosis": {
+   "n": 460,
+   "plain_percent": 275,
+   "fraction_suppressed": 178,
+   "no_cycle_footnote": 275,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|Male factor": {
+   "n": 460,
+   "plain_percent": 183,
+   "fraction_suppressed": 221,
+   "no_cycle_footnote": 175,
+   "plain_of_reported_pct": 2.8
+  },
+  "<100|No filter": {
+   "n": 460,
+   "plain_percent": 185,
+   "fraction_suppressed": 186,
+   "no_cycle_footnote": 97,
+   "plain_of_reported_pct": 24.2
+  },
+  "<100|Ovulatory dysfunction": {
+   "n": 460,
+   "plain_percent": 238,
+   "fraction_suppressed": 204,
+   "no_cycle_footnote": 236,
+   "plain_of_reported_pct": 0.9
+  },
+  "<100|Recurrent pregnancy loss": {
+   "n": 460,
+   "plain_percent": 321,
+   "fraction_suppressed": 136,
+   "no_cycle_footnote": 321,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|Tubal factor": {
+   "n": 460,
+   "plain_percent": 222,
+   "fraction_suppressed": 226,
+   "no_cycle_footnote": 222,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|Unexplained factor": {
+   "n": 460,
+   "plain_percent": 291,
+   "fraction_suppressed": 156,
+   "no_cycle_footnote": 290,
+   "plain_of_reported_pct": 0.6
+  },
+  "<100|Uterine factor": {
+   "n": 460,
+   "plain_percent": 313,
+   "fraction_suppressed": 140,
+   "no_cycle_footnote": 313,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|diagnosis": {
+   "n": 3680,
+   "plain_percent": 2023,
+   "fraction_suppressed": 1488,
+   "no_cycle_footnote": 2008,
+   "plain_of_reported_pct": 0.9
+  },
+  "<100|no_filter": {
+   "n": 460,
+   "plain_percent": 185,
+   "fraction_suppressed": 186,
+   "no_cycle_footnote": 97,
+   "plain_of_reported_pct": 24.2
+  },
+  ">=1000|Diminished ovarian reserve": {
+   "n": 156,
+   "plain_percent": 148,
+   "fraction_suppressed": 5,
+   "no_cycle_footnote": 5,
+   "plain_of_reported_pct": 94.7
+  },
+  ">=1000|Endometriosis": {
+   "n": 156,
+   "plain_percent": 79,
+   "fraction_suppressed": 50,
+   "no_cycle_footnote": 5,
+   "plain_of_reported_pct": 49.0
+  },
+  ">=1000|Male factor": {
+   "n": 156,
+   "plain_percent": 149,
+   "fraction_suppressed": 5,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": 95.4
+  },
+  ">=1000|No filter": {
+   "n": 156,
+   "plain_percent": 156,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 100.0
+  },
+  ">=1000|Ovulatory dysfunction": {
+   "n": 156,
+   "plain_percent": 111,
+   "fraction_suppressed": 36,
+   "no_cycle_footnote": 6,
+   "plain_of_reported_pct": 70.0
+  },
+  ">=1000|Recurrent pregnancy loss": {
+   "n": 156,
+   "plain_percent": 104,
+   "fraction_suppressed": 21,
+   "no_cycle_footnote": 10,
+   "plain_of_reported_pct": 64.4
+  },
+  ">=1000|Tubal factor": {
+   "n": 156,
+   "plain_percent": 112,
+   "fraction_suppressed": 22,
+   "no_cycle_footnote": 5,
+   "plain_of_reported_pct": 70.9
+  },
+  ">=1000|Unexplained factor": {
+   "n": 156,
+   "plain_percent": 109,
+   "fraction_suppressed": 39,
+   "no_cycle_footnote": 23,
+   "plain_of_reported_pct": 64.7
+  },
+  ">=1000|Uterine factor": {
+   "n": 156,
+   "plain_percent": 67,
+   "fraction_suppressed": 55,
+   "no_cycle_footnote": 6,
+   "plain_of_reported_pct": 40.7
+  },
+  ">=1000|diagnosis": {
+   "n": 1248,
+   "plain_percent": 879,
+   "fraction_suppressed": 233,
+   "no_cycle_footnote": 64,
+   "plain_of_reported_pct": 68.8
+  },
+  ">=1000|no_filter": {
+   "n": 156,
+   "plain_percent": 156,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 100.0
+  },
+  "unknown_no_2022_size|Diminished ovarian reserve": {
+   "n": 4,
+   "plain_percent": 3,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 3,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Endometriosis": {
+   "n": 4,
+   "plain_percent": 4,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|Male factor": {
+   "n": 4,
+   "plain_percent": 4,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|No filter": {
+   "n": 4,
+   "plain_percent": 0,
+   "fraction_suppressed": 4,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Ovulatory dysfunction": {
+   "n": 4,
+   "plain_percent": 4,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|Recurrent pregnancy loss": {
+   "n": 4,
+   "plain_percent": 4,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|Tubal factor": {
+   "n": 4,
+   "plain_percent": 4,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|Unexplained factor": {
+   "n": 4,
+   "plain_percent": 3,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 3,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Uterine factor": {
+   "n": 4,
+   "plain_percent": 4,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|diagnosis": {
+   "n": 32,
+   "plain_percent": 30,
+   "fraction_suppressed": 2,
+   "no_cycle_footnote": 30,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|no_filter": {
+   "n": 4,
+   "plain_percent": 0,
+   "fraction_suppressed": 4,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 0.0
+  }
+ },
+ "size_partition_2023": {
+  "100-299|Diminished ovarian reserve": {
+   "n": 660,
+   "plain_percent": 159,
+   "fraction_suppressed": 353,
+   "no_cycle_footnote": 30,
+   "plain_of_reported_pct": 25.2
+  },
+  "100-299|Endometriosis": {
+   "n": 660,
+   "plain_percent": 13,
+   "fraction_suppressed": 429,
+   "no_cycle_footnote": 151,
+   "plain_of_reported_pct": 2.6
+  },
+  "100-299|Male factor": {
+   "n": 660,
+   "plain_percent": 190,
+   "fraction_suppressed": 314,
+   "no_cycle_footnote": 16,
+   "plain_of_reported_pct": 29.5
+  },
+  "100-299|No filter": {
+   "n": 660,
+   "plain_percent": 605,
+   "fraction_suppressed": 41,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 91.7
+  },
+  "100-299|Ovulatory dysfunction": {
+   "n": 660,
+   "plain_percent": 61,
+   "fraction_suppressed": 395,
+   "no_cycle_footnote": 95,
+   "plain_of_reported_pct": 10.8
+  },
+  "100-299|Recurrent pregnancy loss": {
+   "n": 660,
+   "plain_percent": 0,
+   "fraction_suppressed": 470,
+   "no_cycle_footnote": 136,
+   "plain_of_reported_pct": 0.0
+  },
+  "100-299|Tubal factor": {
+   "n": 660,
+   "plain_percent": 30,
+   "fraction_suppressed": 443,
+   "no_cycle_footnote": 66,
+   "plain_of_reported_pct": 5.1
+  },
+  "100-299|Unexplained factor": {
+   "n": 660,
+   "plain_percent": 56,
+   "fraction_suppressed": 314,
+   "no_cycle_footnote": 191,
+   "plain_of_reported_pct": 11.9
+  },
+  "100-299|Uterine factor": {
+   "n": 660,
+   "plain_percent": 10,
+   "fraction_suppressed": 387,
+   "no_cycle_footnote": 213,
+   "plain_of_reported_pct": 2.2
+  },
+  "100-299|diagnosis": {
+   "n": 5280,
+   "plain_percent": 519,
+   "fraction_suppressed": 3105,
+   "no_cycle_footnote": 898,
+   "plain_of_reported_pct": 11.8
+  },
+  "100-299|no_filter": {
+   "n": 660,
+   "plain_percent": 605,
+   "fraction_suppressed": 41,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 91.7
+  },
+  "300-999|Diminished ovarian reserve": {
+   "n": 516,
+   "plain_percent": 383,
+   "fraction_suppressed": 101,
+   "no_cycle_footnote": 2,
+   "plain_of_reported_pct": 74.5
+  },
+  "300-999|Endometriosis": {
+   "n": 516,
+   "plain_percent": 65,
+   "fraction_suppressed": 309,
+   "no_cycle_footnote": 40,
+   "plain_of_reported_pct": 13.7
+  },
+  "300-999|Male factor": {
+   "n": 516,
+   "plain_percent": 395,
+   "fraction_suppressed": 73,
+   "no_cycle_footnote": 9,
+   "plain_of_reported_pct": 77.9
+  },
+  "300-999|No filter": {
+   "n": 516,
+   "plain_percent": 515,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 99.8
+  },
+  "300-999|Ovulatory dysfunction": {
+   "n": 516,
+   "plain_percent": 144,
+   "fraction_suppressed": 237,
+   "no_cycle_footnote": 24,
+   "plain_of_reported_pct": 29.3
+  },
+  "300-999|Recurrent pregnancy loss": {
+   "n": 516,
+   "plain_percent": 56,
+   "fraction_suppressed": 313,
+   "no_cycle_footnote": 38,
+   "plain_of_reported_pct": 11.7
+  },
+  "300-999|Tubal factor": {
+   "n": 516,
+   "plain_percent": 139,
+   "fraction_suppressed": 239,
+   "no_cycle_footnote": 21,
+   "plain_of_reported_pct": 28.1
+  },
+  "300-999|Unexplained factor": {
+   "n": 516,
+   "plain_percent": 150,
+   "fraction_suppressed": 202,
+   "no_cycle_footnote": 86,
+   "plain_of_reported_pct": 34.9
+  },
+  "300-999|Uterine factor": {
+   "n": 516,
+   "plain_percent": 37,
+   "fraction_suppressed": 312,
+   "no_cycle_footnote": 85,
+   "plain_of_reported_pct": 8.6
+  },
+  "300-999|diagnosis": {
+   "n": 4128,
+   "plain_percent": 1369,
+   "fraction_suppressed": 1786,
+   "no_cycle_footnote": 305,
+   "plain_of_reported_pct": 35.8
+  },
+  "300-999|no_filter": {
+   "n": 516,
+   "plain_percent": 515,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 99.8
+  },
+  "<100|Diminished ovarian reserve": {
+   "n": 420,
+   "plain_percent": 19,
+   "fraction_suppressed": 232,
+   "no_cycle_footnote": 111,
+   "plain_of_reported_pct": 6.1
+  },
+  "<100|Endometriosis": {
+   "n": 420,
+   "plain_percent": 1,
+   "fraction_suppressed": 191,
+   "no_cycle_footnote": 216,
+   "plain_of_reported_pct": 0.5
+  },
+  "<100|Male factor": {
+   "n": 420,
+   "plain_percent": 16,
+   "fraction_suppressed": 258,
+   "no_cycle_footnote": 92,
+   "plain_of_reported_pct": 4.9
+  },
+  "<100|No filter": {
+   "n": 420,
+   "plain_percent": 142,
+   "fraction_suppressed": 175,
+   "no_cycle_footnote": 11,
+   "plain_of_reported_pct": 34.7
+  },
+  "<100|Ovulatory dysfunction": {
+   "n": 420,
+   "plain_percent": 5,
+   "fraction_suppressed": 198,
+   "no_cycle_footnote": 190,
+   "plain_of_reported_pct": 2.2
+  },
+  "<100|Recurrent pregnancy loss": {
+   "n": 420,
+   "plain_percent": 0,
+   "fraction_suppressed": 168,
+   "no_cycle_footnote": 244,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|Tubal factor": {
+   "n": 420,
+   "plain_percent": 0,
+   "fraction_suppressed": 251,
+   "no_cycle_footnote": 150,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|Unexplained factor": {
+   "n": 420,
+   "plain_percent": 9,
+   "fraction_suppressed": 169,
+   "no_cycle_footnote": 222,
+   "plain_of_reported_pct": 4.5
+  },
+  "<100|Uterine factor": {
+   "n": 420,
+   "plain_percent": 0,
+   "fraction_suppressed": 158,
+   "no_cycle_footnote": 248,
+   "plain_of_reported_pct": 0.0
+  },
+  "<100|diagnosis": {
+   "n": 3360,
+   "plain_percent": 50,
+   "fraction_suppressed": 1625,
+   "no_cycle_footnote": 1473,
+   "plain_of_reported_pct": 2.6
+  },
+  "<100|no_filter": {
+   "n": 420,
+   "plain_percent": 142,
+   "fraction_suppressed": 175,
+   "no_cycle_footnote": 11,
+   "plain_of_reported_pct": 34.7
+  },
+  ">=1000|Diminished ovarian reserve": {
+   "n": 156,
+   "plain_percent": 143,
+   "fraction_suppressed": 8,
+   "no_cycle_footnote": 3,
+   "plain_of_reported_pct": 93.5
+  },
+  ">=1000|Endometriosis": {
+   "n": 156,
+   "plain_percent": 72,
+   "fraction_suppressed": 48,
+   "no_cycle_footnote": 5,
+   "plain_of_reported_pct": 47.7
+  },
+  ">=1000|Male factor": {
+   "n": 156,
+   "plain_percent": 143,
+   "fraction_suppressed": 7,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": 94.1
+  },
+  ">=1000|No filter": {
+   "n": 156,
+   "plain_percent": 156,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 100.0
+  },
+  ">=1000|Ovulatory dysfunction": {
+   "n": 156,
+   "plain_percent": 103,
+   "fraction_suppressed": 34,
+   "no_cycle_footnote": 5,
+   "plain_of_reported_pct": 68.2
+  },
+  ">=1000|Recurrent pregnancy loss": {
+   "n": 156,
+   "plain_percent": 96,
+   "fraction_suppressed": 35,
+   "no_cycle_footnote": 1,
+   "plain_of_reported_pct": 61.9
+  },
+  ">=1000|Tubal factor": {
+   "n": 156,
+   "plain_percent": 101,
+   "fraction_suppressed": 31,
+   "no_cycle_footnote": 4,
+   "plain_of_reported_pct": 66.4
+  },
+  ">=1000|Unexplained factor": {
+   "n": 156,
+   "plain_percent": 86,
+   "fraction_suppressed": 37,
+   "no_cycle_footnote": 18,
+   "plain_of_reported_pct": 62.3
+  },
+  ">=1000|Uterine factor": {
+   "n": 156,
+   "plain_percent": 60,
+   "fraction_suppressed": 66,
+   "no_cycle_footnote": 6,
+   "plain_of_reported_pct": 40.0
+  },
+  ">=1000|diagnosis": {
+   "n": 1248,
+   "plain_percent": 804,
+   "fraction_suppressed": 266,
+   "no_cycle_footnote": 46,
+   "plain_of_reported_pct": 66.9
+  },
+  ">=1000|no_filter": {
+   "n": 156,
+   "plain_percent": 156,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 0,
+   "plain_of_reported_pct": 100.0
+  },
+  "unknown_no_2022_size|Diminished ovarian reserve": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 3,
+   "no_cycle_footnote": 89,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Endometriosis": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 2,
+   "no_cycle_footnote": 90,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Male factor": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 2,
+   "no_cycle_footnote": 90,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|No filter": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 4,
+   "no_cycle_footnote": 88,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Ovulatory dysfunction": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 91,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Recurrent pregnancy loss": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 0,
+   "no_cycle_footnote": 92,
+   "plain_of_reported_pct": null
+  },
+  "unknown_no_2022_size|Tubal factor": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 91,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Unexplained factor": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 2,
+   "no_cycle_footnote": 90,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|Uterine factor": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 1,
+   "no_cycle_footnote": 91,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|diagnosis": {
+   "n": 736,
+   "plain_percent": 0,
+   "fraction_suppressed": 12,
+   "no_cycle_footnote": 724,
+   "plain_of_reported_pct": 0.0
+  },
+  "unknown_no_2022_size|no_filter": {
+   "n": 92,
+   "plain_percent": 0,
+   "fraction_suppressed": 4,
+   "no_cycle_footnote": 88,
+   "plain_of_reported_pct": 0.0
+  }
+ }
+}
