@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 51 records (16 Settled, 35 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 52 records (16 Settled, 35 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 51 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 26 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 52 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 36 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,8 +12,8 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (17 Settled,
-26 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled,
+36 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -408,12 +408,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 29 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 36 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.11.0. Guide page (records cited are 16 Settled, 29 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.11.0. Guide page (records cited are 16 Settled, 36 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -450,3 +450,5 @@ record — not this synthesis — for any specific figure.
 - [`ra-dmard-concordance`](ra-dmard-concordance/) (Preliminary): RA label 4.13%, DMARD concordance 10.31% vs OA 1.12%, concordant core 0.43%; concordant ≠ confirmed, non-use ≠ false RA; 2011 code-flip trap quantified.
 
 - [`pir-missingness-drift`](pir-missingness-drift/) (Preliminary): PIR missing 12.40%→3.93% trough→17.87% (MEC 13.78%), selected; IPW modest MAR-conditional, worst-case gradient bounds 41.1pp not sign-identified; public decomposition lost in P_DEMO/DEMO_L.
+
+- **[brugada-label-revision](brugada-label-revision/)** — Preliminary. 86/287 (30.0%) v1 controls are v2 cases on byte-identical recordings (363 records, 359 unique waveforms); depositors announced the revision, joined crosstab is the addition. Not diagnostic error/accuracy.

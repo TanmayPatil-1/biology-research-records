@@ -1,8 +1,8 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 51 records (16 Settled, 35 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 52 records (16 Settled, 35 Preliminary)](README.md)
 
-Version v0.11.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.12.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 Forty-two research records by Tanmay Patil (16 Settled, 35 Preliminary; Settled is not peer review), made with
@@ -12,8 +12,8 @@ No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (17 Settled,
-26 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled,
+36 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -491,8 +491,8 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 51 records appear in at least one path (17 Settled,
-26 Preliminary; Settled is not peer review). None is peer-reviewed
+All 52 records appear in at least one path (16 Settled,
+36 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -594,3 +594,5 @@ public datasets and registries, not clinical guidance.
 - [`ra-dmard-concordance`](ra-dmard-concordance/) (Preliminary): RA label 4.13%, DMARD concordance 10.31% vs OA 1.12%, concordant core 0.43%; concordant ≠ confirmed, non-use ≠ false RA; 2011 code-flip trap quantified.
 
 - [`pir-missingness-drift`](pir-missingness-drift/) (Preliminary): PIR missing 12.40%→3.93% trough→17.87% (MEC 13.78%), selected; IPW modest MAR-conditional, worst-case gradient bounds 41.1pp not sign-identified; public decomposition lost in P_DEMO/DEMO_L.
+
+- [`brugada-label-revision`](brugada-label-revision/) (Preliminary): 86/287 (30.0%) records labelled control in v1 are labelled case in v2 on waveform/header files independently verified byte-identical across versions (726/726 hashes; 363 records, 359 unique waveforms, deduplicated 85/284 = 29.9%); 93/363 codes changed. Label revision, not diagnostic error or accuracy; "verified" is the depositors' description of v2; joined quantification is the search-bounded addition. Preliminary, not peer reviewed, no priority claim.

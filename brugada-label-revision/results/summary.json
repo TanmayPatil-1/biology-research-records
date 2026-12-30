@@ -1,0 +1,38 @@
+{
+  "status": "Preliminary",
+  "source": {
+    "1.0.0": "https://physionet.org/files/brugada-huca/1.0.0/metadata.csv",
+    "2.0.0": "https://physionet.org/files/brugada-huca/2.0.0/metadata.csv"
+  },
+  "n_v1": 363,
+  "n_v2": 363,
+  "common_ids": 363,
+  "crosstab_v1_to_v2": {
+    "0->0": 201,
+    "0->1": 86,
+    "1->1": 69,
+    "2->1": 7
+  },
+  "v1_counts": {
+    "0": 287,
+    "1": 69,
+    "2": 7
+  },
+  "v2_counts": {
+    "0": 201,
+    "1": 162
+  },
+  "changed_brugada": 93,
+  "changed_basal_pattern_same_name": 44,
+  "v2_brugada_x_basal_pattern": {
+    "0,0": 201,
+    "1,0": 128,
+    "1,1": 27,
+    "1,2": 7
+  },
+  "v2_brugada_x_any_basal_pattern": {
+    "0,0": 201,
+    "1,0": 116,
+    "1,1": 46
+  }
+}

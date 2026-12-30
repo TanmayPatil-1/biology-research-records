@@ -1,0 +1,10 @@
+table,row,column,count
+crosstab_v1_to_v2,v1_control,v2_control,201
+crosstab_v1_to_v2,v1_control,v2_case,86
+crosstab_v1_to_v2,v1_case,v2_case,69
+crosstab_v1_to_v2,v1_atypical,v2_case,7
+v2_case_basal_pattern,case,non_pathological,128
+v2_case_basal_pattern,case,pathological,27
+v2_case_basal_pattern,case,prominent_type_I,7
+v2_case_any_basal_pattern,case,no_type_I_history,116
+v2_case_any_basal_pattern,case,type_I_history,46
