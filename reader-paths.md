@@ -1,11 +1,11 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 50 records (16 Settled, 34 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 51 records (16 Settled, 35 Preliminary)](README.md)
 
-Version v0.10.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.11.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Forty-two research records by Tanmay Patil (16 Settled, 34 Preliminary; Settled is not peer review), made with
+Forty-two research records by Tanmay Patil (16 Settled, 35 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -491,7 +491,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 50 records appear in at least one path (17 Settled,
+All 51 records appear in at least one path (17 Settled,
 26 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
@@ -529,9 +529,11 @@ background.
 
 - [beers-2019-2023-reclassification](./beers-2019-2023-reclassification/) — Path 4 — Preliminary
 
+- [sex-steroid-label-instability](./sex-steroid-label-instability/) — Path 4 — Preliminary
+
 ## Before you quote anything
 
-16 records are Settled and 34 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 35 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -543,7 +545,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 34 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 35 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
