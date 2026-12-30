@@ -1,0 +1,1608 @@
+{
+ "by_cycle": {
+  "2009-2010": {
+   "weight": "WTMEC2YR",
+   "weight_source": "DEMO file",
+   "igg_tested_age6": 7885,
+   "igg_pos": 490,
+   "igm_tested_age6": 7885,
+   "igm_pos": 49,
+   "igm_pos_among_igg_pos": 10,
+   "igm_pos_among_igg_neg": 39,
+   "igm_missing_among_igg_pos": 0,
+   "igm_missing_among_igg_neg": 0,
+   "igm_value_counts_age6": {
+    "2.0": 7836,
+    "nan": 706,
+    "1.0": 49
+   },
+   "igg_value_counts_age6": {
+    "2.0": 7395,
+    "nan": 706,
+    "1.0": 490
+   },
+   "unw_igg_pct": 6.214,
+   "unw_igm_among_iggpos_pct": 2.041,
+   "w_igg": {
+    "n": 7885,
+    "pos": 490,
+    "pct": 5.964,
+    "se_pp": 0.423,
+    "ci95_normal": [
+     5.135,
+     6.793
+    ],
+    "design_df": 16,
+    "pop_est": 15301721,
+    "denom_pop": 256559840
+   },
+   "w_igm_population_observed_or_reflex": {
+    "n": 7885,
+    "pos": 49,
+    "pct": 0.542,
+    "se_pp": 0.106,
+    "ci95_normal": [
+     0.334,
+     0.75
+    ],
+    "design_df": 16,
+    "pop_est": 1390446,
+    "denom_pop": 256559840
+   },
+   "w_igm_among_iggpos": {
+    "n": 490,
+    "pos": 10,
+    "pct": 1.672,
+    "se_pp": 0.752,
+    "ci95_normal": [
+     0.197,
+     3.146
+    ],
+    "design_df": 16,
+    "pop_est": 255782,
+    "denom_pop": 15301721
+   },
+   "w_igm_among_iggneg": {
+    "n": 7395,
+    "pos": 39,
+    "pct": 0.47,
+    "se_pp": 0.101,
+    "ci95_normal": [
+     0.272,
+     0.668
+    ],
+    "design_df": 16,
+    "pop_est": 1134663,
+    "denom_pop": 241258119
+   },
+   "w_share_igmpos_that_iggneg": {
+    "n": 49,
+    "pos": 39,
+    "pct": 81.604,
+    "se_pp": 7.948,
+    "ci95_normal": [
+     66.026,
+     97.182
+    ],
+    "design_df": 16,
+    "pop_est": 1134663,
+    "denom_pop": 1390446
+   },
+   "age_bands": {
+    "6-19": {
+     "igg": {
+      "n": 2162,
+      "pos": 16,
+      "pct": 0.894,
+      "se_pp": 0.341,
+      "ci95_normal": [
+       0.227,
+       1.562
+      ],
+      "design_df": 16,
+      "pop_est": 432125,
+      "denom_pop": 48325010
+     },
+     "igm_pop": {
+      "n": 2162,
+      "pos": 12,
+      "pct": 0.609,
+      "se_pp": 0.24,
+      "ci95_normal": [
+       0.139,
+       1.078
+      ],
+      "design_df": 16,
+      "pop_est": 294081,
+      "denom_pop": 48325010
+     },
+     "igm_cond": {
+      "n": 16,
+      "pos": 1,
+      "pct": 2.391,
+      "se_pp": 2.498,
+      "ci95_normal": [
+       0,
+       7.287
+      ],
+      "design_df": 16,
+      "pop_est": 10331,
+      "denom_pop": 432125
+     }
+    },
+    "20-39": {
+     "igg": {
+      "n": 1916,
+      "pos": 57,
+      "pct": 2.744,
+      "se_pp": 0.388,
+      "ci95_normal": [
+       1.983,
+       3.505
+      ],
+      "design_df": 16,
+      "pop_est": 2104216,
+      "denom_pop": 76695447
+     },
+     "igm_pop": {
+      "n": 1916,
+      "pos": 7,
+      "pct": 0.366,
+      "se_pp": 0.095,
+      "ci95_normal": [
+       0.179,
+       0.552
+      ],
+      "design_df": 16,
+      "pop_est": 280345,
+      "denom_pop": 76695447
+     },
+     "igm_cond": {
+      "n": 57,
+      "pos": 1,
+      "pct": 0.617,
+      "se_pp": 0.62,
+      "ci95_normal": [
+       0,
+       1.833
+      ],
+      "design_df": 16,
+      "pop_est": 12991,
+      "denom_pop": 2104216
+     }
+    },
+    "40-59": {
+     "igg": {
+      "n": 1917,
+      "pos": 149,
+      "pct": 7.099,
+      "se_pp": 0.738,
+      "ci95_normal": [
+       5.652,
+       8.546
+      ],
+      "design_df": 16,
+      "pop_est": 5680788,
+      "denom_pop": 80020748
+     },
+     "igm_pop": {
+      "n": 1917,
+      "pos": 12,
+      "pct": 0.508,
+      "se_pp": 0.192,
+      "ci95_normal": [
+       0.132,
+       0.884
+      ],
+      "design_df": 16,
+      "pop_est": 406246,
+      "denom_pop": 80020748
+     },
+     "igm_cond": {
+      "n": 149,
+      "pos": 4,
+      "pct": 2.32,
+      "se_pp": 1.59,
+      "ci95_normal": [
+       0,
+       5.437
+      ],
+      "design_df": 16,
+      "pop_est": 131822,
+      "denom_pop": 5680788
+     }
+    },
+    "60-150": {
+     "igg": {
+      "n": 1890,
+      "pos": 268,
+      "pct": 13.752,
+      "se_pp": 1.176,
+      "ci95_normal": [
+       11.447,
+       16.056
+      ],
+      "design_df": 16,
+      "pop_est": 7084592,
+      "denom_pop": 51518635
+     },
+     "igm_pop": {
+      "n": 1890,
+      "pos": 18,
+      "pct": 0.795,
+      "se_pp": 0.269,
+      "ci95_normal": [
+       0.269,
+       1.322
+      ],
+      "design_df": 16,
+      "pop_est": 409774,
+      "denom_pop": 51518635
+     },
+     "igm_cond": {
+      "n": 268,
+      "pos": 4,
+      "pct": 1.421,
+      "se_pp": 0.871,
+      "ci95_normal": [
+       0,
+       3.128
+      ],
+      "design_df": 16,
+      "pop_est": 100639,
+      "denom_pop": 7084592
+     }
+    }
+   }
+  },
+  "2011-2012": {
+   "weight": "WTMEC2YR",
+   "weight_source": "DEMO file",
+   "igg_tested_age6": 7066,
+   "igg_pos": 404,
+   "igm_tested_age6": 7066,
+   "igm_pos": 97,
+   "igm_pos_among_igg_pos": 38,
+   "igm_pos_among_igg_neg": 59,
+   "igm_missing_among_igg_pos": 0,
+   "igm_missing_among_igg_neg": 0,
+   "igm_value_counts_age6": {
+    "2.0": 6969,
+    "nan": 755,
+    "1.0": 97
+   },
+   "igg_value_counts_age6": {
+    "2.0": 6662,
+    "nan": 755,
+    "1.0": 404
+   },
+   "unw_igg_pct": 5.718,
+   "unw_igm_among_iggpos_pct": 9.406,
+   "w_igg": {
+    "n": 7066,
+    "pos": 404,
+    "pct": 5.824,
+    "se_pp": 0.593,
+    "ci95_normal": [
+     4.663,
+     6.986
+    ],
+    "design_df": 17,
+    "pop_est": 15304724,
+    "denom_pop": 262780626
+   },
+   "w_igm_population_observed_or_reflex": {
+    "n": 7066,
+    "pos": 97,
+    "pct": 1.641,
+    "se_pp": 0.23,
+    "ci95_normal": [
+     1.189,
+     2.093
+    ],
+    "design_df": 17,
+    "pop_est": 4312005,
+    "denom_pop": 262780626
+   },
+   "w_igm_among_iggpos": {
+    "n": 404,
+    "pos": 38,
+    "pct": 10.848,
+    "se_pp": 2.236,
+    "ci95_normal": [
+     6.465,
+     15.23
+    ],
+    "design_df": 17,
+    "pop_est": 1660201,
+    "denom_pop": 15304724
+   },
+   "w_igm_among_iggneg": {
+    "n": 6662,
+    "pos": 59,
+    "pct": 1.072,
+    "se_pp": 0.161,
+    "ci95_normal": [
+     0.756,
+     1.387
+    ],
+    "design_df": 17,
+    "pop_est": 2651805,
+    "denom_pop": 247475901
+   },
+   "w_share_igmpos_that_iggneg": {
+    "n": 97,
+    "pos": 59,
+    "pct": 61.498,
+    "se_pp": 7.025,
+    "ci95_normal": [
+     47.73,
+     75.267
+    ],
+    "design_df": 17,
+    "pop_est": 2651805,
+    "denom_pop": 4312005
+   },
+   "age_bands": {
+    "6-19": {
+     "igg": {
+      "n": 2117,
+      "pos": 11,
+      "pct": 0.364,
+      "se_pp": 0.146,
+      "ci95_normal": [
+       0.077,
+       0.651
+      ],
+      "design_df": 17,
+      "pop_est": 183330,
+      "denom_pop": 50365402
+     },
+     "igm_pop": {
+      "n": 2117,
+      "pos": 20,
+      "pct": 1.199,
+      "se_pp": 0.278,
+      "ci95_normal": [
+       0.653,
+       1.744
+      ],
+      "design_df": 17,
+      "pop_est": 603653,
+      "denom_pop": 50365402
+     },
+     "igm_cond": {
+      "n": 11,
+      "pos": 4,
+      "pct": 35.821,
+      "se_pp": 18.908,
+      "ci95_normal": [
+       0,
+       72.88
+      ],
+      "design_df": 17,
+      "pop_est": 65670,
+      "denom_pop": 183330
+     }
+    },
+    "20-39": {
+     "igg": {
+      "n": 1754,
+      "pos": 55,
+      "pct": 2.099,
+      "se_pp": 0.336,
+      "ci95_normal": [
+       1.44,
+       2.758
+      ],
+      "design_df": 17,
+      "pop_est": 1608614,
+      "denom_pop": 76636678
+     },
+     "igm_pop": {
+      "n": 1754,
+      "pos": 29,
+      "pct": 1.594,
+      "se_pp": 0.323,
+      "ci95_normal": [
+       0.961,
+       2.227
+      ],
+      "design_df": 17,
+      "pop_est": 1221316,
+      "denom_pop": 76636678
+     },
+     "igm_cond": {
+      "n": 55,
+      "pos": 10,
+      "pct": 17.569,
+      "se_pp": 6.628,
+      "ci95_normal": [
+       4.578,
+       30.56
+      ],
+      "design_df": 17,
+      "pop_est": 282620,
+      "denom_pop": 1608614
+     }
+    },
+    "40-59": {
+     "igg": {
+      "n": 1646,
+      "pos": 127,
+      "pct": 6.966,
+      "se_pp": 1.441,
+      "ci95_normal": [
+       4.141,
+       9.791
+      ],
+      "design_df": 17,
+      "pop_est": 5678954,
+      "denom_pop": 81524395
+     },
+     "igm_pop": {
+      "n": 1646,
+      "pos": 16,
+      "pct": 1.324,
+      "se_pp": 0.382,
+      "ci95_normal": [
+       0.576,
+       2.072
+      ],
+      "design_df": 17,
+      "pop_est": 1079004,
+      "denom_pop": 81524395
+     },
+     "igm_cond": {
+      "n": 127,
+      "pos": 8,
+      "pct": 10.648,
+      "se_pp": 3.643,
+      "ci95_normal": [
+       3.508,
+       17.788
+      ],
+      "design_df": 17,
+      "pop_est": 604690,
+      "denom_pop": 5678954
+     }
+    },
+    "60-150": {
+     "igg": {
+      "n": 1549,
+      "pos": 211,
+      "pct": 14.439,
+      "se_pp": 1.473,
+      "ci95_normal": [
+       11.553,
+       17.326
+      ],
+      "design_df": 17,
+      "pop_est": 7833825,
+      "denom_pop": 54254151
+     },
+     "igm_pop": {
+      "n": 1549,
+      "pos": 32,
+      "pct": 2.595,
+      "se_pp": 0.566,
+      "ci95_normal": [
+       1.485,
+       3.705
+      ],
+      "design_df": 17,
+      "pop_est": 1408033,
+      "denom_pop": 54254151
+     },
+     "igm_cond": {
+      "n": 211,
+      "pos": 16,
+      "pct": 9.028,
+      "se_pp": 2.102,
+      "ci95_normal": [
+       4.908,
+       13.148
+      ],
+      "design_df": 17,
+      "pop_est": 707221,
+      "denom_pop": 7833825
+     }
+    }
+   }
+  },
+  "2013-2014": {
+   "weight": "WTMEC2YR",
+   "weight_source": "DEMO file",
+   "igg_tested_age6": 7656,
+   "igg_pos": 344,
+   "igm_tested_age6": 7656,
+   "igm_pos": 47,
+   "igm_pos_among_igg_pos": 14,
+   "igm_pos_among_igg_neg": 33,
+   "igm_missing_among_igg_pos": 0,
+   "igm_missing_among_igg_neg": 0,
+   "igm_value_counts_age6": {
+    "2.0": 7609,
+    "nan": 635,
+    "1.0": 47
+   },
+   "igg_value_counts_age6": {
+    "2.0": 7312,
+    "nan": 635,
+    "1.0": 344
+   },
+   "unw_igg_pct": 4.493,
+   "unw_igm_among_iggpos_pct": 4.07,
+   "w_igg": {
+    "n": 7656,
+    "pos": 344,
+    "pct": 4.638,
+    "se_pp": 0.485,
+    "ci95_normal": [
+     3.687,
+     5.589
+    ],
+    "design_df": 15,
+    "pop_est": 12613393,
+    "denom_pop": 271969196
+   },
+   "w_igm_population_observed_or_reflex": {
+    "n": 7656,
+    "pos": 47,
+    "pct": 0.654,
+    "se_pp": 0.159,
+    "ci95_normal": [
+     0.342,
+     0.967
+    ],
+    "design_df": 15,
+    "pop_est": 1779596,
+    "denom_pop": 271969196
+   },
+   "w_igm_among_iggpos": {
+    "n": 344,
+    "pos": 14,
+    "pct": 5.827,
+    "se_pp": 1.772,
+    "ci95_normal": [
+     2.353,
+     9.301
+    ],
+    "design_df": 15,
+    "pop_est": 735014,
+    "denom_pop": 12613393
+   },
+   "w_igm_among_iggneg": {
+    "n": 7312,
+    "pos": 33,
+    "pct": 0.403,
+    "se_pp": 0.102,
+    "ci95_normal": [
+     0.202,
+     0.603
+    ],
+    "design_df": 15,
+    "pop_est": 1044582,
+    "denom_pop": 259355803
+   },
+   "w_share_igmpos_that_iggneg": {
+    "n": 47,
+    "pos": 33,
+    "pct": 58.698,
+    "se_pp": 8.937,
+    "ci95_normal": [
+     41.181,
+     76.214
+    ],
+    "design_df": 15,
+    "pop_est": 1044582,
+    "denom_pop": 1779596
+   },
+   "age_bands": {
+    "6-19": {
+     "igg": {
+      "n": 2295,
+      "pos": 14,
+      "pct": 0.529,
+      "se_pp": 0.168,
+      "ci95_normal": [
+       0.199,
+       0.859
+      ],
+      "design_df": 15,
+      "pop_est": 265598,
+      "denom_pop": 50174763
+     },
+     "igm_pop": {
+      "n": 2295,
+      "pos": 6,
+      "pct": 0.295,
+      "se_pp": 0.156,
+      "ci95_normal": [
+       0,
+       0.601
+      ],
+      "design_df": 15,
+      "pop_est": 147980,
+      "denom_pop": 50174763
+     },
+     "igm_cond": {
+      "n": 14,
+      "pos": 0,
+      "pct": 0.0,
+      "se_pp": 0.0,
+      "ci95_normal": [
+       0,
+       0.0
+      ],
+      "design_df": 15,
+      "pop_est": 0,
+      "denom_pop": 265598
+     }
+    },
+    "20-39": {
+     "igg": {
+      "n": 1807,
+      "pos": 26,
+      "pct": 1.032,
+      "se_pp": 0.284,
+      "ci95_normal": [
+       0.477,
+       1.588
+      ],
+      "design_df": 15,
+      "pop_est": 829455,
+      "denom_pop": 80357188
+     },
+     "igm_pop": {
+      "n": 1807,
+      "pos": 8,
+      "pct": 0.356,
+      "se_pp": 0.159,
+      "ci95_normal": [
+       0.045,
+       0.668
+      ],
+      "design_df": 15,
+      "pop_est": 286135,
+      "denom_pop": 80357188
+     },
+     "igm_cond": {
+      "n": 26,
+      "pos": 2,
+      "pct": 12.277,
+      "se_pp": 10.427,
+      "ci95_normal": [
+       0,
+       32.714
+      ],
+      "design_df": 15,
+      "pop_est": 101835,
+      "denom_pop": 829455
+     }
+    },
+    "40-59": {
+     "igg": {
+      "n": 1845,
+      "pos": 115,
+      "pct": 5.659,
+      "se_pp": 1.074,
+      "ci95_normal": [
+       3.554,
+       7.764
+      ],
+      "design_df": 15,
+      "pop_est": 4630966,
+      "denom_pop": 81835476
+     },
+     "igm_pop": {
+      "n": 1845,
+      "pos": 14,
+      "pct": 0.574,
+      "se_pp": 0.17,
+      "ci95_normal": [
+       0.241,
+       0.907
+      ],
+      "design_df": 15,
+      "pop_est": 469977,
+      "denom_pop": 81835476
+     },
+     "igm_cond": {
+      "n": 115,
+      "pos": 4,
+      "pct": 4.383,
+      "se_pp": 2.623,
+      "ci95_normal": [
+       0,
+       9.525
+      ],
+      "design_df": 15,
+      "pop_est": 202995,
+      "denom_pop": 4630966
+     }
+    },
+    "60-150": {
+     "igg": {
+      "n": 1709,
+      "pos": 189,
+      "pct": 11.556,
+      "se_pp": 0.955,
+      "ci95_normal": [
+       9.684,
+       13.428
+      ],
+      "design_df": 15,
+      "pop_est": 6887374,
+      "denom_pop": 59601768
+     },
+     "igm_pop": {
+      "n": 1709,
+      "pos": 19,
+      "pct": 1.469,
+      "se_pp": 0.56,
+      "ci95_normal": [
+       0.371,
+       2.567
+      ],
+      "design_df": 15,
+      "pop_est": 875503,
+      "denom_pop": 59601768
+     },
+     "igm_cond": {
+      "n": 189,
+      "pos": 8,
+      "pct": 6.246,
+      "se_pp": 2.621,
+      "ci95_normal": [
+       1.108,
+       11.384
+      ],
+      "design_df": 15,
+      "pop_est": 430184,
+      "denom_pop": 6887374
+     }
+    }
+   }
+  },
+  "2015-2016": {
+   "weight": "WTMEC2YR",
+   "weight_source": "DEMO file",
+   "igg_tested_age6": 7124,
+   "igg_pos": 537,
+   "igm_tested_age6": 7124,
+   "igm_pos": 90,
+   "igm_pos_among_igg_pos": 29,
+   "igm_pos_among_igg_neg": 61,
+   "igm_missing_among_igg_pos": 0,
+   "igm_missing_among_igg_neg": 0,
+   "igm_value_counts_age6": {
+    "2.0": 7034,
+    "nan": 897,
+    "1.0": 90
+   },
+   "igg_value_counts_age6": {
+    "2.0": 6587,
+    "nan": 897,
+    "1.0": 537
+   },
+   "unw_igg_pct": 7.538,
+   "unw_igm_among_iggpos_pct": 5.4,
+   "w_igg": {
+    "n": 7124,
+    "pos": 537,
+    "pct": 8.081,
+    "se_pp": 0.75,
+    "ci95_normal": [
+     6.612,
+     9.551
+    ],
+    "design_df": 15,
+    "pop_est": 21536500,
+    "denom_pop": 266494822
+   },
+   "w_igm_population_observed_or_reflex": {
+    "n": 7124,
+    "pos": 90,
+    "pct": 1.244,
+    "se_pp": 0.192,
+    "ci95_normal": [
+     0.867,
+     1.621
+    ],
+    "design_df": 15,
+    "pop_est": 3316193,
+    "denom_pop": 266494822
+   },
+   "w_igm_among_iggpos": {
+    "n": 537,
+    "pos": 29,
+    "pct": 6.166,
+    "se_pp": 1.813,
+    "ci95_normal": [
+     2.611,
+     9.72
+    ],
+    "design_df": 15,
+    "pop_est": 1327909,
+    "denom_pop": 21536500
+   },
+   "w_igm_among_iggneg": {
+    "n": 6587,
+    "pos": 61,
+    "pct": 0.812,
+    "se_pp": 0.201,
+    "ci95_normal": [
+     0.419,
+     1.205
+    ],
+    "design_df": 15,
+    "pop_est": 1988284,
+    "denom_pop": 244958322
+   },
+   "w_share_igmpos_that_iggneg": {
+    "n": 90,
+    "pos": 61,
+    "pct": 59.957,
+    "se_pp": 9.915,
+    "ci95_normal": [
+     40.524,
+     79.39
+    ],
+    "design_df": 15,
+    "pop_est": 1988284,
+    "denom_pop": 3316193
+   },
+   "age_bands": {
+    "6-19": {
+     "igg": {
+      "n": 2083,
+      "pos": 8,
+      "pct": 0.274,
+      "se_pp": 0.117,
+      "ci95_normal": [
+       0.045,
+       0.502
+      ],
+      "design_df": 15,
+      "pop_est": 130544,
+      "denom_pop": 47728675
+     },
+     "igm_pop": {
+      "n": 2083,
+      "pos": 24,
+      "pct": 1.057,
+      "se_pp": 0.197,
+      "ci95_normal": [
+       0.672,
+       1.442
+      ],
+      "design_df": 15,
+      "pop_est": 504497,
+      "denom_pop": 47728675
+     },
+     "igm_cond": {
+      "n": 8,
+      "pos": 0,
+      "pct": 0.0,
+      "se_pp": 0.0,
+      "ci95_normal": [
+       0,
+       0.0
+      ],
+      "design_df": 15,
+      "pop_est": 0,
+      "denom_pop": 130544
+     }
+    },
+    "20-39": {
+     "igg": {
+      "n": 1686,
+      "pos": 66,
+      "pct": 2.574,
+      "se_pp": 0.364,
+      "ci95_normal": [
+       1.861,
+       3.288
+      ],
+      "design_df": 15,
+      "pop_est": 1994264,
+      "denom_pop": 77464904
+     },
+     "igm_pop": {
+      "n": 1686,
+      "pos": 15,
+      "pct": 0.727,
+      "se_pp": 0.24,
+      "ci95_normal": [
+       0.257,
+       1.197
+      ],
+      "design_df": 15,
+      "pop_est": 563282,
+      "denom_pop": 77464904
+     },
+     "igm_cond": {
+      "n": 66,
+      "pos": 5,
+      "pct": 5.027,
+      "se_pp": 2.247,
+      "ci95_normal": [
+       0.623,
+       9.431
+      ],
+      "design_df": 15,
+      "pop_est": 100253,
+      "denom_pop": 1994264
+     }
+    },
+    "40-59": {
+     "igg": {
+      "n": 1678,
+      "pos": 144,
+      "pct": 6.41,
+      "se_pp": 0.996,
+      "ci95_normal": [
+       4.457,
+       8.363
+      ],
+      "design_df": 15,
+      "pop_est": 5084904,
+      "denom_pop": 79326579
+     },
+     "igm_pop": {
+      "n": 1678,
+      "pos": 23,
+      "pct": 1.504,
+      "se_pp": 0.497,
+      "ci95_normal": [
+       0.53,
+       2.478
+      ],
+      "design_df": 15,
+      "pop_est": 1192849,
+      "denom_pop": 79326579
+     },
+     "igm_cond": {
+      "n": 144,
+      "pos": 10,
+      "pct": 9.408,
+      "se_pp": 3.956,
+      "ci95_normal": [
+       1.654,
+       17.162
+      ],
+      "design_df": 15,
+      "pop_est": 478368,
+      "denom_pop": 5084904
+     }
+    },
+    "60-150": {
+     "igg": {
+      "n": 1677,
+      "pos": 319,
+      "pct": 23.117,
+      "se_pp": 2.48,
+      "ci95_normal": [
+       18.257,
+       27.977
+      ],
+      "design_df": 15,
+      "pop_est": 14326788,
+      "denom_pop": 61974664
+     },
+     "igm_pop": {
+      "n": 1677,
+      "pos": 28,
+      "pct": 1.703,
+      "se_pp": 0.339,
+      "ci95_normal": [
+       1.038,
+       2.368
+      ],
+      "design_df": 15,
+      "pop_est": 1055566,
+      "denom_pop": 61974664
+     },
+     "igm_cond": {
+      "n": 319,
+      "pos": 14,
+      "pct": 5.23,
+      "se_pp": 1.579,
+      "ci95_normal": [
+       2.135,
+       8.325
+      ],
+      "design_df": 15,
+      "pop_est": 749289,
+      "denom_pop": 14326788
+     }
+    }
+   }
+  },
+  "2017-2018": {
+   "weight": "WTMEC2YR",
+   "weight_source": "DEMO file",
+   "igg_tested_age6": 6791,
+   "igg_pos": 538,
+   "igm_tested_age6": 6792,
+   "igm_pos": 86,
+   "igm_pos_among_igg_pos": 27,
+   "igm_pos_among_igg_neg": 59,
+   "igm_missing_among_igg_pos": 0,
+   "igm_missing_among_igg_neg": 1,
+   "igm_value_counts_age6": {
+    "2.0": 6706,
+    "nan": 643,
+    "1.0": 86
+   },
+   "igg_value_counts_age6": {
+    "2.0": 6253,
+    "nan": 644,
+    "1.0": 538
+   },
+   "unw_igg_pct": 7.922,
+   "unw_igm_among_iggpos_pct": 5.019,
+   "w_igg": {
+    "n": 6791,
+    "pos": 538,
+    "pct": 7.061,
+    "se_pp": 0.805,
+    "ci95_normal": [
+     5.482,
+     8.64
+    ],
+    "design_df": 15,
+    "pop_est": 19522722,
+    "denom_pop": 276493153
+   },
+   "w_igm_population_observed_or_reflex": {
+    "n": 6791,
+    "pos": 86,
+    "pct": 1.131,
+    "se_pp": 0.208,
+    "ci95_normal": [
+     0.724,
+     1.539
+    ],
+    "design_df": 15,
+    "pop_est": 3128257,
+    "denom_pop": 276493153
+   },
+   "w_igm_among_iggpos": {
+    "n": 538,
+    "pos": 27,
+    "pct": 5.17,
+    "se_pp": 1.133,
+    "ci95_normal": [
+     2.95,
+     7.391
+    ],
+    "design_df": 15,
+    "pop_est": 1009387,
+    "denom_pop": 19522722
+   },
+   "w_igm_among_iggneg": {
+    "n": 6252,
+    "pos": 59,
+    "pct": 0.825,
+    "se_pp": 0.218,
+    "ci95_normal": [
+     0.398,
+     1.251
+    ],
+    "design_df": 15,
+    "pop_est": 2118870,
+    "denom_pop": 256953839
+   },
+   "w_share_igmpos_that_iggneg": {
+    "n": 86,
+    "pos": 59,
+    "pct": 67.733,
+    "se_pp": 8.725,
+    "ci95_normal": [
+     50.632,
+     84.835
+    ],
+    "design_df": 15,
+    "pop_est": 2118870,
+    "denom_pop": 3128257
+   },
+   "age_bands": {
+    "6-19": {
+     "igg": {
+      "n": 1823,
+      "pos": 9,
+      "pct": 0.372,
+      "se_pp": 0.119,
+      "ci95_normal": [
+       0.139,
+       0.605
+      ],
+      "design_df": 15,
+      "pop_est": 180515,
+      "denom_pop": 48541943
+     },
+     "igm_pop": {
+      "n": 1823,
+      "pos": 20,
+      "pct": 0.798,
+      "se_pp": 0.318,
+      "ci95_normal": [
+       0.174,
+       1.421
+      ],
+      "design_df": 15,
+      "pop_est": 387220,
+      "denom_pop": 48541943
+     },
+     "igm_cond": {
+      "n": 9,
+      "pos": 2,
+      "pct": 17.169,
+      "se_pp": 11.405,
+      "ci95_normal": [
+       0,
+       39.523
+      ],
+      "design_df": 15,
+      "pop_est": 30993,
+      "denom_pop": 180515
+     }
+    },
+    "20-39": {
+     "igg": {
+      "n": 1487,
+      "pos": 55,
+      "pct": 2.997,
+      "se_pp": 0.737,
+      "ci95_normal": [
+       1.553,
+       4.441
+      ],
+      "design_df": 15,
+      "pop_est": 2444342,
+      "denom_pop": 81562009
+     },
+     "igm_pop": {
+      "n": 1487,
+      "pos": 18,
+      "pct": 1.223,
+      "se_pp": 0.422,
+      "ci95_normal": [
+       0.396,
+       2.051
+      ],
+      "design_df": 15,
+      "pop_est": 997834,
+      "denom_pop": 81562009
+     },
+     "igm_cond": {
+      "n": 55,
+      "pos": 4,
+      "pct": 5.476,
+      "se_pp": 1.885,
+      "ci95_normal": [
+       1.781,
+       9.171
+      ],
+      "design_df": 15,
+      "pop_est": 133845,
+      "denom_pop": 2444342
+     }
+    },
+    "40-59": {
+     "igg": {
+      "n": 1567,
+      "pos": 128,
+      "pct": 6.254,
+      "se_pp": 0.869,
+      "ci95_normal": [
+       4.55,
+       7.958
+      ],
+      "design_df": 15,
+      "pop_est": 4971377,
+      "denom_pop": 79490628
+     },
+     "igm_pop": {
+      "n": 1567,
+      "pos": 13,
+      "pct": 0.453,
+      "se_pp": 0.144,
+      "ci95_normal": [
+       0.17,
+       0.736
+      ],
+      "design_df": 15,
+      "pop_est": 360443,
+      "denom_pop": 79490628
+     },
+     "igm_cond": {
+      "n": 128,
+      "pos": 1,
+      "pct": 0.469,
+      "se_pp": 0.477,
+      "ci95_normal": [
+       0,
+       1.403
+      ],
+      "design_df": 15,
+      "pop_est": 23306,
+      "denom_pop": 4971377
+     }
+    },
+    "60-150": {
+     "igg": {
+      "n": 1914,
+      "pos": 346,
+      "pct": 17.828,
+      "se_pp": 1.916,
+      "ci95_normal": [
+       14.073,
+       21.582
+      ],
+      "design_df": 15,
+      "pop_est": 11926488,
+      "denom_pop": 66898573
+     },
+     "igm_pop": {
+      "n": 1914,
+      "pos": 35,
+      "pct": 2.067,
+      "se_pp": 0.496,
+      "ci95_normal": [
+       1.094,
+       3.04
+      ],
+      "design_df": 15,
+      "pop_est": 1382759,
+      "denom_pop": 66898573
+     },
+     "igm_cond": {
+      "n": 346,
+      "pos": 20,
+      "pct": 6.886,
+      "se_pp": 1.642,
+      "ci95_normal": [
+       3.667,
+       10.105
+      ],
+      "design_df": 15,
+      "pop_est": 821242,
+      "denom_pop": 11926488
+     }
+    }
+   }
+  },
+  "2021-2023": {
+   "weight": "WTPH2YR",
+   "weight_source": "HEPE file",
+   "igg_tested_age6": 7120,
+   "igg_pos": 836,
+   "igm_tested_age6": 836,
+   "igm_pos": 128,
+   "igm_pos_among_igg_pos": 128,
+   "igm_pos_among_igg_neg": 0,
+   "igm_missing_among_igg_pos": 0,
+   "igm_missing_among_igg_neg": 6284,
+   "igm_value_counts_age6": {
+    "nan": 7232,
+    "2.0": 708,
+    "1.0": 128
+   },
+   "igg_value_counts_age6": {
+    "2.0": 6284,
+    "nan": 947,
+    "1.0": 836,
+    "3.0": 1
+   },
+   "unw_igg_pct": 11.742,
+   "unw_igm_among_iggpos_pct": 15.311,
+   "w_igg": {
+    "n": 7120,
+    "pos": 836,
+    "pct": 9.925,
+    "se_pp": 0.699,
+    "ci95_normal": [
+     8.555,
+     11.294
+    ],
+    "design_df": 15,
+    "pop_est": 29356461,
+    "denom_pop": 295788308
+   },
+   "w_igm_population_observed_or_reflex": {
+    "n": 7120,
+    "pos": 128,
+    "pct": 1.616,
+    "se_pp": 0.26,
+    "ci95_normal": [
+     1.107,
+     2.125
+    ],
+    "design_df": 15,
+    "pop_est": 4779943,
+    "denom_pop": 295788308
+   },
+   "w_igm_among_iggpos": {
+    "n": 836,
+    "pos": 128,
+    "pct": 16.282,
+    "se_pp": 2.075,
+    "ci95_normal": [
+     12.215,
+     20.35
+    ],
+    "design_df": 15,
+    "pop_est": 4779943,
+    "denom_pop": 29356461
+   },
+   "w_igm_among_iggneg": null,
+   "w_share_igmpos_that_iggneg": {
+    "n": 128,
+    "pos": 0,
+    "pct": 0.0,
+    "se_pp": 0.0,
+    "ci95_normal": [
+     0,
+     0.0
+    ],
+    "design_df": 15,
+    "pop_est": 0,
+    "denom_pop": 4779943
+   },
+   "age_bands": {
+    "6-19": {
+     "igg": {
+      "n": 1471,
+      "pos": 12,
+      "pct": 0.737,
+      "se_pp": 0.263,
+      "ci95_normal": [
+       0.22,
+       1.253
+      ],
+      "design_df": 15,
+      "pop_est": 422193,
+      "denom_pop": 57310678
+     },
+     "igm_pop": {
+      "n": 1471,
+      "pos": 2,
+      "pct": 0.19,
+      "se_pp": 0.141,
+      "ci95_normal": [
+       0,
+       0.466
+      ],
+      "design_df": 15,
+      "pop_est": 108725,
+      "denom_pop": 57310678
+     },
+     "igm_cond": {
+      "n": 12,
+      "pos": 2,
+      "pct": 25.753,
+      "se_pp": 15.07,
+      "ci95_normal": [
+       0,
+       55.29
+      ],
+      "design_df": 15,
+      "pop_est": 108725,
+      "denom_pop": 422193
+     }
+    },
+    "20-39": {
+     "igg": {
+      "n": 1425,
+      "pos": 42,
+      "pct": 3.243,
+      "se_pp": 0.851,
+      "ci95_normal": [
+       1.576,
+       4.911
+      ],
+      "design_df": 15,
+      "pop_est": 2745996,
+      "denom_pop": 84663884
+     },
+     "igm_pop": {
+      "n": 1425,
+      "pos": 7,
+      "pct": 0.608,
+      "se_pp": 0.262,
+      "ci95_normal": [
+       0.094,
+       1.123
+      ],
+      "design_df": 15,
+      "pop_est": 514926,
+      "denom_pop": 84663884
+     },
+     "igm_cond": {
+      "n": 42,
+      "pos": 7,
+      "pct": 18.752,
+      "se_pp": 6.655,
+      "ci95_normal": [
+       5.708,
+       31.796
+      ],
+      "design_df": 15,
+      "pop_est": 514926,
+      "denom_pop": 2745996
+     }
+    },
+    "40-59": {
+     "igg": {
+      "n": 1633,
+      "pos": 169,
+      "pct": 9.979,
+      "se_pp": 0.847,
+      "ci95_normal": [
+       8.319,
+       11.639
+      ],
+      "design_df": 15,
+      "pop_est": 7954546,
+      "denom_pop": 79711715
+     },
+     "igm_pop": {
+      "n": 1633,
+      "pos": 21,
+      "pct": 1.614,
+      "se_pp": 0.316,
+      "ci95_normal": [
+       0.996,
+       2.233
+      ],
+      "design_df": 15,
+      "pop_est": 1286874,
+      "denom_pop": 79711715
+     },
+     "igm_cond": {
+      "n": 169,
+      "pos": 21,
+      "pct": 16.178,
+      "se_pp": 3.007,
+      "ci95_normal": [
+       10.284,
+       22.071
+      ],
+      "design_df": 15,
+      "pop_est": 1286874,
+      "denom_pop": 7954546
+     }
+    },
+    "60-150": {
+     "igg": {
+      "n": 2591,
+      "pos": 613,
+      "pct": 24.606,
+      "se_pp": 1.274,
+      "ci95_normal": [
+       22.108,
+       27.104
+      ],
+      "design_df": 15,
+      "pop_est": 18233726,
+      "denom_pop": 74102032
+     },
+     "igm_pop": {
+      "n": 2591,
+      "pos": 98,
+      "pct": 3.872,
+      "se_pp": 0.675,
+      "ci95_normal": [
+       2.549,
+       5.195
+      ],
+      "design_df": 15,
+      "pop_est": 2869418,
+      "denom_pop": 74102032
+     },
+     "igm_cond": {
+      "n": 613,
+      "pos": 98,
+      "pct": 15.737,
+      "se_pp": 2.462,
+      "ci95_normal": [
+       10.911,
+       20.562
+      ],
+      "design_df": 15,
+      "pop_est": 2869418,
+      "denom_pop": 18233726
+     }
+    }
+   }
+  }
+ },
+ "pooled_2009_2018_unweighted": {
+  "igg_pos": 2313,
+  "igm_pos": 369,
+  "igm_iggpos": 118,
+  "igm_iggneg": 251,
+  "both_n": 36521,
+  "iggneg_n": 34209,
+  "share_igmpos_iggneg_pct": 68.022,
+  "igm_given_iggpos_pct": 5.102,
+  "igm_given_iggneg_pct": 0.734
+ },
+ "P_HEPE_2017_Mar2020": {
+  "weight": "WTMECPRP",
+  "igg_tested_age6": 10912,
+  "igg_pos": 869,
+  "igm_tested_age6": 10912,
+  "igm_pos": 241,
+  "igm_pos_among_igg_pos": 69,
+  "igm_pos_among_igg_neg": 172,
+  "igm_missing_among_igg_pos": 2,
+  "igm_missing_among_igg_neg": 2,
+  "igm_value_counts_age6": {
+   "2.0": 10671,
+   "nan": 1286,
+   "1.0": 241
+  },
+  "w_igg": {
+   "n": 10912,
+   "pos": 869,
+   "pct": 7.96,
+   "se_pp": 0.725,
+   "ci95_normal": [
+    6.538,
+    9.381
+   ],
+   "design_df": 25,
+   "pop_est": 21924065,
+   "denom_pop": 275443260
+  },
+  "w_igm_pop": {
+   "n": 10912,
+   "pos": 241,
+   "pct": 2.143,
+   "se_pp": 0.213,
+   "ci95_normal": [
+    1.726,
+    2.56
+   ],
+   "design_df": 25,
+   "pop_est": 5902414,
+   "denom_pop": 275443260
+  },
+  "w_igm_among_iggpos": {
+   "n": 867,
+   "pos": 69,
+   "pct": 9.672,
+   "se_pp": 1.386,
+   "ci95_normal": [
+    6.955,
+    12.389
+   ],
+   "design_df": 25,
+   "pop_est": 2106937,
+   "denom_pop": 21783820
+  },
+  "w_igm_among_iggneg": {
+   "n": 10041,
+   "pos": 172,
+   "pct": 1.497,
+   "se_pp": 0.183,
+   "ci95_normal": [
+    1.138,
+    1.857
+   ],
+   "design_df": 25,
+   "pop_est": 3795477,
+   "denom_pop": 253480224
+  }
+ },
+ "implied_incidence_pct_per_yr": {
+  "3mo": 6.464,
+  "4mo": 4.848,
+  "6mo": 3.232,
+  "12mo": 1.616
+ }
+}

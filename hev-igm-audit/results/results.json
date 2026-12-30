@@ -1,0 +1,160 @@
+{
+ "by_cycle_unweighted": [
+  {
+   "cycle": "2009-2010",
+   "igg_tested": 7885,
+   "igg_pos": 490,
+   "igm_tested": 7885,
+   "igm_pos": 49,
+   "igm_pos_among_igg_pos": 10,
+   "igm_pos_among_igg_neg": 39
+  },
+  {
+   "cycle": "2011-2012",
+   "igg_tested": 7066,
+   "igg_pos": 404,
+   "igm_tested": 7066,
+   "igm_pos": 97,
+   "igm_pos_among_igg_pos": 38,
+   "igm_pos_among_igg_neg": 59
+  },
+  {
+   "cycle": "2013-2014",
+   "igg_tested": 7656,
+   "igg_pos": 344,
+   "igm_tested": 7656,
+   "igm_pos": 47,
+   "igm_pos_among_igg_pos": 14,
+   "igm_pos_among_igg_neg": 33
+  },
+  {
+   "cycle": "2015-2016",
+   "igg_tested": 7124,
+   "igg_pos": 537,
+   "igm_tested": 7124,
+   "igm_pos": 90,
+   "igm_pos_among_igg_pos": 29,
+   "igm_pos_among_igg_neg": 61
+  },
+  {
+   "cycle": "2017-2018",
+   "igg_tested": 6791,
+   "igg_pos": 538,
+   "igm_tested": 6792,
+   "igm_pos": 86,
+   "igm_pos_among_igg_pos": 27,
+   "igm_pos_among_igg_neg": 59
+  },
+  {
+   "cycle": "2021-2023",
+   "igg_tested": 7120,
+   "igg_pos": 836,
+   "igm_tested": 836,
+   "igm_pos": 128,
+   "igm_pos_among_igg_pos": 128,
+   "igm_pos_among_igg_neg": 0
+  }
+ ],
+ "hev_igg_age6_weighted": {
+  "n": 7120,
+  "pos": 836,
+  "pct": 9.925,
+  "ci": [
+   8.555,
+   11.294
+  ]
+ },
+ "hev_igm_population_reflex_assumed_weighted": {
+  "n": 7120,
+  "pos": 128,
+  "pct": 1.616,
+  "ci": [
+   1.107,
+   2.125
+  ]
+ },
+ "hev_igm_among_igg_pos_weighted": {
+  "n": 836,
+  "pos": 128,
+  "pct": 16.282,
+  "ci": [
+   12.215,
+   20.35
+  ]
+ },
+ "igg_6_19": {
+  "n": 1471,
+  "pos": 12,
+  "pct": 0.737,
+  "ci": [
+   0.22,
+   1.253
+  ]
+ },
+ "igm_pop_6_19": {
+  "n": 1471,
+  "pos": 2,
+  "pct": 0.19,
+  "ci": [
+   0,
+   0.466
+  ]
+ },
+ "igg_20_39": {
+  "n": 1425,
+  "pos": 42,
+  "pct": 3.243,
+  "ci": [
+   1.576,
+   4.911
+  ]
+ },
+ "igm_pop_20_39": {
+  "n": 1425,
+  "pos": 7,
+  "pct": 0.608,
+  "ci": [
+   0.094,
+   1.123
+  ]
+ },
+ "igg_40_59": {
+  "n": 1633,
+  "pos": 169,
+  "pct": 9.979,
+  "ci": [
+   8.319,
+   11.639
+  ]
+ },
+ "igm_pop_40_59": {
+  "n": 1633,
+  "pos": 21,
+  "pct": 1.614,
+  "ci": [
+   0.996,
+   2.233
+  ]
+ },
+ "igg_60_150": {
+  "n": 2591,
+  "pos": 613,
+  "pct": 24.606,
+  "ci": [
+   22.108,
+   27.104
+  ]
+ },
+ "igm_pop_60_150": {
+  "n": 2591,
+  "pos": 98,
+  "pct": 3.872,
+  "ci": [
+   2.549,
+   5.195
+  ]
+ },
+ "implied_annual_incidence_pct_if_igm_4mo": 4.85,
+ "implied_annual_incidence_pct_if_igm_6mo": 3.23,
+ "implied_annual_incidence_pct_if_igm_12mo": 1.62
+}
