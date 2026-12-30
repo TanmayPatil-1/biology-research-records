@@ -1,0 +1,280 @@
+{
+  "snapshot_utc": "2026-12-30T09:16:53.616835+00:00",
+  "registry_has_results_total": 81671,
+  "fetched": 81671,
+  "eligible_interventional_results_2018_2024": 36847,
+  "ca_missing_share_eligible_pct": 0.0,
+  "pi_employee_true": 10967,
+  "pi_employee_false": 25880,
+  "pi_employee_missing": 0,
+  "denominator_nonemployee_pi_restrictive_known": 25880,
+  "restrictive_n": 13711,
+  "restrictive_pct": 52.98,
+  "restriction_types": {
+    "GT60": 1342,
+    "OTHER": 9231,
+    "MISSING_TYPE": 1807,
+    "LTE60": 1331
+  },
+  "other_pct_of_restrictions": 67.33,
+  "lte60_pct_of_restrictions": 9.71,
+  "gt60_pct_of_restrictions": 9.79,
+  "by_sponsor_class": {
+    "FED": {
+      "denominator": 252,
+      "restrictive": 7,
+      "restrictive_pct": 2.78,
+      "other": 5,
+      "other_pct_of_restrictions": 71.43,
+      "lte60": 2,
+      "gt60": 0
+    },
+    "INDIV": {
+      "denominator": 17,
+      "restrictive": 2,
+      "restrictive_pct": 11.76,
+      "other": 0,
+      "other_pct_of_restrictions": 0.0,
+      "lte60": 0,
+      "gt60": 1
+    },
+    "INDUSTRY": {
+      "denominator": 15625,
+      "restrictive": 12447,
+      "restrictive_pct": 79.66,
+      "other": 8899,
+      "other_pct_of_restrictions": 71.5,
+      "lte60": 697,
+      "gt60": 1250
+    },
+    "NETWORK": {
+      "denominator": 294,
+      "restrictive": 178,
+      "restrictive_pct": 60.54,
+      "other": 83,
+      "other_pct_of_restrictions": 46.63,
+      "lte60": 89,
+      "gt60": 2
+    },
+    "NIH": {
+      "denominator": 756,
+      "restrictive": 399,
+      "restrictive_pct": 52.78,
+      "other": 31,
+      "other_pct_of_restrictions": 7.77,
+      "lte60": 357,
+      "gt60": 2
+    },
+    "OTHER": {
+      "denominator": 8873,
+      "restrictive": 660,
+      "restrictive_pct": 7.44,
+      "other": 208,
+      "other_pct_of_restrictions": 31.52,
+      "lte60": 178,
+      "gt60": 86
+    },
+    "OTHER_GOV": {
+      "denominator": 56,
+      "restrictive": 11,
+      "restrictive_pct": 19.64,
+      "other": 5,
+      "other_pct_of_restrictions": 45.45,
+      "lte60": 2,
+      "gt60": 0
+    },
+    "UNKNOWN": {
+      "denominator": 7,
+      "restrictive": 7,
+      "restrictive_pct": 100.0,
+      "other": 0,
+      "other_pct_of_restrictions": 0.0,
+      "lte60": 6,
+      "gt60": 1
+    }
+  },
+  "by_era": {
+    "2018-2020": {
+      "denominator": 11638,
+      "restrictive": 6430,
+      "restrictive_pct": 55.25,
+      "other": 4495,
+      "other_pct_of_restrictions": 69.91,
+      "lte60": 597,
+      "gt60": 742
+    },
+    "2021-2024": {
+      "denominator": 14242,
+      "restrictive": 7281,
+      "restrictive_pct": 51.12,
+      "other": 4736,
+      "other_pct_of_restrictions": 65.05,
+      "lte60": 734,
+      "gt60": 600
+    }
+  },
+  "by_results_year": {
+    "2018": {
+      "denominator": 3302,
+      "restrictive": 1908,
+      "restrictive_pct": 57.78,
+      "other": 1332,
+      "other_pct_of_restrictions": 69.81,
+      "lte60": 180,
+      "gt60": 279
+    },
+    "2019": {
+      "denominator": 4351,
+      "restrictive": 2423,
+      "restrictive_pct": 55.69,
+      "other": 1776,
+      "other_pct_of_restrictions": 73.3,
+      "lte60": 211,
+      "gt60": 224
+    },
+    "2020": {
+      "denominator": 3985,
+      "restrictive": 2099,
+      "restrictive_pct": 52.67,
+      "other": 1387,
+      "other_pct_of_restrictions": 66.08,
+      "lte60": 206,
+      "gt60": 239
+    },
+    "2021": {
+      "denominator": 3911,
+      "restrictive": 2022,
+      "restrictive_pct": 51.7,
+      "other": 1347,
+      "other_pct_of_restrictions": 66.62,
+      "lte60": 194,
+      "gt60": 169
+    },
+    "2022": {
+      "denominator": 2683,
+      "restrictive": 1425,
+      "restrictive_pct": 53.11,
+      "other": 926,
+      "other_pct_of_restrictions": 64.98,
+      "lte60": 146,
+      "gt60": 122
+    },
+    "2023": {
+      "denominator": 3376,
+      "restrictive": 1724,
+      "restrictive_pct": 51.07,
+      "other": 1075,
+      "other_pct_of_restrictions": 62.35,
+      "lte60": 203,
+      "gt60": 159
+    },
+    "2024": {
+      "denominator": 4272,
+      "restrictive": 2110,
+      "restrictive_pct": 49.39,
+      "other": 1388,
+      "other_pct_of_restrictions": 65.78,
+      "lte60": 191,
+      "gt60": 150
+    }
+  },
+  "secondary_all_era_by_period": {
+    "2013-2017": {
+      "denominator": 15264,
+      "restrictive": 9125,
+      "restrictive_pct": 59.78,
+      "other": 6867,
+      "other_pct_of_restrictions": 75.25,
+      "lte60": 1410,
+      "gt60": 804
+    },
+    "2018-2020": {
+      "denominator": 11638,
+      "restrictive": 6430,
+      "restrictive_pct": 55.25,
+      "other": 4495,
+      "other_pct_of_restrictions": 69.91,
+      "lte60": 597,
+      "gt60": 742
+    },
+    "2021-2024": {
+      "denominator": 14242,
+      "restrictive": 7281,
+      "restrictive_pct": 51.12,
+      "other": 4736,
+      "other_pct_of_restrictions": 65.05,
+      "lte60": 734,
+      "gt60": 600
+    },
+    "2025+": {
+      "denominator": 8102,
+      "restrictive": 3684,
+      "restrictive_pct": 45.47,
+      "other": 2194,
+      "other_pct_of_restrictions": 59.55,
+      "lte60": 341,
+      "gt60": 330
+    },
+    "<=2012": {
+      "denominator": 6130,
+      "restrictive": 4880,
+      "restrictive_pct": 79.61,
+      "other": 3818,
+      "other_pct_of_restrictions": 78.24,
+      "lte60": 514,
+      "gt60": 546
+    }
+  },
+  "other_with_text": 8566,
+  "other_text_regex_coding": {
+    "multi_site_first": {
+      "n": 2964,
+      "pct_of_other": 32.11
+    },
+    "sponsor_consent_approval": {
+      "n": 1521,
+      "pct_of_other": 16.48
+    },
+    "content_change_right": {
+      "n": 1770,
+      "pct_of_other": 19.17
+    },
+    "confidential_removal": {
+      "n": 3850,
+      "pct_of_other": 41.71
+    },
+    "embargo_days_mentioned": {
+      "n": 3752,
+      "pct_of_other": 40.65
+    },
+    "embargo_months_mentioned": {
+      "n": 1436,
+      "pct_of_other": 15.56
+    },
+    "publication_committee": {
+      "n": 76,
+      "pct_of_other": 0.82
+    },
+    "delay_until": {
+      "n": 4248,
+      "pct_of_other": 46.02
+    }
+  },
+  "other_embargo_day_mentions": {
+    "n_mentions": 4899,
+    "median": 60,
+    "p90": 90,
+    "share_le90_pct": 95.14,
+    "share_gt180_pct": 0.04
+  },
+  "other_plain_le90_heuristic": {
+    "n": 1838,
+    "pct_of_other": 19.91
+  },
+  "enrollment_weighted_restrictive_pct": 39.45,
+  "kill_checks": {
+    "a_restrictive_lt10_and_other_lt25": false,
+    "b_ca_missing_gt40": false,
+    "c_plain_le90_ge90": false
+  }
+}

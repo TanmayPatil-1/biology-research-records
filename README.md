@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.2.0-settled16 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.3.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-Twenty research records — nineteen analyses and one synthesis of
+Twenty-one research records — twenty analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 20 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 4 are Preliminary.** Settled means a record has met everything that
+> **16 of 21 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 5 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 19 of the 20 records carry a `CHANGELOG.md` recording fixes and
+> 20 of the 21 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -50,8 +50,8 @@ limits.
 
 ## Start here
 
-New here? Pick a route — every route leads to the same 20
-**Preliminary** records (not peer-reviewed, not clinical guidance;
+New here? Pick a route — every route leads to the same 21
+records (16 Settled, 5 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 20 records with one-line findings](#records), or the
+- Browse [all 21 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-20 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 4 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+21 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 5 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -207,6 +207,19 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   6 heart-failure/kidney-disease trials: 0 of 50, not the headline);
   aged-65+ share extractable: 0 of 20 with posted results.
 
+- **[certain-agreements](certain-agreements/)** — **Preliminary** · ClinicalTrials.gov
+  Sponsor restrictions on PI publication rights in results-posted trials (2018–2024) are common — and mostly
+  filed as "Other": among interventional records with results first posted
+  2018–2024 with at least one PI who was not a sponsor employee, 13,711/25,880 (53.0%) reported a
+  sponsor agreement restricting PI discussion/publication, and 9,231/13,711 (67.3%)
+  of those restrictions were classified only as "OTHER" (snapshot 2026-12-30).
+  Industry lead sponsors report restrictions far more often (79.7%) than
+  lead-sponsor class OTHER (heterogeneous, 7.4%). Not suppression, censorship, or proof any
+  publication was delayed — bounded LTE60/GT60 are 19.5% of restrictions, the registry summary is not the contract, and the denominator is
+  results-posters only; OTHER free-text shares are keyword mentions.
+  No priority claim (2009 ClinicalTrials.gov poster, n=594); independent re-run,
+  hand-coding validation, and claims audit still owed.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -290,7 +303,7 @@ selection detected in-cohort," never "selection excluded."
 
 Each folder in the list above is one digital research record, structured
 in broadly the same way, so you can read any of them in a few minutes.
-They are not all fully self-contained — three records disclose a limit
+They are not all fully self-contained — four records disclose a limit
 of that kind in their own package:
 
 - [draw-time-labels](draw-time-labels/) is a synthesis with no analysis
@@ -307,6 +320,12 @@ of that kind in their own package:
   n=30 single-coder hand-validation codes and codebook so they can be
   checked trial by trial, but its `reproduce.sh` verifies those codes
   rather than redoing the hand coding.
+
+- [certain-agreements](certain-agreements/) re-fetches the live ClinicalTrials.gov
+  API on every run, so its headline counts drift as the registry grows (its
+  script reports MATCH/DRIFT against the 2026-12-30 snapshot rather than
+  asserting the snapshot numbers); its OTHER free-text shares are regex-coded
+  in-script and the row-level free text is not redistributed.
 
 1. **Start with the plain-language summary** at the top of the record's
    `README.md`. It says, without jargon, what was asked and what was found.
@@ -327,7 +346,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 20 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 4 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 21 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 5 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -349,9 +368,9 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 19 of the 20 records have a `requirements.txt` (the
+  `reproduce.sh`; 20 of the 21 records have a `requirements.txt` (the
   synthesis record, draw-time-labels, has none — it needs no installs).
-- `CHANGELOG.md` — present in 19 of the 20 records only, recording
+- `CHANGELOG.md` — present in 20 of the 21 records only, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -381,8 +400,8 @@ record's direct pinned versions are already installed; if they are
 not, it creates a virtual environment (a `.venv`) in a scratch
 folder **outside** the package tree and installs the full pinned
 set from `requirements.txt` there only, leaving your system Python
-alone. Direct and transitive dependencies are exact-pinned in each
-record's `requirements.txt` (19/19 records that have one; the
+alone. Direct and transitive dependencies are exact-pinned in the
+pinned records' `requirements.txt` files (19 of the 20 records that have one; `certain-agreements` ships a `requirements.txt` naming only its figure dependency (`matplotlib==3.8.4`; its analysis is Python standard library only), so it is not counted in that pinned set; the
 transitive pins come from a verified clean install on Python
 3.12.3), so a fresh virtual-environment install resolves that
 pinned set rather than whatever versions are newest that day. Those
@@ -457,7 +476,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 20 records (16 Settled, 4 Preliminary);
+They group, explain, or collect the same 21 records (16 Settled, 5 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -469,7 +488,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 20 records for different readers.
+  through the 21 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -477,7 +496,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 4 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 5 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -580,6 +599,13 @@ the record itself, with its qualifiers.
   adverse event. Finding no matching AE term is a statement about
   the safety-table terms searched (AE-term search only), not proof
   the outcome never happened.
+- **Certain Agreements / OTHER** — the ClinicalTrials.gov fields
+  recording whether a sponsor agreement restricts what outside
+  investigators may discuss or publish, and how that restriction is
+  classified (embargo ≤60 days, >60–180 days, or "OTHER"). "OTHER"
+  is a registry category, not a finding: it covers everything from a
+  routine review period to sponsor-consent clauses, and only the free
+  text (where present) tells them apart.
 - **Census vs sample** — a census counts every record matching a
   stated query, so it is exact for that query and snapshot, not for
   all time. A sample counts only some records; where a record uses
@@ -610,7 +636,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 20 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 21 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -633,7 +659,8 @@ are under Records above):
 [ctgov-design-field-census — detail on this page](#ctgov-design-field-census) ·
 [pllr-pregnancy-letter-persistence — detail on this page](#pllr-pregnancy-letter-persistence) ·
 [geriatric-label-insufficiency — detail on this page](#geriatric-label-insufficiency) ·
-[glp1-function-gap — detail on this page](#glp1-function-gap)
+[glp1-function-gap — detail on this page](#glp1-function-gap) ·
+[certain-agreements — detail on this page](#certain-agreements)
 
 <a id="draw-time-labels"></a>
 
@@ -986,6 +1013,29 @@ while patient-reported physical function appeared in 26 of 56; in
 extractable — a registry prespecification/reporting gap, not proof
 function was never measured.
 
+<a id="certain-agreements"></a>
+
+### certain-agreements — Preliminary
+
+[certain-agreements](certain-agreements/) — *Preliminary.*
+Among interventional ClinicalTrials.gov records with results first
+posted 2018–2024 with at least one PI who was not a sponsor employee, 13,711/25,880 (53.0%) reported a sponsor agreement
+restricting PI discussion/publication, and 9,231/13,711 (67.3%) of
+those restrictions were classified only as "OTHER" (snapshot
+2026-12-30; all-employee-PI records excluded; restriction type missing 13.2% of restrictions).
+Restrictive share by lead-sponsor class: INDUSTRY 79.7%
+(12,447/15,625; OTHER 71.5% of its restrictions), NETWORK 60.5%,
+NIH 52.8% (mostly ≤60-day embargo; OTHER only 7.8%), OTHER
+(heterogeneous) 7.4%, FED 2.8%. Era: 55.3% restrictive
+(2018–2020) → 51.1% (2021–2024), OTHER share 69.9% and 65.1% (missing-type artifact: among typed restrictions 77.0% and 78.0%; composition confounds trend).
+OTHER free text
+(9,231 records; 8,566 with text; regex coding, aggregates only,
+categories overlap): 19.9% match a narrow plain-≤90 keyword heuristic (regex-match rate; hand-coded plain-only ≈5.0%); keyword mentions: multi-site terms 32.1%, consent/approval terms 16.5% (denominator all 9,231 OTHER incl. 665 no text). Independent full re-run exact; hand-coding validation n=240. Not suppression,
+censorship, or proof any publication was delayed: bounded LTE60/GT60 are 19.5% of restrictions, registry summary is not contract text, 665 OTHER records have no text, denominator is results-posters only (survivorship). Regex shares are keyword mentions, not hand-coded truth. No priority claim: 2009 poster (n=594), Stretton et al. 2016, and Chen, Wang & Zhang 2026 working paper precede it; no all-sponsor-class 2018–2024 OTHER-share census found in searches 2026-12-30 — search-bounded, not firstness.
+Independent re-run from a fresh API pull, hand-coding validation
+of the OTHER regex categories, and claims/accessibility audit
+are still owed before any Settled label.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1004,11 +1054,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 19 of the 20 records carry a `CHANGELOG.md` recording fixes
+  by record: 20 of the 21 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 20 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 4 are
+  Currently 16 of 21 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 5 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
@@ -1026,7 +1076,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 20 records does not).
+  does not have one yet (currently 1 of the 21 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -1280,10 +1330,15 @@ Why the remaining records are Preliminary today (Settled records keep their limi
   `CHANGELOG.md` for scope). Passing both checks alone does not
   make it Settled by itself; promotion was logged 2026-12-30, so it is Settled with the limits above.
 
+- **certain-agreements** — explicitly Preliminary. Census with independent re-run exact, claims/novelty audit, hand-coding validation
+  (ClinicalTrials.gov API v2, snapshot 2026-12-30) recorded at publish; human second coder and external review still owed, so it cannot be Settled. Limits: registry summary is not contract text; 665 OTHER records have no text; regex shares are keyword mentions, not hand-coded truth; lead-sponsor class is not funder and OTHER sponsor class is heterogeneous; results-posted survivorship and era composition confound trend reading; per-PI variation is invisible (most restrictive agreement). Prevalence and category opacity only — not suppression, censorship, or proof any publication was delayed. No priority claim (2009 poster, Stretton 2016, Chen et al. 2026 precede it).
+  coordinator re-search 2026-12-30), not a priority claim; a 2009
+  ClinicalTrials.gov poster characterised this field (n=594).
+
 ## AI-use disclosure
 
 These records were produced with substantial AI assistance (Muse agents
-directed by Tanmay Patil, December 29, 2026): AI tools were used in
+directed by Tanmay Patil, December 29–30, 2026): AI tools were used in
 proposing candidate questions, literature and novelty checks, adversarial
 try-to-break reviews, writing analysis code, drafting these write-ups,
 and packaging these records. Where code is packaged, reported numbers
@@ -1349,13 +1404,13 @@ logged in that package.
   `CHANGELOG.md` yet) records no re-run or claims audit of its
   own in its README; its offline checker is a partial
   transcription guard against its component records, not either
-  Settled check.
+  Settled check. `certain-agreements` records an independent re-run exact and claims audit at publish, but human second coder/external review remain owed before Settled.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 4 Preliminary); no record here has been
-peer-reviewed. Seventeen records record both Settled
-checks (independent re-run plus claims audit) completed on
-2026-12-29 — `afternoon-tsh-nhanes`,
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 5 Preliminary); no record here has been
+peer-reviewed. Eighteen records record both Settled
+checks (independent re-run plus claims audit) — seventeen completed on
+2026-12-29 plus `certain-agreements` on 2026-12-30 — `afternoon-tsh-nhanes`,
 `ctgov-design-field-census`, `ctgov-posted-but-uninterpretable`,
 `deadline-bunching-on-time-invisible`,
 `evening-hypokalemia-session`, `fib4-prediabetes`,
@@ -1364,11 +1419,9 @@ checks (independent re-run plus claims audit) completed on
 `ptbxl-label-source-audit`, `pulse-session-panel`,
 `session-falsification-nulls`, `single-reading-abi` (claims audit
 core-scoped, appendix exploratory), `spirometry-age11-cliff`, and
-`wbc-session-labels` — and of those seventeen, only the ones named Settled above have a promotion logged (passing both checks alone does not make a record Settled), and `fib4-prediabetes` has the other named
-gates above still open. For the other 3 records
+`wbc-session-labels` — and of those eighteen, only the ones named Settled above have a promotion logged (passing both checks alone does not make a record Settled); `fib4-prediabetes` and `certain-agreements` have other named gates still open. For the other 3 records
 (`anaemia-cutoff-over65`, `draw-time-labels`, and
-`pregnancy-registry-silence`), a claims
-audit is not yet recorded.
+`pregnancy-registry-silence`), a claims audit is not yet recorded as both checks.
 Independent checking is welcomed and should
 precede any citation or clinical use.
 
@@ -1378,7 +1431,7 @@ Cite the repository, the specific record, and the date you accessed it —
 and, because numbers may change and statuses are dated, the
 commit you read and the record's status (Preliminary, Settled, or Settled (core); exploratory appendix Preliminary). For example:
 
-> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.2.0-settled16 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.3.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
 
 In short: author, year, record title and folder, this repository,
 "Preliminary/Settled research record" (as labeled), commit hash, and access date.

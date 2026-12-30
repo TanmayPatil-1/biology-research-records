@@ -1,0 +1,9 @@
+sponsor_class,denominator,restrictive,restrictive_pct,other,other_pct_of_restrictions,lte60,gt60,missing_type
+FED,252,7,2.78,5,71.43,2,0,0
+INDIV,17,2,11.76,0,0.0,0,1,1
+INDUSTRY,15625,12447,79.66,8899,71.5,697,1250,1601
+NETWORK,294,178,60.54,83,46.63,89,2,4
+NIH,756,399,52.78,31,7.77,357,2,9
+OTHER,8873,660,7.44,208,31.52,178,86,188
+OTHER_GOV,56,11,19.64,5,45.45,2,0,4
+UNKNOWN,7,7,100.0,0,0.0,6,1,0

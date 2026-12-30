@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 20 records (16 Settled, 4 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 21 records (16 Settled, 5 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 20 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 4 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 21 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 5 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `certain-agreements`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -13,7 +13,7 @@
 > record — not this synthesis — for any specific figure.
 >
 > **Status does not transfer.** > Records named on this page carry their own status (16 Settled,
-> 4 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> 5 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -166,11 +166,12 @@ statistically significant.
 
 ## Theme 3 — Posted, on-time, or filled-in does not mean visible or interpretable
 
-Records in this theme are Settled except where a record's own label says Preliminary; none is peer-reviewed and Settled is not peer review.
+Records in this theme are Settled except `pregnancy-registry-silence` and `certain-agreements`, which remain Preliminary; none is peer-reviewed and Settled is not peer review.
 
 **In plain language.** In trial registries, a result can be submitted
 on time yet not publicly posted, posted yet carry no statistical
-analysis, or coded in a way its own arm list contradicts. The public
+analysis, coded in a way its own arm list contradicts, or restricted
+by a sponsor agreement the registry files only as "Other". The public
 record and the underlying trial are not the same thing.
 
 **Records that support it**
@@ -215,11 +216,28 @@ record and the underlying trial are not the same thing.
   0/24 on material searched as of 2026-12-29, with 9/13 supplement
   rows checked; unsearched supplements are not counted as silent.
 
+- [`certain-agreements`](certain-agreements/) — among interventional records with results
+  first posted 2018–2024 with at least one PI who was not a sponsor employee,
+  13,711/25,880 (53.0%) reported a sponsor agreement restricting PI
+  discussion/publication, and 9,231/13,711 (67.3%) of those
+  restrictions were classified only as "OTHER" (snapshot
+  2026-12-30), so a reader cannot tell a routine 60-day review
+  period from a sponsor-consent clause without reading free text.
+  Industry-sponsored trials report restrictions far more often
+  (79.7%) than lead-sponsor class OTHER (heterogeneous) (7.4%). Preliminary;
+  prevalence and category opacity only — not suppression or proof
+  any publication was delayed, and the registry summary is not
+  the contract.
+
 **What this does not prove.** It does not prove rule-breaking,
 noncompliance, or that follow-up never happened outside the registry.
 [`deadline-bunching-on-time-invisible`](deadline-bunching-on-time-invisible/) is about submission timing;
 [`pregnancy-registry-silence`](pregnancy-registry-silence/) searched adverse-event terms only, so
-normal outcomes recorded elsewhere would not appear.
+normal outcomes recorded elsewhere would not appear. A restrictive
+agreement filed as "OTHER" ([`certain-agreements`](certain-agreements/))
+does not prove a result was suppressed or delayed; bounded embargo,
+patent-filing, confidential-information-removal, and multi-site-first
+clauses can be legitimate, and the registry summary is not the contract.
 
 **Strongest counterargument / limit.** The deadline-bunching leg
 attenuated in the most recent cohort: the bunching gap was +1.23 pp
@@ -232,7 +250,9 @@ pattern. Registry fields are also only
 conditionally required in places, and some legs replicate long-known
 findings ([`ctgov-posted-but-uninterpretable`](ctgov-posted-but-uninterpretable/), 28.4% with zero
 analyses, describes its no-analysis leg as a decade-old finding being
-replicated). A visibility gap in a form is evidence about the form,
+replicated), and the Certain-Agreements field was characterised by a
+2009 ClinicalTrials.gov poster (n=594) long before the
+[`certain-agreements`](certain-agreements/) census. A visibility gap in a form is evidence about the form,
 not direct evidence about trial conduct.
 
 ---
@@ -312,7 +332,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 4 Preliminary; Settled is not
+carry their own status (16 Settled, 5 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -322,10 +342,10 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 4 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 5 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.2.0-settled16. Guide page (records cited are 16 Settled, 4 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.3.0. Guide page (records cited are 16 Settled, 5 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
