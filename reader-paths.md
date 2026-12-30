@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 131 records (16 Settled, 115 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 132 records (16 Settled, 116 Preliminary)](README.md)
 
-Version v0.75.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.76.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-131 records by Tanmay Patil (16 Settled, 115 Preliminary; Settled is not peer review), made with
+132 records by Tanmay Patil (16 Settled, 116 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 115 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 116 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 115 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 116 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -591,7 +591,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 115 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 116 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -603,7 +603,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 115 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 116 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -760,3 +760,5 @@ public datasets and registries, not clinical guidance.
 - [cdc-cdi-snapshot-splice](cdc-cdi-snapshot-splice/) — Preliminary. Snapshot splice, Preliminary, 2026-12-30 retrieval: CDC CDI table hksd-2xuw (398,793 rows, 108 questions/19 topics in-table; CDC descriptions conflict at 115 indicators and 113 measures/21 topics, unresolved) contains a different indicator set each year — 2015-2017 only 7 cancer questions/1 topic, 2019 85 questions/18 topics, 2023 48 questions/14 topics with no NVSS-source rows (also absent 2015-2018); missing values (null DataValue) 16.4% to 35.1%; OVERALL stratum only 9.6% of rows. All-rows year averages/state rankings are confounded by which indicators were loaded, in unknown proportion (no decomposition run) — not a health-change estimate. Not a CDC error claim: source cycles explain the splice and CDC 2024 refresh paper warns to exercise caution comparing same-indicator estimates over time, but no per-year universe table is published. Uptake census 9 codable public re-uses (convenience sample, older extracts/vintages): naive pooling 3/9, restrict 6/9 (one restrict item no recorded URL; dropping it 3/8); unstated uncodable, not misuse. Independent fresh rerun MATCH exact; attacker 21/30 conditional. No priority claim.
 
 - [heart-stroke-atlas-county-rate-availability](heart-stroke-atlas-county-rate-availability/) — Preliminary. CDC Atlas 2022-24, adults 35+, 3,142 counties (50+DC): heart county rate exists for 99.4% of counties (White) vs 3.1% (NHPI), but all-age population coverage (matched 50+DC counties, territories excluded) is >=97% for Black/Hispanic/Asian vs 61.1% NHPI / 75.2% AIAN - an availability census, not a mortality disparity.
+
+- [benzoyl-peroxide-otc-hypersensitivity](benzoyl-peroxide-otc-hypersensitivity/) — Preliminary. Monograph-text lag, not manufacturer noncompliance: OTC benzoyl peroxide documents (eff. 2024-2026, original packager, 2026-12-30) allergic 6/174 (only 2 serious-symptom), hypersensitivity 0/174, optional FDA-encouraged sensitivity-test 31/174; salicylic companion same pattern (15/612, 0/612, 86/612); DailyMed relocation rescue 0/40; trigger ingredient undetermined; documents not patients.

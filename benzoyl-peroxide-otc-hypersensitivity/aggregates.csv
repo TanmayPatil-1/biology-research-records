@@ -1,0 +1,29 @@
+metric,n,N,note
+otc_frame,174,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_allergic,6,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_hypersensitivity,0,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_allergy_alert,0,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_hives,2,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_sensitivity_test_new_user,31,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_sensitive_to_benzoyl,157,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_stop_use,154,174,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+rx_frame,39,39,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+rx_hypersensitivity,34,39,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+rx_allergic,36,39,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+rx_anaphylaxis_angioedema_hand,33,39,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_hand_allergic,2,100,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_hand_sample_n,100,100,openFDA drug/label eff.2024-2026 original packager queried 2026-12-30; hand rows as labelled
+otc_shortness_of_breath,2,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_difficulty_or_trouble_breathing,0,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_apply_sparingly,33,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_very_sensitive_skin,143,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_seek_medical_phrases,163,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_seek_medical_poison_control,162,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_stop_use_field_medical_help,4,174,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_hand_serious_allergic,0,100,openFDA/DailyMed census 2026-12-30; see README qualifiers
+otc_hand_eff2026,62,100,openFDA/DailyMed census 2026-12-30; see README qualifiers
+rx_labelers,19,39,openFDA/DailyMed census 2026-12-30; see README qualifiers
+dailymed_relocation_serious_rescue,0,40,openFDA/DailyMed census 2026-12-30; see README qualifiers
+salicylic_acne_allergic,15,612,openFDA/DailyMed census 2026-12-30; see README qualifiers
+salicylic_acne_hypersensitivity,0,612,openFDA/DailyMed census 2026-12-30; see README qualifiers
+salicylic_acne_sensitivity_test,86,612,openFDA/DailyMed census 2026-12-30; see README qualifiers
