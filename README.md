@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.77.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.78.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-133 records — 132 analyses and one synthesis of
+134 records — 133 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 133 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 117 are Preliminary.** Settled means a record has met everything that
+> **16 of 134 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 118 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 132 of the 133 records carry a `CHANGELOG.md` recording fixes and
+> 133 of the 134 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -50,7 +50,7 @@ limits.
 
 ## Start here
 
-New here? Pick a route — every route leads to the same 133 records (16 Settled, 117 Preliminary; not peer-reviewed, not clinical guidance;
+New here? Pick a route — every route leads to the same 134 records (16 Settled, 118 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -62,7 +62,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 133 records with one-line findings](#records), or the
+- Browse [all 134 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -77,7 +77,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-133 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 117 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+134 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 118 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -635,6 +635,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[hctz-nmsc-label-lag](hctz-nmsc-label-lag/)** — **Preliminary** · FDA labels / safety-label propagation
   NMSC language absent 6/119 (5.0%) content-bearing original-packager Rx oral HCTZ documents (eff. 2024-2026, 2026-12-30): metoprolol tartrate/HCTZ 4/4 absent (one template family, 4 manufacturers/ANDAs), losartan/HCTZ 1/14, single-agent 1/16, bisoprolol/HCTZ 0/8; DailyMed rescue 0/6; absence not proof of noncompliance (per-ANDA records not retrievable); documents not patients.
 
+- **[levothyroxine-biotin-lag](levothyroxine-biotin-lag/)** — **Preliminary** · openFDA original-packager levothyroxine label documents effective 2024-2026, snapshot 2026-12-29; application/RLD decomposition.
+  Preliminary: biotin stop-before-thyroid-testing instruction (Synthroid NDA-021402 SUPPL-38, 2024-02-20) present in 6/17 oral levothyroxine label documents — ANDA generics 5/7, NDA authorized-generic/unbranded 0/4, other oral brands in frame 0/5 (0/3 sponsors), Synthroid 1/1; 5/13 distinct applications. DailyMed full-SPL rescue 0/11 absent; all listed/finished, listed is not dispensing. Sensitivities: Levo-T SUPPL-28 approved 2026-05-04 reclassification 7/17; discontinued-ANDA exclusion 5/16. Documents are not products, prescriptions, or patients; absence is not noncompliance — no FDA class-wide deadline retrieved, other brands hold own NDAs. EMA 2022 class action predates Synthroid supplement. Independent rerun MATCH exact; claims fixes applied; attacker 16/30 as packaged, evidenced flips (dedup reframe, DailyMed 0/11, marketed join, RLD/deadline freeze) to 20/30. AI-assisted, not peer reviewed, not clinical guidance; 2-day figure is the label's, not validated.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -789,7 +792,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 133 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 117 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 134 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 118 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -811,8 +814,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 123 of the 133 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 132 of the 133 records, recording
+  `reproduce.sh`; 124 of the 134 records carry a `requirements.txt`.
+- `CHANGELOG.md` — present in 133 of the 134 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -918,7 +921,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 133 records (16 Settled, 117 Preliminary);
+They group, explain, or collect the same 134 records (16 Settled, 118 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -930,7 +933,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 133 records for different readers.
+  through the 134 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -938,7 +941,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 117 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 118 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -1071,10 +1074,11 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 133 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 117 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 134 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 118 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
+[levothyroxine-biotin-lag — detail on this page](#levothyroxine-biotin-lag) ·
 [hctz-nmsc-label-lag — detail on this page](#hctz-nmsc-label-lag) ·
 [benzoyl-peroxide-otc-hypersensitivity — detail on this page](#benzoyl-peroxide-otc-hypersensitivity) ·
 [heart-stroke-atlas-county-rate-availability — detail on this page](#heart-stroke-atlas-county-rate-availability) ·
@@ -2214,6 +2218,12 @@ No structured allocation, model, masking, or purpose value encodes cluster-rando
 
 [hctz-nmsc-label-lag](hctz-nmsc-label-lag/) — *Preliminary.* NMSC language absent 6/119 (5.0%) content-bearing original-packager Rx oral HCTZ documents (eff. 2024-2026, 2026-12-30): metoprolol tartrate/HCTZ 4/4 absent (one template family, 4 manufacturers/ANDAs), losartan/HCTZ 1/14, single-agent 1/16, bisoprolol/HCTZ 0/8; DailyMed rescue 0/6; absence not proof of noncompliance (per-ANDA records not retrievable); documents not patients.
 
+<a id="levothyroxine-biotin-lag"></a>
+
+### levothyroxine-biotin-lag — Preliminary
+
+[levothyroxine-biotin-lag](levothyroxine-biotin-lag/) — *Preliminary.* Preliminary: biotin stop-before-thyroid-testing instruction (Synthroid NDA-021402 SUPPL-38, 2024-02-20) present in 6/17 oral levothyroxine label documents — ANDA generics 5/7, NDA authorized-generic/unbranded 0/4, other oral brands in frame 0/5 (0/3 sponsors), Synthroid 1/1; 5/13 distinct applications. DailyMed full-SPL rescue 0/11 absent; all listed/finished, listed is not dispensing. Sensitivities: Levo-T SUPPL-28 approved 2026-05-04 reclassification 7/17; discontinued-ANDA exclusion 5/16. Documents are not products, prescriptions, or patients; absence is not noncompliance — no FDA class-wide deadline retrieved, other brands hold own NDAs. EMA 2022 class action predates Synthroid supplement. Independent rerun MATCH exact; claims fixes applied; attacker 16/30 as packaged, evidenced flips (dedup reframe, DailyMed 0/11, marketed join, RLD/deadline freeze) to 20/30. AI-assisted, not peer reviewed, not clinical guidance; 2-day figure is the label's, not validated.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -2232,11 +2242,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 132 of the 133 records carry a `CHANGELOG.md` recording fixes
+  by record: 133 of the 134 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 133 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 117 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 134 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 118 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -2253,7 +2263,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 133 records does not).
+  does not have one yet (currently 1 of the 134 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2603,7 +2613,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 117 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 118 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

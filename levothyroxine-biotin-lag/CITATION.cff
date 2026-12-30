@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figures and
+  derived aggregates CC BY 4.0; source data not relicensed. No DOI.
+title: "Levothyroxine biotin lab-interference instruction in US label documents: brand/generic label lag after the Synthroid supplement [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figures/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Census of US levothyroxine sodium label documents (openFDA snapshot
+  meta.last_updated 2026-12-29; effective 2024-2026, original packager;
+  documents, not drugs or patients): whole-label biotin language in
+  6/17 oral documents (Synthroid 1/1, generics 5/11, other oral brands
+  0/5), absent in 11/17; intravenous 2/12 as a separate stratum, never
+  pooled. Anchor: Synthroid SrLC supplement 2024-02-20. Absence is not
+  manufacturer noncompliance (no FDA class-wide deadline retrieved);
+  listed NDCs are not dispensing; the 2-day stop interval is not
+  validated here.

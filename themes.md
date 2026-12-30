@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 133 records (16 Settled, 117 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 134 records (16 Settled, 118 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 133 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 117 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 134 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 118 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 117 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 118 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -474,7 +474,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 117 Preliminary; Settled is not
+carry their own status (16 Settled, 118 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -484,12 +484,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 117 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 118 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.77.0. Guide page (records cited are 16 Settled, 117 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.78.0. Guide page (records cited are 16 Settled, 118 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -611,3 +611,5 @@ record — not this synthesis — for any specific figure.
 - **[benzoyl-peroxide-otc-hypersensitivity](benzoyl-peroxide-otc-hypersensitivity/)** — Preliminary. Monograph-text lag, not manufacturer noncompliance: OTC benzoyl peroxide documents (eff. 2024-2026, original packager, 2026-12-30) allergic 6/174 (only 2 serious-symptom), hypersensitivity 0/174, optional FDA-encouraged sensitivity-test 31/174; salicylic companion same pattern (15/612, 0/612, 86/612); DailyMed relocation rescue 0/40; trigger ingredient undetermined; documents not patients.
 
 - **[hctz-nmsc-label-lag](hctz-nmsc-label-lag/)** — Preliminary. NMSC language absent 6/119 (5.0%) content-bearing original-packager Rx oral HCTZ documents (eff. 2024-2026, 2026-12-30): metoprolol tartrate/HCTZ 4/4 absent (one template family, 4 manufacturers/ANDAs), losartan/HCTZ 1/14, single-agent 1/16, bisoprolol/HCTZ 0/8; DailyMed rescue 0/6; absence not proof of noncompliance (per-ANDA records not retrievable); documents not patients.
+
+- **[levothyroxine-biotin-lag](levothyroxine-biotin-lag/)** — Preliminary. Preliminary: biotin stop-before-thyroid-testing instruction (Synthroid NDA-021402 SUPPL-38, 2024-02-20) present in 6/17 oral levothyroxine label documents — ANDA generics 5/7, NDA authorized-generic/unbranded 0/4, other oral brands in frame 0/5 (0/3 sponsors), Synthroid 1/1; 5/13 distinct applications. DailyMed full-SPL rescue 0/11 absent; all listed/finished, listed is not dispensing. Sensitivities: Levo-T SUPPL-28 approved 2026-05-04 reclassification 7/17; discontinued-ANDA exclusion 5/16. Documents are not products, prescriptions, or patients; absence is not noncompliance — no FDA class-wide deadline retrieved, other brands hold own NDAs. EMA 2022 class action predates Synthroid supplement. Independent rerun MATCH exact; claims fixes applied; attacker 16/30 as packaged, evidenced flips (dedup reframe, DailyMed 0/11, marketed join, RLD/deadline freeze) to 20/30. AI-assisted, not peer reviewed, not clinical guidance; 2-day figure is the label's, not validated.

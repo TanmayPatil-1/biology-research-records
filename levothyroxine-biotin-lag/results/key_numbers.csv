@@ -1,0 +1,16 @@
+stratum,present,total,note
+oral_headline,6,17,documents not patients; absence not noncompliance
+synthroid_nda021402,1,1,
+anda_generics,5,7,sameness channel
+nda_authorized_generic_unbranded,0,4,
+other_oral_brands_in_frame,0,5,Levoxyl Thyquidity x2 Tirosint Tirosint-SOL; 0/3 sponsors
+distinct_applications,5,13,deduplicated
+tablet,6,12,
+capsule,0,2,
+solution,0,3,
+intravenous_frame_never_pooled,2,12,search frame incl anhydrous
+intravenous_exact_generic_sensitivity,1,4,
+absent_oral_ndcs_listed,114,113,listed summed / unique; listed not dispensing
+dailymed_rescue_absent_oral,0,11,full SPL zero biotin
+levo_t_reclassification_sensitivity,7,17,SUPPL-28 approved 2026-05-04 AG SPL predates
+aurobindo_discontinued_excluded_sensitivity,5,16,

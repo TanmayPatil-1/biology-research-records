@@ -1,0 +1,7 @@
+Biotin instruction present, oral levothyroxine label documents (snapshot 2026-12-29)
+Synthroid 1/1
+ANDA generics 5/7
+NDA authorized-generic/unbranded 0/4
+Other oral brands in frame 0/5
+Distinct applications 5/13
+Documents, not patients; absence is not noncompliance.
