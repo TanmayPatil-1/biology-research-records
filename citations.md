@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.79.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.80.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.79.0; cite the commit you actually read. No DOI
+status as of v0.80.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -129,7 +129,7 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 135 records (16 Settled, 119 Preliminary) (134 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 119 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.79.0 (cite the commit you read). Digital research records (16 Settled, 119 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 135 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 135 records (16 Settled, 119 Preliminary) (134 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 119 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.80.0 (cite the commit you read). Digital research records (16 Settled, 119 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 135 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 

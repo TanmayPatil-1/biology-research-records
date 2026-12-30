@@ -1,0 +1,16 @@
+pathogen,tenure_since_first_observed,n,eq1_pct,gt1000,gt1000_per10k
+Influenza A virus,0-7wk,10255,54.25,4,3.9
+Influenza A virus,104+wk,57641,56.53,44,7.63
+Influenza A virus,26-51wk,27318,65.24,19,6.96
+Influenza A virus,52-103wk,47391,56.35,176,37.14
+Influenza A virus,8-25wk,21880,52.38,24,10.97
+RSV,0-7wk,9416,52.93,22,23.36
+RSV,104+wk,47341,59.53,19,4.01
+RSV,26-51wk,26837,59.67,10,3.73
+RSV,52-103wk,43570,61.7,34,7.8
+RSV,8-25wk,20624,54.97,18,8.73
+SARS-CoV-2,0-7wk,13544,5.72,4,2.95
+SARS-CoV-2,104+wk,139881,18.59,8,0.57
+SARS-CoV-2,26-51wk,39469,5.7,3,0.76
+SARS-CoV-2,52-103wk,68914,9.99,1,0.15
+SARS-CoV-2,8-25wk,29052,6.93,1,0.34

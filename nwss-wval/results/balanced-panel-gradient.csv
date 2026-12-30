@@ -1,0 +1,31 @@
+panel,pathogen,pop_bin,n,eq1_pct
+all_2025plus,Influenza A virus,10-50k,38724,63.98
+all_2025plus,Influenza A virus,200k-1M,13487,54.19
+all_2025plus,Influenza A virus,50-200k,29191,57.05
+all_2025plus,Influenza A virus,<10k,14760,66.96
+all_2025plus,Influenza A virus,>=1M,2326,40.63
+all_2025plus,RSV,10-50k,35327,67.68
+all_2025plus,RSV,200k-1M,12746,58.21
+all_2025plus,RSV,50-200k,27814,62.55
+all_2025plus,RSV,<10k,13087,72.66
+all_2025plus,RSV,>=1M,2215,48.4
+all_2025plus,SARS-CoV-2,10-50k,46051,22.29
+all_2025plus,SARS-CoV-2,200k-1M,14810,10.84
+all_2025plus,SARS-CoV-2,50-200k,31654,12.76
+all_2025plus,SARS-CoV-2,<10k,21489,38.39
+all_2025plus,SARS-CoV-2,>=1M,2604,3.69
+balanced_ge104wk_2025plus,Influenza A virus,10-50k,29893,63.17
+balanced_ge104wk_2025plus,Influenza A virus,200k-1M,11883,53.34
+balanced_ge104wk_2025plus,Influenza A virus,50-200k,24817,56.24
+balanced_ge104wk_2025plus,Influenza A virus,<10k,9357,67.66
+balanced_ge104wk_2025plus,Influenza A virus,>=1M,2079,39.2
+balanced_ge104wk_2025plus,RSV,10-50k,26752,66.51
+balanced_ge104wk_2025plus,RSV,200k-1M,9913,54.78
+balanced_ge104wk_2025plus,RSV,50-200k,23212,61.75
+balanced_ge104wk_2025plus,RSV,<10k,8610,73.89
+balanced_ge104wk_2025plus,RSV,>=1M,1782,42.48
+balanced_ge104wk_2025plus,SARS-CoV-2,10-50k,41841,22.77
+balanced_ge104wk_2025plus,SARS-CoV-2,200k-1M,14354,11.01
+balanced_ge104wk_2025plus,SARS-CoV-2,50-200k,29690,12.86
+balanced_ge104wk_2025plus,SARS-CoV-2,<10k,18521,40.6
+balanced_ge104wk_2025plus,SARS-CoV-2,>=1M,2566,3.74

@@ -1,0 +1,10 @@
+metric,value
+tail_rows_gt1000,387
+site_pathogen_combos_gt1000,90
+combos_ge5_weeks,26
+rows_in_ge5_combos,263
+max_weeks_one_combo,25
+adjacent_week_pairs,165
+repeat_pairs_total,297
+site_weeks_multi_pathogen_gt1000,6
+distinct_sites_multi_pathogen_gt1000,2

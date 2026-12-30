@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.79.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.80.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -817,7 +817,7 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 124 of the 135 records carry a `requirements.txt`.
+  `reproduce.sh`; 125 of the 135 records carry a `requirements.txt`.
 - `CHANGELOG.md` — present in 134 of the 135 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its

@@ -3,3 +3,4 @@
 # pandas
 # numpy
 # requests
+# code/04_appendix_reproduce.py additionally needs requests + internet (CDC Socrata) and asserts vintage 1798560187; offline reproduce.sh unchanged.

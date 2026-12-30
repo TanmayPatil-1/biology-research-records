@@ -489,7 +489,7 @@ AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.79.0. Guide page (records cited are 16 Settled, 119 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.80.0. Guide page (records cited are 16 Settled, 119 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

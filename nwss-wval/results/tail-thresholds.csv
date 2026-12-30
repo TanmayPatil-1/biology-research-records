@@ -1,0 +1,12 @@
+threshold,pathogen,n
+100,RSV,814
+100,SARS-CoV-2,648
+100,Influenza A virus,858
+1000,RSV,103
+1000,SARS-CoV-2,17
+1000,Influenza A virus,267
+10000,RSV,65
+10000,SARS-CoV-2,3
+10000,Influenza A virus,78
+1000000,RSV,39
+1000000,Influenza A virus,8

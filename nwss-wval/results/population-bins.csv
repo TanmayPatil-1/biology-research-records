@@ -1,0 +1,46 @@
+stratum,pathogen,pop_bin,n,eq1_n,eq1_pct,gt1000_n,gt1000_per10k
+all,Influenza A virus,10-50k,62906,38633,61.41,62,9.86
+all,Influenza A virus,<10k,22833,14866,65.11,56,24.53
+all,Influenza A virus,>=1M,4169,1518,36.41,0,0.0
+all,Influenza A virus,200k-1M,23020,11549,50.17,39,16.94
+all,Influenza A virus,50-200k,51557,27569,53.47,110,21.34
+all,RSV,10-50k,55784,35091,62.91,76,13.62
+all,RSV,<10k,20131,13616,67.64,17,8.44
+all,RSV,>=1M,3842,1600,41.64,0,0.0
+all,RSV,200k-1M,20624,10675,51.76,6,2.91
+all,RSV,50-200k,47407,26415,55.72,4,0.84
+all,SARS-CoV-2,10-50k,116583,15672,13.44,7,0.6
+all,SARS-CoV-2,<10k,56266,13798,24.52,7,1.24
+all,SARS-CoV-2,>=1M,5961,110,1.85,0,0.0
+all,SARS-CoV-2,200k-1M,35513,2390,6.73,3,0.84
+all,SARS-CoV-2,50-200k,76537,5962,7.79,0,0.0
+state_territory_only,Influenza A virus,10-50k,46548,30132,64.73,62,13.32
+state_territory_only,Influenza A virus,<10k,20150,13124,65.13,56,27.79
+state_territory_only,Influenza A virus,>=1M,2068,945,45.7,0,0.0
+state_territory_only,Influenza A virus,200k-1M,14160,8347,58.95,39,27.54
+state_territory_only,Influenza A virus,50-200k,30120,18081,60.03,105,34.86
+state_territory_only,RSV,10-50k,39441,25949,65.79,62,15.72
+state_territory_only,RSV,<10k,17439,11795,67.64,14,8.03
+state_territory_only,RSV,>=1M,1735,886,51.07,0,0.0
+state_territory_only,RSV,200k-1M,11755,7148,60.81,6,5.1
+state_territory_only,RSV,50-200k,25880,16268,62.86,4,1.55
+state_territory_only,SARS-CoV-2,10-50k,93824,15095,16.09,7,0.75
+state_territory_only,SARS-CoV-2,<10k,51342,13421,26.14,7,1.36
+state_territory_only,SARS-CoV-2,>=1M,3409,102,2.99,0,0.0
+state_territory_only,SARS-CoV-2,200k-1M,22861,2342,10.24,3,1.31
+state_territory_only,SARS-CoV-2,50-200k,49858,5608,11.25,0,0.0
+2024plus,Influenza A virus,10-50k,54009,33633,62.27,43,7.96
+2024plus,Influenza A virus,<10k,20115,13321,66.22,52,25.85
+2024plus,Influenza A virus,>=1M,3294,1233,37.43,0,0.0
+2024plus,Influenza A virus,200k-1M,19296,10138,52.54,39,20.21
+2024plus,Influenza A virus,50-200k,42098,23079,54.82,95,22.57
+2024plus,RSV,10-50k,48842,31884,65.28,34,6.96
+2024plus,RSV,<10k,18218,12558,68.93,17,9.33
+2024plus,RSV,>=1M,3095,1424,46.01,0,0.0
+2024plus,RSV,200k-1M,17579,9777,55.62,3,1.71
+2024plus,RSV,50-200k,39424,23559,59.76,4,1.01
+2024plus,SARS-CoV-2,10-50k,71945,13204,18.35,3,0.42
+2024plus,SARS-CoV-2,<10k,34032,11119,32.67,5,1.47
+2024plus,SARS-CoV-2,>=1M,3857,105,2.72,0,0.0
+2024plus,SARS-CoV-2,200k-1M,22276,2025,9.09,3,1.35
+2024plus,SARS-CoV-2,50-200k,48056,5075,10.56,0,0.0

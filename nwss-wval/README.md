@@ -57,6 +57,142 @@ In CDC's open NWSS site-level file (603,133 site-weeks, 2022–2026, vintage 202
 - **Converse (median) failure.** In 2024+ pinned weeks (median exactly 1.0), the share of sites simultaneously Very High has median 0.43% (flu) / 2.15% (RSV), p90 1.44% / 5.72%, max 4.03% / 14.99%. CDC's site-density caveat partially covers interpretation, but not this floor-pinning arithmetic.
 - **Negative result (kept):** site churn was checked in an earlier internal pass and did not materially move the median; that check is not bundled here and no churn claim is made. Do not revive a churn framing.
 
+### Appendix update (December 30, 2026): where the tail lives, and what weighting does to the floor
+
+**In plain language.** This appendix adds supporting checks to
+the record above; it does not change its headline or status
+(Preliminary, not peer-reviewed, not clinical guidance). Three
+things a re-user of CDC's open site-level file should know.
+First, the extreme values (site WVAL above 1,000) are not spread
+evenly: about 7 in 10 come from just two states, Virginia and
+Oklahoma, while large states such as California and Texas have
+none — mechanism not identified; no disease-burden ranking
+by state is licensed. Second, the share of site-weeks at
+exactly 1.0 (the "floor" share) depends on weighting: counting
+every site-week equally gives flu 57.2% and RSV 59.1%;
+row-weighting by population served (repeated weeks re-count
+population; not a share of people) gives 46.6% and 48.4% — about
+11 percentage points lower. Which number you quote is your
+weighting choice, not a property of the virus. Third, sites
+serving larger populations sit at exactly 1.0 less often, and
+that gradient remains in the survivor panel of long-running
+sites in 2025 onward. CDC's own median-based published
+levels are not distorted by any of this (see the falsification
+check above); the hazard remains downstream averaging of raw
+site values. Data vintage December 29, 2026 (603,133 rows, the
+same vintage as the headline record); aggregates only, in
+`results/`; recompute with `python3 code/04_appendix_reproduce.py`
+(needs internet access to CDC's public Socrata API and the
+`requests` package; it asserts the vintage and the headline
+appendix counts, and will refuse to run on a newer vintage
+until the numbers are re-derived).
+
+**Appendix key numbers.** On a phone this table may scroll
+sideways; read each row in full, with its qualifiers, before
+quoting.
+
+| Appendix result (vintage 2026-12-29) | Value |
+|---|---|
+| Site–pathogen-week rows with WVAL above 1,000, all sources (vintage 2026-12-29, 603,133 rows) | 387 total; Virginia 167 (43.2%), Oklahoma 112 (28.9%), together 279/387 (72.1%) |
+| Jurisdictions with any site-week above 1,000 | 24 of 53; California (50,803 rows), Texas (28,845), Rhode Island (5,027) have zero |
+| Flu tail above 1,000 from Virginia State_Territory-source rows | 161 of 267 national flu tail rows, including all 8 flu rows above 1,000,000 |
+| RSV tail above 1,000 from Oklahoma State_Territory-source rows | 46 of 103 national RSV tail rows, including 33 of 39 RSV rows above 1,000,000 |
+| Floor share (exactly 1.0), unweighted → population-weighted | flu 57.2% → 46.6%; RSV 59.1% → 48.4%; SARS-CoV-2 13.0% → 5.9% (unweighted shares are the published baseline above, not new) |
+| Floor share by population served, 2025+, long-running sites only (at least 104 weeks; 2,846 of 4,476 site–pathogen combinations), smallest (<10k) → largest (at least 1M) | flu 67.7% → 39.2%; RSV 73.9% → 42.5%; SARS-CoV-2 40.6% → 3.7%; falls at every one of the five population steps |
+| Tail by era | flu above-1,000 rows mostly 2024–25 (200 of 267; rate 23.1 per 10,000 in 2025, 5.8 per 10,000 in 2026 (partial/accruing panel year)); RSV above-1,000,000 rows mostly 2022 (22 of 39, when RSV rows numbered only 2,695) |
+
+![Preliminary appendix, not peer-reviewed. Two bar charts. Panel A, tail concentration: of 387 site–pathogen-week rows with WVAL above 1,000 (vintage 2026-12-29), Virginia has 167 (43.2 percent), Oklahoma 112 (28.9 percent), and all other jurisdictions together 108 (27.9 percent). Panel B, floor share at exactly WVAL 1.0, unweighted versus population-weighted: influenza A 57.2 versus 46.6 percent, RSV 59.1 versus 48.4 percent, SARS-CoV-2 13.0 versus 5.9 percent. Full numbers in the appendix key-numbers table above.](figures/fig2-appendix-tail-and-floor.png)
+
+**Figure in words and numbers:** Panel A has three bars —
+Virginia 167, Oklahoma 112, all other jurisdictions combined
+108 — summing to the 387 site–pathogen-week rows above 1,000 (vintage 2026-12-29, 603,133 rows). Panel B has
+paired bars per pathogen: the unweighted floor share (flu
+57.2%, RSV 59.1%, SARS-CoV-2 13.0%; the published baseline) and
+the lower population-weighted share (46.6%, 48.4%, 5.9%).
+Source: `results/state-tail.csv` and
+`results/popweighted-floor.csv`; regenerate with
+`python3 code/05_make_appendix_figure.py` (needs matplotlib,
+offline). Descriptive only: no state ranking of disease burden
+is licensed by Panel A, and no distorted published value is
+shown by either panel.
+
+**Appendix supporting checks, in detail:**
+
+- **Tail is two-state concentrated.** Of 387 site–pathogen-week rows above
+  1,000 (all sources; vintage 2026-12-29, 603,133 rows), Virginia holds 167 (43.2%) and Oklahoma
+  112 (28.9%) — 279/387 (72.1%) in two states; only 24/53
+  jurisdictions have any above-1,000 row, and California
+  (50,803 rows), Texas (28,845), Rhode Island (5,027) have
+  zero. Virginia State_Territory-source influenza A rows alone
+  are 161 of the 267 national flu above-1,000 rows (including
+  all 8 flu rows above 1,000,000); Oklahoma
+  State_Territory-source RSV rows are 46 of 103 national RSV
+  above-1,000 rows (including 33/39 RSV rows above 1,000,000).
+  Descriptive only: mechanism not identified; no disease-burden
+  ranking is licensed by this.
+  (`results/state-tail.csv`, `results/va-ok-state-territory.csv`)
+- **Era concentration differs by pathogen.** Flu above-1,000
+  rows are mostly 2024–25 (89+111 = 200/267; rate falls to
+  5.8/10,000 in 2026 (partial/accruing panel year) from 23.1/10,000 in 2025); RSV
+  above-1,000,000 rows are mostly 2022 (22/39, when RSV rows
+  numbered only 2,695). Tail counts pooled across years
+  therefore mix panel eras; denominators are inseparable from
+  these counts. (`results/year-tail.csv`)
+- **Population weighting moves the flu/RSV floor about
+  11 percentage points (SARS-CoV-2 about 7).** Exactly-1.0
+  share unweighted (published baseline) vs
+  row-weighted by population served (repeated weeks re-count
+  population; not a share of people): flu 57.2% → 46.6%, RSV
+  59.1% → 48.4%, SARS-CoV-2 13.0% → 5.9%. A re-user's weighting
+  choice, not the field, decides which "floor share" they
+  quote. (`results/popweighted-floor.csv`)
+- **Floor-by-population gradient survives survivor-panel restriction.**
+  In 2025+ rows from site–pathogen combinations with at least
+  104 observed weeks (2,846/4,476 combinations), exactly-1.0
+  share from smallest (<10k population served) to largest
+  (at least 1M): flu 67.7% → 39.2%, RSV 73.9% → 42.5%,
+  SARS-CoV-2 40.6% → 3.7%, monotone (falls at every step)
+  across all five population bins — so the gradient is not
+  only site entry/exit composition. Mechanism still not
+  asserted. (`results/balanced-panel-gradient.csv`)
+- **Tenure pattern is pathogen-opposite (sensitivity, not
+  headline).** Above-1,000 rate by weeks since first observed
+  in this dataset: flu peaks at 52–103 weeks (37.1/10,000,
+  176/267 flu tail rows) vs 3.9/10,000 in the first 8 weeks;
+  RSV peaks in the first 8 weeks (23.4/10,000) and falls to
+  4.0/10,000 at 104+ weeks. Confounded by cohort entry timing
+  (the Virginia/Oklahoma concentration above), left-censoring
+  of first-observed dates (a site's first row here may not be
+  its first week of operation), and calendar era; no
+  new-site-baseline causal claim. (`results/tenure.csv`)
+- **Carried checks (rerun exact, unchanged vintage; CSVs
+  included so this appendix is self-contained).** Tail
+  thresholds: above 10,000 = 146 rows (flu 78 / RSV 65 /
+  SARS-CoV-2 3), above 1,000,000 = 47 (8/39/0); 90
+  site–pathogen combinations above 1,000, of which 84/90 (93.3%)
+  are State_Territory-only at combination grain (365/387 = 94.3%
+  of rows); persistence 26/90 combinations at
+  least 5 weeks = 68% of tail rows; floor-by-population
+  gradient over all rows flu 65.1% → 36.4%, RSV 67.6% →
+  41.6%, SARS-CoV-2 24.5% → 1.8%.
+  (`results/tail-thresholds.csv`, `results/tail-persistence.csv`,
+  `results/population-bins.csv`)
+
+**Words added by this appendix:** *tail* — the extreme upper
+end of site WVAL values (here, above 1,000). *Floor share* —
+the share of site-weeks at exactly WVAL 1.0. *Population-
+weighted* — each site–pathogen-week row counts in proportion to
+the population its site serves (repeated weeks re-count population;
+not a share of people), instead of counting equally.
+*Tenure* — weeks since a site–pathogen combination was first
+observed in this dataset (not necessarily since it started
+operating). *Left-censoring* — the true start may predate the
+first observed row. *Vintage* — the exact dated version of
+CDC's file these numbers came from; later vintages will drift.
+*Site-week* and *WVAL* are defined in "In plain language"
+above. Mpox, measles, and H5 have no WVAL field in this dataset
+and are out of scope.
+
 ## Methods
 
 Source: CDC Socrata dataset `atcp-73re` ("CDC Wastewater Viral Activity Level for SARS-CoV-2, Influenza A and RSV"), pulled fresh 2026-12-30 via https://data.cdc.gov/resource/atcp-73re.json (columns: state_territory, site, population_served, source, week_end, site_wval, site_wval_category, pathogen_target, date_included_in_wval; paginated 50,000; ordered by week_end, pathogen_target, site). Fresh pull: **603,133 rows, 0 missing site_wval, 0 duplicate site×week×pathogen**; by pathogen SARS-CoV-2 290,860, influenza A 164,485, RSV 147,788 — exact reproduction of the counts from the earlier pull of the same vintage. Metadata `rowsUpdatedAt` = 2026-12-29T16:03:07Z, the same vintage as that earlier pull, so this verifies exactness, not independence across vintages. Raw rows were held outside this package only and are not bundled; `code/02_fresh_pull_aggregate.py` regenerates the bundled aggregates from a fresh pull (pandas/numpy/requests), and `bash reproduce.sh` recomputes the headline tables offline from those aggregates (stdlib only) and asserts them. Categories use CDC's August 2026 thresholds. Weekly national statistics use all sites reporting that week; state-week statistics use 2024+ state-weeks with ≥5 sites. No modelling, no imputation.
@@ -76,6 +212,52 @@ Source: CDC Socrata dataset `atcp-73re` ("CDC Wastewater Viral Activity Level fo
 - Non-detect handling (half-LOD substitution before normalization) in NWSS methods appendices: [Research Square supplementary file](https://assets-eu.researchsquare.com/files/rs-11625409/v1/821f8582d6ae1dc6d43bf288.docx) — consistent with, not proof of, a low-end point mass.
 - Spatial-aggregation literature noting WVAL's "highly variable performance at the individual WWTP level": [Springer article](https://link.springer.com/article/10.1186/s12982-026-02934-7); August 2026 changes blogged at [sharonlohr.com](https://www.sharonlohr.com/blog/2026/8/31/wastewater-viral-activity-level-maps). Live third-party dashboards already guard this: FluTrack/FluFollower's methodology (updated December 2026, https://flufollower.com/methodology/, checked 2026-12-30) aggregates NWSS by state median, names the "1.0 floor", excludes site values above 500 as data errors and drops sites repeating an identical above-floor value ≥3 reports; OutbreakLens (https://episurveillance.com/about-data/) and Data Driven Tech (https://data-driven.tech/data-lab/usa/health/) likewise use medians, explicitly "not an average". Conversely, Rhode Island Department of Health states it "calculates the statewide WVAL using a weighted average" (population-weighted across its facilities; https://health.ri.gov/data/wastewater-monitoring, checked 2026-12-30) — the estimator quantified here as tail-poisoned nationally; no evidence is claimed that Rhode Island's published values were distorted. This record's contribution is therefore quantification of the point-mass share, tail magnitude and mean-poisoning in the open file, not first awareness of the floor or of median aggregation.
 - Searches 2026-12-30 (WVAL floor/1.0/non-detect; WVAL mean aggregation; WVAL limitations/caveats; atcp-73re data dictionary; "transformed to the linear scale"; CDC WVAL methods Winsorization) returned CDC's methods and caveats above but no source quantifying floor share, tail magnitude, or mean-vs-median poisoning in the open site-level file. Credit for the median method and caveats is CDC's; the quantification is this record's.
+
+- **Appendix update (December 30, 2026): denominated downstream
+  re-use receipt set (search-bounded; not a census of all re-users).** Mean-type WVAL aggregation (averaging site
+  WVAL values, the re-use pattern this record warns against) is
+  live in at least three US downstream products. Denominator,
+  stated honestly: 10 named products with a stated WVAL
+  aggregation method were found, of which one is CDC itself
+  (the originator, not downstream); of the 9 non-CDC products,
+  3 are mean-type, 3 median-guard, and 3 bounded/passthrough,
+  plus 2 literature mean-aggregation items outside the
+  denominator. This is search-bounded, not a census of all
+  re-users. Every URL was fetched live (text only) on
+  December 30, 2026; 10/10 resolve and 9/10 match the stated
+  method exactly (CDC matches on median aggregation generally).
+  Full list in [`RECEIPTS.md`](RECEIPTS.md).
+  - Rhode Island statewide population-weighted average (already
+    credited above; live re-verified):
+    [Rhode Island wastewater monitoring](https://health.ri.gov/data/wastewater-monitoring).
+  - California Cal-SuWers statewide/regional population-weighted
+    average of sewershed WVALs (its own WVAL variant, outlier
+    removal stated; dashboard updated December 25, 2026; live
+    re-verified): [Cal-SuWers dashboard](https://skylab.cdph.ca.gov/calwws/).
+  - oanor national endpoint serving "weekly median and mean
+    site WVAL" (live re-verified):
+    [oanor CDC wastewater API documentation](https://www.oanor.com/docs/cdc-wastewater-api).
+  - **Qualifier, inseparable:** California and Rhode Island have
+    zero above-1,000 rows in the CDC field this vintage, so no
+    distorted California/Rhode Island published value is shown;
+    the oanor national mean is tail-exposed in principle
+    (Virginia/Oklahoma rows enter it) but its distortion
+    magnitude was not audited (the endpoint requires an API
+    key). This is an availability/method receipt only, not a
+    shown distorted value.
+  - Median-guard products (OutbreakLens; FluFollower, which
+    also excludes site values above 500; South Carolina) and
+    bounded category-rank averaging (Pipeworx) show the guarded
+    pattern is also common; see `RECEIPTS.md` for the full
+    denominator, including bounded/passthrough products
+    (Pipeworx, data.co, Pennsylvania PaWSS) and the two
+    literature items.
+  - No source was found reporting the exactly-1.0 floor share,
+    the above-1,000,000 tail census, the Virginia/Oklahoma
+    concentration, or the population gradient; the closest
+    prior items are CDC's methods page and a category-threshold
+    analysis, neither of which censuses the raw-field
+    distribution (see `RECEIPTS.md`).
 
 ## Reproduction
 
@@ -97,6 +279,7 @@ Produced with substantial AI assistance (Muse agents directed by Tanmay Patil), 
 - `code/01_primary_analysis.py` — stdlib pipeline. `code/02_fresh_pull_aggregate.py` — fresh Socrata pull → aggregates. `code/03_make_figure.py` — Figure 1 PNG (matplotlib). `reproduce.sh` — one command. `requirements.txt`.
 - `aggregates/` — derived aggregates only (distribution, by-source, by-year, weekly national, state-week 2024+ ≥5 sites, top-30 tail with hashed site IDs, pull summary). `aggregates/README.txt` — why no raw bulk data.
 - `results/` — headline tables + summary JSON. `figures/fig1-point-mass-and-mean.png` (alt text in README above).
+- Appendix update: `RECEIPTS.md` — search-bounded downstream re-use receipt set; `code/04_appendix_reproduce.py` (internet, vintage-asserting) + `code/05_make_appendix_figure.py`; `figures/fig2-appendix-tail-and-floor.png`; appendix aggregate CSVs in `results/`.
 
 ## How to cite
 
