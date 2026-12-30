@@ -1,8 +1,8 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 52 records (16 Settled, 35 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 53 records (16 Settled, 35 Preliminary)](README.md)
 
-Version v0.12.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.13.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 Forty-two research records by Tanmay Patil (16 Settled, 35 Preliminary; Settled is not peer review), made with
@@ -491,7 +491,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 52 records appear in at least one path (16 Settled,
+All 53 records appear in at least one path (16 Settled,
 36 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
@@ -596,3 +596,5 @@ public datasets and registries, not clinical guidance.
 - [`pir-missingness-drift`](pir-missingness-drift/) (Preliminary): PIR missing 12.40%→3.93% trough→17.87% (MEC 13.78%), selected; IPW modest MAR-conditional, worst-case gradient bounds 41.1pp not sign-identified; public decomposition lost in P_DEMO/DEMO_L.
 
 - [`brugada-label-revision`](brugada-label-revision/) (Preliminary): 86/287 (30.0%) records labelled control in v1 are labelled case in v2 on waveform/header files independently verified byte-identical across versions (726/726 hashes; 363 records, 359 unique waveforms, deduplicated 85/284 = 29.9%); 93/363 codes changed. Label revision, not diagnostic error or accuracy; "verified" is the depositors' description of v2; joined quantification is the search-bounded addition. Preliminary, not peer reviewed, no priority claim.
+
+- [`nhsn-reporting-regimes`](nhsn-reporting-regimes/) (Preliminary): Headline rate divides reporting-hospitals-only admissions by full jurisdiction population: USA COVID-19 voluntary-period median reporting 34.3% (median rescale uplift +191.6%, a sensitivity scenario) vs 92.8%/90.7% mandated; Nov 2024 boundary (4-week medians) headline 0.77 → 2.35 per 100,000 while admissions/reporting hospital fell 1.64 → 1.48. Quantifies a CDC-flagged caveat, not a discovery; rescale is not a corrected rate. Preliminary, not peer reviewed, no priority claim.

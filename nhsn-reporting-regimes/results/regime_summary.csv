@@ -1,0 +1,10 @@
+pathogen,regime,weeks,week_ending_first,week_ending_last,pct_reporting_median,pct_reporting_min,pct_reporting_max,hospitals_reporting_median,rescale_uplift_median_pct,headline_rate_per100k_median
+COVID-19,mandated_pre,195,2020-08-08,2024-04-27,92.84,76.76,94.15,5346.0,7.71,8.7
+COVID-19,voluntary,26,2024-05-04,2024-10-26,34.295,16.99,90.33,1974.5,191.63,1.365
+COVID-19,mandated_post,112,2024-11-02,2026-12-19,90.725,63.74,94.06,5224.0,10.22,1.41
+Influenza,mandated_pre,195,2020-08-08,2024-04-27,90.81,0.07,94.13,5229.0,10.12,0.27
+Influenza,voluntary,26,2024-05-04,2024-10-26,34.1,16.99,90.33,1963.5,193.28,0.1
+Influenza,mandated_post,112,2024-11-02,2026-12-19,90.725,63.74,94.06,5224.0,10.22,0.79
+RSV,mandated_pre,195,2020-08-08,2024-04-27,0.0,0.0,8.81,0.0,1345.6,0.03
+RSV,voluntary,26,2024-05-04,2024-10-26,5.68,5.21,42.08,327.0,1660.56,0.0
+RSV,mandated_post,112,2024-11-02,2026-12-19,90.725,63.74,94.04,5224.0,10.22,0.46

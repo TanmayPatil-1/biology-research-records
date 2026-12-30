@@ -1,5 +1,5 @@
 # CITATION.cff for Biology Research Records (16 Settled, 35 Preliminary).
-# Version v0.12.0, date-released 2026-12-30 (first released
+# Version v0.13.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -39,13 +39,13 @@ abstract: >-
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 52 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 53 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.12.0"
+version: "v0.13.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -433,3 +433,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/brugada-label-revision"
     abstract: "Preliminary, December 30, 2026, version v0.12.0. 86/287 (30.0%) v1 controls are v2 cases; 93/363 (25.6%) codes changed (86 binary flips + 7 atypical→case); same-named `basal_pattern` mixes history (v1 values, preserved as v2 `any_basal_pattern`) with included-ECG pattern (v2), 44/363 rows differ; 128/162 v2 cases have non-pathological basal pattern on the distributed ECG. Independent rerun exact; full SHA256 identity check done. Revision ≠ misdiagnosis; v2 not asserted as ground truth. No priority claim."
+  - type: generic
+    title: "NHSN per-100,000 admission rates are not comparable across the 2024 reporting regimes: quantifying a CDC-flagged caveat (nhsn-reporting-regimes/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/nhsn-reporting-regimes"
+    abstract: "Preliminary, December 30, 2026, version v0.13.0. Voluntary median reporting 34.3% vs 92.8% mandated-pre / 90.7% mandated-post; median rescale uplift +191.6% vs +7.7%/+10.2% (sensitivity scenario, bounds nothing); Nov 2024 4-week medians per-100k 0.77 → 2.35 (×3.1; ×2.5 dropping transition week) while admissions/reporting hospital fell 1.64 → 1.48 (window-dependent). CDC flags <80% reporting itself — quantification/consolidation, not discovery or CDC error. No priority claim."
