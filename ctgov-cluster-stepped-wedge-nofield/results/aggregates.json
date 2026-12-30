@@ -1,0 +1,250 @@
+{
+ "snapshot": "2026-12-30",
+ "source": "CT.gov API v2 countTotal, interventional only",
+ "cohorts": {
+  "cluster_randomized": {
+   "source_counts": {
+    "brief_title": 180,
+    "official_title": 1757,
+    "brief_summary": 2211,
+    "detailed": 2827,
+    "model_desc": 1607,
+    "arm_desc": 49,
+    "intervention_desc": 44,
+    "keyword": 326,
+    "eligibility": 33,
+    "primary_outcome_measure": 1,
+    "primary_outcome_desc": 12,
+    "condition": 4,
+    "arm_label": 4,
+    "intervention_name": 3,
+    "central_contact": 0
+   },
+   "increment_beyond_any4": {
+    "model_desc": 417,
+    "arm_desc": 13,
+    "intervention_desc": 11,
+    "keyword": 38,
+    "eligibility": 8,
+    "primary_outcome_measure": 0,
+    "primary_outcome_desc": 3,
+    "condition": 0,
+    "arm_label": 1,
+    "intervention_name": 2,
+    "central_contact": 0
+   },
+   "any4": 4546,
+   "cumulative_union": {
+    "brief_title": 180,
+    "brief_title+official_title": 1795,
+    "brief_title+official_title+brief_summary": 3197,
+    "brief_title+official_title+brief_summary+detailed": 4546,
+    "brief_title+official_title+brief_summary+detailed+model_desc": 4963,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword": 4992,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc": 5000,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc": 5008,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc+eligibility": 5014,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc+eligibility+primary_outcome_measure": 5014,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc+eligibility+primary_outcome_measure+primary_outcome_desc": 5017
+   },
+   "anyN": 5017,
+   "any4_capture_of_anyN_pct": 90.61,
+   "brief_title_capture_anyN_pct": 3.59,
+   "any_title": 1795,
+   "any_title_capture_anyN_pct": 35.78,
+   "summary_capture_anyN_pct": 44.07,
+   "detailed_only_vs_any4": 1349,
+   "model_desc_only_vs_any4": 417,
+   "alloc_x_model_any4": {
+    "RANDOMIZED": {
+     "PARALLEL": 3578,
+     "CROSSOVER": 343,
+     "FACTORIAL": 137,
+     "SEQUENTIAL": 182,
+     "SINGLE_GROUP": 120,
+     "row_total": 4363
+    },
+    "NON_RANDOMIZED": {
+     "PARALLEL": 43,
+     "CROSSOVER": 11,
+     "FACTORIAL": 1,
+     "SEQUENTIAL": 10,
+     "SINGLE_GROUP": 7,
+     "row_total": 72
+    },
+    "NA": {
+     "PARALLEL": 1,
+     "CROSSOVER": 1,
+     "FACTORIAL": 0,
+     "SEQUENTIAL": 14,
+     "SINGLE_GROUP": 95,
+     "row_total": 111
+    }
+   },
+   "alloc_missing": 0,
+   "masking_any4": {
+    "NONE": 2659,
+    "SINGLE": 1315,
+    "DOUBLE": 404,
+    "TRIPLE": 107,
+    "QUADRUPLE": 54
+   },
+   "purpose_any4": {
+    "TREATMENT": 847,
+    "PREVENTION": 1537,
+    "DIAGNOSTIC": 142,
+    "SUPPORTIVE_CARE": 309,
+    "SCREENING": 146,
+    "HEALTH_SERVICES_RESEARCH": 1098,
+    "BASIC_SCIENCE": 33,
+    "DEVICE_FEASIBILITY": 0,
+    "OTHER": 381
+   }
+  },
+  "stepped_wedge": {
+   "source_counts": {
+    "brief_title": 27,
+    "official_title": 256,
+    "brief_summary": 417,
+    "detailed": 666,
+    "model_desc": 731,
+    "arm_desc": 107,
+    "intervention_desc": 31,
+    "keyword": 83,
+    "eligibility": 9,
+    "primary_outcome_measure": 3,
+    "primary_outcome_desc": 15,
+    "condition": 0,
+    "arm_label": 6,
+    "intervention_name": 2,
+    "central_contact": 0
+   },
+   "increment_beyond_any4": {
+    "model_desc": 188,
+    "arm_desc": 25,
+    "intervention_desc": 8,
+    "keyword": 12,
+    "eligibility": 2,
+    "primary_outcome_measure": 1,
+    "primary_outcome_desc": 4,
+    "condition": 0,
+    "arm_label": 1,
+    "intervention_name": 1,
+    "central_contact": 0
+   },
+   "any4": 930,
+   "cumulative_union": {
+    "brief_title": 27,
+    "brief_title+official_title": 261,
+    "brief_title+official_title+brief_summary": 560,
+    "brief_title+official_title+brief_summary+detailed": 930,
+    "brief_title+official_title+brief_summary+detailed+model_desc": 1118,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword": 1122,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc": 1134,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc": 1139,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc+eligibility": 1140,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc+eligibility+primary_outcome_measure": 1140,
+    "brief_title+official_title+brief_summary+detailed+model_desc+keyword+arm_desc+intervention_desc+eligibility+primary_outcome_measure+primary_outcome_desc": 1143
+   },
+   "anyN": 1143,
+   "any4_capture_of_anyN_pct": 81.36,
+   "brief_title_capture_anyN_pct": 2.36,
+   "any_title": 261,
+   "any_title_capture_anyN_pct": 22.83,
+   "summary_capture_anyN_pct": 36.48,
+   "detailed_only_vs_any4": 370,
+   "model_desc_only_vs_any4": 188,
+   "alloc_x_model_any4": {
+    "RANDOMIZED": {
+     "PARALLEL": 219,
+     "CROSSOVER": 247,
+     "FACTORIAL": 15,
+     "SEQUENTIAL": 232,
+     "SINGLE_GROUP": 37,
+     "row_total": 752
+    },
+    "NON_RANDOMIZED": {
+     "PARALLEL": 23,
+     "CROSSOVER": 14,
+     "FACTORIAL": 1,
+     "SEQUENTIAL": 32,
+     "SINGLE_GROUP": 5,
+     "row_total": 75
+    },
+    "NA": {
+     "PARALLEL": 0,
+     "CROSSOVER": 1,
+     "FACTORIAL": 0,
+     "SEQUENTIAL": 26,
+     "SINGLE_GROUP": 75,
+     "row_total": 102
+    }
+   },
+   "alloc_missing": 1,
+   "masking_any4": {
+    "NONE": 684,
+    "SINGLE": 180,
+    "DOUBLE": 54,
+    "TRIPLE": 8,
+    "QUADRUPLE": 3
+   },
+   "purpose_any4": {
+    "TREATMENT": 164,
+    "PREVENTION": 194,
+    "DIAGNOSTIC": 50,
+    "SUPPORTIVE_CARE": 75,
+    "SCREENING": 36,
+    "HEALTH_SERVICES_RESEARCH": 346,
+    "BASIC_SCIENCE": 2,
+    "DEVICE_FEASIBILITY": 0,
+    "OTHER": 62
+   }
+  }
+ },
+ "interventional_total": 471652,
+ "design_value_pools": {
+  "allocation": {
+   "RANDOMIZED": 310793,
+   "NON_RANDOMIZED": 49064,
+   "NA": 106105
+  },
+  "model": {
+   "PARALLEL": 282015,
+   "CROSSOVER": 36819,
+   "FACTORIAL": 6060,
+   "SEQUENTIAL": 13670,
+   "SINGLE_GROUP": 126495
+  },
+  "masking": {
+   "NONE": 258715,
+   "SINGLE": 72248,
+   "DOUBLE": 63050,
+   "TRIPLE": 30650,
+   "QUADRUPLE": 41550
+  },
+  "purpose": {
+   "TREATMENT": 299114,
+   "PREVENTION": 49715,
+   "DIAGNOSTIC": 19844,
+   "SUPPORTIVE_CARE": 27332,
+   "SCREENING": 4252,
+   "HEALTH_SERVICES_RESEARCH": 12576,
+   "BASIC_SCIENCE": 22500,
+   "DEVICE_FEASIBILITY": 1659,
+   "OTHER": 27692
+  }
+ },
+ "operator_check": {
+  "term_cluster_randomized_all": 2963,
+  "term_cluster_randomized_interv": 2889,
+  "term_stepped_wedge_all": 706,
+  "term_stepped_wedge_interv": 670,
+  "term_cluster_all": 6717,
+  "area_brieftitle_cluster_randomized_interv": 146,
+  "diabetes_area_condition": 19463,
+  "diabetes_query_cond": 24834,
+  "diabetes_query_term": 35890,
+  "heart_attack_query_term": 14079,
+  "heart_attack_area_condition": 2819
+ }
+}

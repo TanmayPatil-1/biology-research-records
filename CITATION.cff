@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 114 Preliminary).
-# Version v0.74.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 115 Preliminary).
+# Version v0.75.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 114 are Preliminary (single-reading-abi
+  16 records are Settled and 115 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 114 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 115 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  130 records (129 analyses and one synthesis, draw-time-labels; 16 Settled, 114 Preliminary) by Tanmay
+  131 records (130 analyses and one synthesis, draw-time-labels; 16 Settled, 115 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 130 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 131 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.74.0"
+version: "v0.75.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1057,3 +1057,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/heart-stroke-atlas-county-rate-availability"
     abstract: "Preliminary, 2026-12-30, version v0.74.0. CDC Atlas 2022-24, adults 35+, 3,142 counties (50+DC): heart county rate exists for 99.4% of counties (White) vs 3.1% (NHPI), but all-age population coverage (matched 50+DC counties, territories excluded) is >=97% for Black/Hispanic/Asian vs 61.1% NHPI / 75.2% AIAN - an availability census, not a mortality disparity."
+  - type: generic
+    title: "Cluster-randomized and stepped-wedge trials have no structured design value on ClinicalTrials.gov (ctgov-cluster-stepped-wedge-nofield/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-cluster-stepped-wedge-nofield"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.75.0. Also: Phrase cohort anyN 5,017 cluster / 1,143 stepped-wedge is a floor not a census; brief title 3.6%/2.4% of anyN; any4 (brief+official title, brief summary, detailed) misses 9.4%/18.6% of anyN; detailed-only precision 88.0% cluster-only pooled 86.9%, stepped-wedge pooled 92.0%; absence by data-set design not sponsor non-compliance; missing-code problem named 2017; no BriefTitle-only victim cohort; single AI coder, human coder and gold-set recall owed."
