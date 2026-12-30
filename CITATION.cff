@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (26 Settled, 50 Preliminary).
-# Version v0.23.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 63 Preliminary).
+# Version v0.28.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  26 records are Settled and 50 are Preliminary (single-reading-abi
+  16 records are Settled and 63 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,24 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [26 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 63 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  74 digital research records (73 analyses and one
-  synthesis, draw-time-labels; 26 Settled, 50 Preliminary) by Tanmay
+  79 digital research records (78 analyses and one synthesis, draw-time-labels; 16 Settled, 63 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 79 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.27.0"
+version: "v0.28.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -641,3 +640,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-actual-start-date-heaping"
     abstract: "Preliminary, December 30, 2026. Full ClinicalTrials.gov census (618,020 records, snapshot 2026-12-30): 21.14% of interventional ACTUAL day-precision start dates fall on day 1 (55,099/260,630), 6.43x the month-length-adjusted uniform benchmark (3.29%); excess is baseline-dependent (14.1-18.5pp) and is not a placeholder count. Month-only ACTUAL entry collapses for start years >=2018 coincident with the day-required rule (timing only, no causal claim). Crude sponsor-class rates differ (OTHER 25.64%, INDUSTRY 7.01%, NIH 4.12%; era-standardized similar) with phase/status standardization pending - no sponsor ranking. Flip-risk zone 2.01% (first-posted clock) is a zone of possible ordering flips, not observed misclassification. Heaping is a property of the recorded distribution; no individual date is called erroneous."
+  - type: generic
+    title: "Spanish-ACASI nonspecific sexual-identity answers rose 6.19% (pooled 2009-14) to 30.39% (2015-16) after NHANES changed the question wording, while English-ACASI stayed flat (1.62% to 2.14%) - age 18-59 (sexual-identity-spanish-break/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/sexual-identity-spanish-break"
+    abstract: "Preliminary, December 30, 2026, version v0.28.0. NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed."

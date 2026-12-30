@@ -1,0 +1,6 @@
+*.xpt
+*.XPT
+__pycache__/
+*.pkl
+scratch/
+data/

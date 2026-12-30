@@ -1,0 +1,9 @@
+pmcid,pool_span,acknowledges_wording_change,age_bounded_59_or_below,nonspecific_handling,language_or_spanish_handling,notes
+PMC11063800,2007-2016,no,yes,"counts 'something else' as sexual minority",no,"Cardiovascular health intersection paper"
+PMC9038656,2011-2016,yes,no (claims ages 20-65),"lists both option sets; excludes nonspecific",no,"Dietary quality paper"
+PMC7483257,2001-2016,no,yes,"counts 'not sure' as sexual minority/questioning",no,"CVD risk paper; in 2015-16 that code is 'I don't know the answer'"
+PMC9734020,2001-2016,no,yes,not stated in coding notes,no,"Asthma paper; quotes new wording only"
+PMC9081066,2007-2016,no,yes,not stated in coding notes,no,"HPV vaccination paper; quotes old wording only"
+PMC9624332,2011-2016,no,no (claims 18 years and older),not stated in coding notes,no,"Depression paper; quotes old wording only"
+PMC9825748,2013-2016,no,yes,not stated in coding notes,no,"HPV concordance paper"
+PMC12184838,2013-2016,yes,yes,"lists both option sets; mislabels 2015 'I don't know the answer' as 'Not sure'",no,"Chlamydia seroprevalence paper"

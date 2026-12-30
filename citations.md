@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 78 records (26 Settled, 50 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 79 records (16 Settled, 63 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 78 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 79 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 63 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.23.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.28.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.23.0; cite the commit you actually read. No DOI
+status as of v0.28.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(26 Settled, 50 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 63 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 73 records itself (e.g. “a collection of
-  research records (26 Settled, 50 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 71 records to support one number.
+  you are referring to the set of 79 records itself (e.g. “a collection of
+  research records (16 Settled, 63 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 79 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 63 digital research records (26 Settled, 50 Preliminary) (62 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [26 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.15.0 (cite the commit you read). Digital research records (26 Settled, 50 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 79 digital research records (16 Settled, 63 Preliminary) (78 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 63 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.28.0 (cite the commit you read). Digital research records (16 Settled, 63 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 79 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 63 digital research records (26 Settled, 50 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [26 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 79 digital research records (16 Settled, 63 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 63 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.15.0 (cite the commit you read)},
-  note         = {62 analyses and one synthesis (draw-time-labels). Digital research records (26 Settled, 50 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.28.0 (cite the commit you read)},
+  note         = {78 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 63 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 79 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 79 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1261,5 +1261,22 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (ctgov-actual-start-date-heaping/) (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Full ClinicalTrials.gov census (618,020 records, snapshot 2026-12-30): 21.14% of interventional ACTUAL day-precision start dates fall on day 1 (55,099/260,630), 6.43x the month-length-adjusted uniform benchmark (3.29%); excess is baseline-dependent (14.1-18.5pp) and is not a placeholder count. Month-only ACTUAL entry collapses for start years >=2018 coincident with the day-required rule (timing only, no causal claim). Crude sponsor-class rates differ (OTHER 25.64%, INDUSTRY 7.01%, NIH 4.12%; era-standardized similar) with phase/status standardization pending - no sponsor ranking. Flip-risk zone 2.01% (first-posted clock) is a zone of possible ordering flips, not observed misclassification. Heaping is a property of the recorded distribution; no individual date is called erroneous.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-actual-start-date-heaping}
+}
+```
+
+### `sexual-identity-spanish-break` — Preliminary
+
+Plain text:
+
+> Patil, T. (2026). Spanish-ACASI nonspecific sexual-identity answers rose 6.19% (pooled 2009-14) to 30.39% (2015-16) after NHANES changed the question wording, while English-ACASI stayed flat (1.62% to 2.14%) - age 18-59 [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`sexual-identity-spanish-break/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.28.0 (cite the commit you read). NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed.
+
+```bibtex
+@misc{patil2026_sexual_identity_spanish_break,
+  author = {Patil, Tanmay},
+  title = {Spanish-ACASI nonspecific sexual-identity answers rose 6.19% (pooled 2009-14) to 30.39% (2015-16) after NHANES changed the question wording, while English-ACASI stayed flat (1.62% to 2.14%) - age 18-59 [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (sexual-identity-spanish-break/), version v0.28.0 (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/sexual-identity-spanish-break}
 }
 ```

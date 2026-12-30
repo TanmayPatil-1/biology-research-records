@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 78 records (26 Settled, 50 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 79 records (16 Settled, 63 Preliminary)](README.md)
 
-Version v0.27.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.28.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-67 research records by Tanmay Patil (26 Settled, 50 Preliminary; Settled is not peer review), made with
+79 research records by Tanmay Patil (16 Settled, 63 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (26 Settled, 50 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 63 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 73 records appear in at least one path (26 Settled, 50 Preliminary; Settled is not peer review). None is peer-reviewed
+All 79 records appear in at least one path (16 Settled, 63 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -553,9 +553,11 @@ background.
 
 - [dietary-respondent-rd](./dietary-respondent-rd/) — Path 4 — Preliminary
 
+- [sexual-identity-spanish-break](./sexual-identity-spanish-break/) — Path 4 — Preliminary
+
 ## Before you quote anything
 
-26 records are Settled and 50 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 63 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -567,7 +569,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (26 Settled, 50 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 63 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -646,3 +648,5 @@ public datasets and registries, not clinical guidance.
 - [taste-order-label](taste-order-label/) — Preliminary. Weak-salt failure 19.7% last vs 3.5% first (+16.2 pp); any-of-3 label 33.5% vs 21.8%, quinine-only label invariant. Completers, single cycle.
 
 - [`ctgov-actual-start-date-heaping`](ctgov-actual-start-date-heaping/) (Preliminary): Full ClinicalTrials.gov census (618,020 records, snapshot 2026-12-30): 21.14% of interventional ACTUAL day-precision start dates fall on day 1 (55,099/260,630), 6.43x the month-length-adjusted uniform benchmark (3.29%); excess is baseline-dependent (14.1-18.5pp) and is not a placeholder count. Month-only ACTUAL entry collapses for start years >=2018 coincident with the day-required rule (timing only, no causal claim). Crude sponsor-class rates differ (OTHER 25.64%, INDUSTRY 7.01%, NIH 4.12%; era-standardized similar) with phase/status standardization pending - no sponsor ranking. Flip-risk zone 2.01% (first-posted clock) is a zone of possible ordering flips, not observed misclassification. Heaping is a property of the recorded distribution; no individual date is called erroneous.
+
+- [`sexual-identity-spanish-break`](sexual-identity-spanish-break/) (Preliminary): NHANES age 18-59 identity respondents: Spanish-ACASI nonspecific 6.19% (pooled 2009-14, n=1,255) to 30.39% (2015-16, n=441), +24.20pp, driven by I-dont-know-the-answer; English-ACASI flat 1.62% to 2.14%; Asian-language uncertain also jumped. Pattern consistent with would-be-straight respondents not mapping onto revised wording (bundle change, mechanism not identified; qualitative problem credited to Miller & Ryan 2011, Michaels 2017, NORC 2016, NSFG experiment). Pooling census: 2/8 substantive acknowledgement, 0/8 language handling (codable sample). Preliminary, AI-assisted, not peer-reviewed.

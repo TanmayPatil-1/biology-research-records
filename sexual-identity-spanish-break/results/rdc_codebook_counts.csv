@@ -1,0 +1,7 @@
+era,mode,sex,nonspecific_unweighted_count,respondents_unweighted_count,nonspecific_unweighted_pct,source
+2015-16,ACASI,female,130,1767,7.36,Public SXQ_I codebook
+2015-16,ACASI,male,111,1653,6.72,Public SXQ_I codebook
+2017-Mar 2020,CAPI (interviewer),female,156,2834,5.50,Public P_SXQ_R codebook (data restricted-access)
+2017-Mar 2020,CAPI (interviewer),male,98,2595,3.78,Public P_SXQ_R codebook (data restricted-access)
+Aug 2021-Aug 2023,ACASI,female,92,1673,5.50,Public SXQ_L_R codebook (data restricted-access)
+Aug 2021-Aug 2023,ACASI,male,56,1408,3.98,Public SXQ_L_R codebook (data restricted-access)
