@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 91 records (16 Settled, 75 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 92 records (16 Settled, 76 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 75 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 76 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -408,6 +408,8 @@ deadline, or no prespecified strength/function outcome at all.
 
 - [`lasa-tall-man-pdp`](lasa-tall-man-pdp/) (Preliminary): in scoped original-packager Rx universe, PDP tall-man-style presence 293/515 (56.9%; exact 202/515) for FDA-list names vs 0/253 ISMP-only — voluntary request, absence is not noncompliance, excluded strata lower.
 
+- [`circor-age-group-version-revision`](circor-age-group-version-revision/) (Preliminary): 73/942 training patients' age groups changed v1.0.1→v1.0.2, unmentioned in release notes; not an error claim.
+
 **What this does not prove.** A label saying "not enough patients
 65+" (216/535 = 40.4% in [`geriatric-label-insufficiency`](geriatric-label-insufficiency/)) is not
 evidence a drug is unsafe or ineffective in older patients, and
@@ -444,7 +446,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 75 Preliminary; Settled is not
+carry their own status (16 Settled, 76 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.

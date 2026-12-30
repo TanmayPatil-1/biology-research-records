@@ -1,0 +1,4 @@
+txt files per version 73
+txt age transitions {('Young Adult', 'Adolescent'): 7, ('Infant', 'Child'): 64, (None, 'Child'): 1, ('Adolescent', 'Child'): 1}
+outcome line added in txt 73
+other txt fields changed {}

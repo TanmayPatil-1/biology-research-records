@@ -1,6 +1,6 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 91 records (16 Settled, 75 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 92 records (16 Settled, 76 Preliminary)](README.md)
 
 > **Status — not peer-reviewed, not clinical guidance.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 75 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 76 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -113,8 +113,8 @@ summary of the folder.
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
   you are referring to the set of 90 records itself (e.g. “a collection of
-  research records (16 Settled, 75 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 91 records to support one number.
+  research records (16 Settled, 76 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 92 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,17 +129,17 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 90 digital research records (16 Settled, 75 Preliminary) (89 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.38.0 (cite the commit you read). Digital research records (16 Settled, 75 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 90 digital research records (16 Settled, 76 Preliminary) (89 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.38.0 (cite the commit you read). Digital research records (16 Settled, 76 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 90 digital research records (16 Settled, 75 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 90 digital research records (16 Settled, 76 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.38.0 (cite the commit you read)},
-  note         = {89 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 75 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {89 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 76 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
@@ -1430,5 +1430,22 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (brfss-missing-state-pooled-trend-artifact/) (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Preliminary. Median artifact 0.209 pp, max 2.890 pp, 4/25 sign flips at >0.05 pp both; episodic/California-driven, pooled crude only, state-median insulated; DNPAO match numeric only. Independent rerun exact.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/brfss-missing-state-pooled-trend-artifact}
+}
+```
+
+### `circor-age-group-version-revision` — Preliminary
+
+Plain text:
+
+> Patil, T. (2026). A heart-sound dataset changed 73 patients age groups between versions, unmentioned in the release notes [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil)] (`circor-age-group-version-revision/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Preliminary. 73/942 age groups changed, Young Adult 7 to 0 in training set, other columns identical; released in Challenge hiatus, age unitemised in notes; not error/concealment. Independent rerun exact.
+
+```bibtex
+@misc{patil2026_circor_age_group_version_revision,
+  author = {Patil, Tanmay},
+  title = {A heart-sound dataset changed 73 patients age groups between versions, unmentioned in the release notes [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (circor-age-group-version-revision/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Preliminary. 73/942 age groups changed, Young Adult 7 to 0 in training set, other columns identical; released in Challenge hiatus, age unitemised in notes; not error/concealment. Independent rerun exact.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/circor-age-group-version-revision}
 }
 ```

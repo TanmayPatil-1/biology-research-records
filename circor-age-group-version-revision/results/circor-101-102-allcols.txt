@@ -1,0 +1,27 @@
+942 942 True
+Patient ID: changed 0/942 
+Recording locations:: changed 0/942 
+Age: changed 73/942 [(('Infant', 'Child'), 65), (('Young Adult', 'Adolescent'), 7), (('Adolescent', 'Child'), 1)]
+Sex: changed 0/942 
+Height: changed 0/942 
+Weight: changed 0/942 
+Pregnancy status: changed 0/942 
+Murmur: changed 0/942 
+Murmur locations: changed 0/942 
+Most audible location: changed 0/942 
+Systolic murmur timing: changed 0/942 
+Systolic murmur shape: changed 0/942 
+Systolic murmur grading: changed 0/942 
+Systolic murmur pitch: changed 0/942 
+Systolic murmur quality: changed 0/942 
+Diastolic murmur timing: changed 0/942 
+Diastolic murmur shape: changed 0/942 
+Diastolic murmur grading: changed 0/942 
+Diastolic murmur pitch: changed 0/942 
+Diastolic murmur quality: changed 0/942 
+Outcome NEW COLUMN [('Normal', 486), ('Abnormal', 456)]
+Campaign: changed 0/942 
+Additional ID: changed 0/942 
+age-changed murmur Counter({'Absent': 51, 'Present': 14, 'Unknown': 8}) outcome Counter({'Abnormal': 42, 'Normal': 31})
+age dist 1.0.1 Counter({'Child': 598, 'Infant': 191, 'nan': 74, 'Adolescent': 66, 'Young Adult': 7, 'Neonate': 6})
+age dist 1.0.2 Counter({'Child': 664, 'Infant': 126, 'nan': 74, 'Adolescent': 72, 'Neonate': 6})

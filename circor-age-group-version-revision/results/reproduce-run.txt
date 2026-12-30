@@ -1,0 +1,54 @@
+1.0.0 n= 474 sha256= 98887c9a454106d0f5fb83b5d4205e70c51d83ba0bb1beeceb768268d6be1e84
+1.0.1 n= 942 sha256= 29a1ffa917c278e6db25b7ca0d568d938e56e0cc199c52805a0784f328e60b29
+1.0.2 n= 942 sha256= ed10e63a2079639d475f72473d0ca1cee49fa82ea7c23fff9c6c6e8b0621d205
+1.0.3 n= 942 sha256= ed10e63a2079639d475f72473d0ca1cee49fa82ea7c23fff9c6c6e8b0621d205
+age transitions {('Young Adult', 'Adolescent'): 7, ('Infant', 'Child'): 65, ('Adolescent', 'Child'): 1} total changed 73
+Patient ID: changed 0/942
+Recording locations:: changed 0/942
+Age: changed 73/942
+Sex: changed 0/942
+Height: changed 0/942
+Weight: changed 0/942
+Pregnancy status: changed 0/942
+Murmur: changed 0/942
+Murmur locations: changed 0/942
+Most audible location: changed 0/942
+Systolic murmur timing: changed 0/942
+Systolic murmur shape: changed 0/942
+Systolic murmur grading: changed 0/942
+Systolic murmur pitch: changed 0/942
+Systolic murmur quality: changed 0/942
+Diastolic murmur timing: changed 0/942
+Diastolic murmur shape: changed 0/942
+Diastolic murmur grading: changed 0/942
+Diastolic murmur pitch: changed 0/942
+Diastolic murmur quality: changed 0/942
+Outcome NEW {'Abnormal': 456, 'Normal': 486}
+Campaign: changed 0/942
+Additional ID: changed 0/942
+age dist 1.0.1 {'Child': 598, 'Young Adult': 7, 'Infant': 191, 'Adolescent': 66, 'nan': 74, 'Neonate': 6}
+age dist 1.0.2 {'Child': 664, 'Adolescent': 72, 'Infant': 126, 'nan': 74, 'Neonate': 6}
+csv 1.0.2==1.0.3 sha: True
+{
+ "1.0.0": {
+  "n": 474,
+  "sha256": "98887c9a454106d0f5fb83b5d4205e70c51d83ba0bb1beeceb768268d6be1e84",
+  "url": "https://physionet.org/files/circor-heart-sound/1.0.0/training_data.csv"
+ },
+ "1.0.1": {
+  "n": 942,
+  "sha256": "29a1ffa917c278e6db25b7ca0d568d938e56e0cc199c52805a0784f328e60b29",
+  "url": "https://physionet.org/files/circor-heart-sound/1.0.1/training_data.csv"
+ },
+ "1.0.2": {
+  "n": 942,
+  "sha256": "ed10e63a2079639d475f72473d0ca1cee49fa82ea7c23fff9c6c6e8b0621d205",
+  "url": "https://physionet.org/files/circor-heart-sound/1.0.2/training_data.csv"
+ },
+ "1.0.3": {
+  "n": 942,
+  "sha256": "ed10e63a2079639d475f72473d0ca1cee49fa82ea7c23fff9c6c6e8b0621d205",
+  "url": "https://physionet.org/files/circor-heart-sound/1.0.3/training_data.csv"
+ }
+}
+HEADLINE_ASSERTS=PASS

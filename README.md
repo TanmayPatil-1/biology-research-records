@@ -4,7 +4,7 @@ Version v0.38.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 20
 
 ## Plain-language summary
 
-91 research records — 90 analyses and one synthesis of
+92 research records — 91 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 91 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 75 are Preliminary.** Settled means a record has met everything that
+> **16 of 92 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 76 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 90 of the 91 records carry a `CHANGELOG.md` recording fixes and
+> 91 of the 92 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 88
-records (16 Settled, 75 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 76 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 91 records with one-line findings](#records), or the
+- Browse [all 92 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-91 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 75 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+92 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 76 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -494,6 +494,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[brfss-missing-state-pooled-trend-artifact](brfss-missing-state-pooled-trend-artifact/)** — **Preliminary** · BRFSS pooled national trends when states drop out (2021–2025, 25 crude indicators)
   When CA/MS/NV (13.62% of 2024 weighted adults) were missing in 2025, naive pooled vs balanced-panel 2024→2025 trends differed by median 0.209 pp, max 2.890 pp, with 4/25 sign flips counting only trends >0.05 pp in both (8/25 on sign alone). Episodic and California-driven; pooled population-weighted estimates only — a crude state-median construction's artifact was 0.062 pp median. A mirrored CDC program obesity series (33.1→33.5%) numerically matches naive pooled crude values only, construction unverified. Independent rerun exact.
 
+- **[circor-age-group-version-revision](circor-age-group-version-revision/)** — **Preliminary** · CirCor DigiScope training set, PhysioNet v1.0.1→v1.0.2 (942 patients)
+  Age group changed for 73/942 patients (7.7%; 8.4% of non-missing) — Infant→Child 65, Young Adult→Adolescent 7, Adolescent→Child 1, Young Adult 7→0 in the training set — while every other shared column was identical. Release notes mention only adding Outcome; the age change was unitemised, released in the Challenge's planned hiatus before the announced official-phase data update. Not an error or concealment claim; corrected height/weight medians favour v1.0.2 as a correction for the Infant→Child block. Independent rerun exact.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -648,7 +651,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 91 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 75 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 92 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 76 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -778,7 +781,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 
 Three companion pages and one citation file sit beside this index.
 They group, explain, or collect the same 88
-records (16 Settled, 75 Preliminary);
+records (16 Settled, 76 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -790,7 +793,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 91 records for different readers.
+  through the 92 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -798,7 +801,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 75 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 76 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -931,7 +934,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 91 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 74 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 92 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 74 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1786,6 +1789,12 @@ coder pending.
 
 [brfss-missing-state-pooled-trend-artifact](brfss-missing-state-pooled-trend-artifact/) — *Preliminary.* BRFSS 2021–2025: pooling whichever states are present vs a balanced panel, the 2024→2025 trend artifact across 25 crude indicators (including two demographic shares) had median 0.209 pp and max 2.890 pp when CA/MS/NV (13.62% of 2024 weighted adults; TN returning) were missing; 4/25 sign flips at >0.05 pp in both trends, 8/25 on sign alone. California-driven (drop-CA median 0.177 pp), episodic (prior rotations 0.03–0.08 pp median), pooled population-weighted only — crude state-median artifact 0.062 pp. Mirrored CDC program obesity 33.1→33.5% matches naive pooled crude rounding only; construction unverified. Independent fresh-download rerun exact; balanced panel is not truth.
 
+<a id="circor-age-group-version-revision"></a>
+
+### circor-age-group-version-revision — Preliminary
+
+[circor-age-group-version-revision](circor-age-group-version-revision/) — *Preliminary.* CirCor DigiScope training metadata v1.0.1 (2022-01-28) vs v1.0.2 (2022-04-29): same 942 patients, Age changed for 73 (7.7%; 73/868 non-missing), Young Adult 7→0 in the training set, all other shared columns 0/942 changed; recordings unchanged by hash. Release notes mention only adding Outcome (quoted in record); age change unitemised, released during the Challenge's planned Apr 9–30 hiatus before the announced official-phase updated data. Undocumented revision, not error/concealment; anthropometry favours correction for Infant→Child. Independent rerun exact.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1804,11 +1813,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 90 of the 91 records carry a `CHANGELOG.md` recording fixes
+  by record: 91 of the 92 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 91 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 75 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 92 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 76 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -2175,7 +2184,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 75 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 76 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,
