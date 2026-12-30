@@ -1,0 +1,3 @@
+# Verified 2026-12-30; figure/check scripts use only the standard library.
+numpy==1.26.4
+pandas==2.1.4

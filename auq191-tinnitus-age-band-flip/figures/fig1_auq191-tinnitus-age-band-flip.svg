@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-labelledby="t d">
+<title id="t">NHANES tinnitus (AUQ191) by age band actually asked — Preliminary</title><desc id="d">Preliminary bar chart, not peer-reviewed. Tinnitus (AUQ191) percent among respondents, by NHANES cycle and age band actually asked: 16.55 percent in 2011-12 age 20-69, 15.95 percent in 2015-16 age 20-69, 8.26 percent in 2017-18 age 16-19, 23.06 percent in 2017-18 age 70 and older, and 16.93 percent for the naive pooled 2015-18 age 20-and-older splice (20-69 from 2015-16 plus 70+ from 2017-18). Nobody age 20-69 was asked in 2017-18, so comparing 15.95 to 23.06 percent (+7.11 percentage points) is a splice artifact, not a trend. The pooled level is barely biased by cancellation; trends and age subgroups are the broken quantities.</desc>
+<rect width="760" height="440" fill="white"/>
+<text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#111">Tinnitus % depends on who was asked (AUQ191)</text>
+<text x="380" y="48" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Preliminary, not peer-reviewed · nobody age 20–69 asked in 2017–18</text>
+<line x1="60" y1="360" x2="730" y2="360" stroke="#ccc"/><text x="54" y="364" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">0%</text>
+<line x1="60" y1="253" x2="730" y2="253" stroke="#ccc"/><text x="54" y="257" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">10%</text>
+<line x1="60" y1="146" x2="730" y2="146" stroke="#ccc"/><text x="54" y="150" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333">20%</text>
+<rect x="70" y="183" width="104" height="177" fill="#1f6f8b"/>
+<text x="122" y="175" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">16.55%</text>
+<text x="122" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">2011-12</text>
+<text x="122" y="396" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">age 20-69</text>
+<rect x="206" y="189" width="104" height="171" fill="#1f6f8b"/>
+<text x="258" y="181" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">15.95%</text>
+<text x="258" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">2015-16</text>
+<text x="258" y="396" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">age 20-69</text>
+<rect x="342" y="272" width="104" height="88" fill="#b5651d"/>
+<text x="394" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">8.26%</text>
+<text x="394" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">2017-18</text>
+<text x="394" y="396" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">age 16-19</text>
+<rect x="478" y="113" width="104" height="247" fill="#7a1f3d"/>
+<text x="530" y="105" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">23.06%</text>
+<text x="530" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">2017-18</text>
+<text x="530" y="396" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">age 70+</text>
+<rect x="614" y="179" width="104" height="181" fill="#555555"/>
+<text x="666" y="171" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">16.93%</text>
+<text x="666" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">2015-18 pooled</text>
+<text x="666" y="396" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111">'≥20' splice</text>
+<line x1="60" y1="360" x2="730" y2="360" stroke="#111"/></svg>

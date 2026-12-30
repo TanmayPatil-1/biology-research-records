@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 141 records (16 Settled, 125 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 142 records (16 Settled, 126 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 141 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 125 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 142 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 126 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 125 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 126 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -476,7 +476,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 125 Preliminary; Settled is not
+carry their own status (16 Settled, 126 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -486,12 +486,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 125 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 126 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.86.0. Guide page (records cited are 16 Settled, 125 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.87.0. Guide page (records cited are 16 Settled, 126 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -627,3 +627,5 @@ record — not this synthesis — for any specific figure.
 - **[ctgov-masking-label-who-masked](ctgov-masking-label-who-masked/)** — Preliminary. SINGLE participant-masked 38.6% (27,919/72,248; outcomes assessor modal 47.6%); DOUBLE explicit no-participant 13.1% plus empty who list 9.7% (modern explicit 17.9% in 2024-2026). Legitimate count-of-roles semantics, not sponsor error; label-only uptake is one clean family plus two weakened, no explicit participant-blinded percentage receipt, projections cohort-checked; human second coder owed.
 
 - **[salicylic-wart-diabetes-warning](salicylic-wart-diabetes-warning/)** — Preliminary. 34/217 documents (15.7%) have no diabetes/circulation language anywhere in the openFDA document, 33/217 (15.2%) after DailyMed full-text rescue of 1/34; monograph eligibility not yet frozen per document, cartons unchecked, documents are not products/patients, absence is not proof of noncompliance.
+
+- **[auq191-tinnitus-age-band-flip](auq191-tinnitus-age-band-flip/)** — Preliminary. AUQ191 asked ages 20-69 in 2015-16 (15.95%) and 16-19 & 70+ in 2017-18 (70+ 23.06%); naive cross-flip pooling splices disjoint bands (hypothetical fake trend +7.11pp), expanded second-coded census naive 17/18 retrieved classifiable, while the equal two-cycle pooled level 16.93% is barely biased by cancellation — trends/subgroups broken, pooled level not shown wrong.

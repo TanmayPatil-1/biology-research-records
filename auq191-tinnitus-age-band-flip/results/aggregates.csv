@@ -1,0 +1,7 @@
+cycle,age_band_asked_or_spliced,n_respondents_AUQ191_yes_no,mean_age,mean_age_se,tinnitus_pct,tinnitus_se_pp,note
+2011-12,20-69 (all asked),4673,43.4,0.67,16.55,0.96,
+2015-16,20-69 (all asked),4766,43.7,0.43,15.95,0.98,corrects earlier n=4628/16.2%
+2017-18,16-19 and 70+ (all asked); 0% age 20-69,1634,55.8,1.26,17.97,1.24,
+2017-18,16-19 only,590,,,8.26,1.35,
+2017-18,70+ only,1044,,,23.06,1.68,
+2015-18 pooled (naive),>=20 splice: 20-69 from 2015-16 + 70+ from 2017-18,5810,48.2,0.44,16.93,0.85,95% CI 15.26-18.61; weighted 70+ share 13.8%

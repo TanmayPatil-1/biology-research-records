@@ -1,0 +1,26 @@
+pmid,pmcid,year,short,cycles_claimed,age_claim,code,note
+42345629,PMC13296043,2026,Physical activity & tinnitus,2015-2018,>=20,naive-prevalence,4301 adults; weighted prevalence 17.3%
+41346916,PMC12673282,2025,Obesity & tinnitus,2015-2018,>=20,naive-prevalence,5452 adults; prevalence 17.2%
+39099598,PMC11294234,2024,Hearing loss/tinnitus & CKD,2015-2018,>=20,naive,5131 participants
+42566607,PMC13456740,2026,Hearing loss/tinnitus & ASCVD,2015-2018,>=20,naive,19225 initially; tinnitus exposure
+37899867,PMC10601571,2023,Depression & tinnitus,2005-2018,>=20,naive-aware,10409; prevalence 17.69%; states age targets then pools
+38420352,PMC10900921,2024,Sleep characteristics & tinnitus,2005-2018,>=20,naive,9693 adults
+41078843,PMC12512900,2025,Life's Essential 8 & tinnitus,2005-2018,>=20,naive-aware,4624; supplement lists age ranges; still pools
+41790712,PMC12975176,2026,Blood heavy metals & tinnitus,2011/2015/2017-18 (as printed),adult (age inclusion unstated),naive-unstated-age,sensitivity-exclude
+41874068,PMC13010772,2026,Tinnitus & angina,2009-2018,>=18,naive,9185 adults
+40053035,PMC11884771,2025,Sleep duration & tinnitus,2005-2012+2015-2018,>=18,naive,13871 participants
+42684373,PMC13623168,2026,Noise/tinnitus & trouble sleeping,2006-2020 (vague),>=20,naive-vague-cycles,8539; sensitivity-exclude
+39841314,,2025,OSA & tinnitus,2005-2020,>=16,naive-prevalence,4871; prevalence 16.5%; abstract-coded
+39562270,,2025,Tinnitus & suicidal ideation postmenopausal,2011-12+2015-16+2017-18,postmenopausal women,naive,1792 women; abstract-coded
+40129376,,2026,Chronic tinnitus mediation depression,2011-12+2015-16+2017-18,>=50,naive,3241; age subgroups 50-59/60-69/70+ are cycle-confounded; abstract-coded
+37796484,PMC10557032,2023,Subjective/objective hearing loss cancer survivors,2011-12+2015-16+2017-Mar2020,20-80,naive,tinnitus prevalence/AOR pooled
+37533027,PMC10394883,2023,Ageing as risk factor for tinnitus,unstated,18-80,unclassifiable,NHANES cycles not stated in full text; unstated != misuse
+37016920,PMC10084570,2023,Humes hearing loss/trouble/device,2011-12+2015-16+2017-2020,by decade,harmonised-broad,detailed hearing; age-decade reporting
+38816904,PMC11325919,2024,OTC hearing-aid candidates,2011-12+2015-16+2017-2020,20-69 vs 70-80+,harmonised-broad,explicit age-band split
+41668853,PMC12883672,2026,Hearing-aid frequency/hours,2011-12+2015-16+2017-2020,20-69 vs 70+,harmonised-broad,explicit cohort split
+38589845,PMC11000291,2024,Trends hearing loss,1999-2018,20-69 vs 70+,harmonised-broad,audiometry; band-specific trends
+41292413,PMC13312341,2026,Flavonoid & bilateral hearing impairment,2009-10+2017-18,>=70,harmonised-broad,common age band only
+38962438,,2024,OBS & tinnitus,1999-2018,>=20,naive,21644 adults; expanded second-coded census
+39267856,,2024,Tinnitus diet activity sleep,2009-2018,>=16,naive,7440 adults; expanded second-coded census
+41159727,,2025,Tinnitus burden geriatric depression,2005-06+2009-10+2017-2020,>69,harmonised,2352 adults restricted >69; expanded second-coded census
+41557436,,2025,Cochleovestibular disparities,1999-2018,unstated,unclassifiable,age unstated; expanded second-coded census

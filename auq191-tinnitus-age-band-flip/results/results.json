@@ -1,0 +1,19 @@
+{
+  "status": "Preliminary",
+  "date": "2026-12-30",
+  "variable": "AUQ191",
+  "score_30": 21,
+  "score_note": "arithmetic 22 capped at 21: single-coder census; second coder owed before publish-grade claim",
+  "fake_trend_pp": 7.11,
+  "fake_trend": "15.95% (2015-16, actually 20-69) to 23.06% (2017-18, actually 70+)",
+  "census": {
+    "primary_classifiable": 15,
+    "naive": 15,
+    "harmonised": 0,
+    "unclassifiable": 1,
+    "broad_denominator": 20,
+    "broad_naive": 15,
+    "broad_naive_pct": 75.0
+  },
+  "cancellation_caveat": "Equal two-cycle pooled prevalence barely biased: pooled 70+ share 13.8% vs population 13.0-13.7%; pooled mean age 48.2 vs population >=20 mean 47.9-48.3. Breakage is in trends, age subgroups, unbalanced pools, confounded associations."
+}

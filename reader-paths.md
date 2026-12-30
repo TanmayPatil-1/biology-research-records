@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 141 records (16 Settled, 125 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 142 records (16 Settled, 126 Preliminary)](README.md)
 
-Version v0.86.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.87.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-141 records by Tanmay Patil (16 Settled, 125 Preliminary; Settled is not peer review), made with
+142 records by Tanmay Patil (16 Settled, 126 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 125 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 126 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 125 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 126 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 125 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 126 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 125 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 126 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -780,3 +780,5 @@ public datasets and registries, not clinical guidance.
 - [ctgov-masking-label-who-masked](ctgov-masking-label-who-masked/) — Preliminary. SINGLE participant-masked 38.6% (27,919/72,248; outcomes assessor modal 47.6%); DOUBLE explicit no-participant 13.1% plus empty who list 9.7% (modern explicit 17.9% in 2024-2026). Legitimate count-of-roles semantics, not sponsor error; label-only uptake is one clean family plus two weakened, no explicit participant-blinded percentage receipt, projections cohort-checked; human second coder owed.
 
 - [salicylic-wart-diabetes-warning](salicylic-wart-diabetes-warning/) — Preliminary. 34/217 documents (15.7%) have no diabetes/circulation language anywhere in the openFDA document, 33/217 (15.2%) after DailyMed full-text rescue of 1/34; monograph eligibility not yet frozen per document, cartons unchecked, documents are not products/patients, absence is not proof of noncompliance.
+
+- [auq191-tinnitus-age-band-flip](auq191-tinnitus-age-band-flip/) — Preliminary. AUQ191 asked ages 20-69 in 2015-16 (15.95%) and 16-19 & 70+ in 2017-18 (70+ 23.06%); naive cross-flip pooling splices disjoint bands (hypothetical fake trend +7.11pp), expanded second-coded census naive 17/18 retrieved classifiable, while the equal two-cycle pooled level 16.93% is barely biased by cancellation — trends/subgroups broken, pooled level not shown wrong.
