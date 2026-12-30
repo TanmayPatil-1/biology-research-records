@@ -538,3 +538,5 @@ repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
 result: these are research records (16 Settled, 6 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
+
+- [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.

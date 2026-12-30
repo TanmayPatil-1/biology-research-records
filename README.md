@@ -229,6 +229,17 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   No priority claim (2009 ClinicalTrials.gov poster, n=594); independent re-run exact,
   hand-coding validation, and claims audit logged; human second coder owed.
 
+- **[curcumin-meta-unit-audit](curcumin-meta-unit-audit/)** — **Preliminary** · Published meta-analysis (Musazadeh et al. 2026, depression pool only)
+  The published depression pool (SMD −0.76, p = 0.001; negative = lower
+  depression scores in the curcumin arm as coded) pools 13 rows from
+  7 trials: rows count 1,623 against 695 unique participants as tabled
+  (1,623/695 = 2.34×; GRADE 1,658 additionally includes 35 from an
+  excluded trial). One-row-per-trial sensitivities span p = 0.047–0.081
+  across row choices (first-listed −0.596, p = 0.052 DL / 0.036 REML);
+  one-row-per-trial with the single retained Yu (HDRS) sign reversed —
+  consistent with mixed coding — gives −0.843 (Hartung–Knapp CI
+  −1.235 to −0.451). Fragile either way; no efficacy verdict.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -658,6 +669,7 @@ are under Records above):
 [glp1-function-gap — detail on this page](#glp1-function-gap) ·
 [grip-combined-cutoff — detail on this page](#grip-combined-cutoff)
 - [certain-agreements — detail on this page](#certain-agreements)
+- [curcumin-meta-unit-audit — detail on this page](#curcumin-meta-unit-audit)
 
 <a id="draw-time-labels"></a>
 
@@ -1053,6 +1065,31 @@ censorship, or proof any publication was delayed: bounded LTE60/GT60 are 19.5% o
 Independent re-run exact, hand-coding validation, and claims audit
 logged at publish; human second coder/external review owed before Settled.
 
+<a id="curcumin-meta-unit-audit"></a>
+
+### curcumin-meta-unit-audit — Preliminary
+
+[curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — *Preliminary.*
+Methods audit only, no efficacy claim, depression pool only:
+Musazadeh et al. 2026 published SMD −0.76, p = 0.001, 8 RCTs,
+N = 1,658 reconstructs as 13 rows from 7 contributing trials, counted
+1,623 vs 695 unique participants as tabled (468 excluding the
+type-2-diabetes PHQ-9 trial; 1,623/695 = 2.34×; GRADE 1,658 includes
+35 from the excluded Sanmukhani contrast). Yaikwawong enters as four
+identical rows (32.04% weight, visit unidentifiable); Yu and Panahi
+each twice under two scales on the same patients; Lopresti twice for
+two dose arms vs one shared control. One-row-per-trial sensitivities
+span p = 0.047–0.081 (2 of 8 significant); first-listed −0.596,
+p = 0.052 DL / 0.036 REML — a sensitivity range, not a unique
+correction or null finding. One-row-per-trial with the single retained
+Yu (HDRS) sign reversed, consistent with mixed coding, gives −0.843
+(Hartung–Knapp CI −1.235 to −0.451; I² 92.2% → 69.3% B→E). Authors
+disclosed repeated rows/13 comparisons and call the effect fragile,
+GRADE low; inconsistency is not fraud, no intent imputed, authors
+invited to correct via repo issues (not contacted). Depressive-
+symptoms pool: 11 comparisons/11 trials, no row-count duplication
+apparent, not otherwise audited.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1360,6 +1397,11 @@ Why the remaining records are Preliminary today (Settled records keep their limi
 
 - **certain-agreements** — explicitly Preliminary. Census with independent re-run exact, claims/novelty audit, hand-coding validation
   (ClinicalTrials.gov API v2, snapshot 2026-12-30) recorded at publish; human second coder and external review still owed, so it cannot be Settled. Limits: registry summary is not contract text; 665 OTHER records have no text; regex shares are keyword mentions, not hand-coded truth; lead-sponsor class is not funder and OTHER sponsor class is heterogeneous; results-posted survivorship and era composition confound trend reading; per-PI variation is invisible (most restrictive agreement). Prevalence and category opacity only — not suppression, censorship, or proof any publication was delayed. No priority claim (2009 poster, Stretton 2016, Chen et al. 2026 precede it).
+
+- **curcumin-meta-unit-audit** — explicitly Preliminary. Independent
+  re-run exact and claims/novelty/attacker audits logged 2026-12-30;
+  author correction route and external review owed, no promotion
+  logged. No efficacy verdict either direction.
 
 ## AI-use disclosure
 

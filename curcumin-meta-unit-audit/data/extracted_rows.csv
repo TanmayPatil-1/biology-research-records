@@ -1,0 +1,14 @@
+row_label,trial,scale_or_arm,smd,ci_lo,ci_hi,note
+Yaikwawong a,Yaikwawong 2024,PHQ-9,-1.22,-1.50,-0.93,identical row entered 4 times (a-d)
+Yaikwawong b,Yaikwawong 2024,PHQ-9,-1.22,-1.50,-0.93,identical row entered 4 times (a-d)
+Yaikwawong c,Yaikwawong 2024,PHQ-9,-1.22,-1.50,-0.93,identical row entered 4 times (a-d)
+Yaikwawong d,Yaikwawong 2024,PHQ-9,-1.22,-1.50,-0.93,identical row entered 4 times (a-d)
+Kanchanatawan 2018,Kanchanatawan 2018,,-1.35,-1.89,-0.81,
+Lopresti 2017a 500mg,Lopresti 2017,500 mg arm vs shared 36-person cellulose control,-0.39,-0.89,0.10,shared control with 1000 mg arm
+Lopresti 2017b 1000mg,Lopresti 2017,1000 mg arm vs shared 36-person cellulose control,-0.34,-0.82,0.13,shared control with 500 mg arm
+Yu a HDRS,Yu 2015,HDRS-17 (same 50/50 patients as MADRS row),0.76,0.36,1.17,positive sign consistent with change-score coding mixed with endpoint coding
+Yu b MADRS,Yu 2015,MADRS (same 50/50 patients as HDRS row),0.91,0.50,1.32,positive sign consistent with change-score coding mixed with endpoint coding
+Lopresti 2014,Lopresti 2014,,-0.43,-0.96,0.10,
+Panahi a BDI,Panahi 2015,BDI (same 61/50 patients as HADS row),-1.17,-1.58,-0.77,
+Panahi b HADS,Panahi 2015,HADS (same 61/50 patients as BDI row),-2.55,-3.06,-2.05,
+Bergman 2013,Bergman 2013,,-0.35,-0.99,0.28,

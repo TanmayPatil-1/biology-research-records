@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all 22 records (16 Settled, 6 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 22 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 6 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 22 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 6 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -617,3 +617,17 @@ BibTeX:
 ```
 
 Also: Quote the pair together: among interventional ClinicalTrials.gov records with results first posted 2018–2024 with at least one PI who was not a sponsor employee, 13,711/25,880 (53.0%) reported a sponsor agreement restricting PI discussion/publication, and 9,231/13,711 (67.3%) of those restrictions were classified only as "OTHER" (snapshot 2026-12-30; all-employee-PI records excluded; restriction type missing 13.2% of restrictions). Restrictive share by lead-sponsor class: INDUSTRY 79.7%, NETWORK 60.5%, NIH 52.8%, OTHER (heterogeneous) 7.4%, FED 2.8%. Do not quote this as suppression, censorship, or proof any publication was delayed: bounded LTE60/GT60 are 19.5% of restrictions, registry summary is not contract text, and denominator is results-posters only. OTHER free-text shares are keyword mentions, not hand-coded truth. No priority claim: 2009 poster, Stretton et al. 2016, and Chen, Wang & Zhang 2026 precede it; no all-sponsor-class 2018–2024 OTHER-share census found in searches 2026-12-30 — search-bounded, not firstness. Preliminary: independent re-run exact, hand-coding validation and claims/novelty audit done at publish; human second coder/external review owed before Settled.
+
+### curcumin-meta-unit-audit — Preliminary
+
+> Patil T. A published curcumin–depression meta-analysis pool counts some patients several times: a unit-of-analysis audit of Musazadeh et al. 2026. Preliminary research record (not peer-reviewed; AI-assisted), December 30, 2026. https://github.com/TanmayPatil-1/biology-research-records/tree/main/curcumin-meta-unit-audit
+
+```bibtex
+@misc{patil2026_curcumin_meta_unit_audit,
+  author = {Patil, Tanmay},
+  title = {A published curcumin--depression meta-analysis pool counts some patients several times: a unit-of-analysis audit of Musazadeh et al. 2026},
+  year = {2026},
+  note = {Preliminary research record, not peer-reviewed, AI-assisted},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/curcumin-meta-unit-audit}
+}
+```

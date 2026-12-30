@@ -1,0 +1,8 @@
+scenario,k_rows,smd,ci_lo,ci_hi,se,p,tau2,i2_pct,q
+"A. As published (13 rows)",13,-0.756,-1.218,-0.295,0.235,0.001316,0.671,94.5,219.1
+"B. One row per trial, first-listed (Yaikwawong x1, Lopresti 2017 500 mg, Yu HDRS, Panahi BDI)",7,-0.596,-1.197,0.006,0.307,0.05218,0.599,92.2,77.1
+"B2. One row per trial, alternate choices (Lopresti 2017 1000 mg, Yu MADRS, Panahi HADS)",7,-0.760,-1.571,0.050,0.413,0.06585,1.133,95.5,132.6
+"C. B minus Yaikwawong (non-MDD T2DM, PHQ-9)",6,-0.484,-1.160,0.191,0.345,0.16,0.647,91.3,57.2
+"D. Published rows minus all Yaikwawong rows",9,-0.541,-1.266,0.184,0.370,0.1435,1.167,95.2,166.1
+"E. B with Yu sign flipped to match original report direction",7,-0.843,-1.149,-0.537,0.156,6.778e-08,0.114,69.3,19.5
+"F. E minus Yaikwawong",6,-0.761,-1.093,-0.429,0.169,6.947e-06,0.107,63.4,13.7

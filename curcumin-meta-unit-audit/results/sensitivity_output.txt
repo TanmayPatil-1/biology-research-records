@@ -1,0 +1,81 @@
+== all 8 one-per-trial combos, Yu as printed / flipped ==
+flip=False Lop17-500/Yu-HDRS/Pan-BDI                           k=7 SMD=-0.596 CI[-1.197,+0.006] p=0.05218 tau2=0.599 I2=92.2%
+flip=False Lop17-500/Yu-HDRS/Pan-HADS                          k=7 SMD=-0.789 CI[-1.569,-0.010] p=0.04726 tau2=1.045 I2=95.1%
+flip=False Lop17-500/Yu-MADRS/Pan-BDI                          k=7 SMD=-0.574 CI[-1.211,+0.063] p=0.07752 tau2=0.680 I2=93.0%
+flip=False Lop17-500/Yu-MADRS/Pan-HADS                         k=7 SMD=-0.768 CI[-1.580,+0.044] p=0.06388 tau2=1.138 I2=95.4%
+flip=False Lop17-1000/Yu-HDRS/Pan-BDI                          k=7 SMD=-0.588 CI[-1.189,+0.012] p=0.05483 tau2=0.598 I2=92.3%
+flip=False Lop17-1000/Yu-HDRS/Pan-HADS                         k=7 SMD=-0.782 CI[-1.560,-0.004] p=0.04897 tau2=1.041 I2=95.1%
+flip=False Lop17-1000/Yu-MADRS/Pan-BDI                         k=7 SMD=-0.566 CI[-1.202,+0.069] p=0.08076 tau2=0.677 I2=93.1%
+flip=False Lop17-1000/Yu-MADRS/Pan-HADS                        k=7 SMD=-0.760 CI[-1.571,+0.050] p=0.06585 tau2=1.133 I2=95.5%
+  flip=False: p range 0.04726-0.08076; sig 2/8
+flip=True Lop17-500/Yu-HDRS/Pan-BDI                            k=7 SMD=-0.843 CI[-1.149,-0.537] p=0.0 tau2=0.114 I2=69.3%
+flip=True Lop17-500/Yu-HDRS/Pan-HADS                           k=7 SMD=-1.015 CI[-1.541,-0.488] p=0.00016 tau2=0.443 I2=89.1%
+flip=True Lop17-500/Yu-MADRS/Pan-BDI                           k=7 SMD=-0.868 CI[-1.169,-0.567] p=0.0 tau2=0.108 I2=68.0%
+flip=True Lop17-500/Yu-MADRS/Pan-HADS                          k=7 SMD=-1.037 CI[-1.557,-0.518] p=9e-05 tau2=0.429 I2=88.8%
+flip=True Lop17-1000/Yu-HDRS/Pan-BDI                           k=7 SMD=-0.833 CI[-1.147,-0.518] p=0.0 tau2=0.124 I2=71.2%
+flip=True Lop17-1000/Yu-HDRS/Pan-HADS                          k=7 SMD=-1.006 CI[-1.539,-0.474] p=0.00021 tau2=0.454 I2=89.5%
+flip=True Lop17-1000/Yu-MADRS/Pan-BDI                          k=7 SMD=-0.857 CI[-1.167,-0.547] p=0.0 tau2=0.119 I2=70.3%
+flip=True Lop17-1000/Yu-MADRS/Pan-HADS                         k=7 SMD=-1.029 CI[-1.554,-0.503] p=0.00012 tau2=0.441 I2=89.1%
+  flip=True: p range 1.582e-08-0.0002094; sig 8/8
+
+== composite within-trial (avg scales/arms, rho) one row/trial ==
+composite flip=False rho=0                                     k=7 SMD=-0.677 CI[-1.464,+0.110] p=0.09168 tau2=1.078 I2=96.7%
+composite flip=False rho=0.5                                   k=7 SMD=-0.678 CI[-1.414,+0.059] p=0.0713 tau2=0.933 I2=95.3%
+composite flip=False rho=0.8                                   k=7 SMD=-0.678 CI[-1.392,+0.035] p=0.06249 tau2=0.869 I2=94.6%
+composite flip=False rho=1.0                                   k=7 SMD=-0.679 CI[-1.379,+0.022] p=0.05756 tau2=0.833 I2=94.1%
+composite flip=True rho=0                                      k=7 SMD=-0.935 CI[-1.368,-0.502] p=2e-05 tau2=0.294 I2=88.9%
+composite flip=True rho=0.5                                    k=7 SMD=-0.935 CI[-1.350,-0.520] p=1e-05 tau2=0.259 I2=85.1%
+composite flip=True rho=0.8                                    k=7 SMD=-0.935 CI[-1.343,-0.527] p=1e-05 tau2=0.245 I2=83.1%
+composite flip=True rho=1.0                                    k=7 SMD=-0.935 CI[-1.339,-0.531] p=1e-05 tau2=0.238 I2=82.0%
+
+== keep all 13 rows but deflate precision: SE x sqrt(m_trial) (rho=1 design effect) ==
+13rows SE-inflation sqrtm flip=False                           k=13 SMD=-0.749 CI[-1.237,-0.262] p=0.0026 tau2=0.711 I2=88.6%
+13rows SE-inflation m flip=False                               k=13 SMD=-0.716 CI[-1.203,-0.229] p=0.00397 tau2=0.594 I2=77.4%
+13rows SE-inflation sqrtm flip=True                            k=13 SMD=-1.007 CI[-1.301,-0.712] p=0.0 tau2=0.200 I2=68.6%
+13rows SE-inflation m flip=True                                k=13 SMD=-0.955 CI[-1.278,-0.633] p=0.0 tau2=0.157 I2=47.7%
+
+== estimator sensitivity B and E ==
+A13 FE                                                         k=13 SMD=-0.866 CI[-0.971,-0.760] p=0.0 tau2=0.000 I2=94.5%
+A13 DL                                                         k=13 SMD=-0.756 CI[-1.218,-0.295] p=0.00132 tau2=0.671 I2=94.5%
+A13 PM                                                         k=13 SMD=-0.756 CI[-1.258,-0.254] p=0.00317 tau2=0.803 I2=94.5%
+A13 REML                                                       k=13 SMD=-0.756 CI[-1.258,-0.254] p=0.00315 tau2=0.802 I2=94.5%
+A13 DL+HartungKnapp                                            k=13 SMD=-0.756 CI[-1.314,-0.198] p=None tau2=0.671 I2=94.5%
+  A13 95% prediction interval approx [-2.842,+1.329] (t5)
+B FE                                                           k=7 SMD=-0.687 CI[-0.849,-0.525] p=0.0 tau2=0.000 I2=92.2%
+B DL                                                           k=7 SMD=-0.596 CI[-1.197,+0.006] p=0.05218 tau2=0.599 I2=92.2%
+B PM                                                           k=7 SMD=-0.596 CI[-1.148,-0.044] p=0.03421 tau2=0.496 I2=92.2%
+B REML                                                         k=7 SMD=-0.596 CI[-1.155,-0.038] p=0.03633 tau2=0.509 I2=92.2%
+B DL+HartungKnapp                                              k=7 SMD=-0.596 CI[-1.284,+0.092] p=None tau2=0.599 I2=92.2%
+  B 95% prediction interval approx [-2.634,+1.442] (t5)
+E FE                                                           k=7 SMD=-0.930 CI[-1.093,-0.768] p=0.0 tau2=0.000 I2=69.3%
+E DL                                                           k=7 SMD=-0.843 CI[-1.149,-0.537] p=0.0 tau2=0.114 I2=69.3%
+E PM                                                           k=7 SMD=-0.842 CI[-1.156,-0.527] p=0.0 tau2=0.123 I2=69.3%
+E REML                                                         k=7 SMD=-0.842 CI[-1.153,-0.531] p=0.0 tau2=0.119 I2=69.3%
+E DL+HartungKnapp                                              k=7 SMD=-0.843 CI[-1.235,-0.451] p=None tau2=0.114 I2=69.3%
+  E 95% prediction interval approx [-1.754,+0.067] (t5)
+
+== leave-one-trial-out B / E ==
+B minus Yaik                                                   k=6 SMD=-0.484 CI[-1.160,+0.191] p=0.16005 tau2=0.647 I2=91.3%
+B minus Kanch                                                  k=6 SMD=-0.473 CI[-1.137,+0.191] p=0.16254 tau2=0.632 I2=92.9%
+B minus Lop17-500                                              k=6 SMD=-0.629 CI[-1.324,+0.065] p=0.07584 tau2=0.695 I2=93.4%
+B minus Yu-HDRS                                                k=6 SMD=-0.852 CI[-1.215,-0.490] p=0.0 tau2=0.145 I2=73.3%
+B minus Lop14                                                  k=6 SMD=-0.622 CI[-1.313,+0.068] p=0.07724 tau2=0.687 I2=93.4%
+B minus Pan-BDI                                                k=6 SMD=-0.497 CI[-1.193,+0.199] p=0.16186 tau2=0.695 I2=92.9%
+B minus Berg                                                   k=6 SMD=-0.634 CI[-1.308,+0.041] p=0.06559 tau2=0.658 I2=93.4%
+E minus Yaik                                                   k=6 SMD=-0.761 CI[-1.093,-0.429] p=1e-05 tau2=0.107 I2=63.4%
+E minus Kanch                                                  k=6 SMD=-0.768 CI[-1.097,-0.439] p=0.0 tau2=0.115 I2=70.5%
+E minus Lop17-500                                              k=6 SMD=-0.920 CI[-1.228,-0.613] p=0.0 tau2=0.093 I2=65.3%
+E minus Yu-HDRS                                                k=6 SMD=-0.852 CI[-1.215,-0.490] p=0.0 tau2=0.145 I2=73.3%
+E minus Lop14                                                  k=6 SMD=-0.907 CI[-1.225,-0.589] p=0.0 tau2=0.104 I2=68.2%
+E minus Pan-BDI                                                k=6 SMD=-0.779 CI[-1.134,-0.424] p=2e-05 tau2=0.137 I2=72.1%
+E minus Berg                                                   k=6 SMD=-0.907 CI[-1.220,-0.593] p=0.0 tau2=0.103 I2=68.9%
+
+== rounding perturbation MC (SMD & CI bounds +-0.005 uniform, 20000) ==
+A13: P(p<.05)=1.000 p median=0.001316 p95=0.001383
+B: P(p<.05)=0.004 p median=0.05217 p95=0.05367
+E: P(p<.05)=1.000 p median=6.787e-08 p95=8.092e-08
+
+== N arithmetic ==
+counted 1623 unique 695 ratio 2.335251798561151
+unique excl Yaik (diagnosed-depression trials only) 468
+Yaik share unique 0.32661870503597124 counted share 0.5594577942082564

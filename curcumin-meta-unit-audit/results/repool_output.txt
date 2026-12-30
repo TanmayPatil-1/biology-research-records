@@ -1,0 +1,21 @@
+A published 13 rows: k=13 SMD=-0.756 95%CI -1.218 to -0.295 SE=0.235 p=0.001316 tau2=0.671 I2=94.5% Q=219.1
+  weights%: Yaikwawong a 8.0, Yaikwawong b 8.0, Yaikwawong c 8.0, Yaikwawong d 8.0, Kanchanatawan 2018 7.4, Lopresti 2017a 500mg 7.5, Lopresti 2017b 1000mg 7.6, Yu a HDRS 7.8, Yu b MADRS 7.8, Lopresti 2014 7.4, Panahi a BDI 7.8, Panahi b HADS 7.5, Bergman 2013 7.1
+B one-row-per-trial (first-listed: Yaik x1, Lop17a, Yu-a, Panahi-a): k=7 SMD=-0.596 95%CI -1.197 to 0.006 SE=0.307 p=0.05218 tau2=0.599 I2=92.2% Q=77.1
+  weights%: Yaikwawong a 15.2, Kanchanatawan 2018 13.9, Lopresti 2017a 500mg 14.2, Yu a HDRS 14.7, Lopresti 2014 14.0, Panahi a BDI 14.7, Bergman 2013 13.4
+B2 one-row-per-trial (alternate: Lop17b, Yu-b, Panahi-b): k=7 SMD=-0.760 95%CI -1.571 to 0.050 SE=0.413 p=0.06585 tau2=1.133 I2=95.5% Q=132.6
+  weights%: Yaikwawong a 14.8, Kanchanatawan 2018 14.1, Lopresti 2017b 1000mg 14.3, Yu b MADRS 14.5, Lopresti 2014 14.2, Panahi b HADS 14.2, Bergman 2013 13.8
+C B minus Yaikwawong (non-MDD T2DM PHQ-9): k=6 SMD=-0.484 95%CI -1.160 to 0.191 SE=0.345 p=0.16 tau2=0.647 I2=91.3% Q=57.2
+  weights%: Kanchanatawan 2018 16.5, Lopresti 2017a 500mg 16.7, Yu a HDRS 17.2, Lopresti 2014 16.5, Panahi a BDI 17.2, Bergman 2013 15.8
+D published rows minus all Yaik: k=9 SMD=-0.541 95%CI -1.266 to 0.184 SE=0.370 p=0.1435 tau2=1.167 I2=95.2% Q=166.1
+  weights%: Kanchanatawan 2018 11.0, Lopresti 2017a 500mg 11.1, Lopresti 2017b 1000mg 11.2, Yu a HDRS 11.3, Yu b MADRS 11.3, Lopresti 2014 11.0, Panahi a BDI 11.3, Panahi b HADS 11.1, Bergman 2013 10.7
+Lopresti2017 combined mean SMD -0.365 SE(rho=0) 0.175
+Lopresti2017 combined mean SMD -0.365 SE(rho=0.5) 0.214
+Lopresti2017 combined mean SMD -0.365 SE(rho=0.8) 0.235
+counted N pooled rows 1623, claimed 1658 incl excluded Sanmukhani 35, unique pooled 695, ratio counted/unique 2.335251798561151
+Yaik weight published 4*8.01=32.04%; unique share patients 0.32661870503597124
+
+--- sign sensitivity (Yu original reported improvement, forest shows +) ---
+E B with Yu sign flipped: k=7 SMD=-0.843 95%CI -1.149 to -0.537 SE=0.156 p=6.778e-08 tau2=0.114 I2=69.3% Q=19.5
+  weights%: Yaikwawong a 18.1, Kanchanatawan 2018 12.9, Lopresti 2017a 500mg 13.7, Yu a HDRS 15.6, Lopresti 2014 13.0, Panahi a BDI 15.6, Bergman 2013 11.1
+F E minus Yaikwawong: k=6 SMD=-0.761 95%CI -1.093 to -0.429 SE=0.169 p=6.947e-06 tau2=0.107 I2=63.4% Q=13.7
+  weights%: Kanchanatawan 2018 15.6, Lopresti 2017a 500mg 16.8, Yu a HDRS 19.1, Lopresti 2014 15.9, Panahi a BDI 19.1, Bergman 2013 13.5
