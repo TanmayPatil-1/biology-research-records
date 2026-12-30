@@ -1,0 +1,10 @@
+# Defense in depth only -- not the exclusion screen. Raw deposit / per-item
+# data must never be in this tree (aggregate counts only).
+*.zip
+*.jsonl
+*.parquet
+*.dta
+*.xpt
+*.sav
+data/*
+!data/.gitkeep

@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 47 Preliminary).
-# Version v0.17.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 48 Preliminary).
+# Version v0.18.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 47 are Preliminary (single-reading-abi
+  16 records are Settled and 48 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,24 +28,24 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 47 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 48 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
   56 digital research records (61 analyses and one
-  synthesis, draw-time-labels; 16 Settled, 47 Preliminary) by Tanmay
+  synthesis, draw-time-labels; 16 Settled, 48 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 63 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 64 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.17.0"
+version: "v0.18.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -496,7 +496,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/bariatric-payer-discordance"
-    abstract: "Preliminary, December 30, 2026, version v0.17.0. Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation."
+    abstract: "Preliminary, December 30, 2026, version v0.18.0. Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation."
   - type: generic
     title: "ISP ECG delineation dataset: record renumbering between Zenodo v1 and v2, undocumented in the version descriptions (isp-ecg-renumbering/) [Preliminary, not peer-reviewed; AI-assisted]"
     authors:
@@ -520,4 +520,12 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/hev-igm-audit"
-    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.17.0. Also: Aggregates only; independent rerun exact; Zhao 2026 trend crosses break."
+    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.18.0. Also: Aggregates only; independent rerun exact; Zhao 2026 trend crosses break."
+  - type: generic
+    title: "CMS star labels October 2026: dialysis carryover census and opposite era drift by program (cms-star-label-transport/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cms-star-label-transport"
+    abstract: "Preliminary, not peer-reviewed, December 30, 2026. AI-assisted (Muse agents directed by Tanmay Patil). Code MIT; notes/figures/aggregates CC BY 4.0. Version v0.18.0. Also: 33/33 rerun checks exact; prior Dec 2026 reporting credited."

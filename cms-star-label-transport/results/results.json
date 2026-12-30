@@ -1,0 +1,1169 @@
+{
+ "dialysis_oct2026": {
+  "five_star_date": [
+   [
+    "01Jan2022-31Dec2025",
+    7454
+   ],
+   [
+    "01Jan2021-31Dec2024",
+    17
+   ]
+  ],
+  "by_profit": {
+   "overall": {
+    "n": 7471,
+    "n_rated": 7019,
+    "unrated_pct": 6.05,
+    "dist": {
+     "1": 994,
+     "2": 1733,
+     "3": 2678,
+     "4": 1118,
+     "5": 496
+    },
+    "pct_45_of_rated": 22.99,
+    "pct_5_of_rated": 7.07,
+    "mean_star": 2.77
+   },
+   "by_group": {
+    "Non-profit": {
+     "n": 782,
+     "n_rated": 646,
+     "unrated_pct": 17.39,
+     "dist": {
+      "1": 114,
+      "2": 153,
+      "3": 234,
+      "4": 87,
+      "5": 58
+     },
+     "pct_45_of_rated": 22.45,
+     "pct_5_of_rated": 8.98,
+     "mean_star": 2.724
+    },
+    "Profit": {
+     "n": 6689,
+     "n_rated": 6373,
+     "unrated_pct": 4.72,
+     "dist": {
+      "1": 880,
+      "2": 1580,
+      "3": 2444,
+      "4": 1031,
+      "5": 438
+     },
+     "pct_45_of_rated": 23.05,
+     "pct_5_of_rated": 6.87,
+     "mean_star": 2.775
+    }
+   }
+  },
+  "by_chain": {
+   "overall": {
+    "n": 7471,
+    "n_rated": 7019,
+    "unrated_pct": 6.05,
+    "dist": {
+     "1": 994,
+     "2": 1733,
+     "3": 2678,
+     "4": 1118,
+     "5": 496
+    },
+    "pct_45_of_rated": 22.99,
+    "pct_5_of_rated": 7.07,
+    "mean_star": 2.77
+   },
+   "by_group": {
+    "American Renal Associates": {
+     "n": 216,
+     "n_rated": 215,
+     "unrated_pct": 0.46,
+     "dist": {
+      "1": 32,
+      "2": 55,
+      "3": 71,
+      "4": 36,
+      "5": 21
+     },
+     "pct_45_of_rated": 26.51,
+     "pct_5_of_rated": 9.77,
+     "mean_star": 2.809
+    },
+    "Atlantic Dialysis Management Services": {
+     "n": 13,
+     "n_rated": 13,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 3,
+      "2": 2,
+      "3": 4,
+      "4": 1,
+      "5": 3
+     },
+     "pct_45_of_rated": 30.77,
+     "pct_5_of_rated": 23.08,
+     "mean_star": 2.923
+    },
+    "Atlantis Healthcare Group": {
+     "n": 17,
+     "n_rated": 17,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 15,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.176
+    },
+    "Centers for Dialysis Care": {
+     "n": 17,
+     "n_rated": 17,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 10,
+      "2": 4,
+      "3": 3,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.588
+    },
+    "Central Florida Kidney Centers": {
+     "n": 7,
+     "n_rated": 7,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 5,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.429
+    },
+    "DaVita": {
+     "n": 2801,
+     "n_rated": 2700,
+     "unrated_pct": 3.61,
+     "dist": {
+      "1": 186,
+      "2": 606,
+      "3": 1169,
+      "4": 520,
+      "5": 219
+     },
+     "pct_45_of_rated": 27.37,
+     "pct_5_of_rated": 8.11,
+     "mean_star": 2.993
+    },
+    "Dallas County Hospital District": {
+     "n": 1,
+     "n_rated": 1,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1
+    },
+    "Dialysis Clinic, Inc.": {
+     "n": 240,
+     "n_rated": 227,
+     "unrated_pct": 5.42,
+     "dist": {
+      "1": 43,
+      "2": 64,
+      "3": 88,
+      "4": 20,
+      "5": 12
+     },
+     "pct_45_of_rated": 14.1,
+     "pct_5_of_rated": 5.29,
+     "mean_star": 2.533
+    },
+    "Diversified Specialty Institutes (DSI)": {
+     "n": 2,
+     "n_rated": 2,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2.5
+    },
+    "Fresenius Medical Care": {
+     "n": 2688,
+     "n_rated": 2639,
+     "unrated_pct": 1.82,
+     "dist": {
+      "1": 403,
+      "2": 731,
+      "3": 971,
+      "4": 384,
+      "5": 150
+     },
+     "pct_45_of_rated": 20.23,
+     "pct_5_of_rated": 5.68,
+     "mean_star": 2.677
+    },
+    "Greenfield Health Systems": {
+     "n": 15,
+     "n_rated": 14,
+     "unrated_pct": 6.67,
+     "dist": {
+      "1": 7,
+      "2": 5,
+      "3": 2,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.643
+    },
+    "Gundersen Lutheran": {
+     "n": 5,
+     "n_rated": 4,
+     "unrated_pct": 20.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 3
+    },
+    "Independent": {
+     "n": 737,
+     "n_rated": 518,
+     "unrated_pct": 29.72,
+     "dist": {
+      "1": 196,
+      "2": 105,
+      "3": 141,
+      "4": 49,
+      "5": 27
+     },
+     "pct_45_of_rated": 14.67,
+     "pct_5_of_rated": 5.21,
+     "mean_star": 2.239
+    },
+    "Independent Dialysis Foundation (IDF)": {
+     "n": 6,
+     "n_rated": 6,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2
+    },
+    "Innovative Dialysis Systems": {
+     "n": 2,
+     "n_rated": 2,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.5
+    },
+    "Intermountain Healthcare": {
+     "n": 7,
+     "n_rated": 6,
+     "unrated_pct": 14.29,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 2,
+      "5": 0
+     },
+     "pct_45_of_rated": 33.33,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 3.333
+    },
+    "Kaiser Permanente": {
+     "n": 22,
+     "n_rated": 21,
+     "unrated_pct": 4.55,
+     "dist": {
+      "1": 0,
+      "2": 2,
+      "3": 6,
+      "4": 4,
+      "5": 9
+     },
+     "pct_45_of_rated": 61.9,
+     "pct_5_of_rated": 42.86,
+     "mean_star": 3.952
+    },
+    "Mayo Clinic Dialysis": {
+     "n": 12,
+     "n_rated": 11,
+     "unrated_pct": 8.33,
+     "dist": {
+      "1": 0,
+      "2": 6,
+      "3": 4,
+      "4": 0,
+      "5": 1
+     },
+     "pct_45_of_rated": 9.09,
+     "pct_5_of_rated": 9.09,
+     "mean_star": 2.636
+    },
+    "Memorial Hermann Healthcare System": {
+     "n": 1,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "North Central Pennsylvania Dialysis Clinics": {
+     "n": 4,
+     "n_rated": 3,
+     "unrated_pct": 25.0,
+     "dist": {
+      "1": 0,
+      "2": 3,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2
+    },
+    "Northwest Kidney Centers": {
+     "n": 19,
+     "n_rated": 19,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 0,
+      "2": 5,
+      "3": 9,
+      "4": 5,
+      "5": 0
+     },
+     "pct_45_of_rated": 26.32,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 3
+    },
+    "Other": {
+     "n": 96,
+     "n_rated": 75,
+     "unrated_pct": 21.88,
+     "dist": {
+      "1": 34,
+      "2": 13,
+      "3": 20,
+      "4": 8,
+      "5": 0
+     },
+     "pct_45_of_rated": 10.67,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2.027
+    },
+    "Puget Sound Kidney Centers": {
+     "n": 11,
+     "n_rated": 11,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 4,
+      "5": 0
+     },
+     "pct_45_of_rated": 36.36,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2.909
+    },
+    "Sanford Health": {
+     "n": 13,
+     "n_rated": 9,
+     "unrated_pct": 30.77,
+     "dist": {
+      "1": 0,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 2
+     },
+     "pct_45_of_rated": 55.56,
+     "pct_5_of_rated": 22.22,
+     "mean_star": 3.667
+    },
+    "Satellite Dialysis": {
+     "n": 3,
+     "n_rated": 3,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 2,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.333
+    },
+    "Satellite Healthcare": {
+     "n": 3,
+     "n_rated": 2,
+     "unrated_pct": 33.33,
+     "dist": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.5
+    },
+    "Scott & White Memorial Hospital": {
+     "n": 4,
+     "n_rated": 4,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": 0.0,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2.5
+    },
+    "State Owned": {
+     "n": 19,
+     "n_rated": 17,
+     "unrated_pct": 10.53,
+     "dist": {
+      "1": 10,
+      "2": 1,
+      "3": 5,
+      "4": 1,
+      "5": 0
+     },
+     "pct_45_of_rated": 5.88,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 1.824
+    },
+    "UPMC Health System": {
+     "n": 2,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "US Renal Care, Inc.": {
+     "n": 466,
+     "n_rated": 437,
+     "unrated_pct": 6.22,
+     "dist": {
+      "1": 41,
+      "2": 110,
+      "3": 155,
+      "4": 79,
+      "5": 52
+     },
+     "pct_45_of_rated": 29.98,
+     "pct_5_of_rated": 11.9,
+     "mean_star": 2.979
+    },
+    "Veterans Administration": {
+     "n": 3,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "Wake Forest University": {
+     "n": 19,
+     "n_rated": 19,
+     "unrated_pct": 0.0,
+     "dist": {
+      "1": 1,
+      "2": 7,
+      "3": 9,
+      "4": 2,
+      "5": 0
+     },
+     "pct_45_of_rated": 10.53,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2.632
+    }
+   }
+  },
+  "availability_codes": {
+   "260": 331,
+   "001": 4324,
+   "281": 2781,
+   "258": 28,
+   "261": 2,
+   "201": 5
+  },
+  "by_stations": {
+   "<=10": {
+    "n": 1161,
+    "n_rated": 801,
+    "unrated_pct": 31.01,
+    "dist": {
+     "1": 113,
+     "2": 144,
+     "3": 281,
+     "4": 151,
+     "5": 112
+    },
+    "pct_45_of_rated": 32.83,
+    "pct_5_of_rated": 13.98,
+    "mean_star": 3.006
+   },
+   "11-20": {
+    "n": 3853,
+    "n_rated": 3773,
+    "unrated_pct": 2.08,
+    "dist": {
+     "1": 498,
+     "2": 973,
+     "3": 1474,
+     "4": 590,
+     "5": 238
+    },
+    "pct_45_of_rated": 21.95,
+    "pct_5_of_rated": 6.31,
+    "mean_star": 2.761
+   },
+   "21-30": {
+    "n": 1969,
+    "n_rated": 1959,
+    "unrated_pct": 0.51,
+    "dist": {
+     "1": 293,
+     "2": 485,
+     "3": 746,
+     "4": 317,
+     "5": 118
+    },
+    "pct_45_of_rated": 22.21,
+    "pct_5_of_rated": 6.02,
+    "mean_star": 2.736
+   },
+   ">30": {
+    "n": 488,
+    "n_rated": 486,
+    "unrated_pct": 0.41,
+    "dist": {
+     "1": 90,
+     "2": 131,
+     "3": 177,
+     "4": 60,
+     "5": 28
+    },
+    "pct_45_of_rated": 18.11,
+    "pct_5_of_rated": 5.76,
+    "mean_star": 2.599
+   }
+  }
+ },
+ "hospital_current": {
+  "all_types": {
+   "overall": {
+    "n": 5435,
+    "n_rated": 3166,
+    "unrated_pct": 41.75,
+    "dist": {
+     "1": 198,
+     "2": 659,
+     "3": 981,
+     "4": 944,
+     "5": 384
+    },
+    "pct_45_of_rated": 41.95,
+    "pct_5_of_rated": 12.13,
+    "mean_star": 3.208
+   },
+   "by_group": {
+    "Acute Care - Department of Defense": {
+     "n": 32,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "Acute Care - Veterans Administration": {
+     "n": 132,
+     "n_rated": 112,
+     "unrated_pct": 15.15,
+     "dist": {
+      "1": 0,
+      "2": 7,
+      "3": 18,
+      "4": 37,
+      "5": 50
+     },
+     "pct_45_of_rated": 77.68,
+     "pct_5_of_rated": 44.64,
+     "mean_star": 4.161
+    },
+    "Acute Care Hospitals": {
+     "n": 3094,
+     "n_rated": 2654,
+     "unrated_pct": 14.22,
+     "dist": {
+      "1": 175,
+      "2": 570,
+      "3": 842,
+      "4": 777,
+      "5": 290
+     },
+     "pct_45_of_rated": 40.2,
+     "pct_5_of_rated": 10.93,
+     "mean_star": 3.165
+    },
+    "Childrens": {
+     "n": 94,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "Critical Access Hospitals": {
+     "n": 1386,
+     "n_rated": 400,
+     "unrated_pct": 71.14,
+     "dist": {
+      "1": 23,
+      "2": 82,
+      "3": 121,
+      "4": 130,
+      "5": 44
+     },
+     "pct_45_of_rated": 43.5,
+     "pct_5_of_rated": 11.0,
+     "mean_star": 3.225
+    },
+    "Dedicated Cancer Care": {
+     "n": 11,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "Long-term": {
+     "n": 5,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "Psychiatric": {
+     "n": 632,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    },
+    "Rural Emergency Hospital": {
+     "n": 49,
+     "n_rated": 0,
+     "unrated_pct": 100.0,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+     },
+     "pct_45_of_rated": null,
+     "pct_5_of_rated": null,
+     "mean_star": null
+    }
+   }
+  },
+  "acute_by_ownership": {
+   "overall": {
+    "n": 3094,
+    "n_rated": 2654,
+    "unrated_pct": 14.22,
+    "dist": {
+     "1": 175,
+     "2": 570,
+     "3": 842,
+     "4": 777,
+     "5": 290
+    },
+    "pct_45_of_rated": 40.2,
+    "pct_5_of_rated": 10.93,
+    "mean_star": 3.165
+   },
+   "by_group": {
+    "Government - Federal": {
+     "n": 25,
+     "n_rated": 11,
+     "unrated_pct": 56.0,
+     "dist": {
+      "1": 0,
+      "2": 5,
+      "3": 2,
+      "4": 4,
+      "5": 0
+     },
+     "pct_45_of_rated": 36.36,
+     "pct_5_of_rated": 0.0,
+     "mean_star": 2.909
+    },
+    "Government - Hospital District or Authority": {
+     "n": 222,
+     "n_rated": 182,
+     "unrated_pct": 18.02,
+     "dist": {
+      "1": 19,
+      "2": 45,
+      "3": 62,
+      "4": 42,
+      "5": 14
+     },
+     "pct_45_of_rated": 30.77,
+     "pct_5_of_rated": 7.69,
+     "mean_star": 2.929
+    },
+    "Government - Local": {
+     "n": 135,
+     "n_rated": 121,
+     "unrated_pct": 10.37,
+     "dist": {
+      "1": 16,
+      "2": 36,
+      "3": 37,
+      "4": 25,
+      "5": 7
+     },
+     "pct_45_of_rated": 26.45,
+     "pct_5_of_rated": 5.79,
+     "mean_star": 2.76
+    },
+    "Government - State": {
+     "n": 52,
+     "n_rated": 38,
+     "unrated_pct": 26.92,
+     "dist": {
+      "1": 5,
+      "2": 11,
+      "3": 10,
+      "4": 8,
+      "5": 4
+     },
+     "pct_45_of_rated": 31.58,
+     "pct_5_of_rated": 10.53,
+     "mean_star": 2.868
+    },
+    "Physician": {
+     "n": 72,
+     "n_rated": 17,
+     "unrated_pct": 76.39,
+     "dist": {
+      "1": 0,
+      "2": 3,
+      "3": 6,
+      "4": 4,
+      "5": 4
+     },
+     "pct_45_of_rated": 47.06,
+     "pct_5_of_rated": 23.53,
+     "mean_star": 3.529
+    },
+    "Proprietary": {
+     "n": 644,
+     "n_rated": 485,
+     "unrated_pct": 24.69,
+     "dist": {
+      "1": 51,
+      "2": 160,
+      "3": 141,
+      "4": 108,
+      "5": 25
+     },
+     "pct_45_of_rated": 27.42,
+     "pct_5_of_rated": 5.15,
+     "mean_star": 2.786
+    },
+    "Tribal": {
+     "n": 9,
+     "n_rated": 2,
+     "unrated_pct": 77.78,
+     "dist": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+     },
+     "pct_45_of_rated": 100.0,
+     "pct_5_of_rated": 100.0,
+     "mean_star": 5
+    },
+    "Voluntary non-profit - Church": {
+     "n": 197,
+     "n_rated": 191,
+     "unrated_pct": 3.05,
+     "dist": {
+      "1": 9,
+      "2": 23,
+      "3": 66,
+      "4": 73,
+      "5": 20
+     },
+     "pct_45_of_rated": 48.69,
+     "pct_5_of_rated": 10.47,
+     "mean_star": 3.377
+    },
+    "Voluntary non-profit - Other": {
+     "n": 235,
+     "n_rated": 218,
+     "unrated_pct": 7.23,
+     "dist": {
+      "1": 10,
+      "2": 36,
+      "3": 77,
+      "4": 65,
+      "5": 30
+     },
+     "pct_45_of_rated": 43.58,
+     "pct_5_of_rated": 13.76,
+     "mean_star": 3.317
+    },
+    "Voluntary non-profit - Private": {
+     "n": 1503,
+     "n_rated": 1389,
+     "unrated_pct": 7.58,
+     "dist": {
+      "1": 65,
+      "2": 251,
+      "3": 441,
+      "4": 448,
+      "5": 184
+     },
+     "pct_45_of_rated": 45.5,
+     "pct_5_of_rated": 13.25,
+     "mean_star": 3.313
+    }
+   }
+  },
+  "acute_by_emergency": {
+   "overall": {
+    "n": 3094,
+    "n_rated": 2654,
+    "unrated_pct": 14.22,
+    "dist": {
+     "1": 175,
+     "2": 570,
+     "3": 842,
+     "4": 777,
+     "5": 290
+    },
+    "pct_45_of_rated": 40.2,
+    "pct_5_of_rated": 10.93,
+    "mean_star": 3.165
+   },
+   "by_group": {
+    "No": {
+     "n": 276,
+     "n_rated": 137,
+     "unrated_pct": 50.36,
+     "dist": {
+      "1": 8,
+      "2": 26,
+      "3": 32,
+      "4": 51,
+      "5": 20
+     },
+     "pct_45_of_rated": 51.82,
+     "pct_5_of_rated": 14.6,
+     "mean_star": 3.358
+    },
+    "Yes": {
+     "n": 2818,
+     "n_rated": 2517,
+     "unrated_pct": 10.68,
+     "dist": {
+      "1": 167,
+      "2": 544,
+      "3": 810,
+      "4": 726,
+      "5": 270
+     },
+     "pct_45_of_rated": 39.57,
+     "pct_5_of_rated": 10.73,
+     "mean_star": 3.154
+    }
+   }
+  },
+  "rating_footnotes": {
+   "": 3095,
+   "29": 60,
+   "16": 1327,
+   "19": 809,
+   "5": 97,
+   "22": 32,
+   "23": 11,
+   "11": 1,
+   "16, 23": 3
+  }
+ },
+ "dialysis_by_availability_code": {
+  "001": {
+   "n": 4324,
+   "n_rated": 4324,
+   "mean": 2.631,
+   "pct45": 20.3,
+   "dist": {
+    "1": 810,
+    "2": 1128,
+    "3": 1510,
+    "4": 599,
+    "5": 277
+   },
+   "top_chains": [
+    [
+     "Fresenius Medical Care",
+     2639
+    ],
+    [
+     "Independent",
+     518
+    ],
+    [
+     "US Renal Care, Inc.",
+     437
+    ]
+   ]
+  },
+  "201": {
+   "n": 5,
+   "n_rated": 0,
+   "mean": null,
+   "pct45": null,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "top_chains": [
+    [
+     "Veterans Administration",
+     3
+    ],
+    [
+     "Dialysis Clinic, Inc.",
+     1
+    ],
+    [
+     "Independent",
+     1
+    ]
+   ]
+  },
+  "258": {
+   "n": 28,
+   "n_rated": 0,
+   "mean": null,
+   "pct45": null,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "top_chains": [
+    [
+     "Fresenius Medical Care",
+     8
+    ],
+    [
+     "Independent",
+     8
+    ],
+    [
+     "DaVita",
+     4
+    ]
+   ]
+  },
+  "260": {
+   "n": 331,
+   "n_rated": 0,
+   "mean": null,
+   "pct45": null,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "top_chains": [
+    [
+     "Independent",
+     207
+    ],
+    [
+     "Fresenius Medical Care",
+     41
+    ],
+    [
+     "US Renal Care, Inc.",
+     25
+    ]
+   ]
+  },
+  "261": {
+   "n": 2,
+   "n_rated": 0,
+   "mean": null,
+   "pct45": null,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "top_chains": [
+    [
+     "Independent",
+     2
+    ]
+   ]
+  },
+  "281": {
+   "n": 2781,
+   "n_rated": 2695,
+   "mean": 2.994,
+   "pct45": 27.4,
+   "dist": {
+    "1": 184,
+    "2": 605,
+    "3": 1168,
+    "4": 519,
+    "5": 219
+   },
+   "top_chains": [
+    [
+     "DaVita",
+     2780
+    ],
+    [
+     "Independent",
+     1
+    ]
+   ]
+  }
+ }
+}
