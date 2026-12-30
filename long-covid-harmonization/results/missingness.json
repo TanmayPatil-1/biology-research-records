@@ -1,0 +1,43 @@
+{
+ "missing_share_w_pct": 9.39,
+ "missing_n": 33727,
+ "total_n": 425106,
+ "age": {
+  "missing": 46.871,
+  "valid": 48.476
+ },
+ "female": {
+  "missing": 0.518,
+  "valid": 0.515
+ },
+ "fairpoor": {
+  "missing": 0.186,
+  "valid": 0.193
+ },
+ "obese": {
+  "missing": 0.29,
+  "valid": 0.33
+ },
+ "diabetes": {
+  "missing": 0.102,
+  "valid": 0.122
+ },
+ "cellphone": {
+  "missing": 1.0,
+  "valid": 1.0
+ },
+ "missing_share_by_month_pct": {
+  "b'01'": 10.3,
+  "b'02'": 8.9,
+  "b'03'": 10.0,
+  "b'04'": 9.6,
+  "b'05'": 9.4,
+  "b'06'": 9.5,
+  "b'07'": 8.4,
+  "b'08'": 9.4,
+  "b'09'": 9.1,
+  "b'10'": 9.6,
+  "b'11'": 9.3,
+  "b'12'": 9.4
+ }
+}

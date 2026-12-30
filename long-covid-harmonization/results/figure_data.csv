@@ -1,0 +1,10 @@
+panel,label,est_pct,se_pp,ci95_lo,ci95_hi
+A_2023_current,NHIS chain valid denom,3.596,0.144,3.314,3.878
+A_2023_current,BRFSS direct valid denom,7.117,0.095,6.931,7.303
+A_2023_current,NHIS chain all-adult denom,3.548,0.142,3.27,3.826
+A_2023_current,BRFSS direct all-adult denom,6.396,0.086,6.227,6.565
+B_format,2022 ever NHIS,6.914,0.19,6.542,7.286
+B_format,2022 ever BRFSS,7.236,0.09,7.06,7.412
+B_format,2023 ever NHIS,8.359,0.209,7.949,8.769
+B_format,2023 current NHIS chain,3.596,0.144,3.314,3.878
+B_format,2023 current BRFSS direct,7.117,0.095,6.931,7.303

@@ -1,0 +1,10 @@
+# Pinned versions for a clean install (Python 3.12.3, verified 2026-12-30).
+# numpy/pandas match the versions that produced the committed results
+# (pandas installed as the Debian build 2.1.4+dfsg of 2.1.4).
+# matplotlib is pinned to 3.8.4 instead of the 3.6.3 present on the
+# authoring VM because 3.6.3 has no Python 3.12 wheel; matplotlib only
+# draws the figure and does not affect any number in results/.
+# No other third-party packages are imported by the code.
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.4

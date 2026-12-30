@@ -1,0 +1,167 @@
+{
+ "current_ratio_valid_denom": 1.979,
+ "current_ratio_all_denom": 1.803,
+ "current_diff_pp_valid": 3.521,
+ "current_diff_z": 20.4,
+ "log_ratio_gate_component": -0.064,
+ "log_ratio_conditional_component": 0.753,
+ "log_ratio_total_approx": 0.688,
+ "act_alot_given_current_pct": {
+  "brfss": 19.988,
+  "nhis": 20.759,
+  "diff_pp": -0.77,
+  "z": -0.52
+ },
+ "act_alittle_given_current_pct": {
+  "brfss": 39.395,
+  "nhis": 43.779,
+  "diff_pp": -4.38,
+  "z": -2.43
+ },
+ "act_notatall_given_current_pct": {
+  "brfss": 40.617,
+  "nhis": 35.462,
+  "diff_pp": 5.15,
+  "z": 2.76
+ },
+ "anylimit_given_current_pct": {
+  "brfss": 59.383,
+  "nhis": 64.538,
+  "diff_pp": -5.15,
+  "z": -2.76
+ },
+ "alot_uncond_ratio": 1.891,
+ "std_ratio_to_nhis_pop_valid": 2.005,
+ "std_ratio_to_pooled_alldenom": 1.831,
+ "placebo_ratios": {
+  "diabetes": 1.224,
+  "asthma_ever": 0.998,
+  "depress_ever": 1.071,
+  "copd_ever": 1.438,
+  "arth_ever": 1.195,
+  "fairpoor": 1.269,
+  "obese": 0.968
+ },
+ "subgroup_ratios": {
+  "agegrp": {
+   "1": {
+    "brfss": 6.187,
+    "nhis": 2.457,
+    "ratio": 2.518
+   },
+   "2": {
+    "brfss": 8.195,
+    "nhis": 3.661,
+    "ratio": 2.238
+   },
+   "3": {
+    "brfss": 8.944,
+    "nhis": 4.387,
+    "ratio": 2.039
+   },
+   "4": {
+    "brfss": 8.505,
+    "nhis": 4.529,
+    "ratio": 1.878
+   },
+   "5": {
+    "brfss": 6.695,
+    "nhis": 3.941,
+    "ratio": 1.699
+   },
+   "6": {
+    "brfss": 4.581,
+    "nhis": 2.936,
+    "ratio": 1.56
+   }
+  },
+  "sex": {
+   "1.0": {
+    "brfss": 5.359,
+    "nhis": 2.507,
+    "ratio": 2.138
+   },
+   "2.0": {
+    "brfss": 8.777,
+    "nhis": 4.624,
+    "ratio": 1.898
+   }
+  },
+  "race4": {
+   "1.0": {
+    "brfss": 7.209,
+    "nhis": 3.879,
+    "ratio": 1.858
+   },
+   "2.0": {
+    "brfss": 6.005,
+    "nhis": 2.664,
+    "ratio": 2.254
+   },
+   "3.0": {
+    "brfss": 7.745,
+    "nhis": 3.788,
+    "ratio": 2.045
+   },
+   "4.0": {
+    "brfss": 6.997,
+    "nhis": 2.477,
+    "ratio": 2.825
+   }
+  },
+  "educ4": {
+   "1.0": {
+    "brfss": 6.576,
+    "nhis": 3.823,
+    "ratio": 1.72
+   },
+   "2.0": {
+    "brfss": 6.985,
+    "nhis": 3.487,
+    "ratio": 2.003
+   },
+   "3.0": {
+    "brfss": 8.21,
+    "nhis": 4.229,
+    "ratio": 1.941
+   },
+   "4.0": {
+    "brfss": 6.408,
+    "nhis": 3.065,
+    "ratio": 2.091
+   }
+  },
+  "region": {
+   "1.0": {
+    "brfss": 6.576,
+    "nhis": 2.994,
+    "ratio": 2.196
+   },
+   "2.0": {
+    "brfss": 7.095,
+    "nhis": 3.565,
+    "ratio": 1.99
+   },
+   "3.0": {
+    "brfss": 7.297,
+    "nhis": 3.661,
+    "ratio": 1.993
+   },
+   "4.0": {
+    "brfss": 7.155,
+    "nhis": 3.962,
+    "ratio": 1.806
+   }
+  }
+ },
+ "ever2022": {
+  "nhis": 6.914,
+  "brfss_us": 7.236,
+  "ratio": 1.047,
+  "nhis_current2022": 3.362,
+  "nhis_gate2022_universe_pct": 35.278,
+  "brfss_gate2022": 32.178
+ },
+ "nonresp_required_rr0.446": 0.76,
+ "nonresp_required_rr0.47": 10.24
+}
