@@ -1,0 +1,7 @@
+stratum,variable,mean,se,n
+monitor_band_combined,serumK_mmol_L,4.09,0.029,1272
+monitor_band_combined,eGFR,89.92,0.766,1273
+monitor_band_combined,age_years,60.86,0.665,1273
+residual_combined,serumK_mmol_L,4.09,0.026,2353
+residual_combined,eGFR,97.25,0.763,2355
+residual_combined,age_years,49.32,0.707,2355

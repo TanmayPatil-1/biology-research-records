@@ -1,0 +1,13 @@
+stratum,measure,pct,se_pp,millions,se_m,n_num,n_den
+monitor_band_combined,diabetes,37.96,1.55,12.13,0.81,528,1273
+monitor_band_combined,age_ge65,40.74,2.38,13.02,1.09,558,1273
+monitor_band_combined,age_ge75,13.04,1.4,4.17,0.46,196,1273
+monitor_band_combined,serumK_4.5_to_5.0,16.01,2.16,5.12,0.74,187,1273
+monitor_band_combined,serumK_ge4.5,16.01,2.16,5.12,0.74,187,1273
+residual_combined,serumK_ge4.5,13.22,1.97,8.56,1.32,253,2355
+monitor_band_combined,eGFR_60_to_75,20.99,1.57,6.71,0.64,286,1273
+monitor_band_combined,eGFR_60_to_90,47.18,2.33,15.08,1.19,642,1273
+monitor_band_combined,married_partnered,66.04,1.89,21.11,1.36,778,1273
+residual_combined,married_partnered,64.17,1.54,41.58,1.41,1320,2355
+combined,band_ksupp_plus_potassium_citrate_sensitivity,27.87,0.95,31.97,1.87,1273,4494
+combined,L3_ksupp_plus_potassium_citrate_sensitivity,84.34,1.07,96.74,3.44,3627,4494

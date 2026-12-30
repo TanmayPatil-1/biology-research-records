@@ -1,0 +1,14 @@
+source,type,acei_arb_treatment,url,note
+NHS ramipril patient page (reviewed Mar 2026; primary page verified 2026-12-30),clinician/patient guidance,EXCLUDE do-not-use,https://www.nhs.uk/medicines/ramipril/common-questions-about-ramipril/,"""Do not use salt substitutes such as Lo-Salt. This is because they're high in potassium."""
+Rotherham NHS FT heart-failure potassium page,clinician/patient guidance,EXCLUDE do-not-use,https://www.therotherhamft.nhs.uk/patients-and-visitors/patient-information/lower-potassium-heart-failure,salt substitutes completely avoided (HF context)
+Bangladesh CHW LSSS cluster trial protocol (Trials 2023),implementation programme,EXCLUDE household,https://link.springer.com/article/10.1186/s13063-023-07518-3,excludes households on ACEi/ARB/K-sparing/K supplement/kidney disease
+NICE NG136 rec 1.4.5,guideline,EXCLUDE should-not-use,https://www.nice.org.uk/guidance/ng136/chapter/recommendations,2004 wording amended 2019 retained Feb 2026 update
+FDA lisinopril label (DailyMed),drug label,MONITOR consult+periodic K,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=27ccb2f4-abf8-4825-9b05-0bb367b4ac07&type=display,not without consulting physician; monitor serum K periodically
+Morton Lite Salt retail label (retailer listing),retail,MONITOR physician-approval,https://giantfoodstores.com/groceries/product/morton-lite-salt-11-oz-can/2242,not for sodium/potassium-restricted diets unless approved by physician
+Mayo Clinic Minute salt substitute,clinician/patient guidance,MONITOR check-with-team,https://newsnetwork.mayoclinic.org/discussion/3-15-ready-mayo-clinic-minute-are-you-using-a-salt-substitute/,ACE inhibitors pose risk; check with health care team
+UW Health patient handout,clinician/patient guidance,MONITOR talk-with-team,https://patient.uwhealth.org/healthfacts/180,kidney disease none; medicines talk with team
+India LSSS consensus George Institute/RTSL Dec 2025,implementation consensus,INCLUDE do-not-routinely-exclude,https://resolvetosavelives.org/wp-content/uploads/2026/04/Consensus-Statement_Print-version.pdf?trk=article-ssr-frontend-pulse_little-text-block,elderly/diabetes/ACEi-ARB not routinely excluded
+SSaSS NEJM 2021 (as reported via Wei 2026),trial/implementation evidence,INCLUDE,https://pmc.ncbi.nlm.nih.gov/articles/PMC12919642/,~22.8% ACEi/ARB included; no routine K testing (via Wei)
+ESC 2024 HTN guideline (via Xu/J Hypertens position),guideline,INCLUDE unless moderate-advanced CKD,https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004199~potassium-enriched-salt-for-patients-with-hypertension-a,ACEi/ARB not an exclusion
+WHO 2025 LSSS guideline,guideline,UNNAMED exemplar-only,https://www.ncbi.nlm.nih.gov/sites/books/NBK612035/,exemplifies K-sparing/K supplements only
+Payer coverage search 2026-12-30,payer,NO GATE FOUND,,no payer medical policy for OTC salt substitute found; food product
