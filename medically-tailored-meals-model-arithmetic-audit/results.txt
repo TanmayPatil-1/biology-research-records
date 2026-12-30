@@ -1,0 +1,72 @@
+MTM arithmetic audit: Hager et al. JAMA Network Open 2022 (PMC9577678), medically tailored meals
+==1 Effect pools (supplement eTable cells read directly in audit lane, match transcription)==
+Hosp RR raw (printed 0.53 SE0.08; 47.0% CI31.7-62.3): k=4 pooled=0.5314 SE=0.0779 HK=0.0392 Q=0.76 tau2DL=0.000 w=[0.237, 0.237, 0.168, 0.359]
+Hosp RCT-only Hummel GOURMET-HF n=66: k=1 pooled=0.6800 SE=0.1900 HK=0.1900 Q=0.00 tau2DL=0.000 w=[1.0]
+Hosp observational-only: k=3 pooled=0.5015 SE=0.0853 HK=0.0096 Q=0.03 tau2DL=0.000 w=[0.285, 0.285, 0.431]
+Expenditure % (printed -19.7 SE6.5 CI6.9-32.4): k=4 pooled=-19.6134 SE=3.2749 HK=3.0045 Q=2.53 tau2DL=0.000 w=[0.382, 0.33, 0.156, 0.132]
+Expenditure Berkowitz-only (both net of meal cost in sources): k=2 pooled=-16.5363 SE=3.8814 HK=0.4987 Q=0.02 tau2DL=0.000 w=[0.536, 0.464]
+Expenditure Horton+Gurvey (gross claims): k=2 pooled=-27.2172 SE=6.1015 HK=3.4886 Q=0.33 tau2DL=0.000 w=[0.54, 0.46]
+ printed CI implied SE=6.51; recomputed SE=3.27
+  tau2=    0: mean=-19.61 SE=3.27
+  tau2=   20: mean=-20.25 SE=4.05
+  tau2=   60: mean=-20.86 SE=5.20
+  tau2=  100: mean=-21.15 SE=6.11
+  tau2=  120: mean=-21.25 SE=6.51
+  tau2=  140: mean=-21.32 SE=6.89
+  tau2=  200: mean=-21.48 SE=7.91
+ SE6.5 needs tau2~120 -> mean~-21.3, so (-19.7,6.5) unattainable from printed cells (IV-RE).
+ P(effect<12.7% BE |19.61,SE3.27)=0.017 vs printed 14th pct; SE6.5 gives 0.141
+
+==2 Table 3 visual check (PMC HTML) sums and costing regimes==
+Primary: strata_n_sum=6,309,998 total_n=6,309,998 diff=0 cost/person=$3,930 implied_meals@9.30+30=419 sav/person=$6,133 implied_baseline=$31,133 strata_cost/person=[3972, 3928, 4016, 3921]
+FoodInsecure: strata_n_sum=1,887,681 total_n=1,887,681 diff=0 cost/person=$3,920 implied_meals@9.30+30=418 sav/person=$6,887 implied_baseline=$34,958 strata_cost/person=[3932, 3913, 3845, 3952]
+Diabetes: strata_n_sum=2,830,506 total_n=2,830,506 diff=0 cost/person=$2,968 implied_meals@9.30+30=316 sav/person=$6,819 implied_baseline=$34,612 strata_cost/person=[2986, 2996, 2985, 2911]
+CHF: strata_n_sum=1,695,283 total_n=1,695,294 diff=-11 cost/person=$2,949 implied_meals@9.30+30=314 sav/person=$6,430 implied_baseline=$32,637 strata_cost/person=[2938, 2985, 3360, 3023]
+ stated dose 10/wk x 8mo = 320 meals (4wk/mo) or 347 (52/12); cost/person $3,006 / $3,257
+ break-even meal $18.89, sav/person primary $6,133 -> meals=323; at 419 meals BE price=$14.57
+ baseline exp=$196.5B; 19.7%=$38.7B; BE cut 12.7% x base=$24.9B ~ cost 24.8 (419-meal regime)
+ at 320 meals: primary cost=$19.0B net=$19.7B BEcut=9.7%
+ at $3,930/person: diabetes net=$8.2B (printed10.9) CHF net=$4.2B (printed5.8)
+ anomalies verified in PMC Table3: diabetes-private cost UI '1.9 (2.1 to 1.6)' reversed;
+ CHF n Table2 1,693,284 vs Table3 total 1,695,294 (diff 2,010); private net text $3.1B vs table $3.0B
+
+==3 Monte Carlo UI widths: independent vs common effect draws==
+Primary savB: indep_SD=7.33 common_SD=13.90 reported_SD=7.40
+Primary netB: indep_SD=6.98 common_SD=13.24 reported_SD=7.22
+Primary hosp_k: indep_SD=186.90 common_SD=348.72 reported_SD=156.89
+Diabetes netB: indep_SD=3.80 common_SD=7.24 reported_SD=3.88
+CHF netB: indep_SD=2.30 common_SD=4.11 reported_SD=2.37
+ >97% cost-saving vs eFigure/text 14th-pct break-even (~86%): mutually inconsistent as printed.
+ P(net>0) common-draw approx=0.85; reported UI implies 0.97
+
+==4 Ten-year discounting==
+ disc=0%: savings=558.4 net=260.7 implied_cost=297.7B (invariant -> savings-only discounting; text says both)
+ disc=3%: savings=484.5 net=185.1 implied_cost=299.4B (invariant -> savings-only discounting; text says both)
+ disc=5%: savings=441.2 net=143.7 implied_cost=297.5B (invariant -> savings-only discounting; text says both)
+ 10yr check: 484.5-298.7=185.8 vs net 185.1 (rounding 0.7)
+
+==5 Deng 2025 reuse (PMC12919973 main text)==
+ claimed 8-study IV meta-analysis; points identical to Hager: hosp 47% exp 19.7%
+ hosp CI Deng 36.1-57.9 implied SE=5.56 vs Hager 31.7-62.3 SE=7.81 (narrowed)
+ exp CI Deng 7.0-32.4 implied SE=6.48 vs Hager 6.9-32.4 SE=6.51 (unchanged)
+ eligible: BRFSS 10,358,159 vs MEPS 6,977,352 (Exhibit1); mean exp $30,892 / hosp 0.53 (MEPS)
+ national net $23.7B UI(-14.6,64.9): SD=20.3B P(net>0)~0.88 yet 49/50 states point-positive
+ net/person=$2,288; meal $11.15, BE meal $18.30, BE effect 12.5%
+ implied baseline=$31,778 cost/person=$3,972 meals@11.15+40=353; BE-meal-implied meals=340 (gap ~4%, state-weighting may explain; not claimed alone)
+ 5yr net $111.1B UI(-44.3,282.0) SD=83B; 50% uptake $11.8B = half of 23.7 (linear)
+ press-release >14M eligible / CA 1,221,000 conflicts paper 10.4M / CA 923,568 (secondary, not in paper)
+
+==6 Receipt arithmetic==
+ 6,309,998x$31,134=$196.46B; hosp base 6,309,998x0.54=3,407,399; averted share=0.468
+ 38.7-24.8=13.9 (printed net 13.6; see additivity check below); eligible/667 MEPS respondents=9,460 persons/respondent
+
+==7 Additivity of means (savings-cost must equal net; rounding to $0.1B allows <=0.15B gap)==
+Primary: sav-cost=13.9 printed_net=13.6 gap=+0.3B strata_nets_sum=14.0
+FoodInsecure: sav-cost=5.6 printed_net=5.5 gap=+0.1B strata_nets_sum=5.7
+Diabetes: sav-cost=10.9 printed_net=10.9 gap=+0.0B strata_nets_sum=11.0
+CHF: sav-cost=5.9 printed_net=5.8 gap=+0.1B strata_nets_sum=5.8
+10yr 3%: sav-cost=185.8 printed_net=185.1 gap=+0.7B strata_nets_sum=n/a
+ Primary gap +0.3B and 10yr gap +0.7B exceed rounding bounds; means of (sav-cost) must add exactly.
+
+All headline checks passed (Preliminary; see README qualifiers).
+Wrote figure-costing-and-uncertainty.png

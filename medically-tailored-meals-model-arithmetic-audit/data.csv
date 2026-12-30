@@ -1,0 +1,16 @@
+item,value,unit,source,qualifier
+eligible_primary,6309998,people,Hager 2022 PMC9577678,full uptake assumed; Preliminary audit
+meps_respondents,667,respondents,Hager 2022,eligible estimate rests on 667 respondents
+stated_dose,320,meals per person,10/wk x 8mo at 4wk/mo,347 at 52/12 weeks
+meal_price,9.30,USD per meal,Hager 2022,plus 30 USD per person
+primary_savings,38.7,USD billions 1yr,Hager 2022,printed
+primary_cost,24.8,USD billions 1yr,Hager 2022,printed
+primary_net_printed,13.6,USD billions 1yr,Hager 2022,savings minus cost is 13.9 not 13.6
+hospitalisations_averted,1594000,events 1yr,Hager 2022,printed
+spending_effect_printed,-19.7,percent,Hager 2022,printed SE 6.5
+spending_se_recomputed,3.27,percentage points,this audit from printed cells,printed SE wider = conservative
+primary_cost_per_person,3930,USD,Hager 2022 Table 3,implies about 419 meals not 320
+diabetes_cost_per_person,2968,USD,Hager 2022 Table 3,implies about 316 meals
+chf_cost_per_person,2949,USD,Hager 2022 Table 3,implies about 314 meals
+deng_eligible,10358159,people,Deng 2025 PMC12919973 BRFSS,MEPS 6977352 in same exhibit
+deng_net,23.7,USD billions,Deng 2025,95% UI -14.6 to 64.9 crosses zero
