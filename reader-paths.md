@@ -554,3 +554,5 @@ public datasets and registries, not clinical guidance.
 - [nhanes-weight-identifiability](nhanes-weight-identifiability/) — Preliminary. Only 9/52 (17.3%) identifiably stated the correct weight; 25/52 generic, 11/52 none. Reporting audit only; generic/unstated does not prove wrong, and most papers predate Jan 2026 guidance.
 
 - **Preliminary** [`qt-torsade-monitoring-language`](qt-torsade-monitoring-language/) — label-language census; read limits before quoting. Documents, not drugs.
+
+- [sleep-instrument-uptake](sleep-instrument-uptake/) — Preliminary. Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.

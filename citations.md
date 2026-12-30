@@ -685,3 +685,7 @@ Also: cite NHANES/CDC-NCHS and prior underdetection work (Chu 2023; Tio et al. J
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/smartwatch-ecg}
 }
 ```
+
+### sleep-instrument-uptake
+
+Patil, T. (2026). sleep-instrument-uptake [Preliminary, not peer-reviewed; AI-assisted]. Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (`sleep-instrument-uptake/`), version and commit as read. No DOI assigned. Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
