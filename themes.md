@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 93 records (16 Settled, 77 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 94 records (16 Settled, 78 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 77 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 78 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -165,6 +165,8 @@ of any change in the person.
 - [`bariatric-payer-discordance`](bariatric-payer-discordance/) (Preliminary): guideline-vs-payer-template discordance — insured 33.3M discordant (20.6M recommend + 12.6M consider tier, medium definition); Medicare discordant 12.2M > template-eligible 8.7M; tier flip bars any pooled headline; discordant is not a denial or a surgery recommendation.
 
 - [`colchicine-label-pool`](colchicine-label-pool/) (Preliminary): an undefined label phrase sizes the pool — ≥3-of-5 reading gives 53.1M potential pool, 58.5% primary-prevention label-only at that rung, vs 15.9M CAD upper bound; payers split 14/25 vs 11/25, 0/25 numeric count; potential pool only.
+
+- [`alzheimer-bbm-gate`](alzheimer-bbm-gate/) (Preliminary): Alzheimer blood-biomarker confirmatory mandate 0/20 era-current payer documents (7 families; documents/families not covered lives, investigational not a denial rate), broad-conditional 1/20, narrow 10/20, investigational incl. 2 partial-named 9/20, accessed 2026-12-30.
 
 **What this does not prove.** It does not prove the anaemia cutoff
 should change (a 5th centile is not a clinical cutoff), that any
@@ -448,7 +450,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 77 Preliminary; Settled is not
+carry their own status (16 Settled, 78 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -463,7 +465,7 @@ AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.39.0. Guide page (records cited are 16 Settled, 74 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.40.0. Guide page (records cited are 16 Settled, 78 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

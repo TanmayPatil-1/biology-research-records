@@ -1,0 +1,8 @@
+input,value,unit,note,source,accessed
+anthem_elevance_enrollment,44.9,millions,broad-conditional assignable national,Q3 2026 enrollment via Becker's/company reports,2026-12-30
+aetna_enrollment,26.1,millions,investigational assignable national,Q3 2026 enrollment via Becker's/company reports,2026-12-30
+uhc_enrollment,48.3,millions,investigational assignable national,Q3 2026 enrollment via Becker's/company reports,2026-12-30
+cigna_enrollment_silent,18.5,millions,silent national (bounding sensitivity only),Q3 2026 enrollment via Becker's/company reports,2026-12-30
+kaiser_enrollment_silent_approx,13.0,millions,silent national approximate range 12.8-13.4 (bounding only),Q3 2026 enrollment via Becker's/company reports,2026-12-30
+humana_ma_enrollment_unretrieved,7.1,millions,policy text unretrieved (bounding only),Q3 2026 enrollment via Becker's/company reports,2026-12-30
+receipt_index_orders,69907,orders,Epic Cosmos index BBM orders Q1 2025-Q2 2026 age 50+,JAMA online 2026-11-18,2026-12-30

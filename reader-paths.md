@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 93 records (16 Settled, 77 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 94 records (16 Settled, 78 Preliminary)](README.md)
 
-Version v0.39.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.40.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-90 research records by Tanmay Patil (16 Settled, 77 Preliminary; Settled is not peer review), made with
+94 research records by Tanmay Patil (16 Settled, 78 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 77 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 78 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 77 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 78 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -577,7 +577,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 77 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 78 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -678,3 +678,5 @@ public datasets and registries, not clinical guidance.
 - [`brfss-missing-state-pooled-trend-artifact`](brfss-missing-state-pooled-trend-artifact/) (Preliminary): Preliminary. Median artifact 0.209 pp, max 2.890 pp, 4/25 sign flips at >0.05 pp both; episodic/California-driven, pooled crude only, state-median insulated; DNPAO match numeric only. Independent rerun exact.
 
 - [`circor-age-group-version-revision`](circor-age-group-version-revision/) (Preliminary): Preliminary. 73/942 age groups changed, Young Adult 7 to 0 in training set, other columns identical; released in Challenge hiatus, age unitemised in notes; not error/concealment. Independent rerun exact.
+
+- [`alzheimer-bbm-gate`](alzheimer-bbm-gate/) (Preliminary): Preliminary dated census quantifying payer-document divergence; documents/families not covered lives, investigational not a denial rate, enrollment-proxy sensitivity only. AI-assisted, not peer reviewed.

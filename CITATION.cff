@@ -1,5 +1,5 @@
 # CITATION.cff for Biology Research Records (16 Settled, 74 Preliminary).
-# Version v0.39.0, date-released 2026-12-30 (first released
+# Version v0.40.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -44,7 +44,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.39.0"
+version: "v0.40.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -438,6 +438,14 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/circor-age-group-version-revision"
     abstract: "Preliminary, December 30, 2026. Preliminary. 73/942 age groups changed, Young Adult 7 to 0 in training set, other columns identical; released in Challenge hiatus, age unitemised in notes; not error/concealment. Independent rerun exact."
+  - type: generic
+    title: "Alzheimer blood-biomarker coverage gate: confirmatory mandate 0/20, broad-conditional 1/20, narrow single-assay 10/20, investigational incl. 2 partial-named 9/20 era-current payer documents accessed 2026-12-30 (documents and 7 template families are not covered lives; investigational is not a denial rate) (alzheimer-bbm-gate/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/alzheimer-bbm-gate"
+    abstract: "Preliminary, December 30, 2026. Preliminary dated census quantifying payer-document divergence; documents/families not covered lives, investigational not a denial rate, enrollment-proxy sensitivity only. AI-assisted, not peer reviewed."
 # Additional record (Preliminary): sleep-instrument-uptake — Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 # Additional record (Preliminary): cotinine-pool-composition — Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
   - type: generic

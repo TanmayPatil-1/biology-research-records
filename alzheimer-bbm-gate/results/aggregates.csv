@@ -1,0 +1,18 @@
+metric,numerator,denominator,share_pct,note
+docs_broad_conditional,1,23,4.3,documents not lives; 23 codable primary payer docs accessed 2026-12-30
+docs_narrow_single_assay,10,23,43.5,documents not lives
+docs_investigational_incl_partial,12,23,52.2,"documents not lives; includes 2 partial-named; investigational is the blood/plasma position, not a denial rate"
+docs_covered_any,11,23,47.8,documents not lives
+docs_confirmatory_csf_pet_mandate,0,23,0.0,documents not lives; no document mandated triage-to-confirm; practice not measured
+families_investigational,6,8,75.0,template families not lives
+families_covered_any,2,8,25.0,template families not lives
+era_current_docs_broad,1,20,5.0,era-current subset excl draft and legacy templates; documents not lives
+era_current_docs_narrow,10,20,50.0,documents not lives
+era_current_docs_investigational,9,20,45.0,documents not lives; includes 2 partial-named
+era_current_docs_confirmatory_csf_pet_mandate,0,20,0.0,era-current documents not lives
+era_current_families_investigational,5,7,71.4,era-current template families not lives
+era_current_families_covered_any,2,7,28.6,era-current template families not lives
+enrollment_proxy_assignable_broad_millions,44.9,119.3,37.6,"enrollment-proxy sensitivity: Q3 2026 total enrollment, not policy-governed or eligible lives; regional lives unassignable"
+enrollment_proxy_assignable_investigational_millions,74.4,119.3,62.4,"enrollment-proxy sensitivity, not covered/eligible lives; investigational is not a denial rate"
+enrollment_proxy_bound_all_silent_broad_millions,83.5,157.9,52.9,bounding sensitivity within 157.9M national-enrollment frame; Kaiser approx; not all US covered lives
+enrollment_proxy_bound_all_silent_investigational_millions,113.0,157.9,71.6,bounding sensitivity within 157.9M national-enrollment frame; Kaiser approx

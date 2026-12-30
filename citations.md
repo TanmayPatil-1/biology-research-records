@@ -1,6 +1,6 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 93 records (16 Settled, 77 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 94 records (16 Settled, 78 Preliminary)](README.md)
 
 > **Status — not peer-reviewed, not clinical guidance.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
@@ -11,7 +11,7 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.39.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.40.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
 status as of v0.36.0; cite the commit you actually read. No DOI
 exists and none is implied.
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 77 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 78 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 90 records itself (e.g. “a collection of
-  research records (16 Settled, 77 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 93 records to support one number.
+  you are referring to the set of 94 records itself (e.g. “a collection of
+  research records (16 Settled, 78 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 94 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 90 digital research records (16 Settled, 77 Preliminary) (89 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.39.0 (cite the commit you read). Digital research records (16 Settled, 77 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 94 digital research records (16 Settled, 78 Preliminary) (93 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.40.0 (cite the commit you read). Digital research records (16 Settled, 78 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 94 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 90 digital research records (16 Settled, 77 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 94 digital research records (16 Settled, 78 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 74 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {GitHub repository, version v0.39.0 (cite the commit you read)},
-  note         = {89 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 77 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.},
+  howpublished = {GitHub repository, version v0.40.0 (cite the commit you read)},
+  note         = {89 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 78 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 94 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 90 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 94 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1403,14 +1403,14 @@ Plain text:
 
 ### `cephalosporin-10pct-persistence` — Preliminary
 
-> Patil, T. (2026). Persistence of the 'up to 10%' penicillin cross-hypersensitivity figure in US cephalosporin label documents [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cephalosporin-10pct-persistence/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.39.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. 312/388 US prescription cephalosporin label documents (SPLs effective 2024-01-01 to 2026-12-30, openFDA snapshot 2026-12-30) carry the 'up to 10%' penicillin cross-hypersensitivity sentence, but the split is by ingredient template: 9/19 ingredients at 100% of documents, 2 partial, 8 at 0% with hypersensitivity caution retained and no number; no document states an alternative figure and none is silent. Dissimilar/unique-R1 carriers 119/121 documents (original-packager 54/56); identical-R1 aminocephalosporins 190/190, where the critique is the undifferentiated 'history of' framing, not the number alone. Documents, not drugs, prescriptions, or patients (cephalexin alone 140/388 documents); presence is not proof of regulatory error or noncompliance, absence of the number with caution retained is not a safety gap; zeros are 2024-floor-bound (older cefuroxime/ceftriaxone documents carry the figure). Not clinical guidance.
+> Patil, T. (2026). Persistence of the 'up to 10%' penicillin cross-hypersensitivity figure in US cephalosporin label documents [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cephalosporin-10pct-persistence/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.40.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. 312/388 US prescription cephalosporin label documents (SPLs effective 2024-01-01 to 2026-12-30, openFDA snapshot 2026-12-30) carry the 'up to 10%' penicillin cross-hypersensitivity sentence, but the split is by ingredient template: 9/19 ingredients at 100% of documents, 2 partial, 8 at 0% with hypersensitivity caution retained and no number; no document states an alternative figure and none is silent. Dissimilar/unique-R1 carriers 119/121 documents (original-packager 54/56); identical-R1 aminocephalosporins 190/190, where the critique is the undifferentiated 'history of' framing, not the number alone. Documents, not drugs, prescriptions, or patients (cephalexin alone 140/388 documents); presence is not proof of regulatory error or noncompliance, absence of the number with caution retained is not a safety gap; zeros are 2024-floor-bound (older cefuroxime/ceftriaxone documents carry the figure). Not clinical guidance.
 
 ```bibtex
 @misc{patil2026_cephalosporin_10pct_persistence,
   author       = {Patil, Tanmay},
   title        = {Persistence of the 'up to 10%' penicillin cross-hypersensitivity figure in US cephalosporin label documents [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
-  howpublished = {Biology Research Records, GitHub repository (cephalosporin-10pct-persistence/), version v0.39.0 (cite the commit you read)},
+  howpublished = {Biology Research Records, GitHub repository (cephalosporin-10pct-persistence/), version v0.40.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. 312/388 US prescription cephalosporin label documents (SPLs effective 2024-01-01 to 2026-12-30, openFDA snapshot 2026-12-30) carry the 'up to 10%' penicillin cross-hypersensitivity sentence, but the split is by ingredient template: 9/19 ingredients at 100% of documents, 2 partial, 8 at 0% with hypersensitivity caution retained and no number; no document states an alternative figure and none is silent. Dissimilar/unique-R1 carriers 119/121 documents (original-packager 54/56); identical-R1 aminocephalosporins 190/190, where the critique is the undifferentiated 'history of' framing, not the number alone. Documents, not drugs, prescriptions, or patients (cephalexin alone 140/388 documents); presence is not proof of regulatory error or noncompliance, absence of the number with caution retained is not a safety gap; zeros are 2024-floor-bound (older cefuroxime/ceftriaxone documents carry the figure). Not clinical guidance.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/cephalosporin-10pct-persistence}
 }
@@ -1452,15 +1452,32 @@ Plain text:
 
 ### `falls-increased-risk-pool` — Preliminary
 
-> Patil, T. (2026). Falls increased risk in BRFSS: adding mobility difficulty to fall history raises the age 65+ pool 1.53x (2023; 1.51x in 2020) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`falls-increased-risk-pool/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.39.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Common complete-case denominator; 2023 KY/PA absent, counts not US totals; STEADI two-item proxy not a bound; 2020 CI crosses 1.5.
+> Patil, T. (2026). Falls increased risk in BRFSS: adding mobility difficulty to fall history raises the age 65+ pool 1.53x (2023; 1.51x in 2020) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`falls-increased-risk-pool/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.40.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Common complete-case denominator; 2023 KY/PA absent, counts not US totals; STEADI two-item proxy not a bound; 2020 CI crosses 1.5.
 
 ```bibtex
 @misc{patil2026_falls_increased_risk_pool,
   author = {Patil, Tanmay},
   title = {Falls increased risk in BRFSS: adding mobility difficulty to fall history raises the age 65+ pool 1.53x (2023; 1.51x in 2020) [Preliminary, not peer-reviewed; AI-assisted]},
   year = {2026},
-  howpublished = {Biology Research Records, GitHub repository (falls-increased-risk-pool/), version v0.39.0 (cite the commit you read)},
+  howpublished = {Biology Research Records, GitHub repository (falls-increased-risk-pool/), version v0.40.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Also: Common complete-case denominator; 2023 KY/PA absent, counts not US totals; STEADI two-item proxy not a bound; 2020 CI crosses 1.5.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/falls-increased-risk-pool}
+}
+```
+
+### `alzheimer-bbm-gate` — Preliminary
+
+Plain text:
+
+> Patil, T. (2026). Alzheimer blood-biomarker coverage gate: confirmatory mandate 0/20, broad-conditional 1/20, narrow single-assay 10/20, investigational incl. 2 partial-named 9/20 era-current payer documents accessed 2026-12-30 (documents and 7 template families are not covered lives; investigational is not a denial rate) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil)] (`alzheimer-bbm-gate/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Preliminary dated census quantifying payer-document divergence; documents/families not covered lives, investigational not a denial rate, enrollment-proxy sensitivity only. AI-assisted, not peer reviewed.
+
+```bibtex
+@misc{patil2026_alzheimer_bbm_gate,
+  author = {Patil, Tanmay},
+  title = {Alzheimer blood-biomarker coverage gate: confirmatory mandate 0/20, broad-conditional 1/20, narrow single-assay 10/20, investigational incl. 2 partial-named 9/20 era-current payer documents accessed 2026-12-30 (documents and 7 template families are not covered lives; investigational is not a denial rate) [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (alzheimer-bbm-gate/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Preliminary dated census quantifying payer-document divergence; documents/families not covered lives, investigational not a denial rate, enrollment-proxy sensitivity only. AI-assisted, not peer reviewed.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/alzheimer-bbm-gate}
 }
 ```
