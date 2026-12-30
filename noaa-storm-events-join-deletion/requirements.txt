@@ -1,0 +1,3 @@
+# Python >= 3.9. pandas is required for code/analyze.py;
+# code/make_figure.py is standard-library only.
+pandas

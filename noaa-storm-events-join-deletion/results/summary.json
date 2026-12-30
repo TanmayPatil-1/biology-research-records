@@ -1,0 +1,49 @@
+{
+  "status": "Preliminary",
+  "date": "2026-12-30",
+  "sampled_years": [
+    1996,
+    2000,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2015,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "pooled_2007plus_sampled": {
+    "years": 13,
+    "deaths": 12174,
+    "deaths_retained": 2602,
+    "deaths_retained_share": 0.2137,
+    "injuries": 35968,
+    "injuries_retained": 12153,
+    "injuries_retained_share": 0.3379,
+    "heat_deaths": 4165,
+    "heat_death_share": 0.3421,
+    "fat_join_factor_median": 6.43,
+    "deaths_summed_after_inner_join_share": 0.64
+  },
+  "y2024": {
+    "deaths": 1141,
+    "deaths_retained": 110,
+    "deaths_retained_share": 0.0964,
+    "injuries": 1840,
+    "injuries_retained_share": 0.231,
+    "heat_deaths": 472,
+    "double_merge_flash_flood": 826,
+    "double_merge_tornado": 137,
+    "double_merge_flood": 174,
+    "deaths_summed_after_inner_join": 370,
+    "deaths_summed_after_inner_join_share": 0.324
+  }
+}

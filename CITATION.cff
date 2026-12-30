@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 106 Preliminary).
-# Version v0.66.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 107 Preliminary).
+# Version v0.67.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 106 are Preliminary (single-reading-abi
+  16 records are Settled and 107 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 106 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 107 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  122 records (121 analyses and one synthesis, draw-time-labels; 16 Settled, 106 Preliminary) by Tanmay
+  123 records (122 analyses and one synthesis, draw-time-labels; 16 Settled, 107 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 122 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 123 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.66.0"
+version: "v0.67.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -993,3 +993,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/vaccine-syncope-observation"
     abstract: "Preliminary, December 30, 2026, version v0.66.0. Three-document divergence, Preliminary, US only, 2026-12-30 snapshot: marketed-sensitivity label documents named syncope 55/72 (47 warnings-template, 8 postmarketing-only) but timed 15-minute observation instruction 1/72 (Gardasil 9, FDA-requested Merck text 2009); 54/55 named without timed, most carrying untimed 'procedures should be in place' template (10 labeler names — template effective-n, not independent omissions). Adolescent platform 9/9 named, 1/9 timed; broad youth sensitivity 27/29, 1/29. Current VISs 28/34 faint-named, 0/34 timed (present through 2018 editions, absent 2019 onward checked). Immunize.org standing-order templates checked 8/8 carry timed sentence verbatim. ACIP 'should consider' external standard, CDC guidance quoted separately, no generally applicable FDA mandate found; absence is not noncompliance or harm; documents are not practice. Independent rerun MATCH; attacker 20/30 after evidenced flip conditions (documents-only ceiling). No first/discovery claim; 2009 only-HPV-label prior art credited."
+  - type: generic
+    title: "NOAA Storm Events — an inner join to the locations file deletes most recorded deaths (sampled years 2007–2025) (noaa-storm-events-join-deletion/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/noaa-storm-events-join-deletion"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.67.0. Also: See also the grain/join records grouped in Theme 3 of themes.md."
