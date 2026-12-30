@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 31 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 15 are Preliminary.** Settled means a record has met everything that
+> **16 of 32 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 16 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 31 records with one-line findings](#records), or the
+- Browse [all 32 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-31 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+32 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -273,6 +273,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[sleep-instrument-uptake](sleep-instrument-uptake/)** — **Preliminary** · NHANES 2005–18 + 24-paper uptake sample
   Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 
+- **[cotinine-pool-composition](cotinine-pool-composition/)** — **Preliminary** · NHANES 2007–23
+  Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -393,7 +396,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 31 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 14 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 32 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 14 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -523,7 +526,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 31 records (16 Settled, 15 Preliminary);
+They group, explain, or collect the same 32 records (16 Settled, 16 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -535,7 +538,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 31 records for different readers.
+  through the 32 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -676,7 +679,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 31 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 32 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -708,6 +711,7 @@ are under Records above):
 - [urine-creatinine-correction-uptake — detail on this page](#urine-creatinine-correction-uptake)
 - [youth-acr-confirmation — detail on this page](#youth-acr-confirmation)
 - [qt-torsade-monitoring-language — detail on this page](#qt-torsade-monitoring-language) ·
+- [cotinine-pool-composition — detail on this page](#cotinine-pool-composition) ·
 - [sleep-instrument-uptake — detail on this page](#sleep-instrument-uptake)
 
 <a id="draw-time-labels"></a>
@@ -1197,6 +1201,12 @@ healthy young cohort; 12-lead adjudication pending.
 
 [sleep-instrument-uptake](sleep-instrument-uptake/) — *Preliminary.* Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence. Independent rerun + claims/accessibility/attacker audits recorded at publish; record-specific Settled gates named in package remain open.
 
+<a id="cotinine-pool-composition"></a>
+
+### cotinine-pool-composition — Preliminary
+
+[cotinine-pool-composition](cotinine-pool-composition/) — *Preliminary.* Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text. Independent rerun + claims/accessibility/attacker audits recorded at publish; record-specific Settled gates named in package remain open.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1219,7 +1229,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 31 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 32 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
@@ -1512,6 +1522,8 @@ Why the remaining records are Preliminary today (Settled records keep their limi
   logged. No efficacy verdict either direction.
 
 - **sleep-instrument-uptake** — explicitly Preliminary. Independent rerun exact, claims/novelty/accessibility/attacker audits recorded at publish; Settled gates in package remain open.
+
+- **cotinine-pool-composition** — explicitly Preliminary. Independent rerun exact, claims/novelty/accessibility/attacker audits recorded at publish; Settled gates in package remain open.
 
 ## AI-use disclosure
 

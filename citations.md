@@ -686,6 +686,6 @@ Also: cite NHANES/CDC-NCHS and prior underdetection work (Chu 2023; Tio et al. J
 }
 ```
 
-### sleep-instrument-uptake
+### cotinine-pool-composition
 
-Patil, T. (2026). sleep-instrument-uptake [Preliminary, not peer-reviewed; AI-assisted]. Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (`sleep-instrument-uptake/`), version and commit as read. No DOI assigned. Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
+Patil, T. (2026). cotinine-pool-composition [Preliminary, not peer-reviewed; AI-assisted]. Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (`cotinine-pool-composition/`), version and commit as read. No DOI assigned. Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
