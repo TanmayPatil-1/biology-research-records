@@ -1,19 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 54 records (16 Settled, 35 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 55 records (16 Settled, 39 Preliminary)](README.md)
 
 Version v0.14.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Forty-two research records by Tanmay Patil (16 Settled, 35 Preliminary; Settled is not peer review), made with
+Forty-two research records by Tanmay Patil (16 Settled, 39 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled,
-36 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 39 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -491,8 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 54 records appear in at least one path (16 Settled,
-36 Preliminary; Settled is not peer review). None is peer-reviewed
+All 55 records appear in at least one path (16 Settled, 39 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -535,7 +533,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 35 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 39 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -547,7 +545,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 35 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 39 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -600,3 +598,5 @@ public datasets and registries, not clinical guidance.
 - [`brugada-label-revision`](brugada-label-revision/) (Preliminary): 86/287 (30.0%) records labelled control in v1 are labelled case in v2 on waveform/header files independently verified byte-identical across versions (726/726 hashes; 363 records, 359 unique waveforms, deduplicated 85/284 = 29.9%); 93/363 codes changed. Label revision, not diagnostic error or accuracy; "verified" is the depositors' description of v2; joined quantification is the search-bounded addition. Preliminary, not peer reviewed, no priority claim.
 
 - [`nhsn-reporting-regimes`](nhsn-reporting-regimes/) (Preliminary): Headline rate divides reporting-hospitals-only admissions by full jurisdiction population: USA COVID-19 voluntary-period median reporting 34.3% (median rescale uplift +191.6%, a sensitivity scenario) vs 92.8%/90.7% mandated; Nov 2024 boundary (4-week medians) headline 0.77 → 2.35 per 100,000 while admissions/reporting hospital fell 1.64 → 1.48. Quantifies a CDC-flagged caveat, not a discovery; rescale is not a corrected rate. Preliminary, not peer reviewed, no priority claim.
+
+- [`aldosteronism-screening-discordance`](aldosteronism-screening-discordance/) (Preliminary): Preliminary. Diagnosed-only range 13.3% [10.4-16.1] to 51.1% [48.6-53.5] after OSA symptom proxy; 71.6% outside Class 1 alone; upper bounds (adrenal/family-history unobservable); gate flag is not a screening recommendation.

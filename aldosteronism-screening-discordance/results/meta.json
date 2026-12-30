@@ -1,0 +1,17 @@
+{
+  "source": "NHANES 2017-Mar 2020 pre-pandemic public-use files",
+  "files": {
+    "P_DEMO": 15560,
+    "P_BPQ": 10195,
+    "P_BPXO": 11656,
+    "P_BIOPRO": 10409,
+    "P_RXQ_RX": 32962,
+    "P_SLQ": 10195
+  },
+  "adults_in_design_frame": 9693,
+  "strata": 24,
+  "psus": 49,
+  "design_df": 25,
+  "weight": "WTMECPRP",
+  "note": "Aggregate outputs only; no participant-level data."
+}
