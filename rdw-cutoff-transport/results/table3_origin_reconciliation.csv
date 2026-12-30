@@ -1,0 +1,5 @@
+step,n,cases
+adults>=20,4808,556
+"+ RDW, creatinine, UACR present",4167,555
++ case-or-control only (paper definition),3935,555
++ complete paper covariates,3710,516

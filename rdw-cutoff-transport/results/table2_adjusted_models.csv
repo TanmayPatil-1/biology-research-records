@@ -1,0 +1,4 @@
+label,n,cases,auc_score_only,auc_covariates_only,auc_covariates_plus_score,delta_auc,adj_OR_per_unit,adj_OR_lo,adj_OR_hi
+"origin 2003-04, paper covariates, case-vs-control",3710,516,0.6315,0.7786,0.7837,0.0052,1.186,1.093,1.286
+"origin 2003-04, age/sex/BMI, case-vs-control",3877,543,0.6348,0.7559,0.7636,0.0077,1.22,1.13,1.316
+"modern pooled, age/sex/BMI/diabetes, screening",14908,1839,0.6007,0.7105,0.7156,0.0051,1.112,1.075,1.151

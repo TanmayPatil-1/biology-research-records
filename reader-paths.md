@@ -1,11 +1,11 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 37 records (16 Settled, 21 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 38 records (16 Settled, 22 Preliminary)](README.md)
 
 Version v0.4.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Thirty-five research records by Tanmay Patil (16 Settled, 21 Preliminary; Settled is not peer review), made with
+Thirty-five research records by Tanmay Patil (16 Settled, 22 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -529,7 +529,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 21 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 22 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -541,7 +541,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 21 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 22 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -566,3 +566,5 @@ public datasets and registries, not clinical guidance.
 - [`nonsystematic-ae`](nonsystematic-ae/) (Preliminary): registry harms-reporting structure — typed-denominator prevalence, descriptive contrast only.
 
 - [pfas-nasem-tiers](pfas-nasem-tiers/) — Preliminary. NASEM summed-PFAS tiers, adults ≥20: ≥20 ng/mL 9.3%→2.6%, <2 2.1%→9.2%, middle ~88% both cycles; median 8.67→5.57 ng/mL. Fill-dependent low tier; no causal claim.
+
+- [rdw-cutoff-transport](rdw-cutoff-transport/) — Preliminary. Claimed RDW>12.7% AUC 0.86 fails: origin AUC 0.633 sens 56.4% spec 64.7%; modern AUC 0.600 sens 91.8% spec 12.8% flagged 87.8%.
