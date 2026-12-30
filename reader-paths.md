@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 56 records (16 Settled, 40 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 57 records (16 Settled, 41 Preliminary)](README.md)
 
-Version v0.14.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.15.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Fifty-six research records by Tanmay Patil (16 Settled, 40 Preliminary; Settled is not peer review), made with
+Fifty-six research records by Tanmay Patil (16 Settled, 41 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 40 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 41 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 56 records appear in at least one path (16 Settled, 40 Preliminary; Settled is not peer review). None is peer-reviewed
+All 57 records appear in at least one path (16 Settled, 41 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -533,7 +533,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 40 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 41 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -545,7 +545,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 40 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 41 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -602,3 +602,5 @@ public datasets and registries, not clinical guidance.
 - [`aldosteronism-screening-discordance`](aldosteronism-screening-discordance/) (Preliminary): Preliminary. Diagnosed-only range 13.3% [10.4-16.1] to 51.1% [48.6-53.5] after OSA symptom proxy; 71.6% outside Class 1 alone; upper bounds (adrenal/family-history unobservable); gate flag is not a screening recommendation.
 
 - [`lung-screening-heaping`](lung-screening-heaping/) (Preliminary): Preliminary. Exactly 20/day 28.0% NHANES 2013-18 / 29.8% BRFSS vs ~0% neighbours; exact-15 quitters 5.8% of eligible; fragile band 18.8%/21.9%/17.3% pooled (bar failure disclosed); flips are perturbation sensitivity; ACS count already published.
+
+- [`mandated-excipient-warnings`](mandated-excipient-warnings/) (Preliminary): mandated excipient warnings — tartrazine SPL-genuine absence 17/110 (15.5%) vs sulfite route-present 6/245 (2.4%), phenylalanine placement contrast 2/171 absent anywhere. Documents, not drugs; SPL absence is not proof of regulatory error.
