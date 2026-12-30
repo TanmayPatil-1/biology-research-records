@@ -4,7 +4,7 @@ Version v0.24.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 20
 
 ## Plain-language summary
 
-67 research records — 62 analyses and one synthesis of
+72 research records — 71 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 71 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 55 are Preliminary.** Settled means a record has met everything that
+> **16 of 72 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 56 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 70 of the 71 records carry a `CHANGELOG.md` recording fixes and
+> 71 of the 72 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -50,8 +50,8 @@ limits.
 
 ## Start here
 
-New here? Pick a route — every route leads to the same 56
-records (16 Settled, 55 Preliminary; not peer-reviewed, not clinical guidance;
+New here? Pick a route — every route leads to the same 72
+records (16 Settled, 56 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 71 records with one-line findings](#records), or the
+- Browse [all 72 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-71 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 55 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+72 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 56 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -433,6 +433,8 @@ the full controls battery behind the bundle's nulls panel and should be
 cited alongside any session record when selection is at issue.
 
 
+- **[monofilament-one-site-share](monofilament-one-site-share/)** — **Preliminary** · NHANES 1999–2004 age ≥40: ≥1-site insensate 13.15% vs ≥2 sites 6.20% (2.12×); exactly-1-site is 52.89% (SE 1.80; 95% CI 49.4–56.4%, includes 50%) of positives — about half, not a proven majority. Census: 30/34 plain stated ≥1 primary (32/34 incl. bilateral/implied), ≥2 sensitivity 1/34, one coder, second coder owed. No gold standard; exactly-1 is intermediate, not noise.
+
 ### boxed-warning-discordance-decomposition — Preliminary
 
 [boxed-warning-discordance-decomposition](boxed-warning-discordance-decomposition/) — *Preliminary.*
@@ -559,7 +561,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 71 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 72 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -688,7 +690,8 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 71 records (16 Settled, 55 Preliminary);
+They group, explain, or collect the same 72
+records (16 Settled, 56 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -708,7 +711,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 55 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 56 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -841,7 +844,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 71 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 72 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -875,6 +878,7 @@ are under Records above):
 - [qt-torsade-monitoring-language — detail on this page](#qt-torsade-monitoring-language) ·
 - [cotinine-pool-composition — detail on this page](#cotinine-pool-composition) ·
 - [sleep-instrument-uptake — detail on this page](#sleep-instrument-uptake)
+- [monofilament-one-site-share — detail on this page](#monofilament-one-site-share)
 
 <a id="draw-time-labels"></a>
 
@@ -1564,6 +1568,12 @@ substance-set keys vs 38.8% of label documents; validation-adjusted
 
 [ctgov-denominator-exceeds-started](ctgov-denominator-exceeds-started/) — *Preliminary.* ClinicalTrials.gov API v2 census (HasResults, PARALLEL, results 2008–2026; frame 44,929, eligible 38,080): first-primary analyzed summed over groups >1.05× started in 1,015 (2.67%), >2× in 228 (0.60%), median excess ratio 1.89; 801 (2.10%) remain after excluding overlap-titled groups (rerun-corrected from 799). All excess units labelled "Participants". Hand-coded taxonomy n=80, second-coded 92.5% category agreement: overlapping 36%, anatomical 20%, screened 14%, repeated/reader 14%, per-regimen 10–15%, unexplained 2–6%. Parallel single-period only, first primary only, era/sponsor unadjusted. Excess ≠ error or non-compliance; claim is about naive structured reuse. Independent fresh census rerun exact; search-bounded novelty, no priority claim.
 
+<a id="monofilament-one-site-share"></a>
+
+### monofilament-one-site-share — Preliminary
+
+[monofilament-one-site-share](monofilament-one-site-share/) — *Preliminary.* NHANES 1999–2004 age ≥40: ≥1-site insensate 13.15% vs ≥2 sites 6.20% (2.12×); exactly-1-site is 52.89% (SE 1.80; 95% CI 49.4–56.4%, includes 50%) of positives — about half, not a proven majority. Census: 30/34 plain stated ≥1 primary (32/34 incl. bilateral/implied), ≥2 sensitivity 1/34, one coder, second coder owed. No gold standard; exactly-1 is intermediate, not noise.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1582,11 +1592,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 70 of the 71 records carry a `CHANGELOG.md` recording fixes
+  by record: 71 of the 72 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 71 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 72 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1603,7 +1613,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 69 records does not).
+  does not have one yet (currently 1 of the 72 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.

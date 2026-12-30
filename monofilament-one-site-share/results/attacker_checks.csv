@@ -1,0 +1,48 @@
+check,group,estimate,se,ci_lo,ci_hi,n,note
+age_standardised_ge1_pct,1999-2000,14.227736540349161,0.718544320261282,,,2469,std=pooled both-valid age-group shares; SE approx (independent age cells)
+age_standardised_ge2_pct,1999-2000,6.511257001465303,0.6823892550549897,,,2469,std=pooled both-valid age-group shares; SE approx (independent age cells)
+age_standardised_ge1_pct,2001-2002,10.94260752178867,0.8486503120835622,,,2735,std=pooled both-valid age-group shares; SE approx (independent age cells)
+age_standardised_ge2_pct,2001-2002,4.837285668271994,0.5678830765511695,,,2735,std=pooled both-valid age-group shares; SE approx (independent age cells)
+age_standardised_ge1_pct,2003-2004,14.259411392530978,0.7470841209459959,,,2635,std=pooled both-valid age-group shares; SE approx (independent age cells)
+age_standardised_ge2_pct,2003-2004,7.189203087193164,0.5160482538289095,,,2635,std=pooled both-valid age-group shares; SE approx (independent age cells)
+left_minus_right_any_insensate_pp,pooled,1.5948941403777634,0.3820015154655715,,,7839,
+left_minus_right_any_insensate_pp,1999-2000,1.554776772448039,0.9263133311029477,,,2469,
+left_minus_right_any_insensate_pp,2001-2002,1.2720042585598188,0.45779552320032924,,,2735,
+left_minus_right_any_insensate_pp,2003-2004,1.9364318767151796,0.5616293406668248,,,2635,
+symptom_numb_feet_pct,sites=0,8.44199967555586,0.4592015101523794,,,6477,unadjusted; subset-linearised SE
+symptom_numb_feet_pct,sites=1,11.624171051673436,1.2602956678690123,,,695,unadjusted; subset-linearised SE
+symptom_numb_feet_pct,sites=2,24.894976266731465,2.5913864361611827,,,268,unadjusted; subset-linearised SE
+symptom_numb_feet_pct,sites=3+,36.12932265733663,2.953318714854561,,,395,unadjusted; subset-linearised SE
+symptom_pain_feet_pct,sites=0,9.500687246281315,0.5417719422784907,,,6474,unadjusted; subset-linearised SE
+symptom_pain_feet_pct,sites=1,14.198983779528952,1.5371068838118047,,,693,unadjusted; subset-linearised SE
+symptom_pain_feet_pct,sites=2,18.877377606892285,3.21737886066805,,,269,unadjusted; subset-linearised SE
+symptom_pain_feet_pct,sites=3+,31.048695274684984,3.1988671888279447,,,395,unadjusted; subset-linearised SE
+symptom_anysymp_pct,sites=0,12.452244511532035,0.6560637814902566,,,6474,unadjusted; subset-linearised SE
+symptom_anysymp_pct,sites=1,18.669394668838255,1.7753707130476284,,,693,unadjusted; subset-linearised SE
+symptom_anysymp_pct,sites=2,27.318067517675505,2.6913399427399085,,,268,unadjusted; subset-linearised SE
+symptom_anysymp_pct,sites=3+,43.5991302709412,3.538613863577304,,,395,unadjusted; subset-linearised SE
+symptom_ulcer_pct,sites=0,2.5325375312233236,0.2126256516298542,,,6476,unadjusted; subset-linearised SE
+symptom_ulcer_pct,sites=1,3.8225058048731615,1.325089573272897,,,695,unadjusted; subset-linearised SE
+symptom_ulcer_pct,sites=2,2.956870893751518,0.8352907203794079,,,268,unadjusted; subset-linearised SE
+symptom_ulcer_pct,sites=3+,9.640056288888957,1.8356978198401621,,,395,unadjusted; subset-linearised SE
+adjusted_or_numb_feet,exactly1_vs_0,1.315997631224747,0.13881176298746292,1.0025271653775134,1.727484127312397,7646,adj age/sex/race/diabetes/cycle; se is SE of log OR
+adjusted_or_numb_feet,ge2_vs_0,4.3508283737739655,0.10802529462012511,3.520618485446131,5.376813084487866,7646,adj age/sex/race/diabetes/cycle; se is SE of log OR
+adjusted_or_ulcer,exactly1_vs_0,1.2892624885217554,0.37937719370464734,0.6129272926694115,2.7119003904527266,7645,adj age/sex/race/diabetes/cycle; se is SE of log OR
+adjusted_or_ulcer,ge2_vs_0,1.9339137913961502,0.2541899832803439,1.1750767369682695,3.182790055227877,7645,adj age/sex/race/diabetes/cycle; se is SE of log OR
+diabetes_category_pr_ge1,prediabetes,1.1589370272672512,0.09922917973141414,0.9541007901423428,1.407749628810883,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge1,undiagnosed,1.367162140419318,0.20175072523408874,0.9206325780789357,2.0302695806140267,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge1,diagnosed,1.9611638178437154,0.08528885409914824,1.6592603447226237,2.317998819565772,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge2,prediabetes,1.2831146728842096,0.11543170206904466,1.0233118961189098,1.60887728366586,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge2,undiagnosed,1.6089808849122544,0.204467941382431,1.077715823020941,2.402135546972217,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge2,diagnosed,2.7278656835588584,0.1120964027701046,2.189800739386949,3.398140777695267,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge3,prediabetes,1.3794831587908178,0.16476117104216415,0.998777758706085,1.905302524810717,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge3,undiagnosed,1.8778492675463194,0.24417707949840126,1.1636248918656094,3.0304592968706574,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+diabetes_category_pr_ge3,diagnosed,3.464143643018624,0.13182697275942346,2.6753617119202797,4.485483636099794,7652,vs normoglycemia; linear age; non-identical to Katon et al. sample/model; se is SE of log PR
+exact1_share_pct,pooled both-valid,52.88777141500892,1.7994692682654312,49.36081164920868,56.41473118080916,1359,95% CI includes 50%
+exact1_share_ipw_pct,cell-IPW to eligible,52.27523689025417,1.774249090198165,,,1359,cells age-group x sex x diabetes status (unknown own cell)
+ipw_ge1_pct,cell-IPW to eligible,13.408155774796116,0.49144232623929723,,,7839,
+ipw_ge2_pct,cell-IPW to eligible,6.399010580907152,0.3702350857690953,,,7839,
+exact1_share_left_artifact_max_bound_pct,entire L-R excess removed,46.385532663737294,,,,,"maximal bound; L-R excess 1.59pp assumed all artifact, all exactly-1"
+exact1_share_left_artifact_half_bound_pct,half L-R excess removed,49.846522463454086,,,,,"half the L-R excess assumed artifact, all exactly-1"
+missingness_tipping_point_pp_of_eligible,multi-site positives among missing,0.6745548267852861,,,,,with zero exactly-1 among missing; share falls to 50% at this value
+first_trial_only_ge1_pct,pooled both-valid,27.05437922605049,0.8105256384918926,,,7839,"site counted insensate on first trial alone, ignoring 2-of-3 retest rule"

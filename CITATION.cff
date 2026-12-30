@@ -1,4 +1,4 @@
-# CITATION.cff for Biology Research Records (16 Settled, 53 Preliminary).
+# CITATION.cff for Biology Research Records (16 Settled, 56 Preliminary).
 # Version v0.23.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 53 are Preliminary (single-reading-abi
+  16 records are Settled and 56 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,18 +28,18 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 53 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 56 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  56 digital research records (61 analyses and one
-  synthesis, draw-time-labels; 16 Settled, 53 Preliminary) by Tanmay
+  72 digital research records (71 analyses and one
+  synthesis, draw-time-labels; 16 Settled, 56 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 69 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 72 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
@@ -585,3 +585,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lactation-evidence-ladder"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.23.0. Also: Snapshot 2026-12-29; conditional on lactation-mentioning harmonized Rx labels; sole AI blinded coder; not safety/compliance/exposure-weighted."
+  - type: generic
+    title: "About half of NHANES monofilament positives are positive at exactly one site — definition choice doubles the label (1999–2004) (monofilament-one-site-share/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/monofilament-one-site-share"
+    abstract: "Preliminary, December 30, 2026. NHANES 1999–2004 age ≥40: ≥1-site insensate 13.15% vs ≥2 sites 6.20% (2.12×); exactly-1-site is 52.89% (SE 1.80; 95% CI 49.4–56.4%, includes 50%) of positives — about half, not a proven majority. Census: 30/34 plain stated ≥1 primary (32/34 incl. bilateral/implied), ≥2 sensitivity 1/34, one coder, second coder owed. No gold standard; exactly-1 is intermediate, not noise."

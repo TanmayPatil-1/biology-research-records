@@ -1,0 +1,39 @@
+year,pmid,doi,title,primary_definition_stated,stricter_reported,note,source,in_primary_census
+2026,43041941,10.12669/pjms.42.10.19711,Glycemic control modifies the association between systemic inflammatory indices and diabetic neuropathy: Evidence from NHANES.,>=1,none,,fulltext,yes
+2026,42769076,10.3389/fendo.2026.1948081,"Systemic immune-inflammation index is associated with diabetic peripheral neuropathy: evidence from NHANES, an external clinical cohort, and exploratory human nerve gene-expression analysis.",>=1,none,,fulltext,yes
+2026,42708860,10.1002/dmrr.70221,Long-Term Mortality in Diabetic Foot Disease is Higher Than That of Overall Cancer: Results From Three International Cohorts.,>=1,none,,fulltext,yes
+2025,40234951,10.1186/s41043-025-00864-9,"Association between life's simple 7 and peripheral neuropathy among U.S. adults, a cross-sectional study.",>=1,none,stated: no insensate areas OR not enough information coded no PN (missing-as-negative),fulltext,yes
+2025,39931236,10.3389/fendo.2025.1515212,The correlation between high-sensitivity cardiac troponin levels in diabetic patients' serum and lower limb lesions: based on NHANES data.,>=1 on each foot (stated),none,stated bilateral wording; stated may not equal done,fulltext,yes
+2025,40669028,10.1212/wnl.0000000000213851,Racial and Ethnic Differences in Peripheral Neuropathy Risk Factors Among United States Adults.,>=1,none,,fulltext,yes
+2023,38001545,10.1186/s41043-023-00475-2,Association between interleg systolic blood pressure difference and apparent peripheral neuropathy in US adults with diabetes: a cross-sectional study.,>=1,none,,fulltext,yes
+2023,37286578,10.1038/s41598-023-35934-7,Association of reproductive factors and exogenous hormone use with distal sensory polyneuropathy among postmenopausal women in the United States: results from 1999 to 2004 NHANES.,>=1,none,,fulltext,yes
+2021,34011128,10.1097/md.0000000000026071,Relationship between peripheral neuropathy and cognitive performance in the elderly population.,count (worse foot),count/severity,"number of insensate areas, worse foot; no binary primary",fulltext,yes
+2023,36576797,10.1089/bfm.2022.0228,Association Between Breastfeeding and Reduced Distal Sensory Polyneuropathy in Postmenopausal Women Aged 40-70 Years: Analysis of Data from the 1999-2004 National Health and Nutrition Examination Survey.,>=1,none,,fulltext,yes
+2024,38751792,10.1159/000535481,Peripheral Neuropathy Associated with Higher Mortality in Population with Chronic Kidney Disease: National Health and Nutrition Examination Surveys.,>=1,none,,fulltext,yes
+2023,37002268,10.1038/s41598-023-32115-4,"Association between nonalcoholic fatty liver disease and peripheral neuropathy in US population, a cross-sectional study.",>=1,none,,fulltext,yes
+2021,34580377,10.1038/s41598-021-98565-w,Prevalence of peripheral neuropathy defined by monofilament insensitivity in middle-aged and older adults in two US cohorts.,>=1,none,,fulltext,yes
+2023,36345076,10.1093/aje/kwac195,Peripheral Neuropathy and Vision and Hearing Impairment in US Adults With and Without Diabetes.,>=1,none,,fulltext,yes
+2023,37317848,10.1161/atvbaha.122.318774,Associations of Cardiac Biomarkers With Peripheral Artery Disease and Peripheral Neuropathy in US Adults Without Prevalent Cardiovascular Disease.,>=1,none,,fulltext,yes
+2022,35066057,10.1016/j.diabres.2022.109212,Glycated albumin and HbA1c as markers of lower extremity disease inUS adults with and without diabetes.,>=1,none,,fulltext,yes
+2021,33284680,10.7326/m20-1340,Peripheral Neuropathy and All-Cause and Cardiovascular Mortality in U.S. Adults : A Prospective Cohort Study.,>=1,none,,fulltext,yes
+2021,32805230,10.1016/j.amjmed.2020.07.015,Association of Peripheral Neuropathy with Erectile Dysfunction in US Men.,>=1,none,,fulltext,yes
+2023,36675654,10.3390/jcm12020725,Lower Serum Uric Acid Levels May Lower the Incidence of Diabetic Chronic Complications in U.S. Adults Aged 40 and Over.,>=1,none,,fulltext,yes
+2022,35817030,10.2337/dc22-0242,Undiagnosed Diabetes in U.S. Adults: Prevalence and Trends.,">=1 (implied, LED composite)",none,insensate area component of lower-extremity disease,fulltext,yes
+2013,23275365,10.2337/dc12-1102,Peripheral neuropathy defined by monofilament insensitivity and diabetes status: NHANES 1999-2004.,>=1,">=2 sensitivity (stated unchanged, no numbers)",Katon et al.,fulltext,yes
+2012,21726279,10.1111/j.1464-5491.2011.03379.x,Association between vitamin D and diabetic neuropathy in a nationally representative sample: results from 2001-2004 NHANES.,0 vs 4-6 contrast,stricter contrast,analytic monofilament contrast 0 vs 4-6 insensate areas,fulltext,yes
+2013,24225845,10.3390/nu5114462,Vitamin B12 deficiency in relation to functional disabilities.,>=1,none,,fulltext,yes
+2021,33419932,10.2337/dc20-2304,Thirty-Year Trends in Complications in U.S. Adults With Newly Diagnosed Type 2 Diabetes.,>=1,none,,fulltext,yes
+2017,27341325,10.1519/jpt.0000000000000093,Age-Related Imbalance Is Associated With Slower Walking Speed: An Analysis From the National Health and Nutrition Examination Survey.,>=1,none,"severe sensory neuropathy mentioned, threshold not stated in retrieved text",fulltext,yes
+2011,21593304,10.2337/dc10-2150,Peripheral vascular disease and peripheral neuropathy in individuals with cardiometabolic clustering and obesity: National Health and Nutrition Examination Survey 2001-2004.,>=1,none,,fulltext,yes
+2019,30918830,10.15280/jlm.2019.9.1.15,Association of Single and Multiple Medical Conditions with Work Status among Adults in the United States.,>=1,none,,fulltext,yes
+2009,19754990,,"Control of risk factors among people with diagnosed diabetes, by lower extremity disease status.",>=1,none,,fulltext,yes
+2006,17003143,10.1370/afm.577,Evidence of nephropathy and peripheral neuropathy in US adults with undiagnosed diabetes.,>=1,none,,fulltext,yes
+2014,24967220,10.1186/2251-6581-13-63,Association of diabetic peripheral arterial disease and objectively-measured physical activity: NHANES 2003-2004.,>=1,none,,fulltext,yes
+2007,17306411,10.1016/j.diabres.2007.01.005,"Prevalence of lower extremity diseases associated with normal glucose levels, impaired fasting glucose, and diabetes among U.S. adults aged 40 or older.",>=1,none,,abstract,yes
+2010,20097782,10.2337/dc09-1193,Potential mediators of diabetes-related hearing impairment in the U.S. population: National Health and Nutrition Examination Survey 1999-2004.,>=1,none,,fulltext,yes
+2011,21593298,10.2337/dc10-2161,Risk factors for hearing impairment among U.S. adults with diabetes: National Health and Nutrition Examination Survey 1999-2004.,>=1,none,,fulltext,yes
+2008,18647952,10.2337/db08-0668,Association of organochlorine pesticides with peripheral neuropathy in patients with diabetes or impaired fasting glucose.,>=1,none,,fulltext,yes
+2010,20185736,10.2337/dc09-1597,"Association of diabetes, comorbidities, and A1C with functional disability in older adults: results from the National Health and Nutrition Examination Survey (NHANES), 1999-2006.",not codable,excluded from codable denominator,neuropathy comorbidity; threshold not stated in retrieved text,fulltext,yes
+2004,15220233,10.2337/diacare.27.7.1591,Prevalence of lower-extremity disease in the US adult population >=40 years (Gregg et al.),>=1,none,foundational addition,abstract,no-foundational
+2006,16905646,10.1093/aje/kwj281,Peripheral insensate neuropathy--a tall problem for US adults? (Cheng et al.),>=1,none,foundational addition,abstract,no-foundational
+2005,16292250,,Lower extremity disease among persons aged >=40 years (CDC MMWR),>=1,>=3 severe,"foundational addition; PN 12.9%, severe >=3 3.3% (1999-2002)",full text,no-foundational
