@@ -238,6 +238,7 @@ deadline, or no prespecified strength/function outcome at all.
 
 Records in this theme are Settled except where a record's own label says Preliminary; none is peer-reviewed and Settled is not peer review.
 
+- [`dmc-field-validity`](dmc-field-validity/) (Preliminary): the DMC field encodes account conventions (NCI Phase 3 95.9% No vs other-NIH 0/29) and selective non-entry (16.0% missing vs ≤0.23% design); never pooled, not absence in care.
 - [`ipd-unresolved`](ipd-unresolved/) (Preliminary): after completion + posted results, ABSENT 21.5% and UNDECIDED 4.6% (split, never pooled) still have no resolved IPD-sharing statement; not non-compliance or actual sharing.
 - [`nonsystematic-ae`](nonsystematic-ae/) (Preliminary): a filled-in assessment-type field does not mean systematic collection — 24.3% of typed trials (6,533/26,897) label every typed AE row non-systematic; descriptive contrast only, no undercount magnitude.
 **In plain language.** In trial registries, a result can be submitted

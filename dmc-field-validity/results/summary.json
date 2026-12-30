@@ -1,0 +1,1028 @@
+{
+  "status": "Preliminary",
+  "snapshot_utc": "2026-12-30T10:42:04Z",
+  "note": "Census aggregates from worker2 2026-12-30 run; protocol-validation aggregates frozen from worker1 coded n=252. Yes/No/Missing never pooled. Pooled HR-A No% is NOT a headline and is included only as a labelled replication stratum in tables.csv.",
+  "cohorts": {
+    "filter_A": "AREA[StudyType]INTERVENTIONAL AND (AREA[Phase]PHASE1 OR AREA[Phase]PHASE2 OR AREA[Phase]PHASE3 OR AREA[Phase]PHASE4) AND AREA[StartDate]RANGE[2008-01-01,2025-12-31]",
+    "filter_B": "AREA[StudyType]INTERVENTIONAL AND AREA[Phase]NA AND AREA[StartDate]RANGE[2015-01-01,2024-12-31] AND AREA[EnrollmentCount]RANGE[500,MAX]",
+    "fetched_A": 165001,
+    "totalCount_A": 165001,
+    "fetched_B": 10234,
+    "totalCount_B": 10234,
+    "unique_A": 165001,
+    "unique_B": 10234
+  },
+  "headline_field_validity": {
+    "nci_lead_phase3_2015_24": {
+      "stratum": "National Cancer Institute (NCI)",
+      "n": 74,
+      "yes": 3,
+      "no": 71,
+      "missing": 0,
+      "no_pct_nonmissing": 95.95,
+      "no_ci95": [
+        88.75,
+        98.61
+      ],
+      "no_pct_all": 95.95,
+      "missing_pct": 0.0,
+      "yes_pct_nonmissing": 4.05
+    },
+    "other_nih_phase3_2015_24": {
+      "stratum": "otherNIH_P3",
+      "n": 39,
+      "yes": 29,
+      "no": 0,
+      "missing": 10,
+      "no_pct_nonmissing": 0.0,
+      "no_ci95": [
+        0,
+        11.7
+      ],
+      "no_pct_all": 0.0,
+      "missing_pct": 25.64,
+      "yes_pct_nonmissing": 100.0
+    },
+    "nctn_groups_phase3_2015_24": {
+      "Alliance for Clinical Trials in Oncology": {
+        "stratum": "Alliance for Clinical Trials in Oncology",
+        "n": 33,
+        "yes": 26,
+        "no": 7,
+        "missing": 0,
+        "no_pct_nonmissing": 21.21,
+        "no_ci95": [
+          10.68,
+          37.75
+        ],
+        "missing_pct": 0.0
+      },
+      "SWOG": {
+        "stratum": "SWOG",
+        "n": 19,
+        "yes": 17,
+        "no": 2,
+        "missing": 0,
+        "no_pct_nonmissing": 10.53,
+        "no_ci95": [
+          2.94,
+          31.39
+        ],
+        "missing_pct": 0.0
+      },
+      "ECOG-ACRIN": {
+        "stratum": "ECOG-ACRIN",
+        "n": 15,
+        "yes": 6,
+        "no": 9,
+        "missing": 0,
+        "no_pct_nonmissing": 60.0,
+        "no_ci95": [
+          35.75,
+          80.18
+        ],
+        "missing_pct": 0.0
+      },
+      "NRG Oncology": {
+        "stratum": "NRG Oncology",
+        "n": 30,
+        "yes": 13,
+        "no": 17,
+        "missing": 0,
+        "no_pct_nonmissing": 56.67,
+        "no_ci95": [
+          39.2,
+          72.62
+        ],
+        "missing_pct": 0.0
+      },
+      "Children's Oncology Group": {
+        "stratum": "Children's Oncology Group",
+        "n": 19,
+        "yes": 6,
+        "no": 13,
+        "missing": 0,
+        "no_pct_nonmissing": 68.42,
+        "no_ci95": [
+          46.01,
+          84.64
+        ],
+        "missing_pct": 0.0
+      },
+      "Canadian Cancer Trials Group": {
+        "stratum": "Canadian Cancer Trials Group",
+        "n": 13,
+        "yes": 13,
+        "no": 0,
+        "missing": 0,
+        "no_pct_nonmissing": 0.0,
+        "no_ci95": [
+          0,
+          22.81
+        ],
+        "missing_pct": 0.0
+      }
+    },
+    "hra_nctn_name_any_class": {
+      "stratum": "nctn",
+      "n": 36,
+      "yes": 21,
+      "no": 15,
+      "missing": 0,
+      "no_pct_nonmissing": 41.67,
+      "no_ci95": [
+        27.14,
+        57.8
+      ],
+      "missing_pct": 0.0
+    },
+    "comparator_missing_2015_24": {
+      "oversightHasDmc": {
+        "n": 95004,
+        "missing": 15194,
+        "missing_pct": 15.99
+      },
+      "isFdaRegulatedDrug": {
+        "n": 95004,
+        "missing": 14090,
+        "missing_pct": 14.83
+      },
+      "isFdaRegulatedDevice": {
+        "n": 95004,
+        "missing": 14139,
+        "missing_pct": 14.88
+      },
+      "allocation": {
+        "n": 95004,
+        "missing": 144,
+        "missing_pct": 0.15
+      },
+      "masking": {
+        "n": 95004,
+        "missing": 49,
+        "missing_pct": 0.05
+      },
+      "whoMasked_empty": {
+        "n": 95004,
+        "missing": 55264,
+        "missing_pct": 58.17
+      },
+      "interventionModel": {
+        "n": 95004,
+        "missing": 57,
+        "missing_pct": 0.06
+      },
+      "primaryPurpose": {
+        "n": 95004,
+        "missing": 219,
+        "missing_pct": 0.23
+      },
+      "enrollmentCount": {
+        "n": 95004,
+        "missing": 11,
+        "missing_pct": 0.01
+      },
+      "enrollmentType": {
+        "n": 95004,
+        "missing": 13,
+        "missing_pct": 0.01
+      },
+      "primaryOutcome_absent": {
+        "n": 95004,
+        "missing": 1,
+        "missing_pct": 0.0
+      },
+      "ipdSharing": {
+        "n": 95004,
+        "missing": 31376,
+        "missing_pct": 33.03
+      },
+      "oversightModule_absent": {
+        "n": 95004,
+        "missing": 1206,
+        "missing_pct": 1.27
+      }
+    },
+    "module_profile_2015_24": {
+      "label": "rep_all",
+      "n": 95004,
+      "module_absent": 1206,
+      "module_present_dmc_absent": 13988,
+      "dmc_yes": 38682,
+      "dmc_no": 41128,
+      "dmc_present_fda_drug_absent": 12874,
+      "dmc_absent_fda_drug_present": 13978
+    },
+    "selective_nonentry": {
+      "dmc_missing_n": 15194,
+      "dmc_absent_fda_drug_present": 13978,
+      "pct_of_dmc_missing_with_fda_filled": 92.0
+    }
+  },
+  "protocol_validation_frozen": {
+    "n_coded": 252,
+    "strata": {
+      "N-RES": {
+        "n": 95,
+        "codes": {
+          "INDETERMINATE": 74,
+          "CONFIRMED_DSMB": 18,
+          "CONFIRMED_ABSENT": 3
+        },
+        "determinate_share_pct": 22.1,
+        "confirmed_dsmb_share_of_all_wilson": [
+          18.9,
+          12.3,
+          28.0
+        ]
+      },
+      "N-NIH": {
+        "n": 33,
+        "codes": {
+          "INDETERMINATE": 21,
+          "CONFIRMED_DSMB": 12
+        },
+        "determinate_share_pct": 36.4,
+        "confirmed_dsmb_share_of_all_wilson": [
+          36.4,
+          22.2,
+          53.4
+        ]
+      },
+      "Y": {
+        "n": 64,
+        "codes": {
+          "CONFIRMED_DSMB": 41,
+          "INDETERMINATE": 23
+        },
+        "determinate_share_pct": 64.1,
+        "confirmed_dsmb_share_of_all_wilson": [
+          64.1,
+          51.8,
+          74.7
+        ]
+      },
+      "M": {
+        "n": 60,
+        "codes": {
+          "CONFIRMED_DSMB": 24,
+          "INDETERMINATE": 36
+        },
+        "determinate_share_pct": 40.0,
+        "confirmed_dsmb_share_of_all_wilson": [
+          40.0,
+          28.6,
+          52.6
+        ]
+      }
+    },
+    "corrected_residual_pct": {
+      "raw": 9.79,
+      "using_lower_bound_false_no": 7.94,
+      "using_determinate_false_no": 1.4,
+      "using_upper_bound_false_no": 0.31,
+      "false_no_lower_pct": 18.9,
+      "false_no_determinate_pct": 85.7,
+      "false_no_upper_pct": 96.8
+    },
+    "depth_scenarios_pct": {
+      "lower_bound_only": {
+        "false_no_pct": 18.9,
+        "corrected_residual_pct": 7.94
+      },
+      "detection_overall": {
+        "false_no_pct": 29.6,
+        "corrected_residual_pct": 6.89
+      },
+      "detection_depth_stratified": {
+        "false_no_pct": 46.7,
+        "corrected_residual_pct": 5.22
+      },
+      "deep_only_confirmed_share": {
+        "false_no_pct": 21.3,
+        "corrected_residual_pct": 7.7
+      }
+    },
+    "nci_policy_covered": "33/33 group-affiliated (audited wording; policy-covered not claimed without per-group citations)"
+  },
+  "secondary_residual": {
+    "hra_excl_nih_network_raw": {
+      "stratum": "HR-A_excl_NIH_NETWORK",
+      "n": 1078,
+      "yes": 875,
+      "no": 95,
+      "missing": 108,
+      "no_pct_nonmissing": 9.79,
+      "no_ci95": [
+        8.08,
+        11.83
+      ],
+      "no_pct_all": 8.81,
+      "missing_pct": 10.02,
+      "yes_pct_nonmissing": 90.21
+    },
+    "hra_excl_nci_nctn_name_raw": {
+      "stratum": "excl_nci_nctn",
+      "n": 1079,
+      "yes": 881,
+      "no": 88,
+      "missing": 110,
+      "no_pct_nonmissing": 9.08,
+      "no_ci95": [
+        7.43,
+        11.06
+      ],
+      "missing_pct": 10.19
+    },
+    "corrected_range_pct": [
+      5.2,
+      7.2
+    ],
+    "label": "secondary, qualified; raw 9.79% is not true absence",
+    "mature_multisite": {
+      "ge50_sites_excl": {
+        "stratum": "HR-multi>=50_excl_NIH_NETWORK",
+        "n": 631,
+        "yes": 575,
+        "no": 16,
+        "missing": 40,
+        "no_pct_nonmissing": 2.71,
+        "no_ci95": [
+          1.67,
+          4.35
+        ],
+        "no_pct_all": 2.54,
+        "missing_pct": 6.34,
+        "yes_pct_nonmissing": 97.29
+      },
+      "completed_results_excl": {
+        "stratum": "comp_results",
+        "n": 228,
+        "yes": 201,
+        "no": 6,
+        "missing": 21,
+        "no_pct_nonmissing": 2.9,
+        "no_ci95": [
+          1.34,
+          6.18
+        ],
+        "missing_pct": 9.21
+      },
+      "hardest_masked_ge1000_ge50_excl": {
+        "stratum": "HR-A_hardest_masked>=1000>=50sites_exclNIHNET",
+        "n": 145,
+        "yes": 137,
+        "no": 3,
+        "missing": 5,
+        "no_pct_nonmissing": 2.14,
+        "no_ci95": [
+          0.73,
+          6.11
+        ],
+        "no_pct_all": 2.07,
+        "missing_pct": 3.45,
+        "yes_pct_nonmissing": 97.86
+      }
+    },
+    "resid_no_profile": {
+      "n": 95,
+      "sites_le1": 52,
+      "sites_le2": 62,
+      "sites_ge10": 32,
+      "sites_ge50": 16,
+      "no_us": 81,
+      "status": {
+        "COMPLETED": 17,
+        "UNKNOWN": 32,
+        "ACTIVE_NOT_RECRUITING": 17,
+        "TERMINATED": 1,
+        "RECRUITING": 26,
+        "NOT_YET_RECRUITING": 2
+      },
+      "enroll_type": {
+        "ACTUAL": 29,
+        "ESTIMATED": 66
+      },
+      "masking": {
+        "NONE": 58,
+        "QUADRUPLE": 9,
+        "TRIPLE": 4,
+        "SINGLE": 2,
+        "DOUBLE": 22
+      },
+      "era": {
+        "2013": 9,
+        "2016": 15,
+        "2019": 28,
+        "2022": 43
+      },
+      "top1_sponsor_share": null
+    }
+  },
+  "strata": {
+    "A_all_2008-25": {
+      "stratum": "A_all_2008-25",
+      "n": 165001,
+      "yes": 66855,
+      "no": 74880,
+      "missing": 23266,
+      "no_pct_nonmissing": 52.83,
+      "no_ci95": [
+        52.57,
+        53.09
+      ],
+      "no_pct_all": 45.38,
+      "missing_pct": 14.1,
+      "yes_pct_nonmissing": 47.17
+    },
+    "A_rep_2015-24": {
+      "stratum": "A_rep_2015-24",
+      "n": 95004,
+      "yes": 38682,
+      "no": 41128,
+      "missing": 15194,
+      "no_pct_nonmissing": 51.53,
+      "no_ci95": [
+        51.19,
+        51.88
+      ],
+      "no_pct_all": 43.29,
+      "missing_pct": 15.99,
+      "yes_pct_nonmissing": 48.47
+    },
+    "A_rep_randomized": {
+      "stratum": "A_rep_randomized",
+      "n": 57731,
+      "yes": 24669,
+      "no": 24240,
+      "missing": 8822,
+      "no_pct_nonmissing": 49.56,
+      "no_ci95": [
+        49.12,
+        50.0
+      ],
+      "no_pct_all": 41.99,
+      "missing_pct": 15.28,
+      "yes_pct_nonmissing": 50.44
+    },
+    "HR-A_rep": {
+      "stratum": "HR-A_rep",
+      "n": 1141,
+      "yes": 903,
+      "no": 128,
+      "missing": 110,
+      "no_pct_nonmissing": 12.42,
+      "no_ci95": [
+        10.54,
+        14.57
+      ],
+      "no_pct_all": 11.22,
+      "missing_pct": 9.64,
+      "yes_pct_nonmissing": 87.58
+    },
+    "HR-A_all_2008-25": {
+      "stratum": "HR-A_all_2008-25",
+      "n": 1934,
+      "yes": 1529,
+      "no": 210,
+      "missing": 195,
+      "no_pct_nonmissing": 12.08,
+      "no_ci95": [
+        10.63,
+        13.69
+      ],
+      "no_pct_all": 10.86,
+      "missing_pct": 10.08,
+      "yes_pct_nonmissing": 87.92
+    },
+    "HR-A_excl_NIH_NETWORK": {
+      "stratum": "HR-A_excl_NIH_NETWORK",
+      "n": 1078,
+      "yes": 875,
+      "no": 95,
+      "missing": 108,
+      "no_pct_nonmissing": 9.79,
+      "no_ci95": [
+        8.08,
+        11.83
+      ],
+      "no_pct_all": 8.81,
+      "missing_pct": 10.02,
+      "yes_pct_nonmissing": 90.21
+    },
+    "HR-A_excl_NIHonly": {
+      "stratum": "HR-A_excl_NIHonly",
+      "n": 1111,
+      "yes": 900,
+      "no": 103,
+      "missing": 108,
+      "no_pct_nonmissing": 10.27,
+      "no_ci95": [
+        8.54,
+        12.3
+      ],
+      "no_pct_all": 9.27,
+      "missing_pct": 9.72,
+      "yes_pct_nonmissing": 89.73
+    },
+    "HR-A_excl_NCIonly": {
+      "stratum": "HR-A_excl_NCIonly",
+      "n": 1115,
+      "yes": 902,
+      "no": 103,
+      "missing": 110,
+      "no_pct_nonmissing": 10.25,
+      "no_ci95": [
+        8.52,
+        12.28
+      ],
+      "no_pct_all": 9.24,
+      "missing_pct": 9.87,
+      "yes_pct_nonmissing": 89.75
+    },
+    "HR-strictOS": {
+      "stratum": "HR-strictOS",
+      "n": 574,
+      "yes": 473,
+      "no": 48,
+      "missing": 53,
+      "no_pct_nonmissing": 9.21,
+      "no_ci95": [
+        7.02,
+        12.0
+      ],
+      "no_pct_all": 8.36,
+      "missing_pct": 9.23,
+      "yes_pct_nonmissing": 90.79
+    },
+    "HR-strictOS_excl_NIH_NETWORK": {
+      "stratum": "HR-strictOS_excl_NIH_NETWORK",
+      "n": 541,
+      "yes": 458,
+      "no": 32,
+      "missing": 51,
+      "no_pct_nonmissing": 6.53,
+      "no_ci95": [
+        4.66,
+        9.07
+      ],
+      "no_pct_all": 5.91,
+      "missing_pct": 9.43,
+      "yes_pct_nonmissing": 93.47
+    },
+    "HR-cardio": {
+      "stratum": "HR-cardio",
+      "n": 167,
+      "yes": 138,
+      "no": 21,
+      "missing": 8,
+      "no_pct_nonmissing": 13.21,
+      "no_ci95": [
+        8.8,
+        19.35
+      ],
+      "no_pct_all": 12.57,
+      "missing_pct": 4.79,
+      "yes_pct_nonmissing": 86.79
+    },
+    "HR-cardio_excl_NIH_NETWORK": {
+      "stratum": "HR-cardio_excl_NIH_NETWORK",
+      "n": 164,
+      "yes": 135,
+      "no": 21,
+      "missing": 8,
+      "no_pct_nonmissing": 13.46,
+      "no_ci95": [
+        8.98,
+        19.7
+      ],
+      "no_pct_all": 12.8,
+      "missing_pct": 4.88,
+      "yes_pct_nonmissing": 86.54
+    },
+    "HR-strictOS_or_cardio_excl_NIH_NETWORK": {
+      "stratum": "HR-strictOS_or_cardio_excl_NIH_NETWORK",
+      "n": 618,
+      "yes": 511,
+      "no": 51,
+      "missing": 56,
+      "no_pct_nonmissing": 9.07,
+      "no_ci95": [
+        6.97,
+        11.74
+      ],
+      "no_pct_all": 8.25,
+      "missing_pct": 9.06,
+      "yes_pct_nonmissing": 90.93
+    },
+    "HR-PFSonly_surv_not_strict_not_cardio": {
+      "stratum": "HR-PFSonly_surv_not_strict_not_cardio",
+      "n": 482,
+      "yes": 371,
+      "no": 60,
+      "missing": 51,
+      "no_pct_nonmissing": 13.92,
+      "no_ci95": [
+        10.97,
+        17.51
+      ],
+      "no_pct_all": 12.45,
+      "missing_pct": 10.58,
+      "yes_pct_nonmissing": 86.08
+    },
+    "HR-PFSonly_excl_NIH_NETWORK": {
+      "stratum": "HR-PFSonly_excl_NIH_NETWORK",
+      "n": 453,
+      "yes": 359,
+      "no": 43,
+      "missing": 51,
+      "no_pct_nonmissing": 10.7,
+      "no_ci95": [
+        8.04,
+        14.1
+      ],
+      "no_pct_all": 9.49,
+      "missing_pct": 11.26,
+      "yes_pct_nonmissing": 89.3
+    },
+    "HR-B_randP3_enr>=1000": {
+      "stratum": "HR-B_randP3_enr>=1000",
+      "n": 1551,
+      "yes": 1082,
+      "no": 334,
+      "missing": 135,
+      "no_pct_nonmissing": 23.59,
+      "no_ci95": [
+        21.45,
+        25.87
+      ],
+      "no_pct_all": 21.53,
+      "missing_pct": 8.7,
+      "yes_pct_nonmissing": 76.41
+    },
+    "HR-C_randP3_enr>=500": {
+      "stratum": "HR-C_randP3_enr>=500",
+      "n": 3898,
+      "yes": 2439,
+      "no": 1024,
+      "missing": 435,
+      "no_pct_nonmissing": 29.57,
+      "no_ci95": [
+        28.07,
+        31.11
+      ],
+      "no_pct_all": 26.27,
+      "missing_pct": 11.16,
+      "yes_pct_nonmissing": 70.43
+    },
+    "HR-blind": {
+      "stratum": "HR-blind",
+      "n": 539,
+      "yes": 453,
+      "no": 41,
+      "missing": 45,
+      "no_pct_nonmissing": 8.3,
+      "no_ci95": [
+        6.18,
+        11.07
+      ],
+      "no_pct_all": 7.61,
+      "missing_pct": 8.35,
+      "yes_pct_nonmissing": 91.7
+    },
+    "HR-blind_excl_NIH_NETWORK": {
+      "stratum": "HR-blind_excl_NIH_NETWORK",
+      "n": 526,
+      "yes": 445,
+      "no": 37,
+      "missing": 44,
+      "no_pct_nonmissing": 7.68,
+      "no_ci95": [
+        5.62,
+        10.4
+      ],
+      "no_pct_all": 7.03,
+      "missing_pct": 8.37,
+      "yes_pct_nonmissing": 92.32
+    },
+    "HR-FDA_drug": {
+      "stratum": "HR-FDA_drug",
+      "n": 615,
+      "yes": 535,
+      "no": 55,
+      "missing": 25,
+      "no_pct_nonmissing": 9.32,
+      "no_ci95": [
+        7.23,
+        11.94
+      ],
+      "no_pct_all": 8.94,
+      "missing_pct": 4.07,
+      "yes_pct_nonmissing": 90.68
+    },
+    "HR-multi>=10sites": {
+      "stratum": "HR-multi>=10sites",
+      "n": 830,
+      "yes": 709,
+      "no": 65,
+      "missing": 56,
+      "no_pct_nonmissing": 8.4,
+      "no_ci95": [
+        6.64,
+        10.56
+      ],
+      "no_pct_all": 7.83,
+      "missing_pct": 6.75,
+      "yes_pct_nonmissing": 91.6
+    },
+    "HR-multi>=50sites": {
+      "stratum": "HR-multi>=50sites",
+      "n": 686,
+      "yes": 596,
+      "no": 49,
+      "missing": 41,
+      "no_pct_nonmissing": 7.6,
+      "no_ci95": [
+        5.79,
+        9.9
+      ],
+      "no_pct_all": 7.14,
+      "missing_pct": 5.98,
+      "yes_pct_nonmissing": 92.4
+    },
+    "HR-multi>=50_excl_NIH_NETWORK": {
+      "stratum": "HR-multi>=50_excl_NIH_NETWORK",
+      "n": 631,
+      "yes": 575,
+      "no": 16,
+      "missing": 40,
+      "no_pct_nonmissing": 2.71,
+      "no_ci95": [
+        1.67,
+        4.35
+      ],
+      "no_pct_all": 2.54,
+      "missing_pct": 6.34,
+      "yes_pct_nonmissing": 97.29
+    },
+    "HR-child_randP23_enr>=500": {
+      "stratum": "HR-child_randP23_enr>=500",
+      "n": 864,
+      "yes": 542,
+      "no": 252,
+      "missing": 70,
+      "no_pct_nonmissing": 31.74,
+      "no_ci95": [
+        28.6,
+        35.06
+      ],
+      "no_pct_all": 29.17,
+      "missing_pct": 8.1,
+      "yes_pct_nonmissing": 68.26
+    },
+    "HR-A_USsite": {
+      "stratum": "HR-A_USsite",
+      "n": 648,
+      "yes": 565,
+      "no": 47,
+      "missing": 36,
+      "no_pct_nonmissing": 7.68,
+      "no_ci95": [
+        5.82,
+        10.06
+      ],
+      "no_pct_all": 7.25,
+      "missing_pct": 5.56,
+      "yes_pct_nonmissing": 92.32
+    },
+    "HR-A_noUSsite": {
+      "stratum": "HR-A_noUSsite",
+      "n": 493,
+      "yes": 338,
+      "no": 81,
+      "missing": 74,
+      "no_pct_nonmissing": 19.33,
+      "no_ci95": [
+        15.84,
+        23.38
+      ],
+      "no_pct_all": 16.43,
+      "missing_pct": 15.01,
+      "yes_pct_nonmissing": 80.67
+    },
+    "HR-A_excl_withdrawn_terminated": {
+      "stratum": "HR-A_excl_withdrawn_terminated",
+      "n": 1074,
+      "yes": 840,
+      "no": 127,
+      "missing": 107,
+      "no_pct_nonmissing": 13.13,
+      "no_ci95": [
+        11.15,
+        15.41
+      ],
+      "no_pct_all": 11.82,
+      "missing_pct": 9.96,
+      "yes_pct_nonmissing": 86.87
+    },
+    "HR-A_completed_with_results": {
+      "stratum": "HR-A_completed_with_results",
+      "n": 237,
+      "yes": 208,
+      "no": 6,
+      "missing": 23,
+      "no_pct_nonmissing": 2.8,
+      "no_ci95": [
+        1.29,
+        5.98
+      ],
+      "no_pct_all": 2.53,
+      "missing_pct": 9.7,
+      "yes_pct_nonmissing": 97.2
+    },
+    "HR-A_hardest_masked>=1000>=50sites_exclNIHNET": {
+      "stratum": "HR-A_hardest_masked>=1000>=50sites_exclNIHNET",
+      "n": 145,
+      "yes": 137,
+      "no": 3,
+      "missing": 5,
+      "no_pct_nonmissing": 2.14,
+      "no_ci95": [
+        0.73,
+        6.11
+      ],
+      "no_pct_all": 2.07,
+      "missing_pct": 3.45,
+      "yes_pct_nonmissing": 97.86
+    },
+    "LOW_randP2only_enr<100_nomort": {
+      "stratum": "LOW_randP2only_enr<100_nomort",
+      "n": 7656,
+      "yes": 3497,
+      "no": 3060,
+      "missing": 1099,
+      "no_pct_nonmissing": 46.67,
+      "no_ci95": [
+        45.46,
+        47.88
+      ],
+      "no_pct_all": 39.97,
+      "missing_pct": 14.35,
+      "yes_pct_nonmissing": 53.33
+    },
+    "B_NA_enr>=500_all": {
+      "stratum": "B_NA_enr>=500_all",
+      "n": 10234,
+      "yes": 3631,
+      "no": 5564,
+      "missing": 1039,
+      "no_pct_nonmissing": 60.51,
+      "no_ci95": [
+        59.51,
+        61.51
+      ],
+      "no_pct_all": 54.37,
+      "missing_pct": 10.15,
+      "yes_pct_nonmissing": 39.49
+    },
+    "HR-NA_rand_enr>=500_lex": {
+      "stratum": "HR-NA_rand_enr>=500_lex",
+      "n": 805,
+      "yes": 536,
+      "no": 203,
+      "missing": 66,
+      "no_pct_nonmissing": 27.47,
+      "no_ci95": [
+        24.37,
+        30.8
+      ],
+      "no_pct_all": 25.22,
+      "missing_pct": 8.2,
+      "yes_pct_nonmissing": 72.53
+    },
+    "HR-NA_rand_enr>=500_anyoutcome": {
+      "stratum": "HR-NA_rand_enr>=500_anyoutcome",
+      "n": 7788,
+      "yes": 3040,
+      "no": 3984,
+      "missing": 764,
+      "no_pct_nonmissing": 56.72,
+      "no_ci95": [
+        55.56,
+        57.87
+      ],
+      "no_pct_all": 51.16,
+      "missing_pct": 9.81,
+      "yes_pct_nonmissing": 43.28
+    }
+  },
+  "hra_by_sponsor": {
+    "FED": {
+      "stratum": "FED",
+      "n": 1,
+      "yes": 1,
+      "no": 0,
+      "missing": 0,
+      "no_pct_nonmissing": 0.0,
+      "no_ci95": [
+        0,
+        79.35
+      ],
+      "no_pct_all": 0.0,
+      "missing_pct": 0.0,
+      "yes_pct_nonmissing": 100.0
+    },
+    "INDUSTRY": {
+      "stratum": "INDUSTRY",
+      "n": 634,
+      "yes": 545,
+      "no": 27,
+      "missing": 62,
+      "no_pct_nonmissing": 4.72,
+      "no_ci95": [
+        3.26,
+        6.78
+      ],
+      "no_pct_all": 4.26,
+      "missing_pct": 9.78,
+      "yes_pct_nonmissing": 95.28
+    },
+    "NETWORK": {
+      "stratum": "NETWORK",
+      "n": 33,
+      "yes": 25,
+      "no": 8,
+      "missing": 0,
+      "no_pct_nonmissing": 24.24,
+      "no_ci95": [
+        12.83,
+        41.02
+      ],
+      "no_pct_all": 24.24,
+      "missing_pct": 0.0,
+      "yes_pct_nonmissing": 75.76
+    },
+    "NIH": {
+      "stratum": "NIH",
+      "n": 30,
+      "yes": 3,
+      "no": 25,
+      "missing": 2,
+      "no_pct_nonmissing": 89.29,
+      "no_ci95": [
+        72.8,
+        96.29
+      ],
+      "no_pct_all": 83.33,
+      "missing_pct": 6.67,
+      "yes_pct_nonmissing": 10.71
+    },
+    "OTHER": {
+      "stratum": "OTHER",
+      "n": 428,
+      "yes": 317,
+      "no": 66,
+      "missing": 45,
+      "no_pct_nonmissing": 17.23,
+      "no_ci95": [
+        13.78,
+        21.34
+      ],
+      "no_pct_all": 15.42,
+      "missing_pct": 10.51,
+      "yes_pct_nonmissing": 82.77
+    },
+    "OTHER_GOV": {
+      "stratum": "OTHER_GOV",
+      "n": 15,
+      "yes": 12,
+      "no": 2,
+      "missing": 1,
+      "no_pct_nonmissing": 14.29,
+      "no_ci95": [
+        4.01,
+        39.94
+      ],
+      "no_pct_all": 13.33,
+      "missing_pct": 6.67,
+      "yes_pct_nonmissing": 85.71
+    }
+  },
+  "protocol_validation_audited_lower_bounds": {
+    "audit_date": "2026-12-30",
+    "note": "Independent audit removed false-positive codes; original frozen coding above retained for traceability. README headlines use audited bounds.",
+    "residual_no_documented_dsmb_at_least": "15/95 (15.8%)",
+    "missing_documented_dsmb_at_least": "20/60 (33.3%)",
+    "nih_network_group_affiliated": "33/33",
+    "nih_network_trial_level_documented": "11/33",
+    "yes_detection_at_most": "38/64",
+    "corrected_residual_formal_bounds_pct": [
+      0.31,
+      8.25
+    ],
+    "corrected_residual_scenarios_pct": [
+      5.2,
+      7.2
+    ]
+  }
+}

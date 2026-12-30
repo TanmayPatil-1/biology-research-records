@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 40 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 24 are Preliminary.** Settled means a record has met everything that
+> **16 of 41 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 25 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 40 records with one-line findings](#records), or the
+- Browse [all 41 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-40 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 24 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+41 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 25 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -303,6 +303,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[ipd-unresolved](ipd-unresolved/)** — **Preliminary** · ClinicalTrials.gov, completed + results posted, first posted ≥2016
   ABSENT 5,711/26,506 (21.5%) and, separately, UNDECIDED 1,219/26,506 (4.6%) — never pooled; Start ≥2019 ABSENT 17.1%, UNDECIDED 3.2%. YES all-3 field presence 57.9% (75.9% all-3-or-URL). No statement on record only — not non-compliance, refusal, or actual sharing.
 
+- **[dmc-field-validity](dmc-field-validity/)** — **Preliminary** · ClinicalTrials.gov oversightHasDmc field, snapshot 2026-12-30
+  NCI-lead Phase 3 explicit No 71/74 (95.9%) vs other-NIH 0/29; DMC item missing 16.0% vs design fields ≤0.23%. Audited validation: documented DSMBs in ≥15/95 residual explicit-No and ≥20/60 field-missing. Field-validity only — never pooled, not DSMB absence in care or non-compliance.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -423,7 +426,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 40 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 24 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 41 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 25 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -553,7 +556,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 40 records (16 Settled, 24 Preliminary);
+They group, explain, or collect the same 41 records (16 Settled, 25 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -565,7 +568,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 40 records for different readers.
+  through the 41 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -706,7 +709,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 40 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 41 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1273,6 +1276,12 @@ review) remain open.
 
 [ipd-unresolved](ipd-unresolved/) — *Preliminary.* Among 26,506 completed interventional trials first posted ≥2016 with posted results (snapshot 2026-12-30), ABSENT (no IPD module) was 5,711 (21.5%) and UNDECIDED was 1,219 (4.6%), always split, never pooled; Start ≥2019 ABSENT 2,568/14,986 (17.1%), UNDECIDED 485/14,986 (3.2%). YES all-3 field presence 3,461/5,978 (57.9%; 75.9% all-3-or-URL, sponsor ordering reverses, no ranking claimed). Independent rerun exact, hand-check 40/40, claims/attacker audits applied. Not non-compliance/refusal/actual sharing; Chen 2024 and Zhang 2025 prior art cited, no priority claim.
 
+<a id="dmc-field-validity"></a>
+
+### dmc-field-validity — Preliminary
+
+[dmc-field-validity](dmc-field-validity/) — *Preliminary.* The ClinicalTrials.gov `oversightHasDmc` field encodes sponsor-account conventions (NCI-lead Phase 3 2015–24 explicit No 71/74 = 95.9% of Yes+No, 0 missing, vs other-NIH 0/29 with 10/39 missing; NCTN groups 0.0–68.4% across classes) plus selective non-entry (DMC missing 16.0% of 95,004 vs design fields ≤0.23%; 92.0% of DMC-missing have neighbouring FDA item filled). Audited protocol validation: documented DSMBs in ≥15/95 residual explicit-No and ≥20/60 field-missing; only 3/95 confirmed absent. Census rerun exact. Never pool Yes/No/Missing; not DSMB absence in care or non-compliance; corrected residual scenarios ~5–7% secondary with formal bounds 0.31%–~8.25%.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1295,7 +1304,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 40 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 41 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing

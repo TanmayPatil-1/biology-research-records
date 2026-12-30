@@ -766,3 +766,18 @@ Patil, T. (2026). "Sensitized to at least one allergen" depends on how many alle
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ipd-unresolved}
 }
 ```
+
+### `dmc-field-validity` — Preliminary
+
+> Patil, T. (2026). The ClinicalTrials.gov DMC field encodes sponsor-account conventions and selective non-entry [Preliminary, not peer-reviewed; AI-assisted] (`dmc-field-validity/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Quote Yes/No/Missing separately: NCI-lead Phase 3 No 71/74 (95.9%) vs other-NIH 0/29 (10/39 missing); DMC missing 16.0% vs design ≤0.23%; audited documented DSMBs ≥15/95 residual No, ≥20/60 missing. Not DSMB absence in care or non-compliance.
+
+```bibtex
+@misc{patil2026_dmc_field_validity,
+  author = {Patil, Tanmay},
+  title = {The ClinicalTrials.gov DMC field encodes sponsor-account conventions and selective non-entry [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (dmc-field-validity/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Quote Yes/No/Missing separately: NCI-lead Phase 3 No 71/74 (95.9 percent) vs other-NIH 0/29 (10/39 missing); DMC missing 16.0 percent vs design ≤0.23 percent; audited documented DSMBs ≥15/95 residual No, ≥20/60 missing. Not DSMB absence in care or non-compliance.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/dmc-field-validity}
+}
+```

@@ -319,6 +319,14 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ipd-unresolved"
     abstract: "Preliminary, December 30, 2026. Quote ABSENT 5,711/26,506 (21.5%) and UNDECIDED 1,219/26,506 (4.6%) separately; YES all-3 57.9% with 75.9% all-3-or-URL sensitivity; not non-compliance, refusal, or actual sharing."
+  - type: generic
+    title: "The ClinicalTrials.gov DMC field encodes sponsor-account conventions and selective non-entry (dmc-field-validity/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/dmc-field-validity"
+    abstract: "Preliminary, December 30, 2026. Quote Yes/No/Missing separately: NCI-lead Phase 3 No 71/74 (95.9%) vs other-NIH 0/29 (10/39 missing); DMC missing 16.0% vs design ≤0.23%; audited documented DSMBs ≥15/95 residual No, ≥20/60 missing. Not DSMB absence in care or non-compliance."
 # Additional record (Preliminary): sleep-instrument-uptake — Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 # Additional record (Preliminary): cotinine-pool-composition — Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
   - type: generic

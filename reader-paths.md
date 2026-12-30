@@ -572,3 +572,5 @@ public datasets and registries, not clinical guidance.
 - [ada-2027-sglt2-at-risk](./ada-2027-sglt2-at-risk/) — Paths 2, 4 — Preliminary
 
 - [`ipd-unresolved`](ipd-unresolved/) (Preliminary): registry IPD-sharing statements after results — ABSENT/UNDECIDED split, field-presence completeness with URL sensitivity.
+
+- [`dmc-field-validity`](dmc-field-validity/) (Preliminary): why the registry DMC yes/no field cannot be read at face value — account conventions + selective non-entry.
