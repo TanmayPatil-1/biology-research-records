@@ -1,0 +1,232 @@
+{
+ "snapshot": "2026-12-30",
+ "frame": "HasResults AND interventionModel=PARALLEL, ResultsFirstPostDate 2008-2026, API v2 census",
+ "census": {
+  "frame_parallel_hasresults": 44929,
+  "year_totals": {
+   "2008": 26,
+   "2009": 622,
+   "2010": 957,
+   "2011": 1323,
+   "2012": 1521,
+   "2013": 1718,
+   "2014": 2656,
+   "2015": 2083,
+   "2016": 2242,
+   "2017": 3212,
+   "2018": 2706,
+   "2019": 3657,
+   "2020": 3297,
+   "2021": 3221,
+   "2022": 2312,
+   "2023": 2761,
+   "2024": 3522,
+   "2025": 3886,
+   "2026": 3207
+  },
+  "eligible": 38080,
+  "exclusions": {
+   "no_started": 138,
+   "no_primary_denom": 41,
+   "flow_periods!=1": 5304,
+   "denom<=0": 1366
+  },
+  "gt_1.0": {
+   "n": 1071,
+   "pct": 2.812
+  },
+  "gt_1.05": {
+   "n": 1015,
+   "pct": 2.665
+  },
+  "gt_1.2": {
+   "n": 933,
+   "pct": 2.45
+  },
+  "gt_2.0": {
+   "n": 228,
+   "pct": 0.599
+  },
+  "excess_units": {
+   "Participants": 1015
+  },
+  "eligible_units_top": {
+   "Participants": 38079,
+   "schools": 1
+  },
+  "excess_nototal_still_gt105": 946,
+  "excess_with_total_group": 75,
+  "any_primary_excess": 1197,
+  "excess_vs_enroll_gt105": 990,
+  "excess_started_units_present": 84,
+  "ratio_quantiles_excess": {
+   "25": 1.499,
+   "50": 1.89,
+   "75": 2.0,
+   "90": 3.756,
+   "99": 20.543
+  },
+  "era": {
+   "2018-2024": {
+    "eligible": 18215,
+    "excess": 511,
+    "pct": 2.805
+   },
+   "2025-26": {
+    "eligible": 6056,
+    "excess": 191,
+    "pct": 3.154
+   },
+   "pre2018": {
+    "eligible": 13809,
+    "excess": 313,
+    "pct": 2.267
+   }
+  },
+  "sponsor": {
+   "FED": {
+    "eligible": 1080,
+    "excess": 24,
+    "pct": 2.222
+   },
+   "INDIV": {
+    "eligible": 46,
+    "excess": 1,
+    "pct": 2.174
+   },
+   "INDUSTRY": {
+    "eligible": 16726,
+    "excess": 521,
+    "pct": 3.115
+   },
+   "NETWORK": {
+    "eligible": 393,
+    "excess": 4,
+    "pct": 1.018
+   },
+   "NIH": {
+    "eligible": 901,
+    "excess": 15,
+    "pct": 1.665
+   },
+   "OTHER": {
+    "eligible": 18781,
+    "excess": 448,
+    "pct": 2.385
+   },
+   "OTHER_GOV": {
+    "eligible": 143,
+    "excess": 2,
+    "pct": 1.399
+   },
+   "UNKNOWN": {
+    "eligible": 10,
+    "excess": 0,
+    "pct": 0.0
+   }
+  }
+ },
+ "handcode_sample_n80": {
+  "n": 80,
+  "categories": {
+   "D": {
+    "n": 29,
+    "pct": 36.2,
+    "wilson95": [
+     26.6,
+     47.2
+    ]
+   },
+   "A": {
+    "n": 16,
+    "pct": 20.0,
+    "wilson95": [
+     12.7,
+     30.0
+    ]
+   },
+   "C": {
+    "n": 11,
+    "pct": 13.8,
+    "wilson95": [
+     7.9,
+     23.0
+    ]
+   },
+   "B": {
+    "n": 11,
+    "pct": 13.8,
+    "wilson95": [
+     7.9,
+     23.0
+    ]
+   },
+   "E": {
+    "n": 8,
+    "pct": 10.0,
+    "wilson95": [
+     5.2,
+     18.5
+    ]
+   },
+   "G": {
+    "n": 5,
+    "pct": 6.2,
+    "wilson95": [
+     2.7,
+     13.8
+    ]
+   }
+  },
+  "explicitness": {
+   "I": {
+    "n": 20,
+    "pct": 25.0,
+    "wilson95": [
+     16.8,
+     35.5
+    ]
+   },
+   "U": {
+    "n": 5,
+    "pct": 6.2,
+    "wilson95": [
+     2.7,
+     13.8
+    ]
+   },
+   "X": {
+    "n": 55,
+    "pct": 68.8,
+    "wilson95": [
+     57.9,
+     77.8
+    ]
+   }
+  },
+  "nonparticipant_unit_ABCE": 46,
+  "unexplained_share_of_eligible_pct": 0.167
+ },
+ "overlap_title_sensitivity": {
+  "fetched": 1015,
+  "has_overlap_titled_group": 229,
+  "still_gt105_after_excl": 801,
+  "resolved_by_excl": 214,
+  "note": "Full title pattern incl. total/overall/pooled/combined/difference/all-participants/all-subjects; corrected 2026-12-30 rerun (comma-count parser bug in first sensitivity gave 799)."
+ },
+ "adjusted_rate_pct": 2.103,
+ "handcode_second_coder": {
+  "n": 80,
+  "category_agreement_pct": 92.5,
+  "kappa": 0.903,
+  "explicit_agreement_pct": 87.5,
+  "unexplained_range_pct": [
+   2.5,
+   6.2
+  ],
+  "per_regimen_range_pct": [
+   10.0,
+   15.0
+  ]
+ }
+}

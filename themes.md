@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 70 records (16 Settled, 54 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 71 records (16 Settled, 55 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 69 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 53 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 54 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 55 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -390,6 +390,8 @@ deadline, or no prespecified strength/function outcome at all.
 
 - [`retracted-rct-citation-coding`](retracted-rct-citation-coding/) (Preliminary): 13/66 codable pairs included a 2023-retracted RCT with search dated after retraction and no text acknowledgement; 14/29 pooled searches predated retraction — knowability inseparable, no corrected estimates.
 
+- [`ctgov-denominator-exceeds-started`](ctgov-denominator-exceeds-started/) (Preliminary): analyzed exceeds started by >5% in 2.67% of eligible parallel trials (2.10% after overlap-title exclusion), all units labelled Participants; excess is not error.
+
 **What this does not prove.** A label saying "not enough patients
 65+" (216/535 = 40.4% in [`geriatric-label-insufficiency`](geriatric-label-insufficiency/)) is not
 evidence a drug is unsafe or ineffective in older patients, and
@@ -426,7 +428,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 54 Preliminary; Settled is not
+carry their own status (16 Settled, 55 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
