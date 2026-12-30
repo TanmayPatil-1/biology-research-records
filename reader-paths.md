@@ -1,8 +1,8 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 26 records (16 Settled, 10 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 27 records (16 Settled, 11 Preliminary)](README.md)
 
-Version v0.4.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.5.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 Twenty-three research records by Tanmay Patil (16 Settled, 7 Preliminary; Settled is not peer review), made with
@@ -491,7 +491,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All twenty-one records appear in at least one path (16 Settled,
+All twenty-seven records appear in at least one path (16 Settled,
 7 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
@@ -522,9 +522,11 @@ background.
 - [grip-combined-cutoff](./grip-combined-cutoff/) — Path 4 — Preliminary
 - [certain-agreements](./certain-agreements/) — Path 5 — Preliminary
 
+- [namcs-visit-time](./namcs-visit-time/) — Path 4 — Preliminary
+
 ## Before you quote anything
 
-16 records are Settled and 10 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 11 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -536,7 +538,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 10 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 11 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
