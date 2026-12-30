@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 82 records (16 Settled, 66 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 83 records (16 Settled, 67 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 82 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 64 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 83 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 67 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 66 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 67 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -351,6 +351,8 @@ not direct evidence about trial conduct.
 
 - [`cgm-identity-fragmentation`](cgm-identity-fragmentation/) (Preliminary): exact generic name captures 71.8% of QBJ reports, falling to 32.3% in 2026 Jan-Nov receipts as filer naming shifts.
 
+- [`ctgov-removed-countries`](ctgov-removed-countries/) (Preliminary): 23.35% of ever-multicountry trials had a whole country removed from the record (7.97% of trial-countries; 2017–22: 22.50%/6.61%) — record churn, reasons unobserved, history validation owed.
+
 ---
 
 ## Theme 4 — Labels and registries often say, in their own text, that a group or outcome is under-described
@@ -436,7 +438,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 66 Preliminary; Settled is not
+carry their own status (16 Settled, 67 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -446,12 +448,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 66 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 67 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.30.0. Guide page (records cited are 16 Settled, 66 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.31.0. Guide page (records cited are 16 Settled, 67 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

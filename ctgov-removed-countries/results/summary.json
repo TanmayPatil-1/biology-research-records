@@ -1,0 +1,4696 @@
+{
+  "snapshot": {
+    "run_date": "2026-12-30",
+    "api_version": {
+      "apiVersion": "2.0.5",
+      "dataTimestamp": "2026-12-29T10:00:05"
+    },
+    "fields": "NCTId,LeadSponsorClass,Phase,OverallStatus,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,StudyFirstPostDate,EnrollmentCount,EnrollmentType,LocationCountry,RemovedCountry,StudyType,InterventionType,HasResults",
+    "year_totals": {
+      "2010": {
+        "year": 2010,
+        "totalCount": 13422,
+        "fetched": 13422
+      },
+      "2011": {
+        "year": 2011,
+        "totalCount": 14218,
+        "fetched": 14218
+      },
+      "2012": {
+        "year": 2012,
+        "totalCount": 15023,
+        "fetched": 15023
+      },
+      "2013": {
+        "year": 2013,
+        "totalCount": 15897,
+        "fetched": 15897
+      },
+      "2014": {
+        "year": 2014,
+        "totalCount": 17611,
+        "fetched": 17611
+      },
+      "2015": {
+        "year": 2015,
+        "totalCount": 18955,
+        "fetched": 18955
+      },
+      "2016": {
+        "year": 2016,
+        "totalCount": 20378,
+        "fetched": 20378
+      },
+      "2017": {
+        "year": 2017,
+        "totalCount": 21276,
+        "fetched": 21276
+      },
+      "2018": {
+        "year": 2018,
+        "totalCount": 22879,
+        "fetched": 22879
+      },
+      "2019": {
+        "year": 2019,
+        "totalCount": 23846,
+        "fetched": 23846
+      },
+      "2020": {
+        "year": 2020,
+        "totalCount": 23627,
+        "fetched": 23627
+      },
+      "2021": {
+        "year": 2021,
+        "totalCount": 28372,
+        "fetched": 28372
+      },
+      "2022": {
+        "year": 2022,
+        "totalCount": 28192,
+        "fetched": 28192
+      },
+      "2023": {
+        "year": 2023,
+        "totalCount": 29648,
+        "fetched": 29648
+      },
+      "2024": {
+        "year": 2024,
+        "totalCount": 30933,
+        "fetched": 30933
+      }
+    },
+    "n_2010_2024": 324277,
+    "cache_reused_years": [
+      2010
+    ]
+  },
+  "definitions": {
+    "primary": "interventional, StartDate 2015-2022",
+    "ever_multicountry": "|current LocationCountry UNION removedCountries|>=2",
+    "removed": "removedCountries non-empty (all facilities in that country removed from record)"
+  },
+  "primary_2015_2022": {
+    "label": "primary_2015_2022",
+    "n_interventional": 187525,
+    "ever_multicountry": {
+      "removed": 3474,
+      "denominator": 14876,
+      "pct": 23.35,
+      "wilson95": [
+        22.68,
+        24.04
+      ]
+    },
+    "ever_multicountry_share_of_all_pct": 7.93,
+    "removed_share_of_all_pct": 1.85,
+    "any_removed_all_trials_n": 4298,
+    "ever_ge1_removed_share": {
+      "removed": 4298,
+      "denominator": 175249,
+      "pct": 2.45,
+      "wilson95": [
+        2.38,
+        2.53
+      ]
+    },
+    "ever_single_country_removed_n": 824,
+    "zero_current_countries_removed_n": 993,
+    "zero_current_locations_removed_n": 993,
+    "no_current_no_removed_n": 12276,
+    "by_start_year": {
+      "2021": {
+        "removed": 499,
+        "denominator": 2187,
+        "pct": 22.82,
+        "wilson95": [
+          21.11,
+          24.62
+        ]
+      },
+      "2020": {
+        "removed": 416,
+        "denominator": 1873,
+        "pct": 22.21,
+        "wilson95": [
+          20.39,
+          24.15
+        ]
+      },
+      "2018": {
+        "removed": 436,
+        "denominator": 1865,
+        "pct": 23.38,
+        "wilson95": [
+          21.51,
+          25.35
+        ]
+      },
+      "2019": {
+        "removed": 379,
+        "denominator": 1841,
+        "pct": 20.59,
+        "wilson95": [
+          18.8,
+          22.49
+        ]
+      },
+      "2022": {
+        "removed": 413,
+        "denominator": 1838,
+        "pct": 22.47,
+        "wilson95": [
+          20.62,
+          24.43
+        ]
+      },
+      "2017": {
+        "removed": 426,
+        "denominator": 1816,
+        "pct": 23.46,
+        "wilson95": [
+          21.57,
+          25.46
+        ]
+      },
+      "2015": {
+        "removed": 485,
+        "denominator": 1768,
+        "pct": 27.43,
+        "wilson95": [
+          25.4,
+          29.56
+        ]
+      },
+      "2016": {
+        "removed": 420,
+        "denominator": 1688,
+        "pct": 24.88,
+        "wilson95": [
+          22.88,
+          27.0
+        ]
+      }
+    },
+    "by_sponsor": {
+      "INDUSTRY": {
+        "removed": 2944,
+        "denominator": 11432,
+        "pct": 25.75,
+        "wilson95": [
+          24.96,
+          26.56
+        ]
+      },
+      "OTHER": {
+        "removed": 434,
+        "denominator": 2864,
+        "pct": 15.15,
+        "wilson95": [
+          13.89,
+          16.51
+        ]
+      },
+      "NETWORK": {
+        "removed": 36,
+        "denominator": 223,
+        "pct": 16.14,
+        "wilson95": [
+          11.89,
+          21.54
+        ]
+      },
+      "NIH": {
+        "removed": 40,
+        "denominator": 217,
+        "pct": 18.43,
+        "wilson95": [
+          13.84,
+          24.13
+        ]
+      },
+      "OTHER_GOV": {
+        "removed": 14,
+        "denominator": 115,
+        "pct": 12.17,
+        "wilson95": [
+          7.39,
+          19.4
+        ]
+      },
+      "FED": {
+        "removed": 2,
+        "denominator": 13,
+        "pct": 15.38,
+        "wilson95": [
+          4.33,
+          42.24
+        ]
+      },
+      "INDIV": {
+        "removed": 4,
+        "denominator": 12,
+        "pct": 33.33,
+        "wilson95": [
+          13.81,
+          60.94
+        ]
+      }
+    },
+    "by_phase": {
+      "PHASE3": {
+        "removed": 1232,
+        "denominator": 4238,
+        "pct": 29.07,
+        "wilson95": [
+          27.72,
+          30.46
+        ]
+      },
+      "PHASE2": {
+        "removed": 876,
+        "denominator": 3758,
+        "pct": 23.31,
+        "wilson95": [
+          21.99,
+          24.69
+        ]
+      },
+      "NA": {
+        "removed": 411,
+        "denominator": 2798,
+        "pct": 14.69,
+        "wilson95": [
+          13.43,
+          16.05
+        ]
+      },
+      "PHASE1": {
+        "removed": 454,
+        "denominator": 1888,
+        "pct": 24.05,
+        "wilson95": [
+          22.17,
+          26.03
+        ]
+      },
+      "PHASE1/PHASE2": {
+        "removed": 249,
+        "denominator": 1134,
+        "pct": 21.96,
+        "wilson95": [
+          19.65,
+          24.46
+        ]
+      },
+      "PHASE4": {
+        "removed": 127,
+        "denominator": 603,
+        "pct": 21.06,
+        "wilson95": [
+          18.0,
+          24.49
+        ]
+      },
+      "PHASE2/PHASE3": {
+        "removed": 110,
+        "denominator": 421,
+        "pct": 26.13,
+        "wilson95": [
+          22.16,
+          30.53
+        ]
+      },
+      "EARLY_PHASE1": {
+        "removed": 12,
+        "denominator": 33,
+        "pct": 36.36,
+        "wilson95": [
+          22.19,
+          53.38
+        ]
+      },
+      "MISSING": {
+        "removed": 3,
+        "denominator": 3,
+        "pct": 100.0,
+        "wilson95": [
+          43.85,
+          100.0
+        ]
+      }
+    },
+    "by_status": {
+      "COMPLETED": {
+        "removed": 1988,
+        "denominator": 8958,
+        "pct": 22.19,
+        "wilson95": [
+          21.34,
+          23.06
+        ]
+      },
+      "TERMINATED": {
+        "removed": 758,
+        "denominator": 2461,
+        "pct": 30.8,
+        "wilson95": [
+          29.01,
+          32.65
+        ]
+      },
+      "ACTIVE_NOT_RECRUITING": {
+        "removed": 428,
+        "denominator": 1684,
+        "pct": 25.42,
+        "wilson95": [
+          23.39,
+          27.55
+        ]
+      },
+      "UNKNOWN": {
+        "removed": 84,
+        "denominator": 774,
+        "pct": 10.85,
+        "wilson95": [
+          8.85,
+          13.24
+        ]
+      },
+      "RECRUITING": {
+        "removed": 114,
+        "denominator": 705,
+        "pct": 16.17,
+        "wilson95": [
+          13.64,
+          19.07
+        ]
+      },
+      "WITHDRAWN": {
+        "removed": 87,
+        "denominator": 225,
+        "pct": 38.67,
+        "wilson95": [
+          32.54,
+          45.17
+        ]
+      },
+      "ENROLLING_BY_INVITATION": {
+        "removed": 7,
+        "denominator": 36,
+        "pct": 19.44,
+        "wilson95": [
+          9.75,
+          35.03
+        ]
+      },
+      "SUSPENDED": {
+        "removed": 7,
+        "denominator": 32,
+        "pct": 21.88,
+        "wilson95": [
+          11.02,
+          38.76
+        ]
+      },
+      "NOT_YET_RECRUITING": {
+        "removed": 1,
+        "denominator": 1,
+        "pct": 100.0,
+        "wilson95": [
+          20.65,
+          100.0
+        ]
+      }
+    },
+    "status_mix_removed": {
+      "COMPLETED": 1988,
+      "TERMINATED": 758,
+      "ACTIVE_NOT_RECRUITING": 428,
+      "RECRUITING": 114,
+      "WITHDRAWN": 87,
+      "UNKNOWN": 84,
+      "SUSPENDED": 7,
+      "ENROLLING_BY_INVITATION": 7,
+      "NOT_YET_RECRUITING": 1
+    },
+    "status_mix_evermulti_not_removed": {
+      "COMPLETED": 6970,
+      "TERMINATED": 1703,
+      "ACTIVE_NOT_RECRUITING": 1256,
+      "UNKNOWN": 690,
+      "RECRUITING": 591,
+      "WITHDRAWN": 138,
+      "ENROLLING_BY_INVITATION": 29,
+      "SUSPENDED": 25
+    },
+    "n_removed_dist": {
+      "1": 1996,
+      "2": 627,
+      "3": 300,
+      "4": 153,
+      "5": 112,
+      "6": 73,
+      "7": 36,
+      "8": 32,
+      "9": 21,
+      "10": 21,
+      "11": 13,
+      "12": 10,
+      "13": 7,
+      "14": 10,
+      "15": 6,
+      "16": 4,
+      "17": 7,
+      "18": 9,
+      "19": 2,
+      "20": 5,
+      "21": 6,
+      "22": 2,
+      "23": 4,
+      "24": 4,
+      "25": 2,
+      "26": 1,
+      "27": 1,
+      "28": 1,
+      "29": 2,
+      "30": 1,
+      "31": 3,
+      "33": 1,
+      "37": 1,
+      "42": 1
+    },
+    "removed_ge2_n": 1478,
+    "removed_ge3_n": 851,
+    "median_removed_per_removed_trial": 1.0,
+    "median_ever_countries_evermulti": 4.0,
+    "median_ever_countries_removed": 8.0,
+    "median_share_ever_removed_among_removed": 0.2205,
+    "country_trial_instances": {
+      "ever_instances": 106895,
+      "removed_instances": 8516,
+      "removed_pct_of_ever_instances": 7.97
+    },
+    "overlap_removed_intersect_current_n": 0,
+    "overlap_examples_country_counts": {},
+    "current_country_count_among_removed": {
+      "0": 169,
+      "1": 563,
+      "2": 288,
+      "3": 228,
+      "4": 185,
+      "5+": 2041
+    },
+    "has_results_removed_pct": 59.67,
+    "has_results_evermulti_not_removed_pct": 47.94,
+    "by_ever_country_count_bin": {
+      "2": {
+        "removed": 485,
+        "denominator": 4655,
+        "pct": 10.42,
+        "wilson95": [
+          9.57,
+          11.33
+        ]
+      },
+      "10+": {
+        "removed": 1560,
+        "denominator": 3626,
+        "pct": 43.02,
+        "wilson95": [
+          41.42,
+          44.64
+        ]
+      },
+      "5-9": {
+        "removed": 941,
+        "denominator": 3502,
+        "pct": 26.87,
+        "wilson95": [
+          25.43,
+          28.36
+        ]
+      },
+      "3-4": {
+        "removed": 488,
+        "denominator": 3093,
+        "pct": 15.78,
+        "wilson95": [
+          14.54,
+          17.1
+        ]
+      }
+    },
+    "by_sponsor_x_everbin": {
+      "INDUSTRY": {
+        "10+": {
+          "removed": 1498,
+          "denominator": 3456,
+          "pct": 43.34,
+          "wilson95": [
+            41.7,
+            45.0
+          ]
+        },
+        "5-9": {
+          "removed": 809,
+          "denominator": 2999,
+          "pct": 26.98,
+          "wilson95": [
+            25.42,
+            28.59
+          ]
+        },
+        "2": {
+          "removed": 273,
+          "denominator": 2739,
+          "pct": 9.97,
+          "wilson95": [
+            8.9,
+            11.15
+          ]
+        },
+        "3-4": {
+          "removed": 364,
+          "denominator": 2238,
+          "pct": 16.26,
+          "wilson95": [
+            14.79,
+            17.85
+          ]
+        }
+      },
+      "OTHER": {
+        "2": {
+          "removed": 183,
+          "denominator": 1638,
+          "pct": 11.17,
+          "wilson95": [
+            9.74,
+            12.79
+          ]
+        },
+        "3-4": {
+          "removed": 105,
+          "denominator": 707,
+          "pct": 14.85,
+          "wilson95": [
+            12.42,
+            17.66
+          ]
+        },
+        "5-9": {
+          "removed": 104,
+          "denominator": 388,
+          "pct": 26.8,
+          "wilson95": [
+            22.64,
+            31.42
+          ]
+        },
+        "10+": {
+          "removed": 42,
+          "denominator": 131,
+          "pct": 32.06,
+          "wilson95": [
+            24.68,
+            40.47
+          ]
+        }
+      }
+    },
+    "by_sponsor_x_phase": {
+      "INDUSTRY": {
+        "PHASE3": {
+          "removed": 1125,
+          "denominator": 3631,
+          "pct": 30.98,
+          "wilson95": [
+            29.5,
+            32.51
+          ]
+        },
+        "PHASE2": {
+          "removed": 783,
+          "denominator": 3074,
+          "pct": 25.47,
+          "wilson95": [
+            23.96,
+            27.04
+          ]
+        },
+        "PHASE1": {
+          "removed": 413,
+          "denominator": 1732,
+          "pct": 23.85,
+          "wilson95": [
+            21.9,
+            25.91
+          ]
+        },
+        "NA": {
+          "removed": 211,
+          "denominator": 1299,
+          "pct": 16.24,
+          "wilson95": [
+            14.34,
+            18.35
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 223,
+          "denominator": 1018,
+          "pct": 21.91,
+          "wilson95": [
+            19.47,
+            24.55
+          ]
+        },
+        "PHASE4": {
+          "removed": 88,
+          "denominator": 356,
+          "pct": 24.72,
+          "wilson95": [
+            20.52,
+            29.45
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 94,
+          "denominator": 303,
+          "pct": 31.02,
+          "wilson95": [
+            26.08,
+            36.44
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 4,
+          "denominator": 16,
+          "pct": 25.0,
+          "wilson95": [
+            10.18,
+            49.5
+          ]
+        },
+        "MISSING": {
+          "removed": 3,
+          "denominator": 3,
+          "pct": 100.0,
+          "wilson95": [
+            43.85,
+            100.0
+          ]
+        }
+      },
+      "OTHER": {
+        "NA": {
+          "removed": 184,
+          "denominator": 1400,
+          "pct": 13.14,
+          "wilson95": [
+            11.47,
+            15.01
+          ]
+        },
+        "PHASE2": {
+          "removed": 62,
+          "denominator": 483,
+          "pct": 12.84,
+          "wilson95": [
+            10.14,
+            16.12
+          ]
+        },
+        "PHASE3": {
+          "removed": 84,
+          "denominator": 460,
+          "pct": 18.26,
+          "wilson95": [
+            15.0,
+            22.05
+          ]
+        },
+        "PHASE4": {
+          "removed": 33,
+          "denominator": 222,
+          "pct": 14.86,
+          "wilson95": [
+            10.78,
+            20.14
+          ]
+        },
+        "PHASE1": {
+          "removed": 33,
+          "denominator": 103,
+          "pct": 32.04,
+          "wilson95": [
+            23.81,
+            41.56
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 14,
+          "denominator": 99,
+          "pct": 14.14,
+          "wilson95": [
+            8.61,
+            22.35
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 16,
+          "denominator": 82,
+          "pct": 19.51,
+          "wilson95": [
+            12.38,
+            29.37
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 8,
+          "denominator": 15,
+          "pct": 53.33,
+          "wilson95": [
+            30.12,
+            75.19
+          ]
+        }
+      },
+      "NIH": {
+        "PHASE2": {
+          "removed": 14,
+          "denominator": 89,
+          "pct": 15.73,
+          "wilson95": [
+            9.61,
+            24.69
+          ]
+        },
+        "PHASE3": {
+          "removed": 8,
+          "denominator": 57,
+          "pct": 14.04,
+          "wilson95": [
+            7.29,
+            25.32
+          ]
+        },
+        "PHASE1": {
+          "removed": 5,
+          "denominator": 35,
+          "pct": 14.29,
+          "wilson95": [
+            6.26,
+            29.38
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 9,
+          "denominator": 23,
+          "pct": 39.13,
+          "wilson95": [
+            22.16,
+            59.21
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 1,
+          "denominator": 7,
+          "pct": 14.29,
+          "wilson95": [
+            2.57,
+            51.31
+          ]
+        },
+        "PHASE4": {
+          "removed": 1,
+          "denominator": 3,
+          "pct": 33.33,
+          "wilson95": [
+            6.15,
+            79.23
+          ]
+        },
+        "NA": {
+          "removed": 2,
+          "denominator": 2,
+          "pct": 100.0,
+          "wilson95": [
+            34.24,
+            100.0
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        }
+      },
+      "FED": {
+        "NA": {
+          "removed": 0,
+          "denominator": 4,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            48.99
+          ]
+        },
+        "PHASE3": {
+          "removed": 1,
+          "denominator": 4,
+          "pct": 25.0,
+          "wilson95": [
+            4.56,
+            69.94
+          ]
+        },
+        "PHASE4": {
+          "removed": 0,
+          "denominator": 2,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            65.76
+          ]
+        },
+        "PHASE1": {
+          "removed": 1,
+          "denominator": 1,
+          "pct": 100.0,
+          "wilson95": [
+            20.65,
+            100.0
+          ]
+        },
+        "PHASE2": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        }
+      },
+      "NETWORK": {
+        "PHASE2": {
+          "removed": 17,
+          "denominator": 98,
+          "pct": 17.35,
+          "wilson95": [
+            11.12,
+            26.04
+          ]
+        },
+        "PHASE3": {
+          "removed": 9,
+          "denominator": 62,
+          "pct": 14.52,
+          "wilson95": [
+            7.83,
+            25.34
+          ]
+        },
+        "NA": {
+          "removed": 6,
+          "denominator": 31,
+          "pct": 19.35,
+          "wilson95": [
+            9.19,
+            36.28
+          ]
+        },
+        "PHASE1": {
+          "removed": 1,
+          "denominator": 10,
+          "pct": 10.0,
+          "wilson95": [
+            1.79,
+            40.42
+          ]
+        },
+        "PHASE4": {
+          "removed": 1,
+          "denominator": 8,
+          "pct": 12.5,
+          "wilson95": [
+            2.24,
+            47.09
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 1,
+          "denominator": 7,
+          "pct": 14.29,
+          "wilson95": [
+            2.57,
+            51.31
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 1,
+          "denominator": 7,
+          "pct": 14.29,
+          "wilson95": [
+            2.57,
+            51.31
+          ]
+        }
+      }
+    },
+    "median_enrollment_removed": 131.0,
+    "enrollment_n_removed": 3474,
+    "median_enrollment_evermulti_not_removed": 132,
+    "enrollment_n_evermulti_not_removed": 11401,
+    "name_change_pair_trials": {
+      "Serbia <-> Serbia and Montenegro": 2,
+      "Serbia <-> Federal Republic of Yugoslavia": 1
+    },
+    "name_change_pair_any_n": 3,
+    "per_country_top_by_removed_count": [
+      {
+        "country": "Germany",
+        "ever_present": 5540,
+        "removed": 462,
+        "current": 5078,
+        "removed_pct_of_ever": 8.34
+      },
+      {
+        "country": "Canada",
+        "ever_present": 5148,
+        "removed": 378,
+        "current": 4770,
+        "removed_pct_of_ever": 7.34
+      },
+      {
+        "country": "France",
+        "ever_present": 4893,
+        "removed": 376,
+        "current": 4517,
+        "removed_pct_of_ever": 7.68
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 5130,
+        "removed": 371,
+        "current": 4759,
+        "removed_pct_of_ever": 7.23
+      },
+      {
+        "country": "Italy",
+        "ever_present": 4566,
+        "removed": 348,
+        "current": 4218,
+        "removed_pct_of_ever": 7.62
+      },
+      {
+        "country": "United States",
+        "ever_present": 9861,
+        "removed": 347,
+        "current": 9514,
+        "removed_pct_of_ever": 3.52
+      },
+      {
+        "country": "Spain",
+        "ever_present": 5617,
+        "removed": 312,
+        "current": 5305,
+        "removed_pct_of_ever": 5.55
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 3022,
+        "removed": 282,
+        "current": 2740,
+        "removed_pct_of_ever": 9.33
+      },
+      {
+        "country": "Australia",
+        "ever_present": 3658,
+        "removed": 259,
+        "current": 3399,
+        "removed_pct_of_ever": 7.08
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 3387,
+        "removed": 239,
+        "current": 3148,
+        "removed_pct_of_ever": 7.06
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1943,
+        "removed": 197,
+        "current": 1746,
+        "removed_pct_of_ever": 10.14
+      },
+      {
+        "country": "Poland",
+        "ever_present": 3635,
+        "removed": 189,
+        "current": 3446,
+        "removed_pct_of_ever": 5.2
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 2167,
+        "removed": 188,
+        "current": 1979,
+        "removed_pct_of_ever": 8.68
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 2239,
+        "removed": 174,
+        "current": 2065,
+        "removed_pct_of_ever": 7.77
+      },
+      {
+        "country": "Switzerland",
+        "ever_present": 1470,
+        "removed": 165,
+        "current": 1305,
+        "removed_pct_of_ever": 11.22
+      },
+      {
+        "country": "Mexico",
+        "ever_present": 1389,
+        "removed": 165,
+        "current": 1224,
+        "removed_pct_of_ever": 11.88
+      },
+      {
+        "country": "Israel",
+        "ever_present": 1993,
+        "removed": 163,
+        "current": 1830,
+        "removed_pct_of_ever": 8.18
+      },
+      {
+        "country": "Austria",
+        "ever_present": 1690,
+        "removed": 156,
+        "current": 1534,
+        "removed_pct_of_ever": 9.23
+      },
+      {
+        "country": "Romania",
+        "ever_present": 1079,
+        "removed": 156,
+        "current": 923,
+        "removed_pct_of_ever": 14.46
+      },
+      {
+        "country": "Sweden",
+        "ever_present": 1473,
+        "removed": 155,
+        "current": 1318,
+        "removed_pct_of_ever": 10.52
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 2537,
+        "removed": 153,
+        "current": 2384,
+        "removed_pct_of_ever": 6.03
+      },
+      {
+        "country": "Brazil",
+        "ever_present": 1590,
+        "removed": 150,
+        "current": 1440,
+        "removed_pct_of_ever": 9.43
+      },
+      {
+        "country": "China",
+        "ever_present": 1513,
+        "removed": 141,
+        "current": 1372,
+        "removed_pct_of_ever": 9.32
+      },
+      {
+        "country": "Denmark",
+        "ever_present": 1666,
+        "removed": 141,
+        "current": 1525,
+        "removed_pct_of_ever": 8.46
+      },
+      {
+        "country": "Argentina",
+        "ever_present": 1446,
+        "removed": 134,
+        "current": 1312,
+        "removed_pct_of_ever": 9.27
+      }
+    ],
+    "per_country_top_rate_ever_ge1000": [
+      {
+        "country": "Romania",
+        "ever_present": 1079,
+        "removed": 156,
+        "current": 923,
+        "removed_pct_of_ever": 14.46
+      },
+      {
+        "country": "Mexico",
+        "ever_present": 1389,
+        "removed": 165,
+        "current": 1224,
+        "removed_pct_of_ever": 11.88
+      },
+      {
+        "country": "Switzerland",
+        "ever_present": 1470,
+        "removed": 165,
+        "current": 1305,
+        "removed_pct_of_ever": 11.22
+      },
+      {
+        "country": "Portugal",
+        "ever_present": 1012,
+        "removed": 108,
+        "current": 904,
+        "removed_pct_of_ever": 10.67
+      },
+      {
+        "country": "Ukraine",
+        "ever_present": 1186,
+        "removed": 125,
+        "current": 1061,
+        "removed_pct_of_ever": 10.54
+      },
+      {
+        "country": "Sweden",
+        "ever_present": 1473,
+        "removed": 155,
+        "current": 1318,
+        "removed_pct_of_ever": 10.52
+      },
+      {
+        "country": "New Zealand",
+        "ever_present": 1024,
+        "removed": 106,
+        "current": 918,
+        "removed_pct_of_ever": 10.35
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1943,
+        "removed": 197,
+        "current": 1746,
+        "removed_pct_of_ever": 10.14
+      },
+      {
+        "country": "Brazil",
+        "ever_present": 1590,
+        "removed": 150,
+        "current": 1440,
+        "removed_pct_of_ever": 9.43
+      },
+      {
+        "country": "Turkey (T\u00fcrkiye)",
+        "ever_present": 1371,
+        "removed": 128,
+        "current": 1243,
+        "removed_pct_of_ever": 9.34
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 3022,
+        "removed": 282,
+        "current": 2740,
+        "removed_pct_of_ever": 9.33
+      },
+      {
+        "country": "China",
+        "ever_present": 1513,
+        "removed": 141,
+        "current": 1372,
+        "removed_pct_of_ever": 9.32
+      },
+      {
+        "country": "Argentina",
+        "ever_present": 1446,
+        "removed": 134,
+        "current": 1312,
+        "removed_pct_of_ever": 9.27
+      },
+      {
+        "country": "Austria",
+        "ever_present": 1690,
+        "removed": 156,
+        "current": 1534,
+        "removed_pct_of_ever": 9.23
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 2167,
+        "removed": 188,
+        "current": 1979,
+        "removed_pct_of_ever": 8.68
+      },
+      {
+        "country": "Denmark",
+        "ever_present": 1666,
+        "removed": 141,
+        "current": 1525,
+        "removed_pct_of_ever": 8.46
+      },
+      {
+        "country": "Germany",
+        "ever_present": 5540,
+        "removed": 462,
+        "current": 5078,
+        "removed_pct_of_ever": 8.34
+      },
+      {
+        "country": "Israel",
+        "ever_present": 1993,
+        "removed": 163,
+        "current": 1830,
+        "removed_pct_of_ever": 8.18
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 2239,
+        "removed": 174,
+        "current": 2065,
+        "removed_pct_of_ever": 7.77
+      },
+      {
+        "country": "France",
+        "ever_present": 4893,
+        "removed": 376,
+        "current": 4517,
+        "removed_pct_of_ever": 7.68
+      },
+      {
+        "country": "Italy",
+        "ever_present": 4566,
+        "removed": 348,
+        "current": 4218,
+        "removed_pct_of_ever": 7.62
+      },
+      {
+        "country": "Canada",
+        "ever_present": 5148,
+        "removed": 378,
+        "current": 4770,
+        "removed_pct_of_ever": 7.34
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 5130,
+        "removed": 371,
+        "current": 4759,
+        "removed_pct_of_ever": 7.23
+      },
+      {
+        "country": "Bulgaria",
+        "ever_present": 1287,
+        "removed": 92,
+        "current": 1195,
+        "removed_pct_of_ever": 7.15
+      },
+      {
+        "country": "Australia",
+        "ever_present": 3658,
+        "removed": 259,
+        "current": 3399,
+        "removed_pct_of_ever": 7.08
+      }
+    ],
+    "per_country_top_rate_ever_ge500": [
+      {
+        "country": "Colombia",
+        "ever_present": 626,
+        "removed": 110,
+        "current": 516,
+        "removed_pct_of_ever": 17.57
+      },
+      {
+        "country": "Romania",
+        "ever_present": 1079,
+        "removed": 156,
+        "current": 923,
+        "removed_pct_of_ever": 14.46
+      },
+      {
+        "country": "Chile",
+        "ever_present": 711,
+        "removed": 95,
+        "current": 616,
+        "removed_pct_of_ever": 13.36
+      },
+      {
+        "country": "Puerto Rico",
+        "ever_present": 980,
+        "removed": 130,
+        "current": 850,
+        "removed_pct_of_ever": 13.27
+      },
+      {
+        "country": "Ireland",
+        "ever_present": 707,
+        "removed": 90,
+        "current": 617,
+        "removed_pct_of_ever": 12.73
+      },
+      {
+        "country": "Hong Kong",
+        "ever_present": 695,
+        "removed": 83,
+        "current": 612,
+        "removed_pct_of_ever": 11.94
+      },
+      {
+        "country": "Mexico",
+        "ever_present": 1389,
+        "removed": 165,
+        "current": 1224,
+        "removed_pct_of_ever": 11.88
+      },
+      {
+        "country": "Switzerland",
+        "ever_present": 1470,
+        "removed": 165,
+        "current": 1305,
+        "removed_pct_of_ever": 11.22
+      },
+      {
+        "country": "South Africa",
+        "ever_present": 949,
+        "removed": 106,
+        "current": 843,
+        "removed_pct_of_ever": 11.17
+      },
+      {
+        "country": "Portugal",
+        "ever_present": 1012,
+        "removed": 108,
+        "current": 904,
+        "removed_pct_of_ever": 10.67
+      },
+      {
+        "country": "Ukraine",
+        "ever_present": 1186,
+        "removed": 125,
+        "current": 1061,
+        "removed_pct_of_ever": 10.54
+      },
+      {
+        "country": "Singapore",
+        "ever_present": 769,
+        "removed": 81,
+        "current": 688,
+        "removed_pct_of_ever": 10.53
+      },
+      {
+        "country": "Sweden",
+        "ever_present": 1473,
+        "removed": 155,
+        "current": 1318,
+        "removed_pct_of_ever": 10.52
+      },
+      {
+        "country": "New Zealand",
+        "ever_present": 1024,
+        "removed": 106,
+        "current": 918,
+        "removed_pct_of_ever": 10.35
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1943,
+        "removed": 197,
+        "current": 1746,
+        "removed_pct_of_ever": 10.14
+      },
+      {
+        "country": "Finland",
+        "ever_present": 833,
+        "removed": 83,
+        "current": 750,
+        "removed_pct_of_ever": 9.96
+      },
+      {
+        "country": "Norway",
+        "ever_present": 784,
+        "removed": 74,
+        "current": 710,
+        "removed_pct_of_ever": 9.44
+      },
+      {
+        "country": "Brazil",
+        "ever_present": 1590,
+        "removed": 150,
+        "current": 1440,
+        "removed_pct_of_ever": 9.43
+      },
+      {
+        "country": "Turkey (T\u00fcrkiye)",
+        "ever_present": 1371,
+        "removed": 128,
+        "current": 1243,
+        "removed_pct_of_ever": 9.34
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 3022,
+        "removed": 282,
+        "current": 2740,
+        "removed_pct_of_ever": 9.33
+      },
+      {
+        "country": "China",
+        "ever_present": 1513,
+        "removed": 141,
+        "current": 1372,
+        "removed_pct_of_ever": 9.32
+      },
+      {
+        "country": "Argentina",
+        "ever_present": 1446,
+        "removed": 134,
+        "current": 1312,
+        "removed_pct_of_ever": 9.27
+      },
+      {
+        "country": "Austria",
+        "ever_present": 1690,
+        "removed": 156,
+        "current": 1534,
+        "removed_pct_of_ever": 9.23
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 2167,
+        "removed": 188,
+        "current": 1979,
+        "removed_pct_of_ever": 8.68
+      },
+      {
+        "country": "Denmark",
+        "ever_present": 1666,
+        "removed": 141,
+        "current": 1525,
+        "removed_pct_of_ever": 8.46
+      }
+    ],
+    "per_country_bottom_rate_ever_ge1000": [
+      {
+        "country": "United States",
+        "ever_present": 9861,
+        "removed": 347,
+        "current": 9514,
+        "removed_pct_of_ever": 3.52
+      },
+      {
+        "country": "Japan",
+        "ever_present": 2208,
+        "removed": 109,
+        "current": 2099,
+        "removed_pct_of_ever": 4.94
+      },
+      {
+        "country": "Poland",
+        "ever_present": 3635,
+        "removed": 189,
+        "current": 3446,
+        "removed_pct_of_ever": 5.2
+      },
+      {
+        "country": "Spain",
+        "ever_present": 5617,
+        "removed": 312,
+        "current": 5305,
+        "removed_pct_of_ever": 5.55
+      },
+      {
+        "country": "Taiwan",
+        "ever_present": 1830,
+        "removed": 105,
+        "current": 1725,
+        "removed_pct_of_ever": 5.74
+      },
+      {
+        "country": "Greece",
+        "ever_present": 1182,
+        "removed": 71,
+        "current": 1111,
+        "removed_pct_of_ever": 6.01
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 2537,
+        "removed": 153,
+        "current": 2384,
+        "removed_pct_of_ever": 6.03
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 3387,
+        "removed": 239,
+        "current": 3148,
+        "removed_pct_of_ever": 7.06
+      },
+      {
+        "country": "Australia",
+        "ever_present": 3658,
+        "removed": 259,
+        "current": 3399,
+        "removed_pct_of_ever": 7.08
+      },
+      {
+        "country": "Bulgaria",
+        "ever_present": 1287,
+        "removed": 92,
+        "current": 1195,
+        "removed_pct_of_ever": 7.15
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 5130,
+        "removed": 371,
+        "current": 4759,
+        "removed_pct_of_ever": 7.23
+      },
+      {
+        "country": "Canada",
+        "ever_present": 5148,
+        "removed": 378,
+        "current": 4770,
+        "removed_pct_of_ever": 7.34
+      },
+      {
+        "country": "Italy",
+        "ever_present": 4566,
+        "removed": 348,
+        "current": 4218,
+        "removed_pct_of_ever": 7.62
+      },
+      {
+        "country": "France",
+        "ever_present": 4893,
+        "removed": 376,
+        "current": 4517,
+        "removed_pct_of_ever": 7.68
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 2239,
+        "removed": 174,
+        "current": 2065,
+        "removed_pct_of_ever": 7.77
+      }
+    ],
+    "per_country_named": {
+      "United States": {
+        "country": "United States",
+        "ever_present": 9861,
+        "removed": 347,
+        "current": 9514,
+        "removed_pct_of_ever": 3.52
+      },
+      "China": {
+        "country": "China",
+        "ever_present": 1513,
+        "removed": 141,
+        "current": 1372,
+        "removed_pct_of_ever": 9.32
+      },
+      "Russia": {
+        "country": "Russia",
+        "ever_present": 1943,
+        "removed": 197,
+        "current": 1746,
+        "removed_pct_of_ever": 10.14
+      },
+      "Ukraine": {
+        "country": "Ukraine",
+        "ever_present": 1186,
+        "removed": 125,
+        "current": 1061,
+        "removed_pct_of_ever": 10.54
+      },
+      "Germany": {
+        "country": "Germany",
+        "ever_present": 5540,
+        "removed": 462,
+        "current": 5078,
+        "removed_pct_of_ever": 8.34
+      },
+      "United Kingdom": {
+        "country": "United Kingdom",
+        "ever_present": 5130,
+        "removed": 371,
+        "current": 4759,
+        "removed_pct_of_ever": 7.23
+      },
+      "India": {
+        "country": "India",
+        "ever_present": 764,
+        "removed": 59,
+        "current": 705,
+        "removed_pct_of_ever": 7.72
+      },
+      "Canada": {
+        "country": "Canada",
+        "ever_present": 5148,
+        "removed": 378,
+        "current": 4770,
+        "removed_pct_of_ever": 7.34
+      }
+    },
+    "distinct_ever_countries": 186,
+    "distinct_removed_countries": 142,
+    "instance_by_start_year": {
+      "2015": {
+        "removed_instances": 1799,
+        "ever_instances": 13227,
+        "removed_pct": 13.6
+      },
+      "2016": {
+        "removed_instances": 1288,
+        "ever_instances": 11570,
+        "removed_pct": 11.13
+      },
+      "2017": {
+        "removed_instances": 847,
+        "ever_instances": 12896,
+        "removed_pct": 6.57
+      },
+      "2018": {
+        "removed_instances": 881,
+        "ever_instances": 13442,
+        "removed_pct": 6.55
+      },
+      "2019": {
+        "removed_instances": 826,
+        "ever_instances": 13208,
+        "removed_pct": 6.25
+      },
+      "2020": {
+        "removed_instances": 901,
+        "ever_instances": 13373,
+        "removed_pct": 6.74
+      },
+      "2021": {
+        "removed_instances": 1073,
+        "ever_instances": 15762,
+        "removed_pct": 6.81
+      },
+      "2022": {
+        "removed_instances": 901,
+        "ever_instances": 13417,
+        "removed_pct": 6.72
+      }
+    },
+    "sens_2017_2022": {
+      "trial": {
+        "removed": 2569,
+        "denominator": 11420,
+        "pct": 22.5,
+        "wilson95": [
+          21.74,
+          23.27
+        ]
+      },
+      "instance": {
+        "removed_instances": 5429,
+        "ever_instances": 82098,
+        "removed_pct": 6.61
+      }
+    },
+    "sens_2015_2016": {
+      "trial": {
+        "removed": 905,
+        "denominator": 3456,
+        "pct": 26.19,
+        "wilson95": [
+          24.75,
+          27.68
+        ]
+      },
+      "instance": {
+        "removed_instances": 3087,
+        "ever_instances": 24797,
+        "removed_pct": 12.45
+      }
+    },
+    "currently_multicountry_sensitivity": {
+      "trial": {
+        "removed": 2742,
+        "denominator": 14144,
+        "pct": 19.39,
+        "wilson95": [
+          18.74,
+          20.05
+        ]
+      },
+      "removed_trials_current_lt2_n": 732,
+      "note": "Denominator by current countries only; ever-multicountry headline includes trials entering via removed countries."
+    },
+    "clustering": {
+      "removed_ge5_trials_n": 398,
+      "removed_ge5_instances": 3754,
+      "removed_ge5_instance_share_pct": 44.08,
+      "removed_ge2_instance_share_pct": 76.56,
+      "note": "Country instances cluster within trials; instance share is descriptive, not independent."
+    },
+    "zero_current_composition": {
+      "n": 993,
+      "ever_single_n": 824,
+      "ever_multicountry_inside_headline_n": 169,
+      "status_mix": {
+        "WITHDRAWN": 701,
+        "COMPLETED": 236,
+        "TERMINATED": 35,
+        "UNKNOWN": 9,
+        "NOT_YET_RECRUITING": 9,
+        "ACTIVE_NOT_RECRUITING": 3
+      }
+    },
+    "sponsor_standardized": {
+      "crude_gap_pp": 10.6,
+      "footprint_fine_bins": {
+        "INDUSTRY": 23.34,
+        "OTHER": 21.01,
+        "gap_pp": 2.33
+      },
+      "status_x_footprint_coarse": {
+        "INDUSTRY": 23.08,
+        "OTHER": 22.73,
+        "gap_pp": 0.35
+      },
+      "instance_by_sponsor": {
+        "INDUSTRY": {
+          "removed_instances": 7737,
+          "ever_instances": 94626,
+          "removed_pct": 8.18
+        },
+        "OTHER": {
+          "removed_instances": 641,
+          "ever_instances": 9980,
+          "removed_pct": 6.42
+        }
+      },
+      "note": "Direct standardization to pooled ever-multicountry mix; residual is finer-footprint/era-confounded."
+    },
+    "name_change_pair_any_all_removed_n": 3,
+    "name_change_pairs_checked": 26
+  },
+  "secondary_2010_2014": {
+    "label": "secondary_2010_2014",
+    "n_interventional": 76171,
+    "ever_multicountry": {
+      "removed": 2291,
+      "denominator": 8131,
+      "pct": 28.18,
+      "wilson95": [
+        27.21,
+        29.16
+      ]
+    },
+    "ever_multicountry_share_of_all_pct": 10.67,
+    "removed_share_of_all_pct": 3.01,
+    "any_removed_all_trials_n": 3332,
+    "ever_ge1_removed_share": {
+      "removed": 3332,
+      "denominator": 70944,
+      "pct": 4.7,
+      "wilson95": [
+        4.54,
+        4.85
+      ]
+    },
+    "ever_single_country_removed_n": 1041,
+    "zero_current_countries_removed_n": 1399,
+    "zero_current_locations_removed_n": 1399,
+    "no_current_no_removed_n": 5227,
+    "by_start_year": {
+      "2011": {
+        "removed": 493,
+        "denominator": 1675,
+        "pct": 29.43,
+        "wilson95": [
+          27.3,
+          31.66
+        ]
+      },
+      "2012": {
+        "removed": 484,
+        "denominator": 1663,
+        "pct": 29.1,
+        "wilson95": [
+          26.97,
+          31.33
+        ]
+      },
+      "2014": {
+        "removed": 428,
+        "denominator": 1659,
+        "pct": 25.8,
+        "wilson95": [
+          23.75,
+          27.96
+        ]
+      },
+      "2010": {
+        "removed": 416,
+        "denominator": 1576,
+        "pct": 26.4,
+        "wilson95": [
+          24.28,
+          28.63
+        ]
+      },
+      "2013": {
+        "removed": 470,
+        "denominator": 1558,
+        "pct": 30.17,
+        "wilson95": [
+          27.94,
+          32.49
+        ]
+      }
+    },
+    "by_sponsor": {
+      "INDUSTRY": {
+        "removed": 2036,
+        "denominator": 6513,
+        "pct": 31.26,
+        "wilson95": [
+          30.15,
+          32.4
+        ]
+      },
+      "OTHER": {
+        "removed": 186,
+        "denominator": 1244,
+        "pct": 14.95,
+        "wilson95": [
+          13.08,
+          17.04
+        ]
+      },
+      "NETWORK": {
+        "removed": 30,
+        "denominator": 163,
+        "pct": 18.4,
+        "wilson95": [
+          13.21,
+          25.06
+        ]
+      },
+      "NIH": {
+        "removed": 30,
+        "denominator": 150,
+        "pct": 20.0,
+        "wilson95": [
+          14.38,
+          27.11
+        ]
+      },
+      "OTHER_GOV": {
+        "removed": 7,
+        "denominator": 47,
+        "pct": 14.89,
+        "wilson95": [
+          7.41,
+          27.69
+        ]
+      },
+      "FED": {
+        "removed": 1,
+        "denominator": 9,
+        "pct": 11.11,
+        "wilson95": [
+          1.99,
+          43.5
+        ]
+      },
+      "INDIV": {
+        "removed": 1,
+        "denominator": 5,
+        "pct": 20.0,
+        "wilson95": [
+          3.62,
+          62.45
+        ]
+      }
+    },
+    "by_phase": {
+      "PHASE3": {
+        "removed": 976,
+        "denominator": 2767,
+        "pct": 35.27,
+        "wilson95": [
+          33.51,
+          37.07
+        ]
+      },
+      "PHASE2": {
+        "removed": 570,
+        "denominator": 2195,
+        "pct": 25.97,
+        "wilson95": [
+          24.18,
+          27.84
+        ]
+      },
+      "NA": {
+        "removed": 184,
+        "denominator": 1167,
+        "pct": 15.77,
+        "wilson95": [
+          13.79,
+          17.97
+        ]
+      },
+      "PHASE1": {
+        "removed": 262,
+        "denominator": 924,
+        "pct": 28.35,
+        "wilson95": [
+          25.54,
+          31.35
+        ]
+      },
+      "PHASE4": {
+        "removed": 149,
+        "denominator": 530,
+        "pct": 28.11,
+        "wilson95": [
+          24.45,
+          32.09
+        ]
+      },
+      "PHASE1/PHASE2": {
+        "removed": 98,
+        "denominator": 364,
+        "pct": 26.92,
+        "wilson95": [
+          22.62,
+          31.7
+        ]
+      },
+      "PHASE2/PHASE3": {
+        "removed": 49,
+        "denominator": 172,
+        "pct": 28.49,
+        "wilson95": [
+          22.27,
+          35.65
+        ]
+      },
+      "EARLY_PHASE1": {
+        "removed": 3,
+        "denominator": 12,
+        "pct": 25.0,
+        "wilson95": [
+          8.89,
+          53.23
+        ]
+      }
+    },
+    "by_status": {
+      "COMPLETED": {
+        "removed": 1761,
+        "denominator": 6516,
+        "pct": 27.03,
+        "wilson95": [
+          25.96,
+          28.12
+        ]
+      },
+      "TERMINATED": {
+        "removed": 410,
+        "denominator": 1108,
+        "pct": 37.0,
+        "wilson95": [
+          34.21,
+          39.89
+        ]
+      },
+      "UNKNOWN": {
+        "removed": 32,
+        "denominator": 258,
+        "pct": 12.4,
+        "wilson95": [
+          8.92,
+          16.99
+        ]
+      },
+      "ACTIVE_NOT_RECRUITING": {
+        "removed": 31,
+        "denominator": 121,
+        "pct": 25.62,
+        "wilson95": [
+          18.68,
+          34.06
+        ]
+      },
+      "WITHDRAWN": {
+        "removed": 52,
+        "denominator": 98,
+        "pct": 53.06,
+        "wilson95": [
+          43.25,
+          62.64
+        ]
+      },
+      "RECRUITING": {
+        "removed": 4,
+        "denominator": 17,
+        "pct": 23.53,
+        "wilson95": [
+          9.55,
+          47.26
+        ]
+      },
+      "SUSPENDED": {
+        "removed": 1,
+        "denominator": 12,
+        "pct": 8.33,
+        "wilson95": [
+          1.49,
+          35.39
+        ]
+      },
+      "ENROLLING_BY_INVITATION": {
+        "removed": 0,
+        "denominator": 1,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          79.35
+        ]
+      }
+    },
+    "status_mix_removed": {
+      "COMPLETED": 1761,
+      "TERMINATED": 410,
+      "WITHDRAWN": 52,
+      "UNKNOWN": 32,
+      "ACTIVE_NOT_RECRUITING": 31,
+      "RECRUITING": 4,
+      "SUSPENDED": 1
+    },
+    "status_mix_evermulti_not_removed": {
+      "COMPLETED": 4755,
+      "TERMINATED": 698,
+      "UNKNOWN": 226,
+      "ACTIVE_NOT_RECRUITING": 90,
+      "WITHDRAWN": 46,
+      "RECRUITING": 13,
+      "SUSPENDED": 11,
+      "ENROLLING_BY_INVITATION": 1
+    },
+    "n_removed_dist": {
+      "1": 1159,
+      "2": 430,
+      "3": 188,
+      "4": 116,
+      "5": 78,
+      "6": 49,
+      "7": 37,
+      "8": 32,
+      "9": 27,
+      "10": 21,
+      "11": 19,
+      "12": 18,
+      "13": 12,
+      "14": 16,
+      "15": 9,
+      "16": 11,
+      "17": 6,
+      "18": 8,
+      "19": 6,
+      "20": 4,
+      "21": 7,
+      "22": 7,
+      "23": 2,
+      "24": 5,
+      "25": 2,
+      "26": 4,
+      "28": 1,
+      "29": 3,
+      "30": 1,
+      "31": 1,
+      "32": 2,
+      "33": 2,
+      "34": 2,
+      "35": 1,
+      "40": 1,
+      "41": 1,
+      "42": 2,
+      "48": 1
+    },
+    "removed_ge2_n": 1132,
+    "removed_ge3_n": 702,
+    "median_removed_per_removed_trial": 1,
+    "median_ever_countries_evermulti": 4,
+    "median_ever_countries_removed": 9,
+    "median_share_ever_removed_among_removed": 0.25,
+    "country_trial_instances": {
+      "ever_instances": 58593,
+      "removed_instances": 7498,
+      "removed_pct_of_ever_instances": 12.8
+    },
+    "overlap_removed_intersect_current_n": 0,
+    "overlap_examples_country_counts": {},
+    "current_country_count_among_removed": {
+      "0": 358,
+      "1": 315,
+      "2": 153,
+      "3": 137,
+      "4": 126,
+      "5+": 1202
+    },
+    "has_results_removed_pct": 71.32,
+    "has_results_evermulti_not_removed_pct": 54.32,
+    "by_ever_country_count_bin": {
+      "2": {
+        "removed": 316,
+        "denominator": 2465,
+        "pct": 12.82,
+        "wilson95": [
+          11.56,
+          14.2
+        ]
+      },
+      "10+": {
+        "removed": 1043,
+        "denominator": 1996,
+        "pct": 52.25,
+        "wilson95": [
+          50.06,
+          54.44
+        ]
+      },
+      "5-9": {
+        "removed": 608,
+        "denominator": 1943,
+        "pct": 31.29,
+        "wilson95": [
+          29.27,
+          33.39
+        ]
+      },
+      "3-4": {
+        "removed": 324,
+        "denominator": 1727,
+        "pct": 18.76,
+        "wilson95": [
+          16.99,
+          20.67
+        ]
+      }
+    },
+    "by_sponsor_x_everbin": {
+      "INDUSTRY": {
+        "10+": {
+          "removed": 1010,
+          "denominator": 1922,
+          "pct": 52.55,
+          "wilson95": [
+            50.31,
+            54.77
+          ]
+        },
+        "5-9": {
+          "removed": 539,
+          "denominator": 1694,
+          "pct": 31.82,
+          "wilson95": [
+            29.64,
+            34.08
+          ]
+        },
+        "2": {
+          "removed": 224,
+          "denominator": 1577,
+          "pct": 14.2,
+          "wilson95": [
+            12.57,
+            16.01
+          ]
+        },
+        "3-4": {
+          "removed": 263,
+          "denominator": 1320,
+          "pct": 19.92,
+          "wilson95": [
+            17.86,
+            22.16
+          ]
+        }
+      },
+      "OTHER": {
+        "2": {
+          "removed": 74,
+          "denominator": 706,
+          "pct": 10.48,
+          "wilson95": [
+            8.43,
+            12.96
+          ]
+        },
+        "3-4": {
+          "removed": 39,
+          "denominator": 309,
+          "pct": 12.62,
+          "wilson95": [
+            9.37,
+            16.79
+          ]
+        },
+        "5-9": {
+          "removed": 49,
+          "denominator": 173,
+          "pct": 28.32,
+          "wilson95": [
+            22.14,
+            35.45
+          ]
+        },
+        "10+": {
+          "removed": 24,
+          "denominator": 56,
+          "pct": 42.86,
+          "wilson95": [
+            30.77,
+            55.86
+          ]
+        }
+      }
+    },
+    "by_sponsor_x_phase": {
+      "INDUSTRY": {
+        "PHASE3": {
+          "removed": 926,
+          "denominator": 2443,
+          "pct": 37.9,
+          "wilson95": [
+            36.0,
+            39.85
+          ]
+        },
+        "PHASE2": {
+          "removed": 516,
+          "denominator": 1849,
+          "pct": 27.91,
+          "wilson95": [
+            25.91,
+            30.0
+          ]
+        },
+        "PHASE1": {
+          "removed": 243,
+          "denominator": 823,
+          "pct": 29.53,
+          "wilson95": [
+            26.51,
+            32.73
+          ]
+        },
+        "NA": {
+          "removed": 115,
+          "denominator": 618,
+          "pct": 18.61,
+          "wilson95": [
+            15.74,
+            21.87
+          ]
+        },
+        "PHASE4": {
+          "removed": 118,
+          "denominator": 374,
+          "pct": 31.55,
+          "wilson95": [
+            27.05,
+            36.43
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 82,
+          "denominator": 298,
+          "pct": 27.52,
+          "wilson95": [
+            22.76,
+            32.85
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 36,
+          "denominator": 103,
+          "pct": 34.95,
+          "wilson95": [
+            26.43,
+            44.55
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 0,
+          "denominator": 5,
+          "pct": 0.0,
+          "wilson95": [
+            -0.0,
+            43.45
+          ]
+        }
+      },
+      "OTHER": {
+        "NA": {
+          "removed": 62,
+          "denominator": 509,
+          "pct": 12.18,
+          "wilson95": [
+            9.62,
+            15.31
+          ]
+        },
+        "PHASE3": {
+          "removed": 37,
+          "denominator": 228,
+          "pct": 16.23,
+          "wilson95": [
+            12.01,
+            21.57
+          ]
+        },
+        "PHASE2": {
+          "removed": 29,
+          "denominator": 211,
+          "pct": 13.74,
+          "wilson95": [
+            9.74,
+            19.04
+          ]
+        },
+        "PHASE4": {
+          "removed": 26,
+          "denominator": 134,
+          "pct": 19.4,
+          "wilson95": [
+            13.6,
+            26.91
+          ]
+        },
+        "PHASE1": {
+          "removed": 12,
+          "denominator": 59,
+          "pct": 20.34,
+          "wilson95": [
+            12.04,
+            32.27
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 7,
+          "denominator": 51,
+          "pct": 13.73,
+          "wilson95": [
+            6.81,
+            25.72
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 11,
+          "denominator": 46,
+          "pct": 23.91,
+          "wilson95": [
+            13.91,
+            37.94
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 2,
+          "denominator": 6,
+          "pct": 33.33,
+          "wilson95": [
+            9.68,
+            70.0
+          ]
+        }
+      },
+      "NIH": {
+        "PHASE2": {
+          "removed": 13,
+          "denominator": 68,
+          "pct": 19.12,
+          "wilson95": [
+            11.53,
+            30.01
+          ]
+        },
+        "PHASE1": {
+          "removed": 5,
+          "denominator": 31,
+          "pct": 16.13,
+          "wilson95": [
+            7.09,
+            32.63
+          ]
+        },
+        "PHASE3": {
+          "removed": 4,
+          "denominator": 27,
+          "pct": 14.81,
+          "wilson95": [
+            5.92,
+            32.48
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 4,
+          "denominator": 13,
+          "pct": 30.77,
+          "wilson95": [
+            12.68,
+            57.63
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 3,
+          "denominator": 6,
+          "pct": 50.0,
+          "wilson95": [
+            18.76,
+            81.24
+          ]
+        },
+        "NA": {
+          "removed": 0,
+          "denominator": 3,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            56.15
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 1,
+          "denominator": 1,
+          "pct": 100.0,
+          "wilson95": [
+            20.65,
+            100.0
+          ]
+        },
+        "PHASE4": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        }
+      },
+      "FED": {
+        "NA": {
+          "removed": 0,
+          "denominator": 4,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            48.99
+          ]
+        },
+        "PHASE3": {
+          "removed": 1,
+          "denominator": 3,
+          "pct": 33.33,
+          "wilson95": [
+            6.15,
+            79.23
+          ]
+        },
+        "PHASE2": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        },
+        "PHASE4": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        }
+      },
+      "NETWORK": {
+        "PHASE2": {
+          "removed": 11,
+          "denominator": 60,
+          "pct": 18.33,
+          "wilson95": [
+            10.56,
+            29.92
+          ]
+        },
+        "PHASE3": {
+          "removed": 8,
+          "denominator": 51,
+          "pct": 15.69,
+          "wilson95": [
+            8.17,
+            28.01
+          ]
+        },
+        "NA": {
+          "removed": 5,
+          "denominator": 20,
+          "pct": 25.0,
+          "wilson95": [
+            11.19,
+            46.87
+          ]
+        },
+        "PHASE1": {
+          "removed": 1,
+          "denominator": 9,
+          "pct": 11.11,
+          "wilson95": [
+            1.99,
+            43.5
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 2,
+          "denominator": 9,
+          "pct": 22.22,
+          "wilson95": [
+            6.32,
+            54.74
+          ]
+        },
+        "PHASE4": {
+          "removed": 2,
+          "denominator": 8,
+          "pct": 25.0,
+          "wilson95": [
+            7.15,
+            59.07
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 1,
+          "denominator": 6,
+          "pct": 16.67,
+          "wilson95": [
+            3.01,
+            56.35
+          ]
+        }
+      }
+    },
+    "median_enrollment_removed": 167,
+    "enrollment_n_removed": 2291,
+    "median_enrollment_evermulti_not_removed": 150,
+    "enrollment_n_evermulti_not_removed": 5837,
+    "name_change_pair_trials": {
+      "Serbia <-> Serbia and Montenegro": 6
+    },
+    "name_change_pair_any_n": 6,
+    "per_country_top_by_removed_count": [
+      {
+        "country": "United States",
+        "ever_present": 5128,
+        "removed": 408,
+        "current": 4720,
+        "removed_pct_of_ever": 7.96
+      },
+      {
+        "country": "Germany",
+        "ever_present": 3329,
+        "removed": 390,
+        "current": 2939,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Canada",
+        "ever_present": 2895,
+        "removed": 333,
+        "current": 2562,
+        "removed_pct_of_ever": 11.5
+      },
+      {
+        "country": "Italy",
+        "ever_present": 2238,
+        "removed": 269,
+        "current": 1969,
+        "removed_pct_of_ever": 12.02
+      },
+      {
+        "country": "France",
+        "ever_present": 2579,
+        "removed": 265,
+        "current": 2314,
+        "removed_pct_of_ever": 10.28
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 2598,
+        "removed": 254,
+        "current": 2344,
+        "removed_pct_of_ever": 9.78
+      },
+      {
+        "country": "Spain",
+        "ever_present": 2465,
+        "removed": 226,
+        "current": 2239,
+        "removed_pct_of_ever": 9.17
+      },
+      {
+        "country": "Brazil",
+        "ever_present": 878,
+        "removed": 217,
+        "current": 661,
+        "removed_pct_of_ever": 24.72
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 1944,
+        "removed": 213,
+        "current": 1731,
+        "removed_pct_of_ever": 10.96
+      },
+      {
+        "country": "Poland",
+        "ever_present": 1910,
+        "removed": 199,
+        "current": 1711,
+        "removed_pct_of_ever": 10.42
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1451,
+        "removed": 189,
+        "current": 1262,
+        "removed_pct_of_ever": 13.03
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 1594,
+        "removed": 188,
+        "current": 1406,
+        "removed_pct_of_ever": 11.79
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1686,
+        "removed": 173,
+        "current": 1513,
+        "removed_pct_of_ever": 10.26
+      },
+      {
+        "country": "Argentina",
+        "ever_present": 840,
+        "removed": 164,
+        "current": 676,
+        "removed_pct_of_ever": 19.52
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 1365,
+        "removed": 160,
+        "current": 1205,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Austria",
+        "ever_present": 1075,
+        "removed": 150,
+        "current": 925,
+        "removed_pct_of_ever": 13.95
+      },
+      {
+        "country": "Mexico",
+        "ever_present": 882,
+        "removed": 149,
+        "current": 733,
+        "removed_pct_of_ever": 16.89
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 1184,
+        "removed": 143,
+        "current": 1041,
+        "removed_pct_of_ever": 12.08
+      },
+      {
+        "country": "India",
+        "ever_present": 617,
+        "removed": 143,
+        "current": 474,
+        "removed_pct_of_ever": 23.18
+      },
+      {
+        "country": "Israel",
+        "ever_present": 992,
+        "removed": 142,
+        "current": 850,
+        "removed_pct_of_ever": 14.31
+      },
+      {
+        "country": "Sweden",
+        "ever_present": 1002,
+        "removed": 141,
+        "current": 861,
+        "removed_pct_of_ever": 14.07
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 1367,
+        "removed": 141,
+        "current": 1226,
+        "removed_pct_of_ever": 10.31
+      },
+      {
+        "country": "Turkey (T\u00fcrkiye)",
+        "ever_present": 626,
+        "removed": 137,
+        "current": 489,
+        "removed_pct_of_ever": 21.88
+      },
+      {
+        "country": "Romania",
+        "ever_present": 918,
+        "removed": 136,
+        "current": 782,
+        "removed_pct_of_ever": 14.81
+      },
+      {
+        "country": "Puerto Rico",
+        "ever_present": 607,
+        "removed": 122,
+        "current": 485,
+        "removed_pct_of_ever": 20.1
+      }
+    ],
+    "per_country_top_rate_ever_ge1000": [
+      {
+        "country": "Sweden",
+        "ever_present": 1002,
+        "removed": 141,
+        "current": 861,
+        "removed_pct_of_ever": 14.07
+      },
+      {
+        "country": "Austria",
+        "ever_present": 1075,
+        "removed": 150,
+        "current": 925,
+        "removed_pct_of_ever": 13.95
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1451,
+        "removed": 189,
+        "current": 1262,
+        "removed_pct_of_ever": 13.03
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 1184,
+        "removed": 143,
+        "current": 1041,
+        "removed_pct_of_ever": 12.08
+      },
+      {
+        "country": "Italy",
+        "ever_present": 2238,
+        "removed": 269,
+        "current": 1969,
+        "removed_pct_of_ever": 12.02
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 1594,
+        "removed": 188,
+        "current": 1406,
+        "removed_pct_of_ever": 11.79
+      },
+      {
+        "country": "Germany",
+        "ever_present": 3329,
+        "removed": 390,
+        "current": 2939,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 1365,
+        "removed": 160,
+        "current": 1205,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Canada",
+        "ever_present": 2895,
+        "removed": 333,
+        "current": 2562,
+        "removed_pct_of_ever": 11.5
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 1944,
+        "removed": 213,
+        "current": 1731,
+        "removed_pct_of_ever": 10.96
+      },
+      {
+        "country": "Poland",
+        "ever_present": 1910,
+        "removed": 199,
+        "current": 1711,
+        "removed_pct_of_ever": 10.42
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 1367,
+        "removed": 141,
+        "current": 1226,
+        "removed_pct_of_ever": 10.31
+      },
+      {
+        "country": "France",
+        "ever_present": 2579,
+        "removed": 265,
+        "current": 2314,
+        "removed_pct_of_ever": 10.28
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1686,
+        "removed": 173,
+        "current": 1513,
+        "removed_pct_of_ever": 10.26
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 2598,
+        "removed": 254,
+        "current": 2344,
+        "removed_pct_of_ever": 9.78
+      },
+      {
+        "country": "Spain",
+        "ever_present": 2465,
+        "removed": 226,
+        "current": 2239,
+        "removed_pct_of_ever": 9.17
+      },
+      {
+        "country": "United States",
+        "ever_present": 5128,
+        "removed": 408,
+        "current": 4720,
+        "removed_pct_of_ever": 7.96
+      }
+    ],
+    "per_country_top_rate_ever_ge500": [
+      {
+        "country": "Brazil",
+        "ever_present": 878,
+        "removed": 217,
+        "current": 661,
+        "removed_pct_of_ever": 24.72
+      },
+      {
+        "country": "India",
+        "ever_present": 617,
+        "removed": 143,
+        "current": 474,
+        "removed_pct_of_ever": 23.18
+      },
+      {
+        "country": "Turkey (T\u00fcrkiye)",
+        "ever_present": 626,
+        "removed": 137,
+        "current": 489,
+        "removed_pct_of_ever": 21.88
+      },
+      {
+        "country": "Puerto Rico",
+        "ever_present": 607,
+        "removed": 122,
+        "current": 485,
+        "removed_pct_of_ever": 20.1
+      },
+      {
+        "country": "Argentina",
+        "ever_present": 840,
+        "removed": 164,
+        "current": 676,
+        "removed_pct_of_ever": 19.52
+      },
+      {
+        "country": "Mexico",
+        "ever_present": 882,
+        "removed": 149,
+        "current": 733,
+        "removed_pct_of_ever": 16.89
+      },
+      {
+        "country": "New Zealand",
+        "ever_present": 582,
+        "removed": 89,
+        "current": 493,
+        "removed_pct_of_ever": 15.29
+      },
+      {
+        "country": "South Africa",
+        "ever_present": 782,
+        "removed": 119,
+        "current": 663,
+        "removed_pct_of_ever": 15.22
+      },
+      {
+        "country": "Finland",
+        "ever_present": 537,
+        "removed": 81,
+        "current": 456,
+        "removed_pct_of_ever": 15.08
+      },
+      {
+        "country": "Switzerland",
+        "ever_present": 780,
+        "removed": 116,
+        "current": 664,
+        "removed_pct_of_ever": 14.87
+      },
+      {
+        "country": "Romania",
+        "ever_present": 918,
+        "removed": 136,
+        "current": 782,
+        "removed_pct_of_ever": 14.81
+      },
+      {
+        "country": "Israel",
+        "ever_present": 992,
+        "removed": 142,
+        "current": 850,
+        "removed_pct_of_ever": 14.31
+      },
+      {
+        "country": "Sweden",
+        "ever_present": 1002,
+        "removed": 141,
+        "current": 861,
+        "removed_pct_of_ever": 14.07
+      },
+      {
+        "country": "Austria",
+        "ever_present": 1075,
+        "removed": 150,
+        "current": 925,
+        "removed_pct_of_ever": 13.95
+      },
+      {
+        "country": "Greece",
+        "ever_present": 552,
+        "removed": 74,
+        "current": 478,
+        "removed_pct_of_ever": 13.41
+      },
+      {
+        "country": "Bulgaria",
+        "ever_present": 737,
+        "removed": 97,
+        "current": 640,
+        "removed_pct_of_ever": 13.16
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1451,
+        "removed": 189,
+        "current": 1262,
+        "removed_pct_of_ever": 13.03
+      },
+      {
+        "country": "Taiwan",
+        "ever_present": 831,
+        "removed": 103,
+        "current": 728,
+        "removed_pct_of_ever": 12.39
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 1184,
+        "removed": 143,
+        "current": 1041,
+        "removed_pct_of_ever": 12.08
+      },
+      {
+        "country": "Italy",
+        "ever_present": 2238,
+        "removed": 269,
+        "current": 1969,
+        "removed_pct_of_ever": 12.02
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 1594,
+        "removed": 188,
+        "current": 1406,
+        "removed_pct_of_ever": 11.79
+      },
+      {
+        "country": "Germany",
+        "ever_present": 3329,
+        "removed": 390,
+        "current": 2939,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 1365,
+        "removed": 160,
+        "current": 1205,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Canada",
+        "ever_present": 2895,
+        "removed": 333,
+        "current": 2562,
+        "removed_pct_of_ever": 11.5
+      },
+      {
+        "country": "Slovakia",
+        "ever_present": 583,
+        "removed": 67,
+        "current": 516,
+        "removed_pct_of_ever": 11.49
+      }
+    ],
+    "per_country_bottom_rate_ever_ge1000": [
+      {
+        "country": "United States",
+        "ever_present": 5128,
+        "removed": 408,
+        "current": 4720,
+        "removed_pct_of_ever": 7.96
+      },
+      {
+        "country": "Spain",
+        "ever_present": 2465,
+        "removed": 226,
+        "current": 2239,
+        "removed_pct_of_ever": 9.17
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 2598,
+        "removed": 254,
+        "current": 2344,
+        "removed_pct_of_ever": 9.78
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1686,
+        "removed": 173,
+        "current": 1513,
+        "removed_pct_of_ever": 10.26
+      },
+      {
+        "country": "France",
+        "ever_present": 2579,
+        "removed": 265,
+        "current": 2314,
+        "removed_pct_of_ever": 10.28
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 1367,
+        "removed": 141,
+        "current": 1226,
+        "removed_pct_of_ever": 10.31
+      },
+      {
+        "country": "Poland",
+        "ever_present": 1910,
+        "removed": 199,
+        "current": 1711,
+        "removed_pct_of_ever": 10.42
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 1944,
+        "removed": 213,
+        "current": 1731,
+        "removed_pct_of_ever": 10.96
+      },
+      {
+        "country": "Canada",
+        "ever_present": 2895,
+        "removed": 333,
+        "current": 2562,
+        "removed_pct_of_ever": 11.5
+      },
+      {
+        "country": "Germany",
+        "ever_present": 3329,
+        "removed": 390,
+        "current": 2939,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 1365,
+        "removed": 160,
+        "current": 1205,
+        "removed_pct_of_ever": 11.72
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 1594,
+        "removed": 188,
+        "current": 1406,
+        "removed_pct_of_ever": 11.79
+      },
+      {
+        "country": "Italy",
+        "ever_present": 2238,
+        "removed": 269,
+        "current": 1969,
+        "removed_pct_of_ever": 12.02
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 1184,
+        "removed": 143,
+        "current": 1041,
+        "removed_pct_of_ever": 12.08
+      },
+      {
+        "country": "Russia",
+        "ever_present": 1451,
+        "removed": 189,
+        "current": 1262,
+        "removed_pct_of_ever": 13.03
+      }
+    ],
+    "per_country_named": {
+      "United States": {
+        "country": "United States",
+        "ever_present": 5128,
+        "removed": 408,
+        "current": 4720,
+        "removed_pct_of_ever": 7.96
+      },
+      "China": {
+        "country": "China",
+        "ever_present": 484,
+        "removed": 74,
+        "current": 410,
+        "removed_pct_of_ever": 15.29
+      },
+      "Russia": {
+        "country": "Russia",
+        "ever_present": 1451,
+        "removed": 189,
+        "current": 1262,
+        "removed_pct_of_ever": 13.03
+      },
+      "Ukraine": {
+        "country": "Ukraine",
+        "ever_present": 720,
+        "removed": 68,
+        "current": 652,
+        "removed_pct_of_ever": 9.44
+      },
+      "Germany": {
+        "country": "Germany",
+        "ever_present": 3329,
+        "removed": 390,
+        "current": 2939,
+        "removed_pct_of_ever": 11.72
+      },
+      "United Kingdom": {
+        "country": "United Kingdom",
+        "ever_present": 2598,
+        "removed": 254,
+        "current": 2344,
+        "removed_pct_of_ever": 9.78
+      },
+      "India": {
+        "country": "India",
+        "ever_present": 617,
+        "removed": 143,
+        "current": 474,
+        "removed_pct_of_ever": 23.18
+      },
+      "Canada": {
+        "country": "Canada",
+        "ever_present": 2895,
+        "removed": 333,
+        "current": 2562,
+        "removed_pct_of_ever": 11.5
+      }
+    },
+    "distinct_ever_countries": 167,
+    "distinct_removed_countries": 115,
+    "instance_by_start_year": {
+      "2010": {
+        "removed_instances": 1260,
+        "ever_instances": 10891,
+        "removed_pct": 11.57
+      },
+      "2011": {
+        "removed_instances": 1408,
+        "ever_instances": 11906,
+        "removed_pct": 11.83
+      },
+      "2012": {
+        "removed_instances": 1873,
+        "ever_instances": 12140,
+        "removed_pct": 15.43
+      },
+      "2013": {
+        "removed_instances": 1530,
+        "ever_instances": 11690,
+        "removed_pct": 13.09
+      },
+      "2014": {
+        "removed_instances": 1427,
+        "ever_instances": 11966,
+        "removed_pct": 11.93
+      }
+    },
+    "currently_multicountry_sensitivity": {
+      "trial": {
+        "removed": 1618,
+        "denominator": 7458,
+        "pct": 21.69,
+        "wilson95": [
+          20.77,
+          22.64
+        ]
+      },
+      "removed_trials_current_lt2_n": 673,
+      "note": "Denominator by current countries only; ever-multicountry headline includes trials entering via removed countries."
+    },
+    "clustering": {
+      "removed_ge5_trials_n": 398,
+      "removed_ge5_instances": 4451,
+      "removed_ge5_instance_share_pct": 59.36,
+      "removed_ge2_instance_share_pct": 84.54,
+      "note": "Country instances cluster within trials; instance share is descriptive, not independent."
+    },
+    "zero_current_composition": {
+      "n": 1399,
+      "ever_single_n": 1041,
+      "ever_multicountry_inside_headline_n": 358,
+      "status_mix": {
+        "COMPLETED": 828,
+        "WITHDRAWN": 437,
+        "TERMINATED": 126,
+        "UNKNOWN": 7,
+        "ACTIVE_NOT_RECRUITING": 1
+      }
+    },
+    "sponsor_standardized": {
+      "crude_gap_pp": 16.31,
+      "footprint_fine_bins": {
+        "INDUSTRY": 28.97,
+        "OTHER": 23.91,
+        "gap_pp": 5.06
+      },
+      "status_x_footprint_coarse": {
+        "INDUSTRY": 29.1,
+        "OTHER": 23.47,
+        "gap_pp": 5.63
+      },
+      "instance_by_sponsor": {
+        "INDUSTRY": {
+          "removed_instances": 7115,
+          "ever_instances": 52815,
+          "removed_pct": 13.47
+        },
+        "OTHER": {
+          "removed_instances": 278,
+          "ever_instances": 4354,
+          "removed_pct": 6.38
+        }
+      },
+      "note": "Direct standardization to pooled ever-multicountry mix; residual is finer-footprint/era-confounded."
+    },
+    "name_change_pair_any_all_removed_n": 6,
+    "name_change_pairs_checked": 26
+  },
+  "secondary_2023_2024": {
+    "label": "secondary_2023_2024",
+    "n_interventional": 60581,
+    "ever_multicountry": {
+      "removed": 642,
+      "denominator": 3511,
+      "pct": 18.29,
+      "wilson95": [
+        17.04,
+        19.6
+      ]
+    },
+    "ever_multicountry_share_of_all_pct": 5.8,
+    "removed_share_of_all_pct": 1.06,
+    "any_removed_all_trials_n": 850,
+    "ever_ge1_removed_share": {
+      "removed": 850,
+      "denominator": 56429,
+      "pct": 1.51,
+      "wilson95": [
+        1.41,
+        1.61
+      ]
+    },
+    "ever_single_country_removed_n": 208,
+    "zero_current_countries_removed_n": 220,
+    "zero_current_locations_removed_n": 220,
+    "no_current_no_removed_n": 4152,
+    "by_start_year": {
+      "2024": {
+        "removed": 302,
+        "denominator": 1758,
+        "pct": 17.18,
+        "wilson95": [
+          15.49,
+          19.01
+        ]
+      },
+      "2023": {
+        "removed": 340,
+        "denominator": 1753,
+        "pct": 19.4,
+        "wilson95": [
+          17.61,
+          21.31
+        ]
+      }
+    },
+    "by_sponsor": {
+      "INDUSTRY": {
+        "removed": 528,
+        "denominator": 2669,
+        "pct": 19.78,
+        "wilson95": [
+          18.32,
+          21.34
+        ]
+      },
+      "OTHER": {
+        "removed": 91,
+        "denominator": 716,
+        "pct": 12.71,
+        "wilson95": [
+          10.47,
+          15.35
+        ]
+      },
+      "NIH": {
+        "removed": 12,
+        "denominator": 56,
+        "pct": 21.43,
+        "wilson95": [
+          12.71,
+          33.82
+        ]
+      },
+      "NETWORK": {
+        "removed": 9,
+        "denominator": 46,
+        "pct": 19.57,
+        "wilson95": [
+          10.65,
+          33.17
+        ]
+      },
+      "OTHER_GOV": {
+        "removed": 1,
+        "denominator": 21,
+        "pct": 4.76,
+        "wilson95": [
+          0.85,
+          22.67
+        ]
+      },
+      "INDIV": {
+        "removed": 0,
+        "denominator": 1,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          79.35
+        ]
+      },
+      "FED": {
+        "removed": 1,
+        "denominator": 1,
+        "pct": 100.0,
+        "wilson95": [
+          20.65,
+          100.0
+        ]
+      },
+      "UNKNOWN": {
+        "removed": 0,
+        "denominator": 1,
+        "pct": 0.0,
+        "wilson95": [
+          0.0,
+          79.35
+        ]
+      }
+    },
+    "by_phase": {
+      "PHASE3": {
+        "removed": 201,
+        "denominator": 914,
+        "pct": 21.99,
+        "wilson95": [
+          19.43,
+          24.79
+        ]
+      },
+      "PHASE2": {
+        "removed": 161,
+        "denominator": 793,
+        "pct": 20.3,
+        "wilson95": [
+          17.65,
+          23.24
+        ]
+      },
+      "NA": {
+        "removed": 100,
+        "denominator": 759,
+        "pct": 13.18,
+        "wilson95": [
+          10.95,
+          15.77
+        ]
+      },
+      "PHASE1": {
+        "removed": 92,
+        "denominator": 498,
+        "pct": 18.47,
+        "wilson95": [
+          15.31,
+          22.12
+        ]
+      },
+      "PHASE1/PHASE2": {
+        "removed": 49,
+        "denominator": 328,
+        "pct": 14.94,
+        "wilson95": [
+          11.49,
+          19.2
+        ]
+      },
+      "PHASE4": {
+        "removed": 19,
+        "denominator": 112,
+        "pct": 16.96,
+        "wilson95": [
+          11.14,
+          24.98
+        ]
+      },
+      "PHASE2/PHASE3": {
+        "removed": 18,
+        "denominator": 98,
+        "pct": 18.37,
+        "wilson95": [
+          11.95,
+          27.18
+        ]
+      },
+      "EARLY_PHASE1": {
+        "removed": 1,
+        "denominator": 8,
+        "pct": 12.5,
+        "wilson95": [
+          2.24,
+          47.09
+        ]
+      },
+      "MISSING": {
+        "removed": 1,
+        "denominator": 1,
+        "pct": 100.0,
+        "wilson95": [
+          20.65,
+          100.0
+        ]
+      }
+    },
+    "by_status": {
+      "RECRUITING": {
+        "removed": 95,
+        "denominator": 1048,
+        "pct": 9.06,
+        "wilson95": [
+          7.47,
+          10.96
+        ]
+      },
+      "COMPLETED": {
+        "removed": 191,
+        "denominator": 966,
+        "pct": 19.77,
+        "wilson95": [
+          17.38,
+          22.4
+        ]
+      },
+      "ACTIVE_NOT_RECRUITING": {
+        "removed": 189,
+        "denominator": 905,
+        "pct": 20.88,
+        "wilson95": [
+          18.36,
+          23.65
+        ]
+      },
+      "TERMINATED": {
+        "removed": 112,
+        "denominator": 350,
+        "pct": 32.0,
+        "wilson95": [
+          27.33,
+          37.06
+        ]
+      },
+      "UNKNOWN": {
+        "removed": 31,
+        "denominator": 118,
+        "pct": 26.27,
+        "wilson95": [
+          19.17,
+          34.87
+        ]
+      },
+      "WITHDRAWN": {
+        "removed": 19,
+        "denominator": 52,
+        "pct": 36.54,
+        "wilson95": [
+          24.8,
+          50.13
+        ]
+      },
+      "ENROLLING_BY_INVITATION": {
+        "removed": 3,
+        "denominator": 48,
+        "pct": 6.25,
+        "wilson95": [
+          2.15,
+          16.84
+        ]
+      },
+      "NOT_YET_RECRUITING": {
+        "removed": 1,
+        "denominator": 16,
+        "pct": 6.25,
+        "wilson95": [
+          1.11,
+          28.33
+        ]
+      },
+      "SUSPENDED": {
+        "removed": 1,
+        "denominator": 8,
+        "pct": 12.5,
+        "wilson95": [
+          2.24,
+          47.09
+        ]
+      }
+    },
+    "status_mix_removed": {
+      "COMPLETED": 191,
+      "ACTIVE_NOT_RECRUITING": 189,
+      "TERMINATED": 112,
+      "RECRUITING": 95,
+      "UNKNOWN": 31,
+      "WITHDRAWN": 19,
+      "ENROLLING_BY_INVITATION": 3,
+      "SUSPENDED": 1,
+      "NOT_YET_RECRUITING": 1
+    },
+    "status_mix_evermulti_not_removed": {
+      "RECRUITING": 953,
+      "COMPLETED": 775,
+      "ACTIVE_NOT_RECRUITING": 716,
+      "TERMINATED": 238,
+      "UNKNOWN": 87,
+      "ENROLLING_BY_INVITATION": 45,
+      "WITHDRAWN": 33,
+      "NOT_YET_RECRUITING": 15,
+      "SUSPENDED": 7
+    },
+    "n_removed_dist": {
+      "1": 394,
+      "2": 105,
+      "3": 49,
+      "4": 36,
+      "5": 21,
+      "6": 9,
+      "7": 5,
+      "8": 4,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 1,
+      "13": 3,
+      "15": 2,
+      "16": 1,
+      "17": 1,
+      "24": 1,
+      "36": 1
+    },
+    "removed_ge2_n": 248,
+    "removed_ge3_n": 143,
+    "median_removed_per_removed_trial": 1.0,
+    "median_ever_countries_evermulti": 4,
+    "median_ever_countries_removed": 8.0,
+    "median_share_ever_removed_among_removed": 0.25,
+    "country_trial_instances": {
+      "ever_instances": 26285,
+      "removed_instances": 1385,
+      "removed_pct_of_ever_instances": 5.27
+    },
+    "overlap_removed_intersect_current_n": 0,
+    "overlap_examples_country_counts": {},
+    "current_country_count_among_removed": {
+      "0": 12,
+      "1": 139,
+      "2": 48,
+      "3": 32,
+      "4": 50,
+      "5+": 361
+    },
+    "has_results_removed_pct": 20.09,
+    "has_results_evermulti_not_removed_pct": 12.55,
+    "by_ever_country_count_bin": {
+      "2": {
+        "removed": 120,
+        "denominator": 1108,
+        "pct": 10.83,
+        "wilson95": [
+          9.13,
+          12.8
+        ]
+      },
+      "10+": {
+        "removed": 244,
+        "denominator": 890,
+        "pct": 27.42,
+        "wilson95": [
+          24.59,
+          30.44
+        ]
+      },
+      "5-9": {
+        "removed": 202,
+        "denominator": 809,
+        "pct": 24.97,
+        "wilson95": [
+          22.11,
+          28.07
+        ]
+      },
+      "3-4": {
+        "removed": 76,
+        "denominator": 704,
+        "pct": 10.8,
+        "wilson95": [
+          8.71,
+          13.3
+        ]
+      }
+    },
+    "by_sponsor_x_everbin": {
+      "INDUSTRY": {
+        "10+": {
+          "removed": 234,
+          "denominator": 853,
+          "pct": 27.43,
+          "wilson95": [
+            24.54,
+            30.52
+          ]
+        },
+        "5-9": {
+          "removed": 176,
+          "denominator": 687,
+          "pct": 25.62,
+          "wilson95": [
+            22.5,
+            29.01
+          ]
+        },
+        "2": {
+          "removed": 59,
+          "denominator": 629,
+          "pct": 9.38,
+          "wilson95": [
+            7.34,
+            11.91
+          ]
+        },
+        "3-4": {
+          "removed": 59,
+          "denominator": 500,
+          "pct": 11.8,
+          "wilson95": [
+            9.26,
+            14.92
+          ]
+        }
+      },
+      "OTHER": {
+        "2": {
+          "removed": 54,
+          "denominator": 412,
+          "pct": 13.11,
+          "wilson95": [
+            10.19,
+            16.71
+          ]
+        },
+        "3-4": {
+          "removed": 14,
+          "denominator": 172,
+          "pct": 8.14,
+          "wilson95": [
+            4.91,
+            13.2
+          ]
+        },
+        "5-9": {
+          "removed": 15,
+          "denominator": 103,
+          "pct": 14.56,
+          "wilson95": [
+            9.03,
+            22.65
+          ]
+        },
+        "10+": {
+          "removed": 8,
+          "denominator": 29,
+          "pct": 27.59,
+          "wilson95": [
+            14.7,
+            45.72
+          ]
+        }
+      }
+    },
+    "by_sponsor_x_phase": {
+      "INDUSTRY": {
+        "PHASE3": {
+          "removed": 190,
+          "denominator": 803,
+          "pct": 23.66,
+          "wilson95": [
+            20.85,
+            26.72
+          ]
+        },
+        "PHASE2": {
+          "removed": 137,
+          "denominator": 640,
+          "pct": 21.41,
+          "wilson95": [
+            18.4,
+            24.75
+          ]
+        },
+        "PHASE1": {
+          "removed": 83,
+          "denominator": 472,
+          "pct": 17.58,
+          "wilson95": [
+            14.42,
+            21.28
+          ]
+        },
+        "NA": {
+          "removed": 45,
+          "denominator": 313,
+          "pct": 14.38,
+          "wilson95": [
+            10.92,
+            18.7
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 43,
+          "denominator": 299,
+          "pct": 14.38,
+          "wilson95": [
+            10.86,
+            18.81
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 14,
+          "denominator": 80,
+          "pct": 17.5,
+          "wilson95": [
+            10.72,
+            27.26
+          ]
+        },
+        "PHASE4": {
+          "removed": 15,
+          "denominator": 58,
+          "pct": 25.86,
+          "wilson95": [
+            16.35,
+            38.38
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 0,
+          "denominator": 3,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            56.15
+          ]
+        },
+        "MISSING": {
+          "removed": 1,
+          "denominator": 1,
+          "pct": 100.0,
+          "wilson95": [
+            20.65,
+            100.0
+          ]
+        }
+      },
+      "OTHER": {
+        "NA": {
+          "removed": 53,
+          "denominator": 419,
+          "pct": 12.65,
+          "wilson95": [
+            9.8,
+            16.17
+          ]
+        },
+        "PHASE2": {
+          "removed": 11,
+          "denominator": 98,
+          "pct": 11.22,
+          "wilson95": [
+            6.38,
+            18.99
+          ]
+        },
+        "PHASE3": {
+          "removed": 10,
+          "denominator": 90,
+          "pct": 11.11,
+          "wilson95": [
+            6.15,
+            19.26
+          ]
+        },
+        "PHASE4": {
+          "removed": 3,
+          "denominator": 52,
+          "pct": 5.77,
+          "wilson95": [
+            1.98,
+            15.64
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 4,
+          "denominator": 25,
+          "pct": 16.0,
+          "wilson95": [
+            6.4,
+            34.65
+          ]
+        },
+        "PHASE1": {
+          "removed": 7,
+          "denominator": 14,
+          "pct": 50.0,
+          "wilson95": [
+            26.8,
+            73.2
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 3,
+          "denominator": 14,
+          "pct": 21.43,
+          "wilson95": [
+            7.57,
+            47.59
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 0,
+          "denominator": 4,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            48.99
+          ]
+        }
+      },
+      "NIH": {
+        "PHASE2": {
+          "removed": 6,
+          "denominator": 32,
+          "pct": 18.75,
+          "wilson95": [
+            8.89,
+            35.31
+          ]
+        },
+        "PHASE1": {
+          "removed": 2,
+          "denominator": 9,
+          "pct": 22.22,
+          "wilson95": [
+            6.32,
+            54.74
+          ]
+        },
+        "PHASE3": {
+          "removed": 0,
+          "denominator": 4,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            48.99
+          ]
+        },
+        "PHASE2/PHASE3": {
+          "removed": 0,
+          "denominator": 3,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            56.15
+          ]
+        },
+        "NA": {
+          "removed": 1,
+          "denominator": 3,
+          "pct": 33.33,
+          "wilson95": [
+            6.15,
+            79.23
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 2,
+          "denominator": 3,
+          "pct": 66.67,
+          "wilson95": [
+            20.77,
+            93.85
+          ]
+        },
+        "PHASE4": {
+          "removed": 1,
+          "denominator": 2,
+          "pct": 50.0,
+          "wilson95": [
+            9.45,
+            90.55
+          ]
+        }
+      },
+      "FED": {
+        "PHASE2/PHASE3": {
+          "removed": 1,
+          "denominator": 1,
+          "pct": 100.0,
+          "wilson95": [
+            20.65,
+            100.0
+          ]
+        }
+      },
+      "NETWORK": {
+        "PHASE2": {
+          "removed": 6,
+          "denominator": 19,
+          "pct": 31.58,
+          "wilson95": [
+            15.36,
+            53.99
+          ]
+        },
+        "PHASE3": {
+          "removed": 1,
+          "denominator": 12,
+          "pct": 8.33,
+          "wilson95": [
+            1.49,
+            35.39
+          ]
+        },
+        "NA": {
+          "removed": 1,
+          "denominator": 11,
+          "pct": 9.09,
+          "wilson95": [
+            1.62,
+            37.74
+          ]
+        },
+        "PHASE1": {
+          "removed": 0,
+          "denominator": 2,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            65.76
+          ]
+        },
+        "PHASE1/PHASE2": {
+          "removed": 0,
+          "denominator": 1,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            79.35
+          ]
+        },
+        "EARLY_PHASE1": {
+          "removed": 1,
+          "denominator": 1,
+          "pct": 100.0,
+          "wilson95": [
+            20.65,
+            100.0
+          ]
+        }
+      }
+    },
+    "median_enrollment_removed": 96.5,
+    "enrollment_n_removed": 642,
+    "median_enrollment_evermulti_not_removed": 156,
+    "enrollment_n_evermulti_not_removed": 2869,
+    "name_change_pair_trials": {},
+    "name_change_pair_any_n": 0,
+    "per_country_top_by_removed_count": [
+      {
+        "country": "Germany",
+        "ever_present": 1268,
+        "removed": 72,
+        "current": 1196,
+        "removed_pct_of_ever": 5.68
+      },
+      {
+        "country": "Italy",
+        "ever_present": 1167,
+        "removed": 65,
+        "current": 1102,
+        "removed_pct_of_ever": 5.57
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 1203,
+        "removed": 65,
+        "current": 1138,
+        "removed_pct_of_ever": 5.4
+      },
+      {
+        "country": "France",
+        "ever_present": 1162,
+        "removed": 62,
+        "current": 1100,
+        "removed_pct_of_ever": 5.34
+      },
+      {
+        "country": "United States",
+        "ever_present": 2375,
+        "removed": 53,
+        "current": 2322,
+        "removed_pct_of_ever": 2.23
+      },
+      {
+        "country": "Netherlands",
+        "ever_present": 651,
+        "removed": 50,
+        "current": 601,
+        "removed_pct_of_ever": 7.68
+      },
+      {
+        "country": "Spain",
+        "ever_present": 1480,
+        "removed": 50,
+        "current": 1430,
+        "removed_pct_of_ever": 3.38
+      },
+      {
+        "country": "Canada",
+        "ever_present": 1197,
+        "removed": 48,
+        "current": 1149,
+        "removed_pct_of_ever": 4.01
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 746,
+        "removed": 47,
+        "current": 699,
+        "removed_pct_of_ever": 6.3
+      },
+      {
+        "country": "China",
+        "ever_present": 616,
+        "removed": 43,
+        "current": 573,
+        "removed_pct_of_ever": 6.98
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1045,
+        "removed": 42,
+        "current": 1003,
+        "removed_pct_of_ever": 4.02
+      },
+      {
+        "country": "Poland",
+        "ever_present": 910,
+        "removed": 42,
+        "current": 868,
+        "removed_pct_of_ever": 4.62
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 721,
+        "removed": 38,
+        "current": 683,
+        "removed_pct_of_ever": 5.27
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 520,
+        "removed": 36,
+        "current": 484,
+        "removed_pct_of_ever": 6.92
+      },
+      {
+        "country": "Mexico",
+        "ever_present": 368,
+        "removed": 34,
+        "current": 334,
+        "removed_pct_of_ever": 9.24
+      },
+      {
+        "country": "Hungary",
+        "ever_present": 452,
+        "removed": 31,
+        "current": 421,
+        "removed_pct_of_ever": 6.86
+      },
+      {
+        "country": "Denmark",
+        "ever_present": 380,
+        "removed": 29,
+        "current": 351,
+        "removed_pct_of_ever": 7.63
+      },
+      {
+        "country": "Argentina",
+        "ever_present": 490,
+        "removed": 28,
+        "current": 462,
+        "removed_pct_of_ever": 5.71
+      },
+      {
+        "country": "Switzerland",
+        "ever_present": 324,
+        "removed": 26,
+        "current": 298,
+        "removed_pct_of_ever": 8.02
+      },
+      {
+        "country": "Austria",
+        "ever_present": 376,
+        "removed": 25,
+        "current": 351,
+        "removed_pct_of_ever": 6.65
+      },
+      {
+        "country": "Turkey (T\u00fcrkiye)",
+        "ever_present": 433,
+        "removed": 25,
+        "current": 408,
+        "removed_pct_of_ever": 5.77
+      },
+      {
+        "country": "Romania",
+        "ever_present": 294,
+        "removed": 23,
+        "current": 271,
+        "removed_pct_of_ever": 7.82
+      },
+      {
+        "country": "Greece",
+        "ever_present": 356,
+        "removed": 23,
+        "current": 333,
+        "removed_pct_of_ever": 6.46
+      },
+      {
+        "country": "Puerto Rico",
+        "ever_present": 305,
+        "removed": 23,
+        "current": 282,
+        "removed_pct_of_ever": 7.54
+      },
+      {
+        "country": "Taiwan",
+        "ever_present": 539,
+        "removed": 21,
+        "current": 518,
+        "removed_pct_of_ever": 3.9
+      }
+    ],
+    "per_country_top_rate_ever_ge1000": [
+      {
+        "country": "Germany",
+        "ever_present": 1268,
+        "removed": 72,
+        "current": 1196,
+        "removed_pct_of_ever": 5.68
+      },
+      {
+        "country": "Italy",
+        "ever_present": 1167,
+        "removed": 65,
+        "current": 1102,
+        "removed_pct_of_ever": 5.57
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 1203,
+        "removed": 65,
+        "current": 1138,
+        "removed_pct_of_ever": 5.4
+      },
+      {
+        "country": "France",
+        "ever_present": 1162,
+        "removed": 62,
+        "current": 1100,
+        "removed_pct_of_ever": 5.34
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1045,
+        "removed": 42,
+        "current": 1003,
+        "removed_pct_of_ever": 4.02
+      },
+      {
+        "country": "Canada",
+        "ever_present": 1197,
+        "removed": 48,
+        "current": 1149,
+        "removed_pct_of_ever": 4.01
+      },
+      {
+        "country": "Spain",
+        "ever_present": 1480,
+        "removed": 50,
+        "current": 1430,
+        "removed_pct_of_ever": 3.38
+      },
+      {
+        "country": "United States",
+        "ever_present": 2375,
+        "removed": 53,
+        "current": 2322,
+        "removed_pct_of_ever": 2.23
+      }
+    ],
+    "per_country_top_rate_ever_ge500": [
+      {
+        "country": "Netherlands",
+        "ever_present": 651,
+        "removed": 50,
+        "current": 601,
+        "removed_pct_of_ever": 7.68
+      },
+      {
+        "country": "China",
+        "ever_present": 616,
+        "removed": 43,
+        "current": 573,
+        "removed_pct_of_ever": 6.98
+      },
+      {
+        "country": "Czechia",
+        "ever_present": 520,
+        "removed": 36,
+        "current": 484,
+        "removed_pct_of_ever": 6.92
+      },
+      {
+        "country": "Belgium",
+        "ever_present": 746,
+        "removed": 47,
+        "current": 699,
+        "removed_pct_of_ever": 6.3
+      },
+      {
+        "country": "Germany",
+        "ever_present": 1268,
+        "removed": 72,
+        "current": 1196,
+        "removed_pct_of_ever": 5.68
+      },
+      {
+        "country": "Italy",
+        "ever_present": 1167,
+        "removed": 65,
+        "current": 1102,
+        "removed_pct_of_ever": 5.57
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 1203,
+        "removed": 65,
+        "current": 1138,
+        "removed_pct_of_ever": 5.4
+      },
+      {
+        "country": "France",
+        "ever_present": 1162,
+        "removed": 62,
+        "current": 1100,
+        "removed_pct_of_ever": 5.34
+      },
+      {
+        "country": "South Korea",
+        "ever_present": 721,
+        "removed": 38,
+        "current": 683,
+        "removed_pct_of_ever": 5.27
+      },
+      {
+        "country": "Poland",
+        "ever_present": 910,
+        "removed": 42,
+        "current": 868,
+        "removed_pct_of_ever": 4.62
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1045,
+        "removed": 42,
+        "current": 1003,
+        "removed_pct_of_ever": 4.02
+      },
+      {
+        "country": "Canada",
+        "ever_present": 1197,
+        "removed": 48,
+        "current": 1149,
+        "removed_pct_of_ever": 4.01
+      },
+      {
+        "country": "Taiwan",
+        "ever_present": 539,
+        "removed": 21,
+        "current": 518,
+        "removed_pct_of_ever": 3.9
+      },
+      {
+        "country": "Brazil",
+        "ever_present": 507,
+        "removed": 19,
+        "current": 488,
+        "removed_pct_of_ever": 3.75
+      },
+      {
+        "country": "Spain",
+        "ever_present": 1480,
+        "removed": 50,
+        "current": 1430,
+        "removed_pct_of_ever": 3.38
+      },
+      {
+        "country": "United States",
+        "ever_present": 2375,
+        "removed": 53,
+        "current": 2322,
+        "removed_pct_of_ever": 2.23
+      },
+      {
+        "country": "Japan",
+        "ever_present": 683,
+        "removed": 15,
+        "current": 668,
+        "removed_pct_of_ever": 2.2
+      }
+    ],
+    "per_country_bottom_rate_ever_ge1000": [
+      {
+        "country": "United States",
+        "ever_present": 2375,
+        "removed": 53,
+        "current": 2322,
+        "removed_pct_of_ever": 2.23
+      },
+      {
+        "country": "Spain",
+        "ever_present": 1480,
+        "removed": 50,
+        "current": 1430,
+        "removed_pct_of_ever": 3.38
+      },
+      {
+        "country": "Canada",
+        "ever_present": 1197,
+        "removed": 48,
+        "current": 1149,
+        "removed_pct_of_ever": 4.01
+      },
+      {
+        "country": "Australia",
+        "ever_present": 1045,
+        "removed": 42,
+        "current": 1003,
+        "removed_pct_of_ever": 4.02
+      },
+      {
+        "country": "France",
+        "ever_present": 1162,
+        "removed": 62,
+        "current": 1100,
+        "removed_pct_of_ever": 5.34
+      },
+      {
+        "country": "United Kingdom",
+        "ever_present": 1203,
+        "removed": 65,
+        "current": 1138,
+        "removed_pct_of_ever": 5.4
+      },
+      {
+        "country": "Italy",
+        "ever_present": 1167,
+        "removed": 65,
+        "current": 1102,
+        "removed_pct_of_ever": 5.57
+      },
+      {
+        "country": "Germany",
+        "ever_present": 1268,
+        "removed": 72,
+        "current": 1196,
+        "removed_pct_of_ever": 5.68
+      }
+    ],
+    "per_country_named": {
+      "United States": {
+        "country": "United States",
+        "ever_present": 2375,
+        "removed": 53,
+        "current": 2322,
+        "removed_pct_of_ever": 2.23
+      },
+      "China": {
+        "country": "China",
+        "ever_present": 616,
+        "removed": 43,
+        "current": 573,
+        "removed_pct_of_ever": 6.98
+      },
+      "Russia": {
+        "country": "Russia",
+        "ever_present": 28,
+        "removed": 1,
+        "current": 27,
+        "removed_pct_of_ever": 3.57
+      },
+      "Ukraine": {
+        "country": "Ukraine",
+        "ever_present": 57,
+        "removed": 2,
+        "current": 55,
+        "removed_pct_of_ever": 3.51
+      },
+      "Germany": {
+        "country": "Germany",
+        "ever_present": 1268,
+        "removed": 72,
+        "current": 1196,
+        "removed_pct_of_ever": 5.68
+      },
+      "United Kingdom": {
+        "country": "United Kingdom",
+        "ever_present": 1203,
+        "removed": 65,
+        "current": 1138,
+        "removed_pct_of_ever": 5.4
+      },
+      "India": {
+        "country": "India",
+        "ever_present": 262,
+        "removed": 19,
+        "current": 243,
+        "removed_pct_of_ever": 7.25
+      },
+      "Canada": {
+        "country": "Canada",
+        "ever_present": 1197,
+        "removed": 48,
+        "current": 1149,
+        "removed_pct_of_ever": 4.01
+      }
+    },
+    "distinct_ever_countries": 156,
+    "distinct_removed_countries": 94,
+    "instance_by_start_year": {
+      "2023": {
+        "removed_instances": 696,
+        "ever_instances": 13022,
+        "removed_pct": 5.34
+      },
+      "2024": {
+        "removed_instances": 689,
+        "ever_instances": 13263,
+        "removed_pct": 5.19
+      }
+    },
+    "currently_multicountry_sensitivity": {
+      "trial": {
+        "removed": 491,
+        "denominator": 3360,
+        "pct": 14.61,
+        "wilson95": [
+          13.46,
+          15.85
+        ]
+      },
+      "removed_trials_current_lt2_n": 151,
+      "note": "Denominator by current countries only; ever-multicountry headline includes trials entering via removed countries."
+    },
+    "clustering": {
+      "removed_ge5_trials_n": 58,
+      "removed_ge5_instances": 490,
+      "removed_ge5_instance_share_pct": 35.38,
+      "removed_ge2_instance_share_pct": 71.55,
+      "note": "Country instances cluster within trials; instance share is descriptive, not independent."
+    },
+    "zero_current_composition": {
+      "n": 220,
+      "ever_single_n": 208,
+      "ever_multicountry_inside_headline_n": 12,
+      "status_mix": {
+        "WITHDRAWN": 191,
+        "UNKNOWN": 23,
+        "COMPLETED": 5,
+        "TERMINATED": 1
+      }
+    },
+    "sponsor_standardized": {
+      "crude_gap_pp": 7.07,
+      "footprint_fine_bins": {
+        "INDUSTRY": 18.11,
+        "OTHER": 17.15,
+        "gap_pp": 0.96
+      },
+      "status_x_footprint_coarse": {
+        "INDUSTRY": 17.63,
+        "OTHER": 17.46,
+        "gap_pp": 0.17
+      },
+      "instance_by_sponsor": {
+        "INDUSTRY": {
+          "removed_instances": 1229,
+          "ever_instances": 23359,
+          "removed_pct": 5.26
+        },
+        "OTHER": {
+          "removed_instances": 117,
+          "ever_instances": 2470,
+          "removed_pct": 4.74
+        }
+      },
+      "note": "Direct standardization to pooled ever-multicountry mix; residual is finer-footprint/era-confounded."
+    },
+    "name_change_pair_any_all_removed_n": 0,
+    "name_change_pairs_checked": 26
+  },
+  "handcheck_validation": {
+    "seed": 20261230,
+    "n": 30,
+    "current_match": 30,
+    "removed_match": 30,
+    "history_endpoint_probe_recorded_2026_12_30_not_rerun": {
+      "v2_history": "404",
+      "internal_history": "403 (not bypassed)"
+    },
+    "note": "Extraction concordance only; record-history validation owed (see README Pending gates). No per-trial rows or NCT list shipped; aggregates only."
+  }
+}
