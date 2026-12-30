@@ -241,3 +241,10 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/curcumin-meta-unit-audit"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted; responsibility Tanmay Patil's. Code MIT; notes/derived aggregates CC BY 4.0; audited article CC BY-NC-ND not relicensed, no figure redistributed. Depression pool only, no efficacy verdict: 13 rows from 7 trials, counted 1,623 vs 695 unique as tabled (2.34x); one-row sensitivities span p=0.047-0.081; Yu sign reversed sensitivity -0.843. Fragile either way; inconsistency is not fraud."
+
+  - type: dataset
+    title: "Single random-spot albuminuria in youth rarely confirms on a morning second void (NHANES 2009-2010)"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/youth-acr-confirmation"

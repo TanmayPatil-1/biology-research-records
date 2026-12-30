@@ -1,0 +1,337 @@
+{
+ "contrasts": {
+  "confirm_youth_minus_50plus": {
+   "est": -34.053,
+   "se": 3.638,
+   "lo": -41.765,
+   "hi": -26.342,
+   "p": 6.828180795516722e-08,
+   "df": 16,
+   "r1": 14.876,
+   "r2": 48.929
+  },
+  "confirm_youth_minus_20plus": {
+   "est": -28.634,
+   "se": 3.883,
+   "lo": -36.866,
+   "hi": -20.402,
+   "p": 1.5705523204250035e-06,
+   "df": 16,
+   "r1": 14.876,
+   "r2": 43.51
+  },
+  "randompos_youth_minus_50plus": {
+   "est": 1.932,
+   "se": 1.853,
+   "lo": -1.996,
+   "hi": 5.86,
+   "p": 0.3126780174878043,
+   "df": 16,
+   "r1": 13.33,
+   "r2": 11.398
+  },
+  "bothpos_youth_minus_50plus": {
+   "est": -3.594,
+   "se": 0.704,
+   "lo": -5.087,
+   "hi": -2.101,
+   "p": 0.00010651255929579113,
+   "df": 16,
+   "r1": 1.983,
+   "r2": 5.577
+  },
+  "sexgap12_19_random_girls_minus_boys": {
+   "est": 11.82,
+   "se": 3.056,
+   "lo": 5.341,
+   "hi": 18.299,
+   "p": 0.0013635711605834812,
+   "df": 16,
+   "r1": 20.369,
+   "r2": 8.549
+  },
+  "sexgap12_19_both_girls_minus_boys": {
+   "est": 3.208,
+   "se": 1.299,
+   "lo": 0.453,
+   "hi": 5.963,
+   "p": 0.025205647656910416,
+   "df": 16,
+   "r1": 4.081,
+   "r2": 0.873
+  },
+  "sexgap12_19_morning_girls_minus_boys": {
+   "est": 2.926,
+   "se": 1.523,
+   "lo": -0.303,
+   "hi": 6.154,
+   "p": 0.07273702599007344,
+   "df": 16,
+   "r1": 6.471,
+   "r2": 3.545
+  },
+  "sexgap12_19_confirm_girls_minus_boys": {
+   "est": 9.825,
+   "se": 5.734,
+   "lo": -2.331,
+   "hi": 21.98,
+   "p": 0.10593337120460551,
+   "df": 16,
+   "r1": 20.034,
+   "r2": 10.209
+  }
+ },
+ "ipw": {
+  "6-19 random_pos": {
+   "est": 13.752,
+   "se": 1.101,
+   "lo": 11.417,
+   "hi": 16.086,
+   "df": 16,
+   "n": 2112,
+   "n_num": 265
+  },
+  "6-19 both_pos": {
+   "est": 2.06,
+   "se": 0.405,
+   "lo": 1.201,
+   "hi": 2.918,
+   "df": 16,
+   "n": 2112,
+   "n_num": 45
+  },
+  "6-19 confirmation": {
+   "est": 14.977,
+   "se": 2.735,
+   "lo": 9.18,
+   "hi": 20.775,
+   "df": 16,
+   "n": 2112,
+   "n_num": 45
+  },
+  "12-19 random_pos": {
+   "est": 14.698,
+   "se": 1.696,
+   "lo": 11.103,
+   "hi": 18.293,
+   "df": 16,
+   "n": 1093,
+   "n_num": 137
+  },
+  "12-19 both_pos": {
+   "est": 2.53,
+   "se": 0.667,
+   "lo": 1.115,
+   "hi": 3.945,
+   "df": 16,
+   "n": 1093,
+   "n_num": 28
+  },
+  "12-19 confirmation": {
+   "est": 17.212,
+   "se": 4.124,
+   "lo": 8.469,
+   "hi": 25.954,
+   "df": 16,
+   "n": 1093,
+   "n_num": 28
+  },
+  ">=50 random_pos": {
+   "est": 11.599,
+   "se": 1.18,
+   "lo": 9.098,
+   "hi": 14.1,
+   "df": 16,
+   "n": 2653,
+   "n_num": 406
+  },
+  ">=50 both_pos": {
+   "est": 5.68,
+   "se": 0.7,
+   "lo": 4.196,
+   "hi": 7.164,
+   "df": 16,
+   "n": 2653,
+   "n_num": 218
+  },
+  ">=50 confirmation": {
+   "est": 48.97,
+   "se": 3.616,
+   "lo": 41.305,
+   "hi": 56.635,
+   "df": 16,
+   "n": 2653,
+   "n_num": 218
+  }
+ },
+ "ipw_diff": {
+  "est": -33.993,
+  "se": 3.686,
+  "lo": -41.806,
+  "hi": -26.18,
+  "p": 8.357603401566033e-08,
+  "df": 16,
+  "r1": 14.977,
+  "r2": 48.97
+ },
+ "bounds": {
+  "6-19": {
+   "n": 300,
+   "n_nonresp": 35,
+   "lower_pct": 13.414,
+   "upper_pct": 23.241
+  },
+  ">=50": {
+   "n": 462,
+   "n_nonresp": 56,
+   "lower_pct": 43.426,
+   "upper_pct": 54.673
+  }
+ },
+ "sensitivities": {
+  "exclACR300 6-19 confirmation": {
+   "est": 14.237,
+   "se": 2.259,
+   "lo": 9.448,
+   "hi": 19.027,
+   "df": 16,
+   "n": 2091,
+   "n_num": 40
+  },
+  "exclACR300 6-19 random_pos": {
+   "est": 12.187,
+   "se": 0.989,
+   "lo": 10.09,
+   "hi": 14.283,
+   "df": 16,
+   "n": 2091,
+   "n_num": 244
+  },
+  "exclACR300 >=50 confirmation": {
+   "est": 42.434,
+   "se": 3.82,
+   "lo": 34.335,
+   "hi": 50.533,
+   "df": 16,
+   "n": 2579,
+   "n_num": 150
+  },
+  "exclACR300 >=50 random_pos": {
+   "est": 9.688,
+   "se": 1.049,
+   "lo": 7.464,
+   "hi": 11.912,
+   "df": 16,
+   "n": 2579,
+   "n_num": 332
+  },
+  "excl pregnant 6-19 confirmation": {
+   "est": 14.876,
+   "se": 2.719,
+   "lo": 9.111,
+   "hi": 20.641,
+   "df": 16,
+   "n": 2112,
+   "n_num": 45
+  },
+  "n pregnant youth both-sample": 0,
+  "confirm 6-19 ACR30-100": {
+   "est": 12.549,
+   "se": 2.705,
+   "lo": 6.815,
+   "hi": 18.283,
+   "df": 16,
+   "n": 192,
+   "n_num": 31,
+   "n_band": 192
+  },
+  "confirm 6-19 ACR100-300": {
+   "est": 21.794,
+   "se": 9.088,
+   "lo": 2.528,
+   "hi": 41.06,
+   "df": 16,
+   "n": 52,
+   "n_num": 9,
+   "n_band": 52
+  },
+  "confirm 6-19 ACR300-1000000000.0": {
+   "est": 20.778,
+   "se": 11.16,
+   "lo": -2.88,
+   "hi": 44.437,
+   "df": 16,
+   "n": 21,
+   "n_num": 5,
+   "n_band": 21
+  },
+  "confirm >=50 ACR30-100": {
+   "est": 31.926,
+   "se": 3.877,
+   "lo": 23.707,
+   "hi": 40.144,
+   "df": 16,
+   "n": 235,
+   "n_num": 80,
+   "n_band": 235
+  },
+  "confirm >=50 ACR100-300": {
+   "est": 72.769,
+   "se": 4.391,
+   "lo": 63.461,
+   "hi": 82.077,
+   "df": 16,
+   "n": 97,
+   "n_num": 70,
+   "n_band": 97
+  },
+  "confirm >=50 ACR300-1000000000.0": {
+   "est": 81.533,
+   "se": 8.747,
+   "lo": 62.991,
+   "hi": 100.075,
+   "df": 16,
+   "n": 74,
+   "n_num": 68,
+   "n_band": 74
+  },
+  "median urine creatinine mg/dL girls12-19": 121.0,
+  "median urine albumin ug/mL girls12-19": 11.2,
+  "median random ACR girls12-19": 9.6,
+  "median morning ACR girls12-19": 5.99,
+  "median urine creatinine mg/dL boys12-19": 144.0,
+  "median urine albumin ug/mL boys12-19": 8.0,
+  "median random ACR boys12-19": 5.82,
+  "median morning ACR boys12-19": 4.75,
+  "median urine creatinine mg/dL 6-11": 85.0,
+  "median urine albumin ug/mL 6-11": 7.3,
+  "median random ACR 6-11": 9.31,
+  "median morning ACR 6-11": 7.42,
+  "median urine creatinine mg/dL >=50": 91.0,
+  "median urine albumin ug/mL >=50": 6.7,
+  "median random ACR >=50": 7.29,
+  "median morning ACR >=50": 5.0,
+  "PSU jackknife youth confirmation min/max %": [
+   13.4,
+   15.78
+  ]
+ },
+ "ipw_coefs": {
+  "const": 1.207,
+  "age": -0.0434,
+  "age2": 0.0244,
+  "female": 0.1243,
+  "pir": 0.124,
+  "pir_miss": 0.1173,
+  "bmi": 0.0041,
+  "bmi_miss": -1.2738,
+  "acrband1": 0.1806,
+  "acrband2": -0.2158,
+  "acrband3": -0.1014,
+  "acrband4": -0.3484,
+  "race2": -0.1648,
+  "race3": 0.1727,
+  "race4": -0.1937,
+  "race5": 0.4342
+ }
+}
