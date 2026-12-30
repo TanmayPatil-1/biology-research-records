@@ -1,8 +1,43 @@
 # Changelog — ctgov design field census
 
-**Status: Preliminary** — research record / working analysis, not
-peer-reviewed, not clinical guidance. Entries record reproduction and
-documentation fixes only; no entry changes the status label.
+## 2026-12-30 — Promoted from Preliminary to Settled
+
+Record: `ctgov-design-field-census`
+
+This entry records that an independent re-run and a claims audit have been done and recorded for this package. It is not peer-reviewed and is not clinical guidance. Promotion authorized by owner Tanmay Patil on 2026-12-30: "Send everything brotha publish everything u find worth publishing". The label recorded is Settled. Settled is this programme's own label — independent re-run by a separate team within the same AI-assisted programme, claims audit, record-specific gates cleared or scoped as recorded in this package, and this promotion logged — not peer review, not journal acceptance, and not clinical guidance. Qualifiers, limitations, scope statements, and denominators in the README remain in force exactly as written and must be quoted together with the status label. No result number changes in this promotion; only the status label and its logging change. Status does not transfer or inherit through citation, grouping, theming, paths, or linking to any other record. If an error is found later, a dated correction entry will be added here and the status revisited; Settled does not freeze the record against correction. Readers should cite the commit they read and carry this status with the record's qualifiers attached. The record was produced with substantial AI assistance directed by Tanmay Patil, who holds responsibility for it.
+
+**Status: Settled** — research record / working analysis, not
+peer-reviewed, not clinical guidance. Entries record checking,
+reproduction, and documentation fixes; a promotion, if logged, is a
+dated entry below and changes the status label above.
+
+
+## 2026-12-30 — Checking evidence logged; status remains Preliminary at logging
+
+Logged by Tanmay Patil (owner authorization, 2026-12-30: "Send everything brotha publish everything u find worth publishing").
+This package now records both Settled checks: an independent re-run
+(separate team within the same AI-assisted programme, Team A7,
+2026-12-29, reproducing every headline count exactly on a live
+re-pull) and a claims-audit pass recorded in the programme audit.
+Independent here means a separate team within the same AI-assisted
+programme, not external peer review; this record is not
+peer-reviewed and is not clinical guidance.
+
+Corrections recorded at logging: the Methods later-start exclusion
+count is 57 records, not 56; the registry-total difference is
+442 records with no start date, 57 starting after 2027, and 31
+starting before 1990. 98.0% disposition: dropped from README in
+this logging commit. The 980/1,000 figure was verified in the
+re-run data but appears in no shipped aggregate, so every
+remaining README number is reproducible from shipped results
+(97.3% exactly-one-arm = 973/1,000 in `results/summary.json`
+is retained).
+
+Pending-gate disposition: scoped extensions (Option A) — the
+follow-up gates listed in the README remain open and disclosed
+and do not block promotion. None is claimed done. At logging no promotion
+was yet logged, so the record stayed Preliminary at that step;
+passing both checks alone does not make a record Settled.
 
 ## 2026-12-29 — Transitive dependencies pinned; requirements comments corrected; no numbers or status changed
 

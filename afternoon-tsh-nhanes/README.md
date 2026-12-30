@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026. Not peer-reviewed.
+**Status: Settled** — research record / working analysis, December 29, 2026. Not peer-reviewed.
 Not clinical guidance.
 
 Produced with substantial AI assistance (Muse agents
@@ -498,9 +498,9 @@ write-up, and packaging this record — was produced with substantial AI
 assistance (Muse agents directed by Tanmay Patil, December 29, 2026), including
 adversarial self-review passes designed to kill the finding before it was kept.
 All numbers above are outputs of the committed scripts on the cited public-use
-data and can be reproduced end-to-end. This record is Preliminary and has not
+data and can be reproduced end-to-end. This record is Settled (see CHANGELOG.md) and has not
 been peer-reviewed; independent checking is welcomed and should precede any
-citation or clinical use. An independent rerun (2026-12-29, audit by a separate internal team; fresh download) reproduced all 6 result files and 3 figures byte-identically in that rerun's environment; byte-identity is not claimed under the currently pinned environment, where a later cold run (2026-12-29, by another internal team) reproduced the 3 result CSVs byte-identically and the headline numbers exactly at printed precision, while the 3 JSONs differed only in float noise (max relative difference 1.1e-9) and figure bytes differed under matplotlib 3.8.4 vs. the committed 3.6.3 rendering. Both reruns are recorded in [`CHANGELOG.md`](CHANGELOG.md), as is a claims-audit pass (2026-12-29, audit by a separate internal team, with fixes by a further internal team applied and verified); the label remains Preliminary, no promotion is logged, and the record is not peer-reviewed. Responsibility for the work is Tanmay Patil's.
+citation or clinical use. An independent rerun (2026-12-29, audit by a separate internal team; fresh download) reproduced all 6 result files and 3 figures byte-identically in that rerun's environment; byte-identity is not claimed under the currently pinned environment, where a later cold run (2026-12-29, by another internal team) reproduced the 3 result CSVs byte-identically and the headline numbers exactly at printed precision, while the 3 JSONs differed only in float noise (max relative difference 1.1e-9) and figure bytes differed under matplotlib 3.8.4 vs. the committed 3.6.3 rendering. Both reruns are recorded in [`CHANGELOG.md`](CHANGELOG.md), as is a claims-audit pass (2026-12-29, audit by a separate internal team, with fixes by a further internal team applied and verified); the label is Settled (promotion logged in [`CHANGELOG.md`](CHANGELOG.md)), and the record is not peer-reviewed. Responsibility for the work is Tanmay Patil's.
 
 ## Repository layout
 
@@ -523,12 +523,12 @@ results/                   by_session.csv, adjusted_odds_ratios.csv,
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use these
+This is a Settled, non-peer-reviewed research record. If you use these
 results, cite the record and its status, e.g.:
 
 > Patil T. Subclinical hypothyroidism labels differ by attended exam
 > session: near-threshold TSH classification in NHANES 2007–2012.
-> Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29, 2026.
+> Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29, 2026.
 > Analysis code and aggregate results in this repository; source data:
 > NHANES 2007–2012 public-use files (CDC/NCHS).
 

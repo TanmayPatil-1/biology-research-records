@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — digital research record, December 29, 2026.
+**Status: Settled** — digital research record, December 29, 2026.
 Not peer-reviewed and not clinical guidance. A single potassium
 value below a cutoff is a *label*, not a diagnosis of hypokalemia.
 
@@ -336,8 +336,9 @@ The result files matched numerically (largest difference
 2.1×10⁻¹¹, in the last decimal digits) rather than byte-for-byte, and
 the regenerated figures carried the same values and labels. The full
 record of these reruns and of the accompanying claims audit is in
-[`CHANGELOG.md`](CHANGELOG.md). This checking does not change the
-status: the record remains Preliminary, is not peer-reviewed, and is
+[`CHANGELOG.md`](CHANGELOG.md). This checking alone did not change the
+status: the record is Settled (promotion logged in
+[`CHANGELOG.md`](CHANGELOG.md)), is not peer-reviewed, and is
 not clinical guidance.
 
 ## AI-use disclosure
@@ -345,8 +346,7 @@ not clinical guidance.
 This record was produced with substantial AI assistance (Muse agents directed by
 Tanmay Patil, December 29, 2026): literature and data screening, analysis code,
 drafting, and packaging this record. All numbers are reproducible from the
-committed scripts on the cited public-use data. This record is Preliminary
-and has not been peer-reviewed. Checking counted once totals three
+committed scripts on the cited public-use data. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed. Checking counted once totals three
 reruns plus one claims audit and is recorded in
 [`CHANGELOG.md`](CHANGELOG.md): separate teams within the same
 AI-assisted programme re-ran the analysis from fresh downloads — two
@@ -356,7 +356,7 @@ audited against the shipped results (one rerun and the audit were by
 a further internal team). That is internal checking by separate teams — it is not external
 peer review, and it does not make this record clinical guidance. Further
 independent checking is welcomed. If you cite this record, please keep its
-Preliminary status and its framing — attended session, not assigned
+Settled status and its framing — attended session, not assigned
 session, and a low-potassium label on one measurement, not a diagnosis of
 hypokalemia — and do not use it as clinical guidance. Responsibility for
 the work is Tanmay Patil's.
@@ -364,13 +364,13 @@ the work is Tanmay Patil's.
 ## How to cite
 
 > Patil, T. (2026). *A low-potassium label is about twice as common in
-> attended evening exams (NHANES).* Preliminary digital research record
+> attended evening exams (NHANES).* Settled digital research record
 > (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29, 2026. Biology Research Records,
 > GitHub repository (`evening-hypokalemia-session/`). Source data:
 > NHANES 2011–2018, with held-out 1999–2010 public-use files
 > (CDC/NCHS). Cite the commit you read and the date you accessed it.
 
-Please retain the "Preliminary" status and the label-not-diagnosis
+Please retain the "Settled" status and the label-not-diagnosis
 framing when citing.
 
 License: code is under the [MIT License](LICENSE-MIT). Written

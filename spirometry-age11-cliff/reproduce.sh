@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-command reproduction, from this folder:  bash reproduce.sh
-# Preliminary record - see README.md.
+# Settled record - see README.md.
 # Clean install verified on Python 3.12.3 only; other Python
 # versions are untested for this record; the pinned packages have
 # no Python 3.13+ wheels, so the fresh-install gate accepts

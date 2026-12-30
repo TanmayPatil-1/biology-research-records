@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — analysis complete; not peer-reviewed.
+**Status: Settled** — analysis complete; not peer-reviewed.
 Nothing here is clinical guidance. In one line on reproduction: the
 counting can be rerun offline from the shipped derived inputs for the
 56 included trials, while narrowing the original 891 registry records
@@ -128,7 +128,7 @@ is available here, it is labelled approximate/external.
 
 ## Key numbers
 
-Preliminary (see status line above); frozen 2026-12-29 results,
+Settled (see status line above); frozen 2026-12-29 results,
 n=56 large, long, phase 2/3 semaglutide/tirzepatide obesity trials.
 This is a registry prespecification/reporting gap — it is not
 evidence that function was never measured (see Non-claims).
@@ -166,9 +166,9 @@ function was never measured (see Non-claims).
 
 ## Figure
 
-![Preliminary bar chart, outcomes prespecified in the registry record (registry gap, not never-measured), 56 flagship incretin obesity trials, Wilson 95% intervals: named grip strength 0/56 (0.0%), named chair-stand 0/56 (0.0%), named strength 0/56 (0.0%), any objective performance test 5/56 (8.9%; all 5 heart-failure/kidney trials), lean/muscle-specific body composition 5/56 (8.9%), any body composition 15/56 (26.8%), patient-reported physical function 26/56 (46.4%).](figures/fig1_prespecified_outcomes.png)
+![Settled bar chart, outcomes prespecified in the registry record (registry gap, not never-measured), 56 flagship incretin obesity trials, Wilson 95% intervals: named grip strength 0/56 (0.0%), named chair-stand 0/56 (0.0%), named strength 0/56 (0.0%), any objective performance test 5/56 (8.9%; all 5 heart-failure/kidney trials), lean/muscle-specific body composition 5/56 (8.9%), any body composition 15/56 (26.8%), patient-reported physical function 26/56 (46.4%).](figures/fig1_prespecified_outcomes.png)
 
-*Figure 1. Preliminary — outcomes prespecified in the registry
+*Figure 1. Settled — outcomes prespecified in the registry
 record among the 56 trials (whiskers are Wilson 95% intervals). This
 is a registry prespecification gap, not evidence function was never
 measured. The 5 objective-performance trials are all heart-failure
@@ -300,10 +300,11 @@ live registry — a stratified sampled exclusion audit agreed 54/54
 (`results/funnel_exclusion_audit_sample.csv`, see `FUNNEL.md`). Deriving
 the underlying flags from raw API payloads still needs the withheld
 all-pulled tables or a live re-pull, which may differ as the registry
-changes. The record remains Preliminary; the rerun and audit evidence,
+changes. The record is Settled; the rerun and audit evidence,
 including this audit, is recorded in [`CHANGELOG.md`](CHANGELOG.md),
-no promotion is logged, and freeze mechanics are still owed — this
-audit does not change its status. "Prespecified" means
+the promotion is logged there, and the freeze mechanics formerly
+owed were completed before promotion — this audit alone did not
+change its status. "Prespecified" means
 listed in the current registry record at pull date;
 outcome-change history / first-registration verification was not performed.
 Substudy measurements outside registry outcomes are missed by design.
@@ -324,12 +325,12 @@ these points, at minimum in trials enrolling older adults.
 
 ## Status and reproducibility detail
 
-- **Status: Preliminary** — analysis complete. The committed
+- **Status: Settled** — analysis complete; promotion logged in `CHANGELOG.md`. The committed
   `results/` tables are the frozen 2026-12-29 derived row-level tables
   (56 included trials, 1,211 extracted outcome rows) and aggregate
   summary tables. Not peer-reviewed. Nothing here is clinical
-  guidance. This record remains **Preliminary**; no promotion is
-  logged, and freeze mechanics are still owed.
+  guidance. This record is **Settled** (promotion logged in
+  `CHANGELOG.md`); the freeze mechanics formerly owed were completed before promotion.
 - **Offline rerun:** the derived inputs needed to rerun the extraction
   ship in `data/` (the 56 trials, their 1,211 outcome
   measure+description rows, the 6 BMI-broad sensitivity trials and
@@ -468,24 +469,23 @@ code, statistical checks, this write-up, and packaging this record — was
 produced with substantial AI assistance (Muse agents directed by Tanmay Patil,
 December 29, 2026), including review passes designed to kill the finding before
 it was kept. All registry numbers above are outputs of the committed scripts on
-the cited public data. This record is Preliminary and has not been
+the cited public data. This record is Settled (see CHANGELOG.md) and has not been
 peer-reviewed; independent checking is welcomed and should precede any citation
 or policy use. Responsibility for the work is Tanmay Patil's.
 
-Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label remains Preliminary.
+Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label is now Settled.
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
-> Patil T. Objective strength and physical performance are rarely prespecified in flagship incretin obesity trials, and older enrollment cannot be audited from the registry. Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> Patil T. Objective strength and physical performance are rarely prespecified in flagship incretin obesity trials, and older enrollment cannot be audited from the registry. Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code, derived trial-level tables, and
 > aggregate results in this
 > repository; source data: ClinicalTrials.gov public registry data (API v2).
 
-Please also cite the source data above, and carry the preliminary
-status and the limitations stated in this record with any reuse.
+Please also cite the source data above, and carry the Settled status and the limitations stated in this record with any reuse.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
 notes, figures, and derived aggregate results authored for this

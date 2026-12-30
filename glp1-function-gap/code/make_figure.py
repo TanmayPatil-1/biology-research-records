@@ -38,7 +38,7 @@ for yi, p, c, h in zip(y, pct, counts, hi):
 ax.set_yticks(list(y)); ax.set_yticklabels(labels, fontsize=9)
 ax.invert_yaxis(); ax.set_xlim(0, 72)
 ax.set_xlabel("Trials prespecifying the outcome (% of 56; whiskers = Wilson 95% interval)")
-ax.set_title("Preliminary — prespecified in registry: 56 flagship incretin obesity trials", fontsize=11)
+ax.set_title("Settled — prespecified in registry: 56 flagship incretin obesity trials", fontsize=11)
 ax.spines[["top", "right"]].set_visible(False); ax.grid(axis="x", alpha=0.25)
 fig.tight_layout()
 out = root / "figures" / "fig1_prespecified_outcomes.png"

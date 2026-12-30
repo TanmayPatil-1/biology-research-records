@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — digital research record, December 29, 2026.
+**Status: Settled** — digital research record, December 29, 2026.
 Not peer-reviewed. Not clinical guidance. This is the honesty
 anchor for the sibling session records linked at the end: it
 reports the controls that were supposed to stay flat, including
@@ -155,7 +155,7 @@ satisfies that rule.
 
 ## Key numbers (results at a glance)
 
-Preliminary (see banner above), including the one cell that failed
+Settled (see banner above), including the one cell that failed
 its pre-stated bound, printed in full in the section above: anti-TPO
 positivity among evening attendees vs morning attendees (adjusted
 −2.28 pp, p = .040, adjusted n = 8,491, exceeding the ±2.0 pp bound). The wording this panel licenses is "no material
@@ -306,7 +306,8 @@ pre-stated in [`PRESTATE.md`](PRESTATE.md) before running.
 Every sibling record below carries this panel's language rule
 and its remaining uncertainty. Cite this record alongside any of them
 when selection is at issue. Status does not transfer or inherit
-through these links; every record below is Preliminary.
+through these links; check each record's own status label in the
+root index before quoting it (the bundle promotes last).
 
 - [`../draw-time-labels/`](../draw-time-labels/) — bundle record:
   all session labels + nulls panel summary.
@@ -454,21 +455,20 @@ that work.
 This record — the underlying analyses, adversarial try-to-break reviews, this
 write-up, and packaging this record — was produced with substantial AI
 assistance (Muse agents directed by Tanmay Patil, December 29, 2026). All
-numbers are outputs of the source analyses on the cited public-use data. This
-record is Preliminary and has not been peer-reviewed; independent checking is
+numbers are outputs of the source analyses on the cited public-use data. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; independent checking is
 welcomed and should precede any citation or clinical use. Responsibility for the
 work is Tanmay Patil's.
 
 ## How to cite
 
 > Patil, T. (2026). *What did not move: falsification and nulls
-> for the attended exam-session records (NHANES).* Preliminary digital
+> for the attended exam-session records (NHANES).* Settled digital
 > research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29, 2026. Biology Research Records,
 > GitHub repository (`session-falsification-nulls/`). Source data:
 > NHANES public-use files (CDC/NCHS), cycles as stated above. Cite
 > the commit you read and the date you accessed it.
 
-Please retain the "Preliminary" status, the attended-session
+Please retain the "Settled" status, the attended-session
 anti-TPO cell (adjusted −2.28 pp, adjusted n = 8,491, vs its ±2.0 pp bound) with its
 decomposition, and the "no material selection detected
 in-cohort" wording in any citation.

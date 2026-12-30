@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — digital research record, December 29, 2026.
+**Status: Settled** — digital research record, December 29, 2026.
 Not peer-reviewed. Not clinical guidance. **Methods-panel
 grade, not a standalone diagnosis claim:** this record quantifies how much
 the *session* at which an adult attended the NHANES examination shifts
@@ -219,20 +219,19 @@ rounded before forming the PM indicator.
 - [`CHANGELOG.md`](CHANGELOG.md) — recorded independent rerun and
   claims audit (separate team within the same AI-assisted programme,
   not external peer review; numeric-exact at stated rounding, not
-  byte-identical — see the byte-stability note there). Status remains
-  Preliminary; no promotion is logged.
+  byte-identical — see the byte-stability note there). Status is
+  Settled; promotion is logged there.
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
-> Patil T. Pulse is higher in attended afternoon/evening exam sessions — a methods panel (NHANES 2011–2018). Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> Patil T. Pulse is higher in attended afternoon/evening exam sessions — a methods panel (NHANES 2011–2018). Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code and aggregate results in this
 > repository; source data: NHANES 2011-2018 public-use files (CDC/NCHS).
 
-Please also cite the source data above, and carry the preliminary
-status and the limitations stated in this record with any reuse.
+Please also cite the source data above, and carry the Settled status and the limitations stated in this record with any reuse.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
 notes, figures, and derived aggregate results authored for this
@@ -252,8 +251,7 @@ under CDC/NCHS terms and are not relicensed here.
 This record was produced with substantial AI assistance (Muse agents directed by
 Tanmay Patil, December 29, 2026): the agents designed and ran the analysis
 pipeline, drafted this record, and packaged it. All numbers are reproducible
-from the public NHANES files with the one command above. This record is
-Preliminary and has not been peer-reviewed. An independent rerun and claims
+from the public NHANES files with the one command above. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed. An independent rerun and claims
 audit by a separate team within the same AI-assisted programme (not external
 peer review) are recorded in [`CHANGELOG.md`](CHANGELOG.md); external
 independent checking is still welcomed and should precede any citation or

@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026.
+**Status: Settled** — research record / working analysis, December 29, 2026.
 Not peer-reviewed. Not clinical guidance.
 
 Produced with substantial AI assistance (Muse agents
@@ -68,7 +68,7 @@ can only be this high or higher, for the denominator reason above.
 
 ## Key numbers
 
-Preliminary (see status line above), 2026-12-29 snapshot. The shares
+Settled (see status line above), 2026-12-29 snapshot. The shares
 below are phrase-based conservative floors (minimums, based on
 finding the exact phrase "Pregnancy Category"), not rates among recently
 revised labels: each denominator is all currently marketed
@@ -298,11 +298,11 @@ the screening stage, before the marketed/original-packager dedupe; no artifact
 for that intermediate count is committed in this package, so it is reported for
 transparency about how the headline shrank under checking, not as a reproducible
 result. All headline numbers are outputs of the committed scripts on the cited
-public data. This record is Preliminary and has not been peer-reviewed;
+public data. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed;
 independent checking is welcomed and should precede any citation or policy use.
 Responsibility for the work is Tanmay Patil's.
 
-Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label remains Preliminary.
+Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label is now Settled.
 
 <a id="licence"></a>
 
@@ -317,15 +317,14 @@ not relicensed here.
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
-> Patil T. The retired phrase "Pregnancy Category" still appears in recently revised US prescription labels. Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> Patil T. The retired phrase "Pregnancy Category" still appears in recently revised US prescription labels. Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code and aggregate results in this
 > repository; source data: openFDA public label/NDC data (FDA).
 
-Please also cite the source data above, and carry the preliminary
-status and the limitations stated in this record with any reuse.
+Please also cite the source data above, and carry the Settled status and the limitations stated in this record with any reuse.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
 notes, figures, and derived aggregate results authored for this

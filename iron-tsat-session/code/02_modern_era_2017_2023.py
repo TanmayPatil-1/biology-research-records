@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Modern-era (2017-Mar2020 + 2021-23 iron-only) replication; preliminary; four named checks run in 03_scientific_checks.py (see README banner).
+"""Modern-era (2017-Mar2020 + 2021-23 iron-only) replication; Settled; four named checks run in 03_scientific_checks.py (see README banner).
 Reads public NHANES .xpt files from scratch outside this package
 (see ../download_data.py);
 prints aggregate results to stdout (reproduce.sh saves to results/modern_results.txt).

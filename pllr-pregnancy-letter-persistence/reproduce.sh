@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-command reproduction, from this folder:  bash reproduce.sh
-# Preliminary record - see README.md.
+# Settled record - see README.md.
 #
 # What it does, end to end, with no other manual step:
 #   1. Makes sure matplotlib is importable (the pull/analysis/packaging

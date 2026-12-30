@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — digital research record / working analysis,
+**Status: Settled** — digital research record / working analysis,
 December 29, 2026. Not peer-reviewed. Not clinical guidance.
 **Panel record, not a standalone claim** (see [Standing](#standing-panel-not-standalone)).
 
@@ -327,22 +327,21 @@ assistance (Muse agents directed by Tanmay Patil, December 29, 2026), including
 adversarial self-review passes designed to kill the finding before it was kept
 (the cycle × session / analyzer-era gate above was pre-stated before it was
 run). All numbers above are outputs of the committed scripts on the cited
-public-use data and can be reproduced end-to-end. This record is Preliminary and
-has not been peer-reviewed; independent checking is welcomed and should precede
+public-use data and can be reproduced end-to-end. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; independent checking is welcomed and should precede
 any citation or clinical use. An independent rerun (2026-12-29, by a separate internal team
 audit — a separate team within the same AI-assisted programme, not
 external peer review; fresh download, numeric-exact within
 6.09×10⁻¹¹, not byte-identical) and a claims-audit pass (2026-12-29,
 that same internal team) are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label
-remains Preliminary, no promotion is logged, and a future Settled
-label would not be peer review or clinical guidance. Responsibility
+is Settled (promotion logged in [`CHANGELOG.md`](CHANGELOG.md)), and the Settled
+label is not peer review or clinical guidance. Responsibility
 for the work is Tanmay Patil's.
 
 ## Repository layout
 
 ```
 README.md                  this file
-CHANGELOG.md               rerun + claims-audit recording; status stays Preliminary
+CHANGELOG.md               rerun + claims-audit recording; status Settled (promotion logged there)
 reproduce.sh               one-command reproduction
 download_data.py           fetch NHANES public-use files from CDC/NCHS
 requirements.txt
@@ -360,11 +359,11 @@ LICENSE-CC-BY-4.0          notes, figures, derived aggregate data
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
 > Patil T. White-blood-cell labels at both tails differ by attended
-> exam session (NHANES 2011–2018). Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> exam session (NHANES 2011–2018). Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code and aggregate results in this
 > repository; source data: NHANES 2011–2018 public-use files (CDC/NCHS).
 

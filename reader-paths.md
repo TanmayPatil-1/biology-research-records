@@ -1,19 +1,19 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 20 Preliminary records](README.md)
+[Back to Biology Research Records — index of all 20 records (16 Settled, 4 Preliminary)](README.md)
 
-Version v0.1.0-preliminary · Released 2026-12-29 · https://github.com/TanmayPatil-1/biology-research-records · commit 0f1d006855f0049dd4a7d3cb0f47dc6979069af8 · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.2.0-settled16 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Twenty Preliminary research records by Tanmay Patil, made with
+Twenty research records by Tanmay Patil (16 Settled, 4 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Every record named in these paths is
-Preliminary, not peer-reviewed, and not clinical guidance, and was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled,
+4 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -21,11 +21,10 @@ and no record inherits another record's checking or status. The
 `draw-time-labels` synthesis bundle neither inherits its component
 records' status or checking nor confers its own on them: cite the
 component record for any number, and if these paths and a component
-record disagree, the component record wins. All eight session-family
-members, bundle included, are Preliminary (8/8) — including
-`afternoon-tsh-nhanes`, where both Settled checks are recorded: that
-is not Settled, not a promotion, and it lends no status to the other
-seven. Session results are by attended session, not assigned session
+record disagree, the component record wins. Seven of the eight session-family
+members are Settled; the `draw-time-labels` bundle remains Preliminary
+(7 Settled + 1 Preliminary of 8). `afternoon-tsh-nhanes` is Settled on
+its own promotion; that lends no status to the bundle or any other record. Session results are by attended session, not assigned session
 (fasting is bundled with session; blood-pressure and pulse results
 are by exam time, not blood-draw time).
 
@@ -83,6 +82,9 @@ Three words used everywhere:
 - **Preliminary** — not yet through all the checks and gates
   needed to be called Settled. Treat every number as
   provisional.
+- **Settled** — passed this programme's independent re-run,
+  claims audit, and record-specific gates, with a promotion
+  logged. Settled is not peer review.
 - **Session** — the exam session a person actually attended
   (morning, afternoon, or evening), not one they were
   assigned to. People could switch, so session is not
@@ -128,8 +130,8 @@ full READMEs. Five records.
    afternoon attended sessions, and 4.21% in evening
    attended sessions — an afternoon dip with an evening
    rebound back to the morning level (attended session is
-   not assigned session). Preliminary, even though both
-   Settled checks are recorded for this record.
+   not assigned session). Settled (promotion logged 2026-12-30;
+   Settled is not peer review).
 3. [htn-session-screening](./htn-session-screening/) —
    more people screen positive for high blood pressure in
    evening attended exams than morning ones; a screening
@@ -219,7 +221,7 @@ assigned session, and fasting is bundled with session.
 
 **What not to do with this path:** do not change test
 timing, repeat-testing, referral, or treatment decisions
-on the basis of these Preliminary records. At most, they
+on the basis of these records (Settled or Preliminary; none peer-reviewed). At most, they
 are a prompt to notice how close a value sits to a cutoff.
 
 ---
@@ -254,7 +256,7 @@ the full READMEs. Six records.
    evening rebound to the morning level; attended session
    is not assigned session) while a comparison hormone
    stays flat: a clean first example of label instability.
-   Preliminary, even though both Settled checks are
+   Settled (promotion logged 2026-12-30; not peer review) are
    recorded for this record; no status transfers to the
    other session records.
 2. [wbc-session-labels](./wbc-session-labels/) — "too
@@ -289,7 +291,7 @@ and one quality-filtered estimate is near zero.
 **What not to do with this path:** do not carry these
 numbers into teaching, presentations, or patient
 conversations as settled facts. Cite them, if at all, as
-Preliminary records with their qualifiers attached.
+records with their own status (Settled is not peer review) and qualifiers attached.
 
 ---
 
@@ -461,38 +463,38 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All twenty records appear in at least one path. Every one
-of them is Preliminary, not peer-reviewed, and not clinical
-guidance, and was produced with substantial AI assistance
+All twenty records appear in at least one path (16 Settled,
+4 Preliminary; Settled is not peer review). None is peer-reviewed
+or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
 specialist-only, though Path 4 and Path 5 assume the most
 background.
 
-- [draw-time-labels](./draw-time-labels/) — Paths 1, 2
-- [afternoon-tsh-nhanes](./afternoon-tsh-nhanes/) — Paths 1, 3
-- [iron-tsat-session](./iron-tsat-session/) — Path 2
-- [wbc-session-labels](./wbc-session-labels/) — Path 3
-- [htn-session-screening](./htn-session-screening/) — Paths 1, 2
-- [evening-hypokalemia-session](./evening-hypokalemia-session/) — Path 2
-- [pulse-session-panel](./pulse-session-panel/) — Path 4
-- [session-falsification-nulls](./session-falsification-nulls/) — Path 4
-- [anaemia-cutoff-over65](./anaemia-cutoff-over65/) — Paths 2, 3
-- [fib4-prediabetes](./fib4-prediabetes/) — Path 2
-- [single-reading-abi](./single-reading-abi/) — Path 4
-- [spirometry-age11-cliff](./spirometry-age11-cliff/) — Paths 3, 4
-- [ptbxl-label-source-audit](./ptbxl-label-source-audit/) — Path 4
-- [pregnancy-registry-silence](./pregnancy-registry-silence/) — Path 5
-- [deadline-bunching-on-time-invisible](./deadline-bunching-on-time-invisible/) — Path 5
-- [ctgov-posted-but-uninterpretable](./ctgov-posted-but-uninterpretable/) — Path 5
-- [ctgov-design-field-census](./ctgov-design-field-census/) — Path 4
-- [pllr-pregnancy-letter-persistence](./pllr-pregnancy-letter-persistence/) — Paths 1, 5
-- [geriatric-label-insufficiency](./geriatric-label-insufficiency/) — Paths 3, 5
-- [glp1-function-gap](./glp1-function-gap/) — Paths 1, 3, 5
+- [draw-time-labels](./draw-time-labels/) — Paths 1, 2 — Preliminary
+- [afternoon-tsh-nhanes](./afternoon-tsh-nhanes/) — Paths 1, 3 — Settled
+- [iron-tsat-session](./iron-tsat-session/) — Path 2 — Settled
+- [wbc-session-labels](./wbc-session-labels/) — Path 3 — Settled
+- [htn-session-screening](./htn-session-screening/) — Paths 1, 2 — Settled
+- [evening-hypokalemia-session](./evening-hypokalemia-session/) — Path 2 — Settled
+- [pulse-session-panel](./pulse-session-panel/) — Path 4 — Settled
+- [session-falsification-nulls](./session-falsification-nulls/) — Path 4 — Settled
+- [anaemia-cutoff-over65](./anaemia-cutoff-over65/) — Paths 2, 3 — Preliminary
+- [fib4-prediabetes](./fib4-prediabetes/) — Path 2 — Preliminary
+- [single-reading-abi](./single-reading-abi/) — Path 4 — Settled (core); exploratory appendix Preliminary
+- [spirometry-age11-cliff](./spirometry-age11-cliff/) — Paths 3, 4 — Settled
+- [ptbxl-label-source-audit](./ptbxl-label-source-audit/) — Path 4 — Settled
+- [pregnancy-registry-silence](./pregnancy-registry-silence/) — Path 5 — Preliminary
+- [deadline-bunching-on-time-invisible](./deadline-bunching-on-time-invisible/) — Path 5 — Settled
+- [ctgov-posted-but-uninterpretable](./ctgov-posted-but-uninterpretable/) — Path 5 — Settled
+- [ctgov-design-field-census](./ctgov-design-field-census/) — Path 4 — Settled
+- [pllr-pregnancy-letter-persistence](./pllr-pregnancy-letter-persistence/) — Paths 1, 5 — Settled
+- [geriatric-label-insufficiency](./geriatric-label-insufficiency/) — Paths 3, 5 — Settled
+- [glp1-function-gap](./glp1-function-gap/) — Paths 1, 3, 5 — Settled
 
 ## Before you quote anything
 
-Every record is Preliminary, not peer-reviewed, and not
+16 records are Settled and 4 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -504,5 +506,5 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are Preliminary records of patterns in
+result: these are research records (16 Settled, 4 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.

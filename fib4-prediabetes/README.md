@@ -5,9 +5,16 @@
 New here? Start with the [plain-language summary](#plain-language-summary), then read the
 preliminary warnings and caveats in full before quoting any number.
 
-**Status: Preliminary** — not peer reviewed, not submitted, not a clinical
-recommendation. Read the preliminary banner and correction disclosure below
-before quoting any number.
+**Status: Preliminary** — not peer-reviewed, not submitted, and not a
+clinical recommendation or medical advice. Headline discrimination for
+elevated liver stiffness (elastography surrogate outcome, not biopsy) is
+near chance; read the warnings, correction disclosure, and limitations
+below before quoting any number. This status holds until the open gates
+clear: the Semmler and Liang supplements directly retrieved and checked,
+independent clinical/methods review, and the codebook checklist. Produced
+with substantial AI assistance (Muse agents directed by Tanmay Patil),
+who holds responsibility; no first, discovery, or priority claim is made,
+and status does not transfer through citation, grouping, or linking.
 
 Not clinical guidance. Produced with substantial AI assistance (Muse agents directed by
 Tanmay Patil); responsibility for the work is Tanmay Patil's. This record makes no first,
@@ -46,7 +53,7 @@ is 96% of the prediabetes group studied. A newer score (SAFE) separated risk
 noticeably better in the same data. An Austrian study had already
 reported very similar FIB-4 numbers in prediabetes, so this is a US
 replication and referral-burden audit, not a first discovery — and it is
-preliminary (see banner below), not medical advice.
+preliminary (see banner above and warnings below), not medical advice.
 
 **Words used below:** *ADA* — the American Diabetes Association,
 whose guideline recommends this screening pathway. *FIB-4* — a
@@ -64,10 +71,10 @@ value) — the share of flagged people who truly have the outcome.
 same data. *NHANES* — the National Health and Nutrition Examination
 Survey.
 
-> ## ⚠️ PRELIMINARY — read before citing
+> ## ⚠️ Read before citing — warnings, gates, and corrected numbers
 >
-> **Preliminary research record. Not peer reviewed, not submitted, not a clinical
-> recommendation.** An independent re-run of the packaged code from a fresh download of the
+> **Warnings under the banner above. Not peer reviewed, not submitted,
+> not a clinical recommendation.** An independent re-run of the packaged code from a fresh download of the
 > public NHANES data (2026-12-29) reproduced every committed table byte-identically, and a
 > claims audit passed with minor flags (both since addressed or disclosed below). The record
 > nevertheless stays **Preliminary**: the Semmler and Liang supplements have still not been
@@ -132,7 +139,8 @@ regenerate with
 `.venv/bin/python code/make_figures.py` (see [Reproduce](#reproduce)).*
 
 
-**Status: Preliminary** — research record, not a submission. Prepared 2026-12-29 for a
+Record note (status is set in the banner above): **Preliminary** —
+research record, not a submission. Prepared 2026-12-29 for a
 standalone research-records repository (`biology-research-records`). Nothing
 here has been peer reviewed, submitted, or posted anywhere else. The broad
 "first prediabetes pathway analysis" claim is **dead** — an Austrian

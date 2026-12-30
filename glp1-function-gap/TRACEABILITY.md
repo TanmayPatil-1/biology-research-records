@@ -23,9 +23,9 @@ registry changes. Per-step NCT lists with exclusion reasons ship in
 selection is auditable record-by-record and spot-checkable against the
 live registry (sampled audit 54/54 excluded + 4/4 included controls,
 `results/funnel_exclusion_audit_sample.csv`; see `FUNNEL.md`). Record
-remains Preliminary; the rerun and audit evidence is recorded in
-`CHANGELOG.md`, no promotion is logged, and freeze mechanics are
-still owed.
+is Settled; the rerun and audit evidence is recorded in
+`CHANGELOG.md`, the promotion is logged there, and the freeze
+mechanics formerly owed were completed before promotion.
 Headline counts were additionally
 recomputed independently from `results/included56_list.csv` and
 `results/age_extraction.csv` during packaging; all matched.

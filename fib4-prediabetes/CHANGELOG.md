@@ -269,3 +269,7 @@ This was a reproducibility and documentation change only, made with AI assistanc
 - Correction disclosed at packaging: first-version AUC clipping bug
   (scores clipped to [0, 1]; AUCs against the elastography surrogate
   outcome, not biopsy); see `METHODS_NOTE.md`.
+
+## 2026-12-30 — Banner consolidation; status unchanged
+
+Status banner consolidated to exactly one Preliminary banner naming the open gates; record remains Preliminary; no number changed. Not peer-reviewed, not clinical guidance.

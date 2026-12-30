@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-command reproduction, from this folder:  bash reproduce.sh
-# Preliminary record - see README.md.
+# Settled record - see README.md.
 #
 # What it does, end to end:
 #   0. Checks pdftotext (poppler) is on PATH FIRST, before any download:

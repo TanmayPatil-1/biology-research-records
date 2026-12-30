@@ -17,7 +17,7 @@
 > OTHER only; all other sponsor classes (NIH, federal, network,
 > individual, other-government, unknown) are excluded — the original
 > heading's broader wording is struck through below. Final eligible
-> numbers (package README / `results/summary.json`, status Preliminary):
+> numbers (package README / `results/summary.json`, status Settled):
 > held-out 2024 H1 bunching +11.42 pp, H2 posted-by-365 -14.88 pp, and
 > descriptive 2025H1 bunching +1.23 pp. Strikethrough below marks text
 > superseded on 2026-12-29 for the reasons above; see also the Erratum

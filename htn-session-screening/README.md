@@ -2,10 +2,9 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — digital research record, December 29, 2026.
+**Status: Settled** — digital research record, December 29, 2026.
 Not peer-reviewed. Not clinical guidance. Independent rerun and
-claims-audit evidence is recorded in [`CHANGELOG.md`](CHANGELOG.md);
-no promotion is logged.
+claims-audit evidence and the promotion are recorded in [`CHANGELOG.md`](CHANGELOG.md).
 The outcome is single-visit **screening prevalence** (measured blood
 pressure ≥130/80 mmHg at one exam visit) — never a clinical diagnosis
 claim, and not an explanation of published prevalence trends.
@@ -474,8 +473,8 @@ number to the results files. Count each once: there is one own-code
 reimplementation here, not two. "Independent" there means a separate
 team within the same AI-assisted programme, not external peer
 review, and a "Settled" label would likewise not mean peer review
-or clinical guidance. The record remains **Preliminary** because
-no promotion is logged; recording the checking is not a promotion.
+or clinical guidance. The record is **Settled** (promotion logged in
+[`CHANGELOG.md`](CHANGELOG.md)); recording the checking alone was not a promotion.
 External independent checking is still welcomed and should precede
 any citation or clinical use.
 Environment record: the committed results were produced and verified
@@ -502,18 +501,17 @@ the pre-stated untreated/device gate), code, figures, this write-up, and
 packaging this record — was produced with substantial AI assistance (Muse agents
 directed by Tanmay Patil, December 29, 2026). All numbers above are outputs of
 the committed scripts on the cited public-use data and can be reproduced
-end-to-end as shown. Responsibility for the work is Tanmay Patil's. This record
-is Preliminary and has not been peer-reviewed; the independent rerun
+end-to-end as shown. Responsibility for the work is Tanmay Patil's. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; the independent rerun
 and claims audit recorded in [`CHANGELOG.md`](CHANGELOG.md) were by a
 separate team within the same AI-assisted programme, not external
-peer review, and no promotion is logged. External independent
+peer review; the promotion is logged in [`CHANGELOG.md`](CHANGELOG.md). External independent
 checking is welcomed and should precede any citation or clinical use.
 
 ## Repository layout
 
 ```
 README.md                  this file
-CHANGELOG.md               recorded independent rerun + claims audit; no promotion logged
+CHANGELOG.md               recorded independent rerun + claims audit; promotion logged
 download_data.py           fetch NHANES public-use files from CDC/NCHS
 requirements.txt           numpy, pandas, scipy, matplotlib
 analysis/
@@ -530,14 +528,14 @@ LICENSE-CC-BY-4.0          notes/figures/aggregate-results license
 
 ## How to cite
 
-Preliminary, non-peer-reviewed research record. If you use these
+Settled, non-peer-reviewed research record. If you use these
 results, cite the record, its status, and the commit you read, and
 carry the qualifiers with the numbers (screening prevalence only;
 untreated headline; 2021–23 attenuation; selection not excluded):
 
 > Patil T. Measured hypertension screening prevalence differs by
 > attended exam session (NHANES) (`htn-session-screening/`). Biology Research
-> Records, GitHub repository. Preliminary research record
+> Records, GitHub repository. Settled research record
 > (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29, 2026. Cite the commit you read and
 > the date you accessed it. Source data: NHANES 2011–2018 and
 > Aug 2021–Aug 2023 public-use files (CDC/NCHS).

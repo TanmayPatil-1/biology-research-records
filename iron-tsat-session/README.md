@@ -2,8 +2,8 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**PRELIMINARY — found in two separate eras; the four named checks are now run** <a id="preliminary--found-in-two-separate-eras-the-four-named-checks-are-now-run"></a>
-**Status: Preliminary** — digital research record, 2026-12-29. Not
+## SETTLED — found in two separate eras; the four named checks are now run
+**Status: Settled** — digital research record, 2026-12-29. Not
 peer-reviewed. Not clinical guidance.
 
 Produced with substantial AI assistance (Muse agents
@@ -66,9 +66,9 @@ about any individual's testing.
 
 ### Figure, in words and numbers
 
-![Bars: five iron labels, morning (solid)/afternoon (diagonal hatch)/evening (cross-hatch) attended session (not assigned), NHANES adults 1999–2002, preliminary; two-era replicated, four named checks run (see banner). Morning/afternoon/evening %: TSAT <20%: 28.9, 32.4, 50.2. Ferritin below 30 (control, ~flat): 17.6, 17.0, 19.9. Iron-deficiency label: 36.3, 39.9, 55.9. Discordant (TSAT <20%, ferritin ≥30): 18.6, 22.8, 36.2. Iron-deficiency anemia (~flat): 3.2, 4.2, 4.0. In table below.](figures/fig1_labels_by_session.png)
+![Bars: five iron labels, morning (solid)/afternoon (diagonal hatch)/evening (cross-hatch) attended session (not assigned), NHANES adults 1999–2002, Settled, not peer-reviewed; two-era replicated, four named checks run (see banner). Morning/afternoon/evening %: TSAT <20%: 28.9, 32.4, 50.2. Ferritin below 30 (control, ~flat): 17.6, 17.0, 19.9. Iron-deficiency label: 36.3, 39.9, 55.9. Discordant (TSAT <20%, ferritin ≥30): 18.6, 22.8, 36.2. Iron-deficiency anemia (~flat): 3.2, 4.2, 4.0. In table below.](figures/fig1_labels_by_session.png)
 
-*Figure 1 (1999–2002 era; preliminary — see banner). \*Iron-deficiency label =
+*Figure 1 (1999–2002 era; Settled, not peer-reviewed — see banner). \*Iron-deficiency label =
 ferritin <30 ng/mL **or** TSAT <20%. †Discordant = TSAT <20% with
 ferritin ≥30 ng/mL. Percentages are survey-weighted; sessions are encoded
 by bar position, colour, and hatch pattern (morning solid, afternoon
@@ -95,9 +95,9 @@ same numbers are in the table below for screen readers.*
 >
 ### What has been checked, and what not to conclude
 
-> #### What is preliminary, and what has been checked so far
+> #### Status, and what has been checked so far
 >
-> **What is preliminary, and what has been checked so far.** This record
+> **Status (Settled; promotion logged in [`CHANGELOG.md`](CHANGELOG.md)), and what has been checked so far.** This record
 > first found the pattern below in NHANES 1999–2002. At that point it was
 > unclear whether it still held in newer data, because transferrin
 > saturation (TSAT, an iron test explained below) was thought not to have
@@ -141,14 +141,14 @@ same numbers are in the table below for screen readers.*
 > a documented search (10 queries, 2026-12-29) found no earlier
 > conference abstract reporting this same representative-sample label
 > quantification; the nearest prior work is the long-known daily
-> variation itself (see Limits, item 6). The record **stays
-> preliminary** — not peer-reviewed, sessions attended not assigned —
-> but no named check is still outstanding. An independent re-run
+> variation itself (see Limits, item 6). The record is
+> **Settled** — not peer-reviewed, sessions attended not assigned —
+> and no named check is still outstanding. An independent re-run
 > (a separate team within the same AI-assisted programme, not
 > external peer review) and a claims audit were completed on
 > 2026-12-29 and are recorded in [`CHANGELOG.md`](CHANGELOG.md);
-> that recording does not change the Preliminary status, and no
-> promotion is logged.
+> that recording alone did not change the status; the promotion
+> is logged there.
 >
 > #### What not to conclude yet
 >
@@ -246,7 +246,7 @@ session contrasts are in
 | Discordant (TSAT <20%, ferritin ≥30) | 18.6% | 22.8% | 36.2% | +18.34 pp (SE 1.67, p = 4.2×10⁻²⁸) |
 | Iron-deficiency anemia label | 3.2% | 4.2% | 4.0% | +1.12 pp (SE 0.61, p = .067) — **barely moves** |
 
-![Forest plot, adjusted attended-evening-minus-morning attendee differences (percentage points), NHANES adults 1999–2002, 95% confidence intervals. TSAT below 20%: +21.73 (18.8 to 24.6). Ferritin below 30 (control): +1.36 (-2.1 to +4.9, includes zero). Iron-deficiency label: +19.46 (16.5 to 22.4). Discordant: +18.34 (15.1 to 21.6). Iron-deficiency anemia: +1.12 (-0.1 to +2.3, includes zero). Preliminary — see banner for what has been checked.](figures/fig2_adjusted_evening_excess.png)
+![Forest plot, adjusted attended-evening-minus-morning attendee differences (percentage points), NHANES adults 1999–2002, 95% confidence intervals. TSAT below 20%: +21.73 (18.8 to 24.6). Ferritin below 30 (control): +1.36 (-2.1 to +4.9, includes zero). Iron-deficiency label: +19.46 (16.5 to 22.4). Discordant: +18.34 (15.1 to 21.6). Iron-deficiency anemia: +1.12 (-0.1 to +2.3, includes zero). Settled, not peer-reviewed — see banner for what has been checked.](figures/fig2_adjusted_evening_excess.png)
 
 *Figure 2. Adjusted attended-evening excess (same definitions as Figure 1).
 The ferritin (95% CI −2.1 to +4.9 pp) and IDA (−0.1 to +2.3 pp) intervals
@@ -361,8 +361,8 @@ not assigned, in both eras, fasting time cannot be fully separated from
 session, and 2021–23 TSAT cannot be measured at all. What it does
 not by itself settle group balance, inflammation, era difference,
 or priority; those four checks were run separately on 2026-12-29 and
-are summarised in the banner and the next section. The record remains
-**preliminary** (not peer-reviewed; attended, not assigned). Levels differ across eras (morning
+are summarised in the banner and the next section. The record is
+**Settled** (not peer-reviewed; attended, not assigned). Levels differ across eras (morning
 TSAT <20% 28.9% → 20.2%; assays and TIBC construction changed — modern
 TIBC is calculated as iron + UIBC); only the within-era session contrasts
 are comparable, and no pooled cross-era estimate is quoted. NHANES
@@ -432,18 +432,18 @@ All four passed. Full aggregate output: `results/scientific_checks.txt`
 
 ## Limits — read these with the headline
 
-1. **Preliminary; named checks run, still not peer-reviewed.** The
+1. **Settled; named checks run, still not peer-reviewed.** The
    2017–Mar 2020 replication answers whether the pattern still held in
    newer data, the four checks named earlier (modern balance/IPW,
    low-CRP subset, era-difference test, conference-abstract search) all
    passed on 2026-12-29 (section above), and the novelty claim is
    narrow (daily iron variation is long known; see item 6). Treat this
-   as a preliminary record that has repeated in two eras and survived
-   its named checks — not a settled or peer-reviewed result. The
+   as a Settled record that has repeated in two eras and survived
+   its named checks — the Settled label is not peer review. The
    independent re-run and claims audit recorded in
    [`CHANGELOG.md`](CHANGELOG.md) are by a separate team within the
-   same AI-assisted programme, not external peer review, and do not
-   change this status.
+   same AI-assisted programme, not external peer review, and alone did
+   not change this status; the promotion is logged there.
 2. **Threshold near the median.** Morning TSAT <20% is already 28.9%
    (42.7% in women 20–49), so TSAT <20% alone is a nonspecific label.
    The finding is as much about the label's fragility as about evening
@@ -501,7 +501,7 @@ e.g. [1999 LAB06](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LA
 ## Package contents
 
 - `README.md` — This record (plain summary, figures with alt text, tables, caveats)
-- `CHANGELOG.md` — Fixes, independent-rerun and claims-audit recording; status stays Preliminary
+- `CHANGELOG.md` — Fixes, independent-rerun and claims-audit recording; status Settled (promotion logged there)
 - `reproduce.sh` — One-command reproduction
 - `download_data.py` — Fetches public NHANES files from CDC/NCHS into scratch outside the package
 - `code/01_analyze_iron_tsat_1999_2006.py` — Primary + confirmatory analysis
@@ -516,12 +516,12 @@ e.g. [1999 LAB06](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LA
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use these
+This is a Settled, non-peer-reviewed research record. If you use these
 results, cite the record and its status, e.g.:
 
 > Patil T. Iron-deficiency label (TSAT) differs by attended exam session,
 > 1999–2002 and 2017–2020: ferritin stays flat, the anemia label barely
-> moves. Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29,
+> moves. Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29,
 > 2026. Analysis code and aggregate results in this repository.
 > Source data: NHANES public-use files (CDC/NCHS): 1999–2006 (primary adults
 > 1999–2002; confirmatory women 20–49 pooled 1999–2006), 2017–March 2020
@@ -531,7 +531,7 @@ Please also cite the NHANES source data and the predecessor work noted
 in [Limits](#limits--read-these-with-the-headline) (item 6: e.g. Looker
 et al. 1995 on diurnal iron variation; the JAMA 2025 review / Tawfik et
 al. 2024 for the label definition) rather than presenting daily iron
-variation itself as new, and carry the preliminary status in the
+variation itself as new, and carry the Settled status in the
 banner above with any reuse.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
@@ -545,7 +545,7 @@ the license section in this record for the full terms.
 This record was produced with substantial AI assistance (analysis code,
 statistics, figures, drafting, and packaging this record by Muse agents directed
 by Tanmay Patil, December 29, 2026) from public NHANES data. Numbers were
-checked against the analysis outputs in `results/`; the Preliminary status above
+checked against the analysis outputs in `results/`; the Settled status above
 is part of the record and must travel with any reuse. This record has not been
 peer-reviewed. Independent human review is required before any clinical,
 submission, or public-facing use. Responsibility for the work is Tanmay Patil's.

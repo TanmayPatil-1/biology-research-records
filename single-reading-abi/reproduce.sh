@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-command reproduction. Preliminary record - see README.md.
+# One-command reproduction. Core Settled; exploratory appendix Preliminary - see README.md.
 set -euo pipefail
 cd "$(dirname "$0")"
 if ! command -v python3 >/dev/null 2>&1; then

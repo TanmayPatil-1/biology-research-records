@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026. Not peer-reviewed.
+**Status: Settled** — research record / working analysis, December 29, 2026. Not peer-reviewed.
 Not clinical guidance. No asthma-control claim is made — that claim is
 prohibited for this record (see Limitations).
 
@@ -486,11 +486,11 @@ exit 0.
 
 ## How to cite
 
-Cite as a preliminary, unreviewed research record, with its qualifiers
+Cite as a Settled, unreviewed research record, with its qualifiers
 — for example: Patil T. *At age 11 NHANES doubles the minimum exhalation time —
 FEV1/FVC is lower just after the birthday in most windows, but near
 zero in quality-A/B tests at ±24 months.*
-Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), 2026-12-29. NHANES 2007–2010 public-use
+Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), 2026-12-29. NHANES 2007–2010 public-use
 data (CDC/NCHS). Quote exhalation +1.37 s and classification +6.2 pp
 (with p = 0.097) together, and never as an asthma-control claim.
 
@@ -585,9 +585,9 @@ produced with substantial AI assistance (Muse agents directed by Tanmay Patil,
 December 29, 2026), including adversarial self-review passes designed to kill
 the finding before it was kept (the quality-A/B caveat investigation above is
 one). All numbers above are outputs of the committed scripts on the cited public
-data and can be reproduced end-to-end. This record is Preliminary and has not
+data and can be reproduced end-to-end. This record is Settled (see CHANGELOG.md) and has not
 been peer-reviewed; independent checking is welcomed and should precede any
-citation or clinical use. An independent rerun (2026-12-29, audit by a separate internal team; all 9 `results/` files and both figure PNGs byte-identical, PDFs differing only in metadata) is recorded in [`CHANGELOG.md`](CHANGELOG.md), as are a claims-audit pass (audit by a separate internal team, with packaging fixes by a further internal team closed) and a later full `reproduce.sh` spot rerun (by another internal team; headlines exact, 26/28 files byte-identical, figure PDFs differing only in creation-date bytes); the label remains Preliminary, no promotion is logged, and the record is not peer-reviewed. Responsibility for the work is Tanmay Patil's.
+citation or clinical use. An independent rerun (2026-12-29, audit by a separate internal team; all 9 `results/` files and both figure PNGs byte-identical, PDFs differing only in metadata) is recorded in [`CHANGELOG.md`](CHANGELOG.md), as are a claims-audit pass (audit by a separate internal team, with packaging fixes by a further internal team closed) and a later full `reproduce.sh` spot rerun (by another internal team; headlines exact, 26/28 files byte-identical, figure PDFs differing only in creation-date bytes); the label is Settled (promotion logged in [`CHANGELOG.md`](CHANGELOG.md)), and the record is not peer-reviewed. Responsibility for the work is Tanmay Patil's.
 
 <a id="licence"></a>
 

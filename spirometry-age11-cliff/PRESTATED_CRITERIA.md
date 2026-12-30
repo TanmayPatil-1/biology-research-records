@@ -1,6 +1,6 @@
 # Pre-stated kill criteria
 
-**Status: Preliminary** — see [README.md](README.md). Criteria were fixed
+**Status: Settled** — see [README.md](README.md). Criteria were fixed
 before the corresponding analysis pass was run (December 29, 2026), in two
 rounds. None was triggered; the caveats that remain are disclosed in the
 README rather than resolved by moving the criteria. (Wording

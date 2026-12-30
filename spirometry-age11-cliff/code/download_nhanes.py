@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Download the public NHANES XPT files used by scripts 01-02.
 
-PRELIMINARY package — see ../README.md. Raw NHANES data are NOT
+SETTLED package — see ../README.md. Raw NHANES data are NOT
 redistributed in this repository; this script fetches them from CDC/NCHS
 public-use files (no account required) into scratch outside this
 package tree (never ../data/; see --data-dir / $OPENBIOLOGY_SCRATCH).

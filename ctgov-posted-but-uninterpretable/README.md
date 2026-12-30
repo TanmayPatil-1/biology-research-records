@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026.
+**Status: Settled** — research record / working analysis, December 29, 2026.
 Not peer-reviewed. Not clinical guidance. Registry-visibility audit only.
 
 > **Read before citing:** an empty field here is not necessarily
@@ -392,23 +392,21 @@ figure, this write-up, and packaging this record — was produced with substanti
 AI assistance (Muse agents directed by Tanmay Patil, December 29, 2026),
 including review passes and a pre-stated-criteria validation sample designed to
 kill the finding before it was kept. All numbers above are outputs of the
-committed scripts on the cited public data. This record is Preliminary and has
-not been peer-reviewed; independent checking is welcomed and should precede any
+committed scripts on the cited public data. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; independent checking is welcomed and should precede any
 citation or policy use. Responsibility for the work is Tanmay Patil's.
 
-Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label remains Preliminary.
+Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label is now Settled.
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
-> Patil T. ClinicalTrials.gov results are posted, but often not interpretable from the registry alone. Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> Patil T. ClinicalTrials.gov results are posted, but often not interpretable from the registry alone. Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code and aggregate results in this
 > repository; source data: ClinicalTrials.gov public registry data (API v2).
 
-Please also cite the source data above, and carry the preliminary
-status and the limitations stated in this record with any reuse.
+Please also cite the source data above, and carry the Settled status and the limitations stated in this record with any reuse.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
 notes, figures, and derived aggregate results authored for this

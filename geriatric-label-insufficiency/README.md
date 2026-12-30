@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026.
+**Status: Settled** — research record / working analysis, December 29, 2026.
 Not peer-reviewed. Not clinical guidance.
 
 Produced with substantial AI assistance (Muse agents
@@ -56,7 +56,7 @@ standard electronic form of a drug label.
 
 ## Key numbers
 
-Preliminary (see status line above), 2026-12-29 snapshot of current
+Settled (see status line above), 2026-12-29 snapshot of current
 label text by approval cohort, unless a row says "at approval"
 (sampled initial labels). No detected improvement: 42.9% (90/210) for
 2021–2025 approvals versus 38.3% (106/277) for 2012–2019, a
@@ -341,16 +341,15 @@ by Tanmay Patil, December 29, 2026), including packaging this record and review
 passes designed to kill the finding before it was kept — the relevance
 restriction, fresh holdout, and at-approval check above are the result of those
 passes, each with a pre-stated kill/gate criterion (`PRESTATE.md`). All numbers
-are outputs of the committed scripts on the cited public data. This record is
-Preliminary and has not been peer-reviewed; independent checking is welcomed and
+are outputs of the committed scripts on the cited public data. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; independent checking is welcomed and
 should precede any citation or policy use. Responsibility for the work is Tanmay
 Patil's.
 
-Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label remains Preliminary.
+Version history and verification logging are recorded in [`CHANGELOG.md`](CHANGELOG.md); the label is now Settled.
 
 ## How to cite
 
-Preliminary, non-peer-reviewed research record. If you use these
+Settled, non-peer-reviewed research record. If you use these
 results, cite the record, its status, and the commit you read, and
 carry the qualifiers with the numbers (current-label text by approval
 cohort, 2026-12-29 snapshot; insufficiency statement is not a safety
@@ -362,7 +361,7 @@ the at-approval difference CI both include no change):
 > detected improvement. (2021–2025 vs 2012–2019 difference +4.6 pp,
 > 95% CI −4.2 to +13.4, including no change.)
 > (`geriatric-label-insufficiency/`). Biology Research
-> Records, GitHub repository. Preliminary research record
+> Records, GitHub repository. Settled research record
 > (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil), December 29, 2026. Cite the commit you read and
 > the date you accessed it. Source data: FDA Drugs@FDA approvals
 > and Structured Product Labels via openFDA, snapshot

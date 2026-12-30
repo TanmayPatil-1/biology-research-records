@@ -6,7 +6,7 @@ New here? Start with the [plain-language summary](#plain-language-summary) below
 
 **Subtitle — what is exact and what is only sampled:** the headline is an exact census of all 8,281 ClinicalTrials.gov records coded both *Randomized* and *Single Group Assignment* (75.3% list ≥2 arms). The wider "about 1 in 10 single-group records" figure is **not** a population count: it is an estimate from a **non-random sample** (the first 250 API-returned records per start-date era, n=1,000 of 126,495 single-group records), so it may not represent all single-group records. A full census of that wider group has not been done.
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026.
+**Status: Settled** — research record / working analysis, December 29, 2026.
 Not peer-reviewed. Not clinical guidance. A registry data-quality audit only:
 it says nothing about whether any individual trial was well conducted, only
 that two structured design fields in its public record disagree with the
@@ -169,16 +169,17 @@ Reading the three rows together is the point. Row C is the victim: in
 this non-random sample, 10.1% of records returned by a
 `interventionModel = SINGLE_GROUP` filter listed ≥2 arms
 (era-reweighted estimate ≈12,855 of 125,965 era-dated single-group
-records; the registry total is 126,495, the difference being records
-with no usable start date). That 10.1% is a sample result, not a
+records; the registry total is 126,495, the difference being 442 records
+with no start date, 57 starting after 2027, and 31 starting
+before 1990). That 10.1% is a sample result, not a
 measured registry-wide rate — a single-arm synthesis using that filter
 alone risks including multi-arm records at a rate this design cannot
 pin down exactly. Row B kills the
 mirror-image headline: an RCT filter on Randomized+Double is *not*
 meaningfully contaminated by one-arm trials (0.7%). Row D is the
 clean-field control and the fix: allocation=NA records are 97.3%
-exactly-one-arm and 98.0% single-group model — the fields *can* agree,
-so the error is specific, not generic registry noise.
+exactly-one-arm — the fields *can* agree, so the error is specific,
+not generic registry noise.
 
 Within sample C, multi-arm rate by allocation: Randomized 46/63 (73%),
 Non-randomized 51/104 (49%), NA 4/833 (0.5%). The sample's allocation mix
@@ -279,7 +280,7 @@ arm-group label/type, brief summary, phase, lead sponsor class, start
 date, overall status. "Comparator" = any arm typed PLACEBO_COMPARATOR,
 SHAM_COMPARATOR, ACTIVE_COMPARATOR, or NO_INTERVENTION. Eras are by
 start date (≤2012, 2013–2017, 2018–2021, 2022–2027; the 2022–2027 query
-range is capped at 2027-12-31, excluding 56 records with later start
+range is capped at 2027-12-31, excluding 57 records with later start
 dates from the era-reweighted denominator). In the censuses, records
 with no start date form a separate "undated" stratum (102 of 8,281 in
 census A; 24 of 1,619 in census AD) and starts after 2027 a "2028+"
@@ -361,6 +362,9 @@ downstream filter contamination measured in both directions.
 4. Correction persistence via record history: is the contradiction fixed
    between registration, completion, and results posting?
 
+Disposition recorded at logging (see `CHANGELOG.md`): these gates
+are scoped extensions; they remain open and disclosed.
+
 ## Reproduction
 
 Preferred: `bash reproduce.sh` from this folder — it uses your
@@ -424,21 +428,19 @@ record — was produced with substantial AI assistance (Muse agents directed by
 Tanmay Patil, December 29, 2026), including an adversarial check that ruled out
 the mirror-image "RCT filter contamination" headline (0.7%) before the
 single-arm-filter framing was kept. All numbers above are outputs of the
-committed scripts on the cited public data. This record is Preliminary and has
-not been peer-reviewed; independent checking is welcomed and should precede any
+committed scripts on the cited public data. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; independent checking is welcomed and should precede any
 citation or policy use. Responsibility for the work is Tanmay Patil's.
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
-> Patil T. Three quarters of trials coded both "randomized" and "single group" list two or more arms. Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> Patil T. Three quarters of trials coded both "randomized" and "single group" list two or more arms. Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code and aggregate results in this
 > repository; source data: ClinicalTrials.gov public registry data (API v2).
 
-Please also cite the source data above, and carry the preliminary
-status and the limitations stated in this record with any reuse — in
+Please also cite the source data above, and carry the Settled status and the limitations stated in this record with any reuse — in
 particular, do not cite the sampled ~10.1% / ≈12,855 figure as a
 registry-wide rate: it comes from a non-random sample (first 250
 API-returned records per era, n=1,000), not a census of all 126,495
@@ -461,6 +463,7 @@ remain under their own terms and are not relicensed here.
 
 ```
 README.md                  this file
+CHANGELOG.md               checking-evidence and correction log; status Settled (promotion logged there)
 .gitignore                 defense-in-depth ignore rules (screen is authority)
 reproduce.sh               one-command reproduction (venv-safe)
 requirements.txt           pinned matplotlib (figure only; analysis is stdlib)

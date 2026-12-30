@@ -1,10 +1,10 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 20 Preliminary records](README.md)
+[Back to Biology Research Records — index of all 20 records (16 Settled, 4 Preliminary)](README.md)
 
 
-> **Preliminary — read this first.** Every record below is Preliminary,
-> not peer-reviewed, and not clinical guidance. These records were made
+> **Status — read this first.** Of the 20 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 4 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
 > makes no first, discovery, or priority claim. It only groups findings
@@ -12,8 +12,8 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** Every record named on this page is
-> Preliminary, not peer-reviewed, and not clinical guidance, and was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled,
+> 4 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -21,11 +21,10 @@
 > [`draw-time-labels`](draw-time-labels/) synthesis bundle neither inherits its component
 > records' status or checking nor confers its own on them: cite the
 > component record for any number, and if this page and a component
-> record disagree, the component record wins. All eight session-family
-> members, bundle included, are Preliminary (8/8) — including
-> [`afternoon-tsh-nhanes`](afternoon-tsh-nhanes/), where both Settled checks are recorded: that
-> is not Settled, not a promotion, and it lends no status to the other
-> seven. Session results are by attended session, not assigned session
+> record disagree, the component record wins. > Seven of the eight session-family members are Settled; the
+> `draw-time-labels` bundle remains Preliminary (7 Settled + 1
+> Preliminary of 8). [`afternoon-tsh-nhanes`](afternoon-tsh-nhanes/) is Settled on its own
+> promotion; that lends no status to the bundle or any other record. Session results are by attended session, not assigned session
 > (fasting is bundled with session; blood-pressure and pulse results
 > are by exam time, not blood-draw time).
 
@@ -52,14 +51,14 @@ one time of day than another, while a comparison marker for the same
 condition stays flat. That pattern points to the *label* differing by
 attended session, not necessarily to the underlying condition differing.
 
-**Records that support it** (each Preliminary, not peer-reviewed, not
+**Records that support it** (each Settled except the bundle, which is Preliminary; none peer-reviewed, not
 clinical guidance, produced with substantial AI assistance directed by
 Tanmay Patil; session figures are by attended session, not assigned)
 
 - [`afternoon-tsh-nhanes`](afternoon-tsh-nhanes/) — subclinical hypothyroidism label 4.15%
   in morning attended sessions vs 2.07% afternoon (4.21% evening —
-  back near the morning level), free T4 flat. Preliminary even though
-  both Settled checks are recorded for this record; that status does
+  back near the morning level), free T4 flat. Settled (promotion
+  logged 2026-12-30; Settled is not peer review); that status does
   not transfer to any other record here.
 - [`iron-tsat-session`](iron-tsat-session/) — TSAT <20% 20.2% morning to 39.8% evening in
   2017–Mar 2020 (adjusted evening +19.14 pp; +21.73 pp in 1999–2002),
@@ -105,6 +104,8 @@ standing reminder of that.
 ---
 
 ## Theme 2 — Who is flagged differs with the cutoff, score, or protocol step used
+
+Records in this theme: Settled except `anaemia-cutoff-over65` and `fib4-prediabetes`, which remain Preliminary; `single-reading-abi` is Settled (core); exploratory appendix Preliminary. None is peer-reviewed.
 
 **In plain language.** Sometimes the rule itself — a fixed cutoff
 carried into a group it was not evidenced in, a score that barely
@@ -157,6 +158,8 @@ statistically significant.
 ---
 
 ## Theme 3 — Posted, on-time, or filled-in does not mean visible or interpretable
+
+Records in this theme are Settled except where a record's own label says Preliminary; none is peer-reviewed and Settled is not peer review.
 
 **In plain language.** In trial registries, a result can be submitted
 on time yet not publicly posted, posted yet carry no statistical
@@ -229,6 +232,8 @@ not direct evidence about trial conduct.
 
 ## Theme 4 — Labels and registries often say, in their own text, that a group or outcome is under-described
 
+Records in this theme: Settled except `pregnancy-registry-silence`, which remains Preliminary. None is peer-reviewed.
+
 **In plain language.** For older adults, pregnancy, and physical
 function, the gap is frequently stated inside the label or registry
 record itself — "not enough patients aged 65+ to tell," the retired
@@ -299,9 +304,9 @@ rather than promoted to one.
 
 ## How to read these themes
 
-Each theme is only as strong as its weakest qualifier. All records
-are Preliminary, not peer-reviewed, and not clinical guidance, and
-were produced with substantial AI assistance directed by Tanmay
+Each theme is only as strong as its weakest qualifier. Records
+carry their own status (16 Settled, 4 Preliminary; Settled is not
+peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
 If a theme and a component record ever disagree, the component
@@ -310,11 +315,10 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Preliminary, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 4 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
-https://github.com/TanmayPatil-1/biology-research-records, commit
-0f1d006855f0049dd4a7d3cb0f47dc6979069af8, version v0.1.0-preliminary. Preliminary digital
-research record (not peer-reviewed), 2026-12-29. Cite the component
+https://github.com/TanmayPatil-1/biology-research-records,
+version v0.2.0-settled16. Guide page (records cited are 16 Settled, 4 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.

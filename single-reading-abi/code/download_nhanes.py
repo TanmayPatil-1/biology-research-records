@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Download public NHANES XPT + NCHS linked-mortality files (no account).
 
-PRELIMINARY record - see ../README.md. Raw data are NOT redistributed
+Core SETTLED; exploratory appendix PRELIMINARY - see ../README.md. Raw data are NOT redistributed
 here; this fetches them from CDC/NCHS public URLs into scratch
 outside this package tree (never data/, data_cycle2/, data_extra/
 in-package; those names are subfolders of the scratch directory:

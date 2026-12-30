@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch the GLI Global (2022) spline lookup tables automatically.
 
-PRELIMINARY package - see ../README.md.
+SETTLED package - see ../README.md.
 
 Why this exists: script 01 needs the GLI Global M/S spline knots
 (Bowerman et al. 2023, doi:10.1164/rccm.202205-0963OC) as

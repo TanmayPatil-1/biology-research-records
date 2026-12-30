@@ -1,5 +1,5 @@
 """Age-11 spirometry protocol change: primary RD + caveat investigation + robustness.
-PRELIMINARY package - see ../README.md. Raw NHANES data are NOT redistributed;
+SETTLED package - see ../README.md. Raw NHANES data are NOT redistributed;
 run code/download_nhanes.py first (fetches public XPTs into scratch
 outside this package; see DATA below). The GLI Global lookup workbook
 in that scratch directory (gli_global_lookuptables.xlsx) (rspiro /
@@ -357,7 +357,7 @@ if GLI_AVAILABLE:
         return {k: float(r[k]) for k in
                 ('n', 'n_below', 'n_above', 'jump', 'se', 'lo', 'hi', 'p')}
     _summary = {
-        'status': 'Preliminary',
+        'status': 'Settled',
         'design': ('survey-weighted local-linear RD at 132 exam-age months, '
                    'NHANES 2007-2010'),
         'primary_bw36': {

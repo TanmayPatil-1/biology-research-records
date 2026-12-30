@@ -6,7 +6,7 @@ Fig 2: adjusted evening-minus-morning differences with 95% CIs (same domain).
 Colour is never the only encoding: sessions also differ by bar position and
 hatch pattern, every bar/point is labelled with its value, and the README
 repeats all values in tables for screen readers. Both figure titles carry
-the preliminary status so it travels with a shared image.
+the Settled status so it travels with a shared image.
 """
 from pathlib import Path
 
@@ -47,7 +47,7 @@ ax.set_xticklabels([lab for _, lab in LABELS], fontsize=9)
 ax.set_ylabel("Survey-weighted prevalence (%)")
 ax.set_title("Iron labels by attended exam session — NHANES adults ≥20, 1999–2002\n"
              "TSAT-based labels jump in the evening; ferritin and IDA do not "
-             "(preliminary — see README banner)",
+             "(Settled — see README banner)",
              fontsize=11)
 ax.set_ylim(0, 66)
 ax.legend(frameon=False)
@@ -69,7 +69,7 @@ ax.set_yticks(list(ys))
 ax.set_yticklabels([lab.replace("\n", " ") for _, lab in LABELS], fontsize=9)
 ax.set_xlabel("Adjusted attended-evening − morning difference (percentage points, 95% CI)\n"
               "Adjusted for age, age², sex, race/ethnicity, cycle, BMI; survey design SEs")
-ax.set_title("Adjusted attended-evening excess, adults 1999–2002 (preliminary — see README banner)", fontsize=11)
+ax.set_title("Adjusted attended-evening excess, adults 1999–2002 (Settled — see README banner)", fontsize=11)
 ax.set_xlim(-6, 32)
 ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout()

@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — research record / working analysis, December 29, 2026. Not peer-reviewed.
+**Status: Settled** — research record / working analysis, December 29, 2026. Not peer-reviewed.
 Not clinical guidance. Metadata audit only — no waveforms, no model trained.
 
 Produced with substantial AI assistance (Muse agents
@@ -478,22 +478,20 @@ checks, figures, this write-up, and packaging this record — was produced with
 substantial AI assistance (Muse agents directed by Tanmay Patil, December 29,
 2026), including adversarial self-review passes designed to kill the finding
 before it was kept. All numbers above are outputs of the committed scripts on
-the cited public data and can be reproduced end-to-end. This record is
-Preliminary and has not been peer-reviewed; independent checking is welcomed and
-should precede any citation or benchmark-policy use. An independent rerun (2026-12-29, audit by a separate internal team; fresh download, result CSVs and `summary.json` byte-identical) is recorded in [`CHANGELOG.md`](CHANGELOG.md). Figure PNGs are **not** expected to be byte-identical on a rerun: the committed figures were drawn with matplotlib 3.6.3, while `requirements.txt` pins 3.8.4 (3.6.3 has no Python 3.12 wheel), so a rerun regenerates the same figures with different PNG bytes — the numbers in `results/` are unaffected, as is a claims-audit pass (2026-12-29, audit by a separate internal team, with fixes by a further internal team applied and verified); the label remains Preliminary, no promotion is logged, and the record is not peer-reviewed. Responsibility for the work
+the cited public data and can be reproduced end-to-end. This record is Settled (see CHANGELOG.md) and has not been peer-reviewed; independent checking is welcomed and
+should precede any citation or benchmark-policy use. An independent rerun (2026-12-29, audit by a separate internal team; fresh download, result CSVs and `summary.json` byte-identical) is recorded in [`CHANGELOG.md`](CHANGELOG.md). Figure PNGs are **not** expected to be byte-identical on a rerun: the committed figures were drawn with matplotlib 3.6.3, while `requirements.txt` pins 3.8.4 (3.6.3 has no Python 3.12 wheel), so a rerun regenerates the same figures with different PNG bytes — the numbers in `results/` are unaffected, as is a claims-audit pass (2026-12-29, audit by a separate internal team, with fixes by a further internal team applied and verified); the label is Settled (promotion logged in [`CHANGELOG.md`](CHANGELOG.md)), and the record is not peer-reviewed. Responsibility for the work
 is Tanmay Patil's.
 
 ## How to cite
 
-This is a preliminary, non-peer-reviewed research record. If you use
+This is a Settled, non-peer-reviewed research record. If you use
 these results, cite the record and its status, e.g.:
 
-> Patil T. One in four PTB-XL records is not certainly human-validated — and that quarter is essentially one site, one device, and absent from the official test fold. Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+> Patil T. One in four PTB-XL records is not certainly human-validated — and that quarter is essentially one site, one device, and absent from the official test fold. Settled research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 > December 29, 2026. Analysis code and aggregate results in this
 > repository; source data: PTB-XL v1.0.3 public metadata (PhysioNet).
 
-Please also cite the source data above, and carry the preliminary
-status and the limitations stated in this record with any reuse.
+Please also cite the source data above, and carry the Settled status and the limitations stated in this record with any reuse.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
 notes, figures, and derived aggregate results authored for this

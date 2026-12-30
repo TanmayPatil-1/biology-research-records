@@ -1,5 +1,11 @@
 # Changelog — geriatric label insufficiency package
 
+## 2026-12-30 — Promoted from Preliminary to Settled
+
+Record: `geriatric-label-insufficiency`
+
+This entry records that an independent re-run and a claims audit have been done and recorded for this package. It is not peer-reviewed and is not clinical guidance. Promotion authorized by owner Tanmay Patil on 2026-12-30: "Send everything brotha publish everything u find worth publishing". The label recorded is Settled. Settled is this programme's own label — independent re-run by a separate team within the same AI-assisted programme, claims audit, record-specific gates cleared or scoped as recorded in this package, and this promotion logged — not peer review, not journal acceptance, and not clinical guidance. Qualifiers, limitations, scope statements, and denominators in the README remain in force exactly as written and must be quoted together with the status label. No result number changes in this promotion; only the status label and its logging change. Status does not transfer or inherit through citation, grouping, theming, paths, or linking to any other record. If an error is found later, a dated correction entry will be added here and the status revisited; Settled does not freeze the record against correction. Readers should cite the commit they read and carry this status with the record's qualifiers attached. The record was produced with substantial AI assistance directed by Tanmay Patil, who holds responsibility for it.
+
 > **How to read codes like "Team R3":** each code (sometimes shortened
 > to just "R3") names a different internal AI-assisted team in this same
 > programme that checked, fixed, or recorded this record. These teams are
@@ -7,7 +13,7 @@
 > external peer review. A code does not by itself change or transfer
 > this record's status label.
 
-**Status: Preliminary** — research record / working analysis, not
+**Status: Settled** — research record / working analysis, not
 peer-reviewed, not clinical guidance. Entries below record fixes,
 reproduction evidence, and claims-audit evidence only; no entry here
 changes the status label, and no promotion is logged. Freeze

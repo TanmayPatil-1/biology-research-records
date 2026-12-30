@@ -1,8 +1,8 @@
-# Single-reading ABI inflates PAD flags, consistent with first-reading brachial elevation
+# Single-reading ABI inflates PAD flags, consistent with first-reading brachial elevation — Settled (core); exploratory appendix Preliminary
 
 [Back to Biology Research Records — index of all records and their status labels](../README.md)
 
-**Status: Preliminary** — exploratory research record, not peer reviewed, not clinical guidance.
+**Status: Settled (core); exploratory appendix Preliminary** — not peer reviewed, not clinical guidance.
 Prepared 2026-12-29.
 
 Produced with substantial AI assistance (Muse agents
@@ -12,8 +12,8 @@ Status does not transfer or inherit through citation, grouping, or linking.
 <a id="contents"></a>
 
 **Contents:** [Plain-language summary](#plain-language-summary) ·
-[Scope partition](#scope-partition--core-vs-exploratory-appendix-read-before-quoting) — core vs exploratory appendix; unlisted = appendix ·
-[Claim (exact wording)](#claim-exact-wording) — the precise, quotable claim (core first; mortality/transport parts are exploratory appendix) ·
+[Scope partition](#scope-partition--core-vs-exploratory-appendix-read-before-quoting) — Settled (core); exploratory appendix Preliminary; unlisted = appendix ·
+[Claim (exact wording)](#claim-exact-wording) — the precise, quotable claim (Settled (core); exploratory appendix Preliminary; mortality/transport parts are exploratory appendix) ·
 [Key numbers](#key-numbers) — table plus detail ·
 [Figures](#figures) — decomposition (core), mortality (exploratory appendix), and the fragile age-60 plot (appendix) ·
 [Appendix: the age-60 discontinuity is fragile](#appendix-the-age-60-discontinuity-is-fragile--do-not-headline-it) ·
@@ -67,8 +67,8 @@ Also in this package: [`DATA_PROVENANCE.md`](DATA_PROVENANCE.md) (source files a
 
 ## Scope partition — core vs exploratory appendix (read before quoting)
 
-**The whole record remains Preliminary.** This partition does not change
-that label. It records, in writing, which part is the **core** and which
+**Label scope: Settled (core); exploratory appendix Preliminary.** This partition is the label's scope: only the
+core below carries the core label. It records, in writing, which part is the **core** and which
 part is **exploratory appendix** material, so the two are never quoted as
 if they carried the same weight. The core is the within-person
 duplicate-reading experiment at ages 40–59 (NHANES 1999–2004, both legs
@@ -81,15 +81,14 @@ Appendix numbers must never be headlined or cited without the word
 "exploratory" (or "appendix/scenario") attached. If a number is not listed
 as core below, it is appendix by default.
 
-> **Pending owner confirmation (judgment call):** mortality is placed
+> **Owner confirmation (Option A):** mortality is placed
 > wholly in the exploratory appendix in this partition, following the
 > earlier conditional wording ("transport/mortality appendix
-> exploratory-demoted"). If the base-adjustment mortality result was
-> intended to be core, that needs an explicit owner override and a written
-> scope amendment before any future label change — until then, all
-> mortality results below are appendix/exploratory.
+> exploratory-demoted"). All mortality results below are appendix/exploratory; moving any
+> of them to core needs an explicit owner override and a written
+> scope amendment.
 
-### Core (still Preliminary; quotable only with the labels shown)
+### Core (Settled (core); exploratory appendix Preliminary; quotable only with the labels shown)
 
 All weighted (6-year MEC weights, Taylor linearization, df = 44) unless
 labeled unweighted; ages 40–59, n = 2,721.
@@ -174,7 +173,7 @@ it is appendix by default.
 Scope note: the first paragraph below is core only up to the
 second-reading sentence; the mortality sentences that follow it and the
 whole transport paragraph are **exploratory appendix** (see Scope
-partition above). The whole record remains Preliminary.
+partition above). Status: Settled (core); exploratory appendix Preliminary.
 
 > In NHANES 1999–2004, ankle-brachial index (ABI) pressures were measured in
 > duplicate at ages 40–59 but only once at age ≥60 — the highest-risk group
@@ -509,9 +508,9 @@ keep the banner/status line but exit 0.
 
 ## How to cite
 
-Cite as a preliminary, unreviewed research record, with the caveats
+Cite as a Settled (core); exploratory appendix Preliminary, unreviewed research record, with the caveats
 above — for example: Patil T. *Single-reading ABI inflates PAD flags,
-consistent with first-reading brachial elevation.* Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
+consistent with first-reading brachial elevation.* Settled (core); exploratory appendix Preliminary research record (not peer-reviewed; produced with substantial AI assistance directed by Tanmay Patil),
 2026-12-29. NHANES 1999–2004 public-use data (CDC/NCHS). Quote the
 42.9% category-change and 32.2% exit figures together, the 81%
 weighted (89% unweighted) brachial-averaging figure with its weighting
@@ -531,8 +530,8 @@ This analysis — code, figures, this write-up, and packaging this record — wa
 produced with substantial AI assistance (Muse agents directed by Tanmay Patil,
 December 29, 2026), as part of an exploratory research process, including a
 deliberate try-to-break check that demoted the age-60 discontinuity. This record
-is Preliminary and has not been peer-reviewed; independent checking is welcomed
-and should precede any citation or clinical use. An independent rerun (2026-12-29, audit by a separate internal team; regenerated result files and figure PNGs byte-identical in that rerun except `results_appendix.json` (only its `runtime_sec` timing field, never byte-identical between runs), `results_variant_cis.json` (provenance hashes), and figure PDFs (embedded creation date)) is recorded in [`CHANGELOG.md`](CHANGELOG.md), as is a claims-audit pass (audit by a separate internal team, with presentation fixes by a further internal team closed; core-scoped to the ages 40–59 duplicate-measurement result, with the transport/mortality/age-60 appendix exploratory); the label remains Preliminary, no promotion is logged, and the record is not peer-reviewed. Responsibility for the work is
+is Settled (core); exploratory appendix Preliminary and has not been peer-reviewed; independent checking is welcomed
+and should precede any citation or clinical use. An independent rerun (2026-12-29, audit by a separate internal team; regenerated result files and figure PNGs byte-identical in that rerun except `results_appendix.json` (only its `runtime_sec` timing field, never byte-identical between runs), `results_variant_cis.json` (provenance hashes), and figure PDFs (embedded creation date)) is recorded in [`CHANGELOG.md`](CHANGELOG.md), as is a claims-audit pass (audit by a separate internal team, with presentation fixes by a further internal team closed; core-scoped to the ages 40–59 duplicate-measurement result, with the transport/mortality/age-60 appendix exploratory); the label is Settled (core); exploratory appendix Preliminary (promotion logged in [`CHANGELOG.md`](CHANGELOG.md)), and the record is not peer-reviewed. Responsibility for the work is
 Tanmay Patil's.
 
 ## License

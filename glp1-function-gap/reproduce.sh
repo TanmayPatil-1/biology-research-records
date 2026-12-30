@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-command reproduction, from this folder:  bash reproduce.sh
-# Preliminary record - see README.md.
+# Settled record - see README.md.
 #
 # Default (offline, frozen record): reruns code/02_dual_extract.py in
 # shipped mode from the derived inputs in data/ (included 56 trials, their

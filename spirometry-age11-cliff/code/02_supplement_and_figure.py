@@ -1,5 +1,5 @@
 """Supplement: triangular/adjusted/cycle specs, local means by quality.
-PRELIMINARY package - see ../README.md. Run code/01_primary_and_robustness.py
+SETTLED package - see ../README.md. Run code/01_primary_and_robustness.py
 first; this script reads the participant-level analytic.pkl it writes
 to scratch outside this package
 (git-ignored, never redistributed) and writes only aggregate outputs:

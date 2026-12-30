@@ -114,10 +114,13 @@ gets can depend on when they were tested.** This record does
 not say which session is "correct," does not diagnose anyone,
 and does not claim anyone was harmed or misdiagnosed.
 
-## Component status (all Preliminary)
+## Component status (components Settled; this bundle Preliminary)
 
-Every member of this session family is **Preliminary** today
-(2026-12-29), including this bundle. Status does not transfer or
+The seven component records below (and pulse) are **Settled**
+(promotions logged 2026-12-30; Settled is not peer review). This
+bundle itself remains **Preliminary**: it has no independent re-run
+or claims audit of its own recorded, and status does not inherit
+from its components. Status does not transfer or
 inherit through citation, grouping, or linking, in either
 direction: a component record's checking does not settle this
 bundle, and this bundle does not settle any component. This bundle
@@ -127,46 +130,46 @@ within the same AI-assisted programme re-ran and checked the work;
 it does not mean external peer review, and a "Settled" label would
 likewise not mean peer review or clinical guidance. Passing both
 Settled checks (independent re-run + claims audit) alone does not
-make a record Settled — no promotion is logged for any member.
+make a record Settled by itself — each component's promotion is
+logged in its own `CHANGELOG.md` (2026-12-30); no promotion is
+logged for this bundle.
 
 Read each entry in full before quoting a checking status.
 
 - **Thyroid — [`../afternoon-tsh-nhanes/`](../afternoon-tsh-nhanes/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent re-run + claims-audit pass, 2026-12-29); no promotion logged, so it stays Preliminary. Recording both checks alone does not make it Settled.
+
+  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent re-run + claims-audit pass, 2026-12-29); promotion logged 2026-12-30. Recording both checks alone did not make it Settled; the logged promotion did.
 - **Iron — [`../iron-tsat-session/`](../iron-tsat-session/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun + claims audit, 2026-12-29); no promotion logged, so it stays Preliminary. Recording both checks alone does not make it Settled.
+  - **Status: Settled**
+  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun + claims audit, 2026-12-29); promotion logged 2026-12-30. Recording both checks alone did not make it Settled; the logged promotion did.
 - **White blood cells — [`../wbc-session-labels/`](../wbc-session-labels/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun + claims audit, 2026-12-29); panel record, not a standalone claim; no promotion logged.
+  - **Status: Settled**
+  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun + claims audit, 2026-12-29); panel record, not a standalone claim; promotion logged 2026-12-30.
 - **Blood-pressure screening — [`../htn-session-screening/`](../htn-session-screening/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (rerun check recorded two distinct ways, count each once: one own-code independent reimplementation, 51/51 rows exact, and one as-written rerun, numeric-exact; plus claims audit, 2026-12-29); screening prevalence only, never diagnosis; no promotion logged.
+  - **Status: Settled**
+  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (rerun check recorded two distinct ways, count each once: one own-code independent reimplementation, 51/51 rows exact, and one as-written rerun, numeric-exact; plus claims audit, 2026-12-29); screening prevalence only, never diagnosis; promotion logged 2026-12-30.
 - **Potassium — [`../evening-hypokalemia-session/`](../evening-hypokalemia-session/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun including figures + claims audit, 2026-12-29); no promotion logged.
+  - **Status: Settled**
+  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun including figures + claims audit, 2026-12-29); promotion logged 2026-12-30.
 - **Nulls / falsification — [`../session-falsification-nulls/`](../session-falsification-nulls/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun numeric-exact + claims audit, anti-TPO exception verbatim, 2026-12-29); no promotion logged.
+  - **Status: Settled**
+  - Checking recorded in its package: Both checks recorded in its `CHANGELOG.md` (independent rerun numeric-exact + claims audit, anti-TPO exception verbatim, 2026-12-29); promotion logged 2026-12-30.
 - **Pulse — [`../pulse-session-panel/`](../pulse-session-panel/)**
-  - **Status: Preliminary**
-  - Checking recorded in its package: Family member omitted from this bundle by scope, not because it was null. Both checks recorded in its `CHANGELOG.md` (independent rerun + claims audit, 2026-12-29); methods panel; no promotion logged.
+  - **Status: Settled**
+  - Checking recorded in its package: Family member omitted from this bundle by scope, not because it was null. Both checks recorded in its `CHANGELOG.md` (independent rerun + claims audit, 2026-12-29); methods panel; promotion logged 2026-12-30.
 - **This bundle — `draw-time-labels/`**
   - **Status: Preliminary**
-  - Checking recorded in its package: Blocked: components are Preliminary and the bundle promotes last. No re-run, transcription-audit recording, or claims audit is recorded in this package (it has no `CHANGELOG.md` yet; see below), and its offline checker (`bash reproduce.sh`) is a partial transcription guard, not a full claims audit. It inherits no status from its components.
+  - Checking recorded in its package: Components are Settled and the bundle promotes last, separately. No re-run or claims audit of the bundle itself is recorded in this package (it has no `CHANGELOG.md` yet; see below), and its offline checker (`bash reproduce.sh`) is a partial transcription guard, not a full claims audit. It inherits no status from its components and remains Preliminary.
 
 Changelog status: each component above (and pulse) now has a
 `CHANGELOG.md` in its own package recording the rerun and
 claims-audit evidence in the list above; this bundle has no
 `CHANGELOG.md` yet — a draft recording its transcription audit is
-ready and installs last, after the components, at which point the
-banner above must be updated to point at it. Still owed before any
-status change: a final as-written re-assertion on frozen bytes for
-each record (the nulls changelog states this explicitly), a logged
-promotion at a coordinated freeze, and for this bundle a
-transcription re-check against the frozen components. Recording
-evidence above is not a promotion for any member.
+ready and installs last, after the components. Still owed before
+any bundle status change: a bundle-level checking record (its own
+re-run/claims-audit basis, not transcription alone) and a logged
+promotion. Component promotions logged 2026-12-30 do not promote
+this bundle.
 
 ## Words used in this record
 
