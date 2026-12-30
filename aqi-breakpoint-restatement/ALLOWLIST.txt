@@ -1,0 +1,13 @@
+ALLOWLIST.txt
+CHANGELOG.md
+DATA_PROVENANCE.md
+KILL_CRITERIA_PRETEST.md
+LICENSE-CC-BY-4.0
+LICENSE-MIT
+README.md
+code/analyze.py
+figures/changed-share.png
+reproduce.sh
+requirements.txt
+results/results.json
+results/table.csv

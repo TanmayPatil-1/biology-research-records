@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 93 Preliminary).
-# Version v0.55.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 94 Preliminary).
+# Version v0.56.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 93 are Preliminary (single-reading-abi
+  16 records are Settled and 94 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 93 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 94 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  109 digital research records (108 analyses and one synthesis, draw-time-labels; 16 Settled, 93 Preliminary) by Tanmay
+  110 digital research records (109 analyses and one synthesis, draw-time-labels; 16 Settled, 94 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 109 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 110 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.55.0"
+version: "v0.56.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -889,3 +889,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lactose-galactose-warning"
     abstract: "Preliminary, 2026-12-30, version v0.55.0. Among 2,864 modern (effective 2024-2026) original-packager US prescription oral label documents whose description lists lactose (lactulose-active excluded; documents, not drugs or patients), 38 (1.3%) mention galactose in warnings/contraindications/precautions and 18 (0.6%, hand-adjudicated) state a lactose amount. For the rare hereditary conditions the EU annex names at zero threshold (galactose intolerance, total lactase deficiency, glucose-galactose malabsorption; not common lactose intolerance), US labeling usually neither warns nor states the dose. No US mandate found (search-bounded; >5 g/day antacid milk-allergy statement excepted), so absence is not noncompliance. No metabolic adjudication has been done; clinical significance at real doses is unjudged."
+  - type: generic
+    title: "Labels, not air: PM2.5 AQI breakpoint restatement in EPA AirData history (aqi-breakpoint-restatement/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/aqi-breakpoint-restatement"
+    abstract: "Preliminary, December 30, 2026, version v0.56.0. 15.08% of 177,542 monitored PM2.5 county-days in 2019 (15.97% of 200,832 in 2023) change AQI category under EPA's documented 2024 breakpoints applied to history; 18.66%/18.74% of population-weighted person-days. Documented mechanism, labels not concentrations, orange USG boundary unmoved, monitored counties only; four-pollutant variant 12.79%/13.39% on PM county-days. Not an EPA-error or air-quality-trend claim."

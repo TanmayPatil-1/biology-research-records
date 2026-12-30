@@ -1,0 +1,13 @@
+year,unit,n,changed,changed_pct
+2019,monitor_days,364530,51418,14.11
+2019,county_days_max_monitor,177542,26774,15.08
+2019,county_days_88101_plus_88502,231199,34030,14.72
+2019,person_days_popweighted,71402074545,13326259769,18.66
+2019,all_pollutant_pm_county_days,177542,22710,12.79
+2019,all_pollutant_any_pollutant_county_days,301335,22710,7.54
+2023,monitor_days,451013,67782,15.03
+2023,county_days_max_monitor,200832,32063,15.97
+2023,county_days_88101_plus_88502,238638,36810,15.43
+2023,person_days_popweighted,76063399713,14254638242,18.74
+2023,all_pollutant_pm_county_days,200832,26886,13.39
+2023,all_pollutant_any_pollutant_county_days,306689,26886,8.77

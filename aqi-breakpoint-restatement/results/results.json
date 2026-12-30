@@ -1,0 +1,323 @@
+{
+ "2019": {
+  "monitor_days": {
+   "n": 364530,
+   "changed": 51418,
+   "changed_pct": 14.11,
+   "old": {
+    "Good": 318007,
+    "Moderate": 45902,
+    "USG": 536,
+    "Unhealthy": 78,
+    "VeryUnhealthy": 4,
+    "Hazardous": 3
+   },
+   "new": {
+    "Good": 266591,
+    "Moderate": 97318,
+    "USG": 536,
+    "Unhealthy": 76,
+    "VeryUnhealthy": 6,
+    "Hazardous": 3
+   },
+   "good_share_old_pct": 87.24,
+   "good_share_new_pct": 73.13,
+   "moderate_inflation_x": 2.12,
+   "migration": {
+    "Good->Moderate": 51416,
+    "Unhealthy->VeryUnhealthy": 2
+   }
+  },
+  "county_days_max_monitor": {
+   "n": 177542,
+   "changed": 26774,
+   "changed_pct": 15.08,
+   "old": {
+    "Good": 152321,
+    "Moderate": 24854,
+    "USG": 315,
+    "Unhealthy": 48,
+    "VeryUnhealthy": 1,
+    "Hazardous": 3
+   },
+   "new": {
+    "Good": 125547,
+    "Moderate": 51628,
+    "USG": 315,
+    "Unhealthy": 48,
+    "VeryUnhealthy": 1,
+    "Hazardous": 3
+   },
+   "good_share_old_pct": 85.79,
+   "good_share_new_pct": 70.71,
+   "moderate_inflation_x": 2.077,
+   "migration": {
+    "Good->Moderate": 26774
+   }
+  },
+  "aqi_field_validation": {
+   "n": 364530,
+   "within1_old_pct": 1.923,
+   "within1_new_pct": 100.0
+  },
+  "counties_ge300": {
+   "n": 429,
+   "median_changed": 55,
+   "p90_changed": 87,
+   "max_changed": 117,
+   "share_ge30_pct": 78.8
+  },
+  "population_weighted": {
+   "county_days_matched": 176481,
+   "counties": 624,
+   "person_days_total": 71402074545,
+   "person_days_changed": 13326259769,
+   "changed_pct_popweighted": 18.66,
+   "person_days_good_to_moderate": 13326259769,
+   "monitored_county_population": 227316352
+  },
+  "county_days_88101_plus_88502": {
+   "n": 231199,
+   "changed": 34030,
+   "changed_pct": 14.72,
+   "old": {
+    "Good": 198981,
+    "Moderate": 31734,
+    "USG": 407,
+    "Unhealthy": 72,
+    "VeryUnhealthy": 1,
+    "Hazardous": 4
+   },
+   "new": {
+    "Good": 164951,
+    "Moderate": 65764,
+    "USG": 407,
+    "Unhealthy": 72,
+    "VeryUnhealthy": 1,
+    "Hazardous": 4
+   },
+   "good_share_old_pct": 86.06,
+   "good_share_new_pct": 71.35,
+   "moderate_inflation_x": 2.072,
+   "migration": {
+    "Good->Moderate": 34030
+   }
+  },
+  "county_days_88502_only": {
+   "n": 87701,
+   "changed": 11412,
+   "changed_pct": 13.01,
+   "old": {
+    "Good": 76816,
+    "Moderate": 10694,
+    "USG": 144,
+    "Unhealthy": 42,
+    "VeryUnhealthy": 2,
+    "Hazardous": 3
+   },
+   "new": {
+    "Good": 65404,
+    "Moderate": 22106,
+    "USG": 144,
+    "Unhealthy": 42,
+    "VeryUnhealthy": 2,
+    "Hazardous": 3
+   },
+   "good_share_old_pct": 87.59,
+   "good_share_new_pct": 74.58,
+   "moderate_inflation_x": 2.067,
+   "migration": {
+    "Good->Moderate": 11412
+   }
+  },
+  "all_pollutant_overall_aqi": {
+   "pollutants_included": [
+    "PM2.5 88101",
+    "42602",
+    "44201",
+    "81102"
+   ],
+   "county_days_any_pollutant": 301335,
+   "changed": 22710,
+   "changed_pct": 7.54,
+   "restricted_to_pm_county_days": {
+    "n": 177542,
+    "changed": 22710,
+    "changed_pct": 12.79,
+    "migration": {
+     "Good->Moderate": 22710
+    }
+   },
+   "migration": {
+    "Good->Moderate": 22710
+   },
+   "pm_changed_but_overall_unchanged": 4064
+  }
+ },
+ "2023": {
+  "monitor_days": {
+   "n": 451013,
+   "changed": 67782,
+   "changed_pct": 15.03,
+   "old": {
+    "Good": 370239,
+    "Moderate": 76381,
+    "USG": 2517,
+    "Unhealthy": 1682,
+    "VeryUnhealthy": 192,
+    "Hazardous": 2
+   },
+   "new": {
+    "Good": 302662,
+    "Moderate": 143958,
+    "USG": 2517,
+    "Unhealthy": 1491,
+    "VeryUnhealthy": 369,
+    "Hazardous": 16
+   },
+   "good_share_old_pct": 82.09,
+   "good_share_new_pct": 67.11,
+   "moderate_inflation_x": 1.885,
+   "migration": {
+    "Good->Moderate": 67577,
+    "Unhealthy->VeryUnhealthy": 191,
+    "VeryUnhealthy->Hazardous": 14
+   }
+  },
+  "county_days_max_monitor": {
+   "n": 200832,
+   "changed": 32063,
+   "changed_pct": 15.97,
+   "old": {
+    "Good": 161659,
+    "Moderate": 37096,
+    "USG": 1240,
+    "Unhealthy": 752,
+    "VeryUnhealthy": 84,
+    "Hazardous": 1
+   },
+   "new": {
+    "Good": 129675,
+    "Moderate": 69080,
+    "USG": 1240,
+    "Unhealthy": 681,
+    "VeryUnhealthy": 147,
+    "Hazardous": 9
+   },
+   "good_share_old_pct": 80.49,
+   "good_share_new_pct": 64.57,
+   "moderate_inflation_x": 1.862,
+   "migration": {
+    "Good->Moderate": 31984,
+    "Unhealthy->VeryUnhealthy": 71,
+    "VeryUnhealthy->Hazardous": 8
+   }
+  },
+  "aqi_field_validation": {
+   "n": 451013,
+   "within1_old_pct": 2.578,
+   "within1_new_pct": 100.0
+  },
+  "counties_ge300": {
+   "n": 519,
+   "median_changed": 58,
+   "p90_changed": 85,
+   "max_changed": 118,
+   "share_ge30_pct": 86.3
+  },
+  "population_weighted": {
+   "county_days_matched": 198119,
+   "counties": 625,
+   "person_days_total": 76063399713,
+   "person_days_changed": 14254638242,
+   "changed_pct_popweighted": 18.74,
+   "person_days_good_to_moderate": 14222696446,
+   "monitored_county_population": 227247619
+  },
+  "county_days_88101_plus_88502": {
+   "n": 238638,
+   "changed": 36810,
+   "changed_pct": 15.43,
+   "old": {
+    "Good": 193996,
+    "Moderate": 42198,
+    "USG": 1426,
+    "Unhealthy": 888,
+    "VeryUnhealthy": 123,
+    "Hazardous": 7
+   },
+   "new": {
+    "Good": 157279,
+    "Moderate": 78915,
+    "USG": 1426,
+    "Unhealthy": 806,
+    "VeryUnhealthy": 194,
+    "Hazardous": 18
+   },
+   "good_share_old_pct": 81.29,
+   "good_share_new_pct": 65.91,
+   "moderate_inflation_x": 1.87,
+   "migration": {
+    "Good->Moderate": 36717,
+    "Unhealthy->VeryUnhealthy": 82,
+    "VeryUnhealthy->Hazardous": 11
+   }
+  },
+  "county_days_88502_only": {
+   "n": 65754,
+   "changed": 8148,
+   "changed_pct": 12.39,
+   "old": {
+    "Good": 56406,
+    "Moderate": 8783,
+    "USG": 297,
+    "Unhealthy": 216,
+    "VeryUnhealthy": 46,
+    "Hazardous": 6
+   },
+   "new": {
+    "Good": 48286,
+    "Moderate": 16903,
+    "USG": 297,
+    "Unhealthy": 192,
+    "VeryUnhealthy": 66,
+    "Hazardous": 10
+   },
+   "good_share_old_pct": 85.78,
+   "good_share_new_pct": 73.43,
+   "moderate_inflation_x": 1.925,
+   "migration": {
+    "Good->Moderate": 8120,
+    "Unhealthy->VeryUnhealthy": 24,
+    "VeryUnhealthy->Hazardous": 4
+   }
+  },
+  "all_pollutant_overall_aqi": {
+   "pollutants_included": [
+    "PM2.5 88101",
+    "42602",
+    "44201",
+    "81102"
+   ],
+   "county_days_any_pollutant": 306689,
+   "changed": 26886,
+   "changed_pct": 8.77,
+   "restricted_to_pm_county_days": {
+    "n": 200832,
+    "changed": 26886,
+    "changed_pct": 13.39,
+    "migration": {
+     "Good->Moderate": 26807,
+     "Unhealthy->VeryUnhealthy": 71,
+     "VeryUnhealthy->Hazardous": 8
+    }
+   },
+   "migration": {
+    "Good->Moderate": 26807,
+    "Unhealthy->VeryUnhealthy": 71,
+    "VeryUnhealthy->Hazardous": 8
+   },
+   "pm_changed_but_overall_unchanged": 5177
+  }
+ }
+}
