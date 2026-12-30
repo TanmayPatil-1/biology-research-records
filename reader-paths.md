@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 147 records (16 Settled, 131 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 148 records (16 Settled, 132 Preliminary)](README.md)
 
-Version v0.92.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.93.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-147 records by Tanmay Patil (16 Settled, 131 Preliminary; Settled is not peer review), made with
+148 records by Tanmay Patil (16 Settled, 132 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 131 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 132 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 131 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 132 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 131 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 132 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 131 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 132 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -792,3 +792,5 @@ public datasets and registries, not clinical guidance.
 - [branded-formulary-rejections](branded-formulary-rejections/) — Preliminary. Preliminary synthesis of Levy et al., JAMA 2026 (no new data): among 2,000,347 initial fill attempts for single-source branded drugs that were paid or formulary-rejected (Jan 2018-Sep 2024, IQVIA Formulary Impact Analyzer 10% person sample; other rejection reasons excluded from denominator), 32.0% were rejected at the pharmacy counter — 14.8% formulary exclusion and 17.2% utilization management, where prior authorization and step therapy are inseparable and a UM rejection usually reflects attempt-before-approval, not a refused authorization request. Within 90 days 48.4% of rejected attempts had no observed same-class (USC5) fill recorded (51.6% after exclusion; 45.7% after UM), and 15.5% of all 2,000,347 analytic attempts had no observed same-class fill within 90 days. No health outcomes were measured, and no observed same-class fill does not establish no treatment (different-class, cash/coupon/compounded, samples, out-of-database, and later fills unseen). Never quote as denied care or a PA-only/step-only rate; never pool with vendor 70% figure.
 
 - [otp-methadone-takehome-gate](otp-methadone-takehome-gate/) — Preliminary. US flexibility take-homes were 13.8% of person-days (total unsupervised 18.6%) among new intakes in 9 OTPs in 2020 and 12.6% of VOICES respondents received >=3 days' supply in 2023-24; US policy-era studies detected no mortality/retention increase (opioid use higher, 64.8% vs 51.1%); Canadian clinician-selected per-patient cohorts associate receipt with lower discontinuation — transport is analogy, no US benefit or lives claim.
+
+- [ada-diabetes-state-sheets](ada-diabetes-state-sheets/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: ADA June 2026 state fact sheets (51 jurisdictions, extraction independently verified 51/51) sum to the printed national $412.9B within rounding ($413.25B total / $306.98B direct / $106.47B indirect), but printed indirect cost per diagnosed adult ranges $163 in New York (1.6% share) to $68,750 in Vermont (86.8%) versus about $3,200 nationally (25.7% share); 5 jurisdictions print under 10% indirect share, 9 over 40%, and 18 of 51 sit outside 0.5-2x the national rate, while the sorted indirect column matches sorted national-rate expectations within 0.80-1.51x — consistent with a mis-joined indirect-cost column, exact mechanism/permutation not claimed and intent not established. Same values persisted February 2025 to June 2026; traced use is North Dakota legislative testimony citing its sheet verbatim, with no fiscal calculation using a state total as an arithmetic input and no decision consequence shown. National total is not impugned; state indirect figures and affected state totals should not be quoted state by state until ADA explains or corrects them.
