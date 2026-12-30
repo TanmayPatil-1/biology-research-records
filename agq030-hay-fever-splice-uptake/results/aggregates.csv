@@ -1,0 +1,9 @@
+cycle,gate,nonmissing_pct,nonmissing_se,n_nonmissing,missing_as_no_pct,missing_as_no_se,n_eligible
+2005-06,ever hay fever (AGQ010),59.29,3.49,643,5.99,0.55,9822
+2007-08,all age 1+ (unconditional),15.71,0.82,9624,15.61,0.82,9666
+2009-10,all age 1+ (unconditional),14.44,0.69,10082,14.39,0.69,10109
+2011-12,all age 1+ (unconditional),16.8,0.83,9340,16.75,0.82,9364
+2013-14,"current asthma (MCQ010=Yes, MCQ035=Yes)",32.68,1.87,936,3.06,0.17,9770
+2015-16,"current asthma (MCQ010=Yes, MCQ035=Yes)",30.76,2.61,871,2.83,0.26,9575
+2017-18,"current asthma (MCQ010=Yes, MCQ035=Yes)",24.5,1.78,820,2.16,0.2,8897
+2021-23,unconditional; wording=told hay fever/seasonal allergies,17.98,0.64,11732,17.97,0.64,11744

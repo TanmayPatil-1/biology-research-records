@@ -1,0 +1,122 @@
+{
+  "status": "Preliminary",
+  "gated": false,
+  "slug_proposed": "agq030-hay-fever-splice-uptake",
+  "estimand": "AGQ030 yes share, age 1+, interview weights WTINT2YR, Taylor-linearised SEs",
+  "aggregates": [
+    {
+      "cycle": "2005-06",
+      "gate": "ever hay fever (AGQ010)",
+      "nonmissing_pct": "59.29",
+      "nonmissing_se": "3.49",
+      "n_nonmissing": "643",
+      "missing_as_no_pct": "5.99",
+      "missing_as_no_se": "0.55",
+      "n_eligible": "9822"
+    },
+    {
+      "cycle": "2007-08",
+      "gate": "all age 1+ (unconditional)",
+      "nonmissing_pct": "15.71",
+      "nonmissing_se": "0.82",
+      "n_nonmissing": "9624",
+      "missing_as_no_pct": "15.61",
+      "missing_as_no_se": "0.82",
+      "n_eligible": "9666"
+    },
+    {
+      "cycle": "2009-10",
+      "gate": "all age 1+ (unconditional)",
+      "nonmissing_pct": "14.44",
+      "nonmissing_se": "0.69",
+      "n_nonmissing": "10082",
+      "missing_as_no_pct": "14.39",
+      "missing_as_no_se": "0.69",
+      "n_eligible": "10109"
+    },
+    {
+      "cycle": "2011-12",
+      "gate": "all age 1+ (unconditional)",
+      "nonmissing_pct": "16.8",
+      "nonmissing_se": "0.83",
+      "n_nonmissing": "9340",
+      "missing_as_no_pct": "16.75",
+      "missing_as_no_se": "0.82",
+      "n_eligible": "9364"
+    },
+    {
+      "cycle": "2013-14",
+      "gate": "current asthma (MCQ010=Yes, MCQ035=Yes)",
+      "nonmissing_pct": "32.68",
+      "nonmissing_se": "1.87",
+      "n_nonmissing": "936",
+      "missing_as_no_pct": "3.06",
+      "missing_as_no_se": "0.17",
+      "n_eligible": "9770"
+    },
+    {
+      "cycle": "2015-16",
+      "gate": "current asthma (MCQ010=Yes, MCQ035=Yes)",
+      "nonmissing_pct": "30.76",
+      "nonmissing_se": "2.61",
+      "n_nonmissing": "871",
+      "missing_as_no_pct": "2.83",
+      "missing_as_no_se": "0.26",
+      "n_eligible": "9575"
+    },
+    {
+      "cycle": "2017-18",
+      "gate": "current asthma (MCQ010=Yes, MCQ035=Yes)",
+      "nonmissing_pct": "24.5",
+      "nonmissing_se": "1.78",
+      "n_nonmissing": "820",
+      "missing_as_no_pct": "2.16",
+      "missing_as_no_se": "0.2",
+      "n_eligible": "8897"
+    },
+    {
+      "cycle": "2021-23",
+      "gate": "unconditional; wording=told hay fever/seasonal allergies",
+      "nonmissing_pct": "17.98",
+      "nonmissing_se": "0.64",
+      "n_nonmissing": "11732",
+      "missing_as_no_pct": "17.97",
+      "missing_as_no_se": "0.64",
+      "n_eligible": "11744"
+    }
+  ],
+  "census": {
+    "codable": 15,
+    "floor": 15,
+    "floor_met": true,
+    "floor_note": "met exactly; excluding either addition (id 14 descriptive-only or id 15 definition-unverified) drops to 14",
+    "counts": {
+      "naive": 9,
+      "harmonised": 0,
+      "acknowledged_only": 0,
+      "unstated": 6
+    },
+    "classifiable": 9,
+    "naive_share_classifiable": 1.0,
+    "naive_share_classifiable_wilson95": [
+      0.701,
+      1.0
+    ],
+    "naive_share_codable": 0.6,
+    "second_coding": "independent second coder agreed 13/13 on original census; coordinator adjudication recoded ids 7-8 harmonised->naive after verifying ever-asthma (not current-asthma) cohort definitions, and verified additions 14-15; blind second coding of final 15 owed before Settled",
+    "no_naive_trend_receipt": true
+  },
+  "barred_headlines": [
+    "hay fever fell 59% to 16%",
+    "rose eight-fold after 2018"
+  ],
+  "consistency_2021_23": {
+    "current_asthma_yes_pct": 41.28,
+    "current_asthma_se": 1.9,
+    "current_asthma_n": 1218,
+    "never_asthma_yes_pct": 14.42,
+    "never_asthma_se": 0.74,
+    "never_asthma_n": 9774,
+    "note": "told-diagnosis wording; not comparable as trend to gated-era episode wording"
+  }
+}
