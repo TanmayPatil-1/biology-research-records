@@ -359,7 +359,7 @@ install the dependencies yourself first, and do not use a bare
 exact pinned versions in the record's `requirements.txt` are already
 installed; if they are not, it creates a virtual environment (a
 `.venv`) in a scratch folder **outside** the package tree and
-installs the pins there only, leaving your system Python alone. (The
+installs the pins there only, leaving your system Python alone. Direct dependencies are exact-pinned in each record's `requirements.txt` (19/19 records that have one); transitive dependencies are not locked in this release, so a fresh install may resolve newer transitive versions than the audited environment — headline checks in each script are the guard against silent drift. (The
 one exception is the synthesis record `draw-time-labels`, which needs
 no installs at all.) Downloads and
 intermediate files also go to that scratch folder, not into the
