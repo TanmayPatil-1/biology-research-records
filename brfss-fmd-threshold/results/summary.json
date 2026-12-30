@@ -1,0 +1,353 @@
+{
+ "status": "Preliminary",
+ "not_peer_reviewed": true,
+ "date": "2026-12-30",
+ "scope": "BRFSS 2011-2024, 50 states + DC, valid MENTHLTH (88->0, 1-30 kept, 77/99/missing excluded), weight _LLCPWT, Taylor-linearized SEs (strata _STSTR year-nested when pooled, PSU _PSU)",
+ "n_pooled_2011_2024": 6127447,
+ "n_pooled_2022_2024": 1286331,
+ "pooled_2022_2024_pct": {
+  "prev_ge14": {
+   "est": 15.63,
+   "se_pp": 0.071
+  },
+  "prev_ge6": {
+   "est": 23.5,
+   "se_pp": 0.083
+  },
+  "prev_eq30": {
+   "est": 6.76,
+   "se_pp": 0.05
+  },
+  "prev_eq14": {
+   "est": 0.81,
+   "se_pp": 0.018
+  },
+  "prev_eq15": {
+   "est": 3.78,
+   "se_pp": 0.037
+  },
+  "prev_eq20": {
+   "est": 2.44,
+   "se_pp": 0.03
+  },
+  "share30_of_FMD": {
+   "est": 43.26,
+   "se_pp": 0.246,
+   "ci95": [
+    42.77,
+    43.74
+   ]
+  },
+  "share152030_of_FMD": {
+   "est": 83.1,
+   "se_pp": 0.186,
+   "ci95": [
+    82.73,
+    83.46
+   ]
+  },
+  "share14_of_FMD": {
+   "est": 5.16,
+   "se_pp": 0.113
+  },
+  "share_heapset_14_15_20_25_28_30_of_FMD": {
+   "est": 95.05,
+   "se_pp": 0.109
+  },
+  "mean_days": {
+   "est": 4.926,
+   "se": 0.017
+  },
+  "trough14": {
+   "p13_pct": 0.055,
+   "p14_pct": 0.807,
+   "p15_pct": 3.784,
+   "p14_minus_mean_p13_p15_pp": -1.113,
+   "se_pp": 0.026
+  }
+ },
+ "pooled_2011_2024_pct": {
+  "prev_ge14": {
+   "est": 13.15,
+   "se_pp": 0.03
+  },
+  "share30_of_FMD": {
+   "est": 46.14,
+   "se_pp": 0.122
+  },
+  "share152030_of_FMD": {
+   "est": 83.78,
+   "se_pp": 0.092
+  },
+  "share_heapset_of_FMD": {
+   "est": 95.4,
+   "se_pp": 0.053
+  },
+  "trough14_pp": {
+   "est": -0.851,
+   "se_pp": 0.011
+  }
+ },
+ "disparity_ratios_pooled_2022_2024": {
+  "income_lt15k_vs_200kplus_INCOMG1_1v7": {
+   "crude": {
+    "ge6": 2.503,
+    "ge14": 3.544,
+    "eq30": 5.526
+   },
+   "crude_ci95": {
+    "ge6": [
+     2.396,
+     2.614
+    ],
+    "ge14": [
+     3.34,
+     3.761
+    ],
+    "eq30": [
+     5.044,
+     6.053
+    ]
+   },
+   "age_std": {
+    "ge6": 2.413,
+    "ge14": 3.396,
+    "eq30": 5.217
+   },
+   "swing_fold_eq30_over_ge6": 2.208,
+   "swing_ci95": [
+    2.029,
+    2.403
+   ],
+   "group_prev_pct_crude": {
+    "ge6": [
+     37.7,
+     15.06
+    ],
+    "ge14": [
+     28.88,
+     8.15
+    ],
+    "eq30": [
+     15.18,
+     2.75
+    ]
+   }
+  },
+  "education_ltHS_vs_college_EDUCAG_1v4": {
+   "crude": {
+    "ge6": 1.373,
+    "ge14": 1.749,
+    "eq30": 2.476
+   },
+   "age_std": {
+    "ge6": 1.303,
+    "ge14": 1.681,
+    "eq30": 2.451
+   },
+   "swing_fold_eq30_over_ge6": 1.803,
+   "swing_ci95": [
+    1.725,
+    1.885
+   ]
+  },
+  "age_18_24_vs_65plus_AGE_G_1v6": {
+   "crude": {
+    "ge6": 2.908,
+    "ge14": 2.627,
+    "eq30": 1.766
+   },
+   "swing_fold_eq30_over_ge6": 0.607,
+   "swing_ci95": [
+    0.579,
+    0.637
+   ]
+  },
+  "female_vs_male_SEX_2v1": {
+   "crude": {
+    "ge6": 1.373,
+    "ge14": 1.387,
+    "eq30": 1.298
+   },
+   "age_std": {
+    "ge6": 1.413,
+    "ge14": 1.424,
+    "eq30": 1.321
+   },
+   "swing_fold_eq30_over_ge6": 0.945,
+   "swing_ci95": [
+    0.922,
+    0.97
+   ]
+  }
+ },
+ "disparity_swing_longrun_crude": {
+  "education_2011_2024": {
+   "ratios": [
+    1.673,
+    2.124,
+    2.95
+   ],
+   "swing_fold": 1.763,
+   "swing_ci95": [
+    1.729,
+    1.797
+   ]
+  },
+  "age_2011_2024": {
+   "ratios": [
+    2.504,
+    2.167,
+    1.48
+   ],
+   "swing_fold": 0.591,
+   "swing_ci95": [
+    0.577,
+    0.606
+   ]
+  },
+  "income_old_INCOMG_1v5_lt15k_vs_50kplus_2011_2020era": {
+   "ratios": [
+    2.511,
+    3.112,
+    4.108
+   ],
+   "swing_fold": 1.636,
+   "swing_ci95": [
+    1.602,
+    1.671
+   ]
+  },
+  "female_vs_male_SEX_era": {
+   "ratios": [
+    1.396,
+    1.402,
+    1.319
+   ],
+   "swing_fold": 0.944,
+   "swing_ci95": [
+    0.927,
+    0.962
+   ],
+   "note": "years with _SEX coding (2019-2024, confirmed in independent rerun 2026-12-30)"
+  }
+ },
+ "trend_2011_to_2024": {
+  "prev_ge14_pp": {
+   "change": 3.61,
+   "se": 0.16
+  },
+  "prev_ge6_pp": {
+   "change": 5.98,
+   "se": 0.19
+  },
+  "prev_eq30_pp": {
+   "change": 0.99,
+   "se": 0.11
+  },
+  "mean_days": {
+   "change": 1.07,
+   "se": 0.04
+  },
+  "share30_of_FMD_pp": {
+   "change": -4.59,
+   "se": 0.61
+  },
+  "note": "independent-year SEs; state participation varies by year (49-51 areas)"
+ },
+ "trend_2022_to_2024_DEMOTED_not_established": {
+  "prev_ge6_pp": {
+   "change": 0.23,
+   "se": 0.2
+  },
+  "prev_ge14_pp": {
+   "change": -0.21,
+   "se": 0.17
+  },
+  "prev_eq30_pp": {
+   "change": -0.34,
+   "se": 0.12
+  },
+  "note": "sign flip is ~1.1-1.2 SE at >=6/>=14 and state mix changed; do not headline"
+ },
+ "common_state_sensitivity_48_states_2022_2024_point_only": {
+  "excluded_fips": [
+   21,
+   42,
+   47
+  ],
+  "2022": {
+   "n": 413296,
+   "ge6_pct": 23.349,
+   "ge14_pct": 15.699,
+   "eq30_pct": 6.932,
+   "share30_of_FMD_pct": 44.15
+  },
+  "2023": {
+   "n": 411597,
+   "ge6_pct": 23.304,
+   "ge14_pct": 15.47,
+   "eq30_pct": 6.636,
+   "share30_of_FMD_pct": 42.9
+  },
+  "2024": {
+   "n": 431578,
+   "ge6_pct": 23.553,
+   "ge14_pct": 15.501,
+   "eq30_pct": 6.609,
+   "share30_of_FMD_pct": 42.63
+  }
+ },
+ "state_ranks_age_std_pooled_2022_2024_51_areas": {
+  "ge14_vs_ge6": {
+   "spearman": 0.964,
+   "max_shift": 10,
+   "mean_abs_shift": 2.94,
+   "top10_overlap": 8,
+   "bottom10_overlap": 8
+  },
+  "ge14_vs_eq30": {
+   "spearman": 0.911,
+   "max_shift": 23,
+   "mean_abs_shift": 4.35,
+   "top10_overlap": 9,
+   "bottom10_overlap": 9
+  }
+ },
+ "physhlth_control_pooled_2022_2024_pct": {
+  "share30_of_ge14": {
+   "est": 54.42,
+   "se_pp": 0.272
+  },
+  "share152030_of_ge14": {
+   "est": 80.81,
+   "se_pp": 0.222
+  }
+ },
+ "income_valid_share_unweighted_pooled_2022_2024": 0.8015,
+ "qualifiers_inseparable": [
+  "Heaping at round day counts and the >=6-day alternative are prior art (credited in README); this record does not claim to discover heaping and does not claim FMD is invalid.",
+  "Exactly 30 days may be a real 'every day' ceiling state, not rounding error.",
+  "The same heap pattern appears for PHYSHLTH: it is a Healthy Days instrument property, not mental-health-specific.",
+  "Disparity-ratio leverage is an estimand/reporting choice, not a bias correction; no threshold is 'the true one'.",
+  "The 2022-2024 short-run trend sign flip is not established at design SEs and is demoted.",
+  "FMD is a survey indicator, not a clinical diagnosis. Preliminary, not peer-reviewed."
+ ],
+ "group_n_unweighted_pooled_2022_2024": {
+  "income_lt15k": 55489,
+  "income_200kplus": 79009,
+  "education_ltHS": 72224,
+  "education_college": 548647,
+  "age_18_24": 79827,
+  "age_65plus": 480924,
+  "female": 677875,
+  "male": 608456,
+  "valid_both_menthlth_physhlth": 1261572
+ },
+ "menthlth_exclusion_pooled_2022_2024": {
+  "frame_n_51areas_wtpos": 1311285,
+  "valid_n": 1286331,
+  "excluded_n": 24954,
+  "excluded_pct_unweighted": 1.903
+ }
+}

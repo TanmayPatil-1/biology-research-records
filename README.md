@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.45.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.46.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-99 research records — 98 analyses and one synthesis of
+100 research records — 99 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 99 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 83 are Preliminary.** Settled means a record has met everything that
+> **16 of 100 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 84 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 98 of the 99 records carry a `CHANGELOG.md` recording fixes and
+> 99 of the 100 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 88
-records (16 Settled, 83 Preliminary; not peer-reviewed, not clinical guidance;
+records (16 Settled, 84 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 99 records with one-line findings](#records), or the
+- Browse [all 100 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-99 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 83 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+100 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 84 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -519,6 +519,8 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   gate per 2025 AHA/ACC; pool ratio 1.493x combined (2.123x diagnosed-only,
   1.028x exam-only — quote together; monitor is not exclude, nobody shown denied).
 
+- **[brfss-fmd-threshold](brfss-fmd-threshold/)** — **Preliminary** · BRFSS pooled 2022-2024 (n=1,286,331 valid MENTHLTH; replication 2011-2024, n=6,127,447; design-weighted, Taylor SEs): frequent mental distress (>=14 mentally unhealthy days/30) is mostly three answers - {15, 20, 30} = 83.10% of survey-weighted FMD (SE 0.19pp), exactly 30 = 43.26% (SE 0.25); the 14-day cutoff sits in a valley (p14 0.81% vs p15 3.78%), so 14-vs-15 stability is largely mechanical (5.2% relative). Disparity headlines swing with threshold, direction flipping by grouping (crude ratios): education 1.37 (>=6d) to 2.48 (=30d), swing 1.80; income 2.50 to 5.53, swing 2.21 [2.03-2.40] conditional on reporting income (~1 in 5 no valid income group); age swing 0.61x opposite; sex 0.95x near-flat; swing partly algebra, sign flip is the finding. Heaping and the >=6 cutoff are prior art, credited; exactly-30 may be a real ceiling, no cutoff is the true one - report >=6/>=14/=30 side by side. Survey indicator, not a diagnosis. Preliminary, AI-assisted, not peer-reviewed, no priority claim. Adjacent: lung-screening-heaping, long-covid-harmonization (Preliminary; status does not transfer).
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -673,7 +675,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 99 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 83 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 100 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 84 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -696,7 +698,7 @@ record's README is authoritative):
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
   `reproduce.sh`; 94 of the 99 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 97 of the 99 records, recording
+- `CHANGELOG.md` — present in 99 of the 100 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -803,7 +805,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 
 Three companion pages and one citation file sit beside this index.
 They group, explain, or collect the same 88
-records (16 Settled, 83 Preliminary);
+records (16 Settled, 84 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -815,7 +817,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 99 records for different readers.
+  through the 100 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -823,7 +825,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 83 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 84 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -956,7 +958,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 99 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 83 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 100 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 83 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1007,6 +1009,7 @@ are under Records above):
 - [nwss-wval — detail on this page](#nwss-wval)
 
 - [lsss-monitor-first-band — detail on this page](#lsss-monitor-first-band)
+- [brfss-fmd-threshold — detail on this page](#brfss-fmd-threshold)
 
 <a id="draw-time-labels"></a>
 
@@ -1866,6 +1869,12 @@ sex-ratio panels. External review and next fielded-year replication pending.
 
 [lsss-monitor-first-band](lsss-monitor-first-band/) — *Preliminary.* US census of the ACEi/ARB monitor-first band for potassium salt substitutes: 31.97±1.87M (27.87±0.95% of combined hypertension, NHANES 2017–Mar 2020, creatinine-measured floors), 30.92M diagnosed/medicated-only and 1.05M exam-only co-reported. Xu 2024 own guideline discordance, Wei 2026 use, Huang 2026 global modelling; residue is the US band, denominator dependence, monitoring-yield substrata, and exclude-vs-monitor-vs-include operational split (12 sources + payer null). Not denied/harmed/under-treated; not clinical guidance.
 
+<a id="brfss-fmd-threshold"></a>
+
+### brfss-fmd-threshold — Preliminary
+
+[brfss-fmd-threshold](brfss-fmd-threshold/) — *Preliminary.* BRFSS pooled 2022-2024 (n=1,286,331 valid MENTHLTH; replication 2011-2024, n=6,127,447; design-weighted, Taylor SEs): frequent mental distress (>=14 mentally unhealthy days/30) is mostly three answers - {15, 20, 30} = 83.10% of survey-weighted FMD (SE 0.19pp), exactly 30 = 43.26% (SE 0.25); the 14-day cutoff sits in a valley (p14 0.81% vs p15 3.78%), so 14-vs-15 stability is largely mechanical (5.2% relative). Disparity headlines swing with threshold, direction flipping by grouping (crude ratios): education 1.37 (>=6d) to 2.48 (=30d), swing 1.80; income 2.50 to 5.53, swing 2.21 [2.03-2.40] conditional on reporting income (~1 in 5 no valid income group); age swing 0.61x opposite; sex 0.95x near-flat; swing partly algebra, sign flip is the finding. Heaping and the >=6 cutoff are prior art, credited; exactly-30 may be a real ceiling, no cutoff is the true one - report >=6/>=14/=30 side by side. Survey indicator, not a diagnosis. Preliminary, AI-assisted, not peer-reviewed, no priority claim. Adjacent: lung-screening-heaping, long-covid-harmonization (Preliminary; status does not transfer).
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1884,11 +1893,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 98 of the 99 records carry a `CHANGELOG.md` recording fixes
+  by record: 99 of the 100 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 99 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 83 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 100 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 84 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1905,7 +1914,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 99 records does not).
+  does not have one yet (currently 1 of the 100 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2255,7 +2264,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 83 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 84 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

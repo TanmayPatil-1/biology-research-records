@@ -1,0 +1,6 @@
+# Aggregates-only check (reproduce.sh): Python 3 standard library only.
+# Full re-derivation (--download) and figure regeneration:
+# Verified on Python 3.12.3 with pandas 2.1.4, numpy 1.26.4, matplotlib 3.6.3.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.6

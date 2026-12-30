@@ -1,0 +1,8 @@
+group,kind,ratio_ge6,ratio_ge14,ratio_eq30,swing_fold,swing_ci_lo,swing_ci_hi
+income_lt15k_vs_200kplus_INCOMG1_1v7,crude,2.503,3.544,5.526,2.208,2.029,2.403
+income_lt15k_vs_200kplus_INCOMG1_1v7,age_std,2.413,3.396,5.217,,,
+education_ltHS_vs_college_EDUCAG_1v4,crude,1.373,1.749,2.476,1.803,1.725,1.885
+education_ltHS_vs_college_EDUCAG_1v4,age_std,1.303,1.681,2.451,,,
+age_18_24_vs_65plus_AGE_G_1v6,crude,2.908,2.627,1.766,0.607,0.579,0.637
+female_vs_male_SEX_2v1,crude,1.373,1.387,1.298,0.945,0.922,0.97
+female_vs_male_SEX_2v1,age_std,1.413,1.424,1.321,,,
