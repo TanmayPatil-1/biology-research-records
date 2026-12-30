@@ -1,0 +1,41 @@
+cycle,definition,n,millions,se_millions,pct_of_denom,se_pp,denom
+2017-Mar2020,"CAD pool, guideline-eligible upper bound (self-report CHD/angina/MI, age>=20)",668,15.8713,1.7417,,,
+2017-Mar2020,ASCVD pool (CAD or stroke),958,22.0186,1.7732,,,
+2017-Mar2020,Label pool ASCVD or >=2 of 5 RF,4046,101.0364,4.4971,,,
+2017-Mar2020,Label pool ASCVD or >=3 of 5 RF,2292,53.0772,2.6242,,,
+2017-Mar2020,Label pool ASCVD or >=4 of 5 RF,1320,29.6145,1.955,,,
+2017-Mar2020,Label alt RF set ASCVD or >=2 of 3 (HTN/diabetes/told high chol),2658,61.7643,2.9916,,,
+2017-Mar2020,Label age>=50 and (ASCVD or >=2 RF),2946,67.6247,3.4239,,,
+2017-Mar2020,"Primary-prevention label-only (no ASCVD, >=2 RF)",3088,79.0178,3.8283,78.207,1.47,
+2017-Mar2020,"Primary-prevention label-only (no ASCVD, >=3 RF)",1334,31.0586,1.6102,58.516,2.101,
+2017-Mar2020,Ratio label>=2 / CAD,4046,6.366,0.6223,,,ratio (millions column = ratio)
+2017-Mar2020,Ratio label>=3 / CAD,2292,3.3442,0.2717,,,ratio (millions column = ratio)
+2017-Mar2020,Ratio label>=4 / CAD,1320,1.8659,0.1139,,,ratio (millions column = ratio)
+2017-Mar2020,CAD with hsCRP measured (denominator),618,14.9086,1.6636,,,
+2017-Mar2020,CAD hsCRP>=2 mg/L,354,8.565,1.2002,57.45,2.966,
+2017-Mar2020,CAD hsCRP<2 mg/L,264,6.3435,0.6717,42.55,2.966,
+2017-Mar2020,CAD hsCRP 2-10 mg/L (excl. acute-phase >10),284,6.7128,1.1575,45.027,4.137,
+2017-Mar2020,CAD on statin,415,10.3793,1.2403,,,
+2017-Mar2020,"LoDoCo2-like approx (CAD 35-82, statin, no HF, eGFR>=50)",245,6.6722,0.9089,,,
+2017-Mar2020,LoDoCo2-like with hsCRP measured (denominator),245,6.6722,0.9089,,,
+2017-Mar2020,LoDoCo2-like + hsCRP>=2,125,3.5194,0.5545,52.747,2.573,
+2017-Mar2020,LoDoCo2-like + hsCRP<2,120,3.1528,0.4133,47.253,2.573,
+2017-Mar2020,CAD reporting colchicine Rx (any indication),9,0.1111,0.0499,0.7,0.332,
+2017-Mar2020,Ratio label>=2 / LoDoCo2-like,4046,15.1428,1.9984,,,ratio (millions column = ratio)
+2017-Mar2020,Ratio label>=3 / LoDoCo2-like,2292,7.9549,0.946,,,ratio (millions column = ratio)
+2021-23,"CAD pool, guideline-eligible upper bound (self-report CHD/angina/MI, age>=20)",502,15.2956,0.9767,,,
+2021-23,ASCVD pool (CAD or stroke),699,21.4949,1.1806,,,
+2021-23,Label pool ASCVD or >=2 of 5 RF,2843,99.9564,4.4418,,,
+2021-23,Label pool ASCVD or >=3 of 5 RF,1678,55.1578,2.3383,,,
+2021-23,Label pool ASCVD or >=4 of 5 RF,955,29.6414,1.437,,,
+2021-23,Label alt RF set ASCVD or >=2 of 3 (HTN/diabetes/told high chol),1988,64.6038,2.7991,,,
+2021-23,Label age>=50 and (ASCVD or >=2 RF),2291,71.5498,3.4575,,,
+2021-23,"Primary-prevention label-only (no ASCVD, >=2 RF)",2144,78.4615,3.8622,78.496,0.986,
+2021-23,"Primary-prevention label-only (no ASCVD, >=3 RF)",979,33.6629,1.5628,61.03,1.285,
+2021-23,Ratio label>=2 / CAD,2843,6.535,0.3384,,,ratio (millions column = ratio)
+2021-23,Ratio label>=3 / CAD,1678,3.6061,0.1503,,,ratio (millions column = ratio)
+2021-23,Ratio label>=4 / CAD,955,1.9379,0.0649,,,ratio (millions column = ratio)
+2021-23,CAD with hsCRP measured (denominator),459,13.9099,0.8698,,,
+2021-23,CAD hsCRP>=2 mg/L,230,7.0516,0.4359,50.695,2.483,
+2021-23,CAD hsCRP<2 mg/L,229,6.8583,0.6509,49.305,2.483,
+2021-23,CAD hsCRP 2-10 mg/L (excl. acute-phase >10),195,6.0552,0.3767,43.532,2.139,

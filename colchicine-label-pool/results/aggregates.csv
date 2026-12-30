@@ -1,0 +1,29 @@
+metric,numerator,denominator,share_pct,note
+primary_S_secondary_only,11,25,44.0,codable documents S+M
+primary_M_multiple_rf_arm,14,25,56.0,codable documents S+M
+f13_carried_S,5,11,45.5,F13 sample re-verified where fetchable
+f13_carried_M,6,11,54.5,
+new_documents_S,6,14,42.9,F14 expansion only
+new_documents_M,8,14,57.1,F14 expansion only
+template_dedup_S,7,17,41.2,one count per criteria-text family
+template_dedup_M,10,17,58.8,one count per criteria-text family
+n_inclusive_restriction_S_plus_N,17,31,54.8,6 N documents incl 1 twin posting; 5 distinct
+n_inclusive_M_share,14,31,45.2,
+generic_policy_excluded_M,11,22,50.0,excludes BCBS Nebraska Kansas Missouri generic/PDL docs
+generic_policy_excluded_S,11,22,50.0,
+weaker_source_excluded_M,13,23,56.5,excludes Michigan proposed S and Arkansas minutes M
+weaker_source_excluded_S,10,23,43.5,
+M_gdmt_background_required,8,14,57.1,among M documents
+M_statin_specific_required,2,14,14.3,Providence Highmark
+M_step_therapy_required,5,14,35.7,
+M_specialist_required,5,14,35.7,Providence plus 4 Centene postings
+M_rf_list_given,5,14,35.7,
+M_no_friction_at_all,2,14,14.3,BCBS Massachusetts and Aetna Virginia form
+S_gdmt_background_required,10,11,90.9,among S documents
+S_statin_specific_required,3,11,27.3,EOCCO Sentara AvMed
+S_step_therapy_required,4,11,36.4,
+S_specialist_required,4,11,36.4,
+numeric_rf_count_required,0,25,0.0,no document quantifies multiple
+hscrp_required,0,25,0.0,Highmark mentions hs-CRP in background only
+codable_part_d_documents,0,25,0.0,no Part D PA criteria retrieved publicly
+named_found_documents,43,43,100.0,25 codable + 6 N + 12 named uncodable U; searched-no-document payers listed in REPORT
