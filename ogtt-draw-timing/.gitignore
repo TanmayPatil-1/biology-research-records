@@ -1,0 +1,4 @@
+scratch/
+*.xpt
+*.XPT
+__pycache__/
