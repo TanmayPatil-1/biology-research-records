@@ -1,0 +1,725 @@
+{
+  "snapshot_last_updated": "2026-12-29",
+  "stic_ref": 2494,
+  "zone": 183,
+  "both": 1,
+  "either": 2676,
+  "stic_ref_by_openfda.route": [
+    [
+      "ORAL",
+      1920
+    ],
+    [
+      "INTRAVENOUS",
+      572
+    ],
+    [
+      "INTRAMUSCULAR",
+      172
+    ],
+    [
+      "PARENTERAL",
+      8
+    ],
+    [
+      "INTRATHECAL",
+      7
+    ],
+    [
+      "INTRAPLEURAL",
+      3
+    ],
+    [
+      "OPHTHALMIC",
+      3
+    ],
+    [
+      "RESPIRATORY (INHALATION)",
+      3
+    ],
+    [
+      "SUBCONJUNCTIVAL",
+      3
+    ],
+    [
+      "TOPICAL",
+      1
+    ]
+  ],
+  "stic_ref_by_openfda.manufacturer_name": [
+    [
+      "A-S Medication Solutions",
+      224
+    ],
+    [
+      "Bryant Ranch Prepack",
+      194
+    ],
+    [
+      "REMEDYREPACK INC.",
+      132
+    ],
+    [
+      "NuCare Pharmaceuticals,Inc.",
+      127
+    ],
+    [
+      "PD-Rx Pharmaceuticals, Inc.",
+      113
+    ],
+    [
+      "Proficient Rx LP",
+      81
+    ],
+    [
+      "Preferred Pharmaceuticals Inc.",
+      67
+    ],
+    [
+      "Aurobindo Pharma Limited",
+      54
+    ],
+    [
+      "Redpharm Drug",
+      53
+    ],
+    [
+      "Hikma Pharmaceuticals USA Inc.",
+      50
+    ],
+    [
+      "Fresenius Kabi USA, LLC",
+      46
+    ],
+    [
+      "Asclemed USA, Inc.",
+      43
+    ],
+    [
+      "Coupler LLC",
+      38
+    ],
+    [
+      "Northwind Health Company, LLC",
+      38
+    ],
+    [
+      "Sandoz Inc",
+      34
+    ],
+    [
+      "Sportpharm LLC",
+      34
+    ],
+    [
+      "American Health Packaging",
+      33
+    ],
+    [
+      "Sagent Pharmaceuticals",
+      31
+    ],
+    [
+      "Eugia US LLC",
+      30
+    ],
+    [
+      "WG Critical Care, LLC",
+      29
+    ],
+    [
+      "Chartwell RX, LLC",
+      26
+    ],
+    [
+      "NuCare Pharmaceuticals, Inc.",
+      23
+    ],
+    [
+      "Rising Pharma Holdings, Inc.",
+      22
+    ],
+    [
+      "Major Pharmaceuticals",
+      21
+    ],
+    [
+      "Teva Pharmaceuticals USA, Inc.",
+      20
+    ]
+  ],
+  "stic_ref_by_openfda.generic_name": [
+    [
+      "AMOXICILLIN",
+      198
+    ],
+    [
+      "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      153
+    ],
+    [
+      "CEPHALEXIN",
+      142
+    ],
+    [
+      "DOXYCYCLINE HYCLATE",
+      133
+    ],
+    [
+      "AZITHROMYCIN",
+      105
+    ],
+    [
+      "FLUCONAZOLE",
+      100
+    ],
+    [
+      "METRONIDAZOLE",
+      87
+    ],
+    [
+      "DOXYCYCLINE",
+      79
+    ],
+    [
+      "SULFAMETHOXAZOLE AND TRIMETHOPRIM",
+      75
+    ],
+    [
+      "CLINDAMYCIN HYDROCHLORIDE",
+      70
+    ],
+    [
+      "LEVOFLOXACIN",
+      69
+    ],
+    [
+      "CEFDINIR",
+      55
+    ],
+    [
+      "CIPROFLOXACIN",
+      54
+    ],
+    [
+      "DAPTOMYCIN",
+      46
+    ],
+    [
+      "VORICONAZOLE",
+      43
+    ],
+    [
+      "VANCOMYCIN HYDROCHLORIDE",
+      41
+    ],
+    [
+      "AZITHROMYCIN DIHYDRATE",
+      40
+    ],
+    [
+      "CLARITHROMYCIN",
+      40
+    ],
+    [
+      "CIPROFLOXACIN HYDROCHLORIDE",
+      38
+    ],
+    [
+      "CEFUROXIME AXETIL",
+      36
+    ],
+    [
+      "MINOCYCLINE HYDROCHLORIDE",
+      35
+    ],
+    [
+      "POSACONAZOLE",
+      32
+    ],
+    [
+      "PENICILLIN V POTASSIUM",
+      31
+    ],
+    [
+      "LINEZOLID",
+      30
+    ],
+    [
+      "NITROFURANTOIN",
+      27
+    ]
+  ],
+  "stic_ref_effective_bands": {
+    "2000-2017": 0,
+    "2018-2018": 6,
+    "2019-2021": 55,
+    "2022-2023": 253,
+    "2024-2026": 2180
+  },
+  "zone_by_openfda.route": [
+    [
+      "ORAL",
+      166
+    ],
+    [
+      "INTRAVENOUS",
+      13
+    ],
+    [
+      "INTRAMUSCULAR",
+      5
+    ],
+    [
+      "RESPIRATORY (INHALATION)",
+      4
+    ]
+  ],
+  "zone_by_openfda.manufacturer_name": [
+    [
+      "Proficient Rx LP",
+      56
+    ],
+    [
+      "NuCare Pharmaceuticals,Inc.",
+      35
+    ],
+    [
+      "NuCare Pharmaceuticals, Inc.",
+      11
+    ],
+    [
+      "A-S Medication Solutions",
+      7
+    ],
+    [
+      "Bryant Ranch Prepack",
+      7
+    ],
+    [
+      "Fresenius Kabi USA, LLC",
+      6
+    ],
+    [
+      "Lupin Pharmaceuticals, Inc.",
+      6
+    ],
+    [
+      "DIRECT RX",
+      5
+    ],
+    [
+      "Medical Purchasing Solutions, LLC",
+      5
+    ],
+    [
+      "PD-Rx Pharmaceuticals, Inc.",
+      4
+    ],
+    [
+      "Aphena Pharma Solutions - Tennessee, LLC",
+      2
+    ],
+    [
+      "Direct_Rx",
+      2
+    ],
+    [
+      "Golden State Medical Supply, Inc.",
+      2
+    ],
+    [
+      "PAI Holdings, LLC dba PAI Pharma",
+      2
+    ],
+    [
+      "Preferred Pharmaceuticals, Inc.",
+      2
+    ],
+    [
+      "ANI Pharmaceuticals, Inc.",
+      1
+    ],
+    [
+      "ATLANTIC BIOLOGICALS CORP.",
+      1
+    ],
+    [
+      "Advanced Rx Pharmacy of Tennessee, LLC",
+      1
+    ],
+    [
+      "Advanced Rx of Tennessee, LLC",
+      1
+    ],
+    [
+      "Alembic Pharmaceuticals Limited",
+      1
+    ],
+    [
+      "Aqua Pharmaceuticals",
+      1
+    ],
+    [
+      "Asclemed USA, Inc.",
+      1
+    ],
+    [
+      "AvKARE",
+      1
+    ],
+    [
+      "Cadila Pharmaceuticals Limited",
+      1
+    ],
+    [
+      "Carlsbad Technology, Inc.",
+      1
+    ]
+  ],
+  "zone_by_openfda.generic_name": [
+    [
+      "AMOXICILLIN",
+      29
+    ],
+    [
+      "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      16
+    ],
+    [
+      "CEFDINIR",
+      16
+    ],
+    [
+      "CIPROFLOXACIN HYDROCHLORIDE",
+      13
+    ],
+    [
+      "SULFAMETHOXAZOLE AND TRIMETHOPRIM",
+      13
+    ],
+    [
+      "CEFADROXIL",
+      12
+    ],
+    [
+      "LEVOFLOXACIN",
+      9
+    ],
+    [
+      "MINOCYCLINE HYDROCHLORIDE",
+      9
+    ],
+    [
+      "CIPROFLOXACIN",
+      8
+    ],
+    [
+      "DOXYCYCLINE",
+      6
+    ],
+    [
+      "PENICILLIN V POTASSIUM",
+      6
+    ],
+    [
+      "DOXYCYCLINE HYCLATE",
+      5
+    ],
+    [
+      "CEFPROZIL",
+      3
+    ],
+    [
+      "CEPHALEXIN",
+      3
+    ],
+    [
+      "NITROFURANTOIN (MONOHYDRATE/MACROCRYSTALS)",
+      3
+    ],
+    [
+      "PIPERACILLIN SODIUM AND TAZOBACTAM SODIUM",
+      3
+    ],
+    [
+      "TOBRAMYCIN",
+      3
+    ],
+    [
+      "AMPICILLIN SODIUM",
+      2
+    ],
+    [
+      "AZITHROMYCIN",
+      2
+    ],
+    [
+      "CEFAZOLIN",
+      2
+    ],
+    [
+      "CLARITHROMYCIN",
+      2
+    ],
+    [
+      "FLUCONAZOLE",
+      2
+    ],
+    [
+      "NITROFURANTION MACROCRYSTALS",
+      2
+    ],
+    [
+      "OFLOXACIN",
+      2
+    ],
+    [
+      "PIPERACILLIN SODIUM,TAZOBACTAM SODIUM",
+      2
+    ]
+  ],
+  "zone_effective_bands": {
+    "2000-2017": 1,
+    "2018-2018": 4,
+    "2019-2021": 16,
+    "2022-2023": 39,
+    "2024-2026": 123
+  },
+  "stic_ref_systemic": 2486,
+  "zone_systemic": 179,
+  "either_systemic": 2664,
+  "numerator_all": {
+    "label": "all zone",
+    "n": 183,
+    "effective_ge_2019": 178,
+    "effective_ge_2024": 123,
+    "has_stic_ref": 1,
+    "has_table": 167,
+    "has_mcg_ml": 171,
+    "has_zone_mm": 102,
+    "ndc_finished_no_end": 179,
+    "ndc_no_match": 0,
+    "unique_applications": 87,
+    "unique_generics": 35,
+    "unique_manufacturers": 46,
+    "with_original_packager_ndc": 150
+  },
+  "numerator_systemic_only": {
+    "label": "systemic-only routes",
+    "n": 179,
+    "effective_ge_2019": 174,
+    "effective_ge_2024": 121,
+    "has_stic_ref": 1,
+    "has_table": 163,
+    "has_mcg_ml": 167,
+    "has_zone_mm": 98,
+    "ndc_finished_no_end": 176,
+    "ndc_no_match": 0,
+    "unique_applications": 85,
+    "unique_generics": 33,
+    "unique_manufacturers": 42,
+    "with_original_packager_ndc": 150
+  },
+  "numerator_any_systemic": {
+    "label": "any systemic route",
+    "n": 179,
+    "effective_ge_2019": 174,
+    "effective_ge_2024": 121,
+    "has_stic_ref": 1,
+    "has_table": 163,
+    "has_mcg_ml": 167,
+    "has_zone_mm": 98,
+    "ndc_finished_no_end": 176,
+    "ndc_no_match": 0,
+    "unique_applications": 85,
+    "unique_generics": 33,
+    "unique_manufacturers": 42,
+    "with_original_packager_ndc": 150
+  },
+  "numerator_manufacturers_top": [
+    [
+      "Proficient Rx LP",
+      56
+    ],
+    [
+      "NuCare Pharmaceuticals,Inc.",
+      35
+    ],
+    [
+      "NuCare Pharmaceuticals, Inc.",
+      11
+    ],
+    [
+      "A-S Medication Solutions",
+      7
+    ],
+    [
+      "Bryant Ranch Prepack",
+      7
+    ],
+    [
+      "Lupin Pharmaceuticals, Inc.",
+      6
+    ],
+    [
+      "Fresenius Kabi USA, LLC",
+      6
+    ],
+    [
+      "DIRECT RX",
+      5
+    ],
+    [
+      "Medical Purchasing Solutions, LLC",
+      5
+    ],
+    [
+      "PD-Rx Pharmaceuticals, Inc.",
+      4
+    ],
+    [
+      "Golden State Medical Supply, Inc.",
+      2
+    ],
+    [
+      "Preferred Pharmaceuticals, Inc.",
+      2
+    ],
+    [
+      "PAI Holdings, LLC dba PAI Pharma",
+      2
+    ],
+    [
+      "Aphena Pharma Solutions - Tennessee, LLC",
+      2
+    ],
+    [
+      "Direct_Rx",
+      2
+    ]
+  ],
+  "numerator_generics_top": [
+    [
+      "AMOXICILLIN",
+      29
+    ],
+    [
+      "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      16
+    ],
+    [
+      "CEFDINIR",
+      16
+    ],
+    [
+      "SULFAMETHOXAZOLE AND TRIMETHOPRIM",
+      13
+    ],
+    [
+      "CIPROFLOXACIN HYDROCHLORIDE",
+      13
+    ],
+    [
+      "CEFADROXIL",
+      12
+    ],
+    [
+      "MINOCYCLINE HYDROCHLORIDE",
+      9
+    ],
+    [
+      "LEVOFLOXACIN",
+      9
+    ],
+    [
+      "CIPROFLOXACIN",
+      8
+    ],
+    [
+      "DOXYCYCLINE",
+      6
+    ],
+    [
+      "PENICILLIN V POTASSIUM",
+      6
+    ],
+    [
+      "DOXYCYCLINE HYCLATE",
+      5
+    ],
+    [
+      "CEFPROZIL",
+      3
+    ],
+    [
+      "TOBRAMYCIN",
+      3
+    ],
+    [
+      "PIPERACILLIN SODIUM AND TAZOBACTAM SODIUM",
+      3
+    ]
+  ],
+  "numerator_routes": [
+    [
+      "ORAL",
+      166
+    ],
+    [
+      "INTRAVENOUS",
+      8
+    ],
+    [
+      "INTRAMUSCULAR;INTRAVENOUS",
+      5
+    ],
+    [
+      "RESPIRATORY (INHALATION)",
+      4
+    ]
+  ],
+  "numerator_effective_years": [
+    [
+      "2017",
+      1
+    ],
+    [
+      "2018",
+      4
+    ],
+    [
+      "2019",
+      8
+    ],
+    [
+      "2020",
+      3
+    ],
+    [
+      "2021",
+      5
+    ],
+    [
+      "2022",
+      26
+    ],
+    [
+      "2023",
+      13
+    ],
+    [
+      "2024",
+      56
+    ],
+    [
+      "2025",
+      39
+    ],
+    [
+      "2026",
+      28
+    ]
+  ],
+  "repackager_proxy": 150
+}
