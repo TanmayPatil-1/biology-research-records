@@ -1,0 +1,1465 @@
+{
+  "status": "Preliminary",
+  "snapshot_utc": "2026-12-30T10:01:54.408450+00:00",
+  "query": "AREA[OverallStatus]COMPLETED AND AREA[StudyType]INTERVENTIONAL AND AREA[ResultsFirstPostDate]RANGE[2008-01-01,MAX] AND AREA[StudyFirstPostDate]RANGE[2016-01-01,MAX]",
+  "fields": "NCTId,OverallStatus,StudyType,Phase,LeadSponsorClass,StartDate,PrimaryCompletionDate,CompletionDate,ResultsFirstPostDate,StudyFirstPostDate,LastUpdatePostDate,IPDSharing,IPDSharingDescription,IPDSharingTimeFrame,IPDSharingAccessCriteria,IPDSharingInfoType,IPDSharingURL,EnrollmentCount",
+  "api_totalCount": 26506,
+  "pages": 27,
+  "retrieved": 26506,
+  "unique_nct": 26506,
+  "duplicate_nct": 0,
+  "overall_ipd": {
+    "NO": 13598,
+    "YES": 5978,
+    "ABSENT": 5711,
+    "UNDECIDED": 1219
+  },
+  "overall_pct": {
+    "NO": 51.3,
+    "YES": 22.55,
+    "ABSENT": 21.55,
+    "UNDECIDED": 4.6
+  },
+  "unresolved": {
+    "n": 6930,
+    "denominator": 26506,
+    "pct": 26.15,
+    "note": "labelled sum of ABSENT + UNDECIDED; headlines/figures report them split"
+  },
+  "absent_split": {
+    "denominator_absent": 5711,
+    "absent_no_fields": 5711,
+    "blank_with_fields": 0,
+    "blank_with_fields_pct_of_absent": 0.0
+  },
+  "subset_start_ge_2019": {
+    "label": "StartDate>=2019-01-01 (descriptive proxy clock only)",
+    "denominator": 14986,
+    "counts": {
+      "NO": 7878,
+      "ABSENT": 2568,
+      "YES": 4055,
+      "UNDECIDED": 485
+    },
+    "absent_pct": 17.14,
+    "undecided_pct": 3.24,
+    "unresolved_n": 3053,
+    "unresolved_pct": 20.37,
+    "yes_pct": 27.06
+  },
+  "subset_start_lt_2019": {
+    "label": "StartDate<2019-01-01 or missing",
+    "denominator": 11520,
+    "counts": {
+      "NO": 5720,
+      "YES": 1923,
+      "ABSENT": 3143,
+      "UNDECIDED": 734
+    },
+    "absent_pct": 27.28,
+    "undecided_pct": 6.37,
+    "unresolved_n": 3877,
+    "unresolved_pct": 33.65,
+    "yes_pct": 16.69
+  },
+  "subset_firstpost_ge_2019": {
+    "label": "StudyFirstPostDate>=2019",
+    "denominator": 14614,
+    "counts": {
+      "NO": 7721,
+      "ABSENT": 2513,
+      "YES": 3929,
+      "UNDECIDED": 451
+    },
+    "absent_pct": 17.2,
+    "undecided_pct": 3.09,
+    "unresolved_n": 2964,
+    "unresolved_pct": 20.28,
+    "yes_pct": 26.89
+  },
+  "subset_results_ge_1y_before_snapshot": {
+    "label": "ResultsFirstPostDate <= 2025-12-30 (>=1y before snapshot)",
+    "denominator": 22456,
+    "counts": {
+      "NO": 11505,
+      "YES": 4915,
+      "ABSENT": 5003,
+      "UNDECIDED": 1033
+    },
+    "absent_pct": 22.28,
+    "undecided_pct": 4.6,
+    "unresolved_n": 6036,
+    "unresolved_pct": 26.88,
+    "yes_pct": 21.89
+  },
+  "subset_results_ge_2y_before_snapshot": {
+    "label": "ResultsFirstPostDate <= 2024-12-30 (>=2y before snapshot)",
+    "denominator": 17461,
+    "counts": {
+      "NO": 8805,
+      "YES": 3731,
+      "ABSENT": 4061,
+      "UNDECIDED": 864
+    },
+    "absent_pct": 23.26,
+    "undecided_pct": 4.95,
+    "unresolved_n": 4925,
+    "unresolved_pct": 28.21,
+    "yes_pct": 21.37
+  },
+  "subset_results_ge_3y_before_snapshot": {
+    "label": "ResultsFirstPostDate <= 2023-12-31 (>=3y before snapshot)",
+    "denominator": 13092,
+    "counts": {
+      "YES": 2637,
+      "ABSENT": 3256,
+      "NO": 6486,
+      "UNDECIDED": 713
+    },
+    "absent_pct": 24.87,
+    "undecided_pct": 5.45,
+    "unresolved_n": 3969,
+    "unresolved_pct": 30.32,
+    "yes_pct": 20.14
+  },
+  "subset_results_ge_5y_before_snapshot": {
+    "label": "ResultsFirstPostDate <= 2021-12-31 (>=5y before snapshot)",
+    "denominator": 7711,
+    "counts": {
+      "UNDECIDED": 516,
+      "ABSENT": 2064,
+      "NO": 3807,
+      "YES": 1324
+    },
+    "absent_pct": 26.77,
+    "undecided_pct": 6.69,
+    "unresolved_n": 2580,
+    "unresolved_pct": 33.46,
+    "yes_pct": 17.17
+  },
+  "subset_updated_on_or_after_results": {
+    "label": "LastUpdatePostDate>=ResultsFirstPostDate (vacuous: posting results updates the record; see K6 flaw note)",
+    "denominator": 26506,
+    "counts": {
+      "NO": 13598,
+      "YES": 5978,
+      "ABSENT": 5711,
+      "UNDECIDED": 1219
+    },
+    "absent_pct": 21.55,
+    "undecided_pct": 4.6,
+    "unresolved_n": 6930,
+    "unresolved_pct": 26.15,
+    "yes_pct": 22.55
+  },
+  "subset_updated_ge_1y_after_results": {
+    "label": "LastUpdatePostDate>=ResultsFirstPostDate+365d",
+    "denominator": 3255,
+    "counts": {
+      "YES": 1038,
+      "ABSENT": 803,
+      "NO": 1274,
+      "UNDECIDED": 140
+    },
+    "absent_pct": 24.67,
+    "undecided_pct": 4.3,
+    "unresolved_n": 943,
+    "unresolved_pct": 28.97,
+    "yes_pct": 31.89
+  },
+  "by_firstpost_era": {
+    "2016-2018": {
+      "NO": 5877,
+      "YES": 2049,
+      "ABSENT": 3198,
+      "UNDECIDED": 768,
+      "_denominator": 11892,
+      "_absent_pct": 26.89,
+      "_undecided_pct": 6.46,
+      "_unresolved_n": 3966,
+      "_unresolved_pct": 33.35,
+      "_yes_pct": 17.23
+    },
+    "2019-2021": {
+      "ABSENT": 1640,
+      "YES": 2640,
+      "NO": 5075,
+      "UNDECIDED": 298,
+      "_denominator": 9653,
+      "_absent_pct": 16.99,
+      "_undecided_pct": 3.09,
+      "_unresolved_n": 1938,
+      "_unresolved_pct": 20.08,
+      "_yes_pct": 27.35
+    },
+    "2022+": {
+      "NO": 2646,
+      "ABSENT": 873,
+      "YES": 1289,
+      "UNDECIDED": 153,
+      "_denominator": 4961,
+      "_absent_pct": 17.6,
+      "_undecided_pct": 3.08,
+      "_unresolved_n": 1026,
+      "_unresolved_pct": 20.68,
+      "_yes_pct": 25.98
+    }
+  },
+  "by_start_era": {
+    "2016-2018": {
+      "NO": 5155,
+      "YES": 1811,
+      "ABSENT": 2825,
+      "UNDECIDED": 647,
+      "_denominator": 10438,
+      "_absent_pct": 27.06,
+      "_undecided_pct": 6.2,
+      "_unresolved_n": 3472,
+      "_unresolved_pct": 33.26,
+      "_yes_pct": 17.35
+    },
+    "2019-2021": {
+      "ABSENT": 1668,
+      "YES": 2656,
+      "NO": 5097,
+      "UNDECIDED": 313,
+      "_denominator": 9734,
+      "_absent_pct": 17.14,
+      "_undecided_pct": 3.22,
+      "_unresolved_n": 1981,
+      "_unresolved_pct": 20.35,
+      "_yes_pct": 27.29
+    },
+    "2022+": {
+      "NO": 2781,
+      "ABSENT": 900,
+      "YES": 1399,
+      "UNDECIDED": 172,
+      "_denominator": 5252,
+      "_absent_pct": 17.14,
+      "_undecided_pct": 3.27,
+      "_unresolved_n": 1072,
+      "_unresolved_pct": 20.41,
+      "_yes_pct": 26.64
+    },
+    "pre2016": {
+      "NO": 565,
+      "ABSENT": 318,
+      "UNDECIDED": 87,
+      "YES": 112,
+      "_denominator": 1082,
+      "_absent_pct": 29.39,
+      "_undecided_pct": 8.04,
+      "_unresolved_n": 405,
+      "_unresolved_pct": 37.43,
+      "_yes_pct": 10.35
+    }
+  },
+  "by_sponsor_class": {
+    "FED": {
+      "YES": 131,
+      "NO": 404,
+      "ABSENT": 21,
+      "UNDECIDED": 12,
+      "_denominator": 568,
+      "_absent_pct": 3.7,
+      "_undecided_pct": 2.11,
+      "_unresolved_n": 33,
+      "_unresolved_pct": 5.81,
+      "_yes_pct": 23.06
+    },
+    "INDIV": {
+      "ABSENT": 2,
+      "NO": 9,
+      "YES": 2,
+      "UNDECIDED": 1,
+      "_denominator": 14,
+      "_absent_pct": 14.29,
+      "_undecided_pct": 7.14,
+      "_unresolved_n": 3,
+      "_unresolved_pct": 21.43,
+      "_yes_pct": 14.29
+    },
+    "INDUSTRY": {
+      "YES": 3178,
+      "NO": 4780,
+      "ABSENT": 2737,
+      "UNDECIDED": 442,
+      "_denominator": 11137,
+      "_absent_pct": 24.58,
+      "_undecided_pct": 3.97,
+      "_unresolved_n": 3179,
+      "_unresolved_pct": 28.54,
+      "_yes_pct": 28.54
+    },
+    "NETWORK": {
+      "YES": 16,
+      "NO": 31,
+      "UNDECIDED": 5,
+      "ABSENT": 49,
+      "_denominator": 101,
+      "_absent_pct": 48.51,
+      "_undecided_pct": 4.95,
+      "_unresolved_n": 54,
+      "_unresolved_pct": 53.47,
+      "_yes_pct": 15.84
+    },
+    "NIH": {
+      "ABSENT": 224,
+      "YES": 138,
+      "NO": 73,
+      "UNDECIDED": 18,
+      "_denominator": 453,
+      "_absent_pct": 49.45,
+      "_undecided_pct": 3.97,
+      "_unresolved_n": 242,
+      "_unresolved_pct": 53.42,
+      "_yes_pct": 30.46
+    },
+    "OTHER": {
+      "NO": 8246,
+      "ABSENT": 2663,
+      "UNDECIDED": 735,
+      "YES": 2496,
+      "_denominator": 14140,
+      "_absent_pct": 18.83,
+      "_undecided_pct": 5.2,
+      "_unresolved_n": 3398,
+      "_unresolved_pct": 24.03,
+      "_yes_pct": 17.65
+    },
+    "OTHER_GOV": {
+      "NO": 54,
+      "YES": 17,
+      "UNDECIDED": 6,
+      "ABSENT": 14,
+      "_denominator": 91,
+      "_absent_pct": 15.38,
+      "_undecided_pct": 6.59,
+      "_unresolved_n": 20,
+      "_unresolved_pct": 21.98,
+      "_yes_pct": 18.68
+    },
+    "UNKNOWN": {
+      "NO": 1,
+      "ABSENT": 1,
+      "_denominator": 2,
+      "_absent_pct": 50.0,
+      "_undecided_pct": 0.0,
+      "_unresolved_n": 1,
+      "_unresolved_pct": 50.0,
+      "_yes_pct": 0.0
+    }
+  },
+  "by_sponsor_start19": {
+    "FED": {
+      "NO": 215,
+      "YES": 85,
+      "ABSENT": 9,
+      "UNDECIDED": 3,
+      "_denominator": 312,
+      "_absent_pct": 2.88,
+      "_undecided_pct": 0.96,
+      "_unresolved_n": 12,
+      "_unresolved_pct": 3.85,
+      "_yes_pct": 27.24
+    },
+    "INDIV": {
+      "NO": 2,
+      "YES": 1,
+      "_denominator": 3,
+      "_absent_pct": 0.0,
+      "_undecided_pct": 0.0,
+      "_unresolved_n": 0,
+      "_unresolved_pct": 0.0,
+      "_yes_pct": 33.33
+    },
+    "INDUSTRY": {
+      "NO": 2763,
+      "ABSENT": 1126,
+      "YES": 2026,
+      "UNDECIDED": 163,
+      "_denominator": 6078,
+      "_absent_pct": 18.53,
+      "_undecided_pct": 2.68,
+      "_unresolved_n": 1289,
+      "_unresolved_pct": 21.21,
+      "_yes_pct": 33.33
+    },
+    "NETWORK": {
+      "YES": 12,
+      "NO": 12,
+      "ABSENT": 20,
+      "UNDECIDED": 3,
+      "_denominator": 47,
+      "_absent_pct": 42.55,
+      "_undecided_pct": 6.38,
+      "_unresolved_n": 23,
+      "_unresolved_pct": 48.94,
+      "_yes_pct": 25.53
+    },
+    "NIH": {
+      "ABSENT": 96,
+      "YES": 91,
+      "NO": 39,
+      "UNDECIDED": 8,
+      "_denominator": 234,
+      "_absent_pct": 41.03,
+      "_undecided_pct": 3.42,
+      "_unresolved_n": 104,
+      "_unresolved_pct": 44.44,
+      "_yes_pct": 38.89
+    },
+    "OTHER": {
+      "NO": 4821,
+      "ABSENT": 1303,
+      "YES": 1832,
+      "UNDECIDED": 306,
+      "_denominator": 8262,
+      "_absent_pct": 15.77,
+      "_undecided_pct": 3.7,
+      "_unresolved_n": 1609,
+      "_unresolved_pct": 19.47,
+      "_yes_pct": 22.17
+    },
+    "OTHER_GOV": {
+      "YES": 8,
+      "NO": 26,
+      "UNDECIDED": 2,
+      "ABSENT": 13,
+      "_denominator": 49,
+      "_absent_pct": 26.53,
+      "_undecided_pct": 4.08,
+      "_unresolved_n": 15,
+      "_unresolved_pct": 30.61,
+      "_yes_pct": 16.33
+    },
+    "UNKNOWN": {
+      "ABSENT": 1,
+      "_denominator": 1,
+      "_absent_pct": 100.0,
+      "_undecided_pct": 0.0,
+      "_unresolved_n": 1,
+      "_unresolved_pct": 100.0,
+      "_yes_pct": 0.0
+    }
+  },
+  "by_results_post_year": {
+    "2016": {
+      "ABSENT": 26,
+      "NO": 16,
+      "YES": 10,
+      "UNDECIDED": 7,
+      "_denominator": 59,
+      "_absent_pct": 44.07,
+      "_undecided_pct": 11.86,
+      "_unresolved_n": 33,
+      "_unresolved_pct": 55.93,
+      "_yes_pct": 16.95
+    },
+    "2017": {
+      "NO": 121,
+      "ABSENT": 93,
+      "YES": 28,
+      "UNDECIDED": 27,
+      "_denominator": 269,
+      "_absent_pct": 34.57,
+      "_undecided_pct": 10.04,
+      "_unresolved_n": 120,
+      "_unresolved_pct": 44.61,
+      "_yes_pct": 10.41
+    },
+    "2018": {
+      "ABSENT": 207,
+      "UNDECIDED": 59,
+      "NO": 249,
+      "YES": 72,
+      "_denominator": 587,
+      "_absent_pct": 35.26,
+      "_undecided_pct": 10.05,
+      "_unresolved_n": 266,
+      "_unresolved_pct": 45.32,
+      "_yes_pct": 12.27
+    },
+    "2019": {
+      "ABSENT": 484,
+      "UNDECIDED": 125,
+      "YES": 308,
+      "NO": 821,
+      "_denominator": 1738,
+      "_absent_pct": 27.85,
+      "_undecided_pct": 7.19,
+      "_unresolved_n": 609,
+      "_unresolved_pct": 35.04,
+      "_yes_pct": 17.72
+    },
+    "2020": {
+      "ABSENT": 627,
+      "NO": 1165,
+      "YES": 422,
+      "UNDECIDED": 127,
+      "_denominator": 2341,
+      "_absent_pct": 26.78,
+      "_undecided_pct": 5.43,
+      "_unresolved_n": 754,
+      "_unresolved_pct": 32.21,
+      "_yes_pct": 18.03
+    },
+    "2021": {
+      "UNDECIDED": 171,
+      "NO": 1435,
+      "ABSENT": 627,
+      "YES": 484,
+      "_denominator": 2717,
+      "_absent_pct": 23.08,
+      "_undecided_pct": 6.29,
+      "_unresolved_n": 798,
+      "_unresolved_pct": 29.37,
+      "_yes_pct": 17.81
+    },
+    "2022": {
+      "YES": 542,
+      "NO": 1086,
+      "ABSENT": 495,
+      "UNDECIDED": 80,
+      "_denominator": 2203,
+      "_absent_pct": 22.47,
+      "_undecided_pct": 3.63,
+      "_unresolved_n": 575,
+      "_unresolved_pct": 26.1,
+      "_yes_pct": 24.6
+    },
+    "2023": {
+      "ABSENT": 697,
+      "NO": 1593,
+      "YES": 771,
+      "UNDECIDED": 117,
+      "_denominator": 3178,
+      "_absent_pct": 21.93,
+      "_undecided_pct": 3.68,
+      "_unresolved_n": 814,
+      "_unresolved_pct": 25.61,
+      "_yes_pct": 24.26
+    },
+    "2024": {
+      "NO": 2325,
+      "ABSENT": 808,
+      "YES": 1099,
+      "UNDECIDED": 152,
+      "_denominator": 4384,
+      "_absent_pct": 18.43,
+      "_undecided_pct": 3.47,
+      "_unresolved_n": 960,
+      "_unresolved_pct": 21.9,
+      "_yes_pct": 25.07
+    },
+    "2025": {
+      "NO": 2696,
+      "ABSENT": 940,
+      "YES": 1182,
+      "UNDECIDED": 169,
+      "_denominator": 4987,
+      "_absent_pct": 18.85,
+      "_undecided_pct": 3.39,
+      "_unresolved_n": 1109,
+      "_unresolved_pct": 22.24,
+      "_yes_pct": 23.7
+    },
+    "2026": {
+      "NO": 2091,
+      "YES": 1060,
+      "ABSENT": 707,
+      "UNDECIDED": 185,
+      "_denominator": 4043,
+      "_absent_pct": 17.49,
+      "_undecided_pct": 4.58,
+      "_unresolved_n": 892,
+      "_unresolved_pct": 22.06,
+      "_yes_pct": 26.22
+    }
+  },
+  "by_phase_nonexclusive": {
+    "contains_PHASE3": {
+      "label": "contains_PHASE3",
+      "denominator": 3878,
+      "counts": {
+        "ABSENT": 931,
+        "YES": 1421,
+        "NO": 1334,
+        "UNDECIDED": 192
+      },
+      "absent_pct": 24.01,
+      "undecided_pct": 4.95,
+      "unresolved_n": 1123,
+      "unresolved_pct": 28.96,
+      "yes_pct": 36.64
+    },
+    "contains_PHASE4": {
+      "label": "contains_PHASE4",
+      "denominator": 2234,
+      "counts": {
+        "YES": 498,
+        "ABSENT": 409,
+        "UNDECIDED": 123,
+        "NO": 1204
+      },
+      "absent_pct": 18.31,
+      "undecided_pct": 5.51,
+      "unresolved_n": 532,
+      "unresolved_pct": 23.81,
+      "yes_pct": 22.29
+    },
+    "contains_PHASE2": {
+      "label": "contains_PHASE2",
+      "denominator": 6472,
+      "counts": {
+        "YES": 1483,
+        "ABSENT": 1700,
+        "NO": 2955,
+        "UNDECIDED": 334
+      },
+      "absent_pct": 26.27,
+      "undecided_pct": 5.16,
+      "unresolved_n": 2034,
+      "unresolved_pct": 31.43,
+      "yes_pct": 22.91
+    },
+    "contains_PHASE1_or_EARLY": {
+      "label": "contains_PHASE1_or_EARLY",
+      "denominator": 3638,
+      "counts": {
+        "ABSENT": 898,
+        "UNDECIDED": 151,
+        "YES": 751,
+        "NO": 1838
+      },
+      "absent_pct": 24.68,
+      "undecided_pct": 4.15,
+      "unresolved_n": 1049,
+      "unresolved_pct": 28.83,
+      "yes_pct": 20.64
+    },
+    "NA_only": {
+      "label": "NA_only",
+      "denominator": 11621,
+      "counts": {
+        "NO": 6915,
+        "ABSENT": 2108,
+        "YES": 2085,
+        "UNDECIDED": 513
+      },
+      "absent_pct": 18.14,
+      "undecided_pct": 4.41,
+      "unresolved_n": 2621,
+      "unresolved_pct": 22.55,
+      "yes_pct": 17.94
+    },
+    "no_phase_listed": {
+      "label": "no_phase_listed",
+      "denominator": 93,
+      "counts": {
+        "ABSENT": 33,
+        "NO": 52,
+        "YES": 6,
+        "UNDECIDED": 2
+      },
+      "absent_pct": 35.48,
+      "undecided_pct": 2.15,
+      "unresolved_n": 35,
+      "unresolved_pct": 37.63,
+      "yes_pct": 6.45
+    }
+  },
+  "yes_completeness_overall": {
+    "denominator_yes": 5978,
+    "desc": {
+      "n": 5715,
+      "pct": 95.6
+    },
+    "timeframe": {
+      "n": 3729,
+      "pct": 62.38
+    },
+    "access": {
+      "n": 3685,
+      "pct": 61.64
+    },
+    "infotypes": {
+      "n": 3736,
+      "pct": 62.5
+    },
+    "url": {
+      "n": 2627,
+      "pct": 43.94
+    },
+    "all3": {
+      "n": 3461,
+      "pct": 57.9
+    },
+    "missing_at_least_one_of_3": {
+      "n": 2517,
+      "pct": 42.1
+    },
+    "none_of_3": {
+      "n": 219
+    },
+    "pattern_desc_timeframe_access": {
+      "111": 3461,
+      "110": 230,
+      "101": 200,
+      "100": 1824,
+      "011": 18,
+      "010": 20,
+      "001": 6,
+      "000": 219
+    },
+    "desc_len_chars": {
+      "median": 265,
+      "p10": 72,
+      "p90": 606,
+      "lt50": 174
+    }
+  },
+  "yes_completeness_start19": {
+    "denominator_yes": 4055,
+    "desc": {
+      "n": 3929,
+      "pct": 96.89
+    },
+    "timeframe": {
+      "n": 2718,
+      "pct": 67.03
+    },
+    "access": {
+      "n": 2643,
+      "pct": 65.18
+    },
+    "infotypes": {
+      "n": 2704,
+      "pct": 66.68
+    },
+    "url": {
+      "n": 1746,
+      "pct": 43.06
+    },
+    "all3": {
+      "n": 2512,
+      "pct": 61.95
+    },
+    "missing_at_least_one_of_3": {
+      "n": 1543,
+      "pct": 38.05
+    },
+    "none_of_3": {
+      "n": 95
+    },
+    "pattern_desc_timeframe_access": {
+      "111": 2512,
+      "110": 181,
+      "101": 114,
+      "100": 1122,
+      "011": 11,
+      "010": 14,
+      "001": 6,
+      "000": 95
+    },
+    "desc_len_chars": {
+      "median": 281,
+      "p10": 77,
+      "p90": 613,
+      "lt50": 105
+    }
+  },
+  "yes_completeness_by_firstpost_era": {
+    "2016-2018": {
+      "denominator_yes": 2049,
+      "desc": {
+        "n": 1913,
+        "pct": 93.36
+      },
+      "timeframe": {
+        "n": 1100,
+        "pct": 53.68
+      },
+      "access": {
+        "n": 1138,
+        "pct": 55.54
+      },
+      "infotypes": {
+        "n": 1113,
+        "pct": 54.32
+      },
+      "url": {
+        "n": 948,
+        "pct": 46.27
+      },
+      "all3": {
+        "n": 1037,
+        "pct": 50.61
+      },
+      "missing_at_least_one_of_3": {
+        "n": 1012,
+        "pct": 49.39
+      },
+      "none_of_3": {
+        "n": 126
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 1037,
+        "110": 53,
+        "101": 96,
+        "100": 727,
+        "011": 5,
+        "010": 5,
+        "000": 126
+      },
+      "desc_len_chars": {
+        "median": 240,
+        "p10": 66,
+        "p90": 581,
+        "lt50": 63
+      }
+    },
+    "2019-2021": {
+      "denominator_yes": 2640,
+      "desc": {
+        "n": 2548,
+        "pct": 96.52
+      },
+      "timeframe": {
+        "n": 1705,
+        "pct": 64.58
+      },
+      "access": {
+        "n": 1661,
+        "pct": 62.92
+      },
+      "infotypes": {
+        "n": 1711,
+        "pct": 64.81
+      },
+      "url": {
+        "n": 1158,
+        "pct": 43.86
+      },
+      "all3": {
+        "n": 1573,
+        "pct": 59.58
+      },
+      "missing_at_least_one_of_3": {
+        "n": 1067,
+        "pct": 40.42
+      },
+      "none_of_3": {
+        "n": 63
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 1573,
+        "110": 108,
+        "101": 71,
+        "100": 796,
+        "011": 12,
+        "010": 12,
+        "001": 5,
+        "000": 63
+      },
+      "desc_len_chars": {
+        "median": 290.5,
+        "p10": 77,
+        "p90": 640,
+        "lt50": 63
+      }
+    },
+    "2022+": {
+      "denominator_yes": 1289,
+      "desc": {
+        "n": 1254,
+        "pct": 97.28
+      },
+      "timeframe": {
+        "n": 924,
+        "pct": 71.68
+      },
+      "access": {
+        "n": 886,
+        "pct": 68.74
+      },
+      "infotypes": {
+        "n": 912,
+        "pct": 70.75
+      },
+      "url": {
+        "n": 521,
+        "pct": 40.42
+      },
+      "all3": {
+        "n": 851,
+        "pct": 66.02
+      },
+      "missing_at_least_one_of_3": {
+        "n": 438,
+        "pct": 33.98
+      },
+      "none_of_3": {
+        "n": 30
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 851,
+        "110": 69,
+        "101": 33,
+        "100": 301,
+        "011": 1,
+        "010": 3,
+        "001": 1,
+        "000": 30
+      },
+      "desc_len_chars": {
+        "median": 254.0,
+        "p10": 76,
+        "p90": 570,
+        "lt50": 48
+      }
+    }
+  },
+  "yes_completeness_by_sponsor": {
+    "FED": {
+      "denominator_yes": 131,
+      "desc": {
+        "n": 128,
+        "pct": 97.71
+      },
+      "timeframe": {
+        "n": 103,
+        "pct": 78.63
+      },
+      "access": {
+        "n": 81,
+        "pct": 61.83
+      },
+      "infotypes": {
+        "n": 88,
+        "pct": 67.18
+      },
+      "url": {
+        "n": 3,
+        "pct": 2.29
+      },
+      "all3": {
+        "n": 81,
+        "pct": 61.83
+      },
+      "missing_at_least_one_of_3": {
+        "n": 50,
+        "pct": 38.17
+      },
+      "none_of_3": {
+        "n": 3
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 81,
+        "110": 22,
+        "100": 25,
+        "000": 3
+      },
+      "desc_len_chars": {
+        "median": 362.5,
+        "p10": 78,
+        "p90": 844,
+        "lt50": 4
+      }
+    },
+    "INDIV": {
+      "denominator_yes": 2,
+      "desc": {
+        "n": 2,
+        "pct": 100.0
+      },
+      "timeframe": {
+        "n": 2,
+        "pct": 100.0
+      },
+      "access": {
+        "n": 2,
+        "pct": 100.0
+      },
+      "infotypes": {
+        "n": 1,
+        "pct": 50.0
+      },
+      "url": {
+        "n": 0,
+        "pct": 0.0
+      },
+      "all3": {
+        "n": 2,
+        "pct": 100.0
+      },
+      "missing_at_least_one_of_3": {
+        "n": 0,
+        "pct": 0.0
+      },
+      "none_of_3": {
+        "n": 0
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 2
+      },
+      "desc_len_chars": {
+        "median": 93.0,
+        "p10": 93,
+        "p90": 93,
+        "lt50": 0
+      }
+    },
+    "INDUSTRY": {
+      "denominator_yes": 3178,
+      "desc": {
+        "n": 3070,
+        "pct": 96.6
+      },
+      "timeframe": {
+        "n": 1483,
+        "pct": 46.66
+      },
+      "access": {
+        "n": 1650,
+        "pct": 51.92
+      },
+      "infotypes": {
+        "n": 1644,
+        "pct": 51.73
+      },
+      "url": {
+        "n": 2292,
+        "pct": 72.12
+      },
+      "all3": {
+        "n": 1464,
+        "pct": 46.07
+      },
+      "missing_at_least_one_of_3": {
+        "n": 1714,
+        "pct": 53.93
+      },
+      "none_of_3": {
+        "n": 97
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 1464,
+        "110": 11,
+        "101": 179,
+        "100": 1416,
+        "011": 4,
+        "010": 4,
+        "001": 3,
+        "000": 97
+      },
+      "desc_len_chars": {
+        "median": 337.0,
+        "p10": 77,
+        "p90": 526,
+        "lt50": 24
+      }
+    },
+    "NETWORK": {
+      "denominator_yes": 16,
+      "desc": {
+        "n": 16,
+        "pct": 100.0
+      },
+      "timeframe": {
+        "n": 14,
+        "pct": 87.5
+      },
+      "access": {
+        "n": 12,
+        "pct": 75.0
+      },
+      "infotypes": {
+        "n": 14,
+        "pct": 87.5
+      },
+      "url": {
+        "n": 3,
+        "pct": 18.75
+      },
+      "all3": {
+        "n": 12,
+        "pct": 75.0
+      },
+      "missing_at_least_one_of_3": {
+        "n": 4,
+        "pct": 25.0
+      },
+      "none_of_3": {
+        "n": 0
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 12,
+        "110": 2,
+        "100": 2
+      },
+      "desc_len_chars": {
+        "median": 164.0,
+        "p10": 40,
+        "p90": 806,
+        "lt50": 2
+      }
+    },
+    "NIH": {
+      "denominator_yes": 138,
+      "desc": {
+        "n": 138,
+        "pct": 100.0
+      },
+      "timeframe": {
+        "n": 114,
+        "pct": 82.61
+      },
+      "access": {
+        "n": 115,
+        "pct": 83.33
+      },
+      "infotypes": {
+        "n": 98,
+        "pct": 71.01
+      },
+      "url": {
+        "n": 36,
+        "pct": 26.09
+      },
+      "all3": {
+        "n": 113,
+        "pct": 81.88
+      },
+      "missing_at_least_one_of_3": {
+        "n": 25,
+        "pct": 18.12
+      },
+      "none_of_3": {
+        "n": 0
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 113,
+        "110": 1,
+        "101": 2,
+        "100": 22
+      },
+      "desc_len_chars": {
+        "median": 171.0,
+        "p10": 93,
+        "p90": 266,
+        "lt50": 3
+      }
+    },
+    "OTHER": {
+      "denominator_yes": 2496,
+      "desc": {
+        "n": 2346,
+        "pct": 93.99
+      },
+      "timeframe": {
+        "n": 1998,
+        "pct": 80.05
+      },
+      "access": {
+        "n": 1811,
+        "pct": 72.56
+      },
+      "infotypes": {
+        "n": 1877,
+        "pct": 75.2
+      },
+      "url": {
+        "n": 290,
+        "pct": 11.62
+      },
+      "all3": {
+        "n": 1775,
+        "pct": 71.11
+      },
+      "missing_at_least_one_of_3": {
+        "n": 721,
+        "pct": 28.89
+      },
+      "none_of_3": {
+        "n": 118
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 1775,
+        "110": 194,
+        "101": 19,
+        "100": 358,
+        "011": 14,
+        "010": 15,
+        "001": 3,
+        "000": 118
+      },
+      "desc_len_chars": {
+        "median": 191.0,
+        "p10": 64,
+        "p90": 769,
+        "lt50": 138
+      }
+    },
+    "OTHER_GOV": {
+      "denominator_yes": 17,
+      "desc": {
+        "n": 15,
+        "pct": 88.24
+      },
+      "timeframe": {
+        "n": 15,
+        "pct": 88.24
+      },
+      "access": {
+        "n": 14,
+        "pct": 82.35
+      },
+      "infotypes": {
+        "n": 14,
+        "pct": 82.35
+      },
+      "url": {
+        "n": 3,
+        "pct": 17.65
+      },
+      "all3": {
+        "n": 14,
+        "pct": 82.35
+      },
+      "missing_at_least_one_of_3": {
+        "n": 3,
+        "pct": 17.65
+      },
+      "none_of_3": {
+        "n": 1
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 14,
+        "100": 1,
+        "010": 1,
+        "000": 1
+      },
+      "desc_len_chars": {
+        "median": 89,
+        "p10": 14,
+        "p90": 478,
+        "lt50": 3
+      }
+    },
+    "UNKNOWN": {
+      "denominator_yes": 0
+    }
+  },
+  "yes_completeness_by_phase": {
+    "contains_PHASE3": {
+      "denominator_yes": 1421,
+      "desc": {
+        "n": 1390,
+        "pct": 97.82
+      },
+      "timeframe": {
+        "n": 691,
+        "pct": 48.63
+      },
+      "access": {
+        "n": 742,
+        "pct": 52.22
+      },
+      "infotypes": {
+        "n": 736,
+        "pct": 51.79
+      },
+      "url": {
+        "n": 996,
+        "pct": 70.09
+      },
+      "all3": {
+        "n": 676,
+        "pct": 47.57
+      },
+      "missing_at_least_one_of_3": {
+        "n": 745,
+        "pct": 52.43
+      },
+      "none_of_3": {
+        "n": 26
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 676,
+        "110": 11,
+        "101": 61,
+        "100": 642,
+        "011": 4,
+        "001": 1,
+        "000": 26
+      },
+      "desc_len_chars": {
+        "median": 293.5,
+        "p10": 77,
+        "p90": 526,
+        "lt50": 12
+      }
+    },
+    "contains_PHASE2": {
+      "denominator_yes": 1483,
+      "desc": {
+        "n": 1396,
+        "pct": 94.13
+      },
+      "timeframe": {
+        "n": 788,
+        "pct": 53.14
+      },
+      "access": {
+        "n": 818,
+        "pct": 55.16
+      },
+      "infotypes": {
+        "n": 847,
+        "pct": 57.11
+      },
+      "url": {
+        "n": 795,
+        "pct": 53.61
+      },
+      "all3": {
+        "n": 755,
+        "pct": 50.91
+      },
+      "missing_at_least_one_of_3": {
+        "n": 728,
+        "pct": 49.09
+      },
+      "none_of_3": {
+        "n": 74
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 755,
+        "110": 23,
+        "101": 55,
+        "100": 563,
+        "011": 5,
+        "010": 5,
+        "001": 3,
+        "000": 74
+      },
+      "desc_len_chars": {
+        "median": 311.0,
+        "p10": 79,
+        "p90": 571,
+        "lt50": 27
+      }
+    },
+    "NA_only": {
+      "denominator_yes": 2085,
+      "desc": {
+        "n": 1992,
+        "pct": 95.54
+      },
+      "timeframe": {
+        "n": 1672,
+        "pct": 80.19
+      },
+      "access": {
+        "n": 1515,
+        "pct": 72.66
+      },
+      "infotypes": {
+        "n": 1533,
+        "pct": 73.53
+      },
+      "url": {
+        "n": 307,
+        "pct": 14.72
+      },
+      "all3": {
+        "n": 1492,
+        "pct": 71.56
+      },
+      "missing_at_least_one_of_3": {
+        "n": 593,
+        "pct": 28.44
+      },
+      "none_of_3": {
+        "n": 70
+      },
+      "pattern_desc_timeframe_access": {
+        "111": 1492,
+        "110": 159,
+        "101": 12,
+        "100": 329,
+        "011": 9,
+        "010": 12,
+        "001": 2,
+        "000": 70
+      },
+      "desc_len_chars": {
+        "median": 206.5,
+        "p10": 64,
+        "p90": 740,
+        "lt50": 113
+      }
+    }
+  },
+  "undecided_detail": {
+    "denominator": 1219,
+    "n_desc": 215,
+    "desc_pct": 17.64,
+    "desc_len_median": 125,
+    "any_other_field_n": 215
+  },
+  "no_detail": {
+    "denominator": 13598,
+    "n_desc": 1889,
+    "desc_pct": 13.89,
+    "desc_len_median": 123,
+    "any_other_field_n": 1889
+  },
+  "attack_desc_only_prose_rescue": {
+    "desc_only_n": 1824,
+    "time_terms_n": 255,
+    "access_terms_n": 1223,
+    "both_terms_n": 203,
+    "neither_terms_n": 549,
+    "note": "crude regex; terms present != adequate specification; URL targets not followed"
+  },
+  "attack_survivorship": {
+    "all_completed_firstpost_ge2016_counts": {
+      "TOTAL": 141391,
+      "YES": 19535,
+      "NO": 75890,
+      "UNDECIDED": 13303,
+      "ABSENT_derived": 32663
+    },
+    "completed_no_results_derived": {
+      "YES": 13557,
+      "NO": 62292,
+      "UNDECIDED": 12084,
+      "ABSENT": 26952,
+      "TOTAL": 114885,
+      "absent_pct": 23.46,
+      "undecided_pct": 10.52,
+      "unresolved_pct": 33.98
+    },
+    "note": "count subtraction; ABSENT derived as total minus YES/NO/UNDECIDED count probes"
+  },
+  "handcheck": {
+    "seed": 20261230,
+    "n": 40,
+    "concordant": 40
+  },
+  "kill_evaluation": {
+    "K2_overall_unresolved_pct": 26.15,
+    "K2_start19_unresolved_pct": 20.37,
+    "K3_yes_all3_pct": 57.9,
+    "K3_yes_all3_start19_pct": 61.95,
+    "K4_pagination_ok": true,
+    "K5_blank_with_fields_pct_of_absent": 0.0,
+    "K5_handcheck_concordance": "40/40",
+    "K6_updated_ge_1y_after_results_unresolved_pct": 28.97,
+    "K6_note": "original K6 (>=results date) is vacuous; stricter >=365d version reported",
+    "K7_results_ge_3y_unresolved_pct": 30.32
+  }
+}

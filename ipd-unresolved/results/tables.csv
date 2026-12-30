@@ -1,0 +1,37 @@
+section,stratum,denominator,YES,NO,ABSENT,UNDECIDED,absent_pct,undecided_pct,unresolved_n_labelled_sum,unresolved_pct_labelled_sum,yes_pct
+overall,all,26506,5978,13598,5711,1219,21.55,4.6,6930,26.15,22.55
+subset,StartDate>=2019-01-01 (descriptive proxy clock only),14986,4055,7878,2568,485,17.14,3.24,3053,20.37,27.06
+subset,StartDate<2019-01-01 or missing,11520,1923,5720,3143,734,27.28,6.37,3877,33.65,16.69
+subset,StudyFirstPostDate>=2019,14614,3929,7721,2513,451,17.2,3.09,2964,20.28,26.89
+subset,ResultsFirstPostDate <= 2025-12-30 (>=1y before snapshot),22456,4915,11505,5003,1033,22.28,4.6,6036,26.88,21.89
+subset,ResultsFirstPostDate <= 2023-12-31 (>=3y before snapshot),13092,2637,6486,3256,713,24.87,5.45,3969,30.32,20.14
+subset,LastUpdatePostDate>=ResultsFirstPostDate+365d,3255,1038,1274,803,140,24.67,4.3,943,28.97,31.89
+by_firstpost_era,2016-2018,11892,2049,5877,3198,768,26.89,6.46,3966,33.35,17.23
+by_firstpost_era,2019-2021,9653,2640,5075,1640,298,16.99,3.09,1938,20.08,27.35
+by_firstpost_era,2022+,4961,1289,2646,873,153,17.6,3.08,1026,20.68,25.98
+by_start_era,2016-2018,10438,1811,5155,2825,647,27.06,6.2,3472,33.26,17.35
+by_start_era,2019-2021,9734,2656,5097,1668,313,17.14,3.22,1981,20.35,27.29
+by_start_era,2022+,5252,1399,2781,900,172,17.14,3.27,1072,20.41,26.64
+by_start_era,pre2016,1082,112,565,318,87,29.39,8.04,405,37.43,10.35
+by_sponsor_class,FED,568,131,404,21,12,3.7,2.11,33,5.81,23.06
+by_sponsor_class,INDIV,14,2,9,2,1,14.29,7.14,3,21.43,14.29
+by_sponsor_class,INDUSTRY,11137,3178,4780,2737,442,24.58,3.97,3179,28.54,28.54
+by_sponsor_class,NETWORK,101,16,31,49,5,48.51,4.95,54,53.47,15.84
+by_sponsor_class,NIH,453,138,73,224,18,49.45,3.97,242,53.42,30.46
+by_sponsor_class,OTHER,14140,2496,8246,2663,735,18.83,5.2,3398,24.03,17.65
+by_sponsor_class,OTHER_GOV,91,17,54,14,6,15.38,6.59,20,21.98,18.68
+by_sponsor_class,UNKNOWN,2,0,1,1,0,50.0,0.0,1,50.0,0.0
+by_sponsor_start19,FED,312,85,215,9,3,2.88,0.96,12,3.85,27.24
+by_sponsor_start19,INDIV,3,1,2,0,0,0.0,0.0,0,0.0,33.33
+by_sponsor_start19,INDUSTRY,6078,2026,2763,1126,163,18.53,2.68,1289,21.21,33.33
+by_sponsor_start19,NETWORK,47,12,12,20,3,42.55,6.38,23,48.94,25.53
+by_sponsor_start19,NIH,234,91,39,96,8,41.03,3.42,104,44.44,38.89
+by_sponsor_start19,OTHER,8262,1832,4821,1303,306,15.77,3.7,1609,19.47,22.17
+by_sponsor_start19,OTHER_GOV,49,8,26,13,2,26.53,4.08,15,30.61,16.33
+by_sponsor_start19,UNKNOWN,1,0,0,1,0,100.0,0.0,1,100.0,0.0
+by_phase_nonexclusive,contains_PHASE3,3878,1421,1334,931,192,24.01,4.95,1123,28.96,36.64
+by_phase_nonexclusive,contains_PHASE4,2234,498,1204,409,123,18.31,5.51,532,23.81,22.29
+by_phase_nonexclusive,contains_PHASE2,6472,1483,2955,1700,334,26.27,5.16,2034,31.43,22.91
+by_phase_nonexclusive,contains_PHASE1_or_EARLY,3638,751,1838,898,151,24.68,4.15,1049,28.83,20.64
+by_phase_nonexclusive,NA_only,11621,2085,6915,2108,513,18.14,4.41,2621,22.55,17.94
+by_phase_nonexclusive,no_phase_listed,93,6,52,33,2,35.48,2.15,35,37.63,6.45

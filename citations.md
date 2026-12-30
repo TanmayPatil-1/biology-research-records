@@ -751,3 +751,18 @@ Patil, T. (2026). "Sensitized to at least one allergen" depends on how many alle
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ada-2027-sglt2-at-risk}
 }
 ```
+
+### `ipd-unresolved` — Preliminary
+
+> Patil, T. (2026). After completion and posted results, many trials still have no resolved IPD-sharing statement on record [Preliminary, not peer-reviewed; AI-assisted] (`ipd-unresolved/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Quote ABSENT 5,711/26,506 (21.5%) and UNDECIDED 1,219/26,506 (4.6%) separately; YES all-3 57.9% with 75.9% all-3-or-URL sensitivity; not non-compliance, refusal, or actual sharing.
+
+```bibtex
+@misc{patil2026_ipd_unresolved,
+  author = {Patil, Tanmay},
+  title = {After completion and posted results, many trials still have no resolved IPD-sharing statement on record [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ipd-unresolved/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Quote ABSENT 5,711/26,506 (21.5 percent) and UNDECIDED 1,219/26,506 (4.6 percent) separately; YES all-3 57.9 percent with 75.9 percent all-3-or-URL sensitivity; not non-compliance, refusal, or actual sharing.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ipd-unresolved}
+}
+```

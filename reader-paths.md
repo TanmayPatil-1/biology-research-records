@@ -570,3 +570,5 @@ public datasets and registries, not clinical guidance.
 - [rdw-cutoff-transport](rdw-cutoff-transport/) — Preliminary. Claimed RDW>12.7% AUC 0.86 fails: origin AUC 0.633 sens 56.4% spec 64.7%; modern AUC 0.600 sens 91.8% spec 12.8% flagged 87.8%.
 
 - [ada-2027-sglt2-at-risk](./ada-2027-sglt2-at-risk/) — Paths 2, 4 — Preliminary
+
+- [`ipd-unresolved`](ipd-unresolved/) (Preliminary): registry IPD-sharing statements after results — ABSENT/UNDECIDED split, field-presence completeness with URL sensitivity.
