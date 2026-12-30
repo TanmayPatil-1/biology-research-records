@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 60 records (16 Settled, 44 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 61 records (16 Settled, 45 Preliminary)](README.md)
 
 Version v0.16.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Fifty-six research records by Tanmay Patil (16 Settled, 44 Preliminary; Settled is not peer review), made with
+Fifty-six research records by Tanmay Patil (16 Settled, 45 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 44 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 45 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 57 records appear in at least one path (16 Settled, 44 Preliminary; Settled is not peer review). None is peer-reviewed
+All 57 records appear in at least one path (16 Settled, 45 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -547,7 +547,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 44 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 45 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -610,3 +610,5 @@ public datasets and registries, not clinical guidance.
 - [`supplement-assigned-labels`](supplement-assigned-labels/) (Preliminary): Preliminary. Supplement-only denominator; reasonable/default 28.9% of users, no-match 4.1%; nutrient shares and UL dependence with qualifiers; report share replicates NCHS whitepaper.
 
 - [`hrsa-presence-capacity`](hrsa-presence-capacity/) (Preliminary): Preliminary. Full-tier definition used for both site share and 135 thin CHR counties; UDS 2024 volume disclosed with UDS 2025 now public; no disparity claim.
+
+- [`isp-ecg-renumbering`](isp-ecg-renumbering/) (Preliminary): 432/475 (90.9%) renumbered under same split+file_name, 475/475 exact v1 match; undocumented in version descriptions, latest-version currency unresolved; CC BY-ND aggregates only.

@@ -31,7 +31,7 @@ message: >-
 title: "Biology Research Records [16 Settled, 41 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  56 digital research records (55 analyses and one
+  56 digital research records (60 analyses and one
   synthesis, draw-time-labels; 16 Settled, 41 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
@@ -497,3 +497,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/bariatric-payer-discordance"
     abstract: "Preliminary, December 30, 2026, version v0.16.0. Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation."
+  - type: generic
+    title: "ISP ECG delineation dataset: record renumbering between Zenodo v1 and v2, undocumented in the version descriptions (isp-ecg-renumbering/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/isp-ecg-renumbering"
+    abstract: "Preliminary, December 30, 2026. 432/475 (90.9%) renumbered under same split+file_name, 475/475 exact v1 match; undocumented in version descriptions, latest-version currency unresolved; CC BY-ND aggregates only."

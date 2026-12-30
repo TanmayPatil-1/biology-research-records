@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 60 records (16 Settled, 44 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 61 records (16 Settled, 45 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 57 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 41 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 44 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 45 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -410,7 +410,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 44 Preliminary; Settled is not
+carry their own status (16 Settled, 45 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -466,3 +466,5 @@ record — not this synthesis — for any specific figure.
 - **[brugada-label-revision](brugada-label-revision/)** — Preliminary. 86/287 (30.0%) v1 controls are v2 cases on byte-identical recordings (363 records, 359 unique waveforms); depositors announced the revision, joined crosstab is the addition. Not diagnostic error/accuracy.
 
 - **[nhsn-reporting-regimes](nhsn-reporting-regimes/)** — Preliminary. NHSN per-100k headline divides reporting-only admissions by full population; voluntary median reporting 34.3%, Nov 2024 headline ×3.1 (4-week medians) while per-hospital admissions fell. CDC-flagged caveat quantified, rescale is a scenario not a correction.
+
+- [`isp-ecg-renumbering`](isp-ecg-renumbering/) (Preliminary): 432/475 (90.9%) renumbered under same split+file_name, 475/475 exact v1 match; undocumented in version descriptions, latest-version currency unresolved; CC BY-ND aggregates only.

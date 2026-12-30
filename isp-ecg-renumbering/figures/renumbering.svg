@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" role="img" aria-label="Bar chart: of 475 v2 records, 432 (90.9 percent) have a different waveform under the same split and file name as v1; 43 (9.1 percent) keep identity.">
+<rect width="640" height="180" fill="white"/>
+<text x="20" y="30" font-family="sans-serif" font-size="16">Same split+file_name, v1 vs v2 (n=475)</text>
+<rect x="20" y="55" width="545" height="34" fill="#b03a2e"/>
+<text x="25" y="77" font-family="sans-serif" font-size="14" fill="white">Different waveform: 432 (90.9%)</text>
+<rect x="20" y="105" width="54" height="34" fill="#2e6fb0"/>
+<text x="84" y="127" font-family="sans-serif" font-size="14">Identity kept: 43 (9.1%)</text>
+</svg>

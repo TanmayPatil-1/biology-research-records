@@ -1,0 +1,33 @@
+{
+  "added": 0,
+  "age_changed_same_id": 422,
+  "different_waveform_same_id": 432,
+  "different_waveform_share": 0.9095,
+  "dropped": 24,
+  "exact_v1_match": 475,
+  "hea_changed_same_id": 432,
+  "id_offset_17_count": 110,
+  "id_offset_range": [
+    0,
+    19
+  ],
+  "identity_kept": 43,
+  "record": "isp-ecg-renumbering",
+  "sex_changed_same_id": 210,
+  "sources": [
+    "https://zenodo.org/api/records/11472366",
+    "https://zenodo.org/api/records/14679837"
+  ],
+  "status": "Preliminary",
+  "target_changed_same_id": 432,
+  "unique_age_sex_target_v1": 499,
+  "unique_age_sex_target_v2": 475,
+  "unique_dat_hashes_v1": 499,
+  "unique_dat_hashes_v2": 475,
+  "v1_records": 499,
+  "v1_test": 77,
+  "v1_train": 422,
+  "v2_records": 475,
+  "v2_test": 72,
+  "v2_train": 403
+}
