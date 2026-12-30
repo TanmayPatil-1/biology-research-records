@@ -1,0 +1,26 @@
+{
+ "primary_cycle": "NHANES Aug 2021-Aug 2023",
+ "n_adults_measured_bmi": 6235,
+ "pop_M": 250.4,
+ "design_df": 15,
+ "tcrit": 2.131,
+ "osa_asked_2021_2023": false,
+ "cap_nonmissing_n": 5833,
+ "cap_nonmissing_share_of_adults_pct": 94.2,
+ "pooled_cycles": "2017-Mar 2020 pre-pandemic (WTMECPRP x3.2/5.2) + 2021-23 (WTMEC2YR x2/5.2), strata cycle-unique",
+ "pooled_n": 15025,
+ "pooled_design_df": 40,
+ "prepandemic_n": 8790,
+ "prepandemic_design_df": 25,
+ "headline_medium_insured_discordant_M": 33.26,
+ "headline_medium_insured_recommend_tier_M": 20.64,
+ "headline_medium_insured_consider_tier_M": 12.63,
+ "medicare_discordant_M": 12.15,
+ "medicare_template_eligible_M": 8.73,
+ "uninsured_discordant_M": 5.74,
+ "unknown_payer_discordant_M": 0.92,
+ "python_packages": {
+  "pandas": "2.1.4",
+  "numpy": "1.26.4"
+ }
+}

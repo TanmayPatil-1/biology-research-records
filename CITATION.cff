@@ -1,5 +1,5 @@
 # CITATION.cff for Biology Research Records (16 Settled, 41 Preliminary).
-# Version v0.15.0, date-released 2026-12-30 (first released
+# Version v0.16.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -45,7 +45,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.15.0"
+version: "v0.16.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -481,3 +481,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/mandated-excipient-warnings"
     abstract: "Preliminary, December 30, 2026, version v0.15.0. Tartrazine SPL-genuine absence 17/110 (15.5%, 13 sets); sulfite route-present 6/245 (2.4%); phenylalanine absent anywhere 2/171 (1.2%). Label documents, not drugs; SPL absence is not proof of regulatory error. No priority claim."
+  - type: generic
+    title: "Bariatric surgery guideline-vs-payer-template discordance by payer among insured US adults, NHANES 2021-23 (Preliminary): 33.3M insured adults met ASMBS 2022 criteria but not their payer-template rule - 20.6M in the ASMBS recommend tier and 12.6M in the consider tier, medium comorbidity definition; discordant-with-template is not a denial and not a recommendation for surgery (bariatric-payer-discordance/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/bariatric-payer-discordance"
+    abstract: "Preliminary, December 30, 2026, version v0.16.0. Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation."

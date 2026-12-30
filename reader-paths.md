@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 58 records (16 Settled, 42 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 59 records (16 Settled, 43 Preliminary)](README.md)
 
-Version v0.15.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.16.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Fifty-six research records by Tanmay Patil (16 Settled, 42 Preliminary; Settled is not peer review), made with
+Fifty-six research records by Tanmay Patil (16 Settled, 43 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 42 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 43 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 57 records appear in at least one path (16 Settled, 42 Preliminary; Settled is not peer review). None is peer-reviewed
+All 57 records appear in at least one path (16 Settled, 43 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -531,6 +531,8 @@ background.
 
 - [fibroscan-wand-mix](./fibroscan-wand-mix/) — Path 4 — Preliminary
 
+- [bariatric-payer-discordance](./bariatric-payer-discordance/) — Preliminary
+
 ## Before you quote anything
 
 16 records are Settled and 41 are Preliminary, not peer-reviewed, and not
@@ -545,7 +547,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 42 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 43 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.

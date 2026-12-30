@@ -1,0 +1,12 @@
+cell,pop_M,pop_se_M,pop_ci_lo_M,pop_ci_hi_M,pop_n,asmbs_any_medium_M,asmbs_any_medium_se_M,asmbs_any_medium_ci_lo_M,asmbs_any_medium_ci_hi_M,asmbs_any_medium_n,discordant_medium_M,discordant_medium_se_M,discordant_medium_ci_lo_M,discordant_medium_ci_hi_M,discordant_medium_n,discordant_share_pct,discordant_share_ci_lo_pct,discordant_share_ci_hi_pct,discordant_share_n_num,discordant_share_n_den
+pooled_insured_known_payer,215.45,7.89,199.51,231.39,12929,64.16,2.24,59.63,68.7,4098.0,33.52,1.32,30.86,36.18,2128,52.2,49.7,54.8,2128.0,4098.0
+pooled_medicare,55.96,2.57,50.77,61.14,4399,19.8,1.11,17.57,22.04,1610.0,11.17,0.71,9.73,12.61,901,56.4,52.7,60.1,901.0,1610.0
+pooled_nonmedicare_age65plus,3.54,0.4,2.73,4.36,341,1.35,0.23,0.89,1.81,111.0,0.87,0.18,0.51,1.22,73,64.3,48.6,80.0,73.0,111.0
+pooled_medicare_under65,8.35,0.63,7.07,9.64,670,3.87,0.39,3.09,4.65,335.0,2.03,0.2,1.63,2.43,168,52.5,45.5,59.5,168.0,335.0
+pooled_other_gov_military,10.2,0.79,8.59,11.8,590,2.84,0.33,2.17,3.51,175.0,1.72,0.25,1.2,2.23,104,60.5,49.5,71.5,104.0,175.0
+pooled_asian_bmi27.5_34.9_medicare,1.99,0.33,1.31,2.66,226,,,,,,0.36,0.09,0.18,0.54,39,,,,,
+pooled_asian_bmi27.5_34.9_medicaid_chip_state,2.19,0.41,1.36,3.02,206,,,,,,0.75,0.18,0.38,1.12,71,,,,,
+pooled_asian_bmi27.5_34.9_commercial,8.9,1.35,6.18,11.62,802,,,,,,2.36,0.44,1.47,3.24,214,,,,,
+pooled_asian_bmi27.5_34.9_other_gov_military,0.57,0.13,0.29,0.84,47,,,,,,0.22,0.07,0.08,0.36,17,,,,,
+pooled_asian_bmi27.5_34.9_uninsured,1.11,0.17,0.78,1.45,125,,,,,,0.23,0.07,0.09,0.38,26,,,,,
+pooled_asian_bmi27.5_34.9_unknown,0.14,0.05,0.04,0.24,13,,,,,,0.02,0.02,-0.01,0.06,3,,,,,
