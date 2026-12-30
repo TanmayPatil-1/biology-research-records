@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 154 records (16 Settled, 138 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 155 records (16 Settled, 139 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 154 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 138 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 155 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 139 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 138 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 139 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -476,7 +476,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 138 Preliminary; Settled is not
+carry their own status (16 Settled, 139 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -486,12 +486,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 138 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 139 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.99.0. Guide page (records cited are 16 Settled, 138 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.100.0. Guide page (records cited are 16 Settled, 139 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -653,3 +653,5 @@ record — not this synthesis — for any specific figure.
 - **[minoxidil-spl-citation-mismatch](minoxidil-spl-citation-mismatch/)** — Preliminary. Preliminary, AI-assisted, not peer reviewed: among 231 OTC minoxidil SPL documents effective 2024-2026 (openFDA vintage 2026-12-29), 38 lack the entire cardiac stop-use cluster (0/38 on every phrase, DailyMed rescue 0/38); headline intersection is 15 active-listed documents citing a monograph/505G(a)(3) basis that does not cover minoxidil (M016 9 + 505G(a)(3) 6 + M032 0, of 42 active monograph/505G-cited), plus 7 ANDA-cited and 4 no-application-number active residue documents. Documents not products/cartons/patients, cartons unchecked, listed does not mean shipped, absence is not noncompliance, no per-product unapproved assertion; never quote 142/149 vs 28/55 bare (indication-mix manufacture).
 
 - **[michigan-prenatal-syphilis-repeat-screen](michigan-prenatal-syphilis-repeat-screen/)** — Preliminary. Preliminary, AI-assisted, not peer reviewed: in Michigan Medicaid deliveries, early-third-window (93-30 days pre-delivery, proxy not statutory concordance) syphilis screening rose 37.1% (2017) to 53.7% (2023) and both-window screening 30.1% to 45.0%, about the size of the US commercial multiple-test rise 28.8% to 43.9% (2017-2021, different definitions/payer, do not pool); about 5.1k more 2023 deliveries had an early-third screen than at 2017 rates (descriptive, deliveries not tests, not law-attributable), 46.3% still had none, gains smallest in Wayne County, early/ever screening fell, and statewide congenital syphilis showed no consistent reduction vs synthetic control 2020-2023 (+1.3% main model p=0.64; augmented log +19.2% p=0.02). Medicaid-only process joined ecologically to statewide outcome; treatment unmeasured; no CS cases averted shown.
+
+- **[fluoroquinolone-aortic-warning-lag](fluoroquinolone-aortic-warning-lag/)** — Preliminary. Preliminary, AI-assisted, not peer reviewed: eight years after FDA's 2018-12-20 Drug Safety Communication requiring an aortic aneurysm/dissection warning for systemic (oral/intravenous) fluoroquinolones, 215/252 systemic SPL documents carry it in warning fields (effective-2026 documents 114/120; any-section companion 217/252 and 115/120), and 39/41 applications (any-listed) have at least one document carrying it — the 2 all-absent applications are ANDA208682 moxifloxacin tablets (3/3 documents absent) and ANDA076126 ciprofloxacin tablets (15/15 absent; combined 18/18, DailyMed full-text rescue 0/18 for the pair), both with active finished-product listings (listed is not shipped). Documents are not cartons/prescriptions/patients, absence is not proven per-holder noncompliance, all 6 effective-2026 absent documents are not flagged original-packager; never quote the all-routes pooled count bare (ophthalmic/otic excluded by design) or the exact-phrase alias trap.

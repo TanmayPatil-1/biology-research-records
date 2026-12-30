@@ -1,0 +1,120 @@
+{
+  "additional_residue": [
+    "NDA205572 moxifloxacin intravenous: Hp Halden Pharma labeler document effective 2024-07-17 absent while the Fresenius Kabi document under the same NDA is present (stale labeler version).",
+    "ANDA202801 levofloxacin: one document effective 2026-04-13 lacks the warning in warning fields (aortic bullet in patient-counseling text only, no Medication Guide warning); other documents under the application carry it in warning fields."
+  ],
+  "anchor": "FDA Drug Safety Communication 2018-12-20 requiring the aortic aneurysm/dissection risk in prescribing information and patient Medication Guide for all fluoroquinolones administered orally or intravenously",
+  "any_section_companion": {
+    "eff_2026": [
+      115,
+      120
+    ],
+    "note": "Warning terms anywhere in the SPL (not only warning fields): 217/252 systemic, 115/120 effective 2026. The extra eff2026 document (ANDA202801, eff 2026-04-13) carries the aortic bullet in patient-counseling text only, with no Medication Guide warning \u2014 partial, not full, harmonization. Headline estimand remains warning fields.",
+    "systemic": [
+      217,
+      252
+    ]
+  },
+  "applications_systemic": {
+    "all_absent": [
+      "ANDA208682",
+      "ANDA076126"
+    ],
+    "all_absent_detail": {
+      "ANDA076126": "ciprofloxacin tablets; 15/15 documents absent (original Carlsbad Technology document effective 2025-02-05; repackager documents effective 2026-10 and 2026-11 included)",
+      "ANDA208682": "moxifloxacin hydrochloride tablets 400 mg; 3/3 documents absent (original document effective 2019-04-20; repackager documents effective 2026-09-04 and 2026-10-15)"
+    },
+    "any_present": 39,
+    "latest_document_present": 38,
+    "note": "Any-listed application numbers (39/41 any-present; latest document per application 38/41 present). First-listed assignment gives 37/39 and 36/39 latest; all-absent set identical.",
+    "total": 41
+  },
+  "by_molecule_systemic": {
+    "CIPROFLOXACIN": [
+      115,
+      139
+    ],
+    "DELAFLOXACIN": [
+      1,
+      1
+    ],
+    "GEMIFLOXACIN": [
+      0,
+      0
+    ],
+    "LEVOFLOXACIN": [
+      72,
+      81
+    ],
+    "MOXIFLOXACIN": [
+      25,
+      29
+    ],
+    "OFLOXACIN": [
+      2,
+      2
+    ]
+  },
+  "census_date": "2026-12-30",
+  "dailymed_rescue": {
+    "checked_latest_absent_lines": 3,
+    "lines": [
+      "ANDA208682",
+      "ANDA076126",
+      "NDA205572 (Hp Halden Pharma labeler document)"
+    ],
+    "rescued": 0,
+    "term_counts_each_line": [
+      0,
+      0,
+      0
+    ],
+    "terms": [
+      "aortic",
+      "aneurysm",
+      "dissection"
+    ]
+  },
+  "eff_2026": {
+    "absent_documents": 6,
+    "present": 114,
+    "total": 120
+  },
+  "eff_ge_2025": {
+    "present": 167,
+    "total": 182
+  },
+  "estimand": "Aortic-aneurysm warning present in current SPL warning fields (boxed_warning / warnings_and_cautions / warnings / contraindications), matched as 'aneurysm' or a word beginning 'aort'; systemic (oral/intravenous) fluoroquinolone label documents in the openFDA substance frame (ciprofloxacin, levofloxacin, moxifloxacin, ofloxacin, gemifloxacin, delafloxacin). Ophthalmic and otic labels excluded by design.",
+  "listing_status": "Active finished-product NDC listings with no marketing-end date: ANDA076126 18/18 products (7/18 listing records expire 2026-12-31), ANDA208682 3/3 (expire 2027-12-31); combined 21/21. Listed is not shipped: market share and dispensing volume are unknown.",
+  "non_original_eff2026": {
+    "note": "Not flagged original-packager in openFDA (flag is true-or-absent); includes repackager/labeler documents, not proof of repackager status per document.",
+    "present": 101,
+    "total": 107
+  },
+  "openfda_vintage": "2026-12-29",
+  "original_packager_flag_eff2026": {
+    "present": 13,
+    "total": 13
+  },
+  "qualifiers": "Documents are not cartons, prescriptions, or patients. A product listed in the NDC Directory is not proof it was shipped or dispensed. Absence of the warning from an SPL is not, by itself, proof of noncompliance. The all-routes substance-frame count must never be quoted without the route qualifier.",
+  "record": "fluoroquinolone-aortic-warning-lag",
+  "status": "Preliminary",
+  "substance_frame": {
+    "note": "All routes pooled; never quote bare. Ophthalmic (0/97 present) and otic (0/58 present) labels are outside the 2018 oral/IV action and are excluded from every systemic count below.",
+    "present": 215,
+    "total": 407
+  },
+  "systemic_oral_iv": {
+    "intravenous": [
+      18,
+      19
+    ],
+    "oral": [
+      198,
+      234
+    ],
+    "present": 215,
+    "route_note": "Any-listed route: oral 198/234, intravenous 18/19; one dual-route (oral+IV) present document is counted in both, so route rows sum to 253 documents / 216 present vs systemic 215/252.",
+    "total": 252
+  }
+}
