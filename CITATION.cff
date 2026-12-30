@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 84 Preliminary).
-# Version v0.46.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 85 Preliminary).
+# Version v0.47.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 84 are Preliminary (single-reading-abi
+  16 records are Settled and 85 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 84 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 85 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  100 digital research records (99 analyses and one synthesis, draw-time-labels; 16 Settled, 84 Preliminary) by Tanmay
+  101 digital research records (100 analyses and one synthesis, draw-time-labels; 16 Settled, 85 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 100 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 101 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.46.0"
+version: "v0.47.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -817,3 +817,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/brfss-fmd-threshold"
     abstract: "Preliminary, December 30, 2026, version v0.46.0. BRFSS pooled 2022-2024 (n=1,286,331 valid MENTHLTH; replication 2011-2024, n=6,127,447; design-weighted, Taylor SEs): frequent mental distress (>=14 mentally unhealthy days/30) is mostly three answers - {15, 20, 30} = 83.10% of survey-weighted FMD (SE 0.19pp), exactly 30 = 43.26% (SE 0.25); the 14-day cutoff sits in a valley (p14 0.81% vs p15 3.78%), so 14-vs-15 stability is largely mechanical (5.2% relative). Disparity headlines swing with threshold, direction flipping by grouping (crude ratios): education 1.37 (>=6d) to 2.48 (=30d), swing 1.80; income 2.50 to 5.53, swing 2.21 [2.03-2.40] conditional on reporting income (~1 in 5 no valid income group); age swing 0.61x opposite; sex 0.95x near-flat; swing partly algebra, sign flip is the finding. Heaping and the >=6 cutoff are prior art, credited; exactly-30 may be a real ceiling, no cutoff is the true one - report >=6/>=14/=30 side by side. Survey indicator, not a diagnosis. Preliminary, AI-assisted, not peer-reviewed, no priority claim. Adjacent: lung-screening-heaping, long-covid-harmonization (Preliminary; status does not transfer)."
+  - type: generic
+    title: "Diet/activity counselling risk-factor pool, documented vs measured: 48.5% documented vs 83.2% measured among 221.27M complete-case adults (NHANES 2021-23), crossed with a 26-document payer census (diet-activity-documented-measured/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/diet-activity-documented-measured"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.47.0. Also: Complete-case denominator on every millions figure; documents are not covered lives; brief counselling not claimed gated."
