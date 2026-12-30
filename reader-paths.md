@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 112 records (16 Settled, 96 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 113 records (16 Settled, 97 Preliminary)](README.md)
 
 Version v0.57.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-112 research records by Tanmay Patil (16 Settled, 96 Preliminary; Settled is not peer review), made with
+113 research records by Tanmay Patil (16 Settled, 97 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 96 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 97 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 96 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 97 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -591,7 +591,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 96 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 97 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -722,3 +722,5 @@ public datasets and registries, not clinical guidance.
 - [polysorbate-vaccine-own-naming](polysorbate-vaccine-own-naming/) — Preliminary. In a DailyMed name-search frame of 57 original-packager US vaccine label documents (54 brands; documents, not doses or patients), the 25 polysorbate-containing documents never name polysorbate in Contraindications/Warnings/Precautions (0/25) - but 22/25 carry generic any-component allergy language in those sections and 22/25 state the polysorbate amount elsewhere, while yeast (5/25) and neomycin (4/25) are own-named in the same sections. Against EU zero-threshold parenteral policy text (2024 annex entry, phased implementation) this is a naming-placement asymmetry only: no US own-naming mandate found (search-bounded; 21 CFR 610.61 can be met via the enclosed circular), so it is not noncompliance. No allergist adjudication has been done.
 
 - [`epa-sdwis-join-multiplicity`](epa-sdwis-join-multiplicity/) (Preliminary): Preliminary. 15,550,611 rows vs 5,417,898 unique violations, naive 2.87x; blank-ID enforcement-only rows 1,005,694; state factors 1.18-5.25x. Join artifact, not EPA miscounting. Independent rerun exact.
+
+- [`wuenic-mcv-dropout`](wuenic-mcv-dropout/) (Preliminary): Preliminary. MCV2>MCV1 in 212/1,771 country-years (12.0%, 6.0% of births), 27.6% where MCV2 scheduled age 6+. Artifact, not coverage error; Peck/Yilmaz own mechanism. Independent rerun exact.

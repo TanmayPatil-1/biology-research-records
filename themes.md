@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 112 records (16 Settled, 96 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 113 records (16 Settled, 97 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 112 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 95 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 113 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 95 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 96 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 97 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -333,6 +333,8 @@ record and the underlying trial are not the same thing.
 
 - [`epa-sdwis-join-multiplicity`](epa-sdwis-join-multiplicity/) (Preliminary): counting rows in EPA's SDWIS violation×enforcement file overstates unique violations 2.87× (2026Q3), unevenly by state/type/era; join artifact, not EPA miscounting.
 
+- [`wuenic-mcv-dropout`](wuenic-mcv-dropout/) (Preliminary): same-year MCV1-MCV2 dropout is negative in 12.0% of WUENIC country-years (27.6% where MCV2 scheduled ≥6y, 6.0% of births); schedule-age artifact, not coverage error.
+
 **What this does not prove.** It does not prove rule-breaking,
 noncompliance, or that follow-up never happened outside the registry.
 [`deadline-bunching-on-time-invisible`](deadline-bunching-on-time-invisible/) is about submission timing;
@@ -460,7 +462,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 96 Preliminary; Settled is not
+carry their own status (16 Settled, 97 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.

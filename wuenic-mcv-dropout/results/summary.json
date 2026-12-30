@@ -1,0 +1,364 @@
+{
+  "2015-2024": {
+    "n": 1771,
+    "countries": 191,
+    "negative": 212,
+    "negative_pct": 11.97,
+    "negative_wilson95": [
+      10.5,
+      13.6
+    ],
+    "countries_ever_negative": 66,
+    "median_same_year_gap_pp": 4.0,
+    "mean_same_year_gap_pp": 8.36,
+    "most_negative": {
+      "country": "MNE",
+      "year": 2021,
+      "sched_age": 6,
+      "mcv1": 18.0,
+      "mcv2": 79.0,
+      "same": -61.0,
+      "lag": -32.0,
+      "births": 7063.0989
+    },
+    "lag_n": 1771,
+    "lag_negative_pct": 11.91,
+    "sign_flip_pct": 13.72,
+    "mean_abs_same_vs_lag_pp": 3.74,
+    "birth_weighted": {
+      "n_with_weight": 1751,
+      "weight_coverage_pct": 98.9,
+      "negative_share_of_births_pct": 5.99,
+      "mean_gap_raw_pp": 10.51,
+      "mean_gap_truncated_pp": 10.69
+    }
+  },
+  "2015-2025": {
+    "n": 1964,
+    "countries": 193,
+    "negative": 238,
+    "negative_pct": 12.12,
+    "negative_wilson95": [
+      10.7,
+      13.6
+    ],
+    "countries_ever_negative": 70,
+    "median_same_year_gap_pp": 4.0,
+    "mean_same_year_gap_pp": 8.22,
+    "most_negative": {
+      "country": "MNE",
+      "year": 2021,
+      "sched_age": 6,
+      "mcv1": 18.0,
+      "mcv2": 79.0,
+      "same": -61.0,
+      "lag": -32.0,
+      "births": 7063.0989
+    },
+    "lag_n": 1964,
+    "lag_negative_pct": 11.86,
+    "sign_flip_pct": 13.59,
+    "mean_abs_same_vs_lag_pp": 3.69,
+    "birth_weighted": {
+      "n_with_weight": 1751,
+      "weight_coverage_pct": 89.2,
+      "negative_share_of_births_pct": 5.99,
+      "mean_gap_raw_pp": 10.51,
+      "mean_gap_truncated_pp": 10.69
+    }
+  },
+  "2000-2024": {
+    "n": 3444,
+    "countries": 191,
+    "negative": 527,
+    "negative_pct": 15.3,
+    "negative_wilson95": [
+      14.1,
+      16.5
+    ],
+    "countries_ever_negative": 101,
+    "median_same_year_gap_pp": 4.0,
+    "mean_same_year_gap_pp": 7.93,
+    "most_negative": {
+      "country": "MNE",
+      "year": 2021,
+      "sched_age": 6,
+      "mcv1": 18.0,
+      "mcv2": 79.0,
+      "same": -61.0,
+      "lag": -32.0,
+      "births": 7063.0989
+    },
+    "lag_n": 3427,
+    "lag_negative_pct": 19.0,
+    "sign_flip_pct": 16.92,
+    "mean_abs_same_vs_lag_pp": 3.71,
+    "birth_weighted": {
+      "n_with_weight": 3394,
+      "weight_coverage_pct": 98.5,
+      "negative_share_of_births_pct": 7.1,
+      "mean_gap_raw_pp": 11.92,
+      "mean_gap_truncated_pp": 12.15
+    }
+  },
+  "negative_magnitude_2015_2024": {
+    "n_negative": 212,
+    "gap_pp_abs_quantiles": {
+      "p10": 1.0,
+      "p25": 1.0,
+      "p50": 3.0,
+      "p75": 6.0,
+      "p90": 14.0
+    },
+    "relative_dropout_pct_quantiles": {
+      "p10": -18.42,
+      "p25": -7.04,
+      "p50": -3.12,
+      "p75": -1.09,
+      "p90": -1.03
+    },
+    "bins": [
+      {
+        "bin_pp": "0-1",
+        "k": 66,
+        "pct_of_negative": 31.1
+      },
+      {
+        "bin_pp": "1-3",
+        "k": 65,
+        "pct_of_negative": 30.7
+      },
+      {
+        "bin_pp": "3-5",
+        "k": 23,
+        "pct_of_negative": 10.8
+      },
+      {
+        "bin_pp": "5-10",
+        "k": 28,
+        "pct_of_negative": 13.2
+      },
+      {
+        "bin_pp": "10-20",
+        "k": 20,
+        "pct_of_negative": 9.4
+      },
+      {
+        "bin_pp": "20-+",
+        "k": 10,
+        "pct_of_negative": 4.7
+      }
+    ],
+    "share_negative_gt5pp_pct": 27.4,
+    "share_negative_gt10pp_pct": 14.2
+  },
+  "consequence": {
+    "rankings_2019": {
+      "raw_vs_truncated": {
+        "n": 178,
+        "spearman": 0.993,
+        "median_abs_rank_shift": 0.0,
+        "mean_abs_rank_shift": 2.9,
+        "max_abs_rank_shift": 22.5,
+        "share_shift_ge10_pct": 21.3,
+        "share_shift_ge20_pct": 1.7
+      },
+      "raw_vs_lag": {
+        "n": 178,
+        "spearman": 0.837,
+        "median_abs_rank_shift": 5.75,
+        "mean_abs_rank_shift": 17.3,
+        "max_abs_rank_shift": 170.5,
+        "share_shift_ge10_pct": 44.4,
+        "share_shift_ge20_pct": 27.5
+      },
+      "rel_gt10_raw": 61,
+      "rel_gt10_lag": 63,
+      "rel_gt10_class_changes": 12,
+      "pp_gt10_raw": 57,
+      "pp_gt10_lag": 58,
+      "pp_gt10_class_changes": 15,
+      "negative_countries": 21
+    },
+    "rankings_2024": {
+      "raw_vs_truncated": {
+        "n": 191,
+        "spearman": 0.995,
+        "median_abs_rank_shift": 0.0,
+        "mean_abs_rank_shift": 2.5,
+        "max_abs_rank_shift": 22.0,
+        "share_shift_ge10_pct": 6.8,
+        "share_shift_ge20_pct": 1.6
+      },
+      "raw_vs_lag": {
+        "n": 191,
+        "spearman": 0.835,
+        "median_abs_rank_shift": 7.5,
+        "mean_abs_rank_shift": 19.1,
+        "max_abs_rank_shift": 148.0,
+        "share_shift_ge10_pct": 47.1,
+        "share_shift_ge20_pct": 32.5
+      },
+      "rel_gt10_raw": 70,
+      "rel_gt10_lag": 74,
+      "rel_gt10_class_changes": 26,
+      "pp_gt10_raw": 60,
+      "pp_gt10_lag": 57,
+      "pp_gt10_class_changes": 21,
+      "negative_countries": 17
+    },
+    "pooled_2015_2024_mean_gap_pp": {
+      "raw": 8.36,
+      "truncated_at_zero": 9.07,
+      "excluding_negatives": 10.3,
+      "lag_aligned": 9.2,
+      "median_raw": 4.0,
+      "median_truncated": 4.0,
+      "median_lag": 5.0
+    },
+    "trend_2015_2024": {
+      "yearly": [
+        {
+          "year": 2015,
+          "n": 157,
+          "negative_pct": 14.0,
+          "mean_raw": 8.31,
+          "mean_truncated": 8.94,
+          "mean_lag": 8.46,
+          "median_raw": 4.0
+        },
+        {
+          "year": 2016,
+          "n": 164,
+          "negative_pct": 14.6,
+          "mean_raw": 8.47,
+          "mean_truncated": 9.26,
+          "mean_lag": 9.49,
+          "median_raw": 4.0
+        },
+        {
+          "year": 2017,
+          "n": 167,
+          "negative_pct": 14.4,
+          "mean_raw": 7.9,
+          "mean_truncated": 8.61,
+          "mean_lag": 8.84,
+          "median_raw": 4.0
+        },
+        {
+          "year": 2018,
+          "n": 171,
+          "negative_pct": 14.0,
+          "mean_raw": 7.76,
+          "mean_truncated": 8.51,
+          "mean_lag": 8.52,
+          "median_raw": 4.0
+        },
+        {
+          "year": 2019,
+          "n": 178,
+          "negative_pct": 11.8,
+          "mean_raw": 8.94,
+          "mean_truncated": 9.59,
+          "mean_lag": 8.98,
+          "median_raw": 4.0
+        },
+        {
+          "year": 2020,
+          "n": 180,
+          "negative_pct": 11.7,
+          "mean_raw": 8.12,
+          "mean_truncated": 8.87,
+          "mean_lag": 11.22,
+          "median_raw": 5.0
+        },
+        {
+          "year": 2021,
+          "n": 184,
+          "negative_pct": 12.0,
+          "mean_raw": 8.36,
+          "mean_truncated": 9.14,
+          "mean_lag": 10.7,
+          "median_raw": 5.0
+        },
+        {
+          "year": 2022,
+          "n": 188,
+          "negative_pct": 10.1,
+          "mean_raw": 8.79,
+          "mean_truncated": 9.46,
+          "mean_lag": 8.95,
+          "median_raw": 5.0
+        },
+        {
+          "year": 2023,
+          "n": 191,
+          "negative_pct": 9.4,
+          "mean_raw": 9.04,
+          "mean_truncated": 9.73,
+          "mean_lag": 8.75,
+          "median_raw": 6.0
+        },
+        {
+          "year": 2024,
+          "n": 191,
+          "negative_pct": 8.9,
+          "mean_raw": 7.86,
+          "mean_truncated": 8.49,
+          "mean_lag": 8.01,
+          "median_raw": 5.0
+        }
+      ],
+      "slope_pp_per_year_raw": 0.033,
+      "slope_pp_per_year_truncated": 0.028,
+      "slope_pp_per_year_lag": 0.001,
+      "change_2015_to_2024_raw": -0.45,
+      "change_2015_to_2024_truncated": -0.45,
+      "change_2015_to_2024_lag": -0.45
+    }
+  },
+  "ceiling_2015_2024": {
+    "IM_DTP1": {
+      "n": 1950,
+      "eq99": 506,
+      "eq99_pct": 25.9,
+      "max": 99.0
+    },
+    "IM_DTP3": {
+      "n": 1950,
+      "eq99": 236,
+      "eq99_pct": 12.1,
+      "max": 99.0
+    },
+    "IM_MCV1": {
+      "n": 1950,
+      "eq99": 235,
+      "eq99_pct": 12.1,
+      "max": 99.0
+    },
+    "IM_MCV2": {
+      "n": 1771,
+      "eq99": 168,
+      "eq99_pct": 9.5,
+      "max": 99.0
+    }
+  },
+  "dtp3_gt_dtp1_2015_2024": {
+    "k": 0,
+    "n": 1950
+  },
+  "mcv2_countries_changing_sched_age_2015_2024": {
+    "k": 39,
+    "n": 191
+  },
+  "source": {
+    "wuenic_url": "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,IMMUNISATION,1.0/.IM_DTP1+IM_DTP3+IM_MCV1+IM_MCV2.?format=csv",
+    "revision": "WHO/UNICEF estimates of national immunization coverage, 2025 revision (DATA_SOURCE field)",
+    "wuenic_rows": 34679,
+    "weights": "World Bank SP.POP.TOTL x SP.DYN.CBRT.IN/1000 (approx. annual births)",
+    "weights_urls": [
+      "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2000:2025&per_page=20000&format=json",
+      "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?date=2000:2025&per_page=20000&format=json"
+    ]
+  }
+}
