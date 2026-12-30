@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 123 Preliminary).
-# Version v0.84.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 124 Preliminary).
+# Version v0.85.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 123 are Preliminary (single-reading-abi
+  16 records are Settled and 124 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 123 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 124 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  139 records (138 analyses and one synthesis, draw-time-labels; 16 Settled, 123 Preliminary) by Tanmay
+  140 records (139 analyses and one synthesis, draw-time-labels; 16 Settled, 124 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 139 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 140 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.84.0"
+version: "v0.85.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1129,3 +1129,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/encode-preferred-default-per-analysis"
     abstract: "Preliminary, December 30, 2026, version v0.84.0. Histone ChIP-seq 5,527 preferred files / 3,071 datasets (1.800x, 79.7% multi-file), TF 1.565x (mostly threshold-variant mixing), DNase 1.482x, GM DNase 2.000x, ATAC/eCLIP exactly 1.000x; per-analysis semantics, not an ENCODE miscount; bulk file-level filtering hazard only, no journal wrong number found."
+  - type: generic
+    title: "On ClinicalTrials.gov, \"single\" masking usually does not mean the participant is masked, and \"double\" often does not either (ctgov-masking-label-who-masked/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-masking-label-who-masked"
+    abstract: "Preliminary, December 30, 2026, version v0.85.0. SINGLE participant-masked 38.6% (27,919/72,248; outcomes assessor modal 47.6%); DOUBLE explicit no-participant 13.1% plus empty who list 9.7% (modern explicit 17.9% in 2024-2026). Legitimate count-of-roles semantics, not sponsor error; label-only uptake is one clean family plus two weakened, no explicit participant-blinded percentage receipt, projections cohort-checked; human second coder owed."

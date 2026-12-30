@@ -1,0 +1,408 @@
+# On ClinicalTrials.gov, "single" masking usually does not mean the participant is masked, and "double" often does not either
+
+**Status: Preliminary** — research record / working analysis,
+December 30, 2026. Not peer reviewed. Not clinical guidance.
+Preliminary/Settled status does not transfer from other records
+in this programme; this record is not Settled.
+
+AI disclosure: produced with substantial AI assistance (analysis,
+coding, and drafting by AI agents directed by Tanmay Patil).
+Responsibility for the record is Tanmay Patil's. The a human
+second coder is still owed for any description-coding check
+(see Pending gates); no AI coding result is quoted as
+validation.
+
+> **Read before citing — qualifiers are part of the claim.**
+> Citable claim, with qualifiers: in a December 30, 2026 census
+> of ClinicalTrials.gov records carrying a masking label, only
+> 38.6% of SINGLE-labelled trials (27,919 of 72,248) list the
+> participant as masked — the most common single masked role is
+> the outcomes assessor (47.6%) — and 22.7% of DOUBLE-labelled
+> trials (14,322 of 63,050) do not list the participant as
+> masked (13.1% list other roles explicitly; 9.7% list no role).
+> This is **legitimate registry semantics, not sponsor error**:
+> the label counts *how many* roles are masked, not *which*
+> roles, and masking only an assessor or investigator is often
+> the right design where participants cannot be masked. The
+> finding is about what happens when readers or papers relabel
+> SINGLE/DOUBLE as "single-blind"/"double-blind" and import the
+> conventional meaning (participant; participant + investigator)
+> without reading the who-masked field. Materiality numbers for
+> published papers below are **registry-rate projections, not
+> recounts of those papers' trial lists and not receipts of a
+> wrong participant count**: no paper found explicitly claims a
+> participant-blinded percentage in text. A **human second coder
+> is still owed** for the description-coding check.
+
+## Contents
+
+- [Plain-language summary](#plain-language-summary)
+- [Words used here](#words-used-here)
+- [Key numbers](#key-numbers)
+- [What this does and does not show](#what-this-does-and-does-not-show)
+- [Published papers that used the label alone](#published-papers-that-used-the-label-alone)
+- [Description-coding check — not validation](#description-coding-check--not-validation)
+- [Methods](#methods)
+- [Limits](#limits)
+- [Prior work and counter-evidence](#prior-work-and-counter-evidence)
+- [Pending gates](#pending-gates)
+- [Reproduction](#reproduction)
+- [Data provenance and public data links](#data-provenance-and-public-data-links)
+- [How to cite](#how-to-cite)
+- [License](#license)
+
+## Plain-language summary
+
+In a clinical trial, "masking" (also called blinding) means
+someone does not know which treatment a participant is getting.
+ClinicalTrials.gov records two separate things: a short label —
+NONE, SINGLE, DOUBLE, TRIPLE, or QUADRUPLE — and a list of
+*who* is masked (participant, care provider, investigator,
+outcomes assessor).
+
+The label only counts how many roles are masked. It does not say
+which ones. That is legitimate: in many trials the participant
+cannot be masked (for example, a behavioural programme versus
+usual care), but the person measuring the outcome still can be,
+and that is good design, not a mistake.
+
+The problem is only in reading. In everyday research language,
+"single-blind" usually means the participant is blinded and
+"double-blind" usually means the participant and investigator
+are. We counted every labelled record in the registry on
+December 30, 2026 and compared the label with the who list.
+Among SINGLE trials, the participant is the masked role in only
+about 4 in 10; the outcomes assessor is masked in nearly half.
+Among DOUBLE trials, about 1 in 5 does not list the participant
+as masked at all. So a paper that copies the label, renames it
+"single-blind" or "double-blind", and never looks at the who
+list will describe substantially more participant blinding than
+the registry actually records — as a projection from registry
+rates, not as a recount of any one paper's trials (see the
+qualifiers above; a human second coder for our description
+check is still owed).
+
+![Bar chart, Preliminary, December 30 2026. Left panel, SINGLE label, 72,248 trials, who is masked: participant 38.6 percent (27,919), outcomes assessor 47.6 percent (34,376), investigator 10.1 percent (7,266), care provider 2.0 percent (1,426), no role listed 1.7 percent (1,261). Right panel, DOUBLE label, 63,050 trials, is the participant masked: participant listed 77.3 percent (48,728), roles listed but participant not among them 13.1 percent (8,232), no role listed 9.7 percent (6,090).](figures/fig1_label_vs_who.png)
+
+*Figure 1. Same numbers as Table 1 below; the figure is not
+needed to read the result, and every value is also in the table
+for screen-reader and text-only use. Generated by
+`code/make_figure.py` from `results/aggregates_census.json`.*
+
+## Words used here
+
+- **Masking / blinding:** keeping someone unaware of treatment
+  assignment. This record uses "masked" for registry fields and
+  "blind" only when quoting the conventional reading or papers.
+- **Masking label:** the registry field `DesignMasking` —
+  NONE, SINGLE, DOUBLE, TRIPLE, or QUADRUPLE. It counts masked
+  roles; it does not name them.
+- **Who-masked list:** the registry field `DesignWhoMasked` —
+  any of PARTICIPANT, CARE_PROVIDER, INVESTIGATOR,
+  OUTCOMES_ASSESSOR, or empty.
+- **Explicit no-participant:** the who list is non-empty and
+  does not include PARTICIPANT. Different from **empty who
+  list**, where no role is recorded and participant masking is
+  unknown from these fields, not disproven.
+- **Label-only use:** a paper classifies blinding from the label
+  alone (often relabelled single-/double-blind) without using
+  the who-masked list.
+- **Projection:** applying a registry-wide rate to a paper's
+  published count to estimate materiality. A projection is not
+  a recount of that paper's trials and not a receipt of a wrong
+  number in that paper.
+- **Kappa:** agreement between two coders corrected for chance
+  agreement; 1 is perfect, 0 is chance-level.
+- **pp:** percentage points.
+
+## Key numbers
+
+Snapshot: December 30, 2026, ClinicalTrials.gov API v2 count
+queries (`code/census.py`). Universe: all registry records
+carrying a masking label, with no allocation, status, or
+study-type filter — records, not necessarily conducted RCTs;
+who-masked is registrant-reported as of the snapshot. Records carrying each label:
+NONE 258,715; SINGLE 72,248; DOUBLE 63,050; TRIPLE 30,650;
+QUADRUPLE 41,550 (466,213 labelled records in total). A full
+rerun the same day reproduced all 117 census cells exactly;
+same-day reruns bound intraday registry churn only.
+
+### Table 1. Label versus who is masked
+
+| Label | Participant masked | Other / no role | Denominator |
+|---|---:|---:|---:|
+| SINGLE — participant | 27,919 (38.6%) | — | 72,248 |
+| SINGLE — outcomes assessor | 34,376 (47.6%, most common) | — | 72,248 |
+| SINGLE — investigator | 7,266 (10.1%) | — | 72,248 |
+| SINGLE — care provider | 1,426 (2.0%) | — | 72,248 |
+| SINGLE — no role listed | — | 1,261 (1.7%) | 72,248 |
+| DOUBLE — participant listed | 48,728 (77.3%) | — | 63,050 |
+| DOUBLE — roles listed, participant not among them | — | 8,232 (13.1%) | 63,050 |
+| DOUBLE — no role listed | — | 6,090 (9.7%) | 63,050 |
+| DOUBLE — participant + investigator (canonical pair) | 28,867 (45.8%) | — | 63,050 |
+| TRIPLE — participant listed | 29,461 (96.1%) | 1,189 (3.9%) not listed | 30,650 |
+| QUADRUPLE — all four roles | 41,550 (100%) | 0 | 41,550 |
+| NONE — any role listed | 0 | 258,715 (100%) empty | 258,715 |
+
+Notes on Table 1. SINGLE role rows partition the denominator
+exactly. For DOUBLE, "participant not listed" totals 14,322
+(22.7%), but only the 8,232 explicit cases affirmatively list
+other roles; the 6,090 empty cases are unknown from these
+fields and are concentrated in older records (Table 2). The canonical participant+investigator pair is 45.8% of all
+DOUBLE records and 50.7% of classifiable (non-empty who list)
+DOUBLE records; the lower figure includes 6,090 unclassifiable
+legacy records. None of
+this is sponsor error: assessor-only or investigator-only
+masking is legitimate semantics and often the only feasible
+masking. The gap matters only when the label is read as
+participant blinding.
+
+### Table 2. Era (first-posted year) and intervention type
+
+| Segment | DOUBLE, explicit no-participant | SINGLE, participant masked |
+|---|---:|---:|
+| First posted 2000–2009 | 272/11,859 (2.3%) | 1,880/5,756 (32.7%) |
+| 2010–2014 | 750/9,779 (7.7%) | 3,984/10,450 (38.1%) |
+| 2015–2019 | 2,190/13,615 (16.1%) | 6,679/17,096 (39.1%) |
+| 2020–2023 | 2,680/14,544 (18.4%) | 7,880/18,561 (42.5%) |
+| 2024–2026 | 2,339/13,049 (17.9%) | 7,491/20,364 (36.8%) |
+| BEHAVIORAL interventions | 2,802/6,513 (43.0%) | — |
+| PROCEDURE | 1,080/6,569 (16.4%) | — |
+| DEVICE | 1,167/8,025 (14.5%) | — |
+| DRUG | 1,161/30,180 (3.8%) | — |
+| BIOLOGICAL | 84/2,687 (3.1%) | — |
+
+Notes on Table 2. Empty who lists are a legacy pattern; the
+modern DOUBLE gap is explicit, not missing data (17.9% in
+2024–2026). SINGLE participant share is never a majority in any
+era. Intervention-type denominators overlap (a trial can carry
+several types), so type rows do not partition the registry.
+The concentration in behavioural, procedure, and device trials
+— where participant masking is structurally hard — is exactly
+the legitimate-semantics pattern: the label is doing its job,
+and a participant-blinding reading of it is not.
+
+## What this does and does not show
+
+Shows: how often the masking label, read in the conventional
+single-/double-blind sense, would overstate participant
+masking relative to the registry's own who-masked field; that
+this is a modern, explicit pattern, not only legacy missing
+data; and that label-only classification with a blind relabel
+appears in published registry-characterisation papers (below),
+with material projected — not recounted — count changes.
+
+Does not show: sponsor error, misclassification, inconsistency,
+non-compliance, or poor trial quality (assessor/investigator
+masking without participant masking is legitimate and often
+optimal); that any published participant-blinded count is wrong
+(no paper found states one explicitly, and no paper's trial
+list was recounted here); that participants in empty-who-list
+records were unmasked (unknown from these fields); or anything
+about masking as actually conducted versus as registered.
+
+## Published papers that used the label alone
+
+A 22-query search (log: `evidence/uptake_search_log.md`) found
+at least three independent label-only cohort families that
+relabel SINGLE/DOUBLE as single-/double-blind (or
+double-masked) with an interpretive claim and no use of the
+who-masked list, counting the two Wortzel papers as one family:
+
+- **Mental-health trends (Wortzel family).** Pediatric mental
+  health, *PLoS One* 2021 (n = 1,019) and adult mental health,
+  *PLoS One* 2020. Methods: "Blinding (categories included
+  'None', 'Single', and 'Double'). The category 'Blinding' was
+  generated from the category Masking in ClinicalTrials.gov."
+  Claim: "Trials using double blinding declined (26.2% to
+  18.0%)"; safeguards including blinding decreased.
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC8016324/
+- **Digital health, *JAMA Internal Medicine* 2019 (Chen et al.)** (masking
+  n = 1,561): "107 (6.9%) were double-blinded and 417 (26.7%)
+  single-blinded", from structured fields exported from
+  ClinicalTrials.gov. A footnote is who-aware for single
+  (patient/PI/assessor) — a mitigation — but counts are still
+  label-only. https://pmc.ncbi.nlm.nih.gov/articles/PMC6547144/
+- **Lotfi et al. 2020**, reusing a ClinicalTrials.gov cohort of
+  N = 119,840: "Single blind" 6,383 (5.3%), "Double blind"
+  45,094 (37.6%); ClinicalTrials.gov trials described as more
+  likely to be "double-blind".
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7722953/
+- Sponsor-trend masking percentages were checked and are **not** counted as a receipt here: that paper's masking variable is binary (open/masked) and its sponsor percentages are a composite, not a DOUBLE-label share.
+
+**Materiality is projection, not receipt, and most projections
+do not survive cohort composition.** The digital-health
+"single-blinded" 417, at the registry-wide SINGLE
+participant-masked rate of 38.6%, projects to about 161
+participant-masked — registry-rate only, not a recount, and
+that paper's footnote is already who-aware for single. No
+projection is quoted for Lotfi/Zwierzyna: that cohort is
+drug/biological-only and folds triple/quadruple masking into
+"double blinded" (triple = 0 by construction), so applying the
+registry DOUBLE rate would be invalid; drug-trial DOUBLE
+explicit-no-participant is 3.8% (Table 2). No projection is
+quoted for Wortzel either: its categories are None/Single/
+Double only, with triple/quadruple folded or dropped
+unstated, so it survives only as an unrecoverability receipt
+(the who-masked field was not used and cannot be recovered
+from the published tables). Net uptake: one clean label-only
+family (Wortzel) plus two weakened families, and **no paper
+found explicitly claims a participant-blinded percentage**.
+Label-only tables without an interpretive participant claim,
+and who-masked-aware papers, are logged as context and
+counter-evidence in `evidence/uptake_search_log.md`, not
+counted here. No meta-analysis subgrouping or risk-of-bias
+automation was found classifying blinding from the label
+alone in this search.
+
+## Description-coding check — not validation
+
+An AI-versus-rule description-coding exercise was run during
+development. It is **not quoted as validation in this record**:
+all coding was AI, the masking-description field is defined
+for other parties rather than to restate who-masked roles, and
+a human second coder (n at least 100, blind, pre-specified
+rules) is still owed. No rescue rate from that exercise should
+be cited. The census above does not depend on it.
+
+## Methods
+
+- Source: ClinicalTrials.gov API v2 count queries
+  (`AREA[DesignMasking]`, `AREA[DesignWhoMasked]`, first-post
+  date, sponsor class, intervention type), December 30, 2026.
+  Code: `code/census.py`; aggregates:
+  `results/aggregates_census.json` (117 cells; same-day rerun
+  identical).
+- Uptake search: 22 logged queries with a pre-stated receipt
+  definition (label-only classification, blind relabel,
+  interpretive claim, quotable methods/results; material =
+  at least 5 pp of denominator or at least 10% relative,
+  estimable from census rates). Definitions were stated before
+  the pull/search (`evidence/prestate.md`, public copy with internal
+  working notes removed). Full log and counter-evidence:
+  `evidence/uptake_search_log.md`.
+- Description coding: not shipped as validation (see above);
+  a human coder on a fresh systematic sample is owed.
+- No participant-level data were fetched or are shipped.
+  Aggregates only; no registry titles or descriptions are
+  redistributed.
+
+## Limits
+
+- One-day snapshot of a living registry; counts drift as
+  records are added and edited. An identical same-day rerun
+  does not bound longer-term drift.
+- Registry fields as registered, not masking as conducted.
+  Empty who lists (notably 9.7% of DOUBLE, legacy-concentrated)
+  are unknown, not evidence of no participant masking; only
+  explicit rows affirm other roles.
+- Uptake materiality is projection from registry-wide (or
+  type-specific) rates, not a recount of any paper's cohort,
+  and no explicit participant-blinded claim in text was found.
+  Cohort-specific recounts could move the projected numbers.
+- Description coding is same-agent AI dual coding with a
+  regex coder; agreement statistics are not human inter-rater
+  reliability. **A human second coder (n at least 100 on this
+  design) is still owed** before this record is treated as
+  settled in any sense.
+- Era cells sum short of label totals by 204 DOUBLE and 21
+  SINGLE records (dates outside 2000–2026 or missing); era
+  rows are not a partition. Intervention-type rows overlap.
+  Participant-as-outcomes-assessor (patient-reported outcomes)
+  is unquantified. The modern explicit-no-participant level
+  (17.9% in 2024–2026) is quotable; its rise over eras is
+  partly ascertainment as empty who lists fell, not proof of
+  behaviour change.
+- Search-bounded uptake: 22 queries on one day; absence of a
+  meta-analysis/RoB receipt is a search result, not proof none
+  exists.
+
+## Prior work and counter-evidence
+
+Blinding-terminology ambiguity is long-documented prior art
+(Devereaux et al. 2001; Haahr et al. 2006; Viergever &
+Ghersi, *Trials* 2012, https://pmc.ncbi.nlm.nih.gov/articles/PMC3526474/ ;
+Lang & Stroup 2020; Penić et al., *BMJ Open* 2020,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7722953/ — conceded); this record claims no firstness. Its
+contribution, if any, is the full-registry label-versus-who
+census with era/type decomposition plus the label-only uptake
+check. Counter-evidence exists in the same literature:
+who-masked-aware cohorts tabulate masking with roles (for
+example Penic et al., *BMJ Open* 2020; a lung-cancer-vaccine
+landscape), and an orthodontics analysis reports assessor
+blinding separately — see `evidence/uptake_search_log.md`.
+Correct practice is available and in use; it is just not
+universal.
+
+## Pending gates
+
+- **Human second coder** for the description samples
+  (n at least 100 on this design) — owed; AI dual coding does
+  not substitute.
+- Recount of at least one label-only paper's trial list under
+  the who-masked field, to replace projection with a receipt,
+  or a receipt with an explicit participant-blinded claim.
+- Claims audit against adjacent registry-structure records so
+  the same structure is not double-counted.
+
+Until those are done this record stays Preliminary.
+
+## Reproduction
+
+One command, from this directory:
+
+```bash
+./reproduce.sh
+```
+
+It reruns the census against the live ClinicalTrials.gov API v2
+into temporary scratch outside the tree, compares every cell
+with the committed `results/aggregates_census.json`, prints
+MATCH or DRIFT per headline cell, and deletes the scratch on
+exit. Committed results are never overwritten. Python 3
+standard library only for reproduction; regenerating the figure
+additionally needs matplotlib
+(`python3 code/make_figure.py`; see `requirements.txt`). The
+registry grows and is edited daily, so small DRIFT against the
+December 30, 2026 snapshot is expected.
+
+## Data provenance and public data links
+
+ClinicalTrials.gov (U.S. National Library of Medicine) public
+registry data via API v2, snapshot December 30, 2026:
+https://clinicaltrials.gov/api/v2/studies (queries in
+`code/census.py`). Published-paper links are given in the
+uptake section above and in `evidence/uptake_search_log.md`.
+Registry content is not relicensed by this record; attribution
+to ClinicalTrials.gov. Shipped data are derived aggregates and
+the search log; no registry titles, descriptions, or
+participant-level data are redistributed.
+
+## AI-use disclosure
+
+This record was produced with substantial AI assistance:
+candidate generation, census and analysis code, uptake
+search, and drafting,
+directed by Tanmay Patil, who is responsible for the record.
+Numbers were computed by the shipped scripts from the public
+API. Not peer reviewed.
+
+## How to cite
+
+> Patil, T. On ClinicalTrials.gov, "single" masking usually
+> does not mean the participant is masked, and "double" often
+> does not either. Preliminary research record (not
+> peer-reviewed; produced with substantial AI assistance
+> directed by Tanmay Patil; legitimate count-of-roles
+> semantics — not sponsor error; published-paper materiality
+> is registry-rate projection, not recount; human second
+> coder still owed), biology-research-records, snapshot
+> December 30, 2026. Cite the version/commit you read; no DOI
+> assigned.
+
+## License
+
+Code: MIT (`LICENSE-MIT`). Written notes, figure, search log,
+and derived aggregates: CC BY 4.0 (`LICENSE-CC-BY-4.0`).
+ClinicalTrials.gov registry content remains under its own
+terms and is not relicensed here.
