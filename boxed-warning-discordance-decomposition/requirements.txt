@@ -1,0 +1,3 @@
+# Census scripts: standard library only, nothing to install.
+# Figure script (code/figure.py) only:
+matplotlib==3.6.3

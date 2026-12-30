@@ -1,0 +1,59 @@
+{
+ "source": "openFDA drug/label + drug/ndc",
+ "snapshot_last_updated": "2026-12-29",
+ "queried": "2026-12-30",
+ "unit": "exact active-ingredient set + route tuple + dosage form; label documents (distinct set_ids), not drugs",
+ "boxed_definition": "boxed_warning field present in openFDA record (field presence, not semantic boxed warning)",
+ "eligible_labels_original_packager_2024_2026": 14328,
+ "eligible_labels_with_boxed_warning_field": 4562,
+ "products_kept": 25205,
+ "distinct_labels_kept": 12416,
+ "boxed_labels_kept": 4067,
+ "units_total": 3876,
+ "units_multilabel": 1974,
+ "units_multilabel_ge1_boxed": 758,
+ "discordant_units_raw_field_presence": 121,
+ "discordant_share_of_multilabel_boxed_pct": 16.0,
+ "route_only_discordant": "120/514 (23.3%)",
+ "rld_anchored_raw": 36,
+ "reverse_raw": 9,
+ "stub_spl": {
+  "definition": "non-boxed label with neither indications_and_usage nor warnings section in openFDA",
+  "labeler_presence": "Zydus Lifesciences Limited non-boxed labeler in 60/121 units, sole in 52",
+  "nonboxed_labels_in_discordant_units": 287,
+  "stub_labels": 62,
+  "stub_labels_zydus": 61,
+  "stub_labels_other": 1,
+  "units_eliminated_by_stub_exclusion": 53
+ },
+ "discordant_units_after_stub_exclusion": 68,
+ "rld_anchored_after_stub_post_exclusion_recomputed": 14,
+ "hand_validation_all68": {
+  "real": 8,
+  "format_era_relocation": 30,
+  "pharmacy_bulk_package": 7,
+  "legit_indication_formulation_strength_split": 13,
+  "other_artifact": 10,
+  "first34": {
+   "real": 7,
+   "format_era": 14,
+   "bulk": 6,
+   "legit": 7
+  },
+  "remaining34": {
+   "real": 1,
+   "format_era": 16,
+   "bulk": 1,
+   "legit": 6,
+   "other_artifact": 10
+  }
+ },
+ "real_units_validated": 8,
+ "real_past_grace_validated": 3,
+ "real_recent_addition_lag_units": 3,
+ "real_reverse_removal_lag_date_unestablished": 1,
+ "real_fludarabine_srlc_date_unchecked": 1,
+ "format_blind_sensitivity": "Counting genuine boxed-presence discordance regardless of format era would give roughly 34 real units (8 + ~26 format-era genuine-warning units); the 8 count depends on the format-era definition.",
+ "note": "All 68 post-stub units hand-validated; no extrapolation. Discordance != noncompliance, != fraud. Documents/units, not drugs. Preliminary, not peer reviewed.",
+ "independent_rerun": "2026-12-30 fresh openFDA pull reproduced every census headline exactly (snapshot unchanged)."
+}

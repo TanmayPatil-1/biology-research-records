@@ -1,0 +1,16 @@
+measure,count
+eligible_labels_distinct_set_ids,14328
+eligible_labels_boxed_warning_field,4562
+products_kept,25205
+distinct_labels_kept,12416
+units_total,3876
+units_multilabel_ge1_boxed,758
+discordant_units_raw_field_presence,121
+stub_labels_removed,62
+discordant_units_after_stub_exclusion,68
+rld_anchored_after_stub,14
+hand_validated_all68_real,8
+hand_validated_all68_format_era,30
+hand_validated_all68_bulk_package,7
+hand_validated_all68_legit_split,13
+hand_validated_all68_other_artifact,10

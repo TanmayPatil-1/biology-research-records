@@ -1,0 +1,4946 @@
+[
+ {
+  "ingredients": [
+   "TRANEXAMIC ACID"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 11,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Cyklokapron",
+    "generic_name": "tranexamic acid",
+    "labeler_name": "Pfizer Laboratories Div Pfizer Inc",
+    "marketing_category": "NDA",
+    "application_number": "NDA019281",
+    "product_ndc": "0013-1114"
+   },
+   {
+    "brand_name": "Tranexamic Acid",
+    "generic_name": "Tranexamic Acid",
+    "labeler_name": "Milla Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212676",
+    "product_ndc": "71357-018"
+   },
+   {
+    "brand_name": "Tranexamic Acid",
+    "generic_name": "Tranexamic Acid",
+    "labeler_name": "Milla Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212676",
+    "product_ndc": "71357-017"
+   },
+   {
+    "brand_name": "TRANEXAMIC ACID IN SODIUM CHLORIDE",
+    "generic_name": "tranexamic acid",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA218242",
+    "product_ndc": "65219-534"
+   },
+   {
+    "brand_name": "TRANEXAMIC ACID IN SODIUM CHLORIDE",
+    "generic_name": "tranexamic acid",
+    "labeler_name": "Amneal Pharmaceuticals Private Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217155",
+    "product_ndc": "80830-2329"
+   },
+   {
+    "brand_name": "Tranexamic Acid",
+    "generic_name": "Tranexamic Acid",
+    "labeler_name": "Emcure Pharmaceuticals Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203521",
+    "product_ndc": "14593-318"
+   }
+  ],
+  "boxed_labels_post_stub": 11,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "EVEROLIMUS"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 8,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": true,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "Zortress",
+    "generic_name": "everolimus",
+    "labeler_name": "Novartis Pharmaceuticals Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA021560",
+    "product_ndc": "0078-0422"
+   },
+   {
+    "brand_name": "Zortress",
+    "generic_name": "everolimus",
+    "labeler_name": "Novartis Pharmaceuticals Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA021560",
+    "product_ndc": "0078-0415"
+   },
+   {
+    "brand_name": "Afinitor",
+    "generic_name": "everolimus",
+    "labeler_name": "Novartis Pharmaceuticals Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA022334",
+    "product_ndc": "0078-0567"
+   },
+   {
+    "brand_name": "Afinitor",
+    "generic_name": "everolimus",
+    "labeler_name": "Novartis Pharmaceuticals Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA022334",
+    "product_ndc": "0078-0620"
+   },
+   {
+    "brand_name": "Afinitor",
+    "generic_name": "everolimus",
+    "labeler_name": "Novartis Pharmaceuticals Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA022334",
+    "product_ndc": "0078-0594"
+   },
+   {
+    "brand_name": "Zortress",
+    "generic_name": "everolimus",
+    "labeler_name": "Novartis Pharmaceuticals Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA021560",
+    "product_ndc": "0078-0417"
+   }
+  ],
+  "boxed_labels_post_stub": 8,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "DENOSUMAB"
+  ],
+  "route": [
+   "SUBCUTANEOUS"
+  ],
+  "form": "INJECTION",
+  "boxed_labels": 8,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "BLA"
+  ],
+  "nonboxed_cats": [
+   "BLA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "JUBEREQ",
+    "generic_name": "denosumab-desu",
+    "labeler_name": "Accord BioPharma Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA761424",
+    "product_ndc": "69448-022"
+   },
+   {
+    "brand_name": "OSVYRTI",
+    "generic_name": "denosumab-desu",
+    "labeler_name": "Accord BioPharma Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA761424",
+    "product_ndc": "69448-021"
+   },
+   {
+    "brand_name": "JUBBONTI",
+    "generic_name": "denosumab",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "BLA",
+    "application_number": "BLA761362",
+    "product_ndc": "61314-240"
+   },
+   {
+    "brand_name": "CONEXXENCE",
+    "generic_name": "Denosumab",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761398",
+    "product_ndc": "65219-668"
+   },
+   {
+    "brand_name": "BOMYNTRA",
+    "generic_name": "Denosumab",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761398",
+    "product_ndc": "65219-670"
+   },
+   {
+    "brand_name": "Stoboclo",
+    "generic_name": "denosumab-bmwo",
+    "labeler_name": "CELLTRION USA, Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA761404",
+    "product_ndc": "72606-037"
+   }
+  ],
+  "boxed_labels_post_stub": 8,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "BLA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "BLA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "CARBOPROST TROMETHAMINE"
+  ],
+  "route": [
+   "INTRAMUSCULAR"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 6,
+  "nonboxed_labels": 11,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Hemabate",
+    "generic_name": "carboprost tromethamine",
+    "labeler_name": "Pharmacia & Upjohn Company LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA017989",
+    "product_ndc": "0009-0856"
+   },
+   {
+    "brand_name": "carboprost tromethamine",
+    "generic_name": "carboprost tromethamine",
+    "labeler_name": "Somerset Therapeutics, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA219529",
+    "product_ndc": "70069-825"
+   },
+   {
+    "brand_name": "Carboprost Tromethamine",
+    "generic_name": "Carboprost Tromethamine",
+    "labeler_name": "Sagent Pharmaceuticals",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217198",
+    "product_ndc": "25021-477"
+   },
+   {
+    "brand_name": "carboprost tromethamine",
+    "generic_name": "carboprost tromethamine",
+    "labeler_name": "Hospira, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217657",
+    "product_ndc": "0409-0064"
+   },
+   {
+    "brand_name": "Carboprost Tromethamine",
+    "generic_name": "Carboprost Tromethamine",
+    "labeler_name": "ONESOURCE SPECIALTY PHARMA LIMITED",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA216897",
+    "product_ndc": "83270-002"
+   },
+   {
+    "brand_name": "carboprost tromethamine",
+    "generic_name": "carboprost tromethamine",
+    "labeler_name": "SOLA Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA216824",
+    "product_ndc": "70512-859"
+   }
+  ],
+  "boxed_labels_post_stub": 6,
+  "nonboxed_labels_post_stub": 11,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "PIPERACILLIN SODIUM",
+   "TAZOBACTAM SODIUM"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, FOR SOLUTION",
+  "boxed_labels": 4,
+  "nonboxed_labels": 14,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "PIPERACILLIN and TAZOBACTAM",
+    "labeler_name": "Apotex Corp.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA204959",
+    "product_ndc": "60505-6157"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "PIPERACILLIN and TAZOBACTAM",
+    "labeler_name": "Apotex Corp.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA204959",
+    "product_ndc": "60505-6156"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "PIPERACILLIN and TAZOBACTAM",
+    "labeler_name": "BluePoint Laboratories",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA204959",
+    "product_ndc": "68001-507"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "PIPERACILLIN and TAZOBACTAM",
+    "labeler_name": "BluePoint Laboratories",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA204959",
+    "product_ndc": "68001-506"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "PIPERACILLIN and TAZOBACTAM",
+    "labeler_name": "BluePoint Laboratories",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA204959",
+    "product_ndc": "68001-508"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "PIPERACILLIN SODIUM,TAZOBACTAM SODIUM",
+    "labeler_name": "WG Critical Care, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065523",
+    "product_ndc": "44567-802"
+   }
+  ],
+  "boxed_labels_post_stub": 4,
+  "nonboxed_labels_post_stub": 14,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "NADOLOL"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 4,
+  "nonboxed_labels": 6,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Nadolol",
+    "generic_name": "Nadolol",
+    "labeler_name": "Exelan Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203455",
+    "product_ndc": "76282-348"
+   },
+   {
+    "brand_name": "Nadolol",
+    "generic_name": "Nadolol",
+    "labeler_name": "Exelan Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203455",
+    "product_ndc": "76282-349"
+   },
+   {
+    "brand_name": "Nadolol",
+    "generic_name": "Nadolol",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201893",
+    "product_ndc": "59651-251"
+   },
+   {
+    "brand_name": "Nadolol",
+    "generic_name": "Nadolol",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201893",
+    "product_ndc": "59651-252"
+   },
+   {
+    "brand_name": "Nadolol",
+    "generic_name": "Nadolol",
+    "labeler_name": "Zydus Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207761",
+    "product_ndc": "68382-732"
+   },
+   {
+    "brand_name": "Nadolol",
+    "generic_name": "Nadolol",
+    "labeler_name": "Zydus Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207761",
+    "product_ndc": "68382-733"
+   }
+  ],
+  "boxed_labels_post_stub": 4,
+  "nonboxed_labels_post_stub": 5,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "ATENOLOL"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 4,
+  "nonboxed_labels": 5,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "TENORMIN",
+    "generic_name": "Atenolol",
+    "labeler_name": "Upsher-Smith Laboratories, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018240",
+    "product_ndc": "24979-245"
+   },
+   {
+    "brand_name": "TENORMIN",
+    "generic_name": "Atenolol",
+    "labeler_name": "Upsher-Smith Laboratories, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018240",
+    "product_ndc": "24979-244"
+   },
+   {
+    "brand_name": "TENORMIN",
+    "generic_name": "Atenolol",
+    "labeler_name": "Upsher-Smith Laboratories, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018240",
+    "product_ndc": "24979-246"
+   },
+   {
+    "brand_name": "Atenolol",
+    "generic_name": "Atenolol",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA074056",
+    "product_ndc": "0093-0753"
+   },
+   {
+    "brand_name": "Atenolol",
+    "generic_name": "Atenolol",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA074056",
+    "product_ndc": "0093-0787"
+   },
+   {
+    "brand_name": "Atenolol",
+    "generic_name": "Atenolol",
+    "labeler_name": "Ipca Laboratories Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA077877",
+    "product_ndc": "83980-024"
+   }
+  ],
+  "boxed_labels_post_stub": 4,
+  "nonboxed_labels_post_stub": 4,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "AMPICILLIN SODIUM"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, FOR SOLUTION",
+  "boxed_labels": 3,
+  "nonboxed_labels": 9,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Ampicillin",
+    "generic_name": "Ampicillin",
+    "labeler_name": "WG Critical Care, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201404",
+    "product_ndc": "44567-104"
+   },
+   {
+    "brand_name": "Ampicillin",
+    "generic_name": "Ampicillin Sodium",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA061395",
+    "product_ndc": "0781-9409"
+   },
+   {
+    "brand_name": "Ampicillin",
+    "generic_name": "Ampicillin Sodium",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062738",
+    "product_ndc": "0781-9412"
+   },
+   {
+    "brand_name": "Ampicillin",
+    "generic_name": "Ampicillin Sodium",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062738",
+    "product_ndc": "0781-9413"
+   },
+   {
+    "brand_name": "Ampicillin",
+    "generic_name": "Ampicillin Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065499",
+    "product_ndc": "55150-114"
+   },
+   {
+    "brand_name": "Ampicillin",
+    "generic_name": "Ampicillin Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065493",
+    "product_ndc": "55150-115"
+   }
+  ],
+  "boxed_labels_post_stub": 3,
+  "nonboxed_labels_post_stub": 9,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "PROGESTERONE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 3,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "Prometrium",
+    "generic_name": "Progesterone",
+    "labeler_name": "Acertis Pharmaceuticals, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA019781",
+    "product_ndc": "72989-372"
+   },
+   {
+    "brand_name": "Prometrium",
+    "generic_name": "Progesterone",
+    "labeler_name": "Acertis Pharmaceuticals, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA019781",
+    "product_ndc": "72989-373"
+   },
+   {
+    "brand_name": "Progesterone",
+    "generic_name": "Progesterone",
+    "labeler_name": "Northstar Rx LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205229",
+    "product_ndc": "16714-157"
+   },
+   {
+    "brand_name": "Progesterone",
+    "generic_name": "Progesterone",
+    "labeler_name": "Amneal Pharmaceuticals LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207724",
+    "product_ndc": "65162-807"
+   },
+   {
+    "brand_name": "Progesterone",
+    "generic_name": "Progesterone",
+    "labeler_name": "Xiromed, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205229",
+    "product_ndc": "70700-163"
+   },
+   {
+    "brand_name": "Progesterone",
+    "generic_name": "Progesterone",
+    "labeler_name": "Northstar Rx LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205229",
+    "product_ndc": "16714-158"
+   }
+  ],
+  "boxed_labels_post_stub": 3,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FLUOROURACIL"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 23,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "FAVLYXA",
+    "generic_name": "Fluorouracil",
+    "labeler_name": "Avyxa Pharma, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA220201",
+    "product_ndc": "83831-143"
+   },
+   {
+    "brand_name": "FAVLYXA",
+    "generic_name": "Fluorouracil",
+    "labeler_name": "Avyxa Pharma, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA220201",
+    "product_ndc": "83831-164"
+   },
+   {
+    "brand_name": "Fluorouracil",
+    "generic_name": "Fluorouracil",
+    "labeler_name": "Xiromed LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210123",
+    "product_ndc": "70700-187"
+   },
+   {
+    "brand_name": "Fluorouracil",
+    "generic_name": "Fluorouracil",
+    "labeler_name": "Xiromed LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210123",
+    "product_ndc": "70700-186"
+   },
+   {
+    "brand_name": "Fluorouracil",
+    "generic_name": "Fluorouracil",
+    "labeler_name": "Xiromed LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210124",
+    "product_ndc": "70700-188"
+   },
+   {
+    "brand_name": "Fluorouracil",
+    "generic_name": "Fluorouracil",
+    "labeler_name": "Xiromed LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210124",
+    "product_ndc": "70700-189"
+   }
+  ],
+  "boxed_labels_post_stub": 23,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "LIRAGLUTIDE"
+  ],
+  "route": [
+   "SUBCUTANEOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 6,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Saxenda",
+    "generic_name": "liraglutide",
+    "labeler_name": "Novo Nordisk Pharmaceutical Industries, LP",
+    "marketing_category": "NDA",
+    "application_number": "NDA206321",
+    "product_ndc": "0169-2800"
+   },
+   {
+    "brand_name": "Liraglutide",
+    "generic_name": "Liraglutide",
+    "labeler_name": "Hybio Pharmaceutical Co., Ltd. (Pingshan Factory)",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215503",
+    "product_ndc": "14403-3400"
+   },
+   {
+    "brand_name": "Liraglutide",
+    "generic_name": "Liraglutide",
+    "labeler_name": "Hybio Pharmaceutical Co., Ltd. (Pingshan Factory)",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215503",
+    "product_ndc": "14403-3400"
+   },
+   {
+    "brand_name": "Liraglutide",
+    "generic_name": "Liraglutide",
+    "labeler_name": "Hybio Pharmaceutical Co., Ltd. (Pingshan Factory)",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215503",
+    "product_ndc": "14403-3400"
+   },
+   {
+    "brand_name": "Liraglutide",
+    "generic_name": "liraglutide",
+    "labeler_name": "Biocon Pharma Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217063",
+    "product_ndc": "70377-095"
+   },
+   {
+    "brand_name": "liraglutide",
+    "generic_name": "liraglutide",
+    "labeler_name": "Cipla USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217234",
+    "product_ndc": "69097-910"
+   }
+  ],
+  "boxed_labels_post_stub": 6,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "FLECAINIDE ACETATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 6,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Flecainide Acetate",
+    "generic_name": "flecainide acetate",
+    "labeler_name": "Epic Pharma, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215599",
+    "product_ndc": "42806-818"
+   },
+   {
+    "brand_name": "Flecainide Acetate",
+    "generic_name": "flecainide acetate",
+    "labeler_name": "Epic Pharma, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215599",
+    "product_ndc": "42806-817"
+   },
+   {
+    "brand_name": "Flecainide Acetate",
+    "generic_name": "flecainide acetate",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076278",
+    "product_ndc": "0054-0011"
+   },
+   {
+    "brand_name": "Flecainide Acetate",
+    "generic_name": "Flecainide Acetate",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202821",
+    "product_ndc": "65862-621"
+   },
+   {
+    "brand_name": "Flecainide Acetate",
+    "generic_name": "Flecainide Acetate",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202821",
+    "product_ndc": "65862-622"
+   },
+   {
+    "brand_name": "Flecainide Acetate",
+    "generic_name": "Flecainide Acetate",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202821",
+    "product_ndc": "65862-623"
+   }
+  ],
+  "boxed_labels_post_stub": 6,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "NORETHINDRONE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 2,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Norethindrone",
+    "generic_name": "Norethindrone",
+    "labeler_name": "Apotex Corp.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206807",
+    "product_ndc": "60505-4900"
+   },
+   {
+    "brand_name": "ORQUIDEA",
+    "generic_name": "norethindrone",
+    "labeler_name": "Xiromed, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201483",
+    "product_ndc": "70700-316"
+   },
+   {
+    "brand_name": "MELEYA",
+    "generic_name": "Norethindrone",
+    "labeler_name": "Xiromed LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA200980",
+    "product_ndc": "70700-317"
+   },
+   {
+    "brand_name": "CAMILA",
+    "generic_name": "NORETHINDRONE",
+    "labeler_name": "Dr. Reddy's Labratories Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076177",
+    "product_ndc": "75907-074"
+   },
+   {
+    "brand_name": "ERRIN",
+    "generic_name": "NORETHINDRONE",
+    "labeler_name": "Dr. Reddy's Labratories Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076225",
+    "product_ndc": "75907-075"
+   },
+   {
+    "brand_name": "NORETHINDRONE",
+    "generic_name": "NORETHINDRONE",
+    "labeler_name": "Lupin Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091325",
+    "product_ndc": "68180-876"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "PIPERACILLIN SODIUM",
+   "TAZOBACTAM SODIUM"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+  "boxed_labels": 2,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "PIPERACILLIN AND TAZOBACTAM",
+    "generic_name": "PIPERACILLIN AND TAZOBACTAM",
+    "labeler_name": "MILLA PHARMACEUTICALS INC.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207848",
+    "product_ndc": "71357-022"
+   },
+   {
+    "brand_name": "PIPERACILLIN AND TAZOBACTAM",
+    "generic_name": "PIPERACILLIN AND TAZOBACTAM",
+    "labeler_name": "MILLA PHARMACEUTICALS INC.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207848",
+    "product_ndc": "71357-023"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "Piperacillin and Tazobactam",
+    "labeler_name": "Apotex Corp.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217243",
+    "product_ndc": "60505-6262"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "Piperacillin Sodium and Tazobactam Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065498",
+    "product_ndc": "55150-119"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "Piperacillin Sodium and Tazobactam Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065498",
+    "product_ndc": "55150-119"
+   },
+   {
+    "brand_name": "Piperacillin and Tazobactam",
+    "generic_name": "Piperacillin Sodium and Tazobactam Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065498",
+    "product_ndc": "55150-121"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "GLIPIZIDE",
+   "METFORMIN HYDROCHLORIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET, FILM COATED",
+  "boxed_labels": 2,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Glipizide and metformin hcl",
+    "generic_name": "Glipizide and metformin hcl",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078728",
+    "product_ndc": "62135-731"
+   },
+   {
+    "brand_name": "Glipizide and metformin hcl",
+    "generic_name": "Glipizide and metformin hcl",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078728",
+    "product_ndc": "62135-732"
+   },
+   {
+    "brand_name": "Glipizide and metformin hcl",
+    "generic_name": "Glipizide and metformin hcl",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078728",
+    "product_ndc": "62135-733"
+   },
+   {
+    "brand_name": "Glipizide and Metformin HCl",
+    "generic_name": "Glipizide and Metformin HCl",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078728",
+    "product_ndc": "23155-116"
+   },
+   {
+    "brand_name": "Glipizide and Metformin HCl",
+    "generic_name": "Glipizide and Metformin HCl",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078728",
+    "product_ndc": "23155-115"
+   },
+   {
+    "brand_name": "Glipizide and Metformin HCl",
+    "generic_name": "Glipizide and Metformin HCl",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078728",
+    "product_ndc": "23155-117"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "METRONIDAZOLE"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 7,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": true,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "Metronidazole",
+    "generic_name": "Metronidazole",
+    "labeler_name": "Baxter Healthcare Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA018657",
+    "product_ndc": "0338-9541"
+   },
+   {
+    "brand_name": "Metronidazole",
+    "generic_name": "Metronidazole",
+    "labeler_name": "Baxter Healthcare Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA018657",
+    "product_ndc": "0338-1055"
+   },
+   {
+    "brand_name": "Metronidazole",
+    "generic_name": "Metronidazole",
+    "labeler_name": "Civica, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018657",
+    "product_ndc": "72572-540"
+   },
+   {
+    "brand_name": "Metronidazole",
+    "generic_name": "Metronidazole",
+    "labeler_name": "Gland Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212435",
+    "product_ndc": "68083-373"
+   },
+   {
+    "brand_name": "Metronidazole",
+    "generic_name": "Metronidazole",
+    "labeler_name": "Amneal Pharmaceuticals Private Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217665",
+    "product_ndc": "80830-2465"
+   },
+   {
+    "brand_name": "Metronidazole",
+    "generic_name": "Metronidazole",
+    "labeler_name": "WG Critical Care, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206191",
+    "product_ndc": "44567-750"
+   }
+  ],
+  "boxed_labels_post_stub": 7,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "ENALAPRIL MALEATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 6,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Vasotec",
+    "generic_name": "Enalapril Maleate",
+    "labeler_name": "Bausch Health US LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018998",
+    "product_ndc": "0187-0140"
+   },
+   {
+    "brand_name": "Vasotec",
+    "generic_name": "Enalapril Maleate",
+    "labeler_name": "Bausch Health US LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018998",
+    "product_ndc": "0187-0141"
+   },
+   {
+    "brand_name": "Vasotec",
+    "generic_name": "Enalapril Maleate",
+    "labeler_name": "Bausch Health US LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018998",
+    "product_ndc": "0187-0142"
+   },
+   {
+    "brand_name": "Vasotec",
+    "generic_name": "Enalapril Maleate",
+    "labeler_name": "Bausch Health US LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018998",
+    "product_ndc": "0187-0143"
+   },
+   {
+    "brand_name": "Enalapril maleate",
+    "generic_name": "Enalapril maleate",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075479",
+    "product_ndc": "23155-773"
+   },
+   {
+    "brand_name": "Enalapril maleate",
+    "generic_name": "Enalapril maleate",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075479",
+    "product_ndc": "23155-772"
+   }
+  ],
+  "boxed_labels_post_stub": 6,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "DENOSUMAB"
+  ],
+  "route": [
+   "SUBCUTANEOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 3,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "BLA"
+  ],
+  "nonboxed_cats": [
+   "BLA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Boncresa",
+    "generic_name": "denosumab-mobz",
+    "labeler_name": "Amneal Pharmaceuticals LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761456",
+    "product_ndc": "70121-2702"
+   },
+   {
+    "brand_name": "Oziltus",
+    "generic_name": "denosumab-mobz",
+    "labeler_name": "Amneal Pharmaceuticals LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761457",
+    "product_ndc": "70121-2701"
+   },
+   {
+    "brand_name": "Bilprevda",
+    "generic_name": "Denosumab",
+    "labeler_name": "Organon LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761444",
+    "product_ndc": "78206-195"
+   },
+   {
+    "brand_name": "BILDYOS",
+    "generic_name": "Denosumab",
+    "labeler_name": "Organon LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761444",
+    "product_ndc": "78206-193"
+   },
+   {
+    "brand_name": "OSPOMYV",
+    "generic_name": "denosumab",
+    "labeler_name": "Cordavis Limited",
+    "marketing_category": "BLA",
+    "application_number": "BLA761392",
+    "product_ndc": "83457-012"
+   }
+  ],
+  "boxed_labels_post_stub": 3,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "BLA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "BLA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "HYDROCHLOROTHIAZIDE",
+   "TRIAMTERENE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 2,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA074821",
+    "product_ndc": "0781-2074"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Macleods Pharmaceuticals Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214611",
+    "product_ndc": "33342-467"
+   },
+   {
+    "brand_name": "TRIAMTERENE AND HYDROCHLOROTHIAZIDE",
+    "generic_name": "TRIAMTERENE AND HYDROCHLOROTHIAZIDE",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201407",
+    "product_ndc": "62135-529"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA208358",
+    "product_ndc": "70771-1474"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "LENALIDOMIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 14,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "LENALIDOMIDE",
+    "generic_name": "Lenalidomide",
+    "labeler_name": "Alvogen, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210480",
+    "product_ndc": "47781-483"
+   },
+   {
+    "brand_name": "LENALIDOMIDE",
+    "generic_name": "Lenalidomide",
+    "labeler_name": "Alvogen, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210480",
+    "product_ndc": "47781-487"
+   },
+   {
+    "brand_name": "LENALIDOMIDE",
+    "generic_name": "Lenalidomide",
+    "labeler_name": "Alvogen, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210480",
+    "product_ndc": "47781-484"
+   },
+   {
+    "brand_name": "LENALIDOMIDE",
+    "generic_name": "Lenalidomide",
+    "labeler_name": "Alvogen, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210480",
+    "product_ndc": "47781-485"
+   },
+   {
+    "brand_name": "Lenalidomide",
+    "generic_name": "Lenalidomide",
+    "labeler_name": "BIOCON PHARMA INC.,",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215759",
+    "product_ndc": "70377-049"
+   },
+   {
+    "brand_name": "LENALIDOMIDE",
+    "generic_name": "Lenalidomide",
+    "labeler_name": "Alvogen, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210480",
+    "product_ndc": "47781-486"
+   }
+  ],
+  "boxed_labels_post_stub": 14,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "DEXTROMETHORPHAN HYDROBROMIDE",
+   "PROMETHAZINE HYDROCHLORIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "SOLUTION",
+  "boxed_labels": 3,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Promethazine DM",
+    "generic_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "labeler_name": "PAI Holdings, LLC dba PAI Pharma",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040649",
+    "product_ndc": "0121-1070"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "generic_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "labeler_name": "Advagen Pharma Ltd",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220869",
+    "product_ndc": "72888-038"
+   },
+   {
+    "brand_name": "PROMETHAZINE HYDROCHLORIDE AND DEXTROMETHORPHAN HYDROBROMIDE",
+    "generic_name": "PROMETHAZINE HYDROCHLORIDE AND DEXTROMETHORPHAN HYDROBROMIDE",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA218264",
+    "product_ndc": "31722-692"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "generic_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "labeler_name": "Amneal Pharmaceuticals LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA090575",
+    "product_ndc": "65162-680"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "generic_name": "Promethazine Hydrochloride and Dextromethorphan Hydrobromide",
+    "labeler_name": "Cosette Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091687",
+    "product_ndc": "0713-0780"
+   }
+  ],
+  "boxed_labels_post_stub": 3,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "MEXILETINE HYDROCHLORIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 5,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "MEXILETINE HYDROCHLORIDE",
+    "generic_name": "mexiletine hydrochloride",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA213500",
+    "product_ndc": "62135-785"
+   },
+   {
+    "brand_name": "Mexiletine Hydrochloride",
+    "generic_name": "Mexiletine Hydrochloride",
+    "labeler_name": "Macleods Pharmaceuticals Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA219987",
+    "product_ndc": "33342-555"
+   },
+   {
+    "brand_name": "Mexiletine Hydrochloride",
+    "generic_name": "Mexiletine Hydrochloride",
+    "labeler_name": "Macleods Pharmaceuticals Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA219987",
+    "product_ndc": "33342-556"
+   },
+   {
+    "brand_name": "Mexiletine Hydrochloride",
+    "generic_name": "Mexiletine Hydrochloride",
+    "labeler_name": "Macleods Pharmaceuticals Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA219987",
+    "product_ndc": "33342-557"
+   },
+   {
+    "brand_name": "MEXILETINE HYDROCHLORIDE",
+    "generic_name": "Mexiletine hydrochloride",
+    "labeler_name": "Ingenus Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214352",
+    "product_ndc": "50742-240"
+   },
+   {
+    "brand_name": "MEXILETINE HYDROCHLORIDE",
+    "generic_name": "Mexiletine hydrochloride",
+    "labeler_name": "Ingenus Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214352",
+    "product_ndc": "50742-239"
+   }
+  ],
+  "boxed_labels_post_stub": 5,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "TRANEXAMIC ACID"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION",
+  "boxed_labels": 3,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "TRANEXAMIC ACID",
+    "generic_name": "TRANEXAMIC ACID",
+    "labeler_name": "Micro Labs Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206713",
+    "product_ndc": "42571-189"
+   },
+   {
+    "brand_name": "TRANEXAMIC ACID",
+    "generic_name": "Tranexamic acid",
+    "labeler_name": "Northstar Rx LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203521",
+    "product_ndc": "72603-387"
+   },
+   {
+    "brand_name": "Tranexamic Acid",
+    "generic_name": "Tranexamic Acid",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202436",
+    "product_ndc": "23155-909"
+   },
+   {
+    "brand_name": "Tranexamic Acid",
+    "generic_name": "Tranexamic Acid",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202436",
+    "product_ndc": "23155-910"
+   },
+   {
+    "brand_name": "TRANEXAMIC ACID",
+    "generic_name": "TRANEXAMIC ACID",
+    "labeler_name": "Micro Labs Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206713",
+    "product_ndc": "42571-314"
+   },
+   {
+    "brand_name": "Tranexamic Acid",
+    "generic_name": "Tranexamic Acid",
+    "labeler_name": "Caplin Steriles Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212360",
+    "product_ndc": "65145-106"
+   }
+  ],
+  "boxed_labels_post_stub": 3,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "AMPICILLIN SODIUM",
+   "SULBACTAM SODIUM"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, FOR SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 8,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Ampicillin and Sulbactam",
+    "generic_name": "Ampicillin and Sulbactam",
+    "labeler_name": "WG Critical Care, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065188",
+    "product_ndc": "44567-212"
+   },
+   {
+    "brand_name": "Ampicillin and Sulbactam",
+    "generic_name": "Ampicillin Sodium and Sulbactam Sodium",
+    "labeler_name": "Meitheal Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065314",
+    "product_ndc": "71288-033"
+   },
+   {
+    "brand_name": "Ampicillin and Sulbactam",
+    "generic_name": "Ampicillin Sodium and Sulbactam Sodium",
+    "labeler_name": "Meitheal Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065403",
+    "product_ndc": "71288-033"
+   },
+   {
+    "brand_name": "Ampicillin and Sulbactam",
+    "generic_name": "Ampicillin and Sulbactam",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA065406",
+    "product_ndc": "0641-6116"
+   },
+   {
+    "brand_name": "Ampicillin and Sulbactam",
+    "generic_name": "Ampicillin Sodium and Sulbactam Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA090339",
+    "product_ndc": "55150-118"
+   },
+   {
+    "brand_name": "Ampicillin and Sulbactam",
+    "generic_name": "Ampicillin Sodium and Sulbactam Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA090339",
+    "product_ndc": "55150-118"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 8,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "IMIQUIMOD"
+  ],
+  "route": [
+   "TOPICAL"
+  ],
+  "form": "CREAM",
+  "boxed_labels": 1,
+  "nonboxed_labels": 6,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "Zyclara",
+    "generic_name": "imiquimod",
+    "labeler_name": "Bausch Health US, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA022483",
+    "product_ndc": "99207-270"
+   },
+   {
+    "brand_name": "Zyclara",
+    "generic_name": "imiquimod",
+    "labeler_name": "Bausch Health US, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA022483",
+    "product_ndc": "99207-271"
+   },
+   {
+    "brand_name": "Zyclara",
+    "generic_name": "imiquimod",
+    "labeler_name": "Bausch Health US, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA022483",
+    "product_ndc": "99207-276"
+   },
+   {
+    "brand_name": "Imiquimod",
+    "generic_name": "imiquimod",
+    "labeler_name": "Oceanside Pharmacueticals",
+    "marketing_category": "NDA",
+    "application_number": "NDA022483",
+    "product_ndc": "68682-272"
+   },
+   {
+    "brand_name": "Imiquimod",
+    "generic_name": "Imiquimod",
+    "labeler_name": "Glenmark Pharmaceuticals Inc., USA",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201994",
+    "product_ndc": "68462-536"
+   },
+   {
+    "brand_name": "Imiquimod",
+    "generic_name": "Imiquimod",
+    "labeler_name": "Anvi Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205971",
+    "product_ndc": "87519-004"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 6,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FUROSEMIDE"
+  ],
+  "route": [
+   "INTRAMUSCULAR",
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 6,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "FUROSEMIDE",
+    "generic_name": "furosemide",
+    "labeler_name": "Hospira, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018667",
+    "product_ndc": "0409-6102"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "FUROSEMIDE",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018902",
+    "product_ndc": "63323-280"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "FUROSEMIDE",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA018902",
+    "product_ndc": "63323-280"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212174",
+    "product_ndc": "55150-323"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212174",
+    "product_ndc": "55150-322"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212174",
+    "product_ndc": "55150-324"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 6,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "HYDROXYUREA"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 1,
+  "nonboxed_labels": 5,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "DROXIA",
+    "generic_name": "Hydroxyurea",
+    "labeler_name": "Waylis Therapeutics LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA016295",
+    "product_ndc": "80725-830"
+   },
+   {
+    "brand_name": "HYDREA",
+    "generic_name": "Hydroxyurea",
+    "labeler_name": "Waylis Therapeutics LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA016295",
+    "product_ndc": "80725-810"
+   },
+   {
+    "brand_name": "DROXIA",
+    "generic_name": "Hydroxyurea",
+    "labeler_name": "Waylis Therapeutics LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA016295",
+    "product_ndc": "80725-820"
+   },
+   {
+    "brand_name": "DROXIA",
+    "generic_name": "Hydroxyurea",
+    "labeler_name": "Waylis Therapeutics LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA016295",
+    "product_ndc": "80725-840"
+   },
+   {
+    "brand_name": "Hydroxyurea",
+    "generic_name": "Hydroxyurea",
+    "labeler_name": "Par Health USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075340",
+    "product_ndc": "49884-724"
+   },
+   {
+    "brand_name": "HYDROXYUREA",
+    "generic_name": "HYDROXYUREA",
+    "labeler_name": "Qilu Pharmaceutical Co., Ltd.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA218021",
+    "product_ndc": "67184-0607"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 5,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "PYRIDOSTIGMINE BROMIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 1,
+  "nonboxed_labels": 5,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Pyridostigmine Bromide",
+    "generic_name": "Pyridostigmine Bromide",
+    "labeler_name": "Surgeon General-Department of the Army (TSG-DA)",
+    "marketing_category": "NDA",
+    "application_number": "NDA020414",
+    "product_ndc": "72458-128"
+   },
+   {
+    "brand_name": "Pyridostigmine Bromide",
+    "generic_name": "Pyridostigmine Bromide",
+    "labeler_name": "Rising Pharma Holdings, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205464",
+    "product_ndc": "64980-220"
+   },
+   {
+    "brand_name": "Pyridostigmine Bromide",
+    "generic_name": "PYRIDOSTIGMINE BROMIDE",
+    "labeler_name": "Method Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211181",
+    "product_ndc": "58657-810"
+   },
+   {
+    "brand_name": "Pyridostigmine Bromide",
+    "generic_name": "PYRIDOSTIGMINE BROMIDE",
+    "labeler_name": "Method Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211181",
+    "product_ndc": "58657-811"
+   },
+   {
+    "brand_name": "Pyridostigmine Bromide",
+    "generic_name": "Pyridostigmine Bromide",
+    "labeler_name": "ANI Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040512",
+    "product_ndc": "62559-470"
+   },
+   {
+    "brand_name": "Pyridostigmine Bromide",
+    "generic_name": "PYRIDOSTIGMINE BROMIDE",
+    "labeler_name": "Amneal Pharmaceuticals of New York LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040502",
+    "product_ndc": "0115-3511"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 5,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "RANIBIZUMAB"
+  ],
+  "route": [
+   "INTRAVITREAL"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 5,
+  "boxed_cats": [
+   "BLA"
+  ],
+  "nonboxed_cats": [
+   "BLA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "CIMERLI",
+    "generic_name": "ranibizumab-eqrn",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "BLA",
+    "application_number": "BLA761165",
+    "product_ndc": "61314-624"
+   },
+   {
+    "brand_name": "CIMERLI",
+    "generic_name": "ranibizumab-eqrn",
+    "labeler_name": "Sandoz Inc",
+    "marketing_category": "BLA",
+    "application_number": "BLA761165",
+    "product_ndc": "61314-625"
+   },
+   {
+    "brand_name": "LUCENTIS",
+    "generic_name": "RANIBIZUMAB",
+    "labeler_name": "Genentech, Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA125156",
+    "product_ndc": "50242-082"
+   },
+   {
+    "brand_name": "Susvimo",
+    "generic_name": "Ranibizumab",
+    "labeler_name": "Genentech, Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA761197",
+    "product_ndc": "50242-078"
+   },
+   {
+    "brand_name": "LUCENTIS",
+    "generic_name": "RANIBIZUMAB",
+    "labeler_name": "Genentech, Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA125156",
+    "product_ndc": "50242-080"
+   },
+   {
+    "brand_name": "Byooviz",
+    "generic_name": "ranibizumab-nuna",
+    "labeler_name": "Harrow Eye, LLC",
+    "marketing_category": "BLA",
+    "application_number": "BLA761202",
+    "product_ndc": "82667-018"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 5,
+  "boxed_cats_post_stub": [
+   "BLA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "BLA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "NAFCILLIN SODIUM"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, FOR SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 5,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Nafcillin",
+    "generic_name": "NAFCILLIN",
+    "labeler_name": "WG Critical Care, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA090005",
+    "product_ndc": "44567-223"
+   },
+   {
+    "brand_name": "Nafcillin",
+    "generic_name": "Nafcillin Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091614",
+    "product_ndc": "55150-124"
+   },
+   {
+    "brand_name": "Nafcillin",
+    "generic_name": "Nafcillin Sodium",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091614",
+    "product_ndc": "55150-124"
+   },
+   {
+    "brand_name": "Nafcillin",
+    "generic_name": "Nafcillin",
+    "labeler_name": "ONESOURCE SPECIALTY PHARMA LIMITED",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203830",
+    "product_ndc": "83270-316"
+   },
+   {
+    "brand_name": "Nafcillin",
+    "generic_name": "NAFCILLIN",
+    "labeler_name": "NorthStar Rx, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA090005",
+    "product_ndc": "72603-567"
+   },
+   {
+    "brand_name": "Nafcillin",
+    "generic_name": "Nafcillin Sodium",
+    "labeler_name": "Sagent Pharmaceuticals",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA090005",
+    "product_ndc": "25021-198"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 5,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FUROSEMIDE"
+  ],
+  "route": [
+   "INTRAMUSCULAR",
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018267",
+    "product_ndc": "0143-9155"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018267",
+    "product_ndc": "0143-9156"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018267",
+    "product_ndc": "0143-9157"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018267",
+    "product_ndc": "0143-9158"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018267",
+    "product_ndc": "0143-9159"
+   },
+   {
+    "brand_name": "Furosemide",
+    "generic_name": "Furosemide",
+    "labeler_name": "Civica, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018267",
+    "product_ndc": "72572-275"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 4,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "AMPHOTERICIN B"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "AmBisome",
+    "generic_name": "amphotericin B",
+    "labeler_name": "Astellas Pharma US, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA050740",
+    "product_ndc": "0469-3051"
+   },
+   {
+    "brand_name": "Amphotericin B liposome",
+    "generic_name": "Amphotericin B",
+    "labeler_name": "Sagent Pharmaceuticals",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220139",
+    "product_ndc": "25021-954"
+   },
+   {
+    "brand_name": "Amphotericin B",
+    "generic_name": "Amphotericin B",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214010",
+    "product_ndc": "55150-365"
+   },
+   {
+    "brand_name": "Amphotericin B",
+    "generic_name": "Amphotericin B",
+    "labeler_name": "XGen Pharmaceuticals DJB, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA063206",
+    "product_ndc": "39822-1055"
+   },
+   {
+    "brand_name": "Amphotericin B",
+    "generic_name": "Amphotericin B",
+    "labeler_name": "Qilu Pharmaceutical Co., Ltd.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220139",
+    "product_ndc": "67184-0630"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 4,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "PROMETHAZINE HYDROCHLORIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "Amneal Pharmaceuticals of New York LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091179",
+    "product_ndc": "53746-745"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040596",
+    "product_ndc": "65841-040"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040596",
+    "product_ndc": "65841-041"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040596",
+    "product_ndc": "65841-042"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "BluePoint Laboratories",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040596",
+    "product_ndc": "68001-162"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "BluePoint Laboratories",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040596",
+    "product_ndc": "68001-161"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "BENZONATATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE, LIQUID FILLED",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Benzonatate 100 mg",
+    "generic_name": "Benzonatate",
+    "labeler_name": "TIME CAP LABORATORIES, INC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220298",
+    "product_ndc": "49483-946"
+   },
+   {
+    "brand_name": "Benzonatate 200 mg",
+    "generic_name": "Benzonatate",
+    "labeler_name": "TIME CAP LABORATORIES, INC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220298",
+    "product_ndc": "49483-947"
+   },
+   {
+    "brand_name": "Benzonatate 200 mg",
+    "generic_name": "Benzonatate 200 mg",
+    "labeler_name": "MARKSANS PHARMA LIMITED",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220298",
+    "product_ndc": "25000-003"
+   },
+   {
+    "brand_name": "Benzonatate 100 mg",
+    "generic_name": "Benzonatate 100 mg",
+    "labeler_name": "MARKSANS PHARMA LIMITED",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220298",
+    "product_ndc": "25000-002"
+   },
+   {
+    "brand_name": "Benzonatate",
+    "generic_name": "Benzonatate",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040682",
+    "product_ndc": "23155-898"
+   },
+   {
+    "brand_name": "Benzonatate",
+    "generic_name": "Benzonatate",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040682",
+    "product_ndc": "23155-899"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 4,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "HYDROCHLOROTHIAZIDE",
+   "TRIAMTERENE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Actavis Pharma, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA073449",
+    "product_ndc": "0591-0424"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Apotex Corp.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA071251",
+    "product_ndc": "60505-2656"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Apotex Corp.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA071251",
+    "product_ndc": "60505-2657"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Actavis Pharma, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA071851",
+    "product_ndc": "0591-0348"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Advagen Pharma Ltd",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA216211",
+    "product_ndc": "72888-094"
+   },
+   {
+    "brand_name": "Triamterene and Hydrochlorothiazide",
+    "generic_name": "Triamterene and Hydrochlorothiazide",
+    "labeler_name": "Advagen Pharma Ltd",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA216211",
+    "product_ndc": "72888-095"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 4,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "CEFTAZIDIME"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, POWDER, FOR SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Ceftazidime",
+    "generic_name": "Ceftazidime",
+    "labeler_name": "WG Critical Care, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062640",
+    "product_ndc": "44567-237"
+   },
+   {
+    "brand_name": "TAZICEF",
+    "generic_name": "CEFTAZIDIME",
+    "labeler_name": "Hospira, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062662",
+    "product_ndc": "0409-5086"
+   },
+   {
+    "brand_name": "Ceftazidime",
+    "generic_name": "ceftazidime",
+    "labeler_name": "Sagent Pharmaceuticals",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062640",
+    "product_ndc": "25021-128"
+   },
+   {
+    "brand_name": "Ceftazidime",
+    "generic_name": "ceftazidime",
+    "labeler_name": "Sagent Pharmaceuticals",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062640",
+    "product_ndc": "25021-129"
+   },
+   {
+    "brand_name": "TAZICEF",
+    "generic_name": "CEFTAZIDIME",
+    "labeler_name": "Hospira, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA062662",
+    "product_ndc": "0409-5084"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 4,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FLUOCINONIDE"
+  ],
+  "route": [
+   "TOPICAL"
+  ],
+  "form": "CREAM",
+  "boxed_labels": 1,
+  "nonboxed_labels": 4,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Fluocinonide",
+    "generic_name": "Fluocinonide",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA072494",
+    "product_ndc": "51672-1254"
+   },
+   {
+    "brand_name": "FLUOCINONIDE",
+    "generic_name": "FLUOCINONIDE",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA208989",
+    "product_ndc": "70771-1393"
+   },
+   {
+    "brand_name": "Fluocinonide",
+    "generic_name": "Fluocinonide",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA200734",
+    "product_ndc": "51672-1353"
+   },
+   {
+    "brand_name": "Fluocinonide",
+    "generic_name": "Fluocinonide",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA071500",
+    "product_ndc": "51672-1386"
+   },
+   {
+    "brand_name": "FLUOCINONIDE",
+    "generic_name": "Fluocinonide",
+    "labeler_name": "Encube Ethicals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211410",
+    "product_ndc": "21922-064"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "SODIUM CHLORIDE"
+  ],
+  "route": [
+   "INTRAMUSCULAR",
+   "INTRAVENOUS",
+   "SUBCUTANEOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "sodium chloride",
+    "generic_name": "SODIUM CHLORIDE",
+    "labeler_name": "Medefil, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA202832",
+    "product_ndc": "64253-202"
+   },
+   {
+    "brand_name": "BACTERIOSTATIC SODIUM CHLORIDE",
+    "generic_name": "SODIUM CHLORIDE",
+    "labeler_name": "Hospira, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018800",
+    "product_ndc": "0409-1966"
+   },
+   {
+    "brand_name": "Sodium Chloride",
+    "generic_name": "Sodium Chloride",
+    "labeler_name": "Hospira, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018803",
+    "product_ndc": "0409-4888"
+   },
+   {
+    "brand_name": "Sodium Chloride",
+    "generic_name": "Sodium Chloride",
+    "labeler_name": "Spectra Medical Deviecs, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206171",
+    "product_ndc": "65282-1505"
+   },
+   {
+    "brand_name": "Sodium Chloride",
+    "generic_name": "Sodium Chloride",
+    "labeler_name": "Spectra Medical Deviecs, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206171",
+    "product_ndc": "65282-1510"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "WATER"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Sterile Water",
+    "generic_name": "water",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018233",
+    "product_ndc": "0990-7990"
+   },
+   {
+    "brand_name": "Sterile Water",
+    "generic_name": "WATER",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA019869",
+    "product_ndc": "0990-7118"
+   },
+   {
+    "brand_name": "Sterile Diluent for Remodulin",
+    "generic_name": "water",
+    "labeler_name": "United Therapeutics Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA021272",
+    "product_ndc": "66302-150"
+   },
+   {
+    "brand_name": "Sterile Water",
+    "generic_name": "Water",
+    "labeler_name": "Becton Dickinson and Company",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA209689",
+    "product_ndc": "17271-750"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "TRIAMTERENE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 1,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Dyrenium",
+    "generic_name": "Triamterene",
+    "labeler_name": "Advanz Pharma (US) Corp.",
+    "marketing_category": "NDA",
+    "application_number": "NDA013174",
+    "product_ndc": "59212-003"
+   },
+   {
+    "brand_name": "Dyrenium",
+    "generic_name": "Triamterene",
+    "labeler_name": "Advanz Pharma (US) Corp.",
+    "marketing_category": "NDA",
+    "application_number": "NDA013174",
+    "product_ndc": "59212-002"
+   },
+   {
+    "brand_name": "Triamterene",
+    "generic_name": "Triamterene",
+    "labeler_name": "Advagen Pharma Ltd",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220782",
+    "product_ndc": "72888-504"
+   },
+   {
+    "brand_name": "Triamterene",
+    "generic_name": "Triamterene",
+    "labeler_name": "Advagen Pharma Ltd",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220782",
+    "product_ndc": "72888-505"
+   },
+   {
+    "brand_name": "Triamterene",
+    "generic_name": "Triamterene",
+    "labeler_name": "Biocon Pharma Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214768",
+    "product_ndc": "70377-138"
+   },
+   {
+    "brand_name": "Triamterene",
+    "generic_name": "Triamterene",
+    "labeler_name": "Biocon Pharma Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214768",
+    "product_ndc": "70377-139"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "CLOBETASOL PROPIONATE"
+  ],
+  "route": [
+   "TOPICAL"
+  ],
+  "form": "LOTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Clobetasol Propionate",
+    "generic_name": "Clobetasol Propionate",
+    "labeler_name": "Lupin Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA209147",
+    "product_ndc": "68180-536"
+   },
+   {
+    "brand_name": "Clobetasol Propionate",
+    "generic_name": "Clobetasol Propionate",
+    "labeler_name": "Viona Pharmaceuticals Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205249",
+    "product_ndc": "72578-085"
+   },
+   {
+    "brand_name": "Clobetasol Propionate",
+    "generic_name": "clobetasol propionate",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA200302",
+    "product_ndc": "51672-1350"
+   },
+   {
+    "brand_name": "Clobetasol Propionate",
+    "generic_name": "Clobetasol Propionate",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA205249",
+    "product_ndc": "70771-1498"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "BUDESONIDE"
+  ],
+  "route": [
+   "RESPIRATORY (INHALATION)"
+  ],
+  "form": "SUSPENSION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 3,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Budesonide Inhalation",
+    "generic_name": "Budesonide",
+    "labeler_name": "Amneal Pharmaceuticals of New York LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078404",
+    "product_ndc": "0115-1687"
+   },
+   {
+    "brand_name": "Budesonide Inhalation",
+    "generic_name": "Budesonide",
+    "labeler_name": "Amneal Pharmaceuticals of New York LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078404",
+    "product_ndc": "0115-1689"
+   },
+   {
+    "brand_name": "Budesonide",
+    "generic_name": "Budesonide",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211922",
+    "product_ndc": "47335-633"
+   },
+   {
+    "brand_name": "Budesonide",
+    "generic_name": "Budesonide",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211922",
+    "product_ndc": "47335-631"
+   },
+   {
+    "brand_name": "Budesonide",
+    "generic_name": "Budesonide",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211922",
+    "product_ndc": "47335-632"
+   },
+   {
+    "brand_name": "Budesonide",
+    "generic_name": "Budesonide",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078202",
+    "product_ndc": "62135-822"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 3,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "ATAZANAVIR SULFATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 1,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Atazanavir",
+    "generic_name": "Atazanavir",
+    "labeler_name": "Laurus Labs Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212579",
+    "product_ndc": "42385-921"
+   },
+   {
+    "brand_name": "Atazanavir",
+    "generic_name": "Atazanavir",
+    "labeler_name": "Laurus Labs Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212579",
+    "product_ndc": "42385-920"
+   },
+   {
+    "brand_name": "Atazanavir",
+    "generic_name": "Atazanavir",
+    "labeler_name": "Laurus Labs Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212579",
+    "product_ndc": "42385-922"
+   },
+   {
+    "brand_name": "Atazanavir",
+    "generic_name": "Atazanavir",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212278",
+    "product_ndc": "31722-655"
+   },
+   {
+    "brand_name": "Atazanavir",
+    "generic_name": "Atazanavir",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212278",
+    "product_ndc": "31722-653"
+   },
+   {
+    "brand_name": "Atazanavir",
+    "generic_name": "Atazanavir",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212278",
+    "product_ndc": "31722-654"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "DARUNAVIR"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET, FILM COATED",
+  "boxed_labels": 1,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Darunavir",
+    "generic_name": "Darunavir",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214085",
+    "product_ndc": "70771-1745"
+   },
+   {
+    "brand_name": "Darunavir",
+    "generic_name": "Darunavir",
+    "labeler_name": "Zydus Lifesciences Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214085",
+    "product_ndc": "70771-1746"
+   },
+   {
+    "brand_name": "Darunavir",
+    "generic_name": "Darunavir",
+    "labeler_name": "Viona Pharmaceuticals Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214085",
+    "product_ndc": "72578-147"
+   },
+   {
+    "brand_name": "Darunavir",
+    "generic_name": "Darunavir",
+    "labeler_name": "Viona Pharmaceuticals Inc",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214085",
+    "product_ndc": "72578-148"
+   },
+   {
+    "brand_name": "Darunavir",
+    "generic_name": "Darunavir",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA216168",
+    "product_ndc": "31722-088"
+   },
+   {
+    "brand_name": "Darunavir",
+    "generic_name": "Darunavir",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA216168",
+    "product_ndc": "31722-089"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "PROMETHAZINE HYDROCHLORIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 2,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "PROMETHAZINE HYDROCHLORIDE",
+    "generic_name": "PROMETHAZINE HYDROCHLORIDE",
+    "labeler_name": "Chartwell RX, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040026",
+    "product_ndc": "62135-774"
+   },
+   {
+    "brand_name": "Promethazine Hydrochloride",
+    "generic_name": "Promethazine Hydrochloride",
+    "labeler_name": "PAI Holdings, LLC dba PAI Pharma",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040643",
+    "product_ndc": "0121-1854"
+   },
+   {
+    "brand_name": "PROMETHAZINE HYDROCHLORIDE",
+    "generic_name": "PROMETHAZINE HYDROCHLORIDE",
+    "labeler_name": "Chartwell Governmental & Specialty RX, LLC.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA040026",
+    "product_ndc": "68999-774"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 2,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "LENACAPAVIR SODIUM"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET, FILM COATED",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Yeztugo",
+    "generic_name": "LENACAPAVIR SODIUM",
+    "labeler_name": "Gilead Sciences, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA220020",
+    "product_ndc": "61958-3401"
+   },
+   {
+    "brand_name": "Sunlenca",
+    "generic_name": "LENACAPAVIR SODIUM",
+    "labeler_name": "Gilead Sciences, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA215974",
+    "product_ndc": "61958-3001"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "ALANINE",
+   "ARGININE",
+   "ASPARTIC ACID",
+   "GLUTAMIC ACID",
+   "GLYCINE",
+   "HISTIDINE",
+   "ISOLEUCINE",
+   "LEUCINE",
+   "LYSINE ACETATE",
+   "METHIONINE",
+   "PHENYLALANINE",
+   "PROLINE",
+   "SERINE",
+   "TAURINE",
+   "THREONINE",
+   "TRYPTOPHAN",
+   "TYROSINE",
+   "VALINE"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Aminosyn-PF",
+    "generic_name": "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, ALANINE, ARGININE, ASPARTIC ACID, GLUTAMIC ACID, GLYCINE, HISTIDINE, PROLINE, SERINE, TAURINE, and TYROSINE",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA019398",
+    "product_ndc": "0990-4178"
+   },
+   {
+    "brand_name": "Aminosyn-PF",
+    "generic_name": "ISOLEUCINE, LEUCINE, LYSINE ACETATE, METHIONINE, PHENYLALANINE, THREONINE, TRYPTOPHAN, VALINE, ALANINE, ARGININE, ASPARTIC ACID, GLUTAMIC ACID, GLYCINE, HISTIDINE, PROLINE, SERINE, TAURINE, and TYROSINE",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA019492",
+    "product_ndc": "0990-4179"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "POTASSIUM CHLORIDE"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Potassium Chloride",
+    "generic_name": "POTASSIUM CHLORIDE",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA020161",
+    "product_ndc": "0990-7074"
+   },
+   {
+    "brand_name": "Potassium Chloride",
+    "generic_name": "POTASSIUM CHLORIDE",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA020161",
+    "product_ndc": "0990-7077"
+   },
+   {
+    "brand_name": "Potassium Chloride",
+    "generic_name": "POTASSIUM CHLORIDE",
+    "labeler_name": "Baxter Healthcare Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA019904",
+    "product_ndc": "0338-0703"
+   },
+   {
+    "brand_name": "Potassium Chloride",
+    "generic_name": "POTASSIUM CHLORIDE",
+    "labeler_name": "Baxter Healthcare Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA019904",
+    "product_ndc": "0338-0705"
+   },
+   {
+    "brand_name": "Potassium Chloride",
+    "generic_name": "POTASSIUM CHLORIDE",
+    "labeler_name": "Baxter Healthcare Corporation",
+    "marketing_category": "NDA",
+    "application_number": "NDA019904",
+    "product_ndc": "0338-0709"
+   },
+   {
+    "brand_name": "Potassium Chloride",
+    "generic_name": "POTASSIUM CHLORIDE",
+    "labeler_name": "ICU Medical Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA020161",
+    "product_ndc": "0990-7075"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "MITAPIVAT"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET, FILM COATED",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "PYRUKYND",
+    "generic_name": "mitapivat",
+    "labeler_name": "Agios Pharmaceuticals, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA216196",
+    "product_ndc": "71334-205"
+   },
+   {
+    "brand_name": "PYRUKYND",
+    "generic_name": "mitapivat",
+    "labeler_name": "Agios Pharmaceuticals, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA216196",
+    "product_ndc": "71334-210"
+   },
+   {
+    "brand_name": "PYRUKYND",
+    "generic_name": "mitapivat",
+    "labeler_name": "Agios Pharmaceuticals, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA216196",
+    "product_ndc": "71334-215"
+   },
+   {
+    "brand_name": "AQVESME",
+    "generic_name": "mitapivat",
+    "labeler_name": "Agios Pharmaceuticals, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA216196",
+    "product_ndc": "71334-235"
+   },
+   {
+    "brand_name": "PYRUKYND",
+    "generic_name": "mitapivat",
+    "labeler_name": "Agios Pharmaceuticals, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA216196",
+    "product_ndc": "71334-220"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "COPPER"
+  ],
+  "route": [
+   "INTRAUTERINE"
+  ],
+  "form": "INTRAUTERINE DEVICE",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "ParaGard T 380A",
+    "generic_name": "Copper",
+    "labeler_name": "CooperSurgical, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA018680",
+    "product_ndc": "59365-5129"
+   },
+   {
+    "brand_name": "Miudella",
+    "generic_name": "Copper",
+    "labeler_name": "Organon LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA218201",
+    "product_ndc": "78206-210"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+  ],
+  "route": [
+   "INFILTRATION",
+   "PERINEURAL"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "NDA"
+  ],
+  "rld_anchored": false,
+  "reverse": true,
+  "examples": [
+   {
+    "brand_name": "Xylocaine",
+    "generic_name": "LIDOCAINE HYDROCHLORIDE",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA006488",
+    "product_ndc": "63323-485"
+   },
+   {
+    "brand_name": "Xylocaine",
+    "generic_name": "LIDOCAINE HYDROCHLORIDE",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA006488",
+    "product_ndc": "63323-486"
+   },
+   {
+    "brand_name": "Lidocaine hydrochloride",
+    "generic_name": "Lidocaine hydrochloride",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214336",
+    "product_ndc": "31722-116"
+   },
+   {
+    "brand_name": "Lidocaine hydrochloride",
+    "generic_name": "Lidocaine hydrochloride",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA214336",
+    "product_ndc": "31722-217"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "NDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "IBUTILIDE FUMARATE"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 2,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Corvert",
+    "generic_name": "ibutilide fumarate",
+    "labeler_name": "Pharmacia & Upjohn Company LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA020491",
+    "product_ndc": "0009-3794"
+   },
+   {
+    "brand_name": "Corvert",
+    "generic_name": "ibutilide fumarate",
+    "labeler_name": "Pharmacia & Upjohn Company LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA020491",
+    "product_ndc": "0009-3794"
+   },
+   {
+    "brand_name": "Ibutilide Fumarate",
+    "generic_name": "Ibutilide Fumarate",
+    "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA204146",
+    "product_ndc": "23155-326"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "TESTOSTERONE"
+  ],
+  "route": [
+   "TRANSDERMAL"
+  ],
+  "form": "GEL",
+  "boxed_labels": 9,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": true,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Testim",
+    "generic_name": "testosterone",
+    "labeler_name": "Endo USA, Inc.",
+    "marketing_category": "NDA",
+    "application_number": "NDA021454",
+    "product_ndc": "66887-001"
+   },
+   {
+    "brand_name": "AndroGel",
+    "generic_name": "Testosterone",
+    "labeler_name": "ASCEND Therapeutics U.S., LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA021015",
+    "product_ndc": "17139-501"
+   },
+   {
+    "brand_name": "AndroGel",
+    "generic_name": "Testosterone",
+    "labeler_name": "ASCEND Therapeutics U.S., LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA021015",
+    "product_ndc": "17139-525"
+   },
+   {
+    "brand_name": "AndroGel",
+    "generic_name": "Testosterone",
+    "labeler_name": "ASCEND Therapeutics U.S., LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA021015",
+    "product_ndc": "17139-550"
+   },
+   {
+    "brand_name": "AndroGel",
+    "generic_name": "Testosterone",
+    "labeler_name": "ASCEND Therapeutics U.S., LLC",
+    "marketing_category": "NDA",
+    "application_number": "NDA022309",
+    "product_ndc": "17139-562"
+   },
+   {
+    "brand_name": "Testosterone",
+    "generic_name": "Testosterone",
+    "labeler_name": "Actavis Pharma, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091073",
+    "product_ndc": "0591-3524"
+   }
+  ],
+  "boxed_labels_post_stub": 9,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA",
+   "NDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": true
+ },
+ {
+  "ingredients": [
+   "DENOSUMAB-ADET"
+  ],
+  "route": [
+   "SUBCUTANEOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "BLA"
+  ],
+  "nonboxed_cats": [
+   "BLA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "DEGEVMA",
+    "generic_name": "denosumab-adet",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA761481",
+    "product_ndc": "51759-207"
+   },
+   {
+    "brand_name": "PONLIMSI",
+    "generic_name": "denosumab-adet",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "BLA",
+    "application_number": "BLA761385",
+    "product_ndc": "51759-309"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "BLA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "BLA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "DEXTROAMPHETAMINE SULFATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 9,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Dextroamphetamine Sulfate",
+    "generic_name": "Dextroamphetamine Sulfate",
+    "labeler_name": "Winder Laboratories LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212160",
+    "product_ndc": "75826-124"
+   },
+   {
+    "brand_name": "Dextroamphetamine Sulfate",
+    "generic_name": "Dextroamphetamine Sulfate",
+    "labeler_name": "Winder Laboratories LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212160",
+    "product_ndc": "75826-125"
+   },
+   {
+    "brand_name": "Dextroamphetamine Sulfate",
+    "generic_name": "Dextroamphetamine Sulfate",
+    "labeler_name": "Winder Laboratories LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212160",
+    "product_ndc": "75826-126"
+   },
+   {
+    "brand_name": "DEXTROAMPHETAMINE SULFATE",
+    "generic_name": "DEXTROAMPHETAMINE SULFATE",
+    "labeler_name": "Aurolife Pharma, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202893",
+    "product_ndc": "13107-035"
+   },
+   {
+    "brand_name": "DEXTROAMPHETAMINE SULFATE",
+    "generic_name": "DEXTROAMPHETAMINE SULFATE",
+    "labeler_name": "Aurolife Pharma, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202893",
+    "product_ndc": "13107-036"
+   },
+   {
+    "brand_name": "DEXTROAMPHETAMINE SULFATE",
+    "generic_name": "dextroamphetamine sulfate",
+    "labeler_name": "SUNRISE PHARMACEUTICAL, INC.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210059",
+    "product_ndc": "11534-189"
+   }
+  ],
+  "boxed_labels_post_stub": 9,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "MIDODRINE HYDROCHLORIDE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 15,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Midodrine Hydrochloride",
+    "generic_name": "Midodrine Hydrochloride",
+    "labeler_name": "Apotex Corp",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA077746",
+    "product_ndc": "60505-1320"
+   },
+   {
+    "brand_name": "Midodrine Hydrochloride",
+    "generic_name": "midodrine hydrochloride",
+    "labeler_name": "Mylan Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076577",
+    "product_ndc": "0378-1903"
+   },
+   {
+    "brand_name": "Midodrine Hydrochloride",
+    "generic_name": "Midodrine Hydrochloride",
+    "labeler_name": "Apotex Corp",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA077746",
+    "product_ndc": "60505-1321"
+   },
+   {
+    "brand_name": "Midodrine Hydrochloride",
+    "generic_name": "Midodrine Hydrochloride",
+    "labeler_name": "First Nation Group, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217271",
+    "product_ndc": "81469-141"
+   },
+   {
+    "brand_name": "Midodrine Hydrochloride",
+    "generic_name": "Midodrine Hydrochloride",
+    "labeler_name": "First Nation Group, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217271",
+    "product_ndc": "81469-139"
+   },
+   {
+    "brand_name": "Midodrine Hydrochloride",
+    "generic_name": "Midodrine Hydrochloride",
+    "labeler_name": "First Nation Group, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA217271",
+    "product_ndc": "81469-140"
+   }
+  ],
+  "boxed_labels_post_stub": 15,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "MAGNESIUM SULFATE",
+   "POTASSIUM SULFATE",
+   "SODIUM SULFATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "SOLUTION",
+  "boxed_labels": 2,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Sodium sulfate, potassium sulfate and magnesium sulfate",
+    "generic_name": "Sodium sulfate, potassium sulfate and magnesium sulfate",
+    "labeler_name": "Camber Pharmaceuticals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212903",
+    "product_ndc": "31722-098"
+   },
+   {
+    "brand_name": "Sodium sulfate, potassium sulfate and magnesium sulfate",
+    "generic_name": "Sodium sulfate, potassium sulfate and magnesium sulfate",
+    "labeler_name": "NorthStar RxLLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212903",
+    "product_ndc": "72603-278"
+   },
+   {
+    "brand_name": "Sodium Sulfate, Potassium Sulfate and Magnesium Sulfate oral",
+    "generic_name": "Sodium Sulfate, Potassium Sulfate and Magnesium Sulfate oral",
+    "labeler_name": "Macleods Pharmaceuticals Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA219429",
+    "product_ndc": "33342-546"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "IBUPROFEN"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET, FILM COATED",
+  "boxed_labels": 13,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Ibuprofen",
+    "generic_name": "Ibuprofen",
+    "labeler_name": "Ascend Laboratories, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091625",
+    "product_ndc": "67877-319"
+   },
+   {
+    "brand_name": "Ibuprofen",
+    "generic_name": "Ibuprofen",
+    "labeler_name": "Ascend Laboratories, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091625",
+    "product_ndc": "67877-320"
+   },
+   {
+    "brand_name": "Ibuprofen",
+    "generic_name": "Ibuprofen",
+    "labeler_name": "Ascend Laboratories, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA091625",
+    "product_ndc": "67877-321"
+   },
+   {
+    "brand_name": "Ibuprofen",
+    "generic_name": "Ibuprofen",
+    "labeler_name": "Westminster Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215318",
+    "product_ndc": "69367-447"
+   },
+   {
+    "brand_name": "Ibuprofen",
+    "generic_name": "Ibuprofen",
+    "labeler_name": "Westminster Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215318",
+    "product_ndc": "69367-448"
+   },
+   {
+    "brand_name": "Ibuprofen",
+    "generic_name": "Ibuprofen",
+    "labeler_name": "Westminster Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215318",
+    "product_ndc": "69367-449"
+   }
+  ],
+  "boxed_labels_post_stub": 13,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "DISOPYRAMIDE PHOSPHATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "CAPSULE",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "DISOPYRAMIDE PHOSPHATE",
+    "generic_name": "DISOPYRAMIDE PHOSPHATE",
+    "labeler_name": "Dr. Reddy's Labratories Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA070173",
+    "product_ndc": "75907-026"
+   },
+   {
+    "brand_name": "DISOPYRAMIDE PHOSPHATE",
+    "generic_name": "DISOPYRAMIDE PHOSPHATE",
+    "labeler_name": "Dr. Reddy's Labratories Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA070173",
+    "product_ndc": "75907-027"
+   },
+   {
+    "brand_name": "Disopyramide Phosphate",
+    "generic_name": "Disopyramide Phosphate",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA070101",
+    "product_ndc": "0093-3127"
+   },
+   {
+    "brand_name": "Disopyramide Phosphate",
+    "generic_name": "Disopyramide Phosphate",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA070102",
+    "product_ndc": "0093-3129"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "ETHINYL ESTRADIOL",
+   "NORETHINDRONE ACETATE"
+  ],
+  "route": [
+   "ORAL"
+  ],
+  "form": "TABLET",
+  "boxed_labels": 9,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "LUIZZA 1/20",
+    "generic_name": "norethindrone acetate and ethinyl estradiol",
+    "labeler_name": "Xiromed, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202771",
+    "product_ndc": "70700-313"
+   },
+   {
+    "brand_name": "LUIZZA 1.5/30",
+    "generic_name": "norethindrone acetate and ethinyl estradiol",
+    "labeler_name": "Xiromed LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202770",
+    "product_ndc": "70700-314"
+   },
+   {
+    "brand_name": "Junel 21 Day",
+    "generic_name": "Norethindrone Acetate and Ethinyl Estradiol",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076380",
+    "product_ndc": "0555-9025"
+   },
+   {
+    "brand_name": "Norethindrone Acetate and Ethinyl Estradiol",
+    "generic_name": "Norethindrone Acetate and Ethinyl Estradiol",
+    "labeler_name": "Glenmark Pharmaceuticals Inc., USA",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA206969",
+    "product_ndc": "68462-132"
+   },
+   {
+    "brand_name": "Junel 21 Day",
+    "generic_name": "Norethindrone Acetate and Ethinyl Estradiol",
+    "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076381",
+    "product_ndc": "0555-9027"
+   },
+   {
+    "brand_name": "NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL",
+    "generic_name": "norethindrone acetate and ethinyl estradiol",
+    "labeler_name": "Mylan Pharmaceuticals Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA202770",
+    "product_ndc": "0378-7274"
+   }
+  ],
+  "boxed_labels_post_stub": 9,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FLUPHENAZINE DECANOATE"
+  ],
+  "route": [
+   "INTRAMUSCULAR",
+   "SUBCUTANEOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 7,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Fluphenazine Decanoate",
+    "generic_name": "Fluphenazine Decanoate",
+    "labeler_name": "Par Health USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203732",
+    "product_ndc": "42023-129"
+   },
+   {
+    "brand_name": "Fluphenazine Decanoate",
+    "generic_name": "Fluphenazine Decanoate",
+    "labeler_name": "Par Health USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA203732",
+    "product_ndc": "42023-129"
+   },
+   {
+    "brand_name": "FLUPHENAZINE DECANOATE",
+    "generic_name": "FLUPHENAZINE DECANOATE",
+    "labeler_name": "Eugia US LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207739",
+    "product_ndc": "55150-267"
+   },
+   {
+    "brand_name": "Fluphenazine Decanoate",
+    "generic_name": "FLUPHENAZINE DECANOATE",
+    "labeler_name": "Mylan Institutional LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075918",
+    "product_ndc": "67457-359"
+   },
+   {
+    "brand_name": "Fluphenazine Decanoate",
+    "generic_name": "Fluphenazine Decanoate",
+    "labeler_name": "Sagent Pharmaceuticals",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215509",
+    "product_ndc": "25021-838"
+   },
+   {
+    "brand_name": "fluphenazine decanoate",
+    "generic_name": "fluphenazine decanoate",
+    "labeler_name": "Gland Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA215509",
+    "product_ndc": "68083-476"
+   }
+  ],
+  "boxed_labels_post_stub": 7,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "TACROLIMUS"
+  ],
+  "route": [
+   "TOPICAL"
+  ],
+  "form": "OINTMENT",
+  "boxed_labels": 3,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Tacrolimus",
+    "generic_name": "Tacrolimus",
+    "labeler_name": "Glenmark Pharmaceuticals Inc., USA",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210393",
+    "product_ndc": "68462-534"
+   },
+   {
+    "brand_name": "Tacrolimus",
+    "generic_name": "Tacrolimus Ointment 0.1%",
+    "labeler_name": "Encube Ethicals, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA212387",
+    "product_ndc": "21922-011"
+   },
+   {
+    "brand_name": "Tacrolimus",
+    "generic_name": "Tacrolimus",
+    "labeler_name": "Glenmark Pharmaceuticals Inc., USA",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA210393",
+    "product_ndc": "68462-881"
+   },
+   {
+    "brand_name": "Tacrolimus",
+    "generic_name": "tacrolimus",
+    "labeler_name": "E. Fougera & Co. a division of Fougera Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA200744",
+    "product_ndc": "0168-0416"
+   },
+   {
+    "brand_name": "Tacrolimus",
+    "generic_name": "tacrolimus",
+    "labeler_name": "E. Fougera & Co. a division of Fougera Pharmaceuticals, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA200744",
+    "product_ndc": "0168-0417"
+   },
+   {
+    "brand_name": "Tacrolimus",
+    "generic_name": "Tacrolimus",
+    "labeler_name": "Accord Healthcare Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211688",
+    "product_ndc": "16729-422"
+   }
+  ],
+  "boxed_labels_post_stub": 3,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FLUMAZENIL"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 2,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Flumazenil",
+    "generic_name": "FLUMAZENIL",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA076955",
+    "product_ndc": "63323-424"
+   },
+   {
+    "brand_name": "Flumazenil",
+    "generic_name": "Flumazenil",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078527",
+    "product_ndc": "0143-9683"
+   },
+   {
+    "brand_name": "Flumazenil",
+    "generic_name": "Flumazenil",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078527",
+    "product_ndc": "0143-9684"
+   },
+   {
+    "brand_name": "Flumazenil",
+    "generic_name": "flumazenil",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078527",
+    "product_ndc": "0143-9783"
+   },
+   {
+    "brand_name": "Flumazenil",
+    "generic_name": "flumazenil",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078527",
+    "product_ndc": "0143-9784"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FOSPHENYTOIN SODIUM"
+  ],
+  "route": [
+   "INTRAMUSCULAR",
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Fosphenytoin Sodium",
+    "generic_name": "Fosphenytoin Sodium",
+    "labeler_name": "Amneal Pharmaceuticals LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078476",
+    "product_ndc": "65162-998"
+   },
+   {
+    "brand_name": "Fosphenytoin Sodium",
+    "generic_name": "Fosphenytoin Sodium",
+    "labeler_name": "Amneal Pharmaceuticals LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078476",
+    "product_ndc": "65162-999"
+   },
+   {
+    "brand_name": "Fosphenytoin Sodium",
+    "generic_name": "Fosphenytoin Sodium",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA077989",
+    "product_ndc": "0641-6136"
+   },
+   {
+    "brand_name": "Fosphenytoin Sodium",
+    "generic_name": "Fosphenytoin Sodium",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA077989",
+    "product_ndc": "0641-6137"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "KETOROLAC TROMETHAMINE"
+  ],
+  "route": [
+   "INTRAMUSCULAR"
+  ],
+  "form": "INJECTION",
+  "boxed_labels": 4,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Ketorolac Tromethamine",
+    "generic_name": "Ketorolac Tromethamine",
+    "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075772",
+    "product_ndc": "0641-6043"
+   },
+   {
+    "brand_name": "KETOROLAC TROMETHAMINE",
+    "generic_name": "KETOROLAC TROMETHAMINE",
+    "labeler_name": "Onesource Specialty Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078299",
+    "product_ndc": "83270-155"
+   },
+   {
+    "brand_name": "KETOROLAC TROMETHAMINE",
+    "generic_name": "KETOROLAC TROMETHAMINE",
+    "labeler_name": "Onesource Specialty Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA201155",
+    "product_ndc": "83270-159"
+   },
+   {
+    "brand_name": "ketorolac tromethamine",
+    "generic_name": "ketorolac tromethamine",
+    "labeler_name": "Sun Pharmaceutical Industries, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078737",
+    "product_ndc": "47335-935"
+   },
+   {
+    "brand_name": "Ketorolac Tromethamine",
+    "generic_name": "Ketorolac Tromethamine",
+    "labeler_name": "Nephron Pharmaceuticals Corporation",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA211445",
+    "product_ndc": "0487-6232"
+   }
+  ],
+  "boxed_labels_post_stub": 4,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "LEVALBUTEROL HYDROCHLORIDE"
+  ],
+  "route": [
+   "RESPIRATORY (INHALATION)"
+  ],
+  "form": "SOLUTION",
+  "boxed_labels": 2,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Levalbuterol",
+    "generic_name": "Levalbuterol",
+    "labeler_name": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207625",
+    "product_ndc": "81894-102"
+   },
+   {
+    "brand_name": "Levalbuterol",
+    "generic_name": "Levalbuterol",
+    "labeler_name": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207625",
+    "product_ndc": "81894-101"
+   },
+   {
+    "brand_name": "Levalbuterol",
+    "generic_name": "Levalbuterol",
+    "labeler_name": "Luoxin Aurovitas Pharma (Chengdu) Co., Ltd.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207625",
+    "product_ndc": "81894-103"
+   },
+   {
+    "brand_name": "Levalbuterol",
+    "generic_name": "Levalbuterol",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207625",
+    "product_ndc": "65862-943"
+   },
+   {
+    "brand_name": "Levalbuterol",
+    "generic_name": "Levalbuterol",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207625",
+    "product_ndc": "65862-944"
+   },
+   {
+    "brand_name": "Levalbuterol",
+    "generic_name": "Levalbuterol",
+    "labeler_name": "Aurobindo Pharma Limited",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA207625",
+    "product_ndc": "65862-945"
+   }
+  ],
+  "boxed_labels_post_stub": 2,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FLOXURIDINE"
+  ],
+  "route": [
+   "INTRA-ARTERIAL"
+  ],
+  "form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Floxuridine",
+    "generic_name": "FLOXURIDINE",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075837",
+    "product_ndc": "63323-145"
+   },
+   {
+    "brand_name": "Floxuridine",
+    "generic_name": "Floxuridine",
+    "labeler_name": "JND Therapeutics, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA075387",
+    "product_ndc": "81643-9270"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ },
+ {
+  "ingredients": [
+   "FLUDARABINE PHOSPHATE"
+  ],
+  "route": [
+   "INTRAVENOUS"
+  ],
+  "form": "INJECTION, SOLUTION",
+  "boxed_labels": 1,
+  "nonboxed_labels": 1,
+  "boxed_cats": [
+   "ANDA"
+  ],
+  "nonboxed_cats": [
+   "ANDA"
+  ],
+  "rld_anchored": false,
+  "reverse": false,
+  "examples": [
+   {
+    "brand_name": "Fludarabine",
+    "generic_name": "FLUDARABINE PHOSPHATE",
+    "labeler_name": "Fresenius Kabi USA, LLC",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA078393",
+    "product_ndc": "63323-192"
+   },
+   {
+    "brand_name": "Fludarabine Phosphate",
+    "generic_name": "Fludarabine Phosphate",
+    "labeler_name": "Hisun Pharmaceuticals USA, Inc.",
+    "marketing_category": "ANDA",
+    "application_number": "ANDA220196",
+    "product_ndc": "42658-024"
+   }
+  ],
+  "boxed_labels_post_stub": 1,
+  "nonboxed_labels_post_stub": 1,
+  "boxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "nonboxed_cats_post_stub": [
+   "ANDA"
+  ],
+  "rld_anchored_post_stub": false
+ }
+]

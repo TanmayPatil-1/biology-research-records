@@ -1,0 +1,69 @@
+idx,ingredients,route,form,classification,tranche,note
+0,TRANEXAMIC ACID,INTRAVENOUS,"INJECTION, SOLUTION",real discordance,first34,recent-addition lag (boxed added 2025-08-29)
+1,EVEROLIMUS,ORAL,TABLET,legit indication-formulation-strength split,first34,hand-validated first tranche
+2,DENOSUMAB,SUBCUTANEOUS,INJECTION,legit indication-formulation-strength split,first34,hand-validated first tranche
+3,CARBOPROST TROMETHAMINE,INTRAMUSCULAR,"INJECTION, SOLUTION",format-era relocation,first34,hand-validated first tranche
+4,PIPERACILLIN SODIUM+TAZOBACTAM SODIUM,INTRAVENOUS,"INJECTION, POWDER, FOR SOLUTION",pharmacy-bulk pseudo-boxed,first34,hand-validated first tranche
+5,NADOLOL,ORAL,TABLET,format-era relocation,first34,hand-validated first tranche
+6,ATENOLOL,ORAL,TABLET,format-era relocation,first34,hand-validated first tranche
+7,AMPICILLIN SODIUM,INTRAVENOUS,"INJECTION, POWDER, FOR SOLUTION",pharmacy-bulk pseudo-boxed,first34,hand-validated first tranche
+8,PROGESTERONE,ORAL,CAPSULE,real discordance,first34,"reverse removal lag, removal date not established"
+9,FLUOROURACIL,INTRAVENOUS,"INJECTION, SOLUTION",real discordance,first34,recent-addition lag (boxed added Nov 2025)
+10,LIRAGLUTIDE,SUBCUTANEOUS,"INJECTION, SOLUTION",real discordance,first34,past-grace
+11,FLECAINIDE ACETATE,ORAL,TABLET,format-era relocation,first34,hand-validated first tranche
+12,NORETHINDRONE,ORAL,TABLET,format-era relocation,first34,hand-validated first tranche
+13,PIPERACILLIN SODIUM+TAZOBACTAM SODIUM,INTRAVENOUS,"INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",pharmacy-bulk pseudo-boxed,first34,hand-validated first tranche
+14,GLIPIZIDE+METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED",real discordance,first34,past-grace
+15,METRONIDAZOLE,INTRAVENOUS,"INJECTION, SOLUTION",format-era relocation,first34,hand-validated first tranche
+16,ENALAPRIL MALEATE,ORAL,TABLET,format-era relocation,remaining34,"Genuine fetal-toxicity boxed warning on 6 labels incl. Vasotec NDA; both non-boxed labels are old-format (unnumbered INDICATIONS, warnings field) and carry 'when pregnancy is detected' fetal text in warnings. Same pattern as top-34 promethazine/benzonatate: warning present, filed in Warnings, no boxed section."
+17,DENOSUMAB,SUBCUTANEOUS,"INJECTION, SOLUTION",legit indication-formulation-strength split,remaining34,"Boxed = osteoporosis biosimilars 60mg/mL (severe hypocalcemia in advanced CKD); non-boxed = oncology/skeletal-related-events products 120mg/1.7mL, same sponsors. Indication+strength split invisible to unit."
+18,HYDROCHLOROTHIAZIDE+TRIAMTERENE,ORAL,CAPSULE,format-era relocation,first34,hand-validated first tranche
+19,LENALIDOMIDE,ORAL,CAPSULE,real discordance,first34,past-grace
+20,DEXTROMETHORPHAN HYDROBROMIDE+PROMETHAZINE HYDROCHLORIDE,ORAL,SOLUTION,format-era relocation,first34,hand-validated first tranche
+21,MEXILETINE HYDROCHLORIDE,ORAL,CAPSULE,format-era relocation,first34,hand-validated first tranche
+22,TRANEXAMIC ACID,INTRAVENOUS,INJECTION,real discordance,first34,recent-addition lag (boxed added 2025-08-29)
+23,AMPICILLIN SODIUM+SULBACTAM SODIUM,INTRAVENOUS,"INJECTION, POWDER, FOR SOLUTION",pharmacy-bulk pseudo-boxed,first34,hand-validated first tranche
+24,IMIQUIMOD,TOPICAL,CREAM,legit indication-formulation-strength split,first34,hand-validated first tranche
+25,FUROSEMIDE,INTRAMUSCULAR+INTRAVENOUS,"INJECTION, SOLUTION",format-era relocation,first34,hand-validated first tranche
+26,HYDROXYUREA,ORAL,CAPSULE,legit indication-formulation-strength split,first34,hand-validated first tranche
+27,PYRIDOSTIGMINE BROMIDE,ORAL,TABLET,legit indication-formulation-strength split,first34,hand-validated first tranche
+28,RANIBIZUMAB,INTRAVITREAL,"INJECTION, SOLUTION",legit indication-formulation-strength split,first34,hand-validated first tranche
+29,NAFCILLIN SODIUM,INTRAVENOUS,"INJECTION, POWDER, FOR SOLUTION",pharmacy-bulk pseudo-boxed,first34,hand-validated first tranche
+30,FUROSEMIDE,INTRAMUSCULAR+INTRAVENOUS,INJECTION,format-era relocation,first34,hand-validated first tranche
+31,AMPHOTERICIN B,INTRAVENOUS,"INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",legit indication-formulation-strength split,first34,hand-validated first tranche
+32,PROMETHAZINE HYDROCHLORIDE,ORAL,TABLET,format-era relocation,first34,hand-validated first tranche
+33,BENZONATATE,ORAL,"CAPSULE, LIQUID FILLED",format-era relocation,first34,hand-validated first tranche
+34,HYDROCHLOROTHIAZIDE+TRIAMTERENE,ORAL,TABLET,format-era relocation,first34,hand-validated first tranche
+35,CEFTAZIDIME,INTRAVENOUS,"INJECTION, POWDER, FOR SOLUTION",pharmacy-bulk pseudo-boxed,first34,hand-validated first tranche
+36,FLUOCINONIDE,TOPICAL,CREAM,other-artifact: pseudo-boxed notice (+strength split),remaining34,"Sole boxed field is 'Important: For skin use only...' notice on 0.1% cream, not a boxed warning; non-boxed are 0.05% creams. No boxed warning exists for either strength."
+37,SODIUM CHLORIDE,INTRAMUSCULAR+INTRAVENOUS+SUBCUTANEOUS,"INJECTION, SOLUTION",legit indication-formulation-strength split,remaining34,"Boxed = Bacteriostatic NaCl with 0.9% benzyl alcohol preservative ('NOT FOR USE IN NEONATES', benzyl-alcohol toxicity in warnings/description); non-boxed = preservative-free NaCl, explicitly no bacteriostat. Inactive-ingredient formulation split invisible to active-ingredient unit."
+38,WATER,INTRAVENOUS,"INJECTION, SOLUTION",pharmacy-bulk pseudo-boxed,remaining34,Boxed field = 'Pharmacy Bulk Package - Not for Direct Infusion. FOR USE ONLY WITH AUTOMATED COMPOUNDING DEVICES.' Non-boxed are regular sterile-water diluent labels (one is a Remodulin-diluent join).
+39,TRIAMTERENE,ORAL,CAPSULE,format-era relocation,remaining34,Boxed side is Dyrenium old-format label with Warnings hyperkalemia text mapped into boxed field; all 3 non-boxed generics carry hyperkalemia text in warnings/contraindications.
+40,CLOBETASOL PROPIONATE,TOPICAL,LOTION,other-artifact: pseudo-boxed notice,remaining34,Sole boxed field is 'Important: For use on skin only...' on Lupin 0.05% lotion; Sun/Viona same-strength 0.05% lotions have no boxed field. Notice is not a boxed warning.
+41,BUDESONIDE,RESPIRATORY (INHALATION),SUSPENSION,other-artifact: pseudo-boxed notice,remaining34,Sole boxed field is 'For inhalation only. Do not swallow... jet nebulizer...' administration notice on Lupin suspension; 3 other labels same indication/strengths have no boxed field.
+42,ATAZANAVIR SULFATE,ORAL,CAPSULE,other-artifact: empty boxed field,remaining34,Sole 'boxed' label (Camber) has boxed_warning field present but empty (0 chars); atazanavir has no boxed warning. Counted only by _exists_ query.
+43,DARUNAVIR,ORAL,"TABLET, FILM COATED",other-artifact: empty boxed field,remaining34,"Sole 'boxed' label (Camber) boxed_warning = literal 'BOXED WARNING' header only (13 chars, no warning text); darunavir/ritonavir has no boxed warning text on either label."
+44,PROMETHAZINE HYDROCHLORIDE,ORAL,SOLUTION,format-era relocation,remaining34,Genuine pediatric (<2y) respiratory-depression boxed text on PAI label; both Chartwell non-boxed labels are old-format and carry '<2 years / respiratory depression' text in warnings. Mirrors top-34 promethazine tablet.
+45,LENACAPAVIR SODIUM,ORAL,"TABLET, FILM COATED",legit indication-formulation-strength split,remaining34,"Same sponsor, different products/indications: Yeztugo (PrEP, boxed drug-resistance in undiagnosed HIV) vs Sunlenca (treatment of multidrug-resistant HIV, no boxed)."
+46,ALANINE+ARGININE+ASPARTIC ACID+GLUTAMIC ACID+GLYCINE+HISTIDINE+ISOLEUCINE+LEUCINE+LYSINE ACETATE+METHIONINE+PHENYLALANINE+PROLINE+SERINE+TAURINE+THREONINE+TRYPTOPHAN+TYROSINE+VALINE,INTRAVENOUS,"INJECTION, SOLUTION",format-era relocation,remaining34,Old-format ICU labels both sides: 10% Aminosyn-PF boxed field = 'SPECIAL PRECAUTIONS FOR CENTRAL INFUSIONS...' precautions text; 7% label carries central-venous text in indications. Strength also differs (10% vs 7%).
+47,POTASSIUM CHLORIDE,INTRAVENOUS,"INJECTION, SOLUTION",other-artifact: pseudo-boxed fragment,remaining34,"Boxed field = fragment 'Highly Concentrated' (19 chars) on ICU label; Baxter label carries identical highly-concentrated ready-to-use text in indications/warnings. Fragment, not a boxed warning."
+48,MITAPIVAT,ORAL,"TABLET, FILM COATED",legit indication-formulation-strength split,remaining34,"Same NDA/sponsor, different brands/indications: Aqvesme 100mg thalassemia (boxed hepatocellular injury, eff 2026-08) vs Pyrukynd 5/20/50mg PK-deficiency (no boxed)."
+49,COPPER,INTRAUTERINE,INTRAUTERINE DEVICE,legit indication-formulation-strength split,remaining34,"Different devices/products: Miudella (new, boxed improper-insertion/REMS, eff 2026-12) vs ParaGard T 380A (older device, no boxed). Not a generic/RLD pair."
+50,LIDOCAINE HYDROCHLORIDE ANHYDROUS,INFILTRATION+PERINEURAL,"INJECTION, SOLUTION",other-artifact: empty boxed field,remaining34,Sole 'boxed' label (Camber) boxed_warning empty (0 chars); Xylocaine NDA non-boxed. Lidocaine injection has no boxed warning text on either.
+51,IBUTILIDE FUMARATE,INTRAVENOUS,"INJECTION, SOLUTION",format-era relocation,remaining34,"Genuine torsades/life-threatening-arrhythmia boxed text on Corvert NDA (2 label docs, same app/date); Heritage generic is old-format and carries torsades/polymorphic VT text in warnings (and indications)."
+52,TESTOSTERONE,TRANSDERMAL,GEL,other-artifact: field relocation into indications,remaining34,"Upsher-Smith modern PLR label has no boxed_warning field, but its indications_and_usage field opens with the full 'WARNING: SECONDARY EXPOSURE TO TESTOSTERONE... complete boxed warning' text - boxed text present in document, mis-filed/merged into indications field. Not a missing warning."
+53,DENOSUMAB-ADET,SUBCUTANEOUS,"INJECTION, SOLUTION",legit indication-formulation-strength split,remaining34,Teva pair: Ponlimsi osteoporosis (boxed hypocalcemia) vs Degevma oncology/skeletal events (no boxed). Same split as denosumab units.
+54,DEXTROAMPHETAMINE SULFATE,ORAL,TABLET,format-era relocation,remaining34,"Genuine abuse/misuse/addiction boxed text on 9 labels; sole non-boxed KVK label (eff 2024-01-17, old-format) carries the identical modern abuse/misuse/addiction text at head of warnings field."
+55,MIDODRINE HYDROCHLORIDE,ORAL,TABLET,format-era relocation,remaining34,Genuine supine-hypertension boxed text on 15 labels; sole non-boxed Par label is old-format and carries supine BP text in indications and warnings.
+56,MAGNESIUM SULFATE+POTASSIUM SULFATE+SODIUM SULFATE,ORAL,SOLUTION,other-artifact: empty boxed field,remaining34,"Both 'boxed' labels (Camber/NorthStar, same ANDA/date) have empty boxed_warning (0 chars); bowel-prep sulfates have no boxed warning."
+57,IBUPROFEN,ORAL,"TABLET, FILM COATED",format-era relocation,remaining34,Genuine NSAID CV/GI boxed text on 13 labels; sole non-boxed Chartwell label carries CV-thrombotic/GI text in warnings and boxed preamble ('Carefully consider...') at head of indications.
+58,DISOPYRAMIDE PHOSPHATE,ORAL,CAPSULE,format-era relocation,remaining34,CAST mortality boxed text on Dr Reddy label; Teva non-boxed old-format label carries CAST/mortality text in warnings.
+59,ETHINYL ESTRADIOL+NORETHINDRONE ACETATE,ORAL,TABLET,format-era relocation,remaining34,COC cigarette-smoking boxed text on 7 labels (2 further boxed labels are menopause estrogen+progestin products with dementia/breast-cancer boxed - indication split within boxed side); sole non-boxed Xiromed Luizza 1.5/30 old-format label carries cigarette-smoking text in warnings.
+60,FLUPHENAZINE DECANOATE,INTRAMUSCULAR+SUBCUTANEOUS,"INJECTION, SOLUTION",format-era relocation,remaining34,"Antipsychotic dementia-mortality boxed text on 7 labels; sole non-boxed Fresenius label old-format, carries dementia-related psychosis/increased mortality text in warnings."
+61,TACROLIMUS,TOPICAL,OINTMENT,format-era relocation,remaining34,"Topical calcineurin malignancy boxed text on 3 labels; sole non-boxed Glenmark label old-format, carries calcineurin/malignancy text in warnings."
+62,FLUMAZENIL,INTRAVENOUS,"INJECTION, SOLUTION",format-era relocation,remaining34,"Seizures boxed text on Hikma labels; sole non-boxed Fresenius label old-format, carries seizures/cyclic-antidepressant text in warnings/contraindications."
+63,FOSPHENYTOIN SODIUM,INTRAMUSCULAR+INTRAVENOUS,INJECTION,format-era relocation,remaining34,"Rapid-infusion cardiovascular boxed text on Hikma label; sole non-boxed Amneal label old-format, carries rapid-infusion/cardiovascular-risk text in warnings."
+64,KETOROLAC TROMETHAMINE,INTRAMUSCULAR,INJECTION,format-era relocation,remaining34,"Ketorolac boxed text (short-term/opioid-level, GI/CV) on 4 labels; sole non-boxed Nephron label carries short-term/opioid-level text in warnings and boxed preamble at head of indications field."
+65,LEVALBUTEROL HYDROCHLORIDE,RESPIRATORY (INHALATION),SOLUTION,other-artifact: pseudo-boxed notice,remaining34,"Boxed field = 'For Oral Inhalation Only... only for use with a nebulizer' administration notice (2 labels, same ANDA/date); Ritedose label same indication has no boxed field."
+66,FLOXURIDINE,INTRA-ARTERIAL,"INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",format-era relocation,remaining34,Old-format both sides: JND boxed field = qualified-physician/antimetabolite supervision warning; Fresenius non-boxed old-format label carries severe-toxic-reaction/hospitalization warning text in warnings.
+67,FLUDARABINE PHOSPHATE,INTRAVENOUS,"INJECTION, SOLUTION",real discordance,remaining34,"Fresenius label carries genuine fludarabine boxed text (qualified-physician supervision, severe marrow suppression). Hisun ANDA220196 label eff 2026-09-20 is modern PLR format (warnings_and_cautions with numbered 5.x subsections, recent_major_changes) with myelosuppression/neurotoxicity in 5.1-5.2 but no boxed_warning section - parallels top-34 liraglutide pattern. Warning text present in Warnings and Precautions; boxed section absent."
