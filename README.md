@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.28.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.29.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -619,8 +619,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 76 of the 79 records have a `requirements.txt`.
-- `CHANGELOG.md` — present in 78 of the 79 records, recording
+  `reproduce.sh`; 77 of the 80 records have a `requirements.txt`.
+- `CHANGELOG.md` — present in 79 of the 80 records, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -739,7 +739,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 79 records for different readers.
+  through the 80 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -880,7 +880,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 80 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 80 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 64 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1689,7 +1689,7 @@ these, applied to the record itself:
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 80 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 63 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 80 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 64 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -1706,7 +1706,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 79 records does not).
+  does not have one yet (currently 1 of the 80 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2080,7 +2080,7 @@ Cite the repository, the specific record, and the date you accessed it —
 and, because numbers may change and statuses are dated, the
 commit you read and the record's status (Preliminary, Settled, or Settled (core); exploratory appendix Preliminary). For example:
 
-> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.15.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Settled, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.29.0 (2026-12-30; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Settled digital research record (not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
 
 In short: author, year, record title and folder, this repository,
 "Preliminary/Settled research record" (as labeled), commit hash, and access date.

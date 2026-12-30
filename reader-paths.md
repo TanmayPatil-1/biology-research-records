@@ -2,10 +2,10 @@
 
 [Back to Biology Research Records — index of all 80 records (16 Settled, 64 Preliminary)](README.md)
 
-Version v0.28.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.29.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-79 research records by Tanmay Patil (16 Settled, 64 Preliminary; Settled is not peer review), made with
+80 research records by Tanmay Patil (16 Settled, 64 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -41,7 +41,7 @@ Most records ask one plain question: how do the labels people
 and trials end up with differ across measurement and reporting choices?
 
 Pick the path that sounds like you. You do not need to read
-all thirty-nine, and you do not need to finish a path in one sitting.
+all 80, and you do not need to finish a path in one sitting.
 
 ## Pick a path in 30 seconds
 
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 79 records appear in at least one path (16 Settled, 64 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 64 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
