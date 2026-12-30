@@ -1,0 +1,17 @@
+.gitignore
+CHANGELOG.md
+LICENSE-CC-BY-4.0
+LICENSE-MIT
+README.md
+code/01_brfss_episodes.py
+code/02_brfss_design_ses.py
+code/03_make_figure.py
+figures/trend-artifacts-2024-2025.png
+reproduce.sh
+requirements.txt
+results/design_ses_2024_2025.csv
+results/episodes_2021_2025.csv
+results/hispanic_2024_2025.csv
+results/meta.json
+results/sensitivity_2024_2025.csv
+ALLOWLIST.txt

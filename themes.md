@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 90 records (16 Settled, 74 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 91 records (16 Settled, 75 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 90 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 74 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 74 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 75 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -317,6 +317,8 @@ record and the underlying trial are not the same thing.
   0/24 on material searched as of 2026-12-29, with 9/13 supplement
   rows checked; unsearched supplements are not counted as silent.
 
+- [`brfss-missing-state-pooled-trend-artifact`](brfss-missing-state-pooled-trend-artifact/) (Preliminary): pooled BRFSS 2024→2025 trends absorbed a median 0.209 pp composition artifact when CA/MS/NV dropped out; episodic, California-driven, pooled estimates only.
+
 **What this does not prove.** It does not prove rule-breaking,
 noncompliance, or that follow-up never happened outside the registry.
 [`deadline-bunching-on-time-invisible`](deadline-bunching-on-time-invisible/) is about submission timing;
@@ -442,7 +444,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 74 Preliminary; Settled is not
+carry their own status (16 Settled, 75 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
