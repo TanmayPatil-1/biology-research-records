@@ -1,0 +1,8 @@
+group,diagnosis,patients,beats,header_minutes
+adult,TOF with VT,8,14058,189.4672
+adult,TOF with nsVT,1,1683,18.9922
+adult,TOF without VT,1,2025,28.4468
+child,AVNRT,13,34265,308.6279
+child,AVRT,10,30714,254.7462
+child,AVRT-PJRT,1,340,3.1150
+child,AVRT-WPW,5,30839,303.6295

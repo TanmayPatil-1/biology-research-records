@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Cumulative share of beats and recording time by patients ranked largest first</title>
+<desc id="fig-desc">Both curves rise steeply: the top 5 of 39 patients reach 61.5 percent of annotated beats and 61.2 percent of recording time, far above the dashed equal-share diagonal. Data in results/table1_concentration.csv.</desc>
+<rect width="720" height="440" fill="white"/>
+<line x1="70" y1="30" x2="70" y2="380" stroke="#333"/>
+<line x1="70" y1="380" x2="690" y2="380" stroke="#333"/>
+<polyline fill="none" stroke="#999" stroke-dasharray="5,5" points="70.0,380.0 690.0,30.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="85.9,332.4 101.8,286.4 117.7,242.7 133.6,199.1 149.5,165.8 165.4,147.7 181.3,137.9 197.2,128.9 213.1,120.1 229.0,112.2 244.9,105.9 260.8,99.9 276.7,94.3 292.6,88.6 308.5,84.0 324.4,79.9 340.3,75.9 356.2,72.1 372.1,68.4 387.9,64.7 403.8,61.0 419.7,57.5 435.6,54.2 451.5,51.3 467.4,48.6 483.3,46.3 499.2,44.2 515.1,42.3 531.0,40.7 546.9,39.4 562.8,38.1 578.7,36.9 594.6,35.7 610.5,34.6 626.4,33.5 642.3,32.4 658.2,31.4 674.1,30.4 690.0,30.0"/>
+<polyline fill="none" stroke="#ea580c" stroke-width="2.5" points="85.9,331.0 101.8,284.8 117.7,239.9 133.6,196.5 149.5,164.9 165.4,152.3 181.3,143.0 197.2,135.1 213.1,127.5 229.0,120.5 244.9,114.3 260.8,109.0 276.7,103.7 292.6,98.6 308.5,93.7 324.4,88.7 340.3,84.0 356.2,79.3 372.1,74.7 387.9,70.2 403.8,66.1 419.7,62.0 435.6,58.2 451.5,55.5 467.4,52.8 483.3,50.2 499.2,47.8 515.1,45.5 531.0,43.2 546.9,41.3 562.8,39.5 578.7,37.7 594.6,36.0 610.5,34.8 626.4,33.6 642.3,32.5 658.2,31.5 674.1,30.4 690.0,30.0"/>
+<line x1="149.5" y1="30" x2="149.5" y2="380" stroke="#666" stroke-dasharray="3,3"/>
+<circle cx="149.5" cy="164.9" r="4" fill="#ea580c"/>
+<text x="157.5" y="156.9" font-family="sans-serif" font-size="14">top 5: 61.5% of beats, 61.2% of time</text>
+<text x="500" y="100" font-family="sans-serif" font-size="14" fill="#ea580c">annotated beats</text>
+<text x="500" y="122" font-family="sans-serif" font-size="14" fill="#2563eb">recording time</text>
+<text x="500" y="144" font-family="sans-serif" font-size="14" fill="#666">equal-share reference</text>
+<text x="290.0" y="425" font-family="sans-serif" font-size="14">patients ranked largest first (of 39)</text>
+<text x="18" y="205.0" font-family="sans-serif" font-size="14" transform="rotate(-90 18 205.0)">cumulative share (%)</text>
+<text x="62" y="398" font-family="sans-serif" font-size="12">0</text>
+<text x="676.0" y="398" font-family="sans-serif" font-size="12">39</text>
+<text x="36" y="42" font-family="sans-serif" font-size="12">100%</text>
+</svg>

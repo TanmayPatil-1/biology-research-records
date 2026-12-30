@@ -277,3 +277,9 @@ Thumbs.db
 !ctgov-major-qc-first-posting/data/README.txt
 !cephalosporin-10pct-persistence/data/README.txt
 !nhsn-reporting-regimes/appendix-who-kept-reporting/data/README.txt
+!leipzig-chd-ecg-concentration/data/README.txt
+!leipzig-chd-ecg-concentration/data/concentration_ranked.csv
+!leipzig-chd-ecg-concentration/data/duration_reconciliation.json
+!leipzig-chd-ecg-concentration/data/group_diagnosis.csv
+!leipzig-chd-ecg-concentration/data/label_by_group.csv
+!leipzig-chd-ecg-concentration/data/uptake_census.csv

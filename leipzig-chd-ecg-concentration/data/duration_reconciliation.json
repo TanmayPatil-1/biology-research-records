@@ -1,0 +1,49 @@
+{
+ "claimed_minutes_abstract_and_paper": 1075.85,
+ "header_minutes_total": 1107.0248,
+ "subject_csv_minutes_total": 1107.0716,
+ "max_abs_subject_vs_header_diff_min": 0.0468,
+ "first_to_last_annotation_span_minutes_total": 1106.7708,
+ "paired_quality_section_minutes": 11.8036,
+ "header_minus_claimed_min": 31.1748,
+ "channels_by_group": {
+  "adult_14ch": 5,
+  "adult_19ch": 5,
+  "child_18ch": 4,
+  "child_19ch": 23,
+  "child_20ch": 2
+ },
+ "age_years_min_max_n_parseable": {
+  "child": [
+   5.0,
+   18.1,
+   28
+  ],
+  "adult": [
+   21.68,
+   64.16,
+   10
+  ]
+ },
+ "unparseable_age_values": [
+  ".14.3"
+ ],
+ "counts": {
+  "beats": 113924,
+  "q": 1824,
+  "quality_marks": 228,
+  "rhythm": 2238
+ },
+ "sha256_checked_ok": [
+  87,
+  87
+ ],
+ "median_header_minutes": {
+  "child": 8.3872,
+  "adult": 19.429
+ },
+ "header_minutes_range": [
+  1.2943,
+  150.5292
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "status": "Preliminary",
+ "date": "2026-12-30",
+ "dataset": "Leipzig Heart Center ECG-Database v1.0.0 (PhysioNet, ODC-By v1.0)",
+ "patients": 39,
+ "total_beats": 113924,
+ "excluded_counts": {
+  "q_beats": 1824,
+  "quality_marks": 228,
+  "rhythm_annotations": 2238
+ },
+ "sha256_files_verified": [
+  87,
+  87
+ ],
+ "top_k_cum_beat_share_pct": {
+  "1": 13.99,
+  "3": 40.04,
+  "5": 61.46,
+  "10": 74.13
+ },
+ "top_k_cum_duration_share_pct": {
+  "1": 13.6,
+  "3": 39.22,
+  "5": 61.19,
+  "10": 76.52
+ },
+ "top5_all_children_by_beats_and_duration": true,
+ "effective_n_patients_beats": 12.0,
+ "effective_n_patients_duration": 11.94,
+ "hhi_beats": 0.08334,
+ "gini_beats": 0.6124,
+ "gini_duration": 0.6336,
+ "groups": {
+  "child": {
+   "patients": 29,
+   "beats": 96158,
+   "header_minutes": 870.12,
+   "diagnoses": {
+    "AVNRT": 13,
+    "AVRT": 10,
+    "AVRT-PJRT": 1,
+    "AVRT-WPW": 5
+   }
+  },
+  "adult": {
+   "patients": 10,
+   "beats": 17766,
+   "header_minutes": 236.91,
+   "diagnoses": {
+    "TOF with VT": 8,
+    "TOF with nsVT": 1,
+    "TOF without VT": 1
+   }
+  }
+ },
+ "child_beat_share_pct": 84.41,
+ "labels_ge_500_beats": 13,
+ "labels_ge_500_child_only": 9,
+ "beats_in_child_only_labels_share_pct": 80.47,
+ "duration": {
+  "claimed_minutes_abstract_and_paper": 1075.85,
+  "header_minutes_total": 1107.0248,
+  "subject_csv_minutes_total": 1107.0716,
+  "header_minus_claimed_min": 31.1748,
+  "paired_quality_section_minutes": 11.8036
+ },
+ "channels_by_group": {
+  "adult_14ch": 5,
+  "adult_19ch": 5,
+  "child_18ch": 4,
+  "child_19ch": 23,
+  "child_20ch": 2
+ },
+ "uptake_census_structured_2026_12_30": {
+  "works_listed": 9,
+  "split_codable": 2,
+  "segment_level_split": 1,
+  "patient_level_split": 1
+ }
+}

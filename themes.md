@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 101 records (16 Settled, 85 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 102 records (16 Settled, 86 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 101 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 85 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 102 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 86 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 85 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 86 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -454,7 +454,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 85 Preliminary; Settled is not
+carry their own status (16 Settled, 86 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -464,12 +464,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 85 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 86 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.47.0. Guide page (records cited are 16 Settled, 85 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.48.0. Guide page (records cited are 16 Settled, 86 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -547,3 +547,5 @@ record — not this synthesis — for any specific figure.
 - **[nwss-wval](nwss-wval/)** — Preliminary. CDC NWSS open site-level file (atcp-73re, 603,133 site-weeks, 2022-2026, vintage 2026-12-29): influenza A / RSV WVAL is exactly 1.0 in 57.2% / 59.1% of pooled site-weeks (2026: 62.5% / 65.3%; not a hard floor), pinning the all-sites weekly median (not CDC's jurisdictional median) at 1.0 in ~2/3 of weeks since 2024, while the tail reaches 2.66e21 (RSV; 1.66e12 in the most recent week), so arithmetic/population-weighted means are unreadable as activity levels in tail weeks (weekly mean/median p90 61.1x flu / 32.4x RSV / 1.8x SARS-CoV-2 since 2024; state-week mean-vs-median category discordance 19.0%/32.6%/34.3%, of which >=2 categories 4.7%/12.3%/2.1% with SARS-CoV-2 as skew control). CDC's own median/category levels are not distorted (thresholds reproduce 603,133/603,133) - downstream re-use hazard only; live dashboards already guard the floor (FluFollower) and one state publishes a weighted average (Rhode Island, no distortion claimed); quantification, not discovery. Preliminary, AI-assisted, not peer-reviewed, no priority claim. Adjacent: nhsn-reporting-regimes (Preliminary; status does not transfer).
 
 - **[brfss-fmd-threshold](brfss-fmd-threshold/)** — Preliminary. BRFSS pooled 2022-2024 (n=1,286,331 valid MENTHLTH; replication 2011-2024, n=6,127,447; design-weighted, Taylor SEs): frequent mental distress (>=14 mentally unhealthy days/30) is mostly three answers - {15, 20, 30} = 83.10% of survey-weighted FMD (SE 0.19pp), exactly 30 = 43.26% (SE 0.25); the 14-day cutoff sits in a valley (p14 0.81% vs p15 3.78%), so 14-vs-15 stability is largely mechanical (5.2% relative). Disparity headlines swing with threshold, direction flipping by grouping (crude ratios): education 1.37 (>=6d) to 2.48 (=30d), swing 1.80; income 2.50 to 5.53, swing 2.21 [2.03-2.40] conditional on reporting income (~1 in 5 no valid income group); age swing 0.61x opposite; sex 0.95x near-flat; swing partly algebra, sign flip is the finding. Heaping and the >=6 cutoff are prior art, credited; exactly-30 may be a real ceiling, no cutoff is the true one - report >=6/>=14/=30 side by side. Survey indicator, not a diagnosis. Preliminary, AI-assisted, not peer-reviewed, no priority claim. Adjacent: lung-screening-heaping, long-covid-harmonization (Preliminary; status does not transfer).
+
+- **[leipzig-chd-ecg-concentration](leipzig-chd-ecg-concentration/)** — Preliminary. In Leipzig Heart Center ECG-Database v1.0.0 (39 patients, 113,924 annotated beats), the top 5 patients — all children — contribute 61.5% of beats and 61.2% of recording time (effective patient count 12.0/39 by beats; top 5 are 72.8% of child beats); child/adult cohort is perfectly confounded with diagnosis family (SVT vs TOF), 9 of 13 beat labels with >=500 beats are child-only, and 95.3% of child beats sit in child-only labels (80.5% of all beats; 17 of 25 labels). In a structured census of early citing/using works (9 listed, 2 split-codable, no prevalence claim), the one codable classification study split by 2-second window and now states explicitly this was not subject-independent and may be optimistic (Chen et al. v1 already warned qualitatively about category concentration); one preprint split by patient in its cross-patient arm. Header durations total 1,107.02 min vs 1,075.85 claimed; child channel counts 18/19/20, not uniformly 19. Concentration/confounding is not dataset-invalid and nothing here is clinical guidance; unstated split is not misuse.
