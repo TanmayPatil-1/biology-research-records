@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 75 records (26 Settled, 49 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 76 records (26 Settled, 50 Preliminary)](README.md)
 
-Version v0.25.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.26.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-67 research records by Tanmay Patil (26 Settled, 49 Preliminary; Settled is not peer review), made with
+67 research records by Tanmay Patil (26 Settled, 50 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (26 Settled, 49 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (26 Settled, 50 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All 73 records appear in at least one path (26 Settled, 49 Preliminary; Settled is not peer review). None is peer-reviewed
+All 73 records appear in at least one path (26 Settled, 50 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -549,9 +549,11 @@ background.
 
 - [finasteride-query-artifact](./finasteride-query-artifact/) — Path 5 — Preliminary
 
+- [cgm-identity-fragmentation](./cgm-identity-fragmentation/) — Path 5 — Preliminary
+
 ## Before you quote anything
 
-26 records are Settled and 49 are Preliminary, not peer-reviewed, and not
+26 records are Settled and 50 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -563,7 +565,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (26 Settled, 49 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (26 Settled, 50 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.

@@ -1,4 +1,4 @@
-# CITATION.cff for Biology Research Records (26 Settled, 49 Preliminary).
+# CITATION.cff for Biology Research Records (26 Settled, 50 Preliminary).
 # Version v0.23.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  26 records are Settled and 49 are Preliminary (single-reading-abi
+  26 records are Settled and 50 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,11 +28,11 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [26 Settled, 49 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [26 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
   74 digital research records (73 analyses and one
-  synthesis, draw-time-labels; 26 Settled, 49 Preliminary) by Tanmay
+  synthesis, draw-time-labels; 26 Settled, 50 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
@@ -45,7 +45,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.25.0"
+version: "v0.26.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -616,4 +616,12 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/finasteride-query-artifact"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.25.0. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.26.0. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32."
+  - type: generic
+    title: "Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) (cgm-identity-fragmentation/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cgm-identity-fragmentation"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.26.0. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only."

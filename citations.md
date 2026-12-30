@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 75 records (26 Settled, 49 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 76 records (26 Settled, 50 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 75 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 49 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 76 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(26 Settled, 49 Preliminary; `single-reading-abi` Settled (core);
+(26 Settled, 50 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -113,7 +113,7 @@ summary of the folder.
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
   you are referring to the set of 73 records itself (e.g. “a collection of
-  research records (26 Settled, 49 Preliminary) on measurement and labelling”), not for any single
+  research records (26 Settled, 50 Preliminary) on measurement and labelling”), not for any single
   finding. Do not list all 71 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
@@ -129,17 +129,17 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 63 digital research records (26 Settled, 49 Preliminary) (62 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [26 Settled, 49 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.15.0 (cite the commit you read). Digital research records (26 Settled, 49 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 63 digital research records (26 Settled, 50 Preliminary) (62 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [26 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.15.0 (cite the commit you read). Digital research records (26 Settled, 50 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 63 digital research records (26 Settled, 49 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [26 Settled, 49 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 63 digital research records (26 Settled, 50 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [26 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.15.0 (cite the commit you read)},
-  note         = {62 analyses and one synthesis (draw-time-labels). Digital research records (26 Settled, 49 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {62 analyses and one synthesis (draw-time-labels). Digital research records (26 Settled, 50 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 73 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
@@ -1203,15 +1203,30 @@ Plain text:
 
 ### `finasteride-query-artifact` — Preliminary
 
-> Patil, T. (2026). Counting topical finasteride reports in openFDA the obvious way overstates them 12-fold (query-precision audit) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`finasteride-query-artifact/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.25.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32.
+> Patil, T. (2026). Counting topical finasteride reports in openFDA the obvious way overstates them 12-fold (query-precision audit) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`finasteride-query-artifact/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.26.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32.
 
 ```bibtex
 @misc{patil2026_finasteride_query_artifact,
   author = {Patil, Tanmay},
   title = {Counting topical finasteride reports in openFDA the obvious way overstates them 12-fold (query-precision audit) [Preliminary, not peer-reviewed; AI-assisted]},
   year = {2026},
-  howpublished = {Biology Research Records, GitHub repository (finasteride-query-artifact/), version v0.25.0 (cite the commit you read)},
+  howpublished = {Biology Research Records, GitHub repository (finasteride-query-artifact/), version v0.26.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/finasteride-query-artifact}
+}
+```
+
+### `cgm-identity-fragmentation` — Preliminary
+
+> Patil, T. (2026). Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cgm-identity-fragmentation/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.26.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only.
+
+```bibtex
+@misc{patil2026_cgm_identity_fragmentation,
+  author = {Patil, Tanmay},
+  title = {Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (cgm-identity-fragmentation/), version v0.26.0 (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/cgm-identity-fragmentation}
 }
 ```

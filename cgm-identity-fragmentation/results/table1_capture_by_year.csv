@@ -1,0 +1,5 @@
+receipt_year,qbj_reports,qbj_and_exact_generic_CONTINUOUS_GLUCOSE_MONITOR,capture_pct,qualifier
+2023,273564,272304,99.5,"receipt year, not event year"
+2024,347120,339446,97.8,"receipt year, not event year"
+2025,379891,350510,92.3,"receipt year, not event year"
+2026,616789,199026,32.3,"2026 = Jan-Nov receipts only in 2026-12-09 snapshot (Dec=0); partial year, backfilled; not a trend/incidence"

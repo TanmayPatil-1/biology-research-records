@@ -1,0 +1,2 @@
+# No third-party dependencies for reproduction: stdlib-only (urllib/json), Python 3.9+.
+# Figure generation (not needed to reproduce counts) used matplotlib.

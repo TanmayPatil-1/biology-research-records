@@ -1,0 +1,6 @@
+strategy,n_exact_strings,device_entries,share_of_qbj_device_entries_pct
+exact uppercase MONITOR only,1,1161286,71.8
+case-insensitive MONITOR,2,1267071,78.34
+"+ MONITORING SYSTEM, case-insensitive",4,1490196,92.14
+"+ Integrated/Flash variants, case-insensitive",8,1603636,99.15
++ misspelling CONTINUOS,9,1616759,99.96

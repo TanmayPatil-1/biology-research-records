@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.25.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.26.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **26 of 75 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 49 are Preliminary.** Settled means a record has met everything that
+> **26 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 50 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 74 of the 75 records carry a `CHANGELOG.md` recording fixes and
+> 75 of the 76 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -51,7 +51,7 @@ limits.
 ## Start here
 
 New here? Pick a route — every route leads to the same 73
-records (26 Settled, 49 Preliminary; not peer-reviewed, not clinical guidance;
+records (26 Settled, 50 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 75 records with one-line findings](#records), or the
+- Browse [all 76 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-75 records: 26 **Settled** (1 core-only, exploratory appendix still Preliminary), 49 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+76 records: 26 **Settled** (1 core-only, exploratory appendix still Preliminary), 50 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -429,6 +429,14 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   oral finasteride with topical minoxidil. Reporting-system audit
   only; no incidence/safety claim; Gupta et al. 2026 prior art.
 
+- **[cgm-identity-fragmentation](cgm-identity-fragmentation/)** — **Preliminary** · MAUDE via openFDA (snapshot 2026-12-09)
+  Product code QBJ returns 1,617,364 reports received 2023-2026;
+  exact generic name CONTINUOUS GLUCOSE MONITOR captures 71.8%
+  (456,078 missed); nine exact strings reach 99.96% of QBJ entries.
+  Capture by receipt year 99.5% (2023) to 32.3% (2026 Jan-Nov,
+  partial/backfilled) as filer naming shifts. Reporting-system audit
+  only; not incidence or brand safety.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -574,7 +582,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 75 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 58 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 58 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -704,7 +712,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 
 Three companion pages and one citation file sit beside this index.
 They group, explain, or collect the same 73
-records (26 Settled, 49 Preliminary);
+records (26 Settled, 50 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -724,7 +732,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (26 Settled, 49 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (26 Settled, 50 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -857,7 +865,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 75 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1609,6 +1617,13 @@ substance-set keys vs 38.8% of label documents; validation-adjusted
 post-alert counts decompose into stimulated reporting, manufacturer
 route-miscoding contamination, and duplicates. No safety claim.
 
+### cgm-identity-fragmentation — Preliminary
+
+[cgm-identity-fragmentation](cgm-identity-fragmentation/) — *Preliminary.*
+Exact generic-name search misses 28.2% of QBJ reports; 2026 capture
+collapse is a naming/backfill/partial-year artifact. QBJ alone is
+not the CGM universe; adjacent codes listed.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1627,11 +1642,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 74 of the 75 records carry a `CHANGELOG.md` recording fixes
+  by record: 75 of the 76 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 75 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.

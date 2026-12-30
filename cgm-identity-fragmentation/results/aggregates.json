@@ -1,0 +1,2001 @@
+{
+ "snapshot_last_updated": "2026-12-09",
+ "queried_utc": "2026-12-30",
+ "totals": {
+  "QBJ": 1617364,
+  "exact_upper_MONITOR_all": 1165123,
+  "QBJ_and_exact_upper": 1161286,
+  "phrase_MONITOR_all": 1277684,
+  "QBJ_and_phrase": 1267092,
+  "exact_title_Monitor_all": 106149,
+  "exact_upper_MONITORING_SYSTEM_all": 149885,
+  "missed": 456078,
+  "capture": 0.7180115298720634,
+  "outside_QBJ": 3837
+ },
+ "yearly": {
+  "2023": {
+   "QBJ": 273564,
+   "QBJ_and_exact_upper": 272304,
+   "capture": 0.995394130806685
+  },
+  "2024": {
+   "QBJ": 347120,
+   "QBJ_and_exact_upper": 339446,
+   "capture": 0.9778923715141737
+  },
+  "2025": {
+   "QBJ": 379891,
+   "QBJ_and_exact_upper": 350510,
+   "capture": 0.9226593944052373
+  },
+  "2026": {
+   "QBJ": 616789,
+   "QBJ_and_exact_upper": 199026,
+   "capture": 0.32268085196071916
+  }
+ },
+ "qbj_generic_exact": [
+  {
+   "term": "CONTINUOUS GLUCOSE MONITOR",
+   "count": 1161286
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 130517
+  },
+  {
+   "term": "Continuous Glucose Monitor",
+   "count": 105785
+  },
+  {
+   "term": "Continuous Glucose Monitoring System",
+   "count": 92608
+  },
+  {
+   "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+   "count": 51446
+  },
+  {
+   "term": "Flash Glucose Monitoring System",
+   "count": 33856
+  },
+  {
+   "term": "FLASH GLUCOSE MONITORING SYSTEM",
+   "count": 22900
+  },
+  {
+   "term": "CONTINUOS GLUCOSE MONITORING SYSTEM",
+   "count": 13123
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 5238
+  },
+  {
+   "term": "Data Management System",
+   "count": 213
+  },
+  {
+   "term": "Blood Glucose Monitoring System",
+   "count": 65
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED, NOT FOR USE",
+   "count": 62
+  },
+  {
+   "term": "Instinct",
+   "count": 52
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 22
+  },
+  {
+   "term": "G6 OUS TRANSMITTER KIT, DEXCOM",
+   "count": 15
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITOR FOR NON-INTENSIVE GLUCOSE MONITORING, OVER",
+   "count": 14
+  },
+  {
+   "term": "FREESTYLE LIBRE 2 PLUS SENSOR",
+   "count": 10
+  },
+  {
+   "term": "Unkown",
+   "count": 10
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATE",
+   "count": 9
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING  SYSTEM, FACTORY CALIBRATED",
+   "count": 8
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM,  FACTORY CALIBRATED",
+   "count": 8
+  },
+  {
+   "term": "INTERGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 8
+  },
+  {
+   "term": "NTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 8
+  },
+  {
+   "term": "Continuos Glucose Monitoring System",
+   "count": 6
+  },
+  {
+   "term": "G6 TRANSMITTER KIT, DEXCOM",
+   "count": 6
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED, NOT FOR US",
+   "count": 5
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 5
+  },
+  {
+   "term": "DEXCOM G6 CONTINUOUS GLUCOSE MONITOR",
+   "count": 4
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MONITORING",
+   "count": 3
+  },
+  {
+   "term": "G7 OUS TRANSMITTER KIT, DEXCOM",
+   "count": 3
+  },
+  {
+   "term": "",
+   "count": 2
+  },
+  {
+   "term": "DATA MANAGEMENT SYSTEM",
+   "count": 2
+  },
+  {
+   "term": "DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 2
+  },
+  {
+   "term": "DEXCOM G7",
+   "count": 2
+  },
+  {
+   "term": "DEXCOM G7 CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 2
+  },
+  {
+   "term": "FLASH  GLUCOSE MONITORING SYSTEM",
+   "count": 2
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 PLUS",
+   "count": 2
+  },
+  {
+   "term": "G6 OUS SENSOR KIT 1-PACK",
+   "count": 2
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM , FACTORY CALIBRATED",
+   "count": 2
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRAT",
+   "count": 2
+  },
+  {
+   "term": "INTERGRATED CONTINUOUS MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 2
+  },
+  {
+   "term": "BLOOD GLUCOSE MONITORING SYSTEM",
+   "count": 1
+  },
+  {
+   "term": "CARDIOVERTER, WITH CARDIAC RESYNCHRONIZATION (CRT-D)",
+   "count": 1
+  },
+  {
+   "term": "COGLUCOSE MONITORING SYSTEM",
+   "count": 1
+  },
+  {
+   "term": "CONTINOUS GLUCOSE MONITOR",
+   "count": 1
+  },
+  {
+   "term": "CONTINOUS GLUCOSE MONITORING SYSTEM",
+   "count": 1
+  },
+  {
+   "term": "CONTINUOS  GLUCOSE MONITORING SYSTEM",
+   "count": 1
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MO D2B PROCODE QBJ D4 MODEL NO D4 CATALOG NO STT-GS-003NITOR",
+   "count": 1
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MONITORING SYSTEMQBJ",
+   "count": 1
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MONITORSTP-GT-002",
+   "count": 1
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MONITORSW12299",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM CONTINUOUS GLUCOSE MONITOR",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM G6",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM G7 INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 1
+  },
+  {
+   "term": "FLASH GLUCOSE MONITORING SYSTEM78747-01",
+   "count": 1
+  },
+  {
+   "term": "FLASH GLUCOSE MONITORING SYSTEM;",
+   "count": 1
+  },
+  {
+   "term": "FLASH GLUCOSE MONITORING SYSTEMM",
+   "count": 1
+  },
+  {
+   "term": "FLASH GLUCOSE MONITORING SYSTEMQBJ",
+   "count": 1
+  },
+  {
+   "term": "FLASH GLUCOSE MONITORING SYSTEMYSTEM",
+   "count": 1
+  },
+  {
+   "term": "FREESTYLE LIBRE 2",
+   "count": 1
+  },
+  {
+   "term": "FREESTYLE LIBRE 2 SENSOR",
+   "count": 1
+  },
+  {
+   "term": "G6",
+   "count": 1
+  },
+  {
+   "term": "G6 OUS ANDROID CGM MG/DL APP",
+   "count": 1
+  },
+  {
+   "term": "G6 OUS TRANSMITTER KIT",
+   "count": 1
+  },
+  {
+   "term": "G6 TRANSMITTER: MODEL UNKNOWN",
+   "count": 1
+  },
+  {
+   "term": "G7",
+   "count": 1
+  },
+  {
+   "term": "G7 TRANSMITTER: MODEL UNKNOWN",
+   "count": 1
+  },
+  {
+   "term": "G7 US MEDICARE SENSOR/TRANSMITTER 1-PACK",
+   "count": 1
+  },
+  {
+   "term": "IMPLANTABLE GLUCOSE MONITORING SENSORS",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE  MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITOR FOR NON-INTENSIVE GLUCOSE MONITORING, OVE",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SY",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM,",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIB",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRA",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED,",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED.",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATEDG7",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSYTEM, FACTORY CALIBRATED",
+   "count": 1
+  },
+  {
+   "term": "INTERGRATED CONTINUOS GLUCOSE MONITORING SYSTEM, FACTORTY CALIBRATED",
+   "count": 1
+  },
+  {
+   "term": "Integrated Continuous Glucose Monitoring system, factory calibrated",
+   "count": 1
+  },
+  {
+   "term": "NAME CONTINUOUS GLUCOSE MONITOR",
+   "count": 1
+  },
+  {
+   "term": "NEBULIZER (DIRECT PATIENT INTERFACE)",
+   "count": 1
+  },
+  {
+   "term": "QBJ",
+   "count": 1
+  },
+  {
+   "term": "SENSOR, GLUCOSE, INVASIVE",
+   "count": 1
+  },
+  {
+   "term": "STP-FT-010",
+   "count": 1
+  },
+  {
+   "term": "UNKNOWN",
+   "count": 1
+  },
+  {
+   "term": "Unknown",
+   "count": 1
+  }
+ ],
+ "qbj_generic_sum_top100": 1617365,
+ "qbj_brand_exact": [
+  {
+   "term": "DEXCOM G7 CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 613378
+  },
+  {
+   "term": "DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 532981
+  },
+  {
+   "term": "Dexcom G7 Continuous Glucose Monitoring System",
+   "count": 80355
+  },
+  {
+   "term": "FREESTYLE LIBRE 3",
+   "count": 79235
+  },
+  {
+   "term": "FreeStyle Libre 3 Plus",
+   "count": 65858
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 PLUS",
+   "count": 57211
+  },
+  {
+   "term": "FreeStyle Libre 2 Plus",
+   "count": 55481
+  },
+  {
+   "term": "FreeStyle Libre 3",
+   "count": 55182
+  },
+  {
+   "term": "FREESTYLE LIBRE 2 PLUS",
+   "count": 21454
+  },
+  {
+   "term": "Dexcom G7 15 Day Continuous Glucose Monitoring System",
+   "count": 16601
+  },
+  {
+   "term": "DEXCOM G7 15 DAY CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 8886
+  },
+  {
+   "term": "Dexcom G6 Continuous Glucose Monitoring System",
+   "count": 8438
+  },
+  {
+   "term": "DEXCOM G6 GLUCOSE PROGRAM CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 5083
+  },
+  {
+   "term": "LIBRE 3 SENSOR FREESTYLE",
+   "count": 3917
+  },
+  {
+   "term": "FREESTYLE LIBRE 2 PLUS SENSOR",
+   "count": 3697
+  },
+  {
+   "term": "DEXCOM G7",
+   "count": 1409
+  },
+  {
+   "term": "LIBRE 2 PLUS SENSOR FREESTYLE",
+   "count": 742
+  },
+  {
+   "term": "DEXCOM ONE CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 615
+  },
+  {
+   "term": "LIBRE 3 PLUS SENSOR FREESTYLE",
+   "count": 531
+  },
+  {
+   "term": "DEXCOM G7 SENSOR",
+   "count": 431
+  },
+  {
+   "term": "Dexcom G6 Glucose Program Continuous Glucose Monitoring System",
+   "count": 363
+  },
+  {
+   "term": "DEXCOM G6",
+   "count": 226
+  },
+  {
+   "term": "FreeStyle Libre App",
+   "count": 217
+  },
+  {
+   "term": "FreeStyle Libre 2 Plus Sensor",
+   "count": 212
+  },
+  {
+   "term": "DEXCOM FOLLOW APP",
+   "count": 159
+  },
+  {
+   "term": "DEXCOM CLARITY SOFTWARE",
+   "count": 154
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 PLUS SENSOR",
+   "count": 154
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 SENSOR",
+   "count": 152
+  },
+  {
+   "term": "Dexcom G7",
+   "count": 147
+  },
+  {
+   "term": "DEXCOM G7 CGM",
+   "count": 143
+  },
+  {
+   "term": "DEXCOM G6 SENSOR",
+   "count": 124
+  },
+  {
+   "term": "Instinct",
+   "count": 122
+  },
+  {
+   "term": "LIBRE 3 PLUS",
+   "count": 107
+  },
+  {
+   "term": "G7 SENSOR",
+   "count": 105
+  },
+  {
+   "term": "Unknown ADC product",
+   "count": 103
+  },
+  {
+   "term": "FREESTYLE LIBRE 2",
+   "count": 99
+  },
+  {
+   "term": "G7",
+   "count": 75
+  },
+  {
+   "term": "DEXCOM G7 SENSORS",
+   "count": 61
+  },
+  {
+   "term": "DEXCOM G7 CONTINUOUS GLUCOSE MONITOR",
+   "count": 57
+  },
+  {
+   "term": "LIBRE 3",
+   "count": 53
+  },
+  {
+   "term": "Dexcom ONE Continuous Glucose Monitoring System",
+   "count": 50
+  },
+  {
+   "term": "LIBRE 3 PLUS SENSOR",
+   "count": 50
+  },
+  {
+   "term": "DEXCOM G6 PROFESSIONAL SYSTEM",
+   "count": 49
+  },
+  {
+   "term": "DEXCOM",
+   "count": 48
+  },
+  {
+   "term": "FreeStyle Libre 2",
+   "count": 47
+  },
+  {
+   "term": "DEXCOM G7 RECEIVER",
+   "count": 45
+  },
+  {
+   "term": "G7 CONTINUOUS GLUCOSE MONITOR",
+   "count": 35
+  },
+  {
+   "term": "CONTINUOUS GLUCOSE MONITOR",
+   "count": 31
+  },
+  {
+   "term": "FREESTYLE LIBRE 3+",
+   "count": 31
+  },
+  {
+   "term": "ABBOTT FREESTYLE LIBRE 3 PLUS",
+   "count": 30
+  },
+  {
+   "term": "Dexcom G7 Sensor",
+   "count": 29
+  },
+  {
+   "term": "(MYLIFE CAMAPS FX) LIBRE 3 SENSOR FREESTYLE",
+   "count": 28
+  },
+  {
+   "term": "DEXCOM G7 10 DAY SENSOR",
+   "count": 27
+  },
+  {
+   "term": "DEXCOM SENSOR",
+   "count": 27
+  },
+  {
+   "term": "Freestyle Libre 3 Plus",
+   "count": 27
+  },
+  {
+   "term": "FREESTYLE LIBRE 2 SENSOR",
+   "count": 23
+  },
+  {
+   "term": "Dexcom G7 15 Day",
+   "count": 22
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 22
+  },
+  {
+   "term": "Libre 3 Plus Sensor FreeStyle",
+   "count": 22
+  },
+  {
+   "term": "Abbott FreeStyle Libre 3 Plus",
+   "count": 21
+  },
+  {
+   "term": "DEXCOM G7 15 DAY CONTINUOUS GLUCOSE MONITORING (CGM) SYSTEM",
+   "count": 21
+  },
+  {
+   "term": "DEXCOM G6 SENSORS",
+   "count": 20
+  },
+  {
+   "term": "Libre 3+",
+   "count": 20
+  },
+  {
+   "term": "DEXCOM 7",
+   "count": 19
+  },
+  {
+   "term": "DEXCOM G7 GLUCOSE SENSOR",
+   "count": 19
+  },
+  {
+   "term": "Dexcom G7 15 Day Sensor",
+   "count": 19
+  },
+  {
+   "term": "FREESTYLE LIBRE3",
+   "count": 19
+  },
+  {
+   "term": "LIBRE 3 PLUS FREESTYLE",
+   "count": 19
+  },
+  {
+   "term": "DEXCOM G6 CGM",
+   "count": 18
+  },
+  {
+   "term": "DEXCOM G7 CGM CONTINUOUS GLUCOSE MONITOR",
+   "count": 18
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 PLUS SENSORS",
+   "count": 18
+  },
+  {
+   "term": "LIBRE 3+",
+   "count": 18
+  },
+  {
+   "term": "DEXCOM 7 SENSOR",
+   "count": 17
+  },
+  {
+   "term": "DEXCOM G6 GLUCOSE PROGRAM CONTINUOUS GLUCOSE MONITORING (CGM) SYSTEM",
+   "count": 17
+  },
+  {
+   "term": "DEXCOM G7 CGM SENSOR",
+   "count": 17
+  },
+  {
+   "term": "DEXCOM G7-15 CGM",
+   "count": 17
+  },
+  {
+   "term": "FREE STYLE LIBRE 3 PLUS",
+   "count": 17
+  },
+  {
+   "term": "FREESTYLE LIBRE",
+   "count": 17
+  },
+  {
+   "term": "LIBRE 3 SENSOR",
+   "count": 17
+  },
+  {
+   "term": "LIBRE 3+ CGM",
+   "count": 17
+  },
+  {
+   "term": "DEXCOM G7 CONTINUOUS GLUCOSE MONITORING (CGM) SYSTEM",
+   "count": 16
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 AND FREESTYLE LIBRE 3 PLUS",
+   "count": 16
+  },
+  {
+   "term": "FREESTYLE LIBRE 3 SENSORS",
+   "count": 16
+  },
+  {
+   "term": "LIBRE 2 PLUS FREESTYLE",
+   "count": 16
+  },
+  {
+   "term": "DEXCOM G7 15 DAY",
+   "count": 15
+  },
+  {
+   "term": "FREESTYLE LIBRE 3+ CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 15
+  },
+  {
+   "term": "FREE STYLE LIBRE 3",
+   "count": 14
+  },
+  {
+   "term": "FREE STYLE LIBRE 3+",
+   "count": 14
+  },
+  {
+   "term": "LIBRE 3 READER FREESTYLE",
+   "count": 14
+  },
+  {
+   "term": "ABBOTT FREE STYLE LIBRE-3 DIABETIC SENSOR PLUS",
+   "count": 13
+  },
+  {
+   "term": "Dexcom G7 10 Day",
+   "count": 13
+  },
+  {
+   "term": "FREESTYLE LIBRE3 PLUS",
+   "count": 13
+  },
+  {
+   "term": "(BETA BIONICS) LIBRE 3 PLUS SENSOR FREESTYLE",
+   "count": 12
+  },
+  {
+   "term": "DEXCOM G6 TRANSMITTER",
+   "count": 12
+  },
+  {
+   "term": "DEXCOM G7 15-DAY",
+   "count": 12
+  },
+  {
+   "term": "DEXCOM RECEIVER",
+   "count": 12
+  },
+  {
+   "term": "Dexcom 15 DAY CGM",
+   "count": 12
+  },
+  {
+   "term": "FREESTYLE LIBRA 3 PLUS",
+   "count": 12
+  },
+  {
+   "term": "Freestyle Libre 3 Plus Sensor",
+   "count": 12
+  },
+  {
+   "term": "Libre 3 Plus",
+   "count": 12
+  }
+ ],
+ "qbj_brand_sum_top100": 1615617,
+ "qbj_manufacturer_exact": [
+  {
+   "term": "DEXCOM, INC.",
+   "count": 1164474
+  },
+  {
+   "term": "Dexcom, Inc.",
+   "count": 105823
+  },
+  {
+   "term": "Abbott Diabetes Care Inc",
+   "count": 104734
+  },
+  {
+   "term": "ABBOTT DIABETES CARE INC",
+   "count": 100771
+  },
+  {
+   "term": "ABBOTT DIABETES CARE LTD",
+   "count": 84400
+  },
+  {
+   "term": "Abbott Diabetes Care Ltd",
+   "count": 54006
+  },
+  {
+   "term": "ABBOTT DIABETES CARE INC.",
+   "count": 1531
+  },
+  {
+   "term": "",
+   "count": 957
+  },
+  {
+   "term": "ABBOTT DIABETES CARE, INC.",
+   "count": 187
+  },
+  {
+   "term": "ABBOTT DIABETES CARE LIMITED",
+   "count": 161
+  },
+  {
+   "term": "DEXCOM INC.",
+   "count": 112
+  },
+  {
+   "term": "DEXCOM, INC",
+   "count": 27
+  },
+  {
+   "term": "ABBOTT LABORATORIES",
+   "count": 26
+  },
+  {
+   "term": "ABBOTT / ABBOTT DIABETES CARE INC.",
+   "count": 14
+  },
+  {
+   "term": "DEXCOM INC",
+   "count": 12
+  },
+  {
+   "term": "UNKNOWN",
+   "count": 7
+  },
+  {
+   "term": "Abbott Diabetes Care, Inc.",
+   "count": 6
+  },
+  {
+   "term": "ABBOTT DIABETES INC.",
+   "count": 5
+  },
+  {
+   "term": "ABBOTT LABORATORIES /ABBOTT DIABETES CARE INC.",
+   "count": 5
+  },
+  {
+   "term": "ABBOTT LABS / ABBOTT DIABETES CARE INC.",
+   "count": 5
+  },
+  {
+   "term": "DEXCOM",
+   "count": 5
+  },
+  {
+   "term": "ABBOTT",
+   "count": 4
+  },
+  {
+   "term": "ABBOTT PHARMACEUTICALSMULTI / ABBOTT DIABETES CARE INC.",
+   "count": 4
+  },
+  {
+   "term": "DEXCOM , INC.",
+   "count": 4
+  },
+  {
+   "term": "Dexcom, INC.",
+   "count": 4
+  },
+  {
+   "term": ".",
+   "count": 3
+  },
+  {
+   "term": "ABBOTT DIABETES CARE",
+   "count": 3
+  },
+  {
+   "term": "ABBOTT DIABETES, INC.",
+   "count": 3
+  },
+  {
+   "term": "ABBOTT LABORATORIES/ABBOTT DIABETES CARE INC.",
+   "count": 3
+  },
+  {
+   "term": "DEXOM INC.",
+   "count": 3
+  },
+  {
+   "term": "UNK",
+   "count": 3
+  },
+  {
+   "term": "ABBOT DIABETES CARE INC.",
+   "count": 2
+  },
+  {
+   "term": "ABBOTT DIABETES CARE INC./ ABBOTT LABORATORIES",
+   "count": 2
+  },
+  {
+   "term": "ABBOTT/ABBOTT DIABETES CARE INC.",
+   "count": 2
+  },
+  {
+   "term": "Abbott Diabetes Care INC.",
+   "count": 2
+  },
+  {
+   "term": "DECOM, INC.",
+   "count": 2
+  },
+  {
+   "term": "DEXCOM (MALAYSIA) SDN. BHD.",
+   "count": 2
+  },
+  {
+   "term": "DEXCOM,INC.",
+   "count": 2
+  },
+  {
+   "term": "DEXCOM. INC.",
+   "count": 2
+  },
+  {
+   "term": "Dexcom INC",
+   "count": 2
+  },
+  {
+   "term": "Dexcom inc.",
+   "count": 2
+  },
+  {
+   "term": "MEDTRONIC MINIMED",
+   "count": 2
+  },
+  {
+   "term": "MEDTRONIC PUERTO RICO OPERATIONS CO.",
+   "count": 2
+  },
+  {
+   "term": "ABBOT LABS / ABBOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT  DIABETES CARE INC",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT  DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETES  CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETES C",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETES CAE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETES CARE INC./ABBOTT LABORATORIES",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETES CARED, INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETES PRODUCTS/ ABBOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT DIABETIC CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT INDUSTRIES/ABBOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT LABORATORIES / ABBOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT LABORATORIES/ ABBOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT LABS",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT LABS/ABBOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "ABBOTT PHARMACEUTICAL",
+   "count": 1
+  },
+  {
+   "term": "ABOTT DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "Abbott / DIABETES CARE INC.",
+   "count": 1
+  },
+  {
+   "term": "Abbott Diabetes Care INC",
+   "count": 1
+  },
+  {
+   "term": "Abbott Diabetes Care Inc.",
+   "count": 1
+  },
+  {
+   "term": "Abbott Diabetes Care. Inc.",
+   "count": 1
+  },
+  {
+   "term": "BOSTON SCIENTIFIC CORPORATION",
+   "count": 1
+  },
+  {
+   "term": "DE, INC.XCOM",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM (MALAYSIA) SDN, BHD.",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM , INC",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM,  INC.",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM, INC,",
+   "count": 1
+  },
+  {
+   "term": "DEXCOM.COM",
+   "count": 1
+  },
+  {
+   "term": "Dexcom, INC",
+   "count": 1
+  },
+  {
+   "term": "Dexcom, Inc",
+   "count": 1
+  },
+  {
+   "term": "Dexcom, inc.",
+   "count": 1
+  },
+  {
+   "term": "FLEXTRONICS AMERICA, LLC",
+   "count": 1
+  },
+  {
+   "term": "G7",
+   "count": 1
+  },
+  {
+   "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+   "count": 1
+  },
+  {
+   "term": "PARI RESPIRATORY EQUIPMENT, INC.",
+   "count": 1
+  },
+  {
+   "term": "SENSEONICS INC.",
+   "count": 1
+  },
+  {
+   "term": "]",
+   "count": 1
+  }
+ ],
+ "qbj_openfda_device_name": [
+  {
+   "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+   "count": 1617364
+  }
+ ],
+ "qbj_report_source": [
+  {
+   "term": "Manufacturer report",
+   "count": 1610985
+  },
+  {
+   "term": "Voluntary report",
+   "count": 6378
+  },
+  {
+   "term": "User Facility report",
+   "count": 1
+  }
+ ],
+ "qbj_type_of_report": [
+  {
+   "term": "Initial submission",
+   "count": 1617354
+  },
+  {
+   "term": "Followup",
+   "count": 349673
+  },
+  {
+   "term": "",
+   "count": 5
+  }
+ ],
+ "ladder": [
+  {
+   "strategy": "exact uppercase MONITOR only",
+   "terms": [
+    "CONTINUOUS GLUCOSE MONITOR"
+   ],
+   "device_entries": 1161286,
+   "share": 0.7180110859329836
+  },
+  {
+   "strategy": "case-insensitive MONITOR",
+   "terms": [
+    "CONTINUOUS GLUCOSE MONITOR",
+    "Continuous Glucose Monitor"
+   ],
+   "device_entries": 1267071,
+   "share": 0.7834168539568991
+  },
+  {
+   "strategy": "+ MONITORING SYSTEM, case-insensitive",
+   "terms": [
+    "CONTINUOUS GLUCOSE MONITOR",
+    "Continuous Glucose Monitor",
+    "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "Continuous Glucose Monitoring System"
+   ],
+   "device_entries": 1490196,
+   "share": 0.9213727266263336
+  },
+  {
+   "strategy": "+ Integrated/Flash variants, case-insensitive",
+   "terms": [
+    "CONTINUOUS GLUCOSE MONITOR",
+    "Continuous Glucose Monitor",
+    "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "Continuous Glucose Monitoring System",
+    "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+    "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "Flash Glucose Monitoring System",
+    "FLASH GLUCOSE MONITORING SYSTEM"
+   ],
+   "device_entries": 1603636,
+   "share": 0.9915115017327567
+  },
+  {
+   "strategy": "+ misspelling CONTINUOS",
+   "terms": [
+    "CONTINUOUS GLUCOSE MONITOR",
+    "Continuous Glucose Monitor",
+    "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "Continuous Glucose Monitoring System",
+    "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+    "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "Flash Glucose Monitoring System",
+    "FLASH GLUCOSE MONITORING SYSTEM",
+    "CONTINUOS GLUCOSE MONITORING SYSTEM"
+   ],
+   "device_entries": 1616759,
+   "share": 0.999625316487002
+  }
+ ],
+ "monthly_2026_QBJ": {
+  "1": 83731,
+  "2": 23285,
+  "3": 28935,
+  "4": 54586,
+  "5": 59039,
+  "6": 67590,
+  "7": 50665,
+  "8": 94347,
+  "9": 83997,
+  "10": 39368,
+  "11": 31246,
+  "12": 0
+ },
+ "monthly_2025_QBJ": {
+  "1": 29009,
+  "2": 22465,
+  "3": 27512,
+  "4": 29353,
+  "5": 33624,
+  "6": 34600,
+  "7": 41362,
+  "8": 38494,
+  "9": 36079,
+  "10": 35245,
+  "11": 24274,
+  "12": 27874
+ },
+ "dec2026_QBJ": 0,
+ "event_year_of_2026_receipts": {
+  "2019": 11,
+  "2020": 16,
+  "2021": 12,
+  "2022": 56,
+  "2023": 22120,
+  "2024": 86234,
+  "2025": 154477,
+  "2026": 353486
+ },
+ "generic_by_year": {
+  "2023": [
+   {
+    "term": "CONTINUOUS GLUCOSE MONITOR",
+    "count": 272304
+   },
+   {
+    "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "count": 911
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "count": 304
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED, NOT FOR USE",
+    "count": 22
+   },
+   {
+    "term": "DEXCOM G6 CONTINUOUS GLUCOSE MONITOR",
+    "count": 4
+   },
+   {
+    "term": "FLASH GLUCOSE MONITORING SYSTEM",
+    "count": 4
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED, NOT FOR US",
+    "count": 2
+   },
+   {
+    "term": "",
+    "count": 1
+   },
+   {
+    "term": "CONTINOUS GLUCOSE MONITOR",
+    "count": 1
+   },
+   {
+    "term": "CONTINUOUS GLUCOSE MONITORING",
+    "count": 1
+   },
+   {
+    "term": "DEXCOM CONTINUOUS GLUCOSE MONITOR",
+    "count": 1
+   },
+   {
+    "term": "DEXCOM G6 CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "count": 1
+   },
+   {
+    "term": "G6 OUS ANDROID CGM MG/DL APP",
+    "count": 1
+   },
+   {
+    "term": "G7 TRANSMITTER: MODEL UNKNOWN",
+    "count": 1
+   },
+   {
+    "term": "G7 US MEDICARE SENSOR/TRANSMITTER 1-PACK",
+    "count": 1
+   }
+  ],
+  "2024": [
+   {
+    "term": "CONTINUOUS GLUCOSE MONITOR",
+    "count": 339446
+   },
+   {
+    "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "count": 6219
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "count": 1039
+   },
+   {
+    "term": "FLASH GLUCOSE MONITORING SYSTEM",
+    "count": 184
+   },
+   {
+    "term": "CONTINUOS GLUCOSE MONITORING SYSTEM",
+    "count": 183
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED, NOT FOR USE",
+    "count": 21
+   },
+   {
+    "term": "G6 OUS TRANSMITTER KIT, DEXCOM",
+    "count": 7
+   },
+   {
+    "term": "G6 TRANSMITTER KIT, DEXCOM",
+    "count": 2
+   },
+   {
+    "term": "NTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "count": 2
+   },
+   {
+    "term": "",
+    "count": 1
+   },
+   {
+    "term": "Continuous Glucose Monitoring System",
+    "count": 1
+   },
+   {
+    "term": "DATA MANAGEMENT SYSTEM",
+    "count": 1
+   },
+   {
+    "term": "FLASH GLUCOSE MONITORING SYSTEMQBJ",
+    "count": 1
+   },
+   {
+    "term": "FREESTYLE LIBRE 3 PLUS",
+    "count": 1
+   },
+   {
+    "term": "G6",
+    "count": 1
+   }
+  ],
+  "2025": [
+   {
+    "term": "CONTINUOUS GLUCOSE MONITOR",
+    "count": 350510
+   },
+   {
+    "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "count": 10042
+   },
+   {
+    "term": "FLASH GLUCOSE MONITORING SYSTEM",
+    "count": 8520
+   },
+   {
+    "term": "CONTINUOS GLUCOSE MONITORING SYSTEM",
+    "count": 7721
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "count": 2736
+   },
+   {
+    "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+    "count": 198
+   },
+   {
+    "term": "Continuous Glucose Monitoring System",
+    "count": 41
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "count": 21
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED, NOT FOR USE",
+    "count": 15
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITOR FOR NON-INTENSIVE GLUCOSE MONITORING, OVER",
+    "count": 10
+   },
+   {
+    "term": "G6 OUS TRANSMITTER KIT, DEXCOM",
+    "count": 7
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM,  FACTORY CALIBRATED",
+    "count": 7
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATE",
+    "count": 6
+   },
+   {
+    "term": "Continuos Glucose Monitoring System",
+    "count": 5
+   },
+   {
+    "term": "Continuous Glucose Monitor",
+    "count": 5
+   }
+  ],
+  "2026": [
+   {
+    "term": "CONTINUOUS GLUCOSE MONITOR",
+    "count": 199026
+   },
+   {
+    "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+    "count": 113345
+   },
+   {
+    "term": "Continuous Glucose Monitor",
+    "count": 105780
+   },
+   {
+    "term": "Continuous Glucose Monitoring System",
+    "count": 92566
+   },
+   {
+    "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+    "count": 51247
+   },
+   {
+    "term": "Flash Glucose Monitoring System",
+    "count": 33853
+   },
+   {
+    "term": "FLASH GLUCOSE MONITORING SYSTEM",
+    "count": 14192
+   },
+   {
+    "term": "CONTINUOS GLUCOSE MONITORING SYSTEM",
+    "count": 5219
+   },
+   {
+    "term": "INTEGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "count": 1159
+   },
+   {
+    "term": "Data Management System",
+    "count": 213
+   },
+   {
+    "term": "Blood Glucose Monitoring System",
+    "count": 65
+   },
+   {
+    "term": "Instinct",
+    "count": 52
+   },
+   {
+    "term": "Unkown",
+    "count": 10
+   },
+   {
+    "term": "INTERGRATED CONTINUOUS GLUCOSE MONITORING SYSTEM, FACTORY CALIBRATED",
+    "count": 8
+   },
+   {
+    "term": "FREESTYLE LIBRE 2 PLUS SENSOR",
+    "count": 5
+   }
+  ]
+ },
+ "manufacturer_by_year_top5": {
+  "2023": [
+   {
+    "term": "DEXCOM, INC.",
+    "count": 272552
+   },
+   {
+    "term": "ABBOTT DIABETES CARE LTD",
+    "count": 912
+   },
+   {
+    "term": "",
+    "count": 33
+   },
+   {
+    "term": "ABBOTT DIABETES CARE INC.",
+    "count": 32
+   },
+   {
+    "term": "DEXCOM INC.",
+    "count": 17
+   }
+  ],
+  "2024": [
+   {
+    "term": "DEXCOM, INC.",
+    "count": 340126
+   },
+   {
+    "term": "ABBOTT DIABETES CARE LTD",
+    "count": 6184
+   },
+   {
+    "term": "ABBOTT DIABETES CARE INC",
+    "count": 415
+   },
+   {
+    "term": "ABBOTT DIABETES CARE INC.",
+    "count": 234
+   },
+   {
+    "term": "",
+    "count": 56
+   }
+  ],
+  "2025": [
+   {
+    "term": "DEXCOM, INC.",
+    "count": 352261
+   },
+   {
+    "term": "ABBOTT DIABETES CARE INC",
+    "count": 19070
+   },
+   {
+    "term": "ABBOTT DIABETES CARE LTD",
+    "count": 7488
+   },
+   {
+    "term": "ABBOTT DIABETES CARE INC.",
+    "count": 637
+   },
+   {
+    "term": "",
+    "count": 128
+   }
+  ],
+  "2026": [
+   {
+    "term": "DEXCOM, INC.",
+    "count": 199535
+   },
+   {
+    "term": "Dexcom, Inc.",
+    "count": 105823
+   },
+   {
+    "term": "Abbott Diabetes Care Inc",
+    "count": 104726
+   },
+   {
+    "term": "ABBOTT DIABETES CARE INC",
+    "count": 81282
+   },
+   {
+    "term": "ABBOTT DIABETES CARE LTD",
+    "count": 69816
+   }
+  ]
+ },
+ "adjacent": {
+  "QBJ": {
+   "reports": 1617364,
+   "top_generic": [
+    {
+     "term": "CONTINUOUS GLUCOSE MONITOR",
+     "count": 1161286
+    },
+    {
+     "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+     "count": 130517
+    },
+    {
+     "term": "Continuous Glucose Monitor",
+     "count": 105785
+    },
+    {
+     "term": "Continuous Glucose Monitoring System",
+     "count": 92608
+    },
+    {
+     "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+     "count": 51446
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated",
+     "count": 1617364
+    }
+   ]
+  },
+  "QLG": {
+   "reports": 217547,
+   "top_generic": [
+    {
+     "term": "Flash Glucose Monitoring System",
+     "count": 96748
+    },
+    {
+     "term": "FLASH GLUCOSE MONITORING SYSTEM",
+     "count": 86678
+    },
+    {
+     "term": "CONTINUOUS GLUCOSE MONITORING SYSTEM",
+     "count": 19316
+    },
+    {
+     "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated, Not For Use With Automated Insulin Delivery Systems",
+     "count": 12236
+    },
+    {
+     "term": "Continuous Glucose Monitoring System",
+     "count": 1735
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Integrated Continuous Glucose Monitoring System, Factory Calibrated, Not For Use With Automated Insulin Delivery Systems",
+     "count": 217547
+    }
+   ]
+  },
+  "PQF": {
+   "reports": 86932,
+   "top_generic": [
+    {
+     "term": "SENSOR, GLUCOSE, INVASIVE , NON-ADJUNCTIVE",
+     "count": 44278
+    },
+    {
+     "term": "SENSOR, GLUCOSE, INVASIVE, NON-ADJUNCTIVE",
+     "count": 40542
+    },
+    {
+     "term": "NA SENSOR, GLUCOSE, INVASIVE, NON-ADJUNCTIVE",
+     "count": 1570
+    },
+    {
+     "term": "SENSOR, GLUCOSE, INVASIVE",
+     "count": 394
+    },
+    {
+     "term": "CONTINUOUS GLUCOSE MONITOR",
+     "count": 133
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Sensor, Glucose, Invasive, Non-Adjunctive",
+     "count": 86932
+    }
+   ]
+  },
+  "MDS": {
+   "reports": 23000,
+   "top_generic": [
+    {
+     "term": "SENSOR, GLUCOSE, INVASIVE",
+     "count": 22887
+    },
+    {
+     "term": "Sensor, glucose, invasive",
+     "count": 43
+    },
+    {
+     "term": "GLUCOSE OXIDASE, GLUCOSE",
+     "count": 40
+    },
+    {
+     "term": "FLASH GLUCOSE MONITORING SYSTEM",
+     "count": 11
+    },
+    {
+     "term": "Flash Glucose Monitoring System",
+     "count": 8
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Sensor, Glucose, Invasive",
+     "count": 23000
+    }
+   ]
+  },
+  "SAF": {
+   "reports": 2965,
+   "top_generic": [
+    {
+     "term": "CONTINUOUS GLUCOSE MONITOR",
+     "count": 2365
+    },
+    {
+     "term": "Continuous Glucose Monitor",
+     "count": 363
+    },
+    {
+     "term": "INTEGRATED CONTINUOUS GLUCOSE MONITOR FOR NON-INTENSIVE GLUCOSE MONITORING, OVER",
+     "count": 90
+    },
+    {
+     "term": "N/A",
+     "count": 74
+    },
+    {
+     "term": "Integrated Continuous Glucose Monitor For Non-Intensive Glucose Monitoring, Over-The-Counter",
+     "count": 59
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Integrated Continuous Glucose Monitor For Non-Intensive Glucose Monitoring, Over-The-Counter",
+     "count": 2965
+    }
+   ]
+  },
+  "SBA": {
+   "reports": 4494,
+   "top_generic": [
+    {
+     "term": "EVERSENSE CONTINUOUS GLUCOSE MONITOR SYSTEM",
+     "count": 1498
+    },
+    {
+     "term": "Eversense Continuous Glucose Monitor System",
+     "count": 1350
+    },
+    {
+     "term": "IMPLANTABLE GLUCOSE MONITORING SYSTEM, SENSOR",
+     "count": 1237
+    },
+    {
+     "term": "IMPLANTABLE GLUCOSE MONITORING SYSTEM",
+     "count": 313
+    },
+    {
+     "term": "IMPLANTABLE GLUCOSE MONITORING SYSTEM, TRANSMITTER",
+     "count": 34
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone Acetate",
+     "count": 4494
+    }
+   ]
+  },
+  "QHJ": {
+   "reports": 2406,
+   "top_generic": [
+    {
+     "term": "EVERSENSE CONTINUOUS GLUCOSE MONITOR SYSTEM",
+     "count": 1373
+    },
+    {
+     "term": "IMPLANTABLE GLUCOSE MONITORING SYSTEM, SENSOR",
+     "count": 592
+    },
+    {
+     "term": "Eversense Continuous Glucose Monitor System",
+     "count": 202
+    },
+    {
+     "term": "EVERSENSE CONTINUOUS GLUCOSE MONITORING SYSTEM",
+     "count": 73
+    },
+    {
+     "term": "IMPLANTABLE GLUCOSE MONITORING SENSORS",
+     "count": 54
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Sensor, Glucose, Implanted, Non-Adjunctive Use",
+     "count": 2406
+    }
+   ]
+  },
+  "PHV": {
+   "reports": 1475,
+   "top_generic": [
+    {
+     "term": "CONTINUOUS GLUCOSE MONITOR RETROSPECTIVE DATA ANALYSIS SOFTWARE",
+     "count": 1458
+    },
+    {
+     "term": "SENSOR, GLUCOSE, INVASIVE",
+     "count": 12
+    },
+    {
+     "term": "Continuous Glucose Monitor Retrospective Data Analysis Software",
+     "count": 2
+    },
+    {
+     "term": "Continuous glucose monitor retrospective data analysis software",
+     "count": 1
+    },
+    {
+     "term": "DATA MANAGEMENT SYSTEM",
+     "count": 1
+    }
+   ],
+   "openfda_device_name": [
+    {
+     "term": "Continuous Glucose Monitor Retrospective Data Analysis Software",
+     "count": 1475
+    }
+   ]
+  }
+ },
+ "codes_for_exact_upper": [
+  {
+   "term": "QBJ",
+   "count": 1161286
+  },
+  {
+   "term": "SAF",
+   "count": 2365
+  },
+  {
+   "term": "OYC",
+   "count": 865
+  },
+  {
+   "term": "QDK",
+   "count": 380
+  },
+  {
+   "term": "PQF",
+   "count": 133
+  },
+  {
+   "term": "QII",
+   "count": 82
+  },
+  {
+   "term": "MDS",
+   "count": 6
+  },
+  {
+   "term": "QFG",
+   "count": 4
+  },
+  {
+   "term": "DBJ",
+   "count": 1
+  },
+  {
+   "term": "OZO",
+   "count": 1
+  }
+ ],
+ "structure": {
+  "type_initial": 1617354,
+  "type_followup": 349673,
+  "type_both": 349668,
+  "summary_Y": 0,
+  "summary_N": 1617364,
+  "event_Malfunction": 1574115,
+  "event_Injury": 42117,
+  "event_Death": 239,
+  "event_Other": 893
+ },
+ "query_urls": [
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.generic_name%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+device.generic_name%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.generic_name.exact%3A%22Continuous+Glucose+Monitor%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITORING+SYSTEM%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20231231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20231231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20240101+TO+20241231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20240101+TO+20241231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250101+TO+20251231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250101+TO+20251231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.generic_name.exact&limit=100",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.brand_name.exact&limit=100",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.manufacturer_d_name.exact&limit=100",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.openfda.device_name.exact&limit=10",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=report_source_code.exact&limit=10",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=type_of_report.exact&limit=10",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20260131%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260201+TO+20260231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260301+TO+20260331%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260401+TO+20260431%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260501+TO+20260531%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260601+TO+20260631%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260701+TO+20260731%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260801+TO+20260831%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260901+TO+20260931%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20261001+TO+20261031%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20261101+TO+20261131%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20261201+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250101+TO+20250131%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250201+TO+20250231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250301+TO+20250331%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250401+TO+20250431%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250501+TO+20250531%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250601+TO+20250631%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250701+TO+20250731%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250801+TO+20250831%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250901+TO+20250931%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20251001+TO+20251031%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20251101+TO+20251131%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20251201+TO+20251231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20190101+TO+20191231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20200101+TO+20201231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20210101+TO+20211231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20220101+TO+20221231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20230101+TO+20231231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20240101+TO+20241231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20250101+TO+20251231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+date_of_event%3A%5B20260101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20231231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.generic_name.exact&limit=15",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20240101+TO+20241231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.generic_name.exact&limit=15",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250101+TO+20251231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.generic_name.exact&limit=15",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.generic_name.exact&limit=15",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20231231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.manufacturer_d_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20240101+TO+20241231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.manufacturer_d_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20250101+TO+20251231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.manufacturer_d_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20260101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.manufacturer_d_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QLG%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QLG%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QLG%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22PQF%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22PQF%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22PQF%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22MDS%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22MDS%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22MDS%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22SAF%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22SAF%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22SAF%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22SBA%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22SBA%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22SBA%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QHJ%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QHJ%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QHJ%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22PHV%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22PHV%22&count=device.generic_name.exact&limit=5",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22PHV%22&count=device.openfda.device_name.exact&limit=3",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.generic_name.exact%3A%22CONTINUOUS+GLUCOSE+MONITOR%22&count=device.device_report_product_code.exact&limit=25",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+type_of_report%3A%22Initial+submission%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+type_of_report%3A%22Followup%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+type_of_report%3A%22Initial+submission%22+AND+type_of_report%3A%22Followup%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+summary_report_flag%3A%22Y%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+summary_report_flag%3A%22N%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+event_type%3A%22Malfunction%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+event_type%3A%22Injury%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+event_type%3A%22Death%22&limit=1",
+  "https://api.fda.gov/device/event.json?search=date_received%3A%5B20230101+TO+20261231%5D+AND+device.device_report_product_code%3A%22QBJ%22+AND+event_type%3A%22Other%22&limit=1"
+ ]
+}
