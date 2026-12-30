@@ -562,3 +562,5 @@ public datasets and registries, not clinical guidance.
 - [proxy-self-general-health](./proxy-self-general-health/) — Preliminary. Proxy vs self general-health discordance; neither respondent is a gold standard.
 
 - [ige-panel-size-cliff](./ige-panel-size-cliff/) — Preliminary. IgE panel-size inflation; sensitization is not allergic disease.
+
+- [`nonsystematic-ae`](nonsystematic-ae/) (Preliminary): registry harms-reporting structure — typed-denominator prevalence, descriptive contrast only.

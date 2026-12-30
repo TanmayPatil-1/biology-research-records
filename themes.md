@@ -237,6 +237,7 @@ deadline, or no prespecified strength/function outcome at all.
 
 Records in this theme are Settled except where a record's own label says Preliminary; none is peer-reviewed and Settled is not peer review.
 
+- [`nonsystematic-ae`](nonsystematic-ae/) (Preliminary): a filled-in assessment-type field does not mean systematic collection — 24.3% of typed trials (6,533/26,897) label every typed AE row non-systematic; descriptive contrast only, no undercount magnitude.
 **In plain language.** In trial registries, a result can be submitted
 on time yet not publicly posted, posted yet carry no statistical
 analysis, or coded in a way its own arm list contradicts. The public

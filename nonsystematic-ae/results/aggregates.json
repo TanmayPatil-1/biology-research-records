@@ -1,0 +1,3744 @@
+{
+ "snapshot_note": "fetched 2026-12-30 via API v2; interventional hasResults results-first-posted 2010-2025",
+ "query_url_first_page": "merged chunks; see aggregates query note",
+ "filter": "AREA[HasResults]true AND AREA[StudyType]INTERVENTIONAL AND AREA[ResultsFirstPostDate]RANGE[2010-01-01,2025-12-31]",
+ "fields": "NCTId,LeadSponsorClass,Phase,ResultsFirstPostDate,PrimaryCompletionDate,StudyType,EventsFrequencyThreshold,EventsDescription,SeriousEventAssessmentType,OtherEventAssessmentType,EventGroupTitle,EventGroupSeriousNumAffected,EventGroupSeriousNumAtRisk,EventGroupOtherNumAffected,EventGroupOtherNumAtRisk,EventGroupDeathsNumAffected,EventGroupDeathsNumAtRisk,EnrollmentCount,IsFDARegulatedDrug,InterventionType,DesignAllocation,DesignMasking",
+ "totalCount": 70222,
+ "fetched": 70222,
+ "pages": -1,
+ "all_2010_2025": {
+  "n": 70222,
+  "class_counts": {
+   "all_systematic": 34961,
+   "no_rows": 17190,
+   "rows_type_missing_all": 2726,
+   "mixed": 2778,
+   "all_non_systematic": 12567
+  },
+  "pct_of_n": {
+   "all_systematic": 49.79,
+   "no_rows": 24.48,
+   "rows_type_missing_all": 3.88,
+   "mixed": 3.96,
+   "all_non_systematic": 17.9
+  },
+  "n_typed_trials": 50306,
+  "all_non_systematic_pct_of_typed": 24.98,
+  "all_systematic_pct_of_typed": 69.5,
+  "mixed_pct_of_typed": 5.52,
+  "any_non_pct_of_typed": 30.5,
+  "ae_rows": 3085026,
+  "rows_missing_type_pct": 3.35
+ },
+ "primary_2018_2024": {
+  "n": 36847,
+  "class_counts": {
+   "rows_type_missing_all": 396,
+   "all_non_systematic": 6533,
+   "all_systematic": 19227,
+   "no_rows": 9554,
+   "mixed": 1137
+  },
+  "pct_of_n": {
+   "rows_type_missing_all": 1.07,
+   "all_non_systematic": 17.73,
+   "all_systematic": 52.18,
+   "no_rows": 25.93,
+   "mixed": 3.09
+  },
+  "n_typed_trials": 26897,
+  "all_non_systematic_pct_of_typed": 24.29,
+  "all_systematic_pct_of_typed": 71.48,
+  "mixed_pct_of_typed": 4.23,
+  "any_non_pct_of_typed": 28.52,
+  "ae_rows": 1626092,
+  "rows_missing_type_pct": 0.92
+ },
+ "by_era": {
+  "2010-12": {
+   "n": 6145,
+   "class_counts": {
+    "all_systematic": 3039,
+    "mixed": 441,
+    "rows_type_missing_all": 522,
+    "no_rows": 1013,
+    "all_non_systematic": 1130
+   },
+   "pct_of_n": {
+    "all_systematic": 49.45,
+    "mixed": 7.18,
+    "rows_type_missing_all": 8.49,
+    "no_rows": 16.48,
+    "all_non_systematic": 18.39
+   },
+   "n_typed_trials": 4610,
+   "all_non_systematic_pct_of_typed": 24.51,
+   "all_systematic_pct_of_typed": 65.92,
+   "mixed_pct_of_typed": 9.57,
+   "any_non_pct_of_typed": 34.08,
+   "ae_rows": 301285,
+   "rows_missing_type_pct": 5.78
+  },
+  "2013-17": {
+   "n": 20472,
+   "class_counts": {
+    "all_systematic": 9419,
+    "no_rows": 4518,
+    "rows_type_missing_all": 1800,
+    "all_non_systematic": 3746,
+    "mixed": 989
+   },
+   "pct_of_n": {
+    "all_systematic": 46.01,
+    "no_rows": 22.07,
+    "rows_type_missing_all": 8.79,
+    "all_non_systematic": 18.3,
+    "mixed": 4.83
+   },
+   "n_typed_trials": 14154,
+   "all_non_systematic_pct_of_typed": 26.47,
+   "all_systematic_pct_of_typed": 66.55,
+   "mixed_pct_of_typed": 6.99,
+   "any_non_pct_of_typed": 33.45,
+   "ae_rows": 877611,
+   "rows_missing_type_pct": 8.09
+  },
+  "2018-20": {
+   "n": 16198,
+   "class_counts": {
+    "rows_type_missing_all": 326,
+    "all_non_systematic": 2735,
+    "all_systematic": 8578,
+    "no_rows": 4069,
+    "mixed": 490
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 2.01,
+    "all_non_systematic": 16.88,
+    "all_systematic": 52.96,
+    "no_rows": 25.12,
+    "mixed": 3.03
+   },
+   "n_typed_trials": 11803,
+   "all_non_systematic_pct_of_typed": 23.17,
+   "all_systematic_pct_of_typed": 72.68,
+   "mixed_pct_of_typed": 4.15,
+   "any_non_pct_of_typed": 27.32,
+   "ae_rows": 702323,
+   "rows_missing_type_pct": 1.83
+  },
+  "2021-24": {
+   "n": 20649,
+   "class_counts": {
+    "all_non_systematic": 3798,
+    "all_systematic": 10649,
+    "no_rows": 5485,
+    "mixed": 647,
+    "rows_type_missing_all": 70
+   },
+   "pct_of_n": {
+    "all_non_systematic": 18.39,
+    "all_systematic": 51.57,
+    "no_rows": 26.56,
+    "mixed": 3.13,
+    "rows_type_missing_all": 0.34
+   },
+   "n_typed_trials": 15094,
+   "all_non_systematic_pct_of_typed": 25.16,
+   "all_systematic_pct_of_typed": 70.55,
+   "mixed_pct_of_typed": 4.29,
+   "any_non_pct_of_typed": 29.45,
+   "ae_rows": 923769,
+   "rows_missing_type_pct": 0.22
+  },
+  "2025": {
+   "n": 6758,
+   "class_counts": {
+    "all_systematic": 3276,
+    "all_non_systematic": 1158,
+    "no_rows": 2105,
+    "mixed": 211,
+    "rows_type_missing_all": 8
+   },
+   "pct_of_n": {
+    "all_systematic": 48.48,
+    "all_non_systematic": 17.14,
+    "no_rows": 31.15,
+    "mixed": 3.12,
+    "rows_type_missing_all": 0.12
+   },
+   "n_typed_trials": 4645,
+   "all_non_systematic_pct_of_typed": 24.93,
+   "all_systematic_pct_of_typed": 70.53,
+   "mixed_pct_of_typed": 4.54,
+   "any_non_pct_of_typed": 29.47,
+   "ae_rows": 280038,
+   "rows_missing_type_pct": 0.02
+  }
+ },
+ "by_year": {
+  "2010": {
+   "n": 1505,
+   "class_counts": {
+    "all_systematic": 732,
+    "no_rows": 226,
+    "all_non_systematic": 336,
+    "mixed": 113,
+    "rows_type_missing_all": 98
+   },
+   "pct_of_n": {
+    "all_systematic": 48.64,
+    "no_rows": 15.02,
+    "all_non_systematic": 22.33,
+    "mixed": 7.51,
+    "rows_type_missing_all": 6.51
+   },
+   "n_typed_trials": 1181,
+   "all_non_systematic_pct_of_typed": 28.45,
+   "all_systematic_pct_of_typed": 61.98,
+   "mixed_pct_of_typed": 9.57,
+   "any_non_pct_of_typed": 38.02,
+   "ae_rows": 74023,
+   "rows_missing_type_pct": 4.65
+  },
+  "2011": {
+   "n": 2042,
+   "class_counts": {
+    "all_systematic": 1099,
+    "mixed": 145,
+    "rows_type_missing_all": 179,
+    "no_rows": 320,
+    "all_non_systematic": 299
+   },
+   "pct_of_n": {
+    "all_systematic": 53.82,
+    "mixed": 7.1,
+    "rows_type_missing_all": 8.77,
+    "no_rows": 15.67,
+    "all_non_systematic": 14.64
+   },
+   "n_typed_trials": 1543,
+   "all_non_systematic_pct_of_typed": 19.38,
+   "all_systematic_pct_of_typed": 71.22,
+   "mixed_pct_of_typed": 9.4,
+   "any_non_pct_of_typed": 28.78,
+   "ae_rows": 107025,
+   "rows_missing_type_pct": 5.5
+  },
+  "2012": {
+   "n": 2598,
+   "class_counts": {
+    "no_rows": 467,
+    "all_systematic": 1208,
+    "mixed": 183,
+    "all_non_systematic": 495,
+    "rows_type_missing_all": 245
+   },
+   "pct_of_n": {
+    "no_rows": 17.98,
+    "all_systematic": 46.5,
+    "mixed": 7.04,
+    "all_non_systematic": 19.05,
+    "rows_type_missing_all": 9.43
+   },
+   "n_typed_trials": 1886,
+   "all_non_systematic_pct_of_typed": 26.25,
+   "all_systematic_pct_of_typed": 64.05,
+   "mixed_pct_of_typed": 9.7,
+   "any_non_pct_of_typed": 35.95,
+   "ae_rows": 120237,
+   "rows_missing_type_pct": 6.71
+  },
+  "2013": {
+   "n": 2930,
+   "class_counts": {
+    "all_systematic": 1296,
+    "no_rows": 601,
+    "rows_type_missing_all": 299,
+    "all_non_systematic": 527,
+    "mixed": 207
+   },
+   "pct_of_n": {
+    "all_systematic": 44.23,
+    "no_rows": 20.51,
+    "rows_type_missing_all": 10.2,
+    "all_non_systematic": 17.99,
+    "mixed": 7.06
+   },
+   "n_typed_trials": 2030,
+   "all_non_systematic_pct_of_typed": 25.96,
+   "all_systematic_pct_of_typed": 63.84,
+   "mixed_pct_of_typed": 10.2,
+   "any_non_pct_of_typed": 36.16,
+   "ae_rows": 129172,
+   "rows_missing_type_pct": 7.97
+  },
+  "2014": {
+   "n": 4532,
+   "class_counts": {
+    "all_systematic": 2004,
+    "no_rows": 961,
+    "rows_type_missing_all": 499,
+    "all_non_systematic": 788,
+    "mixed": 280
+   },
+   "pct_of_n": {
+    "all_systematic": 44.22,
+    "no_rows": 21.2,
+    "rows_type_missing_all": 11.01,
+    "all_non_systematic": 17.39,
+    "mixed": 6.18
+   },
+   "n_typed_trials": 3072,
+   "all_non_systematic_pct_of_typed": 25.65,
+   "all_systematic_pct_of_typed": 65.23,
+   "mixed_pct_of_typed": 9.11,
+   "any_non_pct_of_typed": 34.77,
+   "ae_rows": 195052,
+   "rows_missing_type_pct": 9.53
+  },
+  "2015": {
+   "n": 3546,
+   "class_counts": {
+    "mixed": 146,
+    "all_systematic": 1735,
+    "all_non_systematic": 659,
+    "no_rows": 712,
+    "rows_type_missing_all": 294
+   },
+   "pct_of_n": {
+    "mixed": 4.12,
+    "all_systematic": 48.93,
+    "all_non_systematic": 18.58,
+    "no_rows": 20.08,
+    "rows_type_missing_all": 8.29
+   },
+   "n_typed_trials": 2540,
+   "all_non_systematic_pct_of_typed": 25.94,
+   "all_systematic_pct_of_typed": 68.31,
+   "mixed_pct_of_typed": 5.75,
+   "any_non_pct_of_typed": 31.69,
+   "ae_rows": 166187,
+   "rows_missing_type_pct": 7.95
+  },
+  "2016": {
+   "n": 3868,
+   "class_counts": {
+    "all_non_systematic": 773,
+    "rows_type_missing_all": 293,
+    "no_rows": 850,
+    "mixed": 131,
+    "all_systematic": 1821
+   },
+   "pct_of_n": {
+    "all_non_systematic": 19.98,
+    "rows_type_missing_all": 7.57,
+    "no_rows": 21.98,
+    "mixed": 3.39,
+    "all_systematic": 47.08
+   },
+   "n_typed_trials": 2725,
+   "all_non_systematic_pct_of_typed": 28.37,
+   "all_systematic_pct_of_typed": 66.83,
+   "mixed_pct_of_typed": 4.81,
+   "any_non_pct_of_typed": 33.17,
+   "ae_rows": 163536,
+   "rows_missing_type_pct": 6.63
+  },
+  "2017": {
+   "n": 5596,
+   "class_counts": {
+    "all_non_systematic": 999,
+    "all_systematic": 2563,
+    "rows_type_missing_all": 415,
+    "no_rows": 1394,
+    "mixed": 225
+   },
+   "pct_of_n": {
+    "all_non_systematic": 17.85,
+    "all_systematic": 45.8,
+    "rows_type_missing_all": 7.42,
+    "no_rows": 24.91,
+    "mixed": 4.02
+   },
+   "n_typed_trials": 3787,
+   "all_non_systematic_pct_of_typed": 26.38,
+   "all_systematic_pct_of_typed": 67.68,
+   "mixed_pct_of_typed": 5.94,
+   "any_non_pct_of_typed": 32.32,
+   "ae_rows": 223664,
+   "rows_missing_type_pct": 8.09
+  },
+  "2018": {
+   "n": 4480,
+   "class_counts": {
+    "rows_type_missing_all": 156,
+    "all_non_systematic": 741,
+    "all_systematic": 2438,
+    "no_rows": 988,
+    "mixed": 157
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 3.48,
+    "all_non_systematic": 16.54,
+    "all_systematic": 54.42,
+    "no_rows": 22.05,
+    "mixed": 3.5
+   },
+   "n_typed_trials": 3336,
+   "all_non_systematic_pct_of_typed": 22.21,
+   "all_systematic_pct_of_typed": 73.08,
+   "mixed_pct_of_typed": 4.71,
+   "any_non_pct_of_typed": 26.92,
+   "ae_rows": 212973,
+   "rows_missing_type_pct": 3.05
+  },
+  "2019": {
+   "n": 6027,
+   "class_counts": {
+    "all_systematic": 3209,
+    "rows_type_missing_all": 103,
+    "all_non_systematic": 951,
+    "mixed": 176,
+    "no_rows": 1588
+   },
+   "pct_of_n": {
+    "all_systematic": 53.24,
+    "rows_type_missing_all": 1.71,
+    "all_non_systematic": 15.78,
+    "mixed": 2.92,
+    "no_rows": 26.35
+   },
+   "n_typed_trials": 4336,
+   "all_non_systematic_pct_of_typed": 21.93,
+   "all_systematic_pct_of_typed": 74.01,
+   "mixed_pct_of_typed": 4.06,
+   "any_non_pct_of_typed": 25.99,
+   "ae_rows": 254161,
+   "rows_missing_type_pct": 1.33
+  },
+  "2020": {
+   "n": 5691,
+   "class_counts": {
+    "no_rows": 1493,
+    "all_non_systematic": 1043,
+    "all_systematic": 2931,
+    "mixed": 157,
+    "rows_type_missing_all": 67
+   },
+   "pct_of_n": {
+    "no_rows": 26.23,
+    "all_non_systematic": 18.33,
+    "all_systematic": 51.5,
+    "mixed": 2.76,
+    "rows_type_missing_all": 1.18
+   },
+   "n_typed_trials": 4131,
+   "all_non_systematic_pct_of_typed": 25.25,
+   "all_systematic_pct_of_typed": 70.95,
+   "mixed_pct_of_typed": 3.8,
+   "any_non_pct_of_typed": 29.05,
+   "ae_rows": 235189,
+   "rows_missing_type_pct": 1.28
+  },
+  "2021": {
+   "n": 5516,
+   "class_counts": {
+    "all_non_systematic": 1067,
+    "all_systematic": 2853,
+    "no_rows": 1356,
+    "mixed": 198,
+    "rows_type_missing_all": 42
+   },
+   "pct_of_n": {
+    "all_non_systematic": 19.34,
+    "all_systematic": 51.72,
+    "no_rows": 24.58,
+    "mixed": 3.59,
+    "rows_type_missing_all": 0.76
+   },
+   "n_typed_trials": 4118,
+   "all_non_systematic_pct_of_typed": 25.91,
+   "all_systematic_pct_of_typed": 69.28,
+   "mixed_pct_of_typed": 4.81,
+   "any_non_pct_of_typed": 30.72,
+   "ae_rows": 245441,
+   "rows_missing_type_pct": 0.47
+  },
+  "2022": {
+   "n": 3914,
+   "class_counts": {
+    "all_systematic": 2140,
+    "no_rows": 967,
+    "all_non_systematic": 700,
+    "mixed": 101,
+    "rows_type_missing_all": 6
+   },
+   "pct_of_n": {
+    "all_systematic": 54.68,
+    "no_rows": 24.71,
+    "all_non_systematic": 17.88,
+    "mixed": 2.58,
+    "rows_type_missing_all": 0.15
+   },
+   "n_typed_trials": 2941,
+   "all_non_systematic_pct_of_typed": 23.8,
+   "all_systematic_pct_of_typed": 72.76,
+   "mixed_pct_of_typed": 3.43,
+   "any_non_pct_of_typed": 27.24,
+   "ae_rows": 199762,
+   "rows_missing_type_pct": 0.09
+  },
+  "2023": {
+   "n": 4899,
+   "class_counts": {
+    "all_systematic": 2550,
+    "all_non_systematic": 903,
+    "no_rows": 1272,
+    "mixed": 162,
+    "rows_type_missing_all": 12
+   },
+   "pct_of_n": {
+    "all_systematic": 52.05,
+    "all_non_systematic": 18.43,
+    "no_rows": 25.96,
+    "mixed": 3.31,
+    "rows_type_missing_all": 0.24
+   },
+   "n_typed_trials": 3615,
+   "all_non_systematic_pct_of_typed": 24.98,
+   "all_systematic_pct_of_typed": 70.54,
+   "mixed_pct_of_typed": 4.48,
+   "any_non_pct_of_typed": 29.46,
+   "ae_rows": 222538,
+   "rows_missing_type_pct": 0.07
+  },
+  "2024": {
+   "n": 6320,
+   "class_counts": {
+    "all_systematic": 3106,
+    "no_rows": 1890,
+    "all_non_systematic": 1128,
+    "mixed": 186,
+    "rows_type_missing_all": 10
+   },
+   "pct_of_n": {
+    "all_systematic": 49.15,
+    "no_rows": 29.91,
+    "all_non_systematic": 17.85,
+    "mixed": 2.94,
+    "rows_type_missing_all": 0.16
+   },
+   "n_typed_trials": 4420,
+   "all_non_systematic_pct_of_typed": 25.52,
+   "all_systematic_pct_of_typed": 70.27,
+   "mixed_pct_of_typed": 4.21,
+   "any_non_pct_of_typed": 29.73,
+   "ae_rows": 256028,
+   "rows_missing_type_pct": 0.2
+  },
+  "2025": {
+   "n": 6758,
+   "class_counts": {
+    "all_systematic": 3276,
+    "all_non_systematic": 1158,
+    "no_rows": 2105,
+    "mixed": 211,
+    "rows_type_missing_all": 8
+   },
+   "pct_of_n": {
+    "all_systematic": 48.48,
+    "all_non_systematic": 17.14,
+    "no_rows": 31.15,
+    "mixed": 3.12,
+    "rows_type_missing_all": 0.12
+   },
+   "n_typed_trials": 4645,
+   "all_non_systematic_pct_of_typed": 24.93,
+   "all_systematic_pct_of_typed": 70.53,
+   "mixed_pct_of_typed": 4.54,
+   "any_non_pct_of_typed": 29.47,
+   "ae_rows": 280038,
+   "rows_missing_type_pct": 0.02
+  }
+ },
+ "primary_by_sponsor": {
+  "FED": {
+   "n": 736,
+   "class_counts": {
+    "no_rows": 312,
+    "all_systematic": 208,
+    "all_non_systematic": 166,
+    "mixed": 45,
+    "rows_type_missing_all": 5
+   },
+   "pct_of_n": {
+    "no_rows": 42.39,
+    "all_systematic": 28.26,
+    "all_non_systematic": 22.55,
+    "mixed": 6.11,
+    "rows_type_missing_all": 0.68
+   },
+   "n_typed_trials": 419,
+   "all_non_systematic_pct_of_typed": 39.62,
+   "all_systematic_pct_of_typed": 49.64,
+   "mixed_pct_of_typed": 10.74,
+   "any_non_pct_of_typed": 50.36,
+   "ae_rows": 9556,
+   "rows_missing_type_pct": 0.44
+  },
+  "INDIV": {
+   "n": 35,
+   "class_counts": {
+    "all_systematic": 9,
+    "all_non_systematic": 17,
+    "mixed": 2,
+    "no_rows": 7
+   },
+   "pct_of_n": {
+    "all_systematic": 25.71,
+    "all_non_systematic": 48.57,
+    "mixed": 5.71,
+    "no_rows": 20.0
+   },
+   "n_typed_trials": 28,
+   "all_non_systematic_pct_of_typed": 60.71,
+   "all_systematic_pct_of_typed": 32.14,
+   "mixed_pct_of_typed": 7.14,
+   "any_non_pct_of_typed": 67.86,
+   "ae_rows": 256,
+   "rows_missing_type_pct": 0.0
+  },
+  "INDUSTRY": {
+   "n": 16000,
+   "class_counts": {
+    "rows_type_missing_all": 177,
+    "all_non_systematic": 2993,
+    "all_systematic": 11264,
+    "no_rows": 1158,
+    "mixed": 408
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 1.11,
+    "all_non_systematic": 18.71,
+    "all_systematic": 70.4,
+    "no_rows": 7.24,
+    "mixed": 2.55
+   },
+   "n_typed_trials": 14665,
+   "all_non_systematic_pct_of_typed": 20.41,
+   "all_systematic_pct_of_typed": 76.81,
+   "mixed_pct_of_typed": 2.78,
+   "any_non_pct_of_typed": 23.19,
+   "ae_rows": 1175831,
+   "rows_missing_type_pct": 0.79
+  },
+  "NETWORK": {
+   "n": 310,
+   "class_counts": {
+    "all_systematic": 201,
+    "all_non_systematic": 68,
+    "rows_type_missing_all": 6,
+    "mixed": 12,
+    "no_rows": 23
+   },
+   "pct_of_n": {
+    "all_systematic": 64.84,
+    "all_non_systematic": 21.94,
+    "rows_type_missing_all": 1.94,
+    "mixed": 3.87,
+    "no_rows": 7.42
+   },
+   "n_typed_trials": 281,
+   "all_non_systematic_pct_of_typed": 24.2,
+   "all_systematic_pct_of_typed": 71.53,
+   "mixed_pct_of_typed": 4.27,
+   "any_non_pct_of_typed": 28.47,
+   "ae_rows": 31627,
+   "rows_missing_type_pct": 3.52
+  },
+  "NIH": {
+   "n": 973,
+   "class_counts": {
+    "all_systematic": 694,
+    "no_rows": 57,
+    "all_non_systematic": 154,
+    "rows_type_missing_all": 1,
+    "mixed": 67
+   },
+   "pct_of_n": {
+    "all_systematic": 71.33,
+    "no_rows": 5.86,
+    "all_non_systematic": 15.83,
+    "rows_type_missing_all": 0.1,
+    "mixed": 6.89
+   },
+   "n_typed_trials": 915,
+   "all_non_systematic_pct_of_typed": 16.83,
+   "all_systematic_pct_of_typed": 75.85,
+   "mixed_pct_of_typed": 7.32,
+   "any_non_pct_of_typed": 24.15,
+   "ae_rows": 90904,
+   "rows_missing_type_pct": 0.1
+  },
+  "OTHER": {
+   "n": 18686,
+   "class_counts": {
+    "all_systematic": 6810,
+    "all_non_systematic": 3116,
+    "no_rows": 7957,
+    "mixed": 597,
+    "rows_type_missing_all": 206
+   },
+   "pct_of_n": {
+    "all_systematic": 36.44,
+    "all_non_systematic": 16.68,
+    "no_rows": 42.58,
+    "mixed": 3.19,
+    "rows_type_missing_all": 1.1
+   },
+   "n_typed_trials": 10523,
+   "all_non_systematic_pct_of_typed": 29.61,
+   "all_systematic_pct_of_typed": 64.72,
+   "mixed_pct_of_typed": 5.67,
+   "any_non_pct_of_typed": 35.28,
+   "ae_rows": 317205,
+   "rows_missing_type_pct": 1.35
+  },
+  "OTHER_GOV": {
+   "n": 99,
+   "class_counts": {
+    "all_systematic": 34,
+    "no_rows": 40,
+    "all_non_systematic": 18,
+    "mixed": 6,
+    "rows_type_missing_all": 1
+   },
+   "pct_of_n": {
+    "all_systematic": 34.34,
+    "no_rows": 40.4,
+    "all_non_systematic": 18.18,
+    "mixed": 6.06,
+    "rows_type_missing_all": 1.01
+   },
+   "n_typed_trials": 58,
+   "all_non_systematic_pct_of_typed": 31.03,
+   "all_systematic_pct_of_typed": 58.62,
+   "mixed_pct_of_typed": 10.34,
+   "any_non_pct_of_typed": 41.38,
+   "ae_rows": 636,
+   "rows_missing_type_pct": 0.94
+  },
+  "UNKNOWN": {
+   "n": 8,
+   "class_counts": {
+    "all_systematic": 7,
+    "all_non_systematic": 1
+   },
+   "pct_of_n": {
+    "all_systematic": 87.5,
+    "all_non_systematic": 12.5
+   },
+   "n_typed_trials": 8,
+   "all_non_systematic_pct_of_typed": 12.5,
+   "all_systematic_pct_of_typed": 87.5,
+   "mixed_pct_of_typed": 0.0,
+   "any_non_pct_of_typed": 12.5,
+   "ae_rows": 77,
+   "rows_missing_type_pct": 0.0
+  }
+ },
+ "primary_by_phase_key": {
+  "EARLY_PHASE1": {
+   "n": 281,
+   "class_counts": {
+    "no_rows": 111,
+    "all_systematic": 105,
+    "all_non_systematic": 59,
+    "rows_type_missing_all": 1,
+    "mixed": 5
+   },
+   "pct_of_n": {
+    "no_rows": 39.5,
+    "all_systematic": 37.37,
+    "all_non_systematic": 21.0,
+    "rows_type_missing_all": 0.36,
+    "mixed": 1.78
+   },
+   "n_typed_trials": 169,
+   "all_non_systematic_pct_of_typed": 34.91,
+   "all_systematic_pct_of_typed": 62.13,
+   "mixed_pct_of_typed": 2.96,
+   "any_non_pct_of_typed": 37.87,
+   "ae_rows": 2607,
+   "rows_missing_type_pct": 0.54
+  },
+  "MISSING": {
+   "n": 83,
+   "class_counts": {
+    "all_non_systematic": 18,
+    "no_rows": 37,
+    "all_systematic": 26,
+    "mixed": 1,
+    "rows_type_missing_all": 1
+   },
+   "pct_of_n": {
+    "all_non_systematic": 21.69,
+    "no_rows": 44.58,
+    "all_systematic": 31.33,
+    "mixed": 1.2,
+    "rows_type_missing_all": 1.2
+   },
+   "n_typed_trials": 45,
+   "all_non_systematic_pct_of_typed": 40.0,
+   "all_systematic_pct_of_typed": 57.78,
+   "mixed_pct_of_typed": 2.22,
+   "any_non_pct_of_typed": 42.22,
+   "ae_rows": 633,
+   "rows_missing_type_pct": 0.32
+  },
+  "NA": {
+   "n": 12272,
+   "class_counts": {
+    "rows_type_missing_all": 115,
+    "all_systematic": 3267,
+    "all_non_systematic": 1836,
+    "no_rows": 6781,
+    "mixed": 273
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 0.94,
+    "all_systematic": 26.62,
+    "all_non_systematic": 14.96,
+    "no_rows": 55.26,
+    "mixed": 2.22
+   },
+   "n_typed_trials": 5376,
+   "all_non_systematic_pct_of_typed": 34.15,
+   "all_systematic_pct_of_typed": 60.77,
+   "mixed_pct_of_typed": 5.08,
+   "any_non_pct_of_typed": 39.23,
+   "ae_rows": 119006,
+   "rows_missing_type_pct": 2.14
+  },
+  "PHASE1": {
+   "n": 2986,
+   "class_counts": {
+    "all_systematic": 2120,
+    "no_rows": 184,
+    "all_non_systematic": 579,
+    "rows_type_missing_all": 20,
+    "mixed": 83
+   },
+   "pct_of_n": {
+    "all_systematic": 71.0,
+    "no_rows": 6.16,
+    "all_non_systematic": 19.39,
+    "rows_type_missing_all": 0.67,
+    "mixed": 2.78
+   },
+   "n_typed_trials": 2782,
+   "all_non_systematic_pct_of_typed": 20.81,
+   "all_systematic_pct_of_typed": 76.2,
+   "mixed_pct_of_typed": 2.98,
+   "any_non_pct_of_typed": 23.8,
+   "ae_rows": 152037,
+   "rows_missing_type_pct": 0.37
+  },
+  "PHASE2": {
+   "n": 11562,
+   "class_counts": {
+    "all_non_systematic": 2191,
+    "all_systematic": 7876,
+    "no_rows": 920,
+    "rows_type_missing_all": 116,
+    "mixed": 459
+   },
+   "pct_of_n": {
+    "all_non_systematic": 18.95,
+    "all_systematic": 68.12,
+    "no_rows": 7.96,
+    "rows_type_missing_all": 1.0,
+    "mixed": 3.97
+   },
+   "n_typed_trials": 10526,
+   "all_non_systematic_pct_of_typed": 20.82,
+   "all_systematic_pct_of_typed": 74.82,
+   "mixed_pct_of_typed": 4.36,
+   "any_non_pct_of_typed": 25.18,
+   "ae_rows": 721495,
+   "rows_missing_type_pct": 0.74
+  },
+  "PHASE3": {
+   "n": 6261,
+   "class_counts": {
+    "all_non_systematic": 1183,
+    "all_systematic": 4365,
+    "no_rows": 416,
+    "mixed": 210,
+    "rows_type_missing_all": 87
+   },
+   "pct_of_n": {
+    "all_non_systematic": 18.89,
+    "all_systematic": 69.72,
+    "no_rows": 6.64,
+    "mixed": 3.35,
+    "rows_type_missing_all": 1.39
+   },
+   "n_typed_trials": 5758,
+   "all_non_systematic_pct_of_typed": 20.55,
+   "all_systematic_pct_of_typed": 75.81,
+   "mixed_pct_of_typed": 3.65,
+   "any_non_pct_of_typed": 24.19,
+   "ae_rows": 565980,
+   "rows_missing_type_pct": 0.99
+  },
+  "PHASE4": {
+   "n": 3402,
+   "class_counts": {
+    "all_systematic": 1468,
+    "all_non_systematic": 667,
+    "rows_type_missing_all": 56,
+    "no_rows": 1105,
+    "mixed": 106
+   },
+   "pct_of_n": {
+    "all_systematic": 43.15,
+    "all_non_systematic": 19.61,
+    "rows_type_missing_all": 1.65,
+    "no_rows": 32.48,
+    "mixed": 3.12
+   },
+   "n_typed_trials": 2241,
+   "all_non_systematic_pct_of_typed": 29.76,
+   "all_systematic_pct_of_typed": 65.51,
+   "mixed_pct_of_typed": 4.73,
+   "any_non_pct_of_typed": 34.49,
+   "ae_rows": 64334,
+   "rows_missing_type_pct": 1.31
+  }
+ },
+ "primary_by_phases_exact": {
+  "EARLY_PHASE1": {
+   "n": 281,
+   "class_counts": {
+    "no_rows": 111,
+    "all_systematic": 105,
+    "all_non_systematic": 59,
+    "rows_type_missing_all": 1,
+    "mixed": 5
+   },
+   "pct_of_n": {
+    "no_rows": 39.5,
+    "all_systematic": 37.37,
+    "all_non_systematic": 21.0,
+    "rows_type_missing_all": 0.36,
+    "mixed": 1.78
+   },
+   "n_typed_trials": 169,
+   "all_non_systematic_pct_of_typed": 34.91,
+   "all_systematic_pct_of_typed": 62.13,
+   "mixed_pct_of_typed": 2.96,
+   "any_non_pct_of_typed": 37.87,
+   "ae_rows": 2607,
+   "rows_missing_type_pct": 0.54
+  },
+  "MISSING": {
+   "n": 83,
+   "class_counts": {
+    "all_non_systematic": 18,
+    "no_rows": 37,
+    "all_systematic": 26,
+    "mixed": 1,
+    "rows_type_missing_all": 1
+   },
+   "pct_of_n": {
+    "all_non_systematic": 21.69,
+    "no_rows": 44.58,
+    "all_systematic": 31.33,
+    "mixed": 1.2,
+    "rows_type_missing_all": 1.2
+   },
+   "n_typed_trials": 45,
+   "all_non_systematic_pct_of_typed": 40.0,
+   "all_systematic_pct_of_typed": 57.78,
+   "mixed_pct_of_typed": 2.22,
+   "any_non_pct_of_typed": 42.22,
+   "ae_rows": 633,
+   "rows_missing_type_pct": 0.32
+  },
+  "NA": {
+   "n": 12272,
+   "class_counts": {
+    "rows_type_missing_all": 115,
+    "all_systematic": 3267,
+    "all_non_systematic": 1836,
+    "no_rows": 6781,
+    "mixed": 273
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 0.94,
+    "all_systematic": 26.62,
+    "all_non_systematic": 14.96,
+    "no_rows": 55.26,
+    "mixed": 2.22
+   },
+   "n_typed_trials": 5376,
+   "all_non_systematic_pct_of_typed": 34.15,
+   "all_systematic_pct_of_typed": 60.77,
+   "mixed_pct_of_typed": 5.08,
+   "any_non_pct_of_typed": 39.23,
+   "ae_rows": 119006,
+   "rows_missing_type_pct": 2.14
+  },
+  "PHASE1": {
+   "n": 2986,
+   "class_counts": {
+    "all_systematic": 2120,
+    "no_rows": 184,
+    "all_non_systematic": 579,
+    "rows_type_missing_all": 20,
+    "mixed": 83
+   },
+   "pct_of_n": {
+    "all_systematic": 71.0,
+    "no_rows": 6.16,
+    "all_non_systematic": 19.39,
+    "rows_type_missing_all": 0.67,
+    "mixed": 2.78
+   },
+   "n_typed_trials": 2782,
+   "all_non_systematic_pct_of_typed": 20.81,
+   "all_systematic_pct_of_typed": 76.2,
+   "mixed_pct_of_typed": 2.98,
+   "any_non_pct_of_typed": 23.8,
+   "ae_rows": 152037,
+   "rows_missing_type_pct": 0.37
+  },
+  "PHASE1+PHASE2": {
+   "n": 2233,
+   "class_counts": {
+    "all_non_systematic": 387,
+    "all_systematic": 1527,
+    "rows_type_missing_all": 19,
+    "mixed": 106,
+    "no_rows": 194
+   },
+   "pct_of_n": {
+    "all_non_systematic": 17.33,
+    "all_systematic": 68.38,
+    "rows_type_missing_all": 0.85,
+    "mixed": 4.75,
+    "no_rows": 8.69
+   },
+   "n_typed_trials": 2020,
+   "all_non_systematic_pct_of_typed": 19.16,
+   "all_systematic_pct_of_typed": 75.59,
+   "mixed_pct_of_typed": 5.25,
+   "any_non_pct_of_typed": 24.41,
+   "ae_rows": 192088,
+   "rows_missing_type_pct": 0.27
+  },
+  "PHASE2": {
+   "n": 9329,
+   "class_counts": {
+    "all_systematic": 6349,
+    "no_rows": 726,
+    "rows_type_missing_all": 97,
+    "all_non_systematic": 1804,
+    "mixed": 353
+   },
+   "pct_of_n": {
+    "all_systematic": 68.06,
+    "no_rows": 7.78,
+    "rows_type_missing_all": 1.04,
+    "all_non_systematic": 19.34,
+    "mixed": 3.78
+   },
+   "n_typed_trials": 8506,
+   "all_non_systematic_pct_of_typed": 21.21,
+   "all_systematic_pct_of_typed": 74.64,
+   "mixed_pct_of_typed": 4.15,
+   "any_non_pct_of_typed": 25.36,
+   "ae_rows": 529407,
+   "rows_missing_type_pct": 0.91
+  },
+  "PHASE2+PHASE3": {
+   "n": 644,
+   "class_counts": {
+    "all_systematic": 371,
+    "no_rows": 119,
+    "all_non_systematic": 114,
+    "rows_type_missing_all": 16,
+    "mixed": 24
+   },
+   "pct_of_n": {
+    "all_systematic": 57.61,
+    "no_rows": 18.48,
+    "all_non_systematic": 17.7,
+    "rows_type_missing_all": 2.48,
+    "mixed": 3.73
+   },
+   "n_typed_trials": 509,
+   "all_non_systematic_pct_of_typed": 22.4,
+   "all_systematic_pct_of_typed": 72.89,
+   "mixed_pct_of_typed": 4.72,
+   "any_non_pct_of_typed": 27.11,
+   "ae_rows": 33546,
+   "rows_missing_type_pct": 1.91
+  },
+  "PHASE3": {
+   "n": 5617,
+   "class_counts": {
+    "all_non_systematic": 1069,
+    "all_systematic": 3994,
+    "mixed": 186,
+    "no_rows": 297,
+    "rows_type_missing_all": 71
+   },
+   "pct_of_n": {
+    "all_non_systematic": 19.03,
+    "all_systematic": 71.11,
+    "mixed": 3.31,
+    "no_rows": 5.29,
+    "rows_type_missing_all": 1.26
+   },
+   "n_typed_trials": 5249,
+   "all_non_systematic_pct_of_typed": 20.37,
+   "all_systematic_pct_of_typed": 76.09,
+   "mixed_pct_of_typed": 3.54,
+   "any_non_pct_of_typed": 23.91,
+   "ae_rows": 532434,
+   "rows_missing_type_pct": 0.94
+  },
+  "PHASE4": {
+   "n": 3402,
+   "class_counts": {
+    "all_systematic": 1468,
+    "all_non_systematic": 667,
+    "rows_type_missing_all": 56,
+    "no_rows": 1105,
+    "mixed": 106
+   },
+   "pct_of_n": {
+    "all_systematic": 43.15,
+    "all_non_systematic": 19.61,
+    "rows_type_missing_all": 1.65,
+    "no_rows": 32.48,
+    "mixed": 3.12
+   },
+   "n_typed_trials": 2241,
+   "all_non_systematic_pct_of_typed": 29.76,
+   "all_systematic_pct_of_typed": 65.51,
+   "mixed_pct_of_typed": 4.73,
+   "any_non_pct_of_typed": 34.49,
+   "ae_rows": 64334,
+   "rows_missing_type_pct": 1.31
+  }
+ },
+ "primary_by_threshold": {
+  "0": {
+   "n": 20803,
+   "class_counts": {
+    "all_systematic": 8356,
+    "no_rows": 8068,
+    "all_non_systematic": 3569,
+    "mixed": 584,
+    "rows_type_missing_all": 226
+   },
+   "pct_of_n": {
+    "all_systematic": 40.17,
+    "no_rows": 38.78,
+    "all_non_systematic": 17.16,
+    "mixed": 2.81,
+    "rows_type_missing_all": 1.09
+   },
+   "n_typed_trials": 12509,
+   "all_non_systematic_pct_of_typed": 28.53,
+   "all_systematic_pct_of_typed": 66.8,
+   "mixed_pct_of_typed": 4.67,
+   "any_non_pct_of_typed": 33.2,
+   "ae_rows": 642812,
+   "rows_missing_type_pct": 1.34
+  },
+  "5": {
+   "n": 13317,
+   "class_counts": {
+    "rows_type_missing_all": 135,
+    "all_non_systematic": 2360,
+    "all_systematic": 9109,
+    "no_rows": 1304,
+    "mixed": 409
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 1.01,
+    "all_non_systematic": 17.72,
+    "all_systematic": 68.4,
+    "no_rows": 9.79,
+    "mixed": 3.07
+   },
+   "n_typed_trials": 11878,
+   "all_non_systematic_pct_of_typed": 19.87,
+   "all_systematic_pct_of_typed": 76.69,
+   "mixed_pct_of_typed": 3.44,
+   "any_non_pct_of_typed": 23.31,
+   "ae_rows": 841296,
+   "rows_missing_type_pct": 0.59
+  },
+  "gt0_lt5": {
+   "n": 2727,
+   "class_counts": {
+    "all_systematic": 1762,
+    "no_rows": 182,
+    "all_non_systematic": 604,
+    "rows_type_missing_all": 35,
+    "mixed": 144
+   },
+   "pct_of_n": {
+    "all_systematic": 64.61,
+    "no_rows": 6.67,
+    "all_non_systematic": 22.15,
+    "rows_type_missing_all": 1.28,
+    "mixed": 5.28
+   },
+   "n_typed_trials": 2510,
+   "all_non_systematic_pct_of_typed": 24.06,
+   "all_systematic_pct_of_typed": 70.2,
+   "mixed_pct_of_typed": 5.74,
+   "any_non_pct_of_typed": 29.8,
+   "ae_rows": 141984,
+   "rows_missing_type_pct": 0.95
+  }
+ },
+ "primary_by_fda_drug": {
+  "False": {
+   "n": 9613,
+   "class_counts": {
+    "all_systematic": 3178,
+    "all_non_systematic": 1493,
+    "no_rows": 4725,
+    "mixed": 202,
+    "rows_type_missing_all": 15
+   },
+   "pct_of_n": {
+    "all_systematic": 33.06,
+    "all_non_systematic": 15.53,
+    "no_rows": 49.15,
+    "mixed": 2.1,
+    "rows_type_missing_all": 0.16
+   },
+   "n_typed_trials": 4873,
+   "all_non_systematic_pct_of_typed": 30.64,
+   "all_systematic_pct_of_typed": 65.22,
+   "mixed_pct_of_typed": 4.15,
+   "any_non_pct_of_typed": 34.78,
+   "ae_rows": 134617,
+   "rows_missing_type_pct": 0.43
+  },
+  "None": {
+   "n": 14266,
+   "class_counts": {
+    "rows_type_missing_all": 358,
+    "all_systematic": 7416,
+    "all_non_systematic": 2618,
+    "no_rows": 3372,
+    "mixed": 502
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 2.51,
+    "all_systematic": 51.98,
+    "all_non_systematic": 18.35,
+    "no_rows": 23.64,
+    "mixed": 3.52
+   },
+   "n_typed_trials": 10536,
+   "all_non_systematic_pct_of_typed": 24.85,
+   "all_systematic_pct_of_typed": 70.39,
+   "mixed_pct_of_typed": 4.76,
+   "any_non_pct_of_typed": 29.61,
+   "ae_rows": 686667,
+   "rows_missing_type_pct": 2.04
+  },
+  "True": {
+   "n": 12968,
+   "class_counts": {
+    "all_non_systematic": 2422,
+    "all_systematic": 8633,
+    "no_rows": 1457,
+    "rows_type_missing_all": 23,
+    "mixed": 433
+   },
+   "pct_of_n": {
+    "all_non_systematic": 18.68,
+    "all_systematic": 66.57,
+    "no_rows": 11.24,
+    "rows_type_missing_all": 0.18,
+    "mixed": 3.34
+   },
+   "n_typed_trials": 11488,
+   "all_non_systematic_pct_of_typed": 21.08,
+   "all_systematic_pct_of_typed": 75.15,
+   "mixed_pct_of_typed": 3.77,
+   "any_non_pct_of_typed": 24.85,
+   "ae_rows": 804808,
+   "rows_missing_type_pct": 0.04
+  }
+ },
+ "primary_serious_table_class": {
+  "rows_type_missing_all": 265,
+  "all_non_systematic": 4471,
+  "all_systematic": 14254,
+  "no_rows": 17520,
+  "mixed": 337
+ },
+ "primary_other_table_class": {
+  "rows_type_missing_all": 358,
+  "all_non_systematic": 6120,
+  "all_systematic": 18510,
+  "no_rows": 11156,
+  "mixed": 703
+ },
+ "primary_serious_x_other_class": {
+  "all_non_systematic | all_non_systematic": 3534,
+  "all_non_systematic | all_systematic": 151,
+  "all_non_systematic | mixed": 222,
+  "all_non_systematic | no_rows": 559,
+  "all_non_systematic | rows_type_missing_all": 5,
+  "all_systematic | all_non_systematic": 82,
+  "all_systematic | all_systematic": 13100,
+  "all_systematic | mixed": 96,
+  "all_systematic | no_rows": 961,
+  "all_systematic | rows_type_missing_all": 15,
+  "mixed | all_non_systematic": 69,
+  "mixed | all_systematic": 108,
+  "mixed | mixed": 136,
+  "mixed | no_rows": 23,
+  "mixed | rows_type_missing_all": 1,
+  "no_rows | all_non_systematic": 2433,
+  "no_rows | all_systematic": 5136,
+  "no_rows | mixed": 249,
+  "no_rows | no_rows": 9554,
+  "no_rows | rows_type_missing_all": 148,
+  "rows_type_missing_all | all_non_systematic": 2,
+  "rows_type_missing_all | all_systematic": 15,
+  "rows_type_missing_all | no_rows": 59,
+  "rows_type_missing_all | rows_type_missing_all": 189
+ },
+ "primary_threshold_raw_top": [
+  [
+   "0",
+   20776
+  ],
+  [
+   "5",
+   13293
+  ],
+  [
+   "1",
+   942
+  ],
+  [
+   "2",
+   891
+  ],
+  [
+   "3",
+   478
+  ],
+  [
+   "4",
+   180
+  ],
+  [
+   "0.5",
+   32
+  ],
+  [
+   "2.5",
+   29
+  ],
+  [
+   "0.05",
+   21
+  ],
+  [
+   "5.0",
+   20
+  ],
+  [
+   "0.0",
+   15
+  ],
+  [
+   "0.1",
+   11
+  ],
+  [
+   "1.0",
+   11
+  ],
+  [
+   "0.00",
+   10
+  ],
+  [
+   "1.5",
+   8
+  ]
+ ],
+ "primary_contrast_overall": {
+  "label": "2018-2024 all",
+  "all_non_systematic": {
+   "n": 6533,
+   "serious": {
+    "n_trials": 6528,
+    "median_pct": 2.32,
+    "q1_pct": 0.0,
+    "q3_pct": 15.79,
+    "mean_trial_pct": 12.04,
+    "zero_share_pct": 37.48,
+    "pooled_participant_pct": 6.79,
+    "pooled_num": 169989,
+    "pooled_den": 2504211
+   },
+   "other": {
+    "n_trials": 6499,
+    "median_pct": 35.5,
+    "q1_pct": 8.33,
+    "q3_pct": 80.0,
+    "mean_trial_pct": 43.59,
+    "zero_share_pct": 8.34,
+    "pooled_participant_pct": 19.92,
+    "pooled_num": 485932,
+    "pooled_den": 2439948
+   },
+   "deaths": {
+    "n_trials": 5972,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 2.07,
+    "mean_trial_pct": 7.85,
+    "zero_share_pct": 65.22,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 58,
+   "median_ser_rows": 1,
+   "median_oth_rows": 7
+  },
+  "all_systematic": {
+   "n": 19227,
+   "serious": {
+    "n_trials": 19218,
+    "median_pct": 5.89,
+    "q1_pct": 0.0,
+    "q3_pct": 27.27,
+    "mean_trial_pct": 16.84,
+    "zero_share_pct": 26.91,
+    "pooled_participant_pct": 12.27,
+    "pooled_num": 889212,
+    "pooled_den": 7248177
+   },
+   "other": {
+    "n_trials": 19143,
+    "median_pct": 58.59,
+    "q1_pct": 22.09,
+    "q3_pct": 93.52,
+    "mean_trial_pct": 56.13,
+    "zero_share_pct": 4.8,
+    "pooled_participant_pct": 37.06,
+    "pooled_num": 2480481,
+    "pooled_den": 6692589
+   },
+   "deaths": {
+    "n_trials": 17817,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 6.78,
+    "mean_trial_pct": 11.12,
+    "zero_share_pct": 55.54,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 66,
+   "median_ser_rows": 4,
+   "median_oth_rows": 16
+  },
+  "mixed": {
+   "n": 1137,
+   "serious": {
+    "n_trials": 1136,
+    "median_pct": 3.92,
+    "q1_pct": 0.48,
+    "q3_pct": 17.24,
+    "mean_trial_pct": 12.87,
+    "zero_share_pct": 22.18,
+    "pooled_participant_pct": 6.92,
+    "pooled_num": 32078,
+    "pooled_den": 463514
+   },
+   "other": {
+    "n_trials": 1133,
+    "median_pct": 59.41,
+    "q1_pct": 24.68,
+    "q3_pct": 90.0,
+    "mean_trial_pct": 56.4,
+    "zero_share_pct": 1.85,
+    "pooled_participant_pct": 42.88,
+    "pooled_num": 179320,
+    "pooled_den": 418156
+   },
+   "deaths": {
+    "n_trials": 1050,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 2.33,
+    "mean_trial_pct": 6.72,
+    "zero_share_pct": 62.48,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 70,
+   "median_ser_rows": 3,
+   "median_oth_rows": 12
+  }
+ },
+ "contrast_by_phase": {
+  "PHASE1": {
+   "label": "PHASE1",
+   "all_non_systematic": {
+    "n": 579,
+    "serious": {
+     "n_trials": 579,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 15.38,
+     "mean_trial_pct": 11.33,
+     "zero_share_pct": 59.59,
+     "pooled_participant_pct": 13.01,
+     "pooled_num": 4578,
+     "pooled_den": 35184
+    },
+    "other": {
+     "n_trials": 578,
+     "median_pct": 56.46,
+     "q1_pct": 26.67,
+     "q3_pct": 95.0,
+     "mean_trial_pct": 57.86,
+     "zero_share_pct": 0.52,
+     "pooled_participant_pct": 55.67,
+     "pooled_num": 19581,
+     "pooled_den": 35171
+    },
+    "deaths": {
+     "n_trials": 523,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.0,
+     "mean_trial_pct": 7.23,
+     "zero_share_pct": 78.78,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 26,
+    "median_ser_rows": 0,
+    "median_oth_rows": 18
+   },
+   "all_systematic": {
+    "n": 2120,
+    "serious": {
+     "n_trials": 2119,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 26.67,
+     "mean_trial_pct": 15.08,
+     "zero_share_pct": 51.68,
+     "pooled_participant_pct": 10.79,
+     "pooled_num": 13993,
+     "pooled_den": 129639
+    },
+    "other": {
+     "n_trials": 2117,
+     "median_pct": 65.48,
+     "q1_pct": 28.57,
+     "q3_pct": 98.28,
+     "mean_trial_pct": 61.31,
+     "zero_share_pct": 1.04,
+     "pooled_participant_pct": 51.89,
+     "pooled_num": 67648,
+     "pooled_den": 130362
+    },
+    "deaths": {
+     "n_trials": 1795,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 6.03,
+     "mean_trial_pct": 10.82,
+     "zero_share_pct": 69.47,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 30.0,
+    "median_ser_rows": 0.0,
+    "median_oth_rows": 24.0
+   },
+   "mixed": {
+    "n": 83,
+    "serious": {
+     "n_trials": 83,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 4.0,
+     "mean_trial_pct": 6.61,
+     "zero_share_pct": 53.01,
+     "pooled_participant_pct": 2.61,
+     "pooled_num": 117,
+     "pooled_den": 4481
+    },
+    "other": {
+     "n_trials": 83,
+     "median_pct": 87.37,
+     "q1_pct": 62.69,
+     "q3_pct": 100.0,
+     "mean_trial_pct": 77.35,
+     "zero_share_pct": 0.0,
+     "pooled_participant_pct": 77.86,
+     "pooled_num": 3489,
+     "pooled_den": 4481
+    },
+    "deaths": {
+     "n_trials": 80,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.0,
+     "mean_trial_pct": 4.1,
+     "zero_share_pct": 81.25,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 33,
+    "median_ser_rows": 0,
+    "median_oth_rows": 23
+   }
+  },
+  "PHASE2": {
+   "label": "PHASE2",
+   "all_non_systematic": {
+    "n": 2191,
+    "serious": {
+     "n_trials": 2191,
+     "median_pct": 6.87,
+     "q1_pct": 0.0,
+     "q3_pct": 31.25,
+     "mean_trial_pct": 18.71,
+     "zero_share_pct": 26.79,
+     "pooled_participant_pct": 12.1,
+     "pooled_num": 27488,
+     "pooled_den": 227218
+    },
+    "other": {
+     "n_trials": 2185,
+     "median_pct": 71.28,
+     "q1_pct": 31.88,
+     "q3_pct": 98.22,
+     "mean_trial_pct": 62.88,
+     "zero_share_pct": 3.16,
+     "pooled_participant_pct": 51.91,
+     "pooled_num": 115256,
+     "pooled_den": 222015
+    },
+    "deaths": {
+     "n_trials": 1994,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 17.55,
+     "mean_trial_pct": 15.35,
+     "zero_share_pct": 54.56,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 44,
+    "median_ser_rows": 3,
+    "median_oth_rows": 20
+   },
+   "all_systematic": {
+    "n": 7876,
+    "serious": {
+     "n_trials": 7873,
+     "median_pct": 12.82,
+     "q1_pct": 1.41,
+     "q3_pct": 38.89,
+     "mean_trial_pct": 22.45,
+     "zero_share_pct": 20.54,
+     "pooled_participant_pct": 16.4,
+     "pooled_num": 133695,
+     "pooled_den": 815137
+    },
+    "other": {
+     "n_trials": 7854,
+     "median_pct": 83.33,
+     "q1_pct": 44.83,
+     "q3_pct": 100.0,
+     "mean_trial_pct": 70.1,
+     "zero_share_pct": 2.5,
+     "pooled_participant_pct": 59.89,
+     "pooled_num": 484698,
+     "pooled_den": 809297
+    },
+    "deaths": {
+     "n_trials": 7356,
+     "median_pct": 0.26,
+     "q1_pct": 0.0,
+     "q3_pct": 25.0,
+     "mean_trial_pct": 17.3,
+     "zero_share_pct": 49.23,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 47.0,
+    "median_ser_rows": 6.0,
+    "median_oth_rows": 30.0
+   },
+   "mixed": {
+    "n": 459,
+    "serious": {
+     "n_trials": 458,
+     "median_pct": 6.9,
+     "q1_pct": 1.18,
+     "q3_pct": 23.47,
+     "mean_trial_pct": 16.44,
+     "zero_share_pct": 16.59,
+     "pooled_participant_pct": 8.89,
+     "pooled_num": 6443,
+     "pooled_den": 72447
+    },
+    "other": {
+     "n_trials": 459,
+     "median_pct": 76.67,
+     "q1_pct": 45.97,
+     "q3_pct": 99.07,
+     "mean_trial_pct": 67.76,
+     "zero_share_pct": 0.87,
+     "pooled_participant_pct": 65.19,
+     "pooled_num": 45216,
+     "pooled_den": 69365
+    },
+    "deaths": {
+     "n_trials": 433,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 4.0,
+     "mean_trial_pct": 9.46,
+     "zero_share_pct": 60.51,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 50,
+    "median_ser_rows": 3,
+    "median_oth_rows": 19
+   }
+  },
+  "PHASE3": {
+   "label": "PHASE3",
+   "all_non_systematic": {
+    "n": 1183,
+    "serious": {
+     "n_trials": 1183,
+     "median_pct": 4.11,
+     "q1_pct": 0.65,
+     "q3_pct": 16.63,
+     "mean_trial_pct": 11.82,
+     "zero_share_pct": 17.67,
+     "pooled_participant_pct": 11.34,
+     "pooled_num": 88559,
+     "pooled_den": 781098
+    },
+    "other": {
+     "n_trials": 1178,
+     "median_pct": 42.98,
+     "q1_pct": 14.29,
+     "q3_pct": 76.19,
+     "mean_trial_pct": 46.07,
+     "zero_share_pct": 4.92,
+     "pooled_participant_pct": 38.61,
+     "pooled_num": 288013,
+     "pooled_den": 746029
+    },
+    "deaths": {
+     "n_trials": 1068,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.98,
+     "mean_trial_pct": 6.5,
+     "zero_share_pct": 55.43,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 266,
+    "median_ser_rows": 9,
+    "median_oth_rows": 13
+   },
+   "all_systematic": {
+    "n": 4365,
+    "serious": {
+     "n_trials": 4364,
+     "median_pct": 6.77,
+     "q1_pct": 1.66,
+     "q3_pct": 21.21,
+     "mean_trial_pct": 14.31,
+     "zero_share_pct": 11.25,
+     "pooled_participant_pct": 14.1,
+     "pooled_num": 495786,
+     "pooled_den": 3516655
+    },
+    "other": {
+     "n_trials": 4353,
+     "median_pct": 54.55,
+     "q1_pct": 25.0,
+     "q3_pct": 85.71,
+     "mean_trial_pct": 53.96,
+     "zero_share_pct": 3.26,
+     "pooled_participant_pct": 44.99,
+     "pooled_num": 1519338,
+     "pooled_den": 3377121
+    },
+    "deaths": {
+     "n_trials": 4078,
+     "median_pct": 0.11,
+     "q1_pct": 0.0,
+     "q3_pct": 2.94,
+     "mean_trial_pct": 8.3,
+     "zero_share_pct": 47.28,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 303,
+    "median_ser_rows": 18,
+    "median_oth_rows": 16
+   },
+   "mixed": {
+    "n": 210,
+    "serious": {
+     "n_trials": 210,
+     "median_pct": 3.72,
+     "q1_pct": 0.66,
+     "q3_pct": 14.6,
+     "mean_trial_pct": 11.7,
+     "zero_share_pct": 14.29,
+     "pooled_participant_pct": 5.86,
+     "pooled_num": 17094,
+     "pooled_den": 291581
+    },
+    "other": {
+     "n_trials": 210,
+     "median_pct": 52.33,
+     "q1_pct": 22.73,
+     "q3_pct": 87.3,
+     "mean_trial_pct": 54.78,
+     "zero_share_pct": 1.43,
+     "pooled_participant_pct": 41.94,
+     "pooled_num": 106200,
+     "pooled_den": 253227
+    },
+    "deaths": {
+     "n_trials": 190,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 2.82,
+     "mean_trial_pct": 6.97,
+     "zero_share_pct": 52.63,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 303.0,
+    "median_ser_rows": 8.0,
+    "median_oth_rows": 12.0
+   }
+  },
+  "PHASE4": {
+   "label": "PHASE4",
+   "all_non_systematic": {
+    "n": 667,
+    "serious": {
+     "n_trials": 667,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 6.56,
+     "mean_trial_pct": 6.53,
+     "zero_share_pct": 50.37,
+     "pooled_participant_pct": 8.75,
+     "pooled_num": 11662,
+     "pooled_den": 133214
+    },
+    "other": {
+     "n_trials": 660,
+     "median_pct": 19.05,
+     "q1_pct": 5.56,
+     "q3_pct": 50.0,
+     "mean_trial_pct": 30.27,
+     "zero_share_pct": 10.15,
+     "pooled_participant_pct": 21.03,
+     "pooled_num": 26778,
+     "pooled_den": 127338
+    },
+    "deaths": {
+     "n_trials": 606,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.0,
+     "mean_trial_pct": 1.7,
+     "zero_share_pct": 79.37,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 64,
+    "median_ser_rows": 0,
+    "median_oth_rows": 3
+   },
+   "all_systematic": {
+    "n": 1468,
+    "serious": {
+     "n_trials": 1468,
+     "median_pct": 1.47,
+     "q1_pct": 0.0,
+     "q3_pct": 8.33,
+     "mean_trial_pct": 7.84,
+     "zero_share_pct": 41.08,
+     "pooled_participant_pct": 7.25,
+     "pooled_num": 81367,
+     "pooled_den": 1122871
+    },
+    "other": {
+     "n_trials": 1450,
+     "median_pct": 29.19,
+     "q1_pct": 8.82,
+     "q3_pct": 59.8,
+     "mean_trial_pct": 36.32,
+     "zero_share_pct": 8.28,
+     "pooled_participant_pct": 16.75,
+     "pooled_num": 178775,
+     "pooled_den": 1067054
+    },
+    "deaths": {
+     "n_trials": 1362,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.22,
+     "mean_trial_pct": 2.01,
+     "zero_share_pct": 73.79,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 73.0,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 5.0
+   },
+   "mixed": {
+    "n": 106,
+    "serious": {
+     "n_trials": 106,
+     "median_pct": 2.89,
+     "q1_pct": 0.15,
+     "q3_pct": 11.59,
+     "mean_trial_pct": 8.56,
+     "zero_share_pct": 24.53,
+     "pooled_participant_pct": 6.95,
+     "pooled_num": 1736,
+     "pooled_den": 24981
+    },
+    "other": {
+     "n_trials": 106,
+     "median_pct": 46.49,
+     "q1_pct": 22.01,
+     "q3_pct": 68.86,
+     "mean_trial_pct": 46.6,
+     "zero_share_pct": 0.94,
+     "pooled_participant_pct": 38.34,
+     "pooled_num": 9458,
+     "pooled_den": 24669
+    },
+    "deaths": {
+     "n_trials": 92,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.19,
+     "mean_trial_pct": 2.01,
+     "zero_share_pct": 66.3,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 88.0,
+    "median_ser_rows": 2.0,
+    "median_oth_rows": 8.0
+   }
+  },
+  "NA": {
+   "label": "NA",
+   "all_non_systematic": {
+    "n": 1836,
+    "serious": {
+     "n_trials": 1831,
+     "median_pct": 0.01,
+     "q1_pct": 0.0,
+     "q3_pct": 6.38,
+     "mean_trial_pct": 6.74,
+     "zero_share_pct": 49.97,
+     "pooled_participant_pct": 2.84,
+     "pooled_num": 37618,
+     "pooled_den": 1324414
+    },
+    "other": {
+     "n_trials": 1821,
+     "median_pct": 8.0,
+     "q1_pct": 1.27,
+     "q3_pct": 26.67,
+     "mean_trial_pct": 19.52,
+     "zero_share_pct": 18.78,
+     "pooled_participant_pct": 2.73,
+     "pooled_num": 35634,
+     "pooled_den": 1306319
+    },
+    "deaths": {
+     "n_trials": 1708,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.3,
+     "mean_trial_pct": 2.54,
+     "zero_share_pct": 73.59,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 56.5,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 2.0
+   },
+   "all_systematic": {
+    "n": 3267,
+    "serious": {
+     "n_trials": 3263,
+     "median_pct": 2.06,
+     "q1_pct": 0.0,
+     "q3_pct": 14.49,
+     "mean_trial_pct": 12.24,
+     "zero_share_pct": 39.35,
+     "pooled_participant_pct": 9.9,
+     "pooled_num": 164089,
+     "pooled_den": 1657113
+    },
+    "other": {
+     "n_trials": 3238,
+     "median_pct": 19.08,
+     "q1_pct": 4.29,
+     "q3_pct": 51.79,
+     "mean_trial_pct": 31.07,
+     "zero_share_pct": 13.25,
+     "pooled_participant_pct": 17.51,
+     "pooled_num": 227942,
+     "pooled_den": 1301993
+    },
+    "deaths": {
+     "n_trials": 3101,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.9,
+     "mean_trial_pct": 4.58,
+     "zero_share_pct": 64.21,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 70,
+    "median_ser_rows": 1,
+    "median_oth_rows": 3
+   },
+   "mixed": {
+    "n": 273,
+    "serious": {
+     "n_trials": 273,
+     "median_pct": 3.03,
+     "q1_pct": 0.0,
+     "q3_pct": 13.33,
+     "mean_trial_pct": 11.44,
+     "zero_share_pct": 26.37,
+     "pooled_participant_pct": 9.56,
+     "pooled_num": 6682,
+     "pooled_den": 69875
+    },
+    "other": {
+     "n_trials": 269,
+     "median_pct": 27.0,
+     "q1_pct": 8.14,
+     "q3_pct": 57.76,
+     "mean_trial_pct": 35.85,
+     "zero_share_pct": 4.83,
+     "pooled_participant_pct": 22.49,
+     "pooled_num": 14904,
+     "pooled_den": 66265
+    },
+    "deaths": {
+     "n_trials": 250,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 2.08,
+     "mean_trial_pct": 4.45,
+     "zero_share_pct": 65.6,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 68,
+    "median_ser_rows": 2,
+    "median_oth_rows": 5
+   }
+  }
+ },
+ "contrast_by_threshold": {
+  "0": {
+   "label": "0",
+   "all_non_systematic": {
+    "n": 3569,
+    "serious": {
+     "n_trials": 3566,
+     "median_pct": 0.66,
+     "q1_pct": 0.0,
+     "q3_pct": 11.11,
+     "mean_trial_pct": 10.76,
+     "zero_share_pct": 47.48,
+     "pooled_participant_pct": 5.42,
+     "pooled_num": 59975,
+     "pooled_den": 1106648
+    },
+    "other": {
+     "n_trials": 3542,
+     "median_pct": 25.0,
+     "q1_pct": 5.0,
+     "q3_pct": 71.79,
+     "mean_trial_pct": 38.58,
+     "zero_share_pct": 10.08,
+     "pooled_participant_pct": 12.23,
+     "pooled_num": 130846,
+     "pooled_den": 1070027
+    },
+    "deaths": {
+     "n_trials": 3287,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.4,
+     "mean_trial_pct": 7.38,
+     "zero_share_pct": 69.82,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 44,
+    "median_ser_rows": 1,
+    "median_oth_rows": 6
+   },
+   "all_systematic": {
+    "n": 8356,
+    "serious": {
+     "n_trials": 8350,
+     "median_pct": 3.12,
+     "q1_pct": 0.0,
+     "q3_pct": 23.13,
+     "mean_trial_pct": 15.29,
+     "zero_share_pct": 38.67,
+     "pooled_participant_pct": 9.11,
+     "pooled_num": 273695,
+     "pooled_den": 3005978
+    },
+    "other": {
+     "n_trials": 8286,
+     "median_pct": 50.36,
+     "q1_pct": 15.0,
+     "q3_pct": 93.88,
+     "mean_trial_pct": 52.58,
+     "zero_share_pct": 6.46,
+     "pooled_participant_pct": 28.86,
+     "pooled_num": 743389,
+     "pooled_den": 2576198
+    },
+    "deaths": {
+     "n_trials": 7951,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 5.08,
+     "mean_trial_pct": 10.1,
+     "zero_share_pct": 62.46,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 41.0,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 14.0
+   },
+   "mixed": {
+    "n": 584,
+    "serious": {
+     "n_trials": 584,
+     "median_pct": 3.62,
+     "q1_pct": 0.0,
+     "q3_pct": 17.24,
+     "mean_trial_pct": 13.22,
+     "zero_share_pct": 28.08,
+     "pooled_participant_pct": 6.14,
+     "pooled_num": 8557,
+     "pooled_den": 139312
+    },
+    "other": {
+     "n_trials": 580,
+     "median_pct": 49.76,
+     "q1_pct": 18.0,
+     "q3_pct": 86.27,
+     "mean_trial_pct": 50.74,
+     "zero_share_pct": 2.24,
+     "pooled_participant_pct": 22.69,
+     "pooled_num": 30778,
+     "pooled_den": 135674
+    },
+    "deaths": {
+     "n_trials": 544,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 2.76,
+     "mean_trial_pct": 6.48,
+     "zero_share_pct": 64.52,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 51.0,
+    "median_ser_rows": 2.0,
+    "median_oth_rows": 10.0
+   }
+  },
+  "gt0_lt5": {
+   "label": "gt0_lt5",
+   "all_non_systematic": {
+    "n": 604,
+    "serious": {
+     "n_trials": 603,
+     "median_pct": 1.66,
+     "q1_pct": 0.0,
+     "q3_pct": 8.01,
+     "mean_trial_pct": 7.41,
+     "zero_share_pct": 32.5,
+     "pooled_participant_pct": 8.2,
+     "pooled_num": 30360,
+     "pooled_den": 370172
+    },
+    "other": {
+     "n_trials": 603,
+     "median_pct": 24.41,
+     "q1_pct": 7.07,
+     "q3_pct": 56.62,
+     "mean_trial_pct": 34.04,
+     "zero_share_pct": 3.81,
+     "pooled_participant_pct": 26.04,
+     "pooled_num": 89442,
+     "pooled_den": 343515
+    },
+    "deaths": {
+     "n_trials": 543,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.4,
+     "mean_trial_pct": 3.55,
+     "zero_share_pct": 66.85,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 145.5,
+    "median_ser_rows": 3.0,
+    "median_oth_rows": 8.5
+   },
+   "all_systematic": {
+    "n": 1762,
+    "serious": {
+     "n_trials": 1760,
+     "median_pct": 2.98,
+     "q1_pct": 0.08,
+     "q3_pct": 11.16,
+     "mean_trial_pct": 9.38,
+     "zero_share_pct": 24.94,
+     "pooled_participant_pct": 10.37,
+     "pooled_num": 81045,
+     "pooled_den": 781421
+    },
+    "other": {
+     "n_trials": 1762,
+     "median_pct": 37.91,
+     "q1_pct": 14.38,
+     "q3_pct": 68.75,
+     "mean_trial_pct": 42.87,
+     "zero_share_pct": 1.42,
+     "pooled_participant_pct": 35.79,
+     "pooled_num": 278220,
+     "pooled_den": 777377
+    },
+    "deaths": {
+     "n_trials": 1588,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.83,
+     "mean_trial_pct": 4.93,
+     "zero_share_pct": 60.45,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 152.0,
+    "median_ser_rows": 5.0,
+    "median_oth_rows": 14.0
+   },
+   "mixed": {
+    "n": 144,
+    "serious": {
+     "n_trials": 143,
+     "median_pct": 2.78,
+     "q1_pct": 0.95,
+     "q3_pct": 13.24,
+     "mean_trial_pct": 9.56,
+     "zero_share_pct": 12.59,
+     "pooled_participant_pct": 5.42,
+     "pooled_num": 10250,
+     "pooled_den": 189249
+    },
+    "other": {
+     "n_trials": 144,
+     "median_pct": 52.31,
+     "q1_pct": 22.35,
+     "q3_pct": 79.25,
+     "mean_trial_pct": 51.41,
+     "zero_share_pct": 0.69,
+     "pooled_participant_pct": 44.59,
+     "pooled_num": 67423,
+     "pooled_den": 151217
+    },
+    "deaths": {
+     "n_trials": 128,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.84,
+     "mean_trial_pct": 8.16,
+     "zero_share_pct": 57.81,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 189.0,
+    "median_ser_rows": 5.5,
+    "median_oth_rows": 12.0
+   }
+  },
+  "5": {
+   "label": "5",
+   "all_non_systematic": {
+    "n": 2360,
+    "serious": {
+     "n_trials": 2359,
+     "median_pct": 5.39,
+     "q1_pct": 0.36,
+     "q3_pct": 24.32,
+     "mean_trial_pct": 15.16,
+     "zero_share_pct": 23.65,
+     "pooled_participant_pct": 7.75,
+     "pooled_num": 79654,
+     "pooled_den": 1027391
+    },
+    "other": {
+     "n_trials": 2354,
+     "median_pct": 53.33,
+     "q1_pct": 20.0,
+     "q3_pct": 90.0,
+     "mean_trial_pct": 53.57,
+     "zero_share_pct": 6.88,
+     "pooled_participant_pct": 25.88,
+     "pooled_num": 265644,
+     "pooled_den": 1026406
+    },
+    "deaths": {
+     "n_trials": 2142,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 5.0,
+     "mean_trial_pct": 9.66,
+     "zero_share_pct": 57.75,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 76.5,
+    "median_ser_rows": 5.0,
+    "median_oth_rows": 10.0
+   },
+   "all_systematic": {
+    "n": 9109,
+    "serious": {
+     "n_trials": 9108,
+     "median_pct": 10.0,
+     "q1_pct": 1.7,
+     "q3_pct": 33.33,
+     "mean_trial_pct": 19.7,
+     "zero_share_pct": 16.5,
+     "pooled_participant_pct": 15.44,
+     "pooled_num": 534472,
+     "pooled_den": 3460778
+    },
+    "other": {
+     "n_trials": 9095,
+     "median_pct": 69.14,
+     "q1_pct": 31.62,
+     "q3_pct": 95.24,
+     "mean_trial_pct": 61.93,
+     "zero_share_pct": 3.94,
+     "pooled_participant_pct": 43.69,
+     "pooled_num": 1458872,
+     "pooled_den": 3339014
+    },
+    "deaths": {
+     "n_trials": 8278,
+     "median_pct": 0.19,
+     "q1_pct": 0.0,
+     "q3_pct": 12.0,
+     "mean_trial_pct": 13.29,
+     "zero_share_pct": 47.95,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 95,
+    "median_ser_rows": 11,
+    "median_oth_rows": 18
+   },
+   "mixed": {
+    "n": 409,
+    "serious": {
+     "n_trials": 409,
+     "median_pct": 4.69,
+     "q1_pct": 0.83,
+     "q3_pct": 19.19,
+     "mean_trial_pct": 13.52,
+     "zero_share_pct": 17.11,
+     "pooled_participant_pct": 9.83,
+     "pooled_num": 13271,
+     "pooled_den": 134953
+    },
+    "other": {
+     "n_trials": 409,
+     "median_pct": 75.32,
+     "q1_pct": 44.24,
+     "q3_pct": 94.23,
+     "mean_trial_pct": 66.18,
+     "zero_share_pct": 1.71,
+     "pooled_participant_pct": 61.8,
+     "pooled_num": 81119,
+     "pooled_den": 131265
+    },
+    "deaths": {
+     "n_trials": 378,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 2.47,
+     "mean_trial_pct": 6.59,
+     "zero_share_pct": 61.11,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 87,
+    "median_ser_rows": 5,
+    "median_oth_rows": 13
+   }
+  },
+  "missing": {
+   "label": "missing",
+   "all_non_systematic": {
+    "n": 0,
+    "serious": {
+     "n": 0
+    },
+    "other": {
+     "n": 0
+    },
+    "deaths": {
+     "n": 0
+    },
+    "median_enrollment": null,
+    "median_ser_rows": null,
+    "median_oth_rows": null
+   },
+   "all_systematic": {
+    "n": 0,
+    "serious": {
+     "n": 0
+    },
+    "other": {
+     "n": 0
+    },
+    "deaths": {
+     "n": 0
+    },
+    "median_enrollment": null,
+    "median_ser_rows": null,
+    "median_oth_rows": null
+   },
+   "mixed": {
+    "n": 0,
+    "serious": {
+     "n": 0
+    },
+    "other": {
+     "n": 0
+    },
+    "deaths": {
+     "n": 0
+    },
+    "median_enrollment": null,
+    "median_ser_rows": null,
+    "median_oth_rows": null
+   }
+  }
+ },
+ "contrast_phase23_fda_drug": {
+  "label": "P2/3 FDA drug",
+  "all_non_systematic": {
+   "n": 1745,
+   "serious": {
+    "n_trials": 1745,
+    "median_pct": 5.29,
+    "q1_pct": 0.0,
+    "q3_pct": 26.0,
+    "mean_trial_pct": 16.43,
+    "zero_share_pct": 25.1,
+    "pooled_participant_pct": 10.58,
+    "pooled_num": 57980,
+    "pooled_den": 548100
+   },
+   "other": {
+    "n_trials": 1741,
+    "median_pct": 57.14,
+    "q1_pct": 22.5,
+    "q3_pct": 93.52,
+    "mean_trial_pct": 56.06,
+    "zero_share_pct": 2.58,
+    "pooled_participant_pct": 35.5,
+    "pooled_num": 184835,
+    "pooled_den": 520590
+   },
+   "deaths": {
+    "n_trials": 1718,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 9.09,
+    "mean_trial_pct": 11.43,
+    "zero_share_pct": 56.29,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 61,
+   "median_ser_rows": 4,
+   "median_oth_rows": 16
+  },
+  "all_systematic": {
+   "n": 6834,
+   "serious": {
+    "n_trials": 6833,
+    "median_pct": 9.88,
+    "q1_pct": 1.54,
+    "q3_pct": 33.33,
+    "mean_trial_pct": 19.92,
+    "zero_share_pct": 16.86,
+    "pooled_participant_pct": 14.31,
+    "pooled_num": 322081,
+    "pooled_den": 2251007
+   },
+   "other": {
+    "n_trials": 6826,
+    "median_pct": 73.33,
+    "q1_pct": 35.26,
+    "q3_pct": 96.75,
+    "mean_trial_pct": 64.51,
+    "zero_share_pct": 2.53,
+    "pooled_participant_pct": 48.5,
+    "pooled_num": 1086738,
+    "pooled_den": 2240578
+   },
+   "deaths": {
+    "n_trials": 6731,
+    "median_pct": 0.14,
+    "q1_pct": 0.0,
+    "q3_pct": 14.81,
+    "mean_trial_pct": 14.17,
+    "zero_share_pct": 48.46,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 79.0,
+   "median_ser_rows": 8.0,
+   "median_oth_rows": 25.0
+  },
+  "mixed": {
+   "n": 324,
+   "serious": {
+    "n_trials": 324,
+    "median_pct": 4.49,
+    "q1_pct": 0.87,
+    "q3_pct": 20.0,
+    "mean_trial_pct": 14.71,
+    "zero_share_pct": 13.89,
+    "pooled_participant_pct": 5.41,
+    "pooled_num": 12330,
+    "pooled_den": 227770
+   },
+   "other": {
+    "n_trials": 324,
+    "median_pct": 74.38,
+    "q1_pct": 41.89,
+    "q3_pct": 96.08,
+    "mean_trial_pct": 65.94,
+    "zero_share_pct": 0.93,
+    "pooled_participant_pct": 53.53,
+    "pooled_num": 101538,
+    "pooled_den": 189676
+   },
+   "deaths": {
+    "n_trials": 321,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 3.06,
+    "mean_trial_pct": 8.37,
+    "zero_share_pct": 57.32,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 83.0,
+   "median_ser_rows": 5.5,
+   "median_oth_rows": 17.0
+  }
+ },
+ "contrast_phase23_fda_drug_thr5": {
+  "label": "P2/3 FDA thr5",
+  "all_non_systematic": {
+   "n": 763,
+   "serious": {
+    "n_trials": 763,
+    "median_pct": 8.57,
+    "q1_pct": 2.05,
+    "q3_pct": 30.0,
+    "mean_trial_pct": 18.05,
+    "zero_share_pct": 13.5,
+    "pooled_participant_pct": 13.31,
+    "pooled_num": 29739,
+    "pooled_den": 223410
+   },
+   "other": {
+    "n_trials": 761,
+    "median_pct": 64.71,
+    "q1_pct": 32.05,
+    "q3_pct": 93.94,
+    "mean_trial_pct": 60.68,
+    "zero_share_pct": 2.37,
+    "pooled_participant_pct": 45.73,
+    "pooled_num": 102050,
+    "pooled_den": 223145
+   },
+   "deaths": {
+    "n_trials": 752,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 10.75,
+    "mean_trial_pct": 11.83,
+    "zero_share_pct": 50.13,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 107,
+   "median_ser_rows": 11,
+   "median_oth_rows": 17
+  },
+  "all_systematic": {
+   "n": 3743,
+   "serious": {
+    "n_trials": 3743,
+    "median_pct": 12.5,
+    "q1_pct": 3.01,
+    "q3_pct": 36.54,
+    "mean_trial_pct": 21.47,
+    "zero_share_pct": 9.0,
+    "pooled_participant_pct": 15.98,
+    "pooled_num": 233645,
+    "pooled_den": 1461848
+   },
+   "other": {
+    "n_trials": 3741,
+    "median_pct": 75.0,
+    "q1_pct": 38.03,
+    "q3_pct": 95.72,
+    "mean_trial_pct": 65.52,
+    "zero_share_pct": 2.43,
+    "pooled_participant_pct": 49.47,
+    "pooled_num": 722409,
+    "pooled_den": 1460235
+   },
+   "deaths": {
+    "n_trials": 3674,
+    "median_pct": 0.44,
+    "q1_pct": 0.0,
+    "q3_pct": 17.5,
+    "mean_trial_pct": 15.13,
+    "zero_share_pct": 42.87,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 125,
+   "median_ser_rows": 16,
+   "median_oth_rows": 24
+  },
+  "mixed": {
+   "n": 130,
+   "serious": {
+    "n_trials": 130,
+    "median_pct": 3.85,
+    "q1_pct": 0.83,
+    "q3_pct": 12.0,
+    "mean_trial_pct": 11.12,
+    "zero_share_pct": 12.31,
+    "pooled_participant_pct": 6.13,
+    "pooled_num": 4197,
+    "pooled_den": 68463
+   },
+   "other": {
+    "n_trials": 130,
+    "median_pct": 79.38,
+    "q1_pct": 50.0,
+    "q3_pct": 95.87,
+    "mean_trial_pct": 69.89,
+    "zero_share_pct": 0.0,
+    "pooled_participant_pct": 64.38,
+    "pooled_num": 43909,
+    "pooled_den": 68204
+   },
+   "deaths": {
+    "n_trials": 128,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 0.49,
+    "mean_trial_pct": 6.09,
+    "zero_share_pct": 64.84,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 125.0,
+   "median_ser_rows": 6.0,
+   "median_oth_rows": 16.0
+  }
+ },
+ "contrast_phase23_fda_drug_thr0": {
+  "label": "P2/3 FDA thr0",
+  "all_non_systematic": {
+   "n": 774,
+   "serious": {
+    "n_trials": 774,
+    "median_pct": 3.62,
+    "q1_pct": 0.0,
+    "q3_pct": 25.0,
+    "mean_trial_pct": 16.8,
+    "zero_share_pct": 38.5,
+    "pooled_participant_pct": 8.54,
+    "pooled_num": 8928,
+    "pooled_den": 104566
+   },
+   "other": {
+    "n_trials": 772,
+    "median_pct": 58.22,
+    "q1_pct": 19.15,
+    "q3_pct": 97.62,
+    "mean_trial_pct": 55.96,
+    "zero_share_pct": 3.24,
+    "pooled_participant_pct": 34.46,
+    "pooled_num": 35826,
+    "pooled_den": 103974
+   },
+   "deaths": {
+    "n_trials": 761,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 13.04,
+    "mean_trial_pct": 12.94,
+    "zero_share_pct": 61.5,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 31.5,
+   "median_ser_rows": 1.0,
+   "median_oth_rows": 16.0
+  },
+  "all_systematic": {
+   "n": 2441,
+   "serious": {
+    "n_trials": 2440,
+    "median_pct": 8.16,
+    "q1_pct": 0.0,
+    "q3_pct": 33.33,
+    "mean_trial_pct": 20.09,
+    "zero_share_pct": 28.93,
+    "pooled_participant_pct": 11.67,
+    "pooled_num": 53902,
+    "pooled_den": 461918
+   },
+   "other": {
+    "n_trials": 2435,
+    "median_pct": 80.0,
+    "q1_pct": 38.54,
+    "q3_pct": 100.0,
+    "mean_trial_pct": 67.51,
+    "zero_share_pct": 3.2,
+    "pooled_participant_pct": 53.55,
+    "pooled_num": 242650,
+    "pooled_den": 453101
+   },
+   "deaths": {
+    "n_trials": 2426,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 17.86,
+    "mean_trial_pct": 15.09,
+    "zero_share_pct": 55.28,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 33,
+   "median_ser_rows": 3,
+   "median_oth_rows": 30
+  },
+  "mixed": {
+   "n": 132,
+   "serious": {
+    "n_trials": 132,
+    "median_pct": 9.09,
+    "q1_pct": 1.0,
+    "q3_pct": 34.49,
+    "mean_trial_pct": 20.71,
+    "zero_share_pct": 18.94,
+    "pooled_participant_pct": 7.49,
+    "pooled_num": 1546,
+    "pooled_den": 20645
+   },
+   "other": {
+    "n_trials": 132,
+    "median_pct": 71.76,
+    "q1_pct": 32.2,
+    "q3_pct": 99.47,
+    "mean_trial_pct": 64.44,
+    "zero_share_pct": 2.27,
+    "pooled_participant_pct": 55.17,
+    "pooled_num": 11381,
+    "pooled_den": 20628
+   },
+   "deaths": {
+    "n_trials": 131,
+    "median_pct": 0.0,
+    "q1_pct": 0.0,
+    "q3_pct": 6.56,
+    "mean_trial_pct": 9.45,
+    "zero_share_pct": 54.2,
+    "pooled_participant_pct": null,
+    "pooled_num": 0,
+    "pooled_den": 0
+   },
+   "median_enrollment": 36.0,
+   "median_ser_rows": 3.0,
+   "median_oth_rows": 26.0
+  }
+ },
+ "contrast_by_sponsor": {
+  "INDUSTRY": {
+   "label": "INDUSTRY",
+   "all_non_systematic": {
+    "n": 2993,
+    "serious": {
+     "n_trials": 2991,
+     "median_pct": 3.25,
+     "q1_pct": 0.0,
+     "q3_pct": 18.28,
+     "mean_trial_pct": 12.72,
+     "zero_share_pct": 28.25,
+     "pooled_participant_pct": 8.03,
+     "pooled_num": 113421,
+     "pooled_den": 1412604
+    },
+    "other": {
+     "n_trials": 2987,
+     "median_pct": 46.48,
+     "q1_pct": 18.59,
+     "q3_pct": 83.14,
+     "mean_trial_pct": 49.73,
+     "zero_share_pct": 2.95,
+     "pooled_participant_pct": 26.37,
+     "pooled_num": 364749,
+     "pooled_den": 1383104
+    },
+    "deaths": {
+     "n_trials": 2666,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.29,
+     "mean_trial_pct": 6.76,
+     "zero_share_pct": 64.59,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 89,
+    "median_ser_rows": 4,
+    "median_oth_rows": 15
+   },
+   "all_systematic": {
+    "n": 11264,
+    "serious": {
+     "n_trials": 11263,
+     "median_pct": 6.11,
+     "q1_pct": 0.66,
+     "q3_pct": 26.89,
+     "mean_trial_pct": 16.3,
+     "zero_share_pct": 21.58,
+     "pooled_participant_pct": 14.45,
+     "pooled_num": 599516,
+     "pooled_den": 4150146
+    },
+    "other": {
+     "n_trials": 11233,
+     "median_pct": 60.0,
+     "q1_pct": 27.08,
+     "q3_pct": 91.11,
+     "mean_trial_pct": 57.58,
+     "zero_share_pct": 1.98,
+     "pooled_participant_pct": 44.93,
+     "pooled_num": 1809540,
+     "pooled_den": 4027127
+    },
+    "deaths": {
+     "n_trials": 10273,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 3.74,
+     "mean_trial_pct": 9.07,
+     "zero_share_pct": 56.06,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 103.0,
+    "median_ser_rows": 8.0,
+    "median_oth_rows": 21.0
+   },
+   "mixed": {
+    "n": 408,
+    "serious": {
+     "n_trials": 407,
+     "median_pct": 3.7,
+     "q1_pct": 0.7,
+     "q3_pct": 16.0,
+     "mean_trial_pct": 12.79,
+     "zero_share_pct": 15.72,
+     "pooled_participant_pct": 6.63,
+     "pooled_num": 17403,
+     "pooled_den": 262438
+    },
+    "other": {
+     "n_trials": 406,
+     "median_pct": 62.45,
+     "q1_pct": 33.33,
+     "q3_pct": 87.14,
+     "mean_trial_pct": 59.21,
+     "zero_share_pct": 0.49,
+     "pooled_participant_pct": 52.25,
+     "pooled_num": 114915,
+     "pooled_den": 219937
+    },
+    "deaths": {
+     "n_trials": 369,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.0,
+     "mean_trial_pct": 4.63,
+     "zero_share_pct": 60.7,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 150.5,
+    "median_ser_rows": 6.0,
+    "median_oth_rows": 17.5
+   }
+  },
+  "OTHER": {
+   "label": "OTHER",
+   "all_non_systematic": {
+    "n": 3116,
+    "serious": {
+     "n_trials": 3113,
+     "median_pct": 0.83,
+     "q1_pct": 0.0,
+     "q3_pct": 12.5,
+     "mean_trial_pct": 11.27,
+     "zero_share_pct": 47.0,
+     "pooled_participant_pct": 4.76,
+     "pooled_num": 44587,
+     "pooled_den": 936273
+    },
+    "other": {
+     "n_trials": 3091,
+     "median_pct": 20.0,
+     "q1_pct": 3.92,
+     "q3_pct": 74.12,
+     "mean_trial_pct": 37.47,
+     "zero_share_pct": 12.97,
+     "pooled_participant_pct": 8.07,
+     "pooled_num": 73951,
+     "pooled_den": 916179
+    },
+    "deaths": {
+     "n_trials": 2923,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 2.7,
+     "mean_trial_pct": 8.65,
+     "zero_share_pct": 67.36,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 40.0,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 3.0
+   },
+   "all_systematic": {
+    "n": 6810,
+    "serious": {
+     "n_trials": 6803,
+     "median_pct": 4.55,
+     "q1_pct": 0.0,
+     "q3_pct": 25.0,
+     "mean_trial_pct": 16.48,
+     "zero_share_pct": 36.84,
+     "pooled_participant_pct": 8.86,
+     "pooled_num": 222288,
+     "pooled_den": 2508497
+    },
+    "other": {
+     "n_trials": 6761,
+     "median_pct": 50.0,
+     "q1_pct": 11.29,
+     "q3_pct": 96.0,
+     "mean_trial_pct": 51.92,
+     "zero_share_pct": 9.47,
+     "pooled_participant_pct": 24.75,
+     "pooled_num": 517236,
+     "pooled_den": 2089427
+    },
+    "deaths": {
+     "n_trials": 6428,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 10.42,
+     "mean_trial_pct": 13.12,
+     "zero_share_pct": 57.02,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 40.0,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 8.0
+   },
+   "mixed": {
+    "n": 597,
+    "serious": {
+     "n_trials": 597,
+     "median_pct": 4.82,
+     "q1_pct": 0.0,
+     "q3_pct": 20.0,
+     "mean_trial_pct": 13.46,
+     "zero_share_pct": 25.8,
+     "pooled_participant_pct": 5.31,
+     "pooled_num": 7917,
+     "pooled_den": 149208
+    },
+    "other": {
+     "n_trials": 597,
+     "median_pct": 50.67,
+     "q1_pct": 18.0,
+     "q3_pct": 89.02,
+     "mean_trial_pct": 52.12,
+     "zero_share_pct": 2.85,
+     "pooled_participant_pct": 20.65,
+     "pooled_num": 30760,
+     "pooled_den": 148924
+    },
+    "deaths": {
+     "n_trials": 554,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 3.52,
+     "mean_trial_pct": 8.38,
+     "zero_share_pct": 63.36,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 50,
+    "median_ser_rows": 2,
+    "median_oth_rows": 8
+   }
+  },
+  "NIH": {
+   "label": "NIH",
+   "all_non_systematic": {
+    "n": 154,
+    "serious": {
+     "n_trials": 154,
+     "median_pct": 4.87,
+     "q1_pct": 0.0,
+     "q3_pct": 40.0,
+     "mean_trial_pct": 18.79,
+     "zero_share_pct": 30.52,
+     "pooled_participant_pct": 10.62,
+     "pooled_num": 4464,
+     "pooled_den": 42028
+    },
+    "other": {
+     "n_trials": 153,
+     "median_pct": 80.65,
+     "q1_pct": 46.67,
+     "q3_pct": 99.02,
+     "mean_trial_pct": 67.97,
+     "zero_share_pct": 1.96,
+     "pooled_participant_pct": 67.41,
+     "pooled_num": 28292,
+     "pooled_den": 41971
+    },
+    "deaths": {
+     "n_trials": 144,
+     "median_pct": 0.41,
+     "q1_pct": 0.0,
+     "q3_pct": 23.36,
+     "mean_trial_pct": 15.69,
+     "zero_share_pct": 46.53,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 58.5,
+    "median_ser_rows": 6.5,
+    "median_oth_rows": 46.5
+   },
+   "all_systematic": {
+    "n": 694,
+    "serious": {
+     "n_trials": 693,
+     "median_pct": 24.15,
+     "q1_pct": 3.33,
+     "q3_pct": 48.39,
+     "mean_trial_pct": 29.69,
+     "zero_share_pct": 17.6,
+     "pooled_participant_pct": 20.64,
+     "pooled_num": 24190,
+     "pooled_den": 117197
+    },
+    "other": {
+     "n_trials": 693,
+     "median_pct": 93.81,
+     "q1_pct": 64.2,
+     "q3_pct": 100.0,
+     "mean_trial_pct": 77.2,
+     "zero_share_pct": 2.02,
+     "pooled_participant_pct": 59.38,
+     "pooled_num": 69807,
+     "pooled_den": 117568
+    },
+    "deaths": {
+     "n_trials": 683,
+     "median_pct": 3.33,
+     "q1_pct": 0.0,
+     "q3_pct": 35.29,
+     "mean_trial_pct": 21.43,
+     "zero_share_pct": 41.87,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 38.5,
+    "median_ser_rows": 8.0,
+    "median_oth_rows": 46.5
+   },
+   "mixed": {
+    "n": 67,
+    "serious": {
+     "n_trials": 67,
+     "median_pct": 0.98,
+     "q1_pct": 0.0,
+     "q3_pct": 5.56,
+     "mean_trial_pct": 8.35,
+     "zero_share_pct": 35.82,
+     "pooled_participant_pct": 7.8,
+     "pooled_num": 1177,
+     "pooled_den": 15089
+    },
+    "other": {
+     "n_trials": 67,
+     "median_pct": 88.0,
+     "q1_pct": 67.5,
+     "q3_pct": 98.66,
+     "mean_trial_pct": 80.18,
+     "zero_share_pct": 0.0,
+     "pooled_participant_pct": 72.22,
+     "pooled_num": 10890,
+     "pooled_den": 15079
+    },
+    "deaths": {
+     "n_trials": 67,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 0.0,
+     "mean_trial_pct": 3.6,
+     "zero_share_pct": 79.1,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 52,
+    "median_ser_rows": 1,
+    "median_oth_rows": 22
+   }
+  },
+  "FED": {
+   "label": "FED",
+   "all_non_systematic": {
+    "n": 166,
+    "serious": {
+     "n_trials": 166,
+     "median_pct": 1.79,
+     "q1_pct": 0.0,
+     "q3_pct": 7.02,
+     "mean_trial_pct": 5.74,
+     "zero_share_pct": 37.95,
+     "pooled_participant_pct": 4.65,
+     "pooled_num": 3700,
+     "pooled_den": 79643
+    },
+    "other": {
+     "n_trials": 165,
+     "median_pct": 5.05,
+     "q1_pct": 0.0,
+     "q3_pct": 24.27,
+     "mean_trial_pct": 15.42,
+     "zero_share_pct": 26.06,
+     "pooled_participant_pct": 6.48,
+     "pooled_num": 4216,
+     "pooled_den": 65063
+    },
+    "deaths": {
+     "n_trials": 156,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.25,
+     "mean_trial_pct": 1.61,
+     "zero_share_pct": 62.82,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 72.5,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 1.0
+   },
+   "all_systematic": {
+    "n": 208,
+    "serious": {
+     "n_trials": 208,
+     "median_pct": 4.27,
+     "q1_pct": 0.0,
+     "q3_pct": 16.64,
+     "mean_trial_pct": 11.53,
+     "zero_share_pct": 33.65,
+     "pooled_participant_pct": 11.95,
+     "pooled_num": 21298,
+     "pooled_den": 178279
+    },
+    "other": {
+     "n_trials": 206,
+     "median_pct": 21.78,
+     "q1_pct": 4.35,
+     "q3_pct": 54.55,
+     "mean_trial_pct": 32.57,
+     "zero_share_pct": 15.05,
+     "pooled_participant_pct": 10.0,
+     "pooled_num": 17625,
+     "pooled_den": 176281
+    },
+    "deaths": {
+     "n_trials": 197,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.25,
+     "mean_trial_pct": 2.41,
+     "zero_share_pct": 61.42,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 90.5,
+    "median_ser_rows": 1.0,
+    "median_oth_rows": 3.0
+   },
+   "mixed": {
+    "n": 45,
+    "serious": {
+     "n_trials": 45,
+     "median_pct": 3.68,
+     "q1_pct": 1.75,
+     "q3_pct": 12.03,
+     "mean_trial_pct": 8.52,
+     "zero_share_pct": 15.56,
+     "pooled_participant_pct": 13.47,
+     "pooled_num": 4060,
+     "pooled_den": 30137
+    },
+    "other": {
+     "n_trials": 43,
+     "median_pct": 50.0,
+     "q1_pct": 7.63,
+     "q3_pct": 71.67,
+     "mean_trial_pct": 45.93,
+     "zero_share_pct": 4.65,
+     "pooled_participant_pct": 67.22,
+     "pooled_num": 18534,
+     "pooled_den": 27574
+    },
+    "deaths": {
+     "n_trials": 42,
+     "median_pct": 0.0,
+     "q1_pct": 0.0,
+     "q3_pct": 1.61,
+     "mean_trial_pct": 2.69,
+     "zero_share_pct": 52.38,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 105,
+    "median_ser_rows": 3,
+    "median_oth_rows": 9
+   }
+  },
+  "NETWORK": {
+   "label": "NETWORK",
+   "all_non_systematic": {
+    "n": 68,
+    "serious": {
+     "n_trials": 68,
+     "median_pct": 17.75,
+     "q1_pct": 3.64,
+     "q3_pct": 35.22,
+     "mean_trial_pct": 21.41,
+     "zero_share_pct": 7.35,
+     "pooled_participant_pct": 11.91,
+     "pooled_num": 3736,
+     "pooled_den": 31358
+    },
+    "other": {
+     "n_trials": 68,
+     "median_pct": 90.8,
+     "q1_pct": 55.14,
+     "q3_pct": 97.47,
+     "mean_trial_pct": 70.55,
+     "zero_share_pct": 5.88,
+     "pooled_participant_pct": 45.51,
+     "pooled_num": 14271,
+     "pooled_den": 31358
+    },
+    "deaths": {
+     "n_trials": 47,
+     "median_pct": 7.87,
+     "q1_pct": 0.42,
+     "q3_pct": 40.91,
+     "mean_trial_pct": 21.51,
+     "zero_share_pct": 14.89,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 189.5,
+    "median_ser_rows": 19.5,
+    "median_oth_rows": 47.5
+   },
+   "all_systematic": {
+    "n": 201,
+    "serious": {
+     "n_trials": 201,
+     "median_pct": 18.18,
+     "q1_pct": 3.11,
+     "q3_pct": 38.83,
+     "mean_trial_pct": 23.95,
+     "zero_share_pct": 9.45,
+     "pooled_participant_pct": 7.54,
+     "pooled_num": 20975,
+     "pooled_den": 278366
+    },
+    "other": {
+     "n_trials": 200,
+     "median_pct": 93.3,
+     "q1_pct": 46.61,
+     "q3_pct": 98.88,
+     "mean_trial_pct": 72.37,
+     "zero_share_pct": 3.0,
+     "pooled_participant_pct": 23.32,
+     "pooled_num": 62152,
+     "pooled_den": 266487
+    },
+    "deaths": {
+     "n_trials": 187,
+     "median_pct": 16.18,
+     "q1_pct": 2.05,
+     "q3_pct": 52.08,
+     "mean_trial_pct": 29.08,
+     "zero_share_pct": 16.04,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 140,
+    "median_ser_rows": 23,
+    "median_oth_rows": 47
+   },
+   "mixed": {
+    "n": 12,
+    "serious": {
+     "n_trials": 12,
+     "median_pct": 35.68,
+     "q1_pct": 22.81,
+     "q3_pct": 47.9,
+     "mean_trial_pct": 31.45,
+     "zero_share_pct": 0.0,
+     "pooled_participant_pct": 29.15,
+     "pooled_num": 1501,
+     "pooled_den": 5149
+    },
+    "other": {
+     "n_trials": 12,
+     "median_pct": 98.07,
+     "q1_pct": 93.2,
+     "q3_pct": 100.0,
+     "mean_trial_pct": 83.51,
+     "zero_share_pct": 0.0,
+     "pooled_participant_pct": 78.17,
+     "pooled_num": 4025,
+     "pooled_den": 5149
+    },
+    "deaths": {
+     "n_trials": 11,
+     "median_pct": 18.63,
+     "q1_pct": 11.0,
+     "q3_pct": 56.25,
+     "mean_trial_pct": 31.81,
+     "zero_share_pct": 9.09,
+     "pooled_participant_pct": null,
+     "pooled_num": 0,
+     "pooled_den": 0
+    },
+    "median_enrollment": 446.0,
+    "median_ser_rows": 44.0,
+    "median_oth_rows": 67.5
+   }
+  }
+ },
+ "desc_lexicon_primary": {
+  "all_non_systematic": {
+   "n": 6533,
+   "desc_present_pct": 42.97,
+   "desc_spont_word_pct": 1.33,
+   "desc_syst_word_pct": 0.75,
+   "desc_both_pct": 0.35
+  },
+  "all_systematic": {
+   "n": 19227,
+   "desc_present_pct": 55.36,
+   "desc_spont_word_pct": 3.48,
+   "desc_syst_word_pct": 2.47,
+   "desc_both_pct": 0.9
+  },
+  "mixed": {
+   "n": 1137,
+   "desc_present_pct": 50.75,
+   "desc_spont_word_pct": 7.3,
+   "desc_syst_word_pct": 11.35,
+   "desc_both_pct": 5.72
+  },
+  "no_rows": {
+   "n": 9554,
+   "desc_present_pct": 36.12,
+   "desc_spont_word_pct": 1.4,
+   "desc_syst_word_pct": 1.88,
+   "desc_both_pct": 0.65
+  },
+  "rows_type_missing_all": {
+   "n": 396,
+   "desc_present_pct": 20.45,
+   "desc_spont_word_pct": 0.0,
+   "desc_syst_word_pct": 0.25,
+   "desc_both_pct": 0.0
+  }
+ },
+ "pooled_group_exclusions_primary": 635,
+ "handcheck_ncts": {
+  "all_non_systematic": [
+   "NCT03546608",
+   "NCT04556760",
+   "NCT03985293",
+   "NCT03088605",
+   "NCT03483675",
+   "NCT01812668",
+   "NCT00977574",
+   "NCT02566135",
+   "NCT02382406",
+   "NCT03592771",
+   "NCT04387201",
+   "NCT01442714",
+   "NCT02409355",
+   "NCT04456153",
+   "NCT02408965"
+  ],
+  "all_systematic": [
+   "NCT01199575",
+   "NCT01629381",
+   "NCT02141490",
+   "NCT01850446",
+   "NCT03151148",
+   "NCT03451773",
+   "NCT02327078",
+   "NCT02964273",
+   "NCT04018313",
+   "NCT02593097",
+   "NCT03085914",
+   "NCT03076164",
+   "NCT03938246",
+   "NCT04345601",
+   "NCT02267135"
+  ],
+  "mixed": [
+   "NCT02222610",
+   "NCT02017899",
+   "NCT04379713",
+   "NCT02773446",
+   "NCT01698333",
+   "NCT01986920",
+   "NCT03198234",
+   "NCT01542736",
+   "NCT03553940",
+   "NCT01299038",
+   "NCT02420314",
+   "NCT03049111",
+   "NCT05489328",
+   "NCT04537949",
+   "NCT02710240"
+  ],
+  "no_rows": [
+   "NCT03648983",
+   "NCT05012683",
+   "NCT03389750",
+   "NCT03559868",
+   "NCT01846988",
+   "NCT04073056",
+   "NCT02258256",
+   "NCT03583099",
+   "NCT00231868",
+   "NCT00607022",
+   "NCT04979858",
+   "NCT03628508",
+   "NCT02716584",
+   "NCT02783027",
+   "NCT00981253"
+  ],
+  "rows_type_missing_all": [
+   "NCT01671176",
+   "NCT00031590",
+   "NCT02815709",
+   "NCT02330978",
+   "NCT00974350",
+   "NCT02688829",
+   "NCT01429350",
+   "NCT01984892",
+   "NCT02583425",
+   "NCT02087150",
+   "NCT01429285",
+   "NCT02694978",
+   "NCT01596335",
+   "NCT03179345",
+   "NCT02820324"
+  ]
+ },
+ "desc_discordant_examples": {
+  "all_non_but_desc_syst_only": [
+   "NCT02947048",
+   "NCT01008319",
+   "NCT02988401",
+   "NCT01576276",
+   "NCT01977092",
+   "NCT01644149",
+   "NCT04870099",
+   "NCT03339583",
+   "NCT04080908",
+   "NCT04531098",
+   "NCT00840801",
+   "NCT00504582",
+   "NCT02465515",
+   "NCT02676375",
+   "NCT03286465"
+  ],
+  "all_sys_but_desc_spont_only": [
+   "NCT02308046",
+   "NCT03329209",
+   "NCT02918721",
+   "NCT02918266",
+   "NCT02045095",
+   "NCT01953783",
+   "NCT02900560",
+   "NCT05567393",
+   "NCT03127228",
+   "NCT01972724",
+   "NCT01645930",
+   "NCT02581865",
+   "NCT02360371",
+   "NCT02651155",
+   "NCT05818956"
+  ]
+ },
+ "primary_drug_intervention": {
+  "has_DRUG_or_BIOLOGICAL": {
+   "n": 25008,
+   "class_counts": {
+    "all_non_systematic": 4773,
+    "all_systematic": 15993,
+    "rows_type_missing_all": 296,
+    "no_rows": 3067,
+    "mixed": 879
+   },
+   "pct_of_n": {
+    "all_non_systematic": 19.09,
+    "all_systematic": 63.95,
+    "rows_type_missing_all": 1.18,
+    "no_rows": 12.26,
+    "mixed": 3.51
+   },
+   "n_typed_trials": 21645,
+   "all_non_systematic_pct_of_typed": 22.05,
+   "all_systematic_pct_of_typed": 73.89,
+   "mixed_pct_of_typed": 4.06,
+   "any_non_pct_of_typed": 26.11,
+   "ae_rows": 1502194,
+   "rows_missing_type_pct": 0.82
+  },
+  "no_DRUG_or_BIOLOGICAL": {
+   "n": 11839,
+   "class_counts": {
+    "rows_type_missing_all": 100,
+    "all_systematic": 3234,
+    "no_rows": 6487,
+    "all_non_systematic": 1760,
+    "mixed": 258
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 0.84,
+    "all_systematic": 27.32,
+    "no_rows": 54.79,
+    "all_non_systematic": 14.87,
+    "mixed": 2.18
+   },
+   "n_typed_trials": 5252,
+   "all_non_systematic_pct_of_typed": 33.51,
+   "all_systematic_pct_of_typed": 61.58,
+   "mixed_pct_of_typed": 4.91,
+   "any_non_pct_of_typed": 38.42,
+   "ae_rows": 123898,
+   "rows_missing_type_pct": 2.03
+  }
+ },
+ "primary_by_pcd_era": {
+  "pcd>=2017": {
+   "n": 27646,
+   "class_counts": {
+    "all_non_systematic": 5004,
+    "all_systematic": 14634,
+    "no_rows": 7150,
+    "mixed": 851,
+    "rows_type_missing_all": 7
+   },
+   "pct_of_n": {
+    "all_non_systematic": 18.1,
+    "all_systematic": 52.93,
+    "no_rows": 25.86,
+    "mixed": 3.08,
+    "rows_type_missing_all": 0.03
+   },
+   "n_typed_trials": 20489,
+   "all_non_systematic_pct_of_typed": 24.42,
+   "all_systematic_pct_of_typed": 71.42,
+   "mixed_pct_of_typed": 4.15,
+   "any_non_pct_of_typed": 28.58,
+   "ae_rows": 1277758,
+   "rows_missing_type_pct": 0.02
+  },
+  "pcd<2017": {
+   "n": 9201,
+   "class_counts": {
+    "rows_type_missing_all": 389,
+    "all_systematic": 4593,
+    "all_non_systematic": 1529,
+    "no_rows": 2404,
+    "mixed": 286
+   },
+   "pct_of_n": {
+    "rows_type_missing_all": 4.23,
+    "all_systematic": 49.92,
+    "all_non_systematic": 16.62,
+    "no_rows": 26.13,
+    "mixed": 3.11
+   },
+   "n_typed_trials": 6408,
+   "all_non_systematic_pct_of_typed": 23.86,
+   "all_systematic_pct_of_typed": 71.68,
+   "mixed_pct_of_typed": 4.46,
+   "any_non_pct_of_typed": 28.32,
+   "ae_rows": 348334,
+   "rows_missing_type_pct": 4.2
+  }
+ }
+}

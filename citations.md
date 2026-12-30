@@ -713,3 +713,18 @@ Patil, T. (2026). Who answers changes the answer: proxy vs self general-health d
 
 Patil, T. (2026). "Sensitized to at least one allergen" depends on how many allergens were tested: the age-6 IgE panel-size effect in NHANES 2005–2006 [Preliminary, not peer-reviewed; AI-assisted]. Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records/tree/main/ige-panel-size-cliff (no DOI assigned). Also: pooled inflation is the claim; boundary discontinuity neither established nor ruled out; cite Salo et al. 2014.
 
+
+### `nonsystematic-ae` — Preliminary
+
+> Patil, T. (2026). A quarter of typed ClinicalTrials.gov interventional trials with results posted 2018–2024 label every typed AE row non-systematic [Preliminary, not peer-reviewed; AI-assisted] (`nonsystematic-ae/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Quote with denominator: 24.3% of typed trials (6,533/26,897), 17.7% of all 36,847; sponsor-reported labels; descriptive contrast only, no undercount magnitude; hand-validation corrected share near 21.9%.
+
+```bibtex
+@misc{patil2026_nonsystematic_ae,
+  author = {Patil, Tanmay},
+  title = {A quarter of typed ClinicalTrials.gov interventional trials with results posted 2018--2024 label every typed AE row non-systematic [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (nonsystematic-ae/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. 24.3 percent of typed trials; descriptive only, no undercount magnitude.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/nonsystematic-ae}
+}
+```

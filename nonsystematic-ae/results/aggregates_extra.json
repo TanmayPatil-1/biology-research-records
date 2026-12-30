@@ -1,0 +1,202 @@
+{
+ "no_rows": {
+  "n": 9554,
+  "ae_module_present": 9554,
+  "serious_prop_zero": 8703,
+  "serious_prop_gt0": 0,
+  "serious_prop_none": 851,
+  "other_prop_zero": 8691,
+  "other_prop_gt0": 0,
+  "other_prop_none": 863,
+  "both_zero": 8671,
+  "median_enrollment": 43.0,
+  "by_phase": {
+   "PHASE2": 920,
+   "NA": 6781,
+   "PHASE1": 184,
+   "PHASE4": 1105,
+   "EARLY_PHASE1": 111,
+   "PHASE3": 416,
+   "MISSING": 37
+  },
+  "by_sponsor": {
+   "OTHER": 7957,
+   "FED": 312,
+   "INDUSTRY": 1158,
+   "NIH": 57,
+   "OTHER_GOV": 40,
+   "NETWORK": 23,
+   "INDIV": 7
+  },
+  "examples_serious_gt0_no_rows": []
+ },
+ "serious_prop_sanity": {
+  "n": 35980,
+  "gt1": 0,
+  "eq1": 261,
+  "max": 1.0,
+  "mean_pct": 11.72
+ },
+ "other_prop_sanity": {
+  "n": 35858,
+  "gt1": 0,
+  "eq1": 3856,
+  "max": 1.0,
+  "mean_pct": 40.08
+ },
+ "deaths_prop_sanity": {
+  "n": 33040,
+  "gt1": 0,
+  "eq1": 220,
+  "max": 1.0,
+  "mean_pct": 7.92
+ },
+ "class_by_rowcount": {
+  "1-5": {
+   "n_typed": 6335,
+   "all_non_systematic": 36.1,
+   "all_systematic": 60.5,
+   "mixed": 3.4
+  },
+  "6-20": {
+   "n_typed": 6579,
+   "all_non_systematic": 26.0,
+   "all_systematic": 68.2,
+   "mixed": 5.8
+  },
+  "21-50": {
+   "n_typed": 5348,
+   "all_non_systematic": 19.2,
+   "all_systematic": 75.4,
+   "mixed": 5.4
+  },
+  "51+": {
+   "n_typed": 8635,
+   "all_non_systematic": 17.5,
+   "all_systematic": 79.6,
+   "mixed": 2.9
+  }
+ },
+ "class_by_enrollment": {
+  "<50": {
+   "n_typed": 11405,
+   "all_non_systematic": 25.8,
+   "all_systematic": 70.2,
+   "mixed": 4.0
+  },
+  "50-199": {
+   "n_typed": 8892,
+   "all_non_systematic": 24.6,
+   "all_systematic": 71.0,
+   "mixed": 4.4
+  },
+  "200-999": {
+   "n_typed": 5471,
+   "all_non_systematic": 21.7,
+   "all_systematic": 74.3,
+   "mixed": 4.1
+  },
+  "1000+": {
+   "n_typed": 1129,
+   "all_non_systematic": 18.6,
+   "all_systematic": 74.7,
+   "mixed": 6.7
+  }
+ },
+ "serious_other_both_pure": {
+  "n": 16867,
+  "concordant_pct": 98.62,
+  "ser_non_oth_sys": 151,
+  "ser_sys_oth_non": 82
+ },
+ "sponsor_contrast_median_pct": {
+  "INDUSTRY": {
+   "all_non_systematic": {
+    "n": 2993,
+    "serious_med": 3.25,
+    "other_med": 46.48
+   },
+   "all_systematic": {
+    "n": 11264,
+    "serious_med": 6.11,
+    "other_med": 60.0
+   }
+  },
+  "OTHER": {
+   "all_non_systematic": {
+    "n": 3116,
+    "serious_med": 0.83,
+    "other_med": 20.0
+   },
+   "all_systematic": {
+    "n": 6810,
+    "serious_med": 4.55,
+    "other_med": 50.0
+   }
+  },
+  "NIH": {
+   "all_non_systematic": {
+    "n": 154,
+    "serious_med": 4.87,
+    "other_med": 80.65
+   },
+   "all_systematic": {
+    "n": 694,
+    "serious_med": 24.15,
+    "other_med": 93.81
+   }
+  },
+  "FED": {
+   "all_non_systematic": {
+    "n": 166,
+    "serious_med": 1.79,
+    "other_med": 5.05
+   },
+   "all_systematic": {
+    "n": 208,
+    "serious_med": 4.27,
+    "other_med": 21.78
+   }
+  },
+  "NETWORK": {
+   "all_non_systematic": {
+    "n": 68,
+    "serious_med": 17.75,
+    "other_med": 90.8
+   },
+   "all_systematic": {
+    "n": 201,
+    "serious_med": 18.18,
+    "other_med": 93.3
+   }
+  }
+ },
+ "phase23_by_sponsor": {
+  "INDUSTRY": {
+   "n": 10214,
+   "n_typed": 9916,
+   "all_non_pct_typed": 18.91,
+   "any_non_pct_typed": 21.94
+  },
+  "OTHER": {
+   "n": 6506,
+   "n_typed": 5330,
+   "all_non_pct_typed": 24.2,
+   "any_non_pct_typed": 30.02
+  },
+  "NIH": {
+   "n": 699,
+   "n_typed": 673,
+   "all_non_pct_typed": 16.79,
+   "any_non_pct_typed": 21.25
+  }
+ },
+ "deaths_prop_gt50pct": 2160,
+ "nonNA_primary": {
+  "n": 24575,
+  "n_typed": 21521,
+  "all_non_pct_typed": 21.83,
+  "any_non_pct_typed": 25.84,
+  "no_rows_pct": 11.28
+ }
+}
