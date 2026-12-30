@@ -1,0 +1,355 @@
+{
+ "snapshot": "2026-12-29",
+ "denominator": {
+  "type1_apps_1998_2025": 996,
+  "ingredient_deduped": 984,
+  "labeled": 832,
+  "approvals_2012_2025": 616,
+  "label_found_2012_2025": 561,
+  "geriatric_section_2012_2025": 535
+ },
+ "headline": {
+  "ins65": "216/535",
+  "pct": 40.4,
+  "wilson95": [
+   36.3,
+   44.6
+  ],
+  "pct_2021_2025": 42.9,
+  "mention85_pct": 2.4,
+  "bounds_over_616": [
+   35.1,
+   48.2
+  ],
+  "trend_2021_25_vs_2012_19_pp": 4.6,
+  "trend_ci95": [
+   -4.2,
+   13.4
+  ],
+  "logistic_or_per_year": 1.034,
+  "or_ci95": [
+   0.988,
+   1.082
+  ]
+ },
+ "holdout": {
+  "n": 150,
+  "manual_pos": 69,
+  "classifier_pos": 62,
+  "TP": 61,
+  "FP": 1,
+  "FN": 8,
+  "TN": 80,
+  "accuracy": "141/150",
+  "accuracy_pct": 94.0,
+  "wilson95": [
+   89.0,
+   96.8
+  ],
+  "sensitivity_pct": 88.4,
+  "specificity_pct": 98.8,
+  "ppv_pct": 98.4,
+  "npv_pct": 90.9,
+  "kappa": 0.878,
+  "gate_ge90": true,
+  "sens_flip_H137_accuracy": "142/150 (94.7%)",
+  "era_2012_2015": "35/35",
+  "era_2016_2019": "40/42",
+  "era_2020_2020": "13/14",
+  "era_2021_2025": "53/59"
+ },
+ "relevance_rates": [
+  {
+   "label": "ALL 2012-25",
+   "k": 216,
+   "n": 535,
+   "pct": 40.4,
+   "wilson95": [
+    36.3,
+    44.6
+   ]
+  },
+  {
+   "label": "LOW-relevance excluded set",
+   "k": 18,
+   "n": 24,
+   "pct": 75.0,
+   "wilson95": [
+    55.1,
+    88.0
+   ]
+  },
+  {
+   "label": "RELEVANT-broad (primary)",
+   "k": 198,
+   "n": 511,
+   "pct": 38.7,
+   "wilson95": [
+    34.6,
+    43.0
+   ]
+  },
+  {
+   "label": "RELEVANT-strict (+acne/ADHD/pediatric-onset excl)",
+   "k": 195,
+   "n": 503,
+   "pct": 38.8,
+   "wilson95": [
+    34.6,
+    43.1
+   ]
+  },
+  {
+   "label": "RELEVANT-broad 2012-2019",
+   "k": 100,
+   "n": 268,
+   "pct": 37.3,
+   "wilson95": [
+    31.7,
+    43.2
+   ]
+  },
+  {
+   "label": "RELEVANT-strict 2012-2019",
+   "k": 99,
+   "n": 262,
+   "pct": 37.8,
+   "wilson95": [
+    32.1,
+    43.8
+   ]
+  },
+  {
+   "label": "RELEVANT-broad 2020-2020",
+   "k": 18,
+   "n": 46,
+   "pct": 39.1,
+   "wilson95": [
+    26.4,
+    53.5
+   ]
+  },
+  {
+   "label": "RELEVANT-strict 2020-2020",
+   "k": 17,
+   "n": 45,
+   "pct": 37.8,
+   "wilson95": [
+    25.1,
+    52.4
+   ]
+  },
+  {
+   "label": "RELEVANT-broad 2021-2025",
+   "k": 80,
+   "n": 197,
+   "pct": 40.6,
+   "wilson95": [
+    34.0,
+    47.6
+   ]
+  },
+  {
+   "label": "RELEVANT-strict 2021-2025",
+   "k": 79,
+   "n": 196,
+   "pct": 40.3,
+   "wilson95": [
+    33.7,
+    47.3
+   ]
+  },
+  {
+   "label": "HIGH geriatric-burden keyword subset (of relevant-broad)",
+   "k": 41,
+   "n": 223,
+   "pct": 18.4,
+   "wilson95": [
+    13.9,
+    24.0
+   ]
+  },
+  {
+   "label": "HIGH-burden 2021-25",
+   "k": 17,
+   "n": 81,
+   "pct": 21.0,
+   "wilson95": [
+    13.5,
+    31.1
+   ]
+  },
+  {
+   "label": "relevant-broad non-high-burden",
+   "k": 157,
+   "n": 288,
+   "pct": 54.5,
+   "wilson95": [
+    48.7,
+    60.2
+   ]
+  },
+  {
+   "label": "AREA Oncology",
+   "k": 42,
+   "n": 164,
+   "pct": 25.6,
+   "wilson95": [
+    19.5,
+    32.8
+   ]
+  },
+  {
+   "label": "AREA Cardiometabolic",
+   "k": 7,
+   "n": 43,
+   "pct": 16.3,
+   "wilson95": [
+    8.1,
+    30.0
+   ]
+  },
+  {
+   "label": "AREA Neuro/psych",
+   "k": 25,
+   "n": 43,
+   "pct": 58.1,
+   "wilson95": [
+    43.3,
+    71.6
+   ]
+  },
+  {
+   "label": "AREA Infectious",
+   "k": 24,
+   "n": 56,
+   "pct": 42.9,
+   "wilson95": [
+    30.8,
+    55.9
+   ]
+  },
+  {
+   "label": "AREA Immune/inflammatory",
+   "k": 21,
+   "n": 25,
+   "pct": 84.0,
+   "wilson95": [
+    65.3,
+    93.6
+   ]
+  },
+  {
+   "label": "AREA Respiratory",
+   "k": 5,
+   "n": 18,
+   "pct": 27.8,
+   "wilson95": [
+    12.5,
+    50.9
+   ]
+  },
+  {
+   "label": "AREA Ophthalmic",
+   "k": 0,
+   "n": 7,
+   "pct": 0.0,
+   "wilson95": [
+    0.0,
+    35.4
+   ]
+  },
+  {
+   "label": "AREA Rare/genetic/metabolic-other",
+   "k": 19,
+   "n": 38,
+   "pct": 50.0,
+   "wilson95": [
+    34.8,
+    65.2
+   ]
+  },
+  {
+   "label": "AREA Other",
+   "k": 55,
+   "n": 117,
+   "pct": 47.0,
+   "wilson95": [
+    38.2,
+    56.0
+   ]
+  }
+ ],
+ "at_approval": {
+  "2016-2019": {
+   "sampled": 75,
+   "fetched": 69,
+   "with_window": 69,
+   "at_approval_ins": "26/69",
+   "at_pct": 37.7,
+   "wilson95": [
+    27.2,
+    49.5
+   ],
+   "current_same_drugs": "28/69",
+   "current_pct": 40.6,
+   "transitions_at_to_current": {
+    "False->False": 40,
+    "False->True": 3,
+    "True->False": 1,
+    "True->True": 25
+   },
+   "at_mention85_pct": 0.0,
+   "current_mention85_pct": 0.0,
+   "window_no_65": 3,
+   "missed_brands": [
+    "BAXDELA",
+    "VYNDAQEL",
+    "GIVLAARI",
+    "ZEMDRI",
+    "NUBEQA",
+    "BRIVIACT"
+   ],
+   "no_window_brands": []
+  },
+  "2021-2025": {
+   "sampled": 75,
+   "fetched": 70,
+   "with_window": 70,
+   "at_approval_ins": "36/70",
+   "at_pct": 51.4,
+   "wilson95": [
+    40.0,
+    62.8
+   ],
+   "current_same_drugs": "35/70",
+   "current_pct": 50.0,
+   "transitions_at_to_current": {
+    "False->False": 34,
+    "True->False": 1,
+    "True->True": 35
+   },
+   "at_mention85_pct": 0.0,
+   "current_mention85_pct": 1.4,
+   "window_no_65": 0,
+   "missed_brands": [
+    "YARTEMLEA",
+    "TEVIMBRA",
+    "EXDENSUR",
+    "NUZOLVENCE",
+    "ROLVEDON"
+   ],
+   "no_window_brands": []
+  },
+  "diff_pp": 13.7,
+  "diff_ci95": [
+   -2.6,
+   30.1
+  ]
+ },
+ "rogan_gladen_sensitivity_pct": {
+  "2012_2025": 44.9,
+  "2021_2025": 47.7,
+  "relevant_broad": 43.0
+ }
+}

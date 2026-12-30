@@ -1,0 +1,52 @@
+ae_term_lowercased,distinct_trials_with_term_affected_ge1,ae_row_hits_serious_plus_other,pct_of_base_trials,category,counted_in_refined_unadjusted_419,note
+abortion spontaneous,273,277,17.38,adverse_fetal_outcome_term,yes,distinct trials <= row hits: a term can appear in both serious and other AE tables
+pregnancy,88,91,5.6,pregnancy_term_not_adverse_outcome,no,distinct trials <= row hits: a term can appear in both serious and other AE tables
+abortion induced,75,75,4.77,adverse_fetal_outcome_term,yes,
+ectopic pregnancy,74,74,4.71,adverse_fetal_outcome_term,yes,
+abortion,30,31,1.91,adverse_fetal_outcome_term,yes,distinct trials <= row hits: a term can appear in both serious and other AE tables
+abortion missed,30,30,1.91,adverse_fetal_outcome_term,yes,
+foetal death,20,21,1.27,adverse_fetal_outcome_term,yes,distinct trials <= row hits: a term can appear in both serious and other AE tables
+abortion threatened,18,19,1.15,adverse_fetal_outcome_term,no,distinct trials <= row hits: a term can appear in both serious and other AE tables
+abortion incomplete,11,11,0.7,adverse_fetal_outcome_term,yes,
+miscarriage of partner,11,11,0.7,adverse_fetal_outcome_term,no,
+pregnancy of partner,11,12,0.7,pregnancy_term_not_adverse_outcome,no,distinct trials <= row hits: a term can appear in both serious and other AE tables
+abortion spontaneous incomplete,10,10,0.64,adverse_fetal_outcome_term,yes,
+imminent abortion,9,9,0.57,adverse_fetal_outcome_term,no,
+abortion spontaneous complete,8,8,0.51,adverse_fetal_outcome_term,yes,
+ruptured ectopic pregnancy,7,7,0.45,adverse_fetal_outcome_term,yes,
+stillbirth,6,7,0.38,adverse_fetal_outcome_term,yes,distinct trials <= row hits: a term can appear in both serious and other AE tables
+abortion infected,4,4,0.25,adverse_fetal_outcome_term,yes,
+spontaneous abortion,4,4,0.25,adverse_fetal_outcome_term,yes,
+congenital anomaly in offspring,3,3,0.19,adverse_fetal_outcome_term,yes,
+abortion complete,2,2,0.13,adverse_fetal_outcome_term,yes,
+congenital anomaly,2,2,0.13,adverse_fetal_outcome_term,yes,
+miscarriage,2,2,0.13,adverse_fetal_outcome_term,yes,
+abortions spontaneous,2,2,0.13,adverse_fetal_outcome_term,yes,
+miscarriage of pregnancy subsequent to study index pregnancy,1,1,0.06,adverse_fetal_outcome_term,yes,
+miscarriage (<20 weeks gestation),1,1,0.06,adverse_fetal_outcome_term,yes,
+threatened miscarriage,1,1,0.06,adverse_fetal_outcome_term,no,
+medical care for miscarriage,1,1,0.06,adverse_fetal_outcome_term,yes,
+scheduled induced abortion due to congenital anomaly,1,1,0.06,adverse_fetal_outcome_term,yes,
+abortion of ectopic pregnancy,1,1,0.06,adverse_fetal_outcome_term,yes,
+pregnancy termination/fetal demise,1,1,0.06,adverse_fetal_outcome_term,yes,
+post abortion infection,1,1,0.06,adverse_fetal_outcome_term,yes,
+stillbirths/fetal deaths without congenital anomalies,1,1,0.06,adverse_fetal_outcome_term,yes,
+neonatal deaths,1,1,0.06,adverse_fetal_outcome_term,yes,
+post abortion haemorrhage,1,1,0.06,adverse_fetal_outcome_term,yes,
+junctional ectopic tachycardia,1,1,0.06,adverse_fetal_outcome_term,yes,
+induced abortion infection,1,1,0.06,adverse_fetal_outcome_term,yes,
+abortion induced [f],1,1,0.06,adverse_fetal_outcome_term,yes,
+abortion not otherwise specified,1,1,0.06,adverse_fetal_outcome_term,yes,
+right tubal ectopic pregnancy,1,1,0.06,adverse_fetal_outcome_term,yes,
+selective abortion,1,1,0.06,adverse_fetal_outcome_term,yes,
+abortion spontaneous complicated,1,1,0.06,adverse_fetal_outcome_term,yes,
+pregnancy with spontaneous abortion,1,1,0.06,adverse_fetal_outcome_term,yes,
+risk of future pregnancy miscarriage,1,1,0.06,adverse_fetal_outcome_term,yes,
+"abortion, spontaneous",1,1,0.06,adverse_fetal_outcome_term,yes,
+fetal death,1,1,0.06,adverse_fetal_outcome_term,yes,
+live birth (any term containing 'live birth'),0,0,0.0,normal_outcome_term_searched,no,unadjusted 0/1571; adjusted headline 0/1549; AE-term search only
+ANY refined adverse term (excl partner/threatened/imminent),419,,26.7,summary,yes,"UNADJUSTED base (1,571 trials); adjusted headline 409/1549 = 26.4% (table9); term rows above are unadjusted-base counts and do not sum to 419"
+ANY unrefined adverse term (incl partner/threatened/imminent),424,,27.0,summary_sensitivity,no,unadjusted sensitivity only; adjusted 414/1549 = 26.7%
+pregnancy / pregnancy of partner as AE term (either),92,,5.86,pregnancy_term_not_adverse_outcome,no,58 of these 92 trials had no adverse fetal-outcome AE term
+ANY refined adverse term - ADJUSTED HEADLINE (definite-contamination 22 removed),409,,26.4,summary_adjusted,yes,409/1549; removed trials carried 10 refined-adverse trials; per-term rows above remain unadjusted-base
+Live birth AE term - ADJUSTED HEADLINE,0,,0.0,normal_outcome_term_searched,no,0/1549 adjusted (0/1571 unadjusted)

@@ -1,0 +1,28 @@
+step,criterion,reason_code,n_entering,n_excluded,n_remaining
+0,"Deduped NCTs, interventional, query.intr semaglutide|tirzepatide (no condition filter)",,,,891
+1,Start date 2019-01-01..2026-12-29,ALL,891,134,757
+1,Start date 2019-01-01..2026-12-29,start_after_2026-12-29,,44,
+1,Start date 2019-01-01..2026-12-29,start_before_2019,,89,
+1,Start date 2019-01-01..2026-12-29,start_date_missing,,1,
+2,"Adult population (minimumAge>=18, or blank minimumAge + eligibility-text/stdAges adult)",ALL,757,35,722
+2,"Adult population (minimumAge>=18, or blank minimumAge + eligibility-text/stdAges adult)",minimum_age_blank_no_adult_evidence,,4,
+2,"Adult population (minimumAge>=18, or blank minimumAge + eligibility-text/stdAges adult)",minimum_age_lt18,,31,
+3,Obesity population (condition list obes*/overweight OR title obes*/overweight; BMI>=27 eligibility alone insufficient),ALL,722,359,363
+3,Obesity population (condition list obes*/overweight OR title obes*/overweight; BMI>=27 eligibility alone insufficient),no_obesity_condition_or_title,,298,
+3,Obesity population (condition list obes*/overweight OR title obes*/overweight; BMI>=27 eligibility alone insufficient),no_obesity_condition_or_title_bmi_ge27_only,,61,
+4,Semaglutide/tirzepatide named in interventions,ALL,363,48,315
+4,Semaglutide/tirzepatide named in interventions,neither_molecule_named_in_interventions,,48,
+5,"Phase 2/3 only (phases subset of {PHASE2,PHASE3})",ALL,315,162,153
+5,"Phase 2/3 only (phases subset of {PHASE2,PHASE3})",phases_not_subset_phase2_phase3:EARLY_PHASE1,,4,
+5,"Phase 2/3 only (phases subset of {PHASE2,PHASE3})",phases_not_subset_phase2_phase3:NA,,31,
+5,"Phase 2/3 only (phases subset of {PHASE2,PHASE3})",phases_not_subset_phase2_phase3:PHASE1,,50,
+5,"Phase 2/3 only (phases subset of {PHASE2,PHASE3})",phases_not_subset_phase2_phase3:PHASE1;PHASE2,,7,
+5,"Phase 2/3 only (phases subset of {PHASE2,PHASE3})",phases_not_subset_phase2_phase3:PHASE4,,70,
+6,Enrollment >=100,ALL,153,32,121
+6,Enrollment >=100,enrollment_lt100,,32,
+7,Not WITHDRAWN,ALL,121,0,121
+8,Duration proxy >=52 weeks (max primary-outcome timeframe; else prim/sec; else start->primary-completion),ALL,121,65,56
+8,Duration proxy >=52 weeks (max primary-outcome timeframe; else prim/sec; else start->primary-completion),duration_proxy_lt52w:12-26w,,16,
+8,Duration proxy >=52 weeks (max primary-outcome timeframe; else prim/sec; else start->primary-completion),duration_proxy_lt52w:26-40w,,23,
+8,Duration proxy >=52 weeks (max primary-outcome timeframe; else prim/sec; else start->primary-completion),duration_proxy_lt52w:40-52w,,19,
+8,Duration proxy >=52 weeks (max primary-outcome timeframe; else prim/sec; else start->primary-completion),duration_proxy_lt52w:<=12w,,7,

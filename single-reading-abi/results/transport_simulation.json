@@ -1,0 +1,16 @@
+{
+ "_SUPERSEDED_DO_NOT_QUOTE": "SUPERSEDED \u2014 DO NOT QUOTE. First-version stale transport (reclass 9.94-11.33%, excess PAD +2.60 to +3.67pp, HC0 SEs). Corrected appendix: 8.27% reclass, +2.01pp excess PAD at pooled alerting; canonical 40-59 n=2721 weighted, alerting +1.89 [1.55,2.22], PAD 2.42->1.59% (+0.82pp), 42.9% change category / 32.2% exit, brachial-averaging removes 81% weighted (89% unweighted), HR 0.92 base / 1.00 fuller. See README.",
+ "delta_mean": 0.011062044597793792,
+ "delta_sd": 0.038891874019956904,
+ "sim_reclass_pct_mean": 9.942462121212122,
+ "sim_reclass_pct_2.5_97.5": [
+  9.217171717171716,
+  10.681818181818182
+ ],
+ "old_PAD_pct": 13.383838383838384,
+ "expected_mean_PAD_pct": 10.781136363636364,
+ "excess_PAD_pp": 2.6027020202020203,
+ "old_bord_pct": 14.267676767676768,
+ "expected_mean_bord_pct": 12.701805555555554,
+ "excess_PADbord_pp": 4.16857323232323
+}

@@ -1,0 +1,166 @@
+{
+  "_audited_headline_supersedes_rate_fields_in_this_file": {
+    "rate_per_1000_women": 7.2,
+    "rate_qualifier": "cohort-mix average, not a per-trial expectation",
+    "events_in_denominator_subset": 4700,
+    "women_denominator": 652907,
+    "poisson_ci95_per_1000": [
+      6.99,
+      7.41
+    ],
+    "sensitivity_range_per_1000": [
+      7.0,
+      7.4
+    ],
+    "visibility_adjusted": "409/1549 refined adverse (26.4%); 0/1549 live-birth AE term; accounted in AE tables <=726/4731 (<=15.35% upper bound; share of constructed maximum-period denominator, missing/null numAffected treated as 0)",
+    "note": "Rate fields in this file are raw pre-audit machine outputs (maximum-period, all pregnan* reasons, 1,571 trials) retained for provenance. Any 6.86/1,000 value in this file is superseded and must not be quoted as headline; see summary_reframed.json and table7."
+  },
+  "test": "in-trial pregnancy, ClinicalTrials.gov",
+  "query_stage1": "filter.overallStatus=COMPLETED,TERMINATED & filter.advanced=AREA[ResultsFirstPostDate]RANGE[2008-01-01,MAX], pageSize=1000, fields=NCTId,OverallStatus,Condition,InterventionName,InterventionType,ParticipantFlowModule",
+  "totalCount_api": 80279,
+  "trials_screened": 80279,
+  "pages": 81,
+  "trials_with_participant_flow": 80279,
+  "trials_with_pregnan_reason_type_any_count_incl_zero": 1650,
+  "event_trials_pre_exclusion": 1650,
+  "event_trials_excluded_pregnancy_condition_or_contraceptive_keywords": 79,
+  "exclusion_keywords": [
+    "pregnan",
+    "contracept",
+    "abortion",
+    "obstetric",
+    "postpartum",
+    "perinatal",
+    "prenatal",
+    "antenatal",
+    "lactation",
+    "breastfeeding",
+    "breast feeding",
+    "infertility",
+    "fertility",
+    "embryo",
+    "fetal",
+    "foetal",
+    "childbirth",
+    "birth control",
+    "miscarriage",
+    "stillbirth",
+    "puerperal",
+    "gestational",
+    "placenta"
+  ],
+  "event_trials_kept": 1571,
+  "total_pregnancy_events_kept_max_period": 5521,
+  "total_pregnancy_events_kept_naive_sum_periods": 5989,
+  "events_per_kept_trial_median": 1,
+  "events_per_kept_trial_max": 348,
+  "kept_status_counter": {
+    "COMPLETED": 1412,
+    "TERMINATED": 159
+  },
+  "stage2_full_records_fetched": 1571,
+  "female_denominator_available_trials": 1534,
+  "female_denominator_available_pct": 97.64481222151495,
+  "female_denominator_missing_pct": 2.355187778485046,
+  "total_female_in_denom_trials": 764095.0,
+  "events_in_denom_trials_max_period": 5244,
+  "events_per_1000_women_denom_subset": 6.863020959435672,
+  "fetal_terms": [
+    "live birth",
+    "miscarriage",
+    "congenital",
+    "stillbirth",
+    "neonatal"
+  ],
+  "trials_any_fetal_term_full_record": 536,
+  "pct_any_fetal_term_full_record": 34.11839592616168,
+  "trials_any_fetal_term_results_section": 416,
+  "pct_any_fetal_term_results_section": 26.479949077021004,
+  "fetal_term_counter_full": {
+    "congenital": 519,
+    "neonatal": 136,
+    "miscarriage": 24,
+    "live birth": 7,
+    "stillbirth": 11
+  },
+  "fetal_term_counter_results": {
+    "congenital": 402,
+    "neonatal": 23,
+    "live birth": 5,
+    "miscarriage": 20,
+    "stillbirth": 11
+  },
+  "kill_criteria": "<100 event trials OR denominator missing >70%",
+  "kill_verdict": "SURVIVES kill criteria",
+  "elapsed_sec": 368.8,
+  "snapshot_date": "2026-12-29",
+  "robustness": {
+    "all_kept": {
+      "trials": 1571,
+      "events": 5521,
+      "denom_trials": 1534,
+      "female": 764095.0,
+      "events_per_1000_women": 6.863020959435672
+    },
+    "exact_pregnancy_type": {
+      "trials": 1469,
+      "events": 4397,
+      "denom_trials": 1435,
+      "female": 628897.0,
+      "events_per_1000_women": 6.673588838871866
+    },
+    "wish_only": {
+      "trials": 17,
+      "events": 28,
+      "denom_trials": 16,
+      "female": 3413.0,
+      "events_per_1000_women": 7.910928801640785
+    },
+    "neg_only": {
+      "trials": 6,
+      "events": 55,
+      "denom_trials": 6,
+      "female": 40609.0,
+      "events_per_1000_women": 1.3543795710310522
+    },
+    "wish_or_neg_only": {
+      "trials": 23,
+      "events": 83,
+      "denom_trials": 22,
+      "female": 44022.0,
+      "events_per_1000_women": 1.8627050111307983
+    },
+    "excluding_wish_neg_only": {
+      "trials": 1548,
+      "events": 5438,
+      "denom_trials": 1512,
+      "female": 720073.0,
+      "events_per_1000_women": 7.168717616130587
+    },
+    "extra_gyn_exclusion_keywords": [
+      "fertilization",
+      "preterm",
+      "infant",
+      "menstrual",
+      "menopause",
+      "ovarian",
+      "uterine",
+      "cervical",
+      "vaginal",
+      "hysterectomy",
+      "endometriosis",
+      "polycystic",
+      "amenorrhea",
+      "dysmenorrhea"
+    ],
+    "extra_excluded_trials": 70,
+    "excluding_wishneg_and_extra_gyn": {
+      "trials": 1479,
+      "events": 4395,
+      "denom_trials": 1448,
+      "female": 646094.0,
+      "events_per_1000_women": 6.559417050769702
+    },
+    "_artifact_warning_strict_substring_DO_NOT_QUOTE": "Superseded strict substring-search fields were scrubbed from this file (2026-12-29): that term list missed most MedDRA adverse-outcome terms (e.g. 'abortion spontaneous', 'ectopic pregnancy', 'foetal death'), so its visibility figure was a term-list artifact and must not be quoted; see CHANGELOG.md for the labelled historical warning. Primary adverse-visibility figure: refined scan 419/1571 = 26.7%; unrefined 424/1571 = 27.0% is a labelled sensitivity only (results/table9_adverse_only_visibility.csv, results/summary_reframed.json)."
+  }
+}

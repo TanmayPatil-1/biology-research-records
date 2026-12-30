@@ -1,0 +1,43 @@
+cell,n_healthy,p5_wt,ci90_lo,ci90_hi,p5_unwt,median_wt,pct_below_cutoff_wt,section,set,sex,n_pre_tukey,n_all
+braat_closest_expanded_mcv|men,182,131.5,130.4,133.0,129.0,150.0,3.7,exclusion_pooled,braat_closest_expanded_mcv,men,187,
+braat_closest_expanded_mcv|women,136,121.5,120.0,123.3,121.0,133.0,2.0,exclusion_pooled,braat_closest_expanded_mcv,women,137,
+braat_like_mcv|men,531,124.0,120.6,127.0,122.5,147.0,8.2,exclusion_pooled,braat_like_mcv,men,531,
+braat_like_mcv|women,557,122.0,120.8,122.0,118.8,135.0,3.6,exclusion_pooled,braat_like_mcv,women,557,
+minimal_mcv|men,2295,118.0,116.0,120.0,116.0,146.0,13.0,exclusion_pooled,minimal_mcv,men,2295,
+minimal_mcv|women,2378,114.1,114.0,115.0,112.0,134.0,9.9,exclusion_pooled,minimal_mcv,women,2378,
+all_comers_hb_only|men,2384,116.0,114.4,117.0,114.0,145.0,14.3,exclusion_pooled,all_comers_hb_only,men,2384,
+all_comers_hb_only|women,2473,113.0,113.0,114.0,111.0,134.0,10.7,exclusion_pooled,all_comers_hb_only,women,2473,
+braat_closest_expanded_ferritin|men,37,140.0,139.0,140.1,139.4,149.0,0.0,exclusion_2017_ferritin,braat_closest_expanded_ferritin,men,39,
+braat_closest_expanded_ferritin|women,29,123.0,123.0,124.0,123.0,131.0,0.0,exclusion_2017_ferritin,braat_closest_expanded_ferritin,women,29,
+braat_like_ferritin|men,152,124.9,116.9,127.0,121.1,146.0,13.0,exclusion_2017_ferritin,braat_like_ferritin,men,152,
+braat_like_ferritin|women,163,124.0,123.0,125.0,120.2,136.0,1.9,exclusion_2017_ferritin,braat_like_ferritin,women,163,
+minimal_ferritin|men,634,116.0,114.0,120.5,116.0,145.0,13.7,exclusion_2017_ferritin,minimal_ferritin,men,634,
+minimal_ferritin|women,612,116.0,115.0,118.0,113.0,135.0,8.8,exclusion_2017_ferritin,minimal_ferritin,women,612,
+Mexican American|men,56,114.4,112.8,115.9,122.8,143.1,20.9,race,Mexican American,men,56,205.0
+Mexican American|women,40,117.9,116.5,119.9,117.0,136.0,6.9,race,Mexican American,women,40,213.0
+Other Hispanic|men,55,119.0,117.1,119.0,121.1,148.0,20.4,race,Other Hispanic,men,55,217.0
+Other Hispanic|women,60,121.0,121.0,121.0,121.0,133.8,2.5,race,Other Hispanic,women,60,295.0
+NH White|men,270,127.4,125.8,130.4,128.0,149.0,6.1,race,NH White,men,270,1657.0
+NH White|women,311,122.7,122.0,124.0,120.5,136.0,3.1,race,NH White,women,311,1772.0
+NH Black|men,61,115.3,115.0,116.0,115.0,140.0,25.7,race,NH Black,men,61,468.0
+NH Black|women,50,110.1,105.8,114.6,110.3,128.0,12.4,race,NH Black,women,50,484.0
+NH Asian|men,69,131.0,127.0,132.0,131.0,146.0,3.4,race,NH Asian,men,69,167.0
+NH Asian|women,79,120.8,120.0,123.0,120.0,132.0,1.9,race,NH Asian,women,79,207.0
+Other/Multiracial|men,20,132.1,132.0,132.1,133.6,146.0,1.5,race,Other/Multiracial,men,20,144.0
+Other/Multiracial|women,17,116.2,,,118.6,134.2,4.4,race,Other/Multiracial,women,17,119.0
+66-70|men,214,131.8,130.0,133.0,129.7,149.4,3.9,ageband,66-70,men,214,954.0
+66-70|women,213,124.0,123.2,125.0,120.0,136.0,2.6,ageband,66-70,women,213,1043.0
+71-75|men,143,122.9,115.4,127.1,123.1,146.0,8.5,ageband,71-75,men,143,767.0
+71-75|women,150,123.8,122.0,124.0,120.0,139.0,1.7,ageband,71-75,women,150,783.0
+76-80|men,174,116.9,116.0,119.0,118.3,144.9,15.3,ageband,76-80,men,174,1137.0
+76-80|women,194,116.4,115.2,120.7,115.7,134.0,6.2,ageband,76-80,women,194,1264.0
+irondef_mcv_ge80|men,217,120.5,116.0,126.2,120.8,147.0,11.4,iron_definition_2017,mcv_ge80,men,217,225.0
+irondef_ferritin_replete|men,152,124.9,117.2,127.0,121.1,146.0,13.0,iron_definition_2017,ferritin_replete,men,152,225.0
+irondef_both|men,148,125.0,118.1,127.1,122.3,147.0,12.6,iron_definition_2017,both,men,148,225.0
+irondef_neither_criterion|men,225,119.0,116.0,127.0,117.4,147.0,12.4,iron_definition_2017,neither_criterion,men,225,225.0
+irondef_ferritin_ge15_only|men,221,125.0,119.7,127.0,121.0,147.0,10.3,iron_definition_2017,ferritin_ge15_only,men,221,225.0
+irondef_mcv_ge80|women,223,124.0,123.0,124.8,120.2,136.0,1.9,iron_definition_2017,mcv_ge80,women,223,231.0
+irondef_ferritin_replete|women,163,124.0,123.0,125.0,120.2,136.0,1.9,iron_definition_2017,ferritin_replete,women,163,231.0
+irondef_both|women,157,124.5,123.9,125.1,122.0,136.0,1.3,iron_definition_2017,both,women,157,231.0
+irondef_neither_criterion|women,231,123.1,123.0,124.0,120.0,136.0,2.3,iron_definition_2017,neither_criterion,women,231,231.0
+irondef_ferritin_ge15_only|women,230,124.0,123.0,124.0,120.0,136.0,2.0,iron_definition_2017,ferritin_ge15_only,women,230,231.0

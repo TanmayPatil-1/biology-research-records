@@ -1,0 +1,43 @@
+{
+ "pull_ts_utc": "2026-12-29T22:26:45Z",
+ "deduped_n": 891,
+ "included_n": 56,
+ "funnel": [
+  [
+   "0. Deduped NCTs, interventional, query.intr semaglutide|tirzepatide (no condition filter)",
+   891
+  ],
+  [
+   "1. Start date 2019-01-01..2026-12-29",
+   757
+  ],
+  [
+   "2. Adult population (minimumAge>=18, or blank minimumAge + eligibility-text/stdAges adult)",
+   722
+  ],
+  [
+   "3. Obesity population (condition list obes*/overweight OR title obes*/overweight; BMI>=27 eligibility alone insufficient, sensitivity only)",
+   363
+  ],
+  [
+   "4. Semaglutide/tirzepatide named in interventions",
+   315
+  ],
+  [
+   "5. Phase 2/3 only (phases subset of {PHASE2,PHASE3})",
+   153
+  ],
+  [
+   "6. Enrollment >=100",
+   121
+  ],
+  [
+   "7. Not WITHDRAWN",
+   121
+  ],
+  [
+   "8. Duration proxy >=52 weeks (max primary-outcome timeframe; else prim/sec; else start->primary-completion)",
+   56
+  ]
+ ]
+}

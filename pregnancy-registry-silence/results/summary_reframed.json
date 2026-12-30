@@ -1,0 +1,162 @@
+{
+  "snapshot_date": "2026-12-29",
+  "audited_headline": {
+    "rate_per_1000_women": 7.2,
+    "rate_qualifier": "cohort-mix average, not a per-trial expectation",
+    "rate_events_in_denominator_subset": 4700,
+    "women_denominator": 652907,
+    "denominator_trials": 1511,
+    "trials": 1548,
+    "true_pregnancy_events_all_trials": 4979,
+    "poisson_ci95_per_1000": [
+      6.99,
+      7.41
+    ],
+    "sensitivity_range_per_1000": [
+      7.0,
+      7.4
+    ],
+    "hard_bounds_per_1000": [
+      6.4,
+      7.4
+    ],
+    "basis": "Definite-contamination 22 trials + 1 duplicate record removed; true-pregnancy reasons only; sequential-period sum with overall/cumulative exceptions; group dedup",
+    "quote": "approx 7.2 pregnancy withdrawals per 1,000 women enrolled (4,700/652,907; sensitivity 7.0-7.4; cohort-mix average, not a per-trial expectation), after removing pregnant-cohort trials and correcting period/reason counting. Do not quote 6.86/6.9 as headline."
+  },
+  "visibility_definite_contamination_adjusted": {
+    "trials": 1549,
+    "events_max_period": 4731,
+    "removed_trials": 22,
+    "removed_events_max_period": 790,
+    "removed_adverse_refined_trials": 10,
+    "removed_adverse_unrefined_trials": 10,
+    "removed_ae_affected_cell_sum": 285,
+    "adverse_refined_trials": 409,
+    "adverse_refined_pct": 26.4,
+    "adverse_unrefined_trials_sensitivity": 414,
+    "adverse_unrefined_pct_sensitivity": 26.7,
+    "live_birth_ae_trials": 0,
+    "ae_affected_cell_sum": 1093,
+    "ae_affected_persons_lower_bound": 609,
+    "accounted_upper_bound_events": 726,
+    "accounted_upper_pct_of_max_period_events": 15.35,
+    "no_adverse_outcome_accounted_lower_bound_events": 4005,
+    "no_adverse_outcome_accounted_lower_pct": 84.65,
+    "note": "Accounted bound denominator is constructed: sum over trials of each trial's maximum single participant-flow period pregnan* reason-not-completed count (all pregnan* reason types) - shares of that maximum-period denominator, not of all in-trial pregnancies. Missing/null numAffected treated as 0 affected. Person-level counting bound: accounted <= sum over trials of min(events, refined AE affected cell sum); complement is a lower bound on events with no adverse outcome in AE tables. Upper bound only - accounted share not identifiable (AE counts not linkable to withdrawals). ae_affected_persons_lower_bound is a distinct-person count, not a share of events. Removing the duplicate record too gives 409/1,548 = 26.4% refined, 0/1,548 live-birth AE term (AE-term search only), accounted <=726/4,714 (<=15.41%), no adverse outcome in AE tables >=3,988/4,714 (>=84.59%)."
+  },
+  "visibility_unadjusted_labelled_comparison_only": {
+    "trials": 1571,
+    "events_max_period": 5521,
+    "adverse_refined_trials": 419,
+    "adverse_refined_pct": 26.7,
+    "adverse_unrefined_trials_sensitivity": 424,
+    "adverse_unrefined_pct_sensitivity": 27.0,
+    "live_birth_ae_trials": 0,
+    "ae_affected_cell_sum": 1378,
+    "ae_affected_persons_lower_bound": 737,
+    "accounted_upper_bound_events": 921,
+    "accounted_upper_pct_of_max_period_events": 16.7,
+    "no_adverse_outcome_accounted_lower_bound_events": 4600,
+    "no_adverse_outcome_accounted_lower_pct": 83.3,
+    "events_per_1000_women_superseded": 6.86,
+    "women_denominator": 764095,
+    "denominator_trials": 1534,
+    "note": "Pre-audit base retained for comparison only; 6.86/1,000 is superseded by audited 7.20/1,000 (cohort-mix average) and must not be quoted as headline."
+  },
+  "rate_sensitivities": [
+    {
+      "scenario": "S0 unadjusted (superseded, sensitivity only)",
+      "trials": 1571,
+      "events_in_denominator_subset": 5244,
+      "women": 764095,
+      "rate_per_1000": 6.86,
+      "poisson_ci95": [
+        6.68,
+        7.05
+      ]
+    },
+    {
+      "scenario": "S3 PRIMARY audited",
+      "trials": 1548,
+      "events_in_denominator_subset": 4700,
+      "women": 652907,
+      "rate_per_1000": 7.2,
+      "poisson_ci95": [
+        6.99,
+        7.41
+      ]
+    },
+    {
+      "scenario": "S4 primary minus probable contamination",
+      "trials": 1537,
+      "events_in_denominator_subset": 4598,
+      "women": 650576,
+      "rate_per_1000": 7.07,
+      "poisson_ci95": [
+        6.86,
+        7.27
+      ]
+    },
+    {
+      "scenario": "S12 realistic lower",
+      "trials": 1537,
+      "events_in_denominator_subset": 4579,
+      "women": 650576,
+      "rate_per_1000": 7.04,
+      "poisson_ci95": [
+        6.84,
+        7.25
+      ]
+    },
+    {
+      "scenario": "S6 upper (+composite+planned)",
+      "trials": 1548,
+      "events_in_denominator_subset": 4820,
+      "women": 652907,
+      "rate_per_1000": 7.38,
+      "poisson_ci95": [
+        7.18,
+        7.59
+      ]
+    },
+    {
+      "scenario": "S5 hard lower (maximum-period)",
+      "trials": 1537,
+      "events_in_denominator_subset": 4164,
+      "women": 650576,
+      "rate_per_1000": 6.4,
+      "poisson_ci95": [
+        6.21,
+        6.6
+      ]
+    }
+  ],
+  "contamination_audit": {
+    "definite_trials": 22,
+    "definite_events_max_period": 790,
+    "definite_women": 110515,
+    "probable_trials": 11,
+    "probable_events_max_period": 95,
+    "duplicate_records": 1,
+    "top51_hand_audited_trials": 51,
+    "top51_events_max_period": 2258,
+    "period_logic_net_events": "+454 (5,521 maximum-period to 5,975 sequential-sum all pregnan*)",
+    "reason_filter_events_removed": 661,
+    "validation": "Fixed algorithm reproduces hand-coded true counts in 30/30 stratified trials (150 vs 150)"
+  },
+  "publications": {
+    "found": "24/29",
+    "pregnancy_count": "9/24",
+    "any_fetal_outcome": "0/24",
+    "live_birth_count": "0/24",
+    "silent_where_registry_sae_adverse": "12/12",
+    "scope": "24 sampled located publications only, on searched material (stratified n=30 sample, 1 IVF excluded; 11/24 first checked abstract-only; main texts of 4 of those 11 since searched; 1/11 priority supplements retrieved and searched (STRATEGY-PI webappendix, no pregnancy matches; 3 confirmed-but-unretrieved (REPLACE appendix not retrieved or searched (publisher bot-wall as of 2026-12-29), not counted as silent or as a zero-hit finding), 7 abstract-only rows supplement not-found, supplements of the other 13 full-text rows inventoried 13/13 and supplement rows checked 9/13 on 2026-12-29 (8 text-searched: 6 via PMC OA files: CHORDS, EVOLVE-MS-1 interim, FUTURE 5, belimumab, deferiprone, e-cigarette, and ITCA 650 via publisher supplement, no pregnancy/fetal/live-birth matches, and SUPREME supplement searched, 1 pregnancy discontinuation (CORE, after Week 4, PASI90 fast responders, Fig S2), no outcome stated, other terms no hits; ravulizumab-301 appendix read in sections via PMC supplement file, pregnancy mention eligibility/contraception only, no pregnancy count or fetal/live-birth outcome statement in the sections read; no fetal/live-birth content in the searched/read material; FUTURE 5 supplementary CONSORT reports 1 placebo-arm pregnancy discontinuation), 4/13 no supplement in the retrieved PMC version, 0/13 confirmed but unretrieved); 7/24 still abstract-level incl. 1 abstract-level relinked row (ASSURE, not AIM), 1 further full-text row relinked (CHORDS, not CASTING/ENSEMBLE); single coder); cannot exclude fetal/live-birth outcomes in unsampled publications, supplements, or other venues"
+  },
+  "hand_validation": {
+    "n": 30,
+    "event_count_exact": "24/30",
+    "weighted_exact_pct": 90.7,
+    "single_coder": true
+  },
+  "correction": "Superseded strict-substring figure scrubbed from results/summary.json and results/summary_addendum.json, removed from README results/tables/figure, retained only as a labelled artifact warning in CHANGELOG.md (and warning fields in the JSONs); must not be quoted. Superseded 6.86/1,000 headline replaced by audited 7.20/1,000 (cohort-mix average); see CHANGELOG.md"
+}

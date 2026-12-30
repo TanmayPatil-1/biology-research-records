@@ -1,0 +1,313 @@
+{
+  "denominator": {
+    "products_product_ndc": 33330,
+    "generic_labeler_pairs": 14155,
+    "unique_generics": 3481,
+    "unique_ingredient_sets": 2491,
+    "labelers": 1949
+  },
+  "numerator_eff24_section_phrase": {
+    "products_product_ndc": 2098,
+    "generic_labeler_pairs": 1104,
+    "unique_generics": 492,
+    "unique_ingredient_sets": 394,
+    "labelers": 366,
+    "distinct_labels_matched": 1325
+  },
+  "floor_share_pct": {
+    "products_product_ndc": 6.29,
+    "generic_labeler_pairs": 7.8,
+    "unique_generics": 14.13,
+    "unique_ingredient_sets": 15.82,
+    "labelers": 18.78
+  },
+  "approved_only": {
+    "den_products": 31886,
+    "num_products": 1867,
+    "den_generics": 3106,
+    "num_generics": 427,
+    "generic_floor_share_pct": 13.75,
+    "product_floor_share_pct": 5.86
+  },
+  "numerator_generics_only_unapproved": 65,
+  "num_products_by_marketing_category": {
+    "ANDA": 1675,
+    "NDA": 122,
+    "NDA AUTHORIZED GENERIC": 62,
+    "UNAPPROVED DRUG OTHER": 231,
+    "BLA": 8
+  },
+  "den_products_by_marketing_category": {
+    "NDA": 5622,
+    "ANDA": 24282,
+    "UNAPPROVED DRUG OTHER": 1000,
+    "BLA": 1244,
+    "NDA AUTHORIZED GENERIC": 738,
+    "UNAPPROVED MEDICAL GAS": 275,
+    "UNAPPROVED HOMEOPATHIC": 132,
+    "UNAPPROVED DRUG FOR USE IN DRUG SHORTAGE": 34,
+    "EMERGENCY USE AUTHORIZATION": 3
+  },
+  "num_labels_by_eff_year": {
+    "2026": 581,
+    "2024": 355,
+    "2025": 389
+  },
+  "generics_by_letter_any": {
+    "C": 310,
+    "D": 47,
+    "B": 105,
+    "X": 17,
+    "A": 7
+  },
+  "generics_no_letter_parsed": 13,
+  "generics_multiple_letters": 7,
+  "num_generics_risk_summary_coexists": 15,
+  "top_generics_by_num_products": [
+    [
+      "AMOXICILLIN",
+      38
+    ],
+    [
+      "PHENOBARBITAL",
+      38
+    ],
+    [
+      "LABETALOL HYDROCHLORIDE",
+      35
+    ],
+    [
+      "DEXTROAMPHETAMINE SULFATE",
+      27
+    ],
+    [
+      "FLUOROURACIL",
+      27
+    ],
+    [
+      "BUSPIRONE HYDROCHLORIDE",
+      26
+    ],
+    [
+      "DICYCLOMINE HYDROCHLORIDE",
+      24
+    ],
+    [
+      "SODIUM FLUORIDE",
+      24
+    ],
+    [
+      "TRIAMCINOLONE ACETONIDE",
+      21
+    ],
+    [
+      "PROGESTERONE",
+      20
+    ],
+    [
+      "ACYCLOVIR",
+      18
+    ],
+    [
+      "LEVOFLOXACIN",
+      18
+    ],
+    [
+      "HYDROCORTISONE",
+      17
+    ],
+    [
+      "METHOCARBAMOL",
+      17
+    ],
+    [
+      "SODIUM CHLORIDE",
+      17
+    ],
+    [
+      "CLOBETASOL PROPIONATE",
+      16
+    ],
+    [
+      "ALBUTEROL SULFATE",
+      16
+    ],
+    [
+      "LIDOCAINE HYDROCHLORIDE",
+      16
+    ],
+    [
+      "CEFPODOXIME PROXETIL",
+      16
+    ],
+    [
+      "DILTIAZEM HYDROCHLORIDE",
+      16
+    ],
+    [
+      "ISOTRETINOIN",
+      16
+    ],
+    [
+      "TERAZOSIN HYDROCHLORIDE",
+      16
+    ],
+    [
+      "ARTICAINE HYDROCHLORIDE AND EPINEPHRINE",
+      16
+    ],
+    [
+      "PROMETHAZINE HYDROCHLORIDE",
+      15
+    ],
+    [
+      "CEFPROZIL",
+      15
+    ]
+  ],
+  "top_labelers_by_num_products": [
+    [
+      "HIKMA PHARMACEUTICALS USA INC.",
+      99
+    ],
+    [
+      "SUN PHARMACEUTICAL INDUSTRIES, INC.",
+      94
+    ],
+    [
+      "FRESENIUS KABI USA, LLC",
+      81
+    ],
+    [
+      "AUROBINDO PHARMA LIMITED",
+      54
+    ],
+    [
+      "RISING PHARMA HOLDINGS, INC.",
+      48
+    ],
+    [
+      "NORTHSTAR RX LLC",
+      46
+    ],
+    [
+      "WESTMINSTER PHARMACEUTICALS, LLC",
+      42
+    ],
+    [
+      "PAR HEALTH USA, LLC",
+      35
+    ],
+    [
+      "ALEMBIC PHARMACEUTICALS LIMITED",
+      33
+    ],
+    [
+      "HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.",
+      33
+    ],
+    [
+      "PURETEK CORPORATION",
+      32
+    ],
+    [
+      "SAGENT PHARMACEUTICALS",
+      28
+    ],
+    [
+      "ICU MEDICAL INC.",
+      28
+    ],
+    [
+      "TEVA PHARMACEUTICALS USA, INC.",
+      22
+    ],
+    [
+      "LUPIN PHARMACEUTICALS, INC.",
+      22
+    ]
+  ],
+  "concordance_numerator_labels": {
+    "labels_total": 4244,
+    "with_repack_marker": 2864,
+    "without_marker": 1380,
+    "matched_to_marketed_origpack_product": 1325,
+    "matched_and_with_marker_discordant": 0,
+    "without_marker_but_unmatched": 55
+  },
+  "doc_level_eff24": {
+    "rx_labels_eff24": 31453,
+    "nonrepack_marker_labels_eff24": 14327,
+    "phrase_section_nonrepack_labels_eff24": 1380,
+    "rate_pct": 9.63
+  },
+  "amoxicillin_num_products": 38,
+  "amoxicillin_latest": [
+    "20261124",
+    "0781-6157",
+    "AMOXICILLIN",
+    "SANDOZ INC",
+    [
+      "B"
+    ],
+    "8.1 Pregnancy Teratogenic Effects: Pregnancy Category B. Reproduction studies have been performed in mice and rats at doses up to 2000 mg/kg (3 and 6 times the 3 g human dose, based on body surface area). There was no evidence of harm "
+  ],
+  "latest_matched_labels": [
+    [
+      "20261224",
+      "DERMATOPHAGOIDES PTERONYSSINUS",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261224",
+      "DERMATOPHAGOIDES PTERONYSSINUS",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261224",
+      "DERMATOPHAGOIDES PTERONYSSINUS",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261224",
+      "DERMATOPHAGOIDES FARINAE AND DERMATOPHAGOIDES PTERONYSSINUS",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261224",
+      "DERMATOPHAGOIDES FARINAE",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261224",
+      "DERMATOPHAGOIDES FARINAE",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261224",
+      "DERMATOPHAGOIDES FARINAE",
+      "GREER LABORATORIES, INC."
+    ],
+    [
+      "20261223",
+      "LABETALOL HYDROCHLORIDE",
+      "EPIC PHARMA, LLC"
+    ],
+    [
+      "20261223",
+      "LABETALOL HYDROCHLORIDE",
+      "EPIC PHARMA, LLC"
+    ],
+    [
+      "20261223",
+      "LABETALOL HYDROCHLORIDE",
+      "EPIC PHARMA, LLC"
+    ]
+  ],
+  "sensitivity_include_missing_listing_expiration": {
+    "den_products": 34253,
+    "num_products": 2174,
+    "den_generics": 3522,
+    "num_generics": 502
+  }
+}

@@ -1,0 +1,13 @@
+exclusion_set,weighting,sex,n_healthy,hb_p5_g_L,ci90_lo_g_L,ci90_hi_g_L,ci_method,source,note
+Braat-like (original: hsCRP/eGFR/cotinine/BMI/cancer/HF/kidney + MCV>=80),raw pooled MEC,men,531,124.0,121.0,127.0,domain-subset PSU bootstrap,"replication analysis","CDC duration-weighted point is also 124.0 (Woodruff 90% CI 117-127; replication analysis)"
+"Braat-like (original: hsCRP/eGFR/cotinine/BMI/cancer/HF/kidney + MCV>=80)",raw pooled MEC,women,557,122.0,120.9,122.0,domain-subset PSU bootstrap,"replication analysis","CDC duration-weighted point is also 122.0 (Woodruff 90% CI 120-123; replication analysis)"
+Braat-like + diabetes exclusion,raw pooled MEC,men,425,127.2,126.2,130.3,domain-subset PSU bootstrap,"replication analysis","CDC duration-weighted point 127.0 (independent recompute; no CI computed)"
+Braat-like + diabetes exclusion,raw pooled MEC,women,473,122.0,122.0,123.0,domain-subset PSU bootstrap,"replication analysis","CDC duration-weighted point 122.0 (independent recompute; no CI computed)"
+Core chronic (Braat-like + diabetes/CVD/liver/respiratory),raw pooled MEC,men,316,125.7,120.0,129.3,domain-subset PSU bootstrap,"replication analysis",
+Core chronic (Braat-like + diabetes/CVD/liver/respiratory),raw pooled MEC,women,378,122.8,122.0,124.0,domain-subset PSU bootstrap,"replication analysis",
+Braat-closest-expanded (pre-Tukey),raw pooled MEC,men,187,129.0,123.7,130.9,domain-subset PSU bootstrap,"replication analysis","Adds diabetes/asthma/arthritis/CHD/angina/MI/stroke/thyroid/liver/chronic respiratory + cotinine observed; still misses medications/alcohol/recent illness/altitude"
+Braat-closest-expanded (pre-Tukey),raw pooled MEC,women,137,120.9,120.0,122.0,domain-subset PSU bootstrap,"replication analysis",
+Braat-closest-expanded + Tukey outlier step,raw pooled MEC,men,182,131.5,130.4,133.0,domain-subset PSU bootstrap,"replication analysis","Tukey step mechanically truncates the left tail being estimated; method-sensitivity only - do not headline"
+Braat-closest-expanded + Tukey outlier step,raw pooled MEC,women,136,121.5,120.0,123.2,domain-subset PSU bootstrap,"replication analysis","Method-sensitivity only"
+Minimal (Hb + MCV>=80 only; not a healthy reference),raw pooled MEC,men,2295,118.0,116.0,120.0,domain-subset PSU bootstrap,"replication analysis","Context only"
+Minimal (Hb + MCV>=80 only; not a healthy reference),raw pooled MEC,women,2378,114.1,114.0,115.0,domain-subset PSU bootstrap,"replication analysis","Context only"

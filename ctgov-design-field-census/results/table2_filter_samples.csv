@@ -1,0 +1,4 @@
+filter_sample,n,multi_arm_k,multi_arm_pct,one_arm_k,one_arm_pct,zero_arms_k,zero_arms_pct
+B Randomized+Double,1000,917,91.7,7,0.7,76,7.6
+C SingleGroup any allocation,1000,101,10.1,848,84.8,51,5.1
+D Allocation NA (control),1000,6,0.6,973,97.3,21,2.1

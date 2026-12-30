@@ -1,0 +1,170 @@
+# Raw participant/trial-level extracts are re-downloaded locally, never
+# committed; only aggregate results/ (and shipped data/ notes below) ship.
+# Defense in depth only -- this file is not the publication screen; a
+# raw file present in the tree is a blocker whether or not it is ignored
+# here. Extension rules use bracket classes to match any letter case.
+
+# Raw participant-level / registry / signal data formats
+*.[xX][pP][tT]
+*.[sS][aA][sS]7[bB][dD][aA][tT]
+*.[sS][aA][sS]7[bB][cC][aA][tT]
+*.[dD][tT][aA]
+*.[sS][aA][vV]
+*.[zZ][sS][aA][vV]
+*.[pP][oO][rR]
+*.[dD][aA][tT]
+*.[pP][aA][rR][qQ][uU][eE][tT]
+*.[fF][eE][aA][tT][hH][eE][rR]
+*.[aA][rR][rR][oO][wW]
+*.[hH]5
+*.[hH][dD][fF]5
+*.[rR][dD][sS]
+*.[rR][dD][aA][tT][aA]
+*.[nN][pP][yY]
+*.[nN][pP][zZ]
+*.[mM][aA][tT]
+*.[nN][cC]
+*.[cC][dD][fF]
+*.[dD][bB]
+*.[sS][qQ][lL][iI][tT][eE]
+*.[sS][qQ][lL][iI][tT][eE]3
+*.[dD][uU][cC][kK][dD][bB]
+*.[aA][cC][cC][dD][bB]
+*.[mM][dD][bB]
+*.[dD][cC][mM]
+*.[nN][iI][iI]
+*.[eE][dD][fF]
+*.[hH][eE][aA]
+
+# Row-level text dumps (aggregate tables ship as .csv/.json instead)
+*.[jJ][sS][oO][nN][lL]
+*.[nN][dD][jJ][sS][oO][nN]
+*.[tT][sS][vV]
+*.[pP][sS][vV]
+
+# Spreadsheets (opaque; aggregate tables ship as .csv instead)
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS]
+*.[xX][lL][sS][mM]
+*.[xX][lL][sS][bB]
+*.[oO][dD][sS]
+
+# Serialized objects / model checkpoints (opaque binary)
+*.[pP][kK][lL]
+*.[pP][iI][cC][kK][lL][eE]
+*.[jJ][oO][bB][lL][iI][bB]
+*.[dD][iI][lL][lL]
+*.[cC][kK][pP][tT]
+*.[pP][tT]
+*.[pP][tT][hH]
+*.[oO][nN][nN][xX]
+
+# Archives and compressed dumps (*.gz also covers .csv.gz, .json.gz,
+# .tar.gz and .nii.gz)
+*.[zZ][iI][pP]
+*.[tT][aA][rR]
+*.[tT][gG][zZ]
+*.[gG][zZ]
+*.[bB][zZ]2
+*.[xX][zZ]
+*.7[zZ]
+*.[rR][aA][rR]
+*.[zZ][sS][tT]
+
+# Notebooks embed cell outputs; curated code ships as .py instead
+*.[iI][pP][yY][nN][bB]
+
+# Raw formats disguised with a second extension
+*.[xX][pP][tT].*
+*.[dD][aA][tT].*
+*.[pP][kK][lL].*
+
+# Python bytecode and local environments
+__pycache__/
+*.[pP][yY][cCdDoO]
+.venv/
+venv/
+.tmp/
+.mplconfig/
+.ipynb_checkpoints/
+
+# OS / editor junk and partial downloads
+.DS_Store
+Thumbs.db
+*.part
+*.crdownload
+*~
+
+# Credentials must never be committed
+.env
+.env.*
+*.[pP][eE][mM]
+*.[kK][eE][yY]
+*.[pP]12
+
+# Local scratch / raw-download directories
+work/
+raw/
+raw_data/
+scratch/
+
+# Downloaded data: everything under data/ is ignored except the shipped
+# notes README.txt, .gitkeep, and .gitignore. The patterns below match
+# every other name directly (character-class trie + length patterns), so
+# the shipped notes need no negation exception and cannot be silently
+# dropped by deleting one. Do not hand-edit single lines of this block;
+# regenerate it as a whole if the shipped-note set ever changes. Any
+# other shipped file under data/ still needs a named negation exception
+# after this block, added deliberately.
+data/[!.R]*
+data/.[!g]*
+data/R[!E]*
+data/.g[!i]*
+data/RE[!A]*
+data/.gi[!t]*
+data/REA[!D]*
+data/.git[!ik]*
+data/READ[!M]*
+data/.giti[!g]*
+data/.gitk[!e]*
+data/READM[!E]*
+data/.gitig[!n]*
+data/.gitke[!e]*
+data/README[!.]*
+data/.gitign[!o]*
+data/.gitkee[!p]*
+data/README.[!t]*
+data/.gitigno[!r]*
+data/README.t[!x]*
+data/.gitignor[!e]*
+data/README.tx[!t]*
+data/?
+data/??
+data/???
+data/????
+data/?????
+data/??????
+data/???????
+data/?????????
+data/???????????*
+data/README.t
+data/.gitigno
+data/.gitkeep?*
+data/*/*
+# Scratch outputs: only the named aggregate exceptions below are
+# tracked. They are data-like files in a scratch directory, so they
+# stay exception-dependent by design: the blanket is what keeps
+# every other output out, and each negation is the deliberate
+# allowlist entry for one shipped aggregate.
+outputs/*
+!outputs/01_ferritin_single_cycle_results_raw.csv
+!outputs/02_pooled_ferritin_check_output.txt
+!outputs/02_pooled_ferritin_check_results_raw.csv
+!outputs/03_pooled_mcv_variant_output.txt
+!outputs/05_proper_weights_results.csv
+!outputs/05_proper_weights_results.json
+!outputs/06_quantile_variance_results.json
+!outputs/07_mcv_proxy.json
+!outputs/07_strata_results.csv
+!outputs/13_ageband_design_results.csv
+!outputs/13_ageband_design_results.json

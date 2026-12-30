@@ -1,0 +1,9 @@
+variant,age_band,sex,n_all_with_hb,n_healthy,hb_p5_g_L,ci90_lo_g_L,ci90_hi_g_L,ci_method,healthy_median_g_L,pct_healthy_below_extrapolated_who_cutoff,pct_all_below_extrapolated_who_cutoff,source,note
+ferritin_2017_mar2020_only,18-65,men,3131,574,136.0,134.1,138.0,Woodruff full-design,152.0,0.7,2.6,"replication analysis (points/%: original package)","calibration"
+ferritin_2017_mar2020_only,18-65,women,3434,778,122.0,120.0,123.0,Woodruff full-design,135.0,3.4,9.8,"replication analysis (points/%: original package)","calibration; +2.3 vs Braat 119.7"
+ferritin_2017_mar2020_only,66-80,men,997,152,124.9,115.3,127.0,Woodruff full-design,146.0,13.0,13.8,"replication analysis (points/%: original package)","90% CI width 11.7 g/L exceeds pre-stated 10 g/L limit: INCONCLUSIVE on precision"
+ferritin_2017_mar2020_only,66-80,women,948,163,124.0,122.3,125.3,Woodruff full-design,136.0,1.9,10.2,"replication analysis (points/%: original package)","borderline between supported and too-low zones; do not claim supported from ferritin variant"
+ferritin_2017_mar2020_only,66-74,men,543,89,127.0,120.8,127.0,"original domain bootstrap B=1000 (not full-design)",146.0,13.4,9.7,"original package script 02","small-n subgroup; CI understates variance"
+ferritin_2017_mar2020_only,66-74,women,510,86,126.0,124.7,127.0,"original domain bootstrap B=1000 (not full-design)",136.0,2.5,8.0,"original package script 02","small-n subgroup"
+ferritin_2017_mar2020_only,75-80,men,454,63,118.7,117.3,126.9,"original domain bootstrap B=1000 (not full-design)",146.0,12.2,20.0,"original package script 02","small-n subgroup; 75-80 includes top-coded 80+"
+ferritin_2017_mar2020_only,75-80,women,438,77,123.0,122.8,124.1,"original domain bootstrap B=1000 (not full-design)",135.8,0.9,13.1,"original package script 02","small-n subgroup; 75-80 includes top-coded 80+"

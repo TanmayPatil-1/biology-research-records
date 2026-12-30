@@ -1,0 +1,1069 @@
+nct,drug_query,acronym,title,status,start,start_year,phases,enrollment,enrollment_type,sponsor_class,sponsor_name,min_age,max_age,std_ages,adult,adult_src,bmi_lower,cond_obes,bmi_obes,title_obes,obes_pop,obes_src,conditions,interventions,hf_flag,ckd_flag,dur_weeks,dur_src,date_dur_weeks,n_outcomes,n_prim,n_sec,n_other,has_results,elig_text,in_both_queries,mol_sema,mol_tirz,molecule,grip,chair,sppb_named,gait,tug,stair,strength,sarcopenia_frailty,lep_cs,sixmwd,vo2,activity,lean,bc_any,pro_pf,battery_any,named_battery,objective_any,objective_excl_vo2,objective_incl_activity,pro_pf_excl_kccq
+NCT03811574,semaglutide,STEP 6,STEP 6: Research Study Investigating How Well Semaglutide Works in People Living With Overweight or Obesity,COMPLETED,2019-01-21,2019.0,PHASE3,401,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Overweight;Obesity,Semaglutide;Placebo (semaglutide),False,False,68.0,primary_outcome_timeframe,95.57142857142856,39,2,37,0,True,"Inclusion Criteria:
+
+* Male or female, age more than or equal to 18 years at the time of signing informed consent
+* BMI more than or equal to 27.0 kg/m\^2 with more than or equal to 2 weight related comorbidities (treated or untreated) or BMI more than or equal to 35.0 kg/m\^2 with more than or equal to 1 weight related comorbidity (treated or untreated) according to the JASSO guideline. At least one comorbidity should be hypertension or dyslipidaemia (Japan only: or T2D)
+* History of at least one self-reported unsuccessful dietary effort to lose body weight
+* For subjects with T2D at screening (Japan only): a) Diagnosed with T2D more than or equal to 180 days prior to the day of screening. b) HbA1c 7.0-10.0% (53-86 mmol/mol) (both inclusive)
+
+Exclusion Criteria:
+
+* A self-reported change in body weight more than 5 kg (11 lbs) within 90 days before screening irrespective of medical records
+* For subjects without T2D at screening: HbA1c more than or equal to 48 mmol/mol (6.5%) as measured by the central laboratory at screening
+* For subjects with T2D at screening (Japan only): a) Renal impairment measured as estimated glomerular filtration rate (eGFR) value of less than 30 mL/min/1.73 m\^2 (less than 60 mL/min/1.73 m\^2 in subjects treated with sodium-glucose co-transporter 2 inhibitor (SGLT2i)) according to chronic kidney disease epidemiology (CKD-EPI) creatinine equation as defined by kidney disease improving global outcome (KDIGO) 2012 by the central laboratory at screening. b) Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a pharmacologically pupil-dilated fundus examination performed by an ophthalmologist or another suitably qualified health care provider within the past 90 days prior to screening or in the period between screening and randomisation",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,True
+NCT04074161,semaglutide,STEP 8,Research Study to Investigate How Well Semaglutide Works Compared to Liraglutide in People Living With Overweight or Obesity,COMPLETED,2019-09-11,2019.0,PHASE3,338,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Overweight;Obesity,Semaglutide;Placebo (semaglutide);Liraglutide;Placebo (liraglutide),False,False,68.0,primary_outcome_timeframe,80.42857142857143,32,1,31,0,True,"Inclusion Criteria:
+
+* Male or female, age 18 years or older at the time of signing informed consent
+* Body mass index (BMI) equal to or above 30.0 kg/m\^2 or equal to or above 27.0 kg/m\^2 with the presence of at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease
+* History of at least one self-reported unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* HbA1c equal to or above 48 mmol/mol (6.5%) as measured by the central laboratory at screening
+* History of type 1 or type 2 diabetes mellitus
+* A self-reported change in body weight of more than 5 kg (11 lbs) within 90 days before screening irrespective of medical records",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT04184622,tirzepatide,SURMOUNT-1,A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight,COMPLETED,2019-12-04,2019.0,PHASE3,2539,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Overweight;Obesity,Tirzepatide;Placebo,False,False,72.0,primary_outcome_timeframe,121.28571428571428,26,2,24,0,True,"Inclusion Criteria:
+
+* Body mass Index (BMI) ≥30 kilograms per square meter (kg/m²), or ≥27 kg/m² and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease
+* History of at least one unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* Diabetes mellitus
+* Change in body weight greater than 5 kg within 3 months prior to starting study
+* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity
+* History of pancreatitis
+* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)
+* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years
+* Any lifetime history of a suicide attempt",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT04788511,semaglutide,STEP-HFpEF,Research Study to Investigate How Well Semaglutide Works in People Living With Heart Failure and Obesity,COMPLETED,2021-03-16,2021.0,PHASE3,529,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Obesity,Semaglutide;Placebo (semaglutide),True,False,52.0,primary_outcome_timeframe,109.0,15,2,13,0,True,"Inclusion Criteria:
+
+* Male or female, age above or equal to 18 years at the time of signing informed consent.
+* Body mass index (BMI) greater than or equal to 30.0 kg/m\^2
+* New York Heart Association (NYHA) Class II-IV
+* Left ventricular ejection fraction (LVEF) greater than or equal to 45 percentage at screening
+
+Exclusion Criteria:
+
+* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records
+* Haemoglobin A1c (HbA1c) greater than or equal to 6.5 percentage (48 mmol/mol) based on latest available value from medical records, no older than 3 months or if unavailable a local measurement at screening",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,True,False,False,False,False,True,False,False,True,True,True,False
+NCT04657003,tirzepatide,SURMOUNT-2,A Study of Tirzepatide (LY3298176) in Participants With Type 2 Diabetes Who Have Obesity or Are Overweight,COMPLETED,2021-03-29,2021.0,PHASE3,938,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,Type 2 Diabetes;Overweight;Obesity,Tirzepatide;Placebo,False,False,72.0,primary_outcome_timeframe,102.42857142857144,26,2,24,0,True,"Inclusion Criteria:
+
+* Have Type 2 Diabetes (T2DM) with HbA1c ≥7% to ≤10% at screening, on stable therapy for the last 3 months prior to screening. T2DM may be treated with diet/exercise alone or any oral glycemic-lowering agent (as per local labeling) EXCEPT dipeptidyl peptidase 4 (DPP-4) inhibitors or glucagon like peptide-1 receptor agonists (GLP-1 RAs)
+* Have a BMI of ≥27 kg/m²
+* Are overweight or have obesity
+* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight
+* Are at least 18 years of age and age of majority per local laws and regulations
+
+Exclusion Criteria:
+
+* Have Type 1 diabetes mellitus, history of ketoacidosis or hyperosmolar state/coma or any other types of diabetes except T2DM
+* Have at least 2 confirmed fasting self-monitoring blood glucose (SMBG) values \>270 mg/dL(on 2 nonconsecutive days) prior to Visit 3
+* Have proliferative diabetic retinopathy OR diabetic macular edema OR non-proliferative diabetic retinopathy that requires acute treatment
+* Have self-reported change in body weight \>5kg within 3 months prior to screening
+* Have had a history of chronic or acute pancreatitis
+* Change in body weight greater than 5 kg within 3 months prior to starting study
+* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity
+* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)
+* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years
+* Any lifetime history of a suicide attempt",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT04657016,tirzepatide,SURMOUNT-3,A Study of Tirzepatide (LY3298176) In Participants After A Lifestyle Weight Loss Program,COMPLETED,2021-03-29,2021.0,PHASE3,579,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,False,True,condition,Obesity;Overweight,Tirzepatide;Placebo,False,False,72.0,primary_outcome_timeframe,107.42857142857144,22,2,20,0,True,"Inclusion Criteria:
+
+* Have a body mass index (BMI) ≥30 kg/m2 or ≥27 kg/m2 and previously diagnosed with at least 1 of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea or cardiovascular disease
+* History of at least one unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* Diabetes mellitus
+* Change in body weight greater than 5 kg within 3 months prior to starting study
+* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity
+* History of pancreatitis
+* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)
+* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years
+* Any lifetime history of a suicide attempt",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT04660643,tirzepatide,SURMOUNT-4,A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight for the Maintenance of Weight Loss,COMPLETED,2021-03-29,2021.0,PHASE3,783,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity;Overweight,Tirzepatide;Placebo,False,False,88.0,primary_outcome_timeframe,108.14285714285714,26,1,25,0,True,"Inclusion Criteria:
+
+* Body Mass Index (BMI) ≥30 kilograms per square meter (kg/m²), or ≥27 kg/m² and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease
+* History of at least one unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* Diabetes mellitus
+* Change in body weight greater than 5 kg within 3 months prior to starting study
+* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity
+* History of pancreatitis
+* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)
+* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years
+* Any lifetime history of a suicide attempt",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT04847557,tirzepatide,,A Study of Tirzepatide (LY3298176) in Participants With Heart Failure With Preserved Ejection Fraction (HFpEF) and Obesity: The SUMMIT Trial,COMPLETED,2021-04-20,2021.0,PHASE3,731,ACTUAL,INDUSTRY,Eli Lilly and Company,40.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity;Heart Failure With Preserved Ejection Fraction (HFpEF),Tirzepatide;Placebo,True,False,160.0,primary_outcome_timeframe,167.0,11,2,9,0,True,"Inclusion Criteria:
+
+* Have a diagnosis of stable heart failure (NYHA class II-IV) and left ventricular ejection fraction (LVEF) ≥50%
+* Elevated NT-proBNP (N-terminal pro B-type natriuretic peptide) \> 200 picogram/milliliter (pg/ml) for participants without atrial fibrillation (AF), or \>600 pg/ml for participants with AF, Structural heart disease (Left atrial enlargement) or Elevated left ventricular filling pressure
+* Estimated glomerular filtration rate (eGFR) \<70 milliliter (ml)/minute (min)/1.73m² at screening, or HF decompensation within 12 months of screening,
+* Stable dose of heart failure medications within 4 weeks of screening
+* Body mass index (BMI) ≥30 kilograms per meter squared (kg/m²)
+* 6MWD 100-425 meters
+* KCCQ CSS ≤80
+
+Exclusion Criteria:
+
+* Have had a major cardiovascular event within the last 90 days of screening
+* Have had acute decompensated heart failure within 4 weeks of screening
+* Have non cardiac causes of functional impairment such as pulmonary arterial hypertension (PAH), severe chronic obstructive pulmonary disease (COPD), anemia, thyroid disease, musculoskeletal disease or orthopedic conditions
+* Presence of cardiac amyloidosis, cardiac accumulation disease, cardiomyopathy and severe valvular heart disease
+* HbA1c ≥9.5% or uncontrolled diabetes
+* History of proliferative diabetic retinopathy or diabetic maculopathy
+* Have a history of pancreatitis
+* eGFR \<15 mL/min/1.73 m² or requiring dialysis at screening",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,True,False,False,False,False,True,False,False,True,True,True,False
+NCT04844918,tirzepatide,SURMOUNT-J,A Study of Tirzepatide (LY3298176) in Participants With Obesity Disease,COMPLETED,2021-05-10,2021.0,PHASE3,267,ACTUAL,INDUSTRY,Eli Lilly and Company,20.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,Obesity,Tirzepatide;Placebo,False,False,72.0,primary_outcome_timeframe,110.71428571428572,26,2,24,0,True,"Inclusion Criteria:
+
+* Have a BMI of greater than or equal to ≥27 kg/m² and \<less than 35 kg/m² with at least 2 obesity-related health problems or ≥35 kg/m² with at least 1 obesity-related health problems. Health problems are IGT, hyperlipidemia, or NAFLD.
+* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight.
+
+Exclusion Criteria:
+
+* Have diabetes.
+* Acute or chronic liver disease other than NAFLD.
+* Have a self-reported change in body weight \>5 kg within 3 months prior to screening.
+* Have or plan to have endoscopic and/or device-based therapy for obesity or have had device removal within the last 6 months.
+* Have renal impairment measured as estimated glomerular filtration rate (eGFR) \<30 mL/min/1.73 m2, calculated by Japanese Society of Nephrology coefficient-modified Chronic Kidney Disease-Epidemiology equation during screening.
+* Have a known clinically significant gastric emptying abnormality.
+* Have had a history of chronic or acute pancreatitis.
+* Have thyroid-stimulating hormone outside of the range of 0.4 to 6.0 micro units per milliliter (μIU/mL) at screening.
+* Have obesity induced by other endocrinologic disorders or diagnosed monogenetic or syndromic forms of obesity.
+* Have a history of significant active or unstable major depressive disorder or other severe psychiatric disorder within the last 2 years.
+* Have a cardiovascular condition within 3 months prior to randomization
+* Have a family or personal history of medullary thyroid carcinoma or Multiple Endocrine Neoplasia Syndrome type 2.",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,True
+NCT04916470,semaglutide,STEP HFpEF DM,"Research Study to Look at How Well Semaglutide Works in People Living With Heart Failure, Obesity and Type 2 Diabetes",COMPLETED,2021-06-15,2021.0,PHASE3,617,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,False,False,True,True,title (condition list omits obesity),"Heart Failure With Preserved Ejection Fraction (HFpEF) and Diabetes Mellitus, Type 2",Semaglutide;Placebo (Semaglutide),True,False,52.0,primary_outcome_timeframe,121.14285714285714,17,2,15,0,True,"Inclusion Criteria:
+
+* Male or female, age above or equal to 18 years at the time of signing informed consent.
+* Body mass index (BMI) greater than or equal to 30.0 kg/m\^2
+* New York Heart Association (NYHA) Class II-IV
+* Left ventricular ejection fraction (LVEF) greater than or equal to 45% at screening
+* Diagnosed with T2D greater than or equal to 90 days prior to the day of screening
+* HbA1c of below or equal to 10.0% as measured at the screening visit
+
+Exclusion Criteria:
+
+* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records
+* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within 90 days prior to screening or in the period between screening and randomisation. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,True,False,False,False,False,True,False,False,True,True,True,False
+NCT05024032,tirzepatide,SURMOUNT-CN,A Study of Tirzepatide (LY3298176) in Chinese Participants Without Type 2 Diabetes Who Have Obesity or Overweight (SURMOUNT-CN),COMPLETED,2021-09-01,2021.0,PHASE3,210,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,28.0,True,True,True,True,condition,Obesity;Overweight;Metabolism and Nutrition Disorder,Tirzepatide;Placebo,False,False,52.0,primary_outcome_timeframe,68.85714285714286,21,2,19,0,True,"Inclusion Criteria:
+
+* Have a BMI ≥28 kilogram/square meter (kg/m²), or ≥24 kg/m² and previous diagnosis with at least one of the following comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease
+* Have a history of at least one self-reported unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* Have Diabetes Mellitus
+* Have a self-reported change in body weight \>5 kg within 3 months prior to screening
+* Have obesity induced by other endocrinological disorders
+* Have had a history of chronic or acute pancreatitis
+* Have a history of significant active or unstable Major Depressive Disorder (MDD) or other severe psychiatric disorder within the last 2 years
+* Have any lifetime history of a suicide attempt
+* Have a family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT05040971,semaglutide,STEP 10,Research Study Looking at How Well Semaglutide Works in People Living With Obesity and Prediabetes,COMPLETED,2021-09-06,2021.0,PHASE3,207,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Obesity,Semaglutide 2.4 mg;Placebo,False,False,52.0,primary_outcome_timeframe,69.57142857142857,17,2,15,0,True,"Inclusion Criteria:
+
+* Male or female aged greater than or equal to 18 years at the time of signing informed consent.
+* BMI greater than or equal to 30.0 kg/m\^2
+* Prediabetes defined as at least one of the following:
+
+  * HbA1c between 6.0 and 6.4 percent (42 and 47 mmol/mol) (both inclusive) as measured by central laboratory at screening.
+  * FPG between 5.5 and 6.9 mmol/L (99 and 125 mg/dL) (both inclusive) as measured by central laboratory at screening.
+
+Exclusion Criteria:
+
+* History of type 1 or type 2 diabetes.
+* Treatment with glucose-lowering agent(s) within 90 days before screening.
+* HbA1c greater than or equal to 6.5 percent (greater than or equal to 48 mmol/mol) as measured by central laboratory at screening.
+* FPG greater than or equal to 7.0mmol/L (126 mg/dL) as measured by central laboratory at screening.
+
+A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records.
+
+* Treatment with any medication for the indication of obesity within the past 90 days before screening.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT05035095,semaglutide,OASIS 1,Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in People Who Are Overweight or Living With Obesity (OASIS 1),COMPLETED,2021-09-13,2021.0,PHASE3,667,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Obesity;Overweight,Oral semaglutide;Placebo (semaglutide),False,False,68.0,primary_outcome_timeframe,79.57142857142857,29,2,27,0,True,"Inclusion Criteria:
+
+* Male or female, age greater than or equal to 18 years at the time of signing informed consent
+* Body mass index (BMI):
+
+greater than or equal to 27.0 kg/m\^2 with the presence of at least one of the following weight-related complications (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease OR greater than or equal to 30.0 kg/m\^2
+
+* History of at least one self-reported unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* HbA1c greater than or equal to 6.5% (48 mmol/mol) as measured by the central laboratory at screening
+* A self-reported change in body weight greater than 5 kg (11 lbs) within 90 days before screening irrespective of medical records",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT05064735,semaglutide,,Research Study Looking at How Well Semaglutide Works in People Suffering From Obesity and Knee Osteoarthritis,COMPLETED,2021-10-01,2021.0,PHASE3,407,ACTUAL,INDUSTRY,Novo Nordisk A/S,,,CHILD;ADULT;OLDER_ADULT,True,eligibility_text/stdAges (minimumAge blank),,True,False,True,True,condition,Obesity,semaglutide 2.4 mg;semaglutide 2.4 mg (placebo),False,False,68.0,primary_outcome_timeframe,94.42857142857144,25,2,23,0,True,"Inclusion Criteria:
+
+* Male or female, age above or equal to 18 years at the time of signing informed consent
+* Body Mass Index (BMI) equal to or greater than 30.0 kg/m\^2
+* Clinical diagnosis of knee OA (American College of Rheumatology (ACR) criteria) with moderate radiographic changes (Kellgren-Lawrence (KL) grades 2 or 3 as per central reading) in target knee. Target knee joint is defined as most symptomatic knee at screening. If pain in knees are equal target knee joint will be in the most dominant leg.
+* Pain due to knee OA
+
+Exclusion Criteria:
+
+* Joint replacement in target knee
+* Arthroscopy or injections into target knee within last 3 months prior to enrolment
+* Any other joint disease in the target knee",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT05132088,semaglutide,OASIS 2,Research Study to Investigate How Well Semaglutide Tablets Taken Once Daily Work in East Asian People Who Are Overweight or Living With Obesity,COMPLETED,2021-11-16,2021.0,PHASE3,201,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Overweight and Obesity,semaglutide 50 mg;placebo (semaglutide),False,False,68.0,primary_outcome_timeframe,86.0,22,2,20,0,True,"Inclusion criteria:
+
+Participants are eligible to be included in the study only if all the following criteria apply:
+
+* Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study, including activities to determine suitability for the study.
+* Male or female, age above or equal to 18 years at the time of signing informed consent
+* Body mass index (BMI) of greater than or equal to 27.0 kg/m\^2 with greater than or equal to 2 weight related comorbidities (treated or untreated) according to the JASSO guideline or BMI greater than or equal to 35.0 kg/m\^2 with greater than or equal to1 weight related comorbidity (treated or untreated) according to the JASSO guideline. At least one comorbidity should be hypertension, dyslipidaemia or type 2 diabetes (T2D)
+* History of at least one self-reported unsuccessful dietary effort to lose body weight
+
+For participants with T2D at screening the following inclusion criteria apply in addition to criteria 1-4:
+
+* Diagnosed with T2D greater than or equal to 180 days prior to screening
+* Treated with either diet and exercise alone or stable treatment (same drug(s), dose and dosing frequency) for at least 60 days prior to the day of screening with up to 3 oral antidiabetic drugs (OADs) alone or in any combination (metformin, α-glucosidase (AGI), sulphonylureas (SU), glinides, SGLT2i (sodium-glucose co-transporter 2 inhibitor) or thiazolidinediones)
+* HbA1c 7.0-10.0% (53-86 mmol/mol) (both inclusive) as measured by central laboratory at screening
+
+Exclusion criteria:
+
+Participants without T2D only:
+
+* HbA1c greater than or equal to 6.5% (48 mmol/mol) as measured by the central laboratory at screening
+* History of type 1 or type 2 diabetes
+* Treatment with glucose-lowering agent(s) within 90 days prior to screening
+* Renal impairment measured as estimated Glomerular Filtration Rate (eGFR) value of eGFR brlow 15 ml/min/1.73 m\^2 according to Chronic Ki",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,True
+NCT05173714,semaglutide,,"Sit Less, Interact and Move More (SLIMM) 2 Study",RECRUITING,2021-12-01,2021.0,PHASE2,156,ESTIMATED,OTHER,Srinvasan Beddhu,20.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Chronic Kidney Diseases;Obesity,SLIMM;Standard Resistance Training;Guided Resistance Training;Placebo;Semaglutide,False,True,52.176,primary_outcome_timeframe,265.1428571428572,11,1,4,6,False,"Inclusion Criteria:
+
+* Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) Glomerular Filtration Rate (eGFR) 20 to \<60 mL/min/1.73m\^2
+* Able to perform resistance training
+* Access to compatible ""smartphone"" or device (i.e., Android, Kindle or Apple with internet connectivity or mobile network), desktop or laptop
+
+Exclusion Criteria:
+
+* Type 1 Diabetes
+* History of gastroparesis or paralytic ileus
+* At baseline, if sedentary time is 25 min/hr or less, measured by accelerometer
+* Potential contraindications to semaglutide such as a history of pancreatitis, and a family or personal history of multiple endocrine neoplasia type 2 or familial medullary thyroid carcinoma.
+* Previous bariatric surgery
+* Medical condition likely to limit survival to less than 1 year
+* Anticipated start of dialysis or kidney transplantation within 6 months
+* Any factors judged by the investigator or study team to likely limit adherence to interventions
+* Vulnerable populations- pregnant or incarcerated
+* Enrolled in interventional trials using drugs or devices
+* Not able to undergo informed consent
+* Recent hospitalizations or major interventional procedures done within the past 60 days
+* Known or suspected hypersensitivity to tegaderm
+* Use of any GLP-1 receptor agonist within 30 days prior to screening
+* Presently classified as being in New York Heart Association (NYHA) Class IV Heart Failure
+* Daytime use of supplemental oxygen (i.e., prescribed a stationary or portable oxygen system)
+* Presence of metastatic cancer
+* Current use of mobility aid(s)
+* Living in the same household of a participant already enrolled in the study",False,True,False,semaglutide,False,False,False,False,False,False,False,False,True,True,False,True,False,True,False,True,False,True,True,True,False
+NCT05412004,tirzepatide,SURMOUNT-OSA,Obstructive Sleep Apnea Master Protocol GPIF: A Study of Tirzepatide (LY3298176) in Participants With Obstructive Sleep Apnea,COMPLETED,2022-06-21,2022.0,PHASE3,469,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,False,True,condition,Obstructive Sleep Apnea;Obesity,Tirzepatide;Placebo,False,False,52.0,primary_outcome_timeframe,90.0,9,1,8,0,True,"Inclusion Criteria:
+
+For GPI1 Participants:
+
+\- Participants who are unable or unwilling to use PAP therapy. Participants must not have used PAP for at least 4 weeks prior to screening.
+
+For GPI2 Participants:
+
+\- Have been on PAP therapy for at least 3 consecutive months prior to screening and plan to continue PAP therapy during the study
+
+For Both GPI1 and GPI2 Participants:
+
+* Have an AHI ≥15 on PSG as part of the trial at screening
+* Have a body mass index (BMI) ≥30 kilogram/square meter (kg/m²)
+* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+For GPI2 Participants:
+
+* Have personal or job-related responsibilities, or in the opinion of the investigator have any situation, that would make it unsafe to stop PAP therapy for 7 days prior to PSG testing during the course of the study
+* Are unwilling to stop PAP therapy for 7 days prior to polysomnography (PSG) testing during the course of the study
+
+For GPI1 and GPI2 Participants:
+
+* Female participants must not be pregnant, intending to be pregnant, breastfeeding, or intending to breastfeed.
+* Have type 1 diabetes mellitus (T1DM) or type 2 diabetes mellitus (T2DM), history of ketoacidosis, or hyperosmolar state/coma.
+* Have HbA1c ≥ 6.5% (≥ 48 mmol/mol) at baseline
+* Any previous or planned surgery for sleep apnea or major ear, nose or throat surgery, including tonsillectomy and adenoidectomy that still may affect breathing at time of baseline
+* Have significant craniofacial abnormalities that may affect breathing at baseline
+* Have diagnosis of Central or Mixed Sleep Apnea with % of mixed or central apneas/hypopneas ≥50%, or diagnosis of Cheyne Stokes Respiration
+* Diagnosis of Obesity Hypoventilation Syndrome or daytime hypercapnia.
+* Active device treatment of OSA other than PAP therapy (for example, dental appliance), or other treatment, that in the opinion of the investigator, may interfere with study outcomes, unless willing to stop treatment at ",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT05556512,tirzepatide,SURMOUNT-MMO,A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity,ACTIVE_NOT_RECRUITING,2022-10-11,2022.0,PHASE3,15374,ACTUAL,INDUSTRY,Eli Lilly and Company,40.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,Obesity;Overweight,Tirzepatide;Placebo,False,False,260.9,primary_outcome_timeframe,259.42857142857144,19,1,18,0,False,"Inclusion Criteria:
+
+* Have a body mass index (BMI) ≥27.0 kilogram/square meter (kg/m ²)
+* Are either
+
+  * individuals ≥40 years of age with established cardiovascular disease (CVD).
+
+    * CVD is defined as meeting at least one of the following:
+
+      * Coronary artery disease
+      * Cerebrovascular disease
+    * Peripheral arterial disease OR
+    * individuals without established CVD but have the presence of cardiovascular (CV) risk factors (primary prevention)
+    * women 55-69 years of age or men 50-64 years of age with at least 3 risk factors like tobacco use, dyslipidemia, hypertension at screening, or
+
+      * women ≥70 years of age or men, ≥65 years of age with at least 2 risk factors at screening.
+
+Exclusion Criteria:
+
+* Have type 1 diabetes (T1D) or (T2D), history of ketoacidosis, or hyperosmolar state/coma
+* Have laboratory evidence diagnostic of diabetes mellitus at screening of HbA1c ≥6.5% (≥48 millimole/mole (mmol/mol) or fasting glucose (FG) ≥126 milligram/deciliter (≥7.0 millimole/liter (mmol/L).
+* Any one of the following CV conditions within 90 days prior to screening
+
+  * MI
+  * acute coronary syndrome
+  * stroke
+  * coronary or peripheral arterial revascularization procedure, which may also include carotid artery revascularization, or
+  * acute decompensated heart failure
+* Have a known clinically significant gastric emptying abnormality such as severe gastroparesis or gastric outlet obstruction or have undergone or currently planning any gastric bypass (metabolic) surgery or restrictive bariatric surgery. Note: Liposuction or abdominoplasty are not considered as gastric bypass procedures.
+* Have a history of chronic or acute pancreatitis
+* Have a family or personal history of medullary thyroid carcinoma or multiple endocrine neoplasia syndrome type 2.
+* Have acute or chronic hepatitis, or clinical signs or symptoms of any other liver disease, or have elevated liver enzyme measurements, determined by the central laboratory at screening
+* Have a",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT05564117,semaglutide,OASIS 4,Research Study Looking at How Well Semaglutide Tablets Taken Once Daily Work in People Who Have a Body Weight Above the Healthy Range,COMPLETED,2022-10-11,2022.0,PHASE3,307,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Overweight;Obesity,Semaglutide;Placebo semaglutide,False,False,64.0,primary_outcome_timeframe,79.28571428571429,27,2,25,0,True,"Inclusion Criteria:
+
+* Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study, including activities to determine suitability for the study
+* Male or female, age greater than or equal to 18 years at the time of signing informed consent
+* Body mass index (BMI) of
+* Greater than or equal to 27.0 kg/m\^2 with the presence of at least one of the following weight-related complications (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular (CV) disease OR
+* Greater than or equal to 30.0 kg/m\^2
+* History of at least one self-reported unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* A self-reported change in body weight greater than 5 kg (11 pound \[lbs\]) within 90 days before screening irrespective of medical records
+* HbA1c greater than or equal to 6.5 percent (48 mmol/mol) as measured by the central laboratory at screening",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT05567796,semaglutide,REDEFINE 1,A Research Study to See How Well CagriSema Helps People With Excess Body Weight Lose Weight,COMPLETED,2022-11-01,2022.0,PHASE3,3417,ACTUAL,INDUSTRY,Novo Nordisk A/S,,,CHILD;ADULT;OLDER_ADULT,True,eligibility_text/stdAges (minimumAge blank),,True,False,False,True,condition,Obesity,Cagrilintide;Semaglutide;Placebo cagrilintide;Placebo semaglutide,False,False,68.0,primary_outcome_timeframe,104.14285714285714,67,2,65,0,False,"Inclusion Criteria:
+
+* Male or female
+* Age above or equal to 18 years at the time of signing informed consent
+* Body mass index (BMI) greater than or equal to 30.0 kilograms per square meter (kg/m\^2) or b) BMI greater than or equal to 27.0 kg/m\^2 with the presence of at least one weight-related comorbidity including, but not limited to hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease
+
+Exclusion Criteria:
+
+\- Glycaemia related: a) Glycated Haemoglobin (HbA1c) greater than or equal to 6.5 percent (48 millimoles per mole \[mmol/mol\]) as measured by the central laboratory at screening b) History of type 1 or type 2 diabetes mellitus",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,False,True
+NCT05087342,semaglutide,LSS,Latino Semaglutide Study,COMPLETED,2022-12-13,2022.0,PHASE3,119,ACTUAL,OTHER,Loma Linda University,18.0,75.0,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,False,True,condition,"Obesity;Obesity; Drug;Overweight or Obesity;Weight Loss;Weight Loss Trajectory;Weight, Body",Semaglutide 2.4mg;Placebo,False,False,76.14285714285714,start_to_primary_completion,76.14285714285714,2,1,1,0,False,"Inclusion Criteria:
+
+* Self-identify as being of Hispanic/Latino ethnicity
+* BMI \>30
+* Age 18-75 years old
+* Able to provide informed consent before any trial related activities
+
+Exclusion Criteria:
+
+* Current cancer treatment
+* Diabetes, Type 1 or Type 2
+* Eating disorders
+* Medication use targeting the GPL-1 system
+* In the last 30 days, attempted to lose weight by lifestyle modification alone or with the use of anti-obesity medications resulting in more than 5 pounds of weight loss.
+* History of bariatric surgery
+* Use of obesogenic medications (including but not limited to steroids, haloperidol, clozapine, risperidone, olanzapine, amitriptyline, imipramine, paroxetine, and lithium) which cannot be substituted or stopped.
+* Pregnant or planning to become pregnant in the next 8 months
+* Genetic disorders and/or physical or mental handicaps that would limit participation in the study and/or the intensive lifestyle intervention.
+* Any contraindication to semaglutide 2.4 mg including personal or family history of medullary thyroid carcinoma or Multiple Endocrine Neoplasia Syndrome Type 2, hypersensitivity to semaglutide 2.4 mg or any product components.
+* Any known or suspected allergy to semaglutide 2.4 mg or related products
+* Previous participation in this trial, either initial screening or group randomization",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT05646706,semaglutide,STEP UP,"A Research Study to See How Semaglutide Helps People With Excess Weight, Lose Weight (STEP UP)",COMPLETED,2023-01-04,2023.0,PHASE3,1407,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Obesity,Semaglutide;Semaglutide;Placebo,False,False,72.0,primary_outcome_timeframe,95.0,46,2,44,0,True,"Inclusion Criteria:
+
+* Male or female.
+* Age above or equal to 18 years at the time of signing informed consent.
+* Body mass index (BMI) greater than or equal to 30.0 kilogram per square meter (kg/m\^2).
+* History of at least one self-reported unsuccessful dietary effort to lose body weight.
+
+Exclusion Criteria:
+
+* HbA1c greater than or equal to 48 millimoles per mole (mmol/mol) (6.5 percent) as measured by the central laboratory at screening.
+* History of type 1 or type 2 diabetes.
+* Treatment with glucose-lowering agent(s) within 90 days before screening.
+* A self-reported change in body weight greater than 5 kilograms (kg) (11 pounds) within 90 days before screening irrespective of medical records.
+* Personal or first-degree relative(s) history of multiple endocrine neoplasia type 2 or medullary thyroid carcinoma.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,False
+NCT05649137,semaglutide,,A Research Study to See How Semaglutide Helps People With Excess Weight and Type 2 Diabetes Lose Weight,COMPLETED,2023-01-04,2023.0,PHASE3,512,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,"Obesity;Diabetes Mellitus, Type 2",Semaglutide;Semaglutide;Placebo,False,False,72.0,primary_outcome_timeframe,94.71428571428572,36,2,34,0,True,"Inclusion Criteria:
+
+* Male or female.
+* Age above or equal to 18 years at the time of signing informed consent.
+* BMI greater than or equal to 30.0 kilograms per square meter (kg/m\^2).
+* Diagnosed with type 2 diabetes (T2D) greater than or equal to 180 days prior to the day of screening.
+* History of at least one self-reported unsuccessful dietary effort to lose body weight.
+* HbA1c 7.0-10.0 percent (53-86 millimoles per mole \[mmol/mol\]) (both inclusive) as measured by central laboratory at screening.
+
+Exclusion Criteria:
+
+* A self-reported change in body weight greater than 5 kilograms (kg) (11 pounds \[lbs\]) within 90 days before screening irrespective of medical records.
+* Personal or first-degree relative(s) history of multiple endocrine neoplasia type 2 or medullary thyroid carcinoma.
+* Renal impairment with estimated Glomerular Filtration Rate (eGFR) less than 30 milliliters per minute per 1.73 square meter (30 mL/min/1.73 m\^2) (less than 45 mL/min/1.73 m\^2 in participants treated with Sodium-glucose Cotransporter-2 \[SGLT2i\]) according to Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) creatinine equation as defined by Kidney Disease: Improving Global Outcomes (KDIGO) 2012 by the central laboratory at screening.
+* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within 90 days before screening or in the period between screening and randomization. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT05394519,semaglutide,REDEFINE 2,A Research Study to See How Well CagriSema Helps People With Type 2 Diabetes and Excess Body Weight Lose Weight,COMPLETED,2023-02-01,2023.0,PHASE3,1200,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Overweight;Obesity;Type 2 Diabetes Mellitus,Cagrilintide;Semaglutide;Placebo cagrilintide;Placebo semaglutide,False,False,68.0,primary_outcome_timeframe,103.85714285714286,36,2,34,0,False,"Inclusion Criteria:
+
+* Male or female
+* Age above or equal to 18 years at the time of signing informed consent
+* BMI greather than or equal to 27.0 kg/m\^2
+* Diagnosed with type 2 diabetes mellitus greater than or equal to 180 days before screening
+* Treatment with either lifestyle intervention, or treatment with 1-3 marketed oral antidiabetic drugs (OAD)s (metformin, α-glucosidase inhibitors (AGI), glinides, sodium-glucose co-transporter 2 inhibitor (SGLT2i), thiazolidinediones, or sulphonylureas (SU)s as a single agent or in combination) according to local label
+* Treatment with oral antidiabetic drugs should be stable (same drug(s), dose and dosing frequency) for at least 90 days before screening
+* HbA1c 7%-10% (53-86 mmol/mol) (both inclusive) as measured by the central laboratory at screening
+
+Exclusion Criteria:
+
+* Clinically significant or severe hypoglycaemia within 6 months before screening or history of hypoglycaemia unawareness
+* Renal impairment with estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m\^2, as measured by the central laboratory at screening
+* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed within 90 days before screening or in the period between screening and randomisation. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT05536804,tirzepatide,TREASURE-CKD,A Study of Tirzepatide (LY3298176) in Participants With Overweight or Obesity and Chronic Kidney Disease With or Without Type 2 Diabetes,COMPLETED,2023-02-08,2023.0,PHASE2,134,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,Overweight;Obesity;Chronic Kidney Disease;Type 2 Diabetes;T2D,Tirzepatide;Placebo,False,True,52.0,primary_outcome_timeframe,177.71428571428572,9,1,8,0,False,"Inclusion Criteria:
+
+All participants with or without diabetes:
+
+* Have a Body Mass Index (BMI) ≥27 kilogram/square meter (kg/m²) at screening
+* Diagnosed with chronic kidney disease (CKD)
+* Has an estimated glomerular filtration rate (eGFR) ≥25 to ≤60 ml/min/1.73 m² or eGFR ≥25 to ≤75 ml/min/1.73 m² if urine albumin-to-creatinine ratio (UACR) \>30 milligram/gram (mg/g)
+* Have been receiving an angiotensin-converting enzyme (ACE) or angiotensin II receptor blockers (ARB) that is considered the maximal appropriate dose by the investigator for treatment of chronic kidney disease or hypertension (unless the participant has low blood pressure or hypotension)
+
+Participants without diabetes:
+
+* Have Hemoglobin A1c (HbA1c) \<6.5% at screening
+
+Participants with Type 2 diabetes:
+
+* Have been diagnosed at least 180 days prior to screening
+* Have HbA1c ≤9.5% at screening
+
+Exclusion Criteria:
+
+All participants:
+
+* Have a self-reported change in body weight \>5 kilogram (kg) within 90 days prior to screening.
+* Have a prior or planned surgical treatment for obesity
+* Have or plan to have endoscopic and/or device-based therapy for obesity or have had device removal within the last 180 days
+* Have eGFR \<25 mL/min/1.73m² calculated by using creatinine-based chronic kidney disease epidemiology collaboration (CKD-EPI) equations, as determined by central laboratory at screening.
+* Have a history of unstable or rapidly progressing renal disease according to investigator judgment
+* Have a known clinically significant gastric emptying abnormality (for example, severe diabetic gastroparesis or gastric outlet obstruction) or chronically take drugs that directly affect GI motility)
+* Have had a history of chronic or acute pancreatitis
+
+Participants with T2D:
+
+* Have history of proliferative diabetic retinopathy or diabetic macular edema or non-proliferative diabetic retinopathy that requires acute treatment.
+* Have been diagnosed with type 1 diabetes (T1D) or have history of ketoacidosis ",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT05813925,semaglutide,,A Research Study to See How Well CagriSema Helps People in East Asia With Excess Body Weight Lose Weight,COMPLETED,2023-04-03,2023.0,PHASE3,331,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Obesity or Overweight,Cagrilintide;Semaglutide;Placebo Semaglutide,False,False,68.0,primary_outcome_timeframe,93.57142857142856,26,1,25,0,False,"Inclusion Criteria:
+
+* Male or female
+* Age greater than to or equal 18 years at the time of signing informed consent
+* a) Body mass index (BMI) greater than or equal to 27.0 kilograms per square meter (kg/m\^2) with greater than or equal to 2 obesity-related complications or b) BMI greater than or equal to 35.0 kg/m\^2 with greater than or equal to 1 obesity-related complication. At least one complication should be hypertension, dyslipidaemia or T2D
+
+Diabetes-related for participant with T2D
+
+* Diagnosed with T2D greater than or equal to 180 days before screening
+* HbA1c 7.0-10.0 percent (53-86 millimoles per mole \[mmol/mol\]) (both inclusive) as measured by central laboratory at screening
+* Treatment with either lifestyle intervention, or treatment with 1-3 marketed oral antidiabetic drugs (OAD)s (metformin, α-glucosidase inhibitors \[AGI\], glinides, sodium-glucose cotransporter 2 inhibitor \[SGLT2i\]), thiazolidinediones, or sulphonylureas \[SU\] as a single agent or in combination) according to local label
+* Treatment with oral antidiabetic drugs should be stable (same drug(s), dose and dosing frequency) for at least 90 days before screening
+
+Exclusion Criteria:
+
+Obesity-related
+
+\- Treatment with any medication prescribed for the indication of obesity or weight management within 90 days before screening
+
+Glycaemia-related for participant without T2D
+
+* HbA1c greater than or equal to 6.5 percent (48 mmol/mol) as measured by the central laboratory at screening
+* History of type 1 or type 2 diabetes
+
+Diabetes-related for participant with T2D
+
+* Renal impairment with estimated glomerular filtration rate (eGFR) lesser than 30 milli liter per min/1.73 meter square (mL/min/1.73 m\^2) as measured by central laboratory at screening
+* Clinically significant or severe hypoglycaemia within 6 months of screening or history of hypoglycaemia unawareness
+* Uncontrolled and potentially unstable diabetic retinopathy or maculopathy. Verified by a fundus examination performed wi",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,True
+NCT05822830,semaglutide,SURMOUNT-5,A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight With Weight Related Comorbidities,COMPLETED,2023-04-21,2023.0,PHASE3,751,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity;Overweight,Tirzepatide;Semaglutide,False,False,72.0,primary_outcome_timeframe,81.71428571428571,9,1,8,0,True,"Inclusion Criteria:
+
+* Have a body mass index (BMI) of ≥30 kilogram per square meter (kg/m²) or ≥27 kg/m² and previously diagnosed with at least one of the following weight related comorbidities: hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease
+* Have a history of at least 1 unsuccessful dietary effort to lose body weight
+
+Exclusion Criteria:
+
+* Diabetes mellitus
+* Change in body weight greater than 5 kg within 3 months prior to starting study
+* Obesity induced by other endocrinologic disorders or monogenetic or syndromic forms of obesity
+* History of pancreatitis
+* Family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)
+* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years",True,True,True,both,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06005012,semaglutide,SAMARA,Semaglutide Treatment in the Real-world for Fibrosis Due to NAFLD in Obesity and T2DM,ACTIVE_NOT_RECRUITING,2023-07-25,2023.0,PHASE2,120,ESTIMATED,OTHER,"University of California, San Diego",40.0,79.0,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,"Fibrosis, Liver;Type 2 Diabetes Mellitus in Obese;Non-Alcoholic Fatty Liver Disease",Semaglutide;Placebo,False,False,52.0,primary_outcome_timeframe,179.28571428571428,4,1,3,0,False,"Inclusion criteria:
+
+1. Adult, age ≥ 40 and \< 80 years
+2. Participant must meet at least one of following sets of conditions:
+
+   1. BMI ≥ 27 kg/m² OR
+   2. BMI ≥ 25 kg/m² AND presence of i) pre-diabetes (HbA1C ≥ 5.7) or ii) type 2 diabetes mellitus (T2DM), as defined by the American Diabetes Association (ADA) clinical practice recommendations.
+
+   The ADA definition of T2DM is applicable if one of the following criteria is met:
+   * Presence of diabetes symptoms (polyuria, polydipsia, polyphagia, increased fatigue, weight loss, blurred vision) and casual plasma glucose ≥ 200 mg/dL (11.1 mmol/L)
+   * Fasting plasma glucose (FPG) ≥ 126 mg/dl (7.0 mmol/L)
+   * Plasma glucose ≥ 200 mg/dL (11.1 mmol/L) during a 75-g oral glucose tolerance test (OGTT)⁶⁸. If any of the above test results occur, testing should be repeated on a different day to confirm the diagnosis.
+
+   OR
+
+   • Hemoglobin A1C (HbA1C) ≥ 6.5% ⁶⁹.
+3. FAST score ≥ 0.5 and VCTE ≥ 8.0 kPa; FAST score threshold based on data from MAESTRO-NASH trial⁴²; VCTE cutpoint based on AASLD guidelines for identification of patients with significant fibrosis risk.
+4. Participants without a VCTE assessment in their medical record may qualify for the study if they have a FIB-4 ≥ 1.0, which is a cutpoint based on observations of patients with T2DM in Ajmera et al³⁰, and VCTE ≥ 8.0 kPa.
+5. The subject is fully informed and willing and able to perform all the procedures specified in the protocol and has signed a written informed consent to participate
+
+Exclusion criteria:
+
+1. Presence of regular and/or excessive use of alcohol, defined as \> 30 g/day for males and \> 20 g/day for females, for a period longer than 2 years at any time in the last 10 years
+2. Evidence of cirrhosis or previously known cirrhosis, based on the results from previous liver biopsy or history of portal hypertension presented by ascites, hepatic encephalopathy or varices
+3. VCTE ≥ 20 kPa
+4. Platelet count ≤ 140,000 per Ml
+5. Albumin \< 3.6 g/dL
+6. INR \> ",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06047548,tirzepatide,,A Study of LY3298176 (Tirzepatide) For the Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight With Weight-Related Comorbidities,COMPLETED,2023-09-20,2023.0,PHASE3,441,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Overweight;Obesity,Tirzepatide;Placebo,False,False,112.0,primary_outcome_timeframe,121.85714285714286,8,1,7,0,False,"Inclusion Criteria:
+
+* Have a Body Mass Index (BMI) of ≥30 kilogram/square meter (kg/m²) or ≥27 kg/m² and previously diagnosed with at least 1 of the following weight related comorbidities:
+
+  * Hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease
+* Have a history of at least 1 self-reported unsuccessful dietary effort to lose body weight (BW)
+
+Exclusion Criteria:
+
+* Have Type 1 Diabetes (T1D) or Type 2 Diabetes (T2D), a history of ketoacidosis, or hyperosmolar state or coma.
+* Have a self-reported change in BW\>5 kilogram (kg) within 3 months prior to screening
+* Have a prior or planned surgical treatment for obesity, excluding liposuction or abdominoplasty if performed \>1 year prior to screening.
+* Have a history of chronic or acute pancreatitis
+* Have any of the following cardiovascular conditions within 3 months prior to week 0.
+
+  * Acute myocardial infarction, cerebrovascular accident (stroke), unstable angina, and hospitalization due to congestive heart failure (CHF)
+  * family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2)
+* History of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder within the last 2 years
+* Any lifetime history of a suicide attempt",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06131437,semaglutide,,A Research Study to See How Well CagriSema Compared to Tirzepatide Helps People With Obesity Lose Weight,COMPLETED,2023-11-27,2023.0,PHASE3,809,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity,Cagrilintide;Semaglutide;Tirzepatide,False,False,84.0,primary_outcome_timeframe,106.0,15,1,14,0,False,"Inclusion Criteria:
+
+* Male or female
+* Age 18 years or above at the time of signing the informed consent
+* Body mass index (BMI) of ≥ 30.0 kilogram per square meter (kg/m\^2)
+
+Exclusion Criteria:
+
+* Glycated haemoglobin (HbA1c) ≥ 6.5 % (48 millimoles per mole \[mmol/mol\]) as measured by the central laboratory at screening
+* History of type 1 or type 2 diabetes mellitus",True,True,True,both,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06299098,semaglutide,COURAGE,"A Study to Test if Trevogrumab or Trevogrumab With Garetosmab When Taken With Semaglutide is Safe and How Well They Work in Adult Patients With Obesity for Weight Loss, Fat Loss, and Lean Mass Preservation",COMPLETED,2024-03-13,2024.0,PHASE2,1005,ACTUAL,INDUSTRY,Regeneron Pharmaceuticals,18.0,80.0,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity,Trevogrumab-Part A;Trevogrumab-Part B and Part C;Garetosmab;Semaglutide;Matching Placebo-Part A;Matching Placebo-Trevogrumab;Matching Placebo-Garetosmab,False,False,52.0,primary_outcome_timeframe,117.85714285714286,29,8,21,0,False,"Key Inclusion Criteria
+
+Part A
+
+1. Male or female participants age ≥18 to ≤55 years of age at the time of screening
+2. BMI ≥18 and ≤32 kg/m2, at the screening visit
+
+   Part B and Part C
+3. Male or female participants ≥18 to ≤80 years of age at the time of screening
+4. BMI ≥30 kg/m2, at the screening visit
+5. History of 1 or more self-reported unsuccessful dietary attempts to lose weight
+
+Key Exclusion Criteria
+
+1. History of diabetes (Type 2 or Type 1). History of gestational diabetes is permitted
+2. Previous bariatric surgery or planned bariatric surgery
+3. History of hypertrophic cardiomyopathy
+4. Abnormal electrocardiogram (ECG) findings at screening that meet Cornell voltage criteria for left ventricular hypertrophy
+5. Any malignancy in the past 5 years prior to screening (except for nonmelanoma skin cancer that has been resected with no evidence of metastatic disease for 3 years prior to screening)
+6. History of poorly controlled hypertension, as defined in the protocol
+7. Have a history of any other condition (such as known drug abuse, alcohol abuse, diagnosed eating disorder, or a severe mental illness) that, in the opinion of the investigator, may preclude the participant from following and completing the protocol
+8. Have history of use of marijuana/tetrahydrocannabinol (THC) within 90 days prior to Visit 1 of enrollment and are unwilling to abstain from marijuana/THC use during the trial
+9. Has a history of any neuromuscular disorder (eg, multiple sclerosis, myasthenia gravis, myopathy, peripheral neuropathy, etc)
+
+Note: Other protocol-defined Inclusion/ Exclusion Criteria apply",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,False
+NCT06423599,semaglutide,FIT-HF,Effect of Weight Loss on Physical and Cardiac Performance in People With Obesity and Heart Failure,RECRUITING,2024-04-30,2024.0,PHASE2;PHASE3,100,ESTIMATED,OTHER,"Jens D Hove, MD,PHD",18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Heart Failure With Reduced Ejection Fraction;Obesity;Weight Loss;Chronic Heart Failure,Semaglutide Injectable Product;Calorie-restricted diet,True,False,52.0,primary_outcome_timeframe,191.28571428571428,17,1,4,12,False,"Inclusion Criteria:
+
+* Male or female, age ≥ 18 years at the time of signing informed consent
+* Body mass index (BMI) ≥ 30 kg/m2
+* Heart failure with New York Heart Association (NYHA)-class 1-3 and reduced ejection fraction (EF≤40%) established by either:
+
+  1. echocardiography AND/OR
+  2. cardiac magnetic resonance
+* On stable optimal medical heart failure therapy for at least 4 weeks
+
+Exclusion Criteria:
+
+1. Cardiovascular-related:
+
+   * Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 6 months prior to the day of screening
+   * Planned coronary, carotid or peripheral artery revascularisation known on the day of screening
+   * Transient heart failure related to reversible mechanisms like tachycardia, sepsis, etc.
+2. Glycaemia-related:
+
+   * Type 1 diabetes
+   * Treatment with any Glucagon-Like Peptide-1 (GLP-1) agonists within 90 days prior to the day of screening
+   * Type 2 diabetes requiring other pharmacotherapy than metformin and Sodium-glucose Cotransporter-2 (SGLT2) Inhibitors
+3. General safety:
+
+   * Pregnancy or planned pregnancy
+   * History or presence of chronic pancreatitis
+   * Presence of acute pancreatitis within the past 180 days prior to the day of screening
+   * Kidney disease with eGFR \< 35ml/min
+   * Presence or history of malignant neoplasms within the past 5 years prior to the day of screening (Basal and squamous cell skin cancer and any carcinoma in-situ are allowed)
+   * Known or suspected hypersensitivity to trial product(s) or related products",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,True,True,False,False,False,True,False,False,True,True,True,False
+NCT06388187,semaglutide,,A Research Study to See How Well Different Doses of CagriSema Help People With Excess Body Weight Lose Weight,COMPLETED,2024-06-24,2024.0,PHASE3,300,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,False,True,condition,Obesity,Cagrilintide;Semaglutide;Placebo,False,False,68.0,primary_outcome_timeframe,95.28571428571428,15,2,13,0,False,"Inclusion Criteria:
+
+* Male or female
+* Age above or equal to 18 years at the time of signing informed consent
+
+  1. Body Mass index (BMI) greater than or equal to (≥) 30.0 kilogram per meter square (kg/m\^2) or
+  2. BMI ≥27.0 kg/m2 with the presence of at least one obesity related complication including, but not limited to hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease
+
+Exclusion Criteria:
+
+* Glycated haemoglobin (HbA1c) ≥6.5% (48 millimoles per mole \[mmol/mol\]) as measured by the central laboratory at screening
+* History of type 1 or type 2 diabetes",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06662383,tirzepatide,TRIUMPH-5,A Study of Retatrutide (LY3437943) Compared to Tirzepatide (LY3298176) in Adults Who Have Obesity,ACTIVE_NOT_RECRUITING,2024-11-01,2024.0,PHASE3,863,ACTUAL,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Obesity,Retatrutide;Tirzepatide,False,False,80.0,primary_outcome_timeframe,106.0,10,1,9,0,False,"Inclusion Criteria:
+
+* Have obesity and a history of at least one self-reported unsuccessful dietary effort to reduce body weight.
+
+Exclusion Criteria:
+
+* Have a self-reported change in body weight \>5 kilograms (kg) (11 pounds) within 90 days before screening.
+* Have a prior or planned surgical treatment for obesity.
+* Have a prior or planned endoscopic procedure and/or device-based therapy for obesity.
+* Have taken weight loss drugs, including over-the-counter medications, within 90 days prior to screening.
+* Have a family or personal history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia syndrome type 2 (MEN-2).
+* Have had within the past 90 days before screening:
+
+  * acute myocardial infarction
+  * cerebrovascular accident (stroke)
+  * coronary revascularization
+  * hospitalization for unstable angina, or
+  * hospitalization due to congestive heart failure.
+* Have New York Heart Association Functional Classification Class IV congestive heart failure.
+* Have a history of chronic or acute pancreatitis.",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT06918405,tirzepatide,,Efficacy and Safety of Tirzepatide for Weight Management,ACTIVE_NOT_RECRUITING,2025-01-01,2025.0,PHASE3,440,ESTIMATED,OTHER,Chittagong Medical College,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Obesity and Obesity-related Medical Conditions,Tirzepatide,False,False,52.0,primary_outcome_timeframe,77.85714285714286,12,1,11,0,False,"Inclusion Criteria
+
+Common inclusion criteria for both diabetic and non-diabetic individuals:
+
+* Informed consent will be obtained before any trial-related activities.
+* Male or female, aged ≥18 years at the time of signing the informed consent form.
+* Have a history of at least one self-reported unsuccessful dietary effort to lose body weight.
+* Body mass index (BMI):
+* ≥30 kg/m² with or without any weight-related comorbidities or
+* ≥25-29.9 kg/m² with the presence of at least one of the following weight-related comorbidities (treated or untreated):
+* Hypertension (systolic BP ≥140 mmHg and/or diastolic BP ≥90 mmHg or currently taking antihypertensive medication).
+* Dyslipidemia (treated or with low-density lipoprotein (LDL) ≥160 mg/dL (4.1 mmol/L) or triglycerides ≥150 mg/dL (1.7 mmol/L), or high-density lipoprotein (HDL) \<40 mg/dL (1.0 mmol/L) for men or HDL \<50 mg/dL (1.3 mmol/L) for women).
+* Obstructive sleep apnea.
+* Cardiovascular disease (more than three months).
+* In the investigator's opinion, are well-motivated, capable, and willing to:
+* Learn how to self-inject study drug, as required for this protocol (visually impaired persons who are not able to perform the injections must have the assistance of a sighted individual trained to inject study drug; persons with physical limitations who are not able to perform the injections must have the assistance of an individual trained to inject study drug).
+* Inject study drug (or receive an injection from a trained individual if visually impaired or with physical limitations).
+* Follow study procedures for the duration of the study, including, but not limited to, following lifestyle advice (for example, dietary restrictions and exercise plan) and maintaining a study diary.
+* Male participants:
+* Male participants with partners of childbearing potential should be willing to use reliable contraceptive methods throughout the study and for 5 half-lives of the study drug plus 90 days, corresponding to 4 months after",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06780449,semaglutide,,A Research Study to Look Into the Long-term Effect on Weight Loss of CagriSema in People With Obesity,ACTIVE_NOT_RECRUITING,2025-02-10,2025.0,PHASE3,400,ESTIMATED,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Obesity,Cagrilintide;Semaglutide;Placebo cagrilintide;Placebo semaglutide,False,False,104.0,primary_outcome_timeframe,185.0,60,1,59,0,False,"Inclusion criteria:
+
+* Male or female.
+* Age above or equal to 18 years at the time of signing informed consent.
+* Body mass index (BMI) greater than or equal to (\>=) 35.0 kilograms per meter square (kg/m\^2).
+
+Exclusion criteria:
+
+* Glycated haemoglobin (HbA1c) \>= 6.5 percent (48 millimoles per mole \[mmol/mol\]) as measured by the central laboratory at screening.
+* History of type 1 or type 2 diabetes.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,False,True
+NCT06582875,tirzepatide,,Glucagon-Like Peptide-1 Receptor Agonist in ADPKD,RECRUITING,2025-03-06,2025.0,PHASE2,126,ESTIMATED,OTHER,"University of Colorado, Denver",18.0,65.0,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Autosomal Dominant Polycystic Kidney;Obesity,Tirzepatide;Placebo,False,False,225.28571428571428,start_to_primary_completion,225.28571428571428,25,1,15,9,False,"Inclusion Criteria:
+
+* 18-65 years of age
+* ADPKD diagnosis based on the modified Pei-Ravine criteria
+* Body-mass index of ≥27 kg/m\^2
+* Estimated glomerular filtration rate ≥ 30 mL/min/1.73m\^2
+* Mayo Classification of C, D, or E, calculated from a previous kidney ultrasound or MRI performed within the last 12 months
+* Not currently participating in or planning to participate in any formal weight loss or physical activity program, or another interventional study
+* Ability to provide informed consent
+
+Exclusion Criteria:
+
+* Diabetes mellitus
+* Tolvaptan usage or plans to initiate tolvaptan
+* History of hospitalization or major surgery within the last 3 months
+* Uncontrolled hypertension (systolic blood pressure \> 160 or diastolic blood pressure \>100 mm Hg)
+* Pregnancy, lactation, or unwillingness to use adequate birth control
+* Regular use of prescription or over-the-counter medications that may affect weight, appetite, food intake, or energy metabolism
+* History of clinically diagnosed eating disorder including: anorexia nervosa, bulimia, binge eating disorder
+* Weight change of \>5% in the past 3 months for any reason except post-partum weight loss
+* Inability to cooperate with or clinical contraindication for MRI including: severe claustrophobia, implants, devices, or non-removable body piercings
+* Presence or personal history of malignant neoplasm within 5 years prior to the day of screening
+* Personal or family history of medullary thyroid carcinoma, thyroid nodule, or multiple endocrine neoplasia type 2
+* Prior history of pancreatitis
+* Weight ≥450 lb",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,True,False,True,False,False,False,False,False,True,False
+NCT06499857,semaglutide,SEMINAL-AF,Semaglutide for Metabolic Intervention and Adipose Loss to Treat Atrial Fibrillation,RECRUITING,2025-04-14,2025.0,PHASE3,200,ESTIMATED,OTHER,University of Chicago,18.0,75.0,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Overweight or Obesity;Atrial Fibrillation,Semaglutide;Placebo,False,False,68.0,primary_outcome_timeframe,137.28571428571428,18,2,16,0,False,"Inclusion Criteria:
+
+1. Age 18-85years
+2. BMI greater than or equal to 27 kg/m2
+3. Paroxysmal AF or persistent AF, in whom catheter ablation (CA) for AF is expected within 1 year (A group) or in whom catheter ablation is NOT expected within 1 year (M group)
+4. Ability to provide informed consent before any trial-related activities.
+5. Patients with type 2 diabetes mellitus (T2DM) will be included:
+
+   1. If HbA1c is less than or equal to 10 %
+   2. If the subject is taking basal insulin only or oral hypoglycemic agents or a combination of those.
+   3. Patients on SGLT2-inhibitors and TZDs will be included if they have been on a stable dose of these medications for at least 6 months
+   4. The following protocol will be adopted to adjust insulin secretagogues (sulfonylureas or meglitinides) and insulin during the study (adapted from the Look Ahead Study).
+
+Patients will be asked to check their blood glucose (BG) 1-4 x day during the dose escalation and dose stabilization phases (weeks 0 to 20) at the discretion of the study endocrinologist. Recommendations for dose adjustments will be immediately sent to their treating physician according to the dose adjustment scale below:
+
+* 2 blood sugars \<100 mg/dl - reduce meds \[insulin secretagogues (sulfonylureas or meglitinides) and basal insulin\] by 0-50 %
+* 3 blood sugars 80-100 mg/dl - reduce meds \[insulin secretagogues (sulfonylureas or meglitinides) and basal insulin\] by 25-75%
+* 3 blood sugars \<80 mg/dl \> 2 x week or severe hypoglycemia or symptomatic hypoglycemia - reduce meds \[insulin secretagogues (sulfonylureas or meglitinides) and basal insulin\] by 50-100 %
+
+DM is one of the most common concomitant cardiometabolic diseases we observe in patients with AF. We expect that \~30% of patients with AF and BMI greater than or equal to 27 kg/m² will have T2DM. Therefore to optimize enrollment, we will enroll both patients with T2DM and those without.
+
+Furthermore, we believe that the metabolic disease associated wit",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False
+NCT07011667,semaglutide,,A Research Study to Look at How Well CagriSema Helps People Living With Obesity Lose Weight and Maintain Weight Loss in the Long-term,ACTIVE_NOT_RECRUITING,2025-06-03,2025.0,PHASE3,609,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity,CagriSema (Cagrilintide B and Semaglutide I);Placebo matched to CagriSema (Cagrilintide B and Semaglutide I),False,False,80.0,primary_outcome_timeframe,90.85714285714286,41,1,40,0,False,"key Inclusion Criteria:
+
+* Male or female (sex at birth).
+* Age 18 years or above at the time of signing the informed consent.
+* BMI ≥ 30.0 kilogram per square meter (kg/m\^2) at screening.
+* Participant has a wish to lose at least 25% of body weight within 80 weeks from randomisation.
+
+key Exclusion Criteria:
+
+* Glycated haemoglobin (HbA1c) ≥ 6.5% (48 millimole per mole \[mmol/mol\]) as measured by the central laboratory at screening.
+* History of type 1 or type 2 diabetes.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT06937086,tirzepatide,COMMIT-UC,Mirikizumab Administered at the Same Time as Tirzepatide in Adult Participants With Moderately to Severely Active Ulcerative Colitis and Obesity or Overweight: Phase 3b Study,RECRUITING,2025-06-26,2025.0,PHASE3,350,ESTIMATED,INDUSTRY,Eli Lilly and Company,18.0,70.0,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,Ulcerative Colitis;Obesity or Overweight,Mirikizumab;Mirikizumab;Tirzepatide;Placebo,False,False,52.0,primary_outcome_timeframe,144.28571428571428,8,1,7,0,False,"Inclusion Criteria:
+
+* Have had an established diagnosis of UC for ≥3 months before baseline which includes endoscopic evidence of UC and a histopathology report that supports a diagnosis of UC.
+* Have moderately to severely active UC as defined by a modified Mayo score (mMS) of 5 to 9 points and endoscopic subscore (ES) of 2 to 3 (confirmed by central review) within 21 days before baseline.
+* Participants with a history of UC for greater than or equal to 8 years who have had a surveillance colonoscopy completed within 1 year prior to baseline must have documented negative results for colorectal dysplasia and cancer.
+* Have obesity, \[body mass index (BMI) 30 kilograms per meter squared (kg/m2)\]
+* Have overweight (BMI ≥27 kg/m2 to \<30 kg/m2) and in the presence of at least 1 of these weight-related comorbid conditions:
+
+  * hypertension
+  * Type 2 Diabetes Mellitus (T2DM)
+  * dyslipidemia
+  * obstructive sleep apnea, or
+  * cardiovascular disease.
+* Have an inadequate response to, loss of response to, or intolerance to at least 1 of the conventional medication: oral corticosteroids, oral azathioprine (AZA) or 6-mercaptopurine (6-MP), or oral 5-aminosalicylates (for example, mesalamine, sulfasalazine, olsalazine, and balsalazide) and/or who have an inadequate response to or a loss of response to, or are intolerant to advanced therapy for UC, defined as: a biologic or biosimilar medication such as anti-tumor necrosis factor (TNF) antibodies; anti-integrin antibodies, Janus kinase (JAK) inhibitors such as tofacitinib or upadacitinib, sphingosine 1-phosphate receptor 1inhibitors such as etrasimod or ozanimod, or anti-interleukin(IL)-12p40 antibodies, for example, ustekinumab.
+
+Exclusion Criteria:
+
+* Have a current diagnosis of:
+
+  * Crohn's disease
+  * inflammatory bowel disease (IBD) unclassified (formerly known as indeterminate colitis), or
+  * primary sclerosing cholangitis.
+* Have had or will need bowel resection or intestinal or intra-abdominal surgery.
+* Have ev",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06937099,tirzepatide,COMMIT-CD,Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight,RECRUITING,2025-06-26,2025.0,PHASE3,290,ESTIMATED,INDUSTRY,Eli Lilly and Company,18.0,70.0,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Crohn's Disease;Obesity or Overweight,Mirikizumab;Mirikizumab;Tirzepatide;Placebo,False,False,52.0,primary_outcome_timeframe,148.57142857142858,7,1,6,0,False,"Inclusion Criteria:
+
+* Have a confirmed diagnosis of Crohn's disease (CD) or perianal fistulizing CD
+* Have obesity body mass index 30 kilograms per meter squared (BMI ≥30 kg/m²), or overweight (BMI ≥27 kg/m2 to \<30 kg/m²) and in the presence of at least 1 weight-related comorbid conditions:
+
+  * hypertension
+  * Type 2 diabetes mellitus (T2DM)
+  * dyslipidemia
+  * obstructive sleep apnea, or
+  * cardiovascular disease.
+* Have moderately to severely active CD defined by a CDAI score of at least 220 at baseline.
+* Have a centrally read Simple Endoscopic Score for Crohn's Disease (SES-CD) score ≥6 for patients with ileal-colonic or ≥4 for patients with isolated ileal disease within 21 days before the first dose of study treatment.
+* Participants with a history of CD for ≥8 years involving only or predominantly the colon must have documented negative results for colorectal dysplasia and cancer within 1 year prior to baseline.
+* Demonstrated inadequate response, loss of response or intolerance to at least one protocol-specified conventional or advanced CD therapy
+
+Exclusion Criteria:
+
+* Have a current diagnosis of Ulcerative Colitis (UC), inflammatory bowel disease-unclassified (formerly known as indeterminate colitis), or primary sclerosing cholangitis.
+* Have more than 2 missing segments of the following 5 segments: terminal ileum, ·right colon, transverse colon, ·left colon, and rectum.
+* Currently have or are suspected to have an abscess.
+* Have a stoma, ileoanal pouch, or ostomy.
+* Have a history of more than 3 small bowel resections, total resection of small bowel greater than 100 centimeters (cm), diagnosis of short bowel syndrome, or any intestinal or non-intestinal intra-abdominal surgery within 3 months of baseline.
+* Have a diagnosis of Type 1 Diabetes Mellitus (T1DM) or have insulin-treated T2DM.
+* Have a history of severe hypoglycemia and/or hypoglycemia unawareness within the 6 months prior to screening.
+* Have had more than 5% body weight change in the p",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06847399,tirzepatide,LIBERATE,Efficacy and Safety of Tirzepatide Versus Placebo or Lisdexamfetamine Dimesylate for Binge-Eating Disorder,RECRUITING,2025-09-17,2025.0,PHASE2,105,ESTIMATED,OTHER,Johns Hopkins University,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,False,True,condition,Obesity and Overweight;Binge Eating Disorder,Tirzepatide;Lisdexamfetamine Dimesylate;Guided self-help cognitive behavioral therapy;Placebo (oral);Placebo (injection),False,False,52.0,primary_outcome_timeframe,115.0,9,2,7,0,False,"Inclusion Criteria:
+
+Disease Characteristics
+
+1. Have a BMI ≥30 kg/m2 or ≥27 kg/m2
+
+   * previously diagnosed with at least one obesity-related comorbidity:
+2. Have at least one self-reported unsuccessful dietary effort to lose body weight
+3. Meet Diagnostic and Statistical Manual (DSM)-5 criteria for Binge Eating Disorder (BED) as diagnosed by the Eating Disorder Examination interview and confirmed by binge-eating diaries that is moderate or greater in severity (4 or more episodes per week)
+
+   Participant Characteristics
+4. Are 18 years of age or older
+5. Participants assigned female at birth: (participants assigned female at birth who are not of childbearing potential may participate and include those who are:
+
+   * infertile due to surgical sterilization (hysterectomy, bilateral oophorectomy or tubal ligation), congenital anomaly such as Mullerian agenesis
+   * postmenopausal, defined as either
+   * a female at least 40 years of age with an intact uterus, not on hormone therapy and who has cessation of menses for at least 1 year without an alternative medical cause; women in this category must test negative in pregnancy test prior to study entry OR
+   * a female 55 or older not on hormone therapy, who has had at least 12 months of spontaneous amenorrhea OR
+   * a female at least 55 years of age with a diagnosis of menopause prior to starting hormone replacement therapy
+
+   Participants assigned female at birth of child-bearing potential (not surgically sterilized and between menarche and 1-year postmenopausal) must:
+   * test negative for pregnancy at Visit 1 based on a serum pregnancy test
+   * and if sexually active, agree in writing to use 2 forms of effective contraception, where at least 1 form is highly effective, for the duration of the trial
+   * not be breastfeeding
+
+   Informed Consent
+6. Understand and be willing to comply with all study-related procedures and agree to participate in the study by giving written informed consent in accordance with loca",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07150975,semaglutide,,Phase III Clinical Study Comparing the Efficacy and Safety of GZR18 Injection and Semaglutide (Wegovy®) in Adult Obese or Overweight Subjects,RECRUITING,2025-09-23,2025.0,PHASE3,477,ESTIMATED,INDUSTRY,Gan & Lee Pharmaceuticals.,18.0,,ADULT;OLDER_ADULT,True,minimumAge,28.0,True,True,True,True,condition,Obesity/Overweight in Adult,Part A GZR18;Part A Semaglutide(Wegovy® );Part B GZR18,False,False,52.0,primary_outcome_timeframe,98.28571428571428,31,2,29,0,False,"Inclusion Criteria:
+
+Part A
+
+1. Aged ≥ 18 years old (based on the date of signing the informed consent form), male or female.
+2. For subjects not diagnosed with type 2 diabetes at screening, the following criteria must be met:
+
+   At screening and Visit 2 (before randomization), the subject must be either obese (BMI ≥ 28 kg/m²) or overweight (24 kg/m² ≤ BMI \< 28 kg/m²), and concurrently present with at least one of the following conditions:
+
+   ①Comorbidity of one or more of the following: hyperglycemia (see Appendix 1 for definition), hypertension, dyslipidemia (see Appendix 2 for definition), or fatty liver;
+   * Weight-bearing joint pain;
+
+     ③Weight-related obstructive sleep apnea syndrome.
+3. For subjects with type 2 diabetes at screening, the following criteria must be met simultaneously:
+
+   Body mass index (BMI) ≥ 24 kg/m² at both screening and Visit 2 (before randomization); A confirmed diagnosis of type 2 diabetes for at least 90 days at screening, in accordance with the World Health Organization (WHO) 1999 diabetes diagnostic criteria and the 2011 supplementary diagnostic criteria (HbA1c-based diagnosis is recommended); Within 90 days prior to screening: ① Management through diet and exercise alone, with no use of any antidiabetic medications; or ② Treatment of type 2 diabetes with a stable dose of metformin monotherapy, where the metformin dose is ≥ 1500 mg/day or the maximum tolerated dose (\< 1500 mg/day but ≥ 1000 mg/day); or ③ Treatment of type 2 diabetes with a stable dose of metformin (≥ 1500 mg/day or the maximum tolerated dose (\< 1500 mg/day but ≥ 1000 mg/day)) combined with a stable dose of sodium-glucose cotransporter 2 inhibitor (SGLT2i); Glycated hemoglobin (HbA1c) measured by the central laboratory at screening is 7.0-10.5% (inclusive of both endpoints); Fasting plasma glucose measured by the central laboratory at screening is \< 15 mmol/L.
+4. Prior to screening, the subject has been managed by diet and exercise alone for at least 12 wee",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT06909006,semaglutide,OBES1TY,Semaglutide Treatment in Type 1 Diabetes,NOT_YET_RECRUITING,2025-10-01,2025.0,PHASE3,122,ESTIMATED,OTHER,Nordsjaellands Hospital,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,False,True,condition,Obesity in Diabetes;Obesity/Therapy;Type 1 Diabetes Mellitus (T1DM);Insulin Sensitivity/Resistance;Semaglutide;Lipidomics;Metabolomics;Weight Loss;Glycemic Control for Diabetes Mellitus,Semaglutide 2.4mg;Semaglutide placebo,False,False,74.0,primary_outcome_timeframe,139.14285714285714,47,1,42,4,False,"Inclusion Criteria:
+
+* Type 1 Diabetes for more than 3 years
+* BMI ≥ 30 or ≥ 27 and atleast one comorbidity (hypertension, hypercholesterolemia, microalbuminuria, ischemic heart disease, history of stroke, atherosclerosis or arthrosis
+
+Exclusion Criteria:
+
+* Treated with GLP1-RAs within last 6 months
+* Known intolerance for semaglutide
+* Other forms of diabetes
+* Pregnant or nursing women
+* Fertile women not using chemical (hormonal) or mechanical (spiral) contraceptives
+* Liver disease with elevated plasma alanine aminotransferase (ALT) \> five times and plasma aspartate aminotransferase (AST) \> five times the upper limit of normal (measured at visit 0 with the possibility of one repeat analysis within a week, and the last measured value as being conclusive)
+* Acute or chronic pancreatitis
+* Cancer, unless in complete remission for \> 5 years or unless basocellular carcinomas
+* History of thyroid adenoma or carcinoma
+* Alcohol/drug abuse
+* Other concomitant disease or treatment that according to the investigator's assessment makes the patient unsuitable for study participation
+* Receipt of an investigational drug within 30 days prior to visit 0 / Simultaneous participation in any other clinical intervention trial",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,False
+NCT07285902,semaglutide,,A Study Comparing the Efficacy and Safety of HRS9531 Injection With Semaglutide Injection in Subjects With Obesity,ACTIVE_NOT_RECRUITING,2025-12-25,2025.0,PHASE3,572,ACTUAL,INDUSTRY,"Fujian Shengdi Pharmaceutical Co., Ltd.",18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,True,True,condition,Obesity,HRS9531 injection;Semaglutide Injection,False,False,52.0,primary_outcome_timeframe,61.57142857142857,11,1,10,0,False,"Inclusion Criteria:
+
+1. With my consent and has signed the informed consent form, I am willing and able to follow the requirements of the trial protocol to complete this study;
+2. Age ≥ 18 years old on the day of signing the informed consent, regardless of gender;
+3. obesity
+4. Self-reported diet and exercise control for 3 months or more before screening, and weight change of ≤ 5 kg in the past 3 months.
+5. Male and female subjects of childbearing potential (including partners) who have no fertility plan and agree to take highly effective contraceptive measures within 2 months after signing the informed consent form to the last dose, and female or male subjects of childbearing potential have no plans to donate eggs/sperm; Female subjects of childbearing potential have a negative pregnancy test within 3 days prior to randomization and are not lactating.
+
+Exclusion Criteria:
+
+1. Those with abnormal relevant examinations at screening;
+2. ECG results are abnormal and may affect the safety of the subject
+3. Poor blood pressure control
+4. The PHQ-9 score ≥ 15 points
+5. Presence or history of endocrine disorders that may significantly affect body weight
+6. History of diabetes mellitus
+7. Those who have had any previous disease or history that affects gastric emptying, or who have undergone gastrointestinal surgery
+8. Previous or known history of acute or chronic pancreatitis, pancreatic injury; Patients with a history of acute cholecystitis or symptomatic/treatment-inducing gallbladder disease
+9. Previous or known history or family history of medullary thyroid cancer (MTC) or multiple endocrine neoplasia type 2 (MEN2).
+10. Severe infection, severe trauma, or large and medium-sized surgery within 1 month prior to screening
+11. History of severe cardiovascular and cerebrovascular diseases within the previous 6 months
+12. Malignancy of any organ system within 5 years
+13. Presence or suspicion of depression, bipolar disorder, suicidal tendencies, People with schizophrenia or o",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07284979,semaglutide,KaiNETIC-3,Efficacy and Safety of Ribupatide Administered Once Weekly Compared With Semaglutide and Placebo in Participants Living With Obesity Who Do Not Have Diabetes,ACTIVE_NOT_RECRUITING,2025-12-30,2025.0,PHASE3,1270,ACTUAL,INDUSTRY,Kailera,18.0,,ADULT;OLDER_ADULT,True,minimumAge,35.0,True,True,True,True,condition,Obesity,Ribupatide;Semaglutide;Placebo,False,False,76.0,primary_outcome_timeframe,113.14285714285714,24,1,23,0,False,"Key Inclusion Criteria:
+
+* BMI ≥35 kilograms per square meter (kg/m\^2).
+* History of being unresponsive to at least 1 self-reported effort to lose weight with diet and/or exercise in the last 6 months.
+
+Key Exclusion Criteria:
+
+* Current diagnosis or history of diabetes mellitus.
+* Started medications within 3 months prior to Screening that may cause significant weight change, including, but not limited to, tricyclic antidepressants, atypical antipsychotics, mood stabilizers, and phentermine.
+* Unstable weight defined as self-reported change in body weight exceeding 5% within the 3 months prior to Screening.
+* Family or personal history of multiple endocrine neoplasia Type 2 or medullary thyroid cancer.
+* Uncontrolled hypertension or unstable cardiovascular disease.
+* History of chronic or acute pancreatitis.
+* Known clinically significant gastric-emptying abnormality or chronic treatment with medications that directly affect gastrointestinal motility.
+* History of suicide attempt.
+* History of significant active or unstable Major Depressive Disorder (MDD) or other severe psychiatric disorder.
+* Received treatment with semaglutide, tirzepatide, glucagon-like peptide-1 receptor (GLP-1R) agonist, GLP-1/glucose-dependent insulinotropic polypeptide (GIP), or glucagon receptor agonist within 3 months prior to Screening.
+
+Note: Additional inclusion/exclusion criteria may apply, per protocol.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT07481747,tirzepatide,SURMOUNT-1,Efficacy and Safety of Tirzepatide Once Weekly Versus Placebo in Participants Who Are Either Obese or Overweight With Weight-Related Comorbidities (SURMOUNT-1),RECRUITING,2026-02-02,2026.0,PHASE3,2539,ESTIMATED,INDUSTRY,Hudson Biotech,18.0,,ADULT;OLDER_ADULT,True,minimumAge,30.0,True,True,True,True,condition,Obesity;Overweight (Without Type 2 Diabetes) With Weight-related Comorbidities,Tirzepatide;Placebo;Reduced-calorie diet,False,False,72.0,primary_outcome_timeframe,53.85714285714285,4,2,2,0,False,"Inclusion Criteria:
+
+* BMI ≥30 kg/m², OR BMI ≥27 kg/m² with ≥1 weight-related comorbidity (e.g., hypertension, dyslipidemia, obstructive sleep apnea, cardiovascular disease)
+* History of at least one unsuccessful dietary effort to lose weight (self-reported)
+* Investigator judges participant capable and willing to self-inject (or have assistance), follow lifestyle advice, maintain a diary, and complete questionnaires
+* Age ≥18 years
+* Meets protocol contraception/pregnancy criteria (as applicable) and provides written informed consent
+
+Exclusion Criteria:
+
+* Type 1 or type 2 diabetes, history of ketoacidosis/hyperosmolar state, or screening labs diagnostic of diabetes
+* Recent significant weight change (\>5 kg within 3 months prior to screening)
+* Prior/planned bariatric surgery; recent/ongoing endoscopic or device-based obesity therapies
+* Severe renal impairment (eGFR \<30 mL/min/1.73 m²)
+* Clinically significant gastric emptying abnormality or chronic use of drugs that directly affect GI motility
+* History of chronic or acute pancreatitis
+* Clinically significant thyroid abnormalities at screening (e.g., TSH outside protocol range) or anticipated need to initiate thyroid replacement during study
+* Obesity due to other endocrinologic disorders (e.g., Cushing syndrome) or monogenic/syndromic obesity (e.g., MC4R deficiency, Prader-Willi syndrome)
+* Significant unstable major depressive disorder/severe psychiatric disorder, lifetime suicide attempt, or concerning suicidality screening (PHQ-9/C-SSRS criteria)
+* Uncontrolled hypertension; recent major cardiovascular events; NYHA class IV heart failure
+* Active or significant liver disease or certain elevated liver tests at screening (per protocol thresholds)
+* Elevated calcitonin above protocol thresholds; personal/family history of medullary thyroid carcinoma or MEN2
+* Active/untreated malignancy or remission \<5 years (with specified exceptions)
+* Any other condition contraindicating GLP-1 receptor agonist therapy",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07446998,semaglutide,PLATEAU,"Proof-of-Concept Study Evaluating Total Body Weight, Physical Function & Safety of Enobosarm in Patients Treated With GLP-1 Receptor Agonist, for Weight Loss",ACTIVE_NOT_RECRUITING,2026-03-26,2026.0,PHASE2,239,ACTUAL,INDUSTRY,Veru Inc.,65.0,100.0,OLDER_ADULT,True,minimumAge,35.0,True,True,False,True,condition,Obesity & Overweight;Mobility Disability;HOMA-IR,Enobosarm;Semaglutide (Wegovy) weekly injection,False,False,68.0,primary_outcome_timeframe,79.14285714285714,2,1,1,0,False,"Inclusion Criteria:
+
+* Subjects accepted for this study must:
+
+  1. Provide informed consent from the subject or the subject's legally authorized representative
+  2. Be able to communicate effectively with the study personnel
+  3. Be ≥65 years of age at the time of screening
+  4. For Female Subjects Menopausal status
+
+Be postmenopausal as defined by either:
+
+* one year or more of amenorrhea
+* surgical menopause with bilateral oophorectomy
+* Be premenopausal or perimenopausal with a negative pregnancy test.
+* If subject is of child bearing potential, the subject must agree to use acceptable methods of contraception: If female study participant could become pregnant, use acceptable methods of contraception from the time of the first administration of study medication until 30 days following administration of the last dose of study medication. Acceptable methods of contraception are as follows: Condom with spermicidal foam/gel/film/cream/suppository \[i.e., barrier method of contraception\], surgical sterilization of male partner (vasectomy with documentation of azoospermia) and a barrier method {condom used with spermicidal foam/gel/film/cream/suppository}, oral contraceptives (combination estrogen/progesterone pills), injectable progesterone or subdermal implants and a barrier method (condom used with spermicidal foam/gel/film/cream/suppository)
+
+If female study participant has undergone documented tubal ligation (female sterilization), a barrier method (condom used with spermicidal foam/gel/film/cream/suppository) should also be used
+
+If female study participant has undergone documented placement of an intrauterine device (IUD) or intrauterine system (IUS), a barrier method (condom with spermicidal foam/gel/film/cream/suppository) should also be used For Male Subjects
+
+Subject must agree to use acceptable methods of contraception:
+
+If the study subject's partner could become pregnant, use acceptable methods of contraception from the time of the first administration ",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False
+NCT07400107,semaglutide,AMAZE 8,AMAZE 8: A Research Study Investigating How Well the Medicine NNC0487-0111 Compared to Semaglutide Helps People With Excess Body Weight and Type 2 Diabetes Lose Weight,ACTIVE_NOT_RECRUITING,2026-05-20,2026.0,PHASE3,985,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,"Obesity;Overweight;Diabetes Mellitus, Type 2",NNC0487-0111;Semaglutide;Placebo (matched to NNC0487-0111);Placebo (matched to semaglutide),False,False,84.0,primary_outcome_timeframe,134.14285714285714,25,1,24,0,False,"Key Inclusion Criteria:
+
+* Male or female (sex at birth).
+* Age 18 years or above at the time of signing informed consent.
+* Diagnosed with type 2 diabetes mellitus ≥ 180 days before screening.
+* Haemoglobin A1c (HbA1c) 7-10 percentage (%) (53-86 millimole per mole \[mmol/mol\]) (both inclusive) as measured by the central laboratory at screening.
+* Treatment with lifestyle intervention, and/or 0-3 marketed oral antidiabetic drugs (OAD)s (metformin, α-glucosidase inhibitors (AGI), glinides, sodium-glucose cotransporter 2 inhibitor (SGLT2i), thiazolidinediones, or sulfonylureas (SU) as a single agent or in combination) according to local label. Treatment with oral antidiabetic drugs should be stable (same drug(s), dose and dosing frequency) before screening.
+
+Key Exclusion Criteria:
+
+* Renal impairment with estimated Glomerular Filtration Rate (eGFR) \< 30 milliliter (mL)/ minute (min)/1.73 meter squared (m\^2) (2021 Chronic Kidney Disease Epidemiology Collaboration \[CKD-EPI\] formula), at screening.
+* Participant with diabetic retinopathy or maculopathy who received treatment with retinal photocoagulation, vitrectomy or anti-Vascular Endothelial Growth Factor (anti-VEGF) within 180 days before screening or are expected to require treatment within 180 days after screening. Diabetic retinopathy or maculopathy must be verified by an eye examination performed within 90 days before screening or in the period between screening and randomization. Pharmacological pupil-dilation is a requirement unless using a digital fundus photography camera specified for non-dilated examination.
+* Known hypoglycaemic unawareness as indicated by the investigator according to Clarke's questionnaire question 8.
+* Recurrent severe hypoglycaemic episodes within the last year as judged by the investigator.
+* Treatment with glucagon-like peptide-1 (GLP-1) receptor agonists (RA), dual GLP-1/gastric inhibitory peptide (GIP) RAs (or any other GLP-1 based treatment), or amylin analogues before scree",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07564414,semaglutide,,A Research Study to Look at How Two Different Doses of CagriSema and One Dose of Semaglutide Help People Living With Obesity With or Without Type 2 Diabetes Lose Weight,RECRUITING,2026-05-21,2026.0,PHASE3,2500,ESTIMATED,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,35.0,True,True,True,True,condition,Obesity;Type 2 Diabetes,Cagrisema;Semaglutide,False,False,72.0,primary_outcome_timeframe,91.85714285714286,26,1,25,0,False,"Inclusion Criteria :
+
+* Male or female (sex assigned at birth, inclusive of all gender identities).
+* Age 18 years or above at the time of signing the informed consent.
+* BMI≥ 35.0 kg/m\^2.
+* Participants without T2D: No history of T2D and HbA1c \< 6.5% (48 millimoles per mole (mmol/mol)) Participants with T2D: A history of T2D and HbA1c \< 10% (\< 86 mmol/mol). If a participant without a history of diabetes during the screening period receives an HbA1c result of 6.5% (48 mmol/mol) or higher, the investigator or the participant's healthcare provider must confirm the diagnosis of type 2 diabetes before the participant is randomised.
+
+Exclusion Criteria:
+
+* A self-reported change in body weight \> 5% within 90 days before screening, irrespective of medical records.
+* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True
+NCT07770841,semaglutide,OASIS 5,Research Study on How Well Oral Semaglutide Works for Weight Loss in Adults With Excess Body Weight,RECRUITING,2026-08-12,2026.0,PHASE3,450,ESTIMATED,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Overweight;Obesity,Semaglutide;Placebo,False,False,60.0,primary_outcome_timeframe,79.85714285714286,23,1,22,0,False,"Inclusion Criteria:
+
+* Informed consent obtained before any study-related activities. Study-related activities are any procedures that are carried out as part of the study, including activities to determine suitability for the study.
+* Female or male (sex at birth).
+* Age 18 years or above at the time of signing the informed consent.
+* Body mass index (BMI) of
+
+  1. ≥ 27.0 kilogram per square meter (kg/m\^2) with the presence of at least one weight-related comorbidity including, but not limited to, hypertension, dyslipidaemia, obstructive sleep apnoea or CV disease.
+
+     OR
+  2. ≥ 30.0 kg/m\^2.
+* History of at least one self-reported unsuccessful dietary effort to lose body weight.
+
+Exclusion Criteria:
+
+* A self-reported change in body weight greater than (\>) 5% within 90 days before screening irrespective of medical records.
+* HbA1c ≥ 6.5% (48 millimoles per mole \[mmol/mol\]) as measured by the central laboratory at screening.
+* Consistent use of glucagon like peptide-1 (GLP-1) receptor agonists, including medication with glucagon like peptide-1 receptor agonist (GLP-1 RA) activity like dual GLP-1/gastric inhibitory peptide RAs, or amylin analogues before screening. Consistent use is defined as treatment.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07743983,semaglutide,,A Study of BGM0504 in Early T2DM With Obesity,RECRUITING,2026-09-17,2026.0,PHASE3,372,ESTIMATED,INDUSTRY,"BrightGene Bio-Medical Technology Co., Ltd.",18.0,75.0,ADULT;OLDER_ADULT,True,minimumAge,28.0,False,True,True,True,title (condition list omits obesity),Type 2 Diabetes (T2DM),BGM0504;semaglutide,False,False,52.0,primary_outcome_timeframe,106.28571428571428,17,1,16,0,False,"Inclusion Criteria:
+
+* ○ Have been diagnosed with type 2 diabetes mellitus (T2DM)， disease duration ≤5 years, treatment naïve with ≥8 weeks diet/exercise, or off antidiabetic therapy ≥8 weeks prior to screening.
+
+  * BMI 28.0-35.0 kg/m² at screening, with stable weight (±5%) for 3 months prior to screening.
+  * Have HbA1c between ≥7.5% and ≤10.5% at screening.
+  * FPG ≤15.0 mmol/L at screening.
+  * If hypertensive: SBP \<180 mmHg and DBP \<110 mmHg at enrollment, on stable (≥2 weeks) ≤2 antihypertensives, or no medication with diet/exercise ≥4 weeks.
+  * Willing to comply with protocol, use effective contraception, and provide informed consent.
+
+Exclusion Criteria:
+
+* ● Previous diagnosis of type 1 diabetes, special type diabetes or gestational diabetes.
+
+  * Prior use of antidiabetics or systemic glucocorticoids within 8 weeks, prior GLP-1/GIP/GCG receptor agonists with intolerance/poor response, or weight-loss drugs within 3 months.
+  * History of acute/chronic pancreatitis.
+  * Medullary thyroid carcinoma, MEN 2A/2B, or family history.
+  * Malignancy within 5 years (except treated BCC/SCC, cervical/PSC/thyroid papillary carcinoma in situ with no recurrence).
+  * Severe cardiac conditions within 6 months: NYHA III/IV HF, unstable angina, MI, CABG/stent, severe arrhythmias.
+  * Hemorrhagic or ischemic stroke within 6 months.
+  * Severe renal disease or eGFR ≤60 mL/min/1.73 m² (CKD-EPI).
+  * Pregnant or lactating woman.
+  * Prior clinical trial participation with investigational drug or device within 3 months.
+  * Other situations that are deemed as inappropriate for participation by investigators.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07668414,semaglutide,AMAZE 7,A Research Study Investigating How Well the Medicine Zenagamtide Helps People With Excess Body Weight Lose Weight Compared to Semaglutide,ACTIVE_NOT_RECRUITING,2026-09-22,2026.0,PHASE3,629,ACTUAL,INDUSTRY,Novo Nordisk A/S,18.0,,ADULT;OLDER_ADULT,True,minimumAge,,True,False,False,True,condition,Overweight;Obesity,Zenagamtide;Semaglutide;Placebo (matched to semaglutide);Placebo (matched to zenagamtide),False,False,84.0,primary_outcome_timeframe,107.0,2,1,1,0,False,"Inclusion Criteria:
+
+* Male or female (sex at birth).
+* Age 18 years or above at the time of signing the informed consent.
+
+Exclusion Criteria:
+
+* Glycated haemoglobin (HbA1c) ≥ 6.5% (48 millimoles per mole \[mmol/mol\]) as measured by the central laboratory at screening.
+* History of type 1 or type 2 diabetes mellitus as declared by the participant or reported in the medical records.
+* Treatment with glucagon-like-peptide-1 (GLP-1) receptor agonists (RA), dual GLP-1/gastric inhibitory peptide (GIP) RAs (or any other GLP-1 based treatment) or amylin analogues within 1 year before screening.",False,True,False,semaglutide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07881458,tirzepatide,AMPLIFY-2,A Study of EloraTZP in Adult Participants With Obesity or Overweight and Type 2 Diabetes,RECRUITING,2026-10-16,2026.0,PHASE3,1000,ESTIMATED,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,True,True,condition,"Obesity;Overweight;Diabetes Mellitus, Type 2",eloralintide and tirzepatide;Tirzepatide,False,False,100.0,primary_outcome_timeframe,154.42857142857142,22,1,21,0,False,"Inclusion Criteria:
+
+* Have type 2 diabetes
+* Have a stable self-reported body weight (\<5% body weight change) for 90 days prior to screening
+* Have a BMI of ≥27 kg/m2 at screening
+* Have a history of at least 1 self-reported unsuccessful dietary effort to reduce body weight
+
+Exclusion Criteria:
+
+* Have a prior or planned surgical treatment for obesity (liposuction, cryolipolysis, or abdominoplasty allowed if performed \>1 year before screening)
+* Have a prior or planned endoscopic procedure and/or device-based therapy for obesity and/or type 2 diabetes (prior device-based therapy acceptable if device removal was more than 6 months prior to screening)
+* Have type 1 diabetes
+* Have taken any of the following within 90 days prior to screening
+
+  * medications with direct amylin, glucagon-like peptide-1 (GLP-1) or glucagon-dependent insulinotropic polypeptide (GIP) receptor activity, including compounded therapies
+  * dipeptidyl peptidase 4 (DPP-4) inhibitors, and
+  * insulin
+* Have had within 90 days prior to screening:
+
+  * heart attack
+  * stroke
+  * coronary artery revascularization
+  * unstable angina, or
+  * hospitalization due to congestive heart failure
+* Have a history or diagnosis of New York Heart Association Functional Classification Class IV congestive heart failure
+* Have taken medications or alternative remedies intended for weight loss within 90 days of screening",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,True
+NCT07846865,tirzepatide,TIRZE-PAP,Tirzepatide Versus Positive Airway Pressure for the Treatment of Obstructive Sleep Apnoea,RECRUITING,2026-10-22,2026.0,PHASE2;PHASE3,256,ESTIMATED,OTHER,Woolcock Institute of Medical Research,18.0,,ADULT;OLDER_ADULT,True,minimumAge,27.0,True,True,False,True,condition,"Sleep Apnoea;Obesity & Overweight;Sleep Apnea Syndrome, Obstructive",Continuous Positive Airway Pressure;Tirzepatide,False,False,52.176,any_primsec_timeframe,110.14285714285714,35,1,6,28,False,"Inclusion Criteria:
+
+* Females and Males aged ≥ 18 years at the time of signing informed consent
+* Moderate-severe OSA defined as an AHI ≥ 15/hr determined from a Type 1 or 2 sleep study conducted within the previous 12 months with a clinician recommendation for CPAP therapy.
+* Moderate overweight or obesity defined as BMI ≥ 27 kg/m2. (Adjusted to BMI ≥ 25 kg/m2 for Asian populations as per WHO guidelines (WHO Expert Consultation (2004))
+* No contraindication to tirzepatide use as per Australian Product Information
+* Home internet access to enable cloud storage of SleepTracker-AI in-home BDI.
+* Fluent English literacy and able to provide informed consent.
+
+Exclusion Criteria:
+
+OSA or other respiratory related criteria:
+
+* Respiratory failure including obesity hypoventilation syndrome (OHS) or daytime hypercapnia or moderate-severe chronic obstructive pulmonary disease (COPD) with FEV1/FVC ratio\<0.7 and FEV1\<80% predicted (GOLD criteria).
+* Driver occupation with excessive sleepiness (Epworth Sleepiness Scale \>=16) or sleepiness-related motor vehicle accident or near accident within 12 months prior to enrolment
+* Current or prior (≤3 months) OSA treatment with mechanical therapy (CPAP, MAS, Positional)
+* \>50% respiratory events with Cheyne-Stokes Respiration (CSR) or Central Sleep Apnoea (CSA)
+* Relative or absolute contraindication to CPAP including chronic cranial injury; recurrent pneumothorax; indication for oral-pharyngeal surgery, significant craniofacial abnormalities that may affect breathing, or are unwilling to use CPAP
+* Any previous or planned surgery for OSA or major ear, nose or throat surgery, including tonsillectomy and adenoidectomy that still may affect breathing (NB: Inclusion of a participant with more minor ear, nose or throat surgery (for example, deviated septum) will be at the investigator's discretion)
+
+Glycaemia related criteria:
+
+* HbA1c ≥ 48 mmol/mol (6.5%) at screening
+* Type 1 or type 2 diabetes mellitus
+* Treatment with glucose-lowe",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+NCT07881432,tirzepatide,AMPLIFY-1,A Study of EloraTZP in Adult Participants With Obesity Without Type 2 Diabetes,NOT_YET_RECRUITING,2026-12-01,2026.0,PHASE3,2115,ESTIMATED,INDUSTRY,Eli Lilly and Company,18.0,,ADULT;OLDER_ADULT,True,minimumAge,35.0,True,True,True,True,condition,Obesity,eloralintide and tirzepatide;Eloralintide;Tirzepatide;Placebo,False,False,100.0,primary_outcome_timeframe,147.85714285714286,21,1,20,0,False,"Inclusion Criteria:
+
+* Have a stable self-reported body weight (\<5% body weight change) for 90 days prior to screening
+* Have a BMI of ≥35 kg/m2 at screening
+* Have a history of at least 1 self-reported unsuccessful dietary effort to reduce body weight
+
+Exclusion Criteria:
+
+* Have a prior or planned surgical treatment for obesity (liposuction, cryolipolysis, or abdominoplasty allowed if performed \>1 year before screening)
+* Have a prior or planned endoscopic procedure and/or device-based therapy for obesity and/or type 2 diabetes (prior device-based therapy acceptable if device removal was more than 6 months prior to screening)
+* Have type 1 diabetes, type 2 diabetes, or any other type of diabetes
+* Have had within 90 days prior to screening:
+
+  * heart attack
+  * stroke
+  * coronary artery revascularization
+  * unstable angina, or
+  * hospitalization due to congestive heart failure
+* Have a history or diagnosis of New York Heart Association Functional Classification Class IV congestive heart failure
+* Have taken any glucose-lowering medication within 90 days of screening
+* Have taken medications or alternative remedies intended for weight loss within 90 days of screening",False,False,True,tirzepatide,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,True

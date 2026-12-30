@@ -1,0 +1,14 @@
+control,cohort,n,result,verdict,reading
+HbA1c mean,2011-18,20413,"adj eve -0.016 [95% CI -0.056, 0.023], p=.42; bound ±0.10",PASS equivalence,Trait-like mean flat in evening claims' own cohort
+HbA1c >=6.5% label,2011-18,20413,"adj eve -0.06pp [-1.40, 1.27], p=.92; bound ±1.0pp",Inconclusive,Point inside bound; CI too wide - label equivalence unproven
+Anti-TPO >9 IU/mL,2007-12,8613,"adj eve -2.28pp [-4.45, -0.11], p=.040; bound ±2.0pp",Material failure (strict),"Decomposed: 2007-08 -0.44, 2009-10 -10.04pp (20 eve events), 2011-12 +0.21; direction opposite TSH rebound"
+Anti-TPO afternoon,2007-12,8613,"adj aft -1.30pp [-3.43, 0.84], p=.23",inside bound (ns),TSH afternoon headline contrast not materially selected on this control
+log10 anti-TPO titer,2007-12,8613,"adj eve -0.038 [-0.095, 0.018]; bound ±0.10",PASS (secondary),Continuous titer flat
+Sodium mean,2011-18,20064,"adj eve -0.23 mmol/L [-0.37, -0.08], p=.002; bound ±0.5",PASS (sub-bound shift),Small significant dip well inside bound
+Na <135 label,2011-18,20064,"adj eve +0.53pp [-0.35, 1.42], p=.24; bound ±1.0pp",Inconclusive,Point inside bound; CI crosses bound
+Na >145 label,2011-18,20064,"adj eve -0.12pp [-0.48, 0.25]; bound ±0.5pp",PASS,Flat
+MCV mean,2011-18,20422,"adj eve -0.46 fL [-0.72, -0.20], p=.001; bound ±1.0",PASS (extra),Sub-bound shift
+Height (positive control),2011-18,21136,"adj aft -0.29cm, eve -0.14cm; unadj eve +0.64cm",behaves,Unadjusted evening taller (younger composition); erased by adjustment; small PM dip as expected
+PHQ-9 >=10,2011-18,18570,"adj aft +0.36pp [-0.64, 1.36], p=.48; adj eve +0.12pp [-1.37, 1.62], p=.88 (age>=18, education/PIR adj; package-standard spec also null)",clean null,Discriminant null: questionnaire label does not swing with session
+Calcium label,2011-18,19775,"total Ca adj aft/eve +0.085/+0.085 mg/dL; albumin-corrected Ca eve +0.003 [-0.012, 0.019] p=.66, aft +0.050 p<.001; corrCa>10.5 adj eve +0.06pp p=.43, aft +0.16pp p=.040",clean falsification (evening),Evening total-Ca rise albumin-mediated and corrected calcium flat; small afternoon corrected residual
+Age balance,2011-18,21399,"age 48.5/49.2/43.7y morn/aft/eve; evening SMD -0.27; afternoon |SMD|<=0.045 all observables",selection on observables (evening),Evening attendees younger - adjusted in every session claim; afternoon approx morning

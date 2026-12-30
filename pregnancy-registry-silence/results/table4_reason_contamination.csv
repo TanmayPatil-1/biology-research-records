@@ -1,0 +1,5 @@
+class,trials,events,pct_of_kept_trials
+wish/planning-only reasons,17,28,1.08
+"negation-only reasons (e.g. not pregnant, false positive)",6,55,0.38
+"wish-or-negation-only, total",23,83,1.46
+exact 'Pregnancy' reason type present,1469,4397,93.51

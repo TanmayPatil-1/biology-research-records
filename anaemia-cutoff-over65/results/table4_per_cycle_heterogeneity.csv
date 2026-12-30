@@ -1,0 +1,13 @@
+variant,age_band,cycle,sex,n_healthy,hb_p5_g_L,ci90_lo_g_L,ci90_hi_g_L,sex_gap_men_minus_women_g_L,source,note
+pooled_exclusions_mcv_ge_80,66-80,2015-16,men,115,126.0,121.2,130.2,2.8,"replication analysis (PSU bootstrap B=2000); points cross-checked independently","Headline-variant per-cycle estimates; own-cycle MEC weights"
+pooled_exclusions_mcv_ge_80,66-80,2015-16,women,121,123.2,120.0,124.0,2.8,"replication analysis",
+pooled_exclusions_mcv_ge_80,66-80,2017-Mar2020,men,219,120.8,116.0,127.0,-3.2,"replication analysis",
+pooled_exclusions_mcv_ge_80,66-80,2017-Mar2020,women,223,124.0,123.0,124.9,-3.2,"replication analysis",
+pooled_exclusions_mcv_ge_80,66-80,2021-23,men,197,128.0,121.8,129.7,10.6,"replication analysis","2021-23 exam response 25.7% vs 46.9% in 2017-Mar2020; MEC weight used (phlebotomy weight changes p5 by <=0.2 g/L women; men unchanged)"
+pooled_exclusions_mcv_ge_80,66-80,2021-23,women,213,117.4,115.9,120.4,10.6,"replication analysis","Women 2021-23 vs earlier-cycle average -5.5 g/L (95% bootstrap CI -8.4 to -2.0); assay drift ruled out (DxH 800 all cycles); selection plausible"
+pooled_exclusions_no_ferritin_no_mcv,66-80,2015-16,men,123,119.4,116.5,123.9,-2.7,"replication analysis; points match original package table","No-iron-proxy variant - retained for comparison; not headline"
+pooled_exclusions_no_ferritin_no_mcv,66-80,2015-16,women,124,122.1,118.7,124.0,-2.7,"replication analysis",
+pooled_exclusions_no_ferritin_no_mcv,66-80,2017-Mar2020,men,227,119.0,116.0,127.0,-4.1,"replication analysis",
+pooled_exclusions_no_ferritin_no_mcv,66-80,2017-Mar2020,women,231,123.1,123.0,124.0,-4.1,"replication analysis",
+pooled_exclusions_no_ferritin_no_mcv,66-80,2021-23,men,200,127.3,120.1,129.4,11.3,"replication analysis","pattern reverses vs earlier cycles"
+pooled_exclusions_no_ferritin_no_mcv,66-80,2021-23,women,217,116.0,115.0,119.0,11.3,"replication analysis","pattern reverses vs earlier cycles"

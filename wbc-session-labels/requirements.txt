@@ -1,0 +1,10 @@
+# Pinned versions for a clean install on Python 3.12.3.
+# numpy/pandas/scipy match the versions that produced the committed
+# results. matplotlib is pinned to 3.8.4 instead of the 3.6.3 used for the
+# committed figures because 3.6.3 has no Python 3.12 wheel (it would need a
+# source build); matplotlib only draws the figures and does not affect any
+# number in results/.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+matplotlib==3.8.4

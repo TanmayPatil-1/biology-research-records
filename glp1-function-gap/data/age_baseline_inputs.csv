@@ -1,0 +1,113 @@
+nct,has_results,group_id,group_title,measure_title,class_title,category_title,value,spread
+NCT03811574,True,BG000,Semaglutide 1.7 mg,"Age, Continuous",,,51,10
+NCT03811574,True,BG001,Semaglutide 2.4 mg,"Age, Continuous",,,52,12
+NCT03811574,True,BG002,Placebo,"Age, Continuous",,,50,9
+NCT03811574,True,BG003,Total,"Age, Continuous",,,51,11
+NCT04074161,True,BG000,Semaglutide 2.4 mg,"Age, Continuous",,,48,14
+NCT04074161,True,BG001,Liraglutide 3.0 mg,"Age, Continuous",,,49,13
+NCT04074161,True,BG002,Pooled Placebo,"Age, Continuous",,,51,12
+NCT04074161,True,BG003,Total,"Age, Continuous",,,49,13
+NCT04184622,True,BG000,Placebo,"Age, Continuous",,,44.4,12.5
+NCT04184622,True,BG001,5 mg Tirzepatide,"Age, Continuous",,,45.6,12.7
+NCT04184622,True,BG002,10 mg Tirzepatide,"Age, Continuous",,,44.7,12.4
+NCT04184622,True,BG003,15 mg Tirzepatide,"Age, Continuous",,,44.9,12.3
+NCT04184622,True,BG004,Total,"Age, Continuous",,,44.9,12.5
+NCT04788511,True,BG000,Semaglutide 2.4 mg,"Age, Continuous",,,69,9
+NCT04788511,True,BG001,Placebo,"Age, Continuous",,,68,10
+NCT04788511,True,BG002,Total,"Age, Continuous",,,68,10
+NCT04657003,True,BG000,Placebo,"Age, Continuous",,,54.7,10.5
+NCT04657003,True,BG001,10 mg Tirzepatide,"Age, Continuous",,,54.3,10.7
+NCT04657003,True,BG002,15 mg Tirzepatide,"Age, Continuous",,,53.6,10.6
+NCT04657003,True,BG003,Total,"Age, Continuous",,,54.2,10.6
+NCT04657016,True,BG000,Placebo,"Age, Continuous",,,45.70,11.79
+NCT04657016,True,BG001,Tirzepatide,"Age, Continuous",,,45.40,12.59
+NCT04657016,True,BG002,Total,"Age, Continuous",,,45.60,12.18
+NCT04660643,True,BG000,Placebo,"Age, Continuous",,,47.15,12.38
+NCT04660643,True,BG001,Tirzepatide MTD,"Age, Continuous",,,48.27,12.79
+NCT04660643,True,BG002,Total,"Age, Continuous",,,47.71,12.59
+NCT04847557,True,BG000,Tirzepatide - MTD,"Age, Continuous",,,65.50,10.53
+NCT04847557,True,BG001,Placebo,"Age, Continuous",,,65.00,10.87
+NCT04847557,True,BG002,Total,"Age, Continuous",,,65.20,10.70
+NCT04844918,True,BG000,10 mg Tirzepatide,"Age, Continuous",,,49.00,10.87
+NCT04844918,True,BG001,15 mg Tirzepatide,"Age, Continuous",,,51.10,10.30
+NCT04844918,True,BG002,Placebo,"Age, Continuous",,,52.30,10.93
+NCT04844918,True,BG003,Total,"Age, Continuous",,,50.80,10.74
+NCT04916470,True,BG000,Semaglutide 2.4 mg,"Age, Continuous",,,68,9
+NCT04916470,True,BG001,Placebo,"Age, Continuous",,,69,9
+NCT04916470,True,BG002,Total,"Age, Continuous",,,68,9
+NCT05024032,True,BG000,10 mg Tirzepatide,"Age, Continuous",,,34.70,7.24
+NCT05024032,True,BG001,15 mg Tirzepatide,"Age, Continuous",,,35.80,9.33
+NCT05024032,True,BG002,Placebo,"Age, Continuous",,,37.80,10.24
+NCT05024032,True,BG003,Total,"Age, Continuous",,,36.10,9.07
+NCT05040971,True,BG000,Semaglutide 2.4 mg,"Age, Continuous",,,53,11
+NCT05040971,True,BG001,Placebo,"Age, Continuous",,,53,11
+NCT05040971,True,BG002,Total,"Age, Continuous",,,53,11
+NCT05035095,True,BG000,Oral Semaglutide 50 mg,"Age, Continuous",,,49,13
+NCT05035095,True,BG001,Placebo,"Age, Continuous",,,50,12
+NCT05035095,True,BG002,Total,"Age, Continuous",,,50,13
+NCT05064735,True,BG000,Semaglutide 2.4 mg,"Age, Continuous",,,56,10
+NCT05064735,True,BG001,Placebo,"Age, Continuous",,,56,10
+NCT05064735,True,BG002,Total,"Age, Continuous",,,56,10
+NCT05132088,True,BG000,Oral Semaglutide 50 mg,"Age, Continuous",,,50,11
+NCT05132088,True,BG001,Oral Semaglutide Placebo,"Age, Continuous",,,49,12
+NCT05132088,True,BG002,Total,"Age, Continuous",,,49,11
+NCT05173714,False,,,,,,,
+NCT05412004,True,BG000,Tirzepatide MTD_GPI1,"Age, Customized",<50years,,63,
+NCT05412004,True,BG001,Placebo_GPI1,"Age, Customized",<50years,,62,
+NCT05412004,True,BG002,Tirzepatide MTD_GPI2,"Age, Customized",<50years,,54,
+NCT05412004,True,BG003,Placebo_GPI2,"Age, Customized",<50years,,45,
+NCT05412004,True,BG004,Total,"Age, Customized",<50years,,224,
+NCT05412004,True,BG000,Tirzepatide MTD_GPI1,"Age, Customized",>=50years,,51,
+NCT05412004,True,BG001,Placebo_GPI1,"Age, Customized",>=50years,,58,
+NCT05412004,True,BG002,Tirzepatide MTD_GPI2,"Age, Customized",>=50years,,66,
+NCT05412004,True,BG003,Placebo_GPI2,"Age, Customized",>=50years,,70,
+NCT05412004,True,BG004,Total,"Age, Customized",>=50years,,245,
+NCT05556512,False,,,,,,,
+NCT05564117,True,BG000,Oral Semaglutide 25 mg,"Age, Continuous",,,48,13
+NCT05564117,True,BG001,Placebo,"Age, Continuous",,,47,13
+NCT05564117,True,BG002,Total,"Age, Continuous",,,48,13
+NCT05567796,False,,,,,,,
+NCT05087342,False,,,,,,,
+NCT05646706,True,BG000,Semaglutide 7.2 mg,"Age, Continuous",,,47,12
+NCT05646706,True,BG001,Semaglutide 2.4 mg,"Age, Continuous",,,46,12
+NCT05646706,True,BG002,Placebo,"Age, Continuous",,,48,12
+NCT05646706,True,BG003,Total,"Age, Continuous",,,47,12
+NCT05649137,True,BG000,Semaglutide 7.2 mg,"Age, Continuous",,,57,10
+NCT05649137,True,BG001,Semaglutide 2.4 mg,"Age, Continuous",,,58,10
+NCT05649137,True,BG002,Placebo,"Age, Continuous",,,55,10
+NCT05649137,True,BG003,Total,"Age, Continuous",,,56,10
+NCT05394519,False,,,,,,,
+NCT05536804,False,,,,,,,
+NCT05813925,False,,,,,,,
+NCT05822830,True,BG000,15 mg or MTD - Tirzepatide,"Age, Continuous",,,45.00,12.94
+NCT05822830,True,BG001,2.4 mg or MTD - Semaglutide,"Age, Continuous",,,44.40,12.74
+NCT05822830,True,BG002,Total,"Age, Continuous",,,44.70,12.84
+NCT06005012,False,,,,,,,
+NCT06047548,False,,,,,,,
+NCT06131437,False,,,,,,,
+NCT06299098,False,,,,,,,
+NCT06423599,False,,,,,,,
+NCT06388187,False,,,,,,,
+NCT06662383,False,,,,,,,
+NCT06918405,False,,,,,,,
+NCT06780449,False,,,,,,,
+NCT06582875,False,,,,,,,
+NCT06499857,False,,,,,,,
+NCT07011667,False,,,,,,,
+NCT06937086,False,,,,,,,
+NCT06937099,False,,,,,,,
+NCT06847399,False,,,,,,,
+NCT07150975,False,,,,,,,
+NCT06909006,False,,,,,,,
+NCT07285902,False,,,,,,,
+NCT07284979,False,,,,,,,
+NCT07481747,False,,,,,,,
+NCT07446998,False,,,,,,,
+NCT07400107,False,,,,,,,
+NCT07564414,False,,,,,,,
+NCT07770841,False,,,,,,,
+NCT07743983,False,,,,,,,
+NCT07668414,False,,,,,,,
+NCT07881458,False,,,,,,,
+NCT07846865,False,,,,,,,
+NCT07881432,False,,,,,,,

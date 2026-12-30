@@ -1,0 +1,7 @@
+leg,original_k,original_n,original_pct,validation_k,validation_n,validation_pct,validation_wilson95,pooled_k,pooled_n,pooled_pct,pooled_wilson95
+"Phase 3 RCT primary, zero analyses",42,169,24.85,57,180,31.67,"[25.31, 38.78]",99,349,28.37,"[23.89, 33.31]"
+Limitations & Caveats empty,539,600,89.83,536,600,89.33,"[86.61, 91.56]",1075,1200,89.58,"[87.73, 91.19]"
+Baseline sex present,600,600,100.0,600,600,100.0,"[99.36, 100.0]",1200,1200,100.0,"[99.68, 100]"
+Baseline race/ethnicity present,600,600,100.0,600,600,100.0,"[99.36, 100.0]",1200,1200,100.0,"[99.68, 100]"
+Subgroup outcome/AE group title (proxy),3,600,0.5,5,600,0.83,"[0.36, 1.94]",8,1200,0.67,"[0.34, 1.31]"
+"Overall multi-group primary, zero analyses",232,465,49.89,246,466,52.79,"[48.25, 57.28]",478,931,51.34,"[48.13, 54.54]"

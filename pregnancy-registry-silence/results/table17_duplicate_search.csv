@@ -1,0 +1,42 @@
+section,item,value,note
+cohort,event_trials,1571,
+cohort,unique_nct_ids,1571,
+cohort,with_org_study_id,1571,
+cohort,with_secondary_ids,864,
+cohort,with_acronym,485,
+cohort,with_lead_sponsor,1571,
+exact_duplicate_groups,nct_id,0,
+exact_duplicate_groups,exact_normalized_brief_title,10,
+exact_duplicate_groups,exact_normalized_official_title,26,
+exact_duplicate_groups,org_study_id_plus_sponsor,0,
+exact_duplicate_groups,org_study_id_alone_len>=6,0,
+exact_duplicate_groups,acronym_plus_sponsor,1,
+exact_duplicate_groups,secondary_id_shared,4,
+exact_duplicate_groups,fingerprint_enroll_female_eventsmax_primtrue_ev>=2,1,
+exact_duplicate_groups,fingerprint_enroll_female_eventsmax_ev>=5,1,
+exact_duplicate_groups,fingerprint_female_eventsmax_armsig_ev>=5,1,
+exact_duplicate_groups,sponsor_enrollment_startmonth,4,
+exact_duplicate_groups,fingerprint_pair_includes_known_duplicate_record,1,boolean only; the duplicate record is named in code/07
+near_duplicate_candidates,candidate_pairs_score>=3_or_title_jaccard>=0.75,117,"trial-level list in scratch duplicate_candidate_pairs.csv; adjudication single-coder, see README Limitations"
+near_duplicate_candidates,candidate_pairs_same_org_study_id,0,
+near_duplicate_candidates,nct_cross_references_directed,49,trial-level list in scratch duplicate_nct_cross_references.csv
+near_duplicate_candidates,nct_cross_referenced_trials,73,
+shared_result_pmids,trials_with_result_pmid,184,
+shared_result_pmids,distinct_result_pmids,349,
+shared_result_pmids,result_pmids_shared_by_>1_cohort_trial,29,normal twin/sibling reporting pattern; proxy only
+shared_result_pmids,cohort_trials_in_shared_pmid_groups,38,
+impact,headline (no removal),removed=0; rate=7.1986/1000 (4700/652907); visibility=409/1549=26.404%; live_birth_ae=0/1549; accounted_bound<=15.35%,
+impact,"worst-case: one per candidate pair, greedy disjoint (117 pairs)",removed=92; rate=7.2937/1000 (4507/617933); visibility=375/1457=25.738%; live_birth_ae=0/1457; accounted_bound<=14.85%,
+impact,worst-case: one per exact-official-title group,removed=26; rate=7.2462/1000 (4641/640476); visibility=397/1523=26.067%; live_birth_ae=0/1523; accounted_bound<=15.11%,
+impact,remove all NCT-cross-referenced trials (overkill),removed=73; rate=7.1563/1000 (4451/621970); visibility=382/1476=25.881%; live_birth_ae=0/1476; accounted_bound<=15.14%,
+impact,"remove all extension/long-term/continuation-titled trials (estimand change, not a duplicate correction)",removed=182; rate=6.9008/1000 (4082/591522); visibility=342/1367=25.018%; live_birth_ae=0/1367; accounted_bound<=14.49%,
+impact,"adversarial: remove highest-rate denominator trials until rate <7.0/1,000",trials_removed=27; resulting=6.995,
+impact,"adversarial: remove lowest-rate denominator trials until rate >7.4/1,000",trials_removed=36; resulting=7.602,
+impact,adversarial: remove adverse-visibility trials until visibility <=25.4%,trials_removed=21; resulting=25.39,
+impact,adversarial: remove non-adverse-visibility trials until visibility >=27.4%,trials_removed=57; resulting=27.41,
+impact,remove 1 average duplicate(s),rate=7.1986/1000,rate-neutral by construction
+impact,remove 10 average duplicate(s),rate=7.1986/1000,rate-neutral by construction
+impact,remove 50 average duplicate(s),rate=7.1986/1000,rate-neutral by construction
+extension_census,extension_titled_trials,182,"women counted per trial enrollment, not unique women"
+extension_census,extension_maximum_period_events,653,
+extension_census,extension_women_enrolled,61385,

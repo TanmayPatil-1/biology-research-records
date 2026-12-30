@@ -1,0 +1,33 @@
+brand,app,year,ins,reasons
+KALYDECO,NDA203188,2012,True,label:largely-pediatric/young-or-pregnancy
+ORKAMBI,NDA206038,2015,True,label:largely-pediatric/young-or-pregnancy
+ADDYI,NDA022526,2015,False,indication:age-capped/premenopausal
+EXONDYS 51,NDA206488,2016,True,label:largely-pediatric/young-or-pregnancy
+EMFLAZA,NDA208684,2017,True,label:largely-pediatric/young-or-pregnancy
+OMEGAVEN,NDA210589,2018,True,indication:pediatric-only
+ANNOVERA,NDA209627,2018,False,indication:contraception/postpartum/reproductive
+VYLEESI (AUTOINJECTOR),NDA210557,2019,False,indication:age-capped/premenopausal
+VYONDYS 53,NDA211970,2019,True,label:largely-pediatric/young-or-pregnancy
+VILTEPSO,NDA212154,2020,True,label:largely-pediatric/young-or-pregnancy
+DANYELZA,BLA761171,2020,True,label:largely-pediatric/young-or-pregnancy
+AMONDYS 45,NDA213026,2021,False,label:largely-pediatric/young-or-pregnancy
+NULIBRY,NDA214018,2021,True,label:largely-pediatric/young-or-pregnancy
+AZSTARYS,NDA212994,2021,True,indication:pediatric-only
+NEXTSTELLIS,NDA214154,2021,False,indication:contraception/postpartum/reproductive
+BYLVAY,NDA215498,2021,True,label:largely-pediatric/young-or-pregnancy
+ZTALMY,NDA215904,2022,True,label:largely-pediatric/young-or-pregnancy
+LAMZEDE,BLA761278,2023,True,label:largely-pediatric/young-or-pregnancy
+ZURZUVAE,NDA217369,2023,True,label:largely-pediatric/young-or-pregnancy; indication:contraception/postpartum/reproductive
+VEOPOZ,BLA761339,2023,True,label:largely-pediatric/young-or-pregnancy
+AGAMREE,NDA215239,2023,True,label:largely-pediatric/young-or-pregnancy
+DUVYZAT,NDA217865,2024,False,label:largely-pediatric/young-or-pregnancy
+MIPLYFFA,NDA214927,2024,True,label:largely-pediatric/young-or-pregnancy
+AQNEURSA,NDA219132,2024,True,label:largely-pediatric/young-or-pregnancy
+UNITUXIN,BLA125516,,False,pediatric-onset-disease
+STRENSIQ,BLA125513,,False,pediatric-onset-disease
+EPIDIOLEX,NDA210365,,False,pediatric-onset-disease
+DIACOMIT,NDA206709,,False,pediatric-onset-disease
+SEYSARA,NDA209521,,True,low-elderly-prevalence:acne/ADHD
+AKLIEF,NDA211527,,False,low-elderly-prevalence:acne/ADHD
+WINLEVI,NDA213433,,True,low-elderly-prevalence:acne/ADHD
+QELBREE,NDA211964,,True,low-elderly-prevalence:acne/ADHD

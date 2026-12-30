@@ -1,0 +1,224 @@
+# Raw participant-level / trial-level data are never committed here;
+# analysis code re-downloads public source data from its origin, and
+# only aggregate results, code, figures, and notes ship.
+#
+# Defense in depth only: this file is not the publication screen.
+# Records are published from an explicit allowlist after screening, and
+# an allowlist/API-based push does not consult .gitignore at all. A raw
+# or participant-level file present in this tree is a blocker whether
+# or not a rule below ignores it -- remove it; do not rely on these
+# rules to keep it out of a release. Conversely, shipping a new file
+# type, or a new file under data/ (beyond the shipped notes) or
+# outputs/, requires an explicit exception below, added deliberately.
+#
+# Extension rules use bracket classes so they match any letter case
+# (for example *.[xX][pP][tT] matches .xpt, .XPT, and .Xpt).
+
+
+# Raw participant-level / registry / signal data formats
+*.[xX][pP][tT]
+*.[sS][aA][sS]7[bB][dD][aA][tT]
+*.[sS][aA][sS]7[bB][cC][aA][tT]
+*.[dD][tT][aA]
+*.[sS][aA][vV]
+*.[zZ][sS][aA][vV]
+*.[pP][oO][rR]
+*.[dD][aA][tT]
+*.[pP][aA][rR][qQ][uU][eE][tT]
+*.[fF][eE][aA][tT][hH][eE][rR]
+*.[aA][rR][rR][oO][wW]
+*.[hH]5
+*.[hH][dD][fF]5
+*.[rR][dD][sS]
+*.[rR][dD][aA][tT][aA]
+*.[nN][pP][yY]
+*.[nN][pP][zZ]
+*.[mM][aA][tT]
+*.[nN][cC]
+*.[cC][dD][fF]
+*.[dD][bB]
+*.[sS][qQ][lL][iI][tT][eE]
+*.[sS][qQ][lL][iI][tT][eE]3
+*.[dD][uU][cC][kK][dD][bB]
+*.[aA][cC][cC][dD][bB]
+*.[mM][dD][bB]
+*.[dD][cC][mM]
+*.[nN][iI][iI]
+*.[eE][dD][fF]
+*.[hH][eE][aA]
+
+# Row-level text dumps (aggregate tables ship as .csv/.json instead)
+*.[jJ][sS][oO][nN][lL]
+*.[nN][dD][jJ][sS][oO][nN]
+*.[tT][sS][vV]
+*.[pP][sS][vV]
+
+# Spreadsheets (opaque; aggregate tables ship as .csv instead)
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS]
+*.[xX][lL][sS][mM]
+*.[xX][lL][sS][bB]
+*.[oO][dD][sS]
+
+# Serialized objects / model checkpoints (opaque binary)
+*.[pP][kK][lL]
+*.[pP][iI][cC][kK][lL][eE]
+*.[jJ][oO][bB][lL][iI][bB]
+*.[dD][iI][lL][lL]
+*.[cC][kK][pP][tT]
+*.[pP][tT]
+*.[pP][tT][hH]
+*.[oO][nN][nN][xX]
+
+# Archives and compressed dumps (*.gz also covers .csv.gz, .json.gz,
+# .tar.gz and .nii.gz)
+*.[zZ][iI][pP]
+*.[tT][aA][rR]
+*.[tT][gG][zZ]
+*.[gG][zZ]
+*.[bB][zZ]2
+*.[xX][zZ]
+*.7[zZ]
+*.[rR][aA][rR]
+*.[zZ][sS][tT]
+
+# Notebooks embed cell outputs; curated code ships as .py instead
+*.[iI][pP][yY][nN][bB]
+
+# Raw formats disguised with a second extension
+*.[xX][pP][tT].*
+*.[dD][aA][tT].*
+*.[pP][kK][lL].*
+
+# Python bytecode and local environments
+__pycache__/
+*.[pP][yY][cCdDoO]
+.venv/
+venv/
+.tmp/
+.mplconfig/
+.ipynb_checkpoints/
+
+# OS / editor junk and partial downloads
+.DS_Store
+Thumbs.db
+*.part
+*.crdownload
+*~
+
+# Credentials must never be committed
+.env
+.env.*
+*.[pP][eE][mM]
+*.[kK][eE][yY]
+*.[pP]12
+
+# Local scratch / raw-download directories, wherever they appear
+**/work/
+**/raw/
+**/raw_data/
+**/scratch/
+
+# Downloaded data: everything under any data/ is ignored except the shipped
+# notes README.txt, .gitkeep, and .gitignore. The patterns below match
+# every other name directly (character-class trie + length patterns), so
+# the shipped notes need no negation exception and cannot be silently
+# dropped by deleting one. Do not hand-edit single lines of this block;
+# regenerate it as a whole if the shipped-note set ever changes. Any
+# other shipped file under any data/ still needs a named negation exception
+# after this block, added deliberately.
+**/data/[!.R]*
+**/data/.[!g]*
+**/data/R[!E]*
+**/data/.g[!i]*
+**/data/RE[!A]*
+**/data/.gi[!t]*
+**/data/REA[!D]*
+**/data/.git[!ik]*
+**/data/READ[!M]*
+**/data/.giti[!g]*
+**/data/.gitk[!e]*
+**/data/READM[!E]*
+**/data/.gitig[!n]*
+**/data/.gitke[!e]*
+**/data/README[!.]*
+**/data/.gitign[!o]*
+**/data/.gitkee[!p]*
+**/data/README.[!t]*
+**/data/.gitigno[!r]*
+**/data/README.t[!x]*
+**/data/.gitignor[!e]*
+**/data/README.tx[!t]*
+**/data/?
+**/data/??
+**/data/???
+**/data/????
+**/data/?????
+**/data/??????
+**/data/???????
+**/data/?????????
+**/data/???????????*
+**/data/README.t
+**/data/.gitigno
+**/data/.gitkeep?*
+**/data/*/*
+# Shipped derived rerun inputs (named exceptions; raw/all-pulled
+# files in that data/ stay ignored by the block above).
+!glp1-function-gap/data/included.csv
+!glp1-function-gap/data/outcomes_included56.csv
+!glp1-function-gap/data/bmi_broad_extra_trials.csv
+!glp1-function-gap/data/outcomes_bmi_broad_extra.csv
+!glp1-function-gap/data/age_baseline_inputs.csv
+# Same construction for the extra raw-download dirs: only .gitkeep ships.
+**/data_cycle2/[!.]*
+**/data_cycle2/.[!g]*
+**/data_cycle2/.g[!i]*
+**/data_cycle2/.gi[!t]*
+**/data_cycle2/.git[!k]*
+**/data_cycle2/.gitk[!e]*
+**/data_cycle2/.gitke[!e]*
+**/data_cycle2/.gitkee[!p]*
+**/data_cycle2/?
+**/data_cycle2/??
+**/data_cycle2/???
+**/data_cycle2/????
+**/data_cycle2/?????
+**/data_cycle2/??????
+**/data_cycle2/???????
+**/data_cycle2/?????????*
+**/data_cycle2/*/*
+**/data_extra/[!.]*
+**/data_extra/.[!g]*
+**/data_extra/.g[!i]*
+**/data_extra/.gi[!t]*
+**/data_extra/.git[!k]*
+**/data_extra/.gitk[!e]*
+**/data_extra/.gitke[!e]*
+**/data_extra/.gitkee[!p]*
+**/data_extra/?
+**/data_extra/??
+**/data_extra/???
+**/data_extra/????
+**/data_extra/?????
+**/data_extra/??????
+**/data_extra/???????
+**/data_extra/?????????*
+**/data_extra/*/*
+
+# Scratch outputs: only the named aggregate exceptions are tracked.
+# Those aggregates are data-like files in a scratch directory, so
+# they stay exception-dependent by design: the blanket below is
+# what keeps every other output out, and each negation is the
+# deliberate allowlist entry for one shipped aggregate.
+**/outputs/*
+!anaemia-cutoff-over65/outputs/01_ferritin_single_cycle_results_raw.csv
+!anaemia-cutoff-over65/outputs/02_pooled_ferritin_check_output.txt
+!anaemia-cutoff-over65/outputs/02_pooled_ferritin_check_results_raw.csv
+!anaemia-cutoff-over65/outputs/03_pooled_mcv_variant_output.txt
+!anaemia-cutoff-over65/outputs/05_proper_weights_results.csv
+!anaemia-cutoff-over65/outputs/05_proper_weights_results.json
+!anaemia-cutoff-over65/outputs/06_quantile_variance_results.json
+!anaemia-cutoff-over65/outputs/07_mcv_proxy.json
+!anaemia-cutoff-over65/outputs/07_strata_results.csv
+!anaemia-cutoff-over65/outputs/13_ageband_design_results.csv
+!anaemia-cutoff-over65/outputs/13_ageband_design_results.json

@@ -1,0 +1,427 @@
+reason_string,participants,trials,standard9
+Withdrawal by Subject,16977,268,1
+Death,8429,128,1
+Subject Received Alternative Authorised Vaccine,7959,1,0
+Lost to Follow-up,6572,191,1
+"Consent withdrawal, not due to a (S)AE",3441,1,0
+Adverse Event,2990,166,1
+Protocol Specified Withdrawal Criterion Met,2279,1,0
+Other,1149,30,1
+Physician Decision,782,98,1
+Progressive Disease,742,12,0
+Lack of Efficacy,663,35,1
+Entered Expanded Access Program (EAP)/Navigator,627,1,0
+Ongoing in Study,478,2,0
+"Completed Study, but not positive for influenza by RT-PCR (not included in ITTI population)",396,1,0
+Migrated/moved from the study area,385,1,0
+Disease progression,355,6,0
+Protocol Violation,335,72,1
+Disease Relapse,332,1,0
+Reason Not Specified,316,5,0
+Did not fulfill rand criteria for DBT,264,1,0
+Study terminated by sponsor,242,1,0
+Study Ended by Sponsor,228,4,0
+Miscellaneous,174,5,0
+Withdrew Consent,142,4,0
+Reason not Specified,124,6,0
+103 did not complete the survey,103,1,0
+Disease progression/relapse,97,1,0
+Survival follow-up discontinued by sponsor,95,1,0
+Ongoing in study,95,1,0
+Alive and on study,94,1,0
+Study Concluded by Sponsor,92,1,0
+Subject choice,89,1,0
+"Other, not specified",88,4,0
+Lack of Efficacy or Use of antifungal therapy,84,1,0
+Study closure by Sponsor,68,1,0
+Withdrew consent,66,4,0
+Protocol Deviation,64,9,0
+Global Deterioration of Health Status,61,1,0
+Screen Failure,58,5,0
+Consent withdrawn by subject,58,1,0
+Patient Decision,57,1,0
+Progressive disease,56,4,0
+Other Reasons,55,1,0
+Withdrawal by parent/guardian,53,2,0
+Participant decision,53,3,0
+Lack of Qualifying Event,52,1,0
+Study Terminated By Sponsor,52,1,0
+Ineligible,49,6,0
+Wish for pregnancy,44,1,0
+Did not receive tranfusion,44,1,0
+Disease Progression,43,2,0
+Did not move forward with 2nd Transplant,39,1,0
+Site Terminated by Sponsor,38,4,0
+Study Completed by Sponsor,38,1,0
+Investigator's Discretion,37,2,0
+Pregnancy,36,21,1
+Discontinued,36,1,0
+Sponsor Decision,36,4,0
+Did not meet inclusion criteria,32,2,0
+Withdrawal of Consent,31,2,0
+Sponsor Discontinued Study,31,1,0
+"Progressive Disease, Per Protocol",30,1,0
+Patient Lost to Follow Up,30,1,0
+Transferred to long-term extension study,29,1,0
+Parent Requested Withdrawal,29,1,0
+On protocol treatment,29,1,0
+Study Terminated by Sponsor,27,2,0
+Non-Compliance With Study Drug,26,3,0
+did not meet eligibility prior to Cycle #1,26,1,0
+Withdrawal By Parent/Guardian,26,3,0
+No longer met eligibility criteria,25,1,0
+Not completed but analyzed,25,1,0
+Various other reasons,25,1,0
+"Other, Not Specified",24,5,0
+Enrolled but not treated,22,2,0
+"eg., meds change, lack of efficacy, etc.",22,1,0
+Participant withdrew consent,22,3,0
+did not meet eligibility criteria after consenting,22,1,0
+"Non-responding completer, Not eligible for extension study, Use of any restricted Medications",21,1,0
+Discharged prior to Xa level,20,1,0
+Withdrawal Criteria Met,19,1,0
+HIV-1 seroconversion,18,1,0
+Patients remain in Long-Term Follow-Up,17,1,0
+Completed treatment as per protocol,17,1,0
+Adverse events (AEs),17,1,0
+17 failed 2 attention check questions,17,1,0
+WITHDRAWAL FOR OTHER TREATMENT; UNABLE TO COMPLETE INJECTION PROCEDURES,17,1,0
+Randomized in error or Disqualified,16,1,0
+Progression of disease,15,1,0
+Survival Follow-up No Longer Required per Protocol Amendment,15,1,0
+Reason Not Disclosed to Prevent Genetic Unblinding,15,1,0
+Not treated,14,4,0
+Unsatisfactory therapeutic effect,14,2,0
+Relapsed,14,1,0
+Withdrawal criteria,13,1,0
+Protocol deviation,12,7,0
+Randomized but not treated,11,2,0
+Other reasons,11,3,0
+GCP violations,11,1,0
+"Discontinued Due to PD, Moved to Crossover Period",10,1,0
+Consent Withdrawn by Caregiver,10,1,0
+Withdrew prior to treatment,9,1,0
+Induction Day 28 Non Responder,9,1,0
+Patient/guardian decision,9,1,0
+Various reasons,8,1,0
+Progression disease,8,1,0
+"Other: early termination, telemedicine visits",8,1,0
+Failure to expand autologous mesenchymal stem cell product according to protocol specifications,8,1,0
+Non-compliance,8,3,0
+HIV Infection,8,1,0
+Non-compliance with IMP,8,1,0
+Eligibility criteria not met,8,1,0
+Adverse event unrelated to study drug,8,2,0
+Not otherwise specified,8,1,0
+Unsatisfactory Therapeutic Response,8,1,0
+PI Decision,8,1,0
+Other reason than listed,8,1,0
+Non-Compliance with Study Drug,7,4,0
+"Other (Early termination, COVID, Family issue)",7,1,0
+Ineligible (incomplete post-HIFU),7,1,0
+Study Site Terminated by Sponsor,7,1,0
+Other than specified,7,1,0
+Participant unable to adhere,7,1,0
+Patient decision,7,1,0
+WITHDREW CONSENT,7,1,0
+Investigator Request,7,1,0
+Did not start treatment,7,1,0
+Screen Fail,7,1,0
+Refusal unrelated to AE,7,1,0
+Limited Study Drug Effectiveness,7,1,0
+Non-compliance with Study Procedures,7,1,0
+Incorrect inclusion ineligible patient,7,1,0
+Other reason,6,2,0
+Bled requiring enoxaparin cessation,6,1,0
+Not evaluable per protocol criteria,6,1,0
+Disease Progression after treatment started,6,1,0
+Other - Various,6,1,0
+Due to COVID-19 pandemic,6,1,0
+Trial Termination by Sponsor,6,1,0
+Patient death,6,1,0
+Administrative Reasons,6,1,0
+Other Miscellaneous Reasons,6,1,0
+Participant Decision,6,1,0
+"Multiple reasons for study discontinuation documented; excluding death, primary reason not reported",6,1,0
+Personal reasons,6,1,0
+Never started treatment,5,1,0
+"Neutrophil count decrease, COVID-19",5,1,0
+Timing of transplant and randomization,5,1,0
+Not evaluable for treatment review,5,1,0
+Did not Receive Treatment,5,1,0
+Investigational Product Non-compliance,5,1,0
+Protocol-specified withdrawal criterion met,5,1,0
+Non-compliant,5,1,0
+Investigator decision,5,2,0
+Not Treated,5,1,0
+Participants decision,5,1,0
+Site closed,5,1,0
+Only 1 insert,5,1,0
+Study Ended By Sponsor While in Survival Follow-Up,5,1,0
+Randomized//Treatment not initiated,5,1,0
+Other-unspecified,5,2,0
+surgery cancelled,5,1,0
+Did not receive protocol treatment,5,1,0
+Moved from the study area,5,1,0
+Participant Relocation,5,1,0
+Lung Transplant,5,1,0
+Other Reason,5,1,0
+Non-compliance With Study Drug,4,2,0
+Sponsor Termination,4,1,0
+Study drug toxicity,4,1,0
+Serious Adverse Event,4,1,0
+Severe non-compliance,4,1,0
+Adverse Event Related to Progression,4,1,0
+Randomization failure,4,1,0
+No study drug administered or protocol deviation,4,1,0
+Sponsor decision - Randomization closed,4,1,0
+Assent/consent Withdrawn by Subject,4,1,0
+Subjects Related to Each Other,4,1,0
+Covid-19 Pandemic Circumstances,4,1,0
+Completed treatment but missed Week 144 visit,4,1,0
+Met Ineligibility Criteria During the Study,4,1,0
+"Multiple reasons for study discontinuation documented; including death, primary reason not reported",4,1,0
+Participant no longer meets study criteria,4,1,0
+ineligible for Y-90,4,1,0
+Unable to come for follow-ups due to relocation or new job,4,1,0
+Did not start radiotherapy,3,1,0
+Alternative therapy,3,1,0
+Complicating disease,3,3,0
+Symptomatic deterioration,3,1,0
+Non-compliance with Study Drug,3,1,0
+Did not receive treatment,3,2,0
+No Longer Meets Eligibility Criteria,3,1,0
+Participant choice,3,1,0
+Consent withdrawn,3,1,0
+Refused study medication,3,1,0
+Device issue,3,1,0
+Incarcerated,3,2,0
+Off Treatment on Post-Treatment-Discontinuation Follow-up,3,1,0
+Discontinued Niclosamide/ Placebo,3,1,0
+Unclassified,3,1,0
+Patient decision to discontinue treatment,3,1,0
+Not Eligible,3,1,0
+Unresectable,3,1,0
+Missing primary outcome,3,1,0
+Other (Unknown),3,1,0
+Discontinued Intervention,3,1,0
+Reason Unspecified,3,1,0
+PROGRESSIVE DISEASE,3,1,0
+Graft Failure,3,1,0
+Relapse,3,1,0
+"Other, Multiple categories",3,1,0
+Randomized but Not Dosed,3,1,0
+Subject decision,3,1,0
+Sponsor's Decision,3,1,0
+Still on treatment,3,1,0
+Never started protocol therapy,3,1,0
+relocated out of region,3,1,0
+"Dosed, but Did Not Complete Run-in Period",3,1,0
+2 in the treatment arm did not meet treatment eligibility; a healthy control screen failed,3,1,0
+Discontinued by Sponsor,3,1,0
+Worsening of disease,2,1,0
+No Study Drug,2,1,0
+Non-response,2,1,0
+Not valid for analysis,2,1,0
+Initiated heparin infusion on floor,2,1,0
+Unexpected return to OR,2,1,0
+Non-compliance with procedures,2,1,0
+"Adverse event, non-fatal",2,1,0
+Withdrawal by Sponsor,2,2,0
+Consent Withdrawn,2,1,0
+Cancelled prior to treatment,2,1,0
+Never Treated,2,1,0
+Cancel (rapid disease progression),2,1,0
+Didn't receive treatment,2,1,0
+Inadequate response to therapy,2,1,0
+Maximum clinical benefit,2,1,0
+incorrect enrolment,2,1,0
+Prolonged Dosing Interval,2,1,0
+Study treatment becomes impossible due to changing hospital or other reasons,2,1,0
+Not willing to come to the hospital,2,1,0
+Reason not specified,2,2,0
+Surgery,2,2,0
+Refused further treatment,2,1,0
+Travel restrictions due to COVID-19,2,1,0
+Requirement of prohibited concomitant medication,2,1,0
+Rapidly declined before 1st follow-up scan,2,1,0
+Incorrect pathological diagnosis on internal review,2,1,0
+Hospitalization,2,1,0
+Did not proceed to transplant,2,1,0
+Patients did not receive IP,2,1,0
+Technical inability to undergo procedure,2,1,0
+Not evaluable at 3 month timepoint,2,1,0
+Pregnancy planned,2,1,0
+Pursue chemoradiation,2,1,0
+Break from chemotherapy,2,1,0
+Failed to achieve Complete Remission after Induction Block III,2,1,0
+Placebo shortage,2,1,0
+Poor compliance to protocol,2,1,0
+Severe illness prior to Day 1 of treatment,2,1,0
+Hypersensitivity reaction to Paclitaxel,2,1,0
+Randomized not dosed,2,1,0
+Elevated Enzymes,2,1,0
+"Randomized, not treated",2,1,0
+Non-compliance with study drug,2,2,0
+Did not provide follow-up data,2,1,0
+Unable to Tolerate Study Drug,2,1,0
+Use of Excluded Medication,2,1,0
+Enrolled but treatment not administered,2,1,0
+Reasons other than above listed,2,1,0
+Burden of study procedures,2,1,0
+Perceived lack of efficacy,2,1,0
+Death of a baby,2,1,0
+Participant placed in hospice care,2,1,0
+Became ineligible after enrollment,2,1,0
+Unable to comply with study requirements,1,1,0
+On treatment,1,1,0
+Lack of clinical benefit,1,1,0
+Maintained PR and moved to observation only,1,1,0
+Withdrawal of consent (not due to adverse event),1,1,0
+Found Another Malignancy After Starting Trial,1,1,0
+Randomized by Mistake with Study Treatment,1,1,0
+Non-compliance with Study Schedule,1,1,0
+Anxiety related to MRI scanner,1,1,0
+Complicating disease/intercurrent illness,1,1,0
+Switched to alternative treatment,1,1,0
+Administration of a wrong kit of study medication,1,1,0
+Site Terminated by the Sponsor,1,1,0
+Subject Moved,1,1,0
+Medication distribution error,1,1,0
+Required epidural placement,1,1,0
+developed acute renal failure,1,1,0
+Doses missed due to Covid-19 pandemic circumstances at the site,1,1,0
+Study drug did not pass QA/QC,1,1,0
+Other not specified,1,1,0
+Patient non-compliance,1,1,0
+Covid-19 research restrictions,1,1,0
+Visit 14 scheduling difficulties,1,1,0
+"Transplant nephrectomy, patient decision",1,1,0
+Noncompliance with study drug,1,1,0
+Withdrawn by subject due to dementia,1,1,0
+Randomization error,1,1,0
+Responded to Placebo Treatment and was not Allocated to Mydayis,1,1,0
+Early termination during Mydayis treatment,1,1,0
+technical issues in data collection Technical issues,1,1,0
+Other (Covid-19 Pandemic Circumstances),1,1,0
+Patient was taken off study for non-comp,1,1,0
+treatment interruption of more than 21 consecutive days observed in cycle 1,1,1,0
+Adverse event (central vision loss),1,1,0
+"Participant elected to drop out (i.e., not undergo second scan) but did not withdraw consent",1,1,0
+Early Termination,1,1,0
+Possible progression per treating physician,1,1,0
+Patient medically unable to continue,1,1,0
+Lack of results for blood levels,1,1,0
+Technical error,1,1,0
+Low level of drug in the blood,1,1,0
+Change of place of residence,1,1,0
+Apato Abulcasis Syndrome,1,1,0
+Subject took exclusionary medication,1,1,0
+Sub therapeutic blood levels Olanzapine,1,1,0
+Positive Urine Drug Screen,1,1,0
+Duplicate subject,1,1,0
+Sponsor requested,1,1,0
+Patient fraud with payment,1,1,0
+Noncompliance with protocol,1,1,0
+Enrolled but not Treated,1,1,0
+Subject moved from area and finds it difficult to return for visits.,1,1,0
+Subject restarted HAART prior to month 18.,1,1,0
+Absence of target lesion,1,1,0
+Not evaluable,1,1,0
+Not brought to surgery due to brain metastasis,1,1,0
+Reason not given,1,1,0
+Condition under investigation worsened,1,1,0
+Study specific withdrawal criteria,1,1,0
+Symptomatic Deterioration,1,1,0
+Not eligible due to transaminitis,1,1,0
+Patient did not meet the eligibility criteria for the study,1,1,0
+The index surgery was not performed hence no abdominal incision,1,1,0
+Failure to meet randomisation criteria,1,1,0
+no insert,1,1,0
+Missed last visit,1,1,0
+Surgery-hemispherotomy,1,1,0
+Seizures appeared resolved with epilepsy surgery,1,1,0
+Patient and Investigator choice,1,1,0
+Patient was prescribed CBD,1,1,0
+Participant moved to another country,1,1,0
+reason other than specified above,1,1,0
+non-compliance,1,1,0
+Participant noncompliance,1,1,0
+Bowel obstruction,1,1,0
+Investigator's discretion,1,1,0
+Clinical status did not improve,1,1,0
+Miscellaneous.,1,1,0
+TECHNICAL PROBLEMS,1,1,0
+Deemed Ineligible,1,1,0
+Cannot tolerate medication,1,1,0
+Too busy,1,1,0
+Incomplete outcome data,1,1,0
+Study closure at site,1,1,0
+Epilepsy surgery,1,1,0
+Left the country,1,1,0
+Patient didn't wish to continue,1,1,0
+PI decision,1,1,0
+"Signed consent, never began treartment",1,1,0
+Prematurely discontinued of the trial,1,1,0
+Subject did not meet inclusion criteria,1,1,0
+Randomized but Not Treated,1,1,0
+Surveillance,1,1,0
+Subject never received treatment and wasn't analyzed.,1,1,0
+Unacceptable toxicity,1,1,0
+Declined to take study medication,1,1,0
+Withdrew before starting study medication,1,1,0
+Inability to continue due to increased serum creatinine,1,1,0
+ESKD Resulting in Kidney Transplant,1,1,0
+Nurse not able to place IV so unable to complete visit,1,1,0
+Sponsor decision,1,1,0
+Abnormal laboratory value(s)#,1,1,0
+Administrative problems,1,1,0
+Screen failure (baseline dropout),1,1,0
+Physically unable to continue,1,1,0
+Subject discharged to hospice,1,1,0
+Partially Dosed; Refused to Swallow Entire Dose,1,1,0
+Did not meet all inclusion criteria,1,1,0
+Site Termination,1,1,0
+Death (COVID-19-Related),1,1,0
+Other (COVID-19-Related),1,1,0
+Long IP pause; Investigator decided termination,1,1,0
+Withdrawn By Sponsor,1,1,0
+Patient Did Not Comply With Safety Precautions,1,1,0
+Unplanned Elective Surgery,1,1,0
+Non-Compliance,1,1,0
+Site Closure; Subject did not want to transfer,1,1,0
+COVID-19 restrictions; Subject unable to return,1,1,0
+Subject Withdraw Consent (Fear Of Another Ae),1,1,0
+The Subject Can't Visit the Hospital Anymore,1,1,0
+Non-Compliance-PI early terminated the subject,1,1,0
+Complete response,1,1,0
+Intercurrent illness,1,1,0
+"""Patient proceeded with chest wall excision""",1,1,0
+"""Participant needed palliative radiation, which is not permitted on study""",1,1,0
+Accidental unblinding,1,1,0
+Participant got a job and no longer had time to participate.,1,1,0
+Exceeded protocol-specified maximum treatment delay unrelated to AE,1,1,0
+Administrative reason by sponsor,1,1,0
+Failure to meet randomization requirement,1,1,0
+Randomized by mistake,1,1,0
+Transportation issues / Non-compliance,1,1,0
+Non-compliance with study treatment,1,1,0
+COVID-19 Non-Infection Related,1,1,0
+Adverse Event: Ocular - Study Eye,1,1,0
+Adverse Event: Non-ocular,1,1,0
+Discontinued study without receiving study drug,1,1,0
+Patient Self-discontinuation,1,1,0
+"Adverse event, not serious",1,1,0
+Site Closed,1,1,0
+Per sponsor due to noncompliance,1,1,0
+Subject off study medication,1,1,0
+Not reported,1,1,0
+aspartate aminotransferase (AST) >= 2 times upper limit of normal (ULN),1,1,0
+Subject did not meet study Criteria,1,1,0
+"Screened failure, randomized by mistake",1,1,0
+alanine aminotransferase (ALT) >= 2 times ULN,1,1,0
+Pt withdrawn per DSMC request,1,1,0
+"completed all chemo cycles, however died prior to definitive surgery",1,1,0
+no detail provided,1,1,0
+Change of residence,1,1,0
+Imprisonment,1,1,0

@@ -1,0 +1,6 @@
+tier,tier_label,definition,event_drugbio_k,event_drugbio_n,event_drugbio_pct,nonevent_k,nonevent_n,nonevent_pct,rate_base_trials,rate_base_events_in_denom,rate_base_female_denom,rate_per_1000_women,rate_ci_lo,rate_ci_hi
+0,"0 none (classifier v2 tier; validated, weighted exact tier agreement 0.973, kappa_w 0.990 on fresh n=199)",No pregnancy or contraception/birth-control mention in eligibility text,441,1332,33.1,836,2500,33.4,465,1252,190929,6.56,6.2,6.93
+1,1 preg/test only (classifier v2 tier; validated),"Pregnancy/test/exclusion mention, no contraception/birth-control mention",311,1332,23.3,548,2500,21.9,403,1081,249116,4.34,4.08,4.61
+2,"2 mentioned, no requirement (classifier v2 tier; small n, do not rank)","Contraception/birth-control mentioned, no requirement detected",14,1332,1.1,18,2500,0.7,18,50,21906,2.28,1.69,3.01
+3,3 required generic (classifier v2 tier; validated),"Contraception requirement detected by validated classifier v2, generic wording only",296,1332,22.2,576,2500,23.0,312,1122,112188,10.0,9.42,10.6
+4,"4 required specified/highly-effective (classifier v2 tier; validated; dual-method component cautioned, sensitivity 0.716)",Contraception requirement detected + highly-effective phrase and/or named method(s)/dual phrase,270,1332,20.3,522,2500,20.9,273,663,69324,9.56,8.85,10.32

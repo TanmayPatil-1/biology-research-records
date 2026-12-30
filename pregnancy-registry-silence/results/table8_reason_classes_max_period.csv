@@ -1,0 +1,9 @@
+reason_class,events_in_max_period,pct_of_5521_events,trials_with_class_in_max_period
+Core pregnancy reason (e.g. 'Pregnancy'),4577,82.9,1521
+Outcome as reason (loss/termination/ectopic etc.; real pregnancy),276,5.0,7
+Pre-existing/enrollment (incl. IVF 'pregnant prior to cycle' 304),368,6.7,6
+"Negation/false/unconfirmed ('not pregnant', false pregnancy)",129,2.3,9
+"Composite/non-specific ('incarceration, pregnancy, misc')",85,1.5,8
+Wish/planning/trying to conceive,76,1.4,30
+Suspected/borderline only,5,0.1,4
+Partner/other person,5,0.1,5

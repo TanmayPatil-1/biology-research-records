@@ -1,0 +1,80 @@
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt
+  3756480 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/CBC_I.xpt
+  1543440 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/FERTIN_I.xpt
+  79280 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HSCRP_I.xpt
+  221200 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BIOPRO_I.xpt
+  2056320 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.xpt
+  1989600 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/COT_I.xpt
+  345760 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.xpt
+  6907360 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/KIQ_U_I.xpt
+  735040 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DIQ_I.xpt
+  4144720 bytes
+2015-16 (9971, 17) weight col WTMEC2YR
+2017-20 (15560, 17) weight col WTMECPRP
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt
+  2582160 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/CBC_L.xpt
+  1609840 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FERTIN_L.xpt
+  83360 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HSCRP_L.xpt
+  280560 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BIOPRO_L.xpt
+  2425520 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt
+  1563200 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/COT_L.xpt
+  409280 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/MCQ_L.xpt
+  3294000 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/KIQ_U_L.xpt
+  564320 bytes
+download https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.xpt
+  847600 bytes
+2021-23 (11933, 17) weight col WTMEC2YR
+{'age': '18-65', 'sex': 'men', 'n_all': 7064, 'n_healthy': 574, 'pct_all_below': 2.938266481924936, 'pct_healthy_below': 0.6643097848376359, 'healthy_p5': 136.0, 'ci90_lo': 135.0, 'ci90_hi': 138.0, 'healthy_median': 152.0}
+{'age': '18-65', 'sex': 'women', 'n_all': 8016, 'n_healthy': 1581, 'pct_all_below': 11.410541176781782, 'pct_healthy_below': 3.7639000177860717, 'healthy_p5': 121.0, 'ci90_lo': 120.0, 'ci90_hi': 122.0, 'healthy_median': 134.0}
+{'age': '66-80', 'sex': 'men', 'n_all': 2384, 'n_healthy': 152, 'pct_all_below': 14.314686502738008, 'pct_healthy_below': 12.951447673167028, 'healthy_p5': 124.90451856035376, 'ci90_lo': 117.01349068086499, 'ci90_hi': 127.0, 'healthy_median': 146.0}
+{'age': '66-80', 'sex': 'women', 'n_all': 2473, 'n_healthy': 163, 'pct_all_below': 10.676156743441217, 'pct_healthy_below': 1.860997698532479, 'healthy_p5': 124.0, 'ci90_lo': 123.0, 'ci90_hi': 125.0, 'healthy_median': 136.0}
+{'age': '66-74', 'sex': 'men', 'n_all': 1365, 'n_healthy': 89, 'pct_all_below': 8.930178374687804, 'pct_healthy_below': 13.361569369690374, 'healthy_p5': 127.0, 'ci90_lo': 120.76053542990995, 'ci90_hi': 127.0, 'healthy_median': 146.0}
+{'age': '66-74', 'sex': 'women', 'n_all': 1393, 'n_healthy': 86, 'pct_all_below': 7.455109387019735, 'pct_healthy_below': 2.5113421792509634, 'healthy_p5': 126.0, 'ci90_lo': 124.67082631553352, 'ci90_hi': 127.0, 'healthy_median': 136.0}
+{'age': '75-80', 'sex': 'men', 'n_all': 1019, 'n_healthy': 63, 'pct_all_below': 22.780673994243237, 'pct_healthy_below': 12.16016910675073, 'healthy_p5': 118.65236751873041, 'ci90_lo': 117.2980408458722, 'ci90_hi': 126.93142463941764, 'healthy_median': 146.0}
+{'age': '75-80', 'sex': 'women', 'n_all': 1080, 'n_healthy': 77, 'pct_all_below': 14.628934561295681, 'pct_healthy_below': 0.8797658216458557, 'healthy_p5': 123.0, 'ci90_lo': 122.77371034119801, 'ci90_hi': 124.10421606215033, 'healthy_median': 135.83413689457097}
+
+POOLED 3 cycles:
+   age   sex  n_all  n_healthy  pct_all_below  pct_healthy_below  healthy_p5    ci90_lo    ci90_hi  healthy_median
+18-65   men   7064        574       2.938266           0.664310  136.000000 135.000000 138.000000      152.000000
+18-65 women   8016       1581      11.410541           3.763900  121.000000 120.000000 122.000000      134.000000
+66-80   men   2384        152      14.314687          12.951448  124.904519 117.013491 127.000000      146.000000
+66-80 women   2473        163      10.676157           1.860998  124.000000 123.000000 125.000000      136.000000
+66-74   men   1365         89       8.930178          13.361569  127.000000 120.760535 127.000000      146.000000
+66-74 women   1393         86       7.455109           2.511342  126.000000 124.670826 127.000000      136.000000
+75-80   men   1019         63      22.780674          12.160169  118.652368 117.298041 126.931425      146.000000
+75-80 women   1080         77      14.628935           0.879766  123.000000 122.773710 124.104216      135.834137
+Sex gap 18-65: 15.0 g/L, bootstrap 90% CI [13.0, 17.0]
+Sex gap 66-80: 0.9 g/L, bootstrap 90% CI [-7.0, 4.0]
+
+Per-cycle healthy p5, 66-80 (heterogeneity / assay-drift check):
+2015-16 men n_healthy= 0 p5= None pct_healthy_below_cutoff= None
+2015-16 women n_healthy= 0 p5= None pct_healthy_below_cutoff= None
+2017-20 men n_healthy= 152 p5= 124.9 pct_healthy_below_cutoff= 13.0
+2017-20 women n_healthy= 163 p5= 124.0 pct_healthy_below_cutoff= 1.9
+2021-23 men n_healthy= 0 p5= None pct_healthy_below_cutoff= None
+2021-23 women n_healthy= 0 p5= None pct_healthy_below_cutoff= None
+
+Sensitivities pooled 66-80:
+primary men n= 152 p5= 124.9
+primary women n= 163 p5= 124.0
+no BMI excl men n= 239 p5= 127.0
+no BMI excl women n= 240 p5= 124.0
++diabetes excl men n= 105 p5= 127.0
++diabetes excl women n= 130 p5= 124.0

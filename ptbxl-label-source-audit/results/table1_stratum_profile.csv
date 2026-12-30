@@ -1,0 +1,4 @@
+group,n,pct_not_certainly_validated,female_pct,age_mean,year_mean,site0_pct,cs100_pct,NORM_pct,MI_pct,STTC_pct,CD_pct,HYP_pct,labels_per_record,any_uncertain_pct,any_signal_flag_pct,height_missing_pct,weight_missing_pct
+all,21799,26.3452,47.915,59.54,1993.2,41.0111,28.1664,43.6442,25.0883,24.0149,22.4689,12.1519,2.799,31.6161,22.9827,68.0077,56.7824
+validated,16056,0.0,53.1266,60.31,1992.5,19.924,2.4726,48.8042,21.6555,23.1814,22.3717,11.1921,2.786,31.6455,20.4908,56.5645,41.3428
+not_certainly_validated,5743,100.0,33.3449,57.4,1995.17,99.9652,100.0,29.2182,34.6857,26.3451,22.7407,14.8355,2.835,31.534,29.9495,100.0,99.9478

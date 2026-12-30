@@ -1,0 +1,13 @@
+quantity,rerun,prior
+n_dup,"{'rerun': 2721, 'prior': 2721}",
+reclass_overall_pct,5.860703030489913,5.860703030489913
+reclass_among_single_PADbord_pct,42.89492763071071,42.89492763071071
+brachial_alerting_mmHg,1.8871209011176264,1.8871209011176264
+PAD_single_wpct,2.417518660596355,2.417518660596355
+PAD_mean_wpct,1.594876140430239,1.594876140430239
+PAD_excess_pp,0.8226425201661159,0.8226425201661159
+variant_PAD_wpct_max_abs_diff_vs_prior,0.0,
+fig1_bins_max_abs_diff_PADbord,5.329070518200751e-15,
+fig1_bins_max_abs_diff_sd_unweighted,8.326672684688674e-17,
+brachial_averaging_share_weighted,0.8088316614927277,
+brachial_averaging_share_unweighted,0.8888888888888892,

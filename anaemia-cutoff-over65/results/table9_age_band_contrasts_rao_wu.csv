@@ -1,0 +1,8 @@
+contrast,estimate_g_L,rao_wu_se_g_L,rao_wu_ci90_lo_g_L,rao_wu_ci90_hi_g_L,rao_wu_ci95_lo_g_L,rao_wu_ci95_hi_g_L,weight_scheme,source,note
+sex_gap_men_minus_women_66-70,5.2,3.7,1.2,12.0,1.0,12.6,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",
+sex_gap_men_minus_women_71-75,-0.3,5.5,-10.1,8.5,-10.4,9.2,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",
+sex_gap_men_minus_women_76-80,-1.8,3.2,-6.0,3.6,-6.0,4.2,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",76-80 includes everyone top-coded at 80 (80+)
+decline_men_71-75_minus_66-70,-5.4,6.0,-17.5,3.1,-19.1,4.4,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",
+decline_men_76-80_minus_66-70,-12.7,3.8,-19.0,-7.6,-20.0,-6.7,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",76-80 includes everyone top-coded at 80 (80+)
+decline_women_71-75_minus_66-70,0.0,1.5,-3.1,2.0,-3.7,3.0,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",
+decline_women_76-80_minus_66-70,-5.6,2.8,-9.3,-1.5,-10.0,-1.0,duration_pooled_2021_23_phlebotomy_primary,"code/13_ageband_design_cis.py (paired Rao-Wu PSU bootstrap, B=2000, same multipliers all cells)",76-80 includes everyone top-coded at 80 (80+)

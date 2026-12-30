@@ -1,0 +1,112 @@
+{
+ "n_total": 21799,
+ "n_validated": 16056,
+ "n_not_certainly_validated": 5743,
+ "pct_not_certainly_validated": 26.35,
+ "patients": 18869,
+ "patients_any_not_certainly_validated": 4524,
+ "patients_mixed": 106,
+ "site_cramers_V": 0.717,
+ "device_cramers_V": 0.955,
+ "unvalidated_by_device": {
+  "CS100 3": 5743
+ },
+ "unvalidated_by_site_top": {
+  "0.0": 5741,
+  "47.0": 2
+ },
+ "age_mean_validated": 60.31,
+ "age_mean_unvalidated": 57.4,
+ "year_mean_validated": 1992.5,
+ "year_mean_unvalidated": 1995.17,
+ "labels_per_record_validated": 2.786,
+ "labels_per_record_unvalidated": 2.835,
+ "mean_positive_likelihood_validated": 89.2,
+ "mean_positive_likelihood_unvalidated": 86.88,
+ "vocabulary_codes_validated": 71,
+ "vocabulary_codes_unvalidated": 59,
+ "codes_never_in_unvalidated": {
+  "TAB_": 35,
+  "HVOLT": 62,
+  "LOWT": 438,
+  "STD_": 1009,
+  "EL": 96,
+  "NT_": 423,
+  "QWAVE": 548,
+  "INVT": 294,
+  "LPR": 340,
+  "SVTAC": 27,
+  "PRC(S)": 10,
+  "STE_": 28
+ },
+ "pct_unvalidated_by_year": {
+  "1985": {
+   "n": 98,
+   "pct": 0.0
+  },
+  "1986": {
+   "n": 275,
+   "pct": 0.0
+  },
+  "1987": {
+   "n": 894,
+   "pct": 0.0
+  },
+  "1988": {
+   "n": 1122,
+   "pct": 0.0
+  },
+  "1989": {
+   "n": 1283,
+   "pct": 0.0
+  },
+  "1990": {
+   "n": 1875,
+   "pct": 23.4
+  },
+  "1991": {
+   "n": 1952,
+   "pct": 25.7
+  },
+  "1992": {
+   "n": 2027,
+   "pct": 27.0
+  },
+  "1993": {
+   "n": 2009,
+   "pct": 26.6
+  },
+  "1994": {
+   "n": 1946,
+   "pct": 25.5
+  },
+  "1995": {
+   "n": 1997,
+   "pct": 27.0
+  },
+  "1996": {
+   "n": 1877,
+   "pct": 28.0
+  },
+  "1997": {
+   "n": 1626,
+   "pct": 30.0
+  },
+  "1998": {
+   "n": 1061,
+   "pct": 49.7
+  },
+  "1999": {
+   "n": 866,
+   "pct": 59.4
+  },
+  "2000": {
+   "n": 724,
+   "pct": 73.8
+  },
+  "2001": {
+   "n": 155,
+   "pct": 63.2
+  }
+ }
+}

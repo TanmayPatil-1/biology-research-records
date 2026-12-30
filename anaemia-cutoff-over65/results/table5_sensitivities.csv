@@ -1,0 +1,13 @@
+variant,age_band,sex,n_healthy,hb_p5_g_L,ci90_lo_g_L,ci90_hi_g_L,healthy_median_g_L,pct_healthy_below_extrapolated_who_cutoff,note
+pooled_2015_2023_no_ferritin_no_mcv,18-65,men,2213,134.9,133.0,136.0,151.0,1.9,
+pooled_2015_2023_no_ferritin_no_mcv,18-65,women,2575,113.9,112.0,114.0,133.0,9.3,"calibration fails for women without iron proxy - iron deficiency retained"
+pooled_2015_2023_no_ferritin_no_mcv,66-80,men,550,121.0,117.5,124.9,146.0,9.5,
+pooled_2015_2023_no_ferritin_no_mcv,66-80,women,572,121.0,119.0,122.0,135.0,4.3,
+no_ferritin_2017_mar2020_only,18-65,men,928,137.0,136.0,138.0,153.0,1.2,bias check vs ferritin variant same cycle
+no_ferritin_2017_mar2020_only,18-65,women,1069,111.0,111.0,114.0,134.0,9.6,bias check vs ferritin variant same cycle
+no_ferritin_2017_mar2020_only,66-80,men,227,119.0,116.0,127.0,146.5,12.4,bias check vs ferritin variant same cycle
+no_ferritin_2017_mar2020_only,66-80,women,231,123.1,122.8,124.0,136.0,2.3,bias check vs ferritin variant same cycle
+ferritin_no_bmi_exclusion,66-80,men,239,127.0,,,,,"healthy set effectively 2017-Mar2020 only (ferritin constraint)"
+ferritin_no_bmi_exclusion,66-80,women,240,124.0,,,,,"healthy set effectively 2017-Mar2020 only (ferritin constraint)"
+ferritin_plus_diabetes_exclusion,66-80,men,105,127.0,,,,,"healthy set effectively 2017-Mar2020 only (ferritin constraint)"
+ferritin_plus_diabetes_exclusion,66-80,women,130,124.0,,,,,"healthy set effectively 2017-Mar2020 only (ferritin constraint)"

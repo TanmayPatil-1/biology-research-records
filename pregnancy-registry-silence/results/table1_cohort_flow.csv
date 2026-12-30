@@ -1,0 +1,10 @@
+stage,trials,note
+"Completed/terminated trials with results first posted >=2008-01-01, screened",80279,"API totalCount; 81 pages, pageSize 1000"
+"Pregnan* participant-flow reason-not-completed, >0 subjects (pre-exclusion)",1650,any reason type containing 'pregnan'
+Excluded: pregnancy-condition/contraceptive keywords in condition/intervention,79,"23 keywords, see summary_primary.json"
+Kept event trials,1571,"1412 completed, 159 terminated"
+Kept trials with baseline female denominator >0,1534,97.6% of kept; 764095 women; 5244 events in this subset
+Definite-contamination trials removed for adjusted visibility (pregnant/seeking-pregnancy/ART/pregnancy-outcome cohort at enrollment + 1 IUD trial),22,"790 maximum-period events (14.3% of 5,521); 110,515 women; eligibility-text screen of all 1,571 + top-51 hand audit"
+Definite-contamination-removed visibility base,1549,"4,731 maximum-period events; refined adverse 409/1,549 = 26.4%; live-birth AE term 0/1,549 (AE-term search only)"
+Duplicate record also removed for audited rate cohort (duplicate substudy record of its parent trial),1,"17 events; 673 women; 0 adverse AE terms"
+PRIMARY audited rate cohort,1548,"4,979 true-pregnancy sequential-period events; denominator subset 1,511 trials, 652,907 women, 4,700 events = 7.20/1,000 (95% CI 6.99-7.41; sensitivity 7.0-7.4; cohort-mix average)"

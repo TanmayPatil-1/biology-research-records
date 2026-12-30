@@ -1,0 +1,2 @@
+n_adult_bmi,frac_valid_w,bmi_valid_w,bmi_invalid_w,frac_valid_bmi_ge40_w,frac_valid_bmi_lt25_w
+8704,0.9254558529879309,29.36852155589345,33.57331043159301,0.8177677783290664,0.9560251619760155

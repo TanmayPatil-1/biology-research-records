@@ -1,0 +1,123 @@
+# Changelog — deadline-bunching package
+
+> **How to read codes like "Team R3":** each code (sometimes shortened
+> to just "R3") names a different internal AI-assisted team in this same
+> programme that checked, fixed, or recorded this record. These teams are
+> not outside reviewers, people, or institutions, and nothing here is
+> external peer review. A code does not by itself change or transfer
+> this record's status label.
+
+**Status: Preliminary** — research record / working analysis, not
+peer-reviewed. Registry-timing audit only; no claim about any
+sponsor's intent or about the content of any trial's results.
+Entries below record fixes, reproduction evidence, and
+claims-audit evidence only; no entry here changes the status
+label, and no promotion is logged. Freeze mechanics
+(concurrent-edit freeze, root-index sync, manifest regeneration
+last) are still owed. Dates are 2026-12-29 unless stated.
+
+"Independently rerun / audited" below means checked by a separate
+team within the same AI-assisted programme that produced the record
+— not external peer review.
+
+## 2026-12-29 — Python-version wording scoped to evidenced version (Team X14)
+
+- Wording only; no number, status, or gate logic changed. The
+  clean install evidenced in this record is Python **3.12.3
+  only** (see `requirements.txt` and the rerun record below);
+  other Python versions are untested for this record.
+  `reproduce.sh` comments and error messages now say so and
+  direct users to Python 3.12.3. Its fresh-install gate still
+  accepts Python 3.9–3.12 and refuses 3.13+ — that range is wheel
+  availability, not a verified-version claim.
+  Status remains **Preliminary**; no promotion is logged.
+
+## 2026-12-29 — Rerun and audit evidence logged in-package (Team L11)
+
+- This `CHANGELOG.md` added (previously missing) to record the
+  Team L7–L10 checking evidence summarised below, which until
+  now existed only in internal reports. No number, code, or
+  README claim changed in this logging step. Status remains
+  **Preliminary**.
+
+## 2026-12-29 — PRESTATE do-not-quote warning (Team L10)
+
+- `results/PRESTATE.md` now opens with a dated do-not-quote
+  warning, and superseded passages in the historical
+  pre-statement are struck through in place with their original
+  wording preserved for provenance: discovery-cohort
+  diabetes/incretin slices that shipped code and
+  `results/summary.json` do not reproduce (the shipped slices
+  are the pooled 2024+2025H1 descriptive rows), a superseded
+  rounded discovery gap, and the "at least two years past
+  primary completion" claim (correct figure: at least 728 days
+  past primary completion at the 2026-12-29 pull, just under two
+  years for the latest possible date, with day-365 outcomes
+  still fully determined). An automated check confirmed no
+  unqualified stale form remains outside the struck/erratum
+  context. README, `results/summary.json`, code, and figure
+  hashes were unchanged by this fix. Note: the struck figures
+  remain readable text — the warning at the top of the file
+  travels with them and they must not be quoted as results.
+
+## 2026-12-29 — Comparator and traceability wording fixes (Team L8)
+
+- Comparator corrected everywhere it is described: the contrast
+  is INDUSTRY versus `leadSponsor.class` = OTHER **only**; all
+  other sponsor classes (NIH, federal, network, individual,
+  other-government, unknown) are excluded. Earlier wording
+  named only NIH/federal exclusions, which misdescribed why the
+  denominators sum to less than the cohort size. No number
+  changed.
+- Untraceable discovery-cohort slice figures were removed from
+  the README (replaced with a pointer to the shipped pooled
+  descriptive rows) and qualified by dated erratum in
+  `results/PRESTATE.md`; the "≥2 years past primary completion"
+  wording was corrected to at least 728 days (see Team L10
+  entry above). `results/summary.json`, code, and figure were
+  hash-verified unchanged.
+
+## 2026-12-29 — Independent rerun and claims audit (Team L7)
+
+- A separate team re-ran the shipped code from a fresh live
+  ClinicalTrials.gov API v2 pull in a scratch copy:
+  `results/summary.json` and the figure regenerated
+  **byte-identical** to the shipped copies, and the pre-stated
+  verdict printed PASS.
+- Held-out (2024) headlines reproduced exactly: H1, first
+  submission in the final allowed month, 447/1,101 = 40.6%
+  industry versus 253/867 = 29.2% OTHER-class, difference
+  **+11.42 percentage points** (95% CI 7.23 to 15.61); H2,
+  posted within 365 days among on-time submissions,
+  157/627 = 25.0% versus 192/481 = 39.9%, difference
+  **−14.88 pp** (95% CI −20.41 to −9.34); on-time submission
+  627/1,101 = 56.9% versus 481/867 = 55.5%. The descriptive
+  2025H1 attenuation also reproduced: 157/467 = 33.6% versus
+  126/389 = 32.4%, difference **+1.23 pp** — whether that
+  shrinkage is real convergence or recent-cohort censoring
+  cannot be separated here, so the confirmed claim is the
+  2018–2024 pattern. (README rounds these to +11.4 / −14.9 /
+  +1.2 pp; same cells.)
+- Claims audit: every README number traced to
+  `results/summary.json` and recomputed from counts; the
+  discovery cohort (2018–2023) is labelled post-hoc and the
+  held-out cohort is disjoint from it (0 overlapping trials).
+  The three wording/trace defects found — comparator
+  description, untraceable discovery slices, and the
+  two-years wording — were fixed by Teams L8 and L10 above; no
+  headline moved. One honest bound: the package alone cannot
+  prove the pre-statement preceded the held-out pull (no
+  in-package timestamp/hash); that provenance rests on internal
+  attestation.
+- Caveats retained in full (see README "Limitations"):
+  submitting at the deadline is legal — this is about public
+  visibility timing, not rule-breaking or sponsor intent; the
+  comparator is the OTHER sponsor class only, not a pure
+  academic comparator; endpoints use a 365-day
+  operationalisation of the 12-month rule. Status remains
+  **Preliminary**; no promotion is logged.
+
+## 2026-12-29 — Initial preliminary record
+
+- Package prepared as a preliminary research record (see README
+  for claim, methods, limitations, and reproduction).

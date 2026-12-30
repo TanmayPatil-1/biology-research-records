@@ -1,0 +1,8 @@
+nct,category,kind,measure,A,B
+NCT05173714,activity,primary,"Average Change in Sedentary Duration at Months 8, 10 and 12 from Randomization",False,True
+NCT06582875,activity,other,Change in free-living physical activity,True,False
+NCT05646706,lean,secondary,Pooled Semaglutide Versus Placebo: Change in Lean Body Volume (%),False,True
+NCT05646706,lean,secondary,Pooled Semaglutide Versus Placebo: Change in Lean Body Volume (Liters),False,True
+NCT06423599,bc_any,other,Potentially favorable changes in other organ systems caused by weight loss in this patient group,True,False
+NCT05412004,pro_pf,secondary,Change From Baseline in Patient-Reported Outcomes Measurement Information System (PROMIS) Short Form Sleep-Related Impairment 8a (PROMIS SRI) and PROMIS Short Form Sleep Disturbance 8b (PROMIS SD),False,True
+NCT07846865,pro_pf,secondary,Patient-Reported Outcomes Measurement Information System (PROMIS) Sleep-Related Impairment Short Form 8a Score,False,True

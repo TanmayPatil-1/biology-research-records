@@ -1,0 +1,316 @@
+denominator,measure,k,n,pct,wilson_lo,wilson_hi
+PRIMARY rebuilt n=56,grip,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,chair,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,sppb_named,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,gait,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,tug,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,stair,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,strength,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,sarcopenia_frailty,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,lep_cs,1,56,1.8,0.3,9.4
+PRIMARY rebuilt n=56,named_battery,0,56,0.0,0.0,6.4
+PRIMARY rebuilt n=56,battery_any,1,56,1.8,0.3,9.4
+PRIMARY rebuilt n=56,sixmwd,5,56,8.9,3.9,19.3
+PRIMARY rebuilt n=56,vo2,1,56,1.8,0.3,9.4
+PRIMARY rebuilt n=56,objective_any,5,56,8.9,3.9,19.3
+PRIMARY rebuilt n=56,objective_excl_vo2,5,56,8.9,3.9,19.3
+PRIMARY rebuilt n=56,objective_incl_activity,6,56,10.7,5.0,21.5
+PRIMARY rebuilt n=56,activity,2,56,3.6,1.0,12.1
+PRIMARY rebuilt n=56,lean,5,56,8.9,3.9,19.3
+PRIMARY rebuilt n=56,bc_any,15,56,26.8,17.0,39.6
+PRIMARY rebuilt n=56,pro_pf,26,56,46.4,34.0,59.3
+PRIMARY rebuilt n=56,pro_pf_excl_kccq,22,56,39.3,27.6,52.4
+corrected-55 (excl BrightGene NCT07743983),grip,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),chair,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),sppb_named,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),gait,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),tug,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),stair,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),strength,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),sarcopenia_frailty,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),lep_cs,1,55,1.8,0.3,9.6
+corrected-55 (excl BrightGene NCT07743983),named_battery,0,55,0.0,0.0,6.5
+corrected-55 (excl BrightGene NCT07743983),battery_any,1,55,1.8,0.3,9.6
+corrected-55 (excl BrightGene NCT07743983),sixmwd,5,55,9.1,3.9,19.6
+corrected-55 (excl BrightGene NCT07743983),vo2,1,55,1.8,0.3,9.6
+corrected-55 (excl BrightGene NCT07743983),objective_any,5,55,9.1,3.9,19.6
+corrected-55 (excl BrightGene NCT07743983),objective_excl_vo2,5,55,9.1,3.9,19.6
+corrected-55 (excl BrightGene NCT07743983),objective_incl_activity,6,55,10.9,5.1,21.8
+corrected-55 (excl BrightGene NCT07743983),activity,2,55,3.6,1.0,12.3
+corrected-55 (excl BrightGene NCT07743983),lean,5,55,9.1,3.9,19.6
+corrected-55 (excl BrightGene NCT07743983),bc_any,15,55,27.3,17.3,40.2
+corrected-55 (excl BrightGene NCT07743983),pro_pf,26,55,47.3,34.7,60.2
+corrected-55 (excl BrightGene NCT07743983),pro_pf_excl_kccq,22,55,40.0,28.1,53.2
+excl comparator-only (next-gen vs sema/tirz),grip,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),chair,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),sppb_named,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),gait,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),tug,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),stair,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),strength,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),sarcopenia_frailty,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),lep_cs,1,49,2.0,0.4,10.7
+excl comparator-only (next-gen vs sema/tirz),named_battery,0,49,0.0,0.0,7.3
+excl comparator-only (next-gen vs sema/tirz),battery_any,1,49,2.0,0.4,10.7
+excl comparator-only (next-gen vs sema/tirz),sixmwd,5,49,10.2,4.4,21.8
+excl comparator-only (next-gen vs sema/tirz),vo2,1,49,2.0,0.4,10.7
+excl comparator-only (next-gen vs sema/tirz),objective_any,5,49,10.2,4.4,21.8
+excl comparator-only (next-gen vs sema/tirz),objective_excl_vo2,5,49,10.2,4.4,21.8
+excl comparator-only (next-gen vs sema/tirz),objective_incl_activity,6,49,12.2,5.7,24.2
+excl comparator-only (next-gen vs sema/tirz),activity,2,49,4.1,1.1,13.7
+excl comparator-only (next-gen vs sema/tirz),lean,5,49,10.2,4.4,21.8
+excl comparator-only (next-gen vs sema/tirz),bc_any,15,49,30.6,19.5,44.5
+excl comparator-only (next-gen vs sema/tirz),pro_pf,24,49,49.0,35.6,62.5
+excl comparator-only (next-gen vs sema/tirz),pro_pf_excl_kccq,20,49,40.8,28.2,54.8
+excl Hudson SURMOUNT-1 duplicate NCT07481747,grip,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,chair,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,sppb_named,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,gait,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,tug,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,stair,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,strength,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,sarcopenia_frailty,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,lep_cs,1,55,1.8,0.3,9.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,named_battery,0,55,0.0,0.0,6.5
+excl Hudson SURMOUNT-1 duplicate NCT07481747,battery_any,1,55,1.8,0.3,9.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,sixmwd,5,55,9.1,3.9,19.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,vo2,1,55,1.8,0.3,9.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,objective_any,5,55,9.1,3.9,19.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,objective_excl_vo2,5,55,9.1,3.9,19.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,objective_incl_activity,6,55,10.9,5.1,21.8
+excl Hudson SURMOUNT-1 duplicate NCT07481747,activity,2,55,3.6,1.0,12.3
+excl Hudson SURMOUNT-1 duplicate NCT07481747,lean,5,55,9.1,3.9,19.6
+excl Hudson SURMOUNT-1 duplicate NCT07481747,bc_any,15,55,27.3,17.3,40.2
+excl Hudson SURMOUNT-1 duplicate NCT07481747,pro_pf,26,55,47.3,34.7,60.2
+excl Hudson SURMOUNT-1 duplicate NCT07481747,pro_pf_excl_kccq,22,55,40.0,28.1,53.2
+excl HF trials,grip,0,52,0.0,0.0,6.9
+excl HF trials,chair,0,52,0.0,0.0,6.9
+excl HF trials,sppb_named,0,52,0.0,0.0,6.9
+excl HF trials,gait,0,52,0.0,0.0,6.9
+excl HF trials,tug,0,52,0.0,0.0,6.9
+excl HF trials,stair,0,52,0.0,0.0,6.9
+excl HF trials,strength,0,52,0.0,0.0,6.9
+excl HF trials,sarcopenia_frailty,0,52,0.0,0.0,6.9
+excl HF trials,lep_cs,1,52,1.9,0.3,10.1
+excl HF trials,named_battery,0,52,0.0,0.0,6.9
+excl HF trials,battery_any,1,52,1.9,0.3,10.1
+excl HF trials,sixmwd,1,52,1.9,0.3,10.1
+excl HF trials,vo2,0,52,0.0,0.0,6.9
+excl HF trials,objective_any,1,52,1.9,0.3,10.1
+excl HF trials,objective_excl_vo2,1,52,1.9,0.3,10.1
+excl HF trials,objective_incl_activity,2,52,3.8,1.1,13.0
+excl HF trials,activity,2,52,3.8,1.1,13.0
+excl HF trials,lean,5,52,9.6,4.2,20.6
+excl HF trials,bc_any,15,52,28.8,18.3,42.3
+excl HF trials,pro_pf,22,52,42.3,29.9,55.8
+excl HF trials,pro_pf_excl_kccq,22,52,42.3,29.9,55.8
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),grip,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),chair,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),sppb_named,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),gait,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),tug,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),stair,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),strength,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),sarcopenia_frailty,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),lep_cs,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),named_battery,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),battery_any,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),sixmwd,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),vo2,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),objective_any,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),objective_excl_vo2,0,50,0.0,0.0,7.1
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),objective_incl_activity,1,50,2.0,0.4,10.5
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),activity,1,50,2.0,0.4,10.5
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),lean,5,50,10.0,4.3,21.4
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),bc_any,14,50,28.0,17.5,41.7
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),pro_pf,22,50,44.0,31.2,57.7
+post-hoc descriptive subset excl. all 6 HF+CKD disease-endpoint trials (not prespecified),pro_pf_excl_kccq,22,50,44.0,31.2,57.7
+phase 3 only,grip,0,47,0.0,0.0,7.6
+phase 3 only,chair,0,47,0.0,0.0,7.6
+phase 3 only,sppb_named,0,47,0.0,0.0,7.6
+phase 3 only,gait,0,47,0.0,0.0,7.6
+phase 3 only,tug,0,47,0.0,0.0,7.6
+phase 3 only,stair,0,47,0.0,0.0,7.6
+phase 3 only,strength,0,47,0.0,0.0,7.6
+phase 3 only,sarcopenia_frailty,0,47,0.0,0.0,7.6
+phase 3 only,lep_cs,0,47,0.0,0.0,7.6
+phase 3 only,named_battery,0,47,0.0,0.0,7.6
+phase 3 only,battery_any,0,47,0.0,0.0,7.6
+phase 3 only,sixmwd,3,47,6.4,2.2,17.2
+phase 3 only,vo2,0,47,0.0,0.0,7.6
+phase 3 only,objective_any,3,47,6.4,2.2,17.2
+phase 3 only,objective_excl_vo2,3,47,6.4,2.2,17.2
+phase 3 only,objective_incl_activity,3,47,6.4,2.2,17.2
+phase 3 only,activity,0,47,0.0,0.0,7.6
+phase 3 only,lean,4,47,8.5,3.4,19.9
+phase 3 only,bc_any,11,47,23.4,13.6,37.2
+phase 3 only,pro_pf,25,47,53.2,39.2,66.7
+phase 3 only,pro_pf_excl_kccq,22,47,46.8,33.3,60.8
+industry only,grip,0,46,0.0,0.0,7.7
+industry only,chair,0,46,0.0,0.0,7.7
+industry only,sppb_named,0,46,0.0,0.0,7.7
+industry only,gait,0,46,0.0,0.0,7.7
+industry only,tug,0,46,0.0,0.0,7.7
+industry only,stair,0,46,0.0,0.0,7.7
+industry only,strength,0,46,0.0,0.0,7.7
+industry only,sarcopenia_frailty,0,46,0.0,0.0,7.7
+industry only,lep_cs,0,46,0.0,0.0,7.7
+industry only,named_battery,0,46,0.0,0.0,7.7
+industry only,battery_any,0,46,0.0,0.0,7.7
+industry only,sixmwd,3,46,6.5,2.2,17.5
+industry only,vo2,0,46,0.0,0.0,7.7
+industry only,objective_any,3,46,6.5,2.2,17.5
+industry only,objective_excl_vo2,3,46,6.5,2.2,17.5
+industry only,objective_incl_activity,3,46,6.5,2.2,17.5
+industry only,activity,0,46,0.0,0.0,7.7
+industry only,lean,4,46,8.7,3.4,20.3
+industry only,bc_any,11,46,23.9,13.9,37.9
+industry only,pro_pf,25,46,54.3,40.2,67.8
+industry only,pro_pf_excl_kccq,22,46,47.8,34.1,61.9
+Novo+Lilly only,grip,0,39,0.0,0.0,9.0
+Novo+Lilly only,chair,0,39,0.0,0.0,9.0
+Novo+Lilly only,sppb_named,0,39,0.0,0.0,9.0
+Novo+Lilly only,gait,0,39,0.0,0.0,9.0
+Novo+Lilly only,tug,0,39,0.0,0.0,9.0
+Novo+Lilly only,stair,0,39,0.0,0.0,9.0
+Novo+Lilly only,strength,0,39,0.0,0.0,9.0
+Novo+Lilly only,sarcopenia_frailty,0,39,0.0,0.0,9.0
+Novo+Lilly only,lep_cs,0,39,0.0,0.0,9.0
+Novo+Lilly only,named_battery,0,39,0.0,0.0,9.0
+Novo+Lilly only,battery_any,0,39,0.0,0.0,9.0
+Novo+Lilly only,sixmwd,3,39,7.7,2.7,20.3
+Novo+Lilly only,vo2,0,39,0.0,0.0,9.0
+Novo+Lilly only,objective_any,3,39,7.7,2.7,20.3
+Novo+Lilly only,objective_excl_vo2,3,39,7.7,2.7,20.3
+Novo+Lilly only,objective_incl_activity,3,39,7.7,2.7,20.3
+Novo+Lilly only,activity,0,39,0.0,0.0,9.0
+Novo+Lilly only,lean,3,39,7.7,2.7,20.3
+Novo+Lilly only,bc_any,9,39,23.1,12.6,38.3
+Novo+Lilly only,pro_pf,24,39,61.5,45.9,75.1
+Novo+Lilly only,pro_pf_excl_kccq,21,39,53.8,38.6,68.4
+enrollment>=300,grip,0,40,0.0,0.0,8.8
+enrollment>=300,chair,0,40,0.0,0.0,8.8
+enrollment>=300,sppb_named,0,40,0.0,0.0,8.8
+enrollment>=300,gait,0,40,0.0,0.0,8.8
+enrollment>=300,tug,0,40,0.0,0.0,8.8
+enrollment>=300,stair,0,40,0.0,0.0,8.8
+enrollment>=300,strength,0,40,0.0,0.0,8.8
+enrollment>=300,sarcopenia_frailty,0,40,0.0,0.0,8.8
+enrollment>=300,lep_cs,0,40,0.0,0.0,8.8
+enrollment>=300,named_battery,0,40,0.0,0.0,8.8
+enrollment>=300,battery_any,0,40,0.0,0.0,8.8
+enrollment>=300,sixmwd,3,40,7.5,2.6,19.9
+enrollment>=300,vo2,0,40,0.0,0.0,8.8
+enrollment>=300,objective_any,3,40,7.5,2.6,19.9
+enrollment>=300,objective_excl_vo2,3,40,7.5,2.6,19.9
+enrollment>=300,objective_incl_activity,3,40,7.5,2.6,19.9
+enrollment>=300,activity,0,40,0.0,0.0,8.8
+enrollment>=300,lean,4,40,10.0,4.0,23.1
+enrollment>=300,bc_any,8,40,20.0,10.5,34.8
+enrollment>=300,pro_pf,22,40,55.0,39.8,69.3
+enrollment>=300,pro_pf_excl_kccq,19,40,47.5,32.9,62.5
+duration>=68w,grip,0,36,0.0,0.0,9.6
+duration>=68w,chair,0,36,0.0,0.0,9.6
+duration>=68w,sppb_named,0,36,0.0,0.0,9.6
+duration>=68w,gait,0,36,0.0,0.0,9.6
+duration>=68w,tug,0,36,0.0,0.0,9.6
+duration>=68w,stair,0,36,0.0,0.0,9.6
+duration>=68w,strength,0,36,0.0,0.0,9.6
+duration>=68w,sarcopenia_frailty,0,36,0.0,0.0,9.6
+duration>=68w,lep_cs,0,36,0.0,0.0,9.6
+duration>=68w,named_battery,0,36,0.0,0.0,9.6
+duration>=68w,battery_any,0,36,0.0,0.0,9.6
+duration>=68w,sixmwd,1,36,2.8,0.5,14.2
+duration>=68w,vo2,0,36,0.0,0.0,9.6
+duration>=68w,objective_any,1,36,2.8,0.5,14.2
+duration>=68w,objective_excl_vo2,1,36,2.8,0.5,14.2
+duration>=68w,objective_incl_activity,2,36,5.6,1.5,18.1
+duration>=68w,activity,1,36,2.8,0.5,14.2
+duration>=68w,lean,4,36,11.1,4.4,25.3
+duration>=68w,bc_any,13,36,36.1,22.5,52.4
+duration>=68w,pro_pf,21,36,58.3,42.2,72.9
+duration>=68w,pro_pf_excl_kccq,20,36,55.6,39.6,70.5
+completed only,grip,0,29,0.0,0.0,11.7
+completed only,chair,0,29,0.0,0.0,11.7
+completed only,sppb_named,0,29,0.0,0.0,11.7
+completed only,gait,0,29,0.0,0.0,11.7
+completed only,tug,0,29,0.0,0.0,11.7
+completed only,stair,0,29,0.0,0.0,11.7
+completed only,strength,0,29,0.0,0.0,11.7
+completed only,sarcopenia_frailty,0,29,0.0,0.0,11.7
+completed only,lep_cs,0,29,0.0,0.0,11.7
+completed only,named_battery,0,29,0.0,0.0,11.7
+completed only,battery_any,0,29,0.0,0.0,11.7
+completed only,sixmwd,3,29,10.3,3.6,26.4
+completed only,vo2,0,29,0.0,0.0,11.7
+completed only,objective_any,3,29,10.3,3.6,26.4
+completed only,objective_excl_vo2,3,29,10.3,3.6,26.4
+completed only,objective_incl_activity,3,29,10.3,3.6,26.4
+completed only,activity,0,29,0.0,0.0,11.7
+completed only,lean,3,29,10.3,3.6,26.4
+completed only,bc_any,7,29,24.1,12.2,42.1
+completed only,pro_pf,17,29,58.6,40.7,74.5
+completed only,pro_pf_excl_kccq,14,29,48.3,31.4,65.6
+results-posted only,grip,0,20,0.0,0.0,16.1
+results-posted only,chair,0,20,0.0,0.0,16.1
+results-posted only,sppb_named,0,20,0.0,0.0,16.1
+results-posted only,gait,0,20,0.0,0.0,16.1
+results-posted only,tug,0,20,0.0,0.0,16.1
+results-posted only,stair,0,20,0.0,0.0,16.1
+results-posted only,strength,0,20,0.0,0.0,16.1
+results-posted only,sarcopenia_frailty,0,20,0.0,0.0,16.1
+results-posted only,lep_cs,0,20,0.0,0.0,16.1
+results-posted only,named_battery,0,20,0.0,0.0,16.1
+results-posted only,battery_any,0,20,0.0,0.0,16.1
+results-posted only,sixmwd,3,20,15.0,5.2,36.0
+results-posted only,vo2,0,20,0.0,0.0,16.1
+results-posted only,objective_any,3,20,15.0,5.2,36.0
+results-posted only,objective_excl_vo2,3,20,15.0,5.2,36.0
+results-posted only,objective_incl_activity,3,20,15.0,5.2,36.0
+results-posted only,activity,0,20,0.0,0.0,16.1
+results-posted only,lean,1,20,5.0,0.9,23.6
+results-posted only,bc_any,4,20,20.0,8.1,41.6
+results-posted only,pro_pf,14,20,70.0,48.1,85.5
+results-posted only,pro_pf_excl_kccq,11,20,55.0,34.2,74.2
+start 2024-2026,grip,0,26,0.0,0.0,12.9
+start 2024-2026,chair,0,26,0.0,0.0,12.9
+start 2024-2026,sppb_named,0,26,0.0,0.0,12.9
+start 2024-2026,gait,0,26,0.0,0.0,12.9
+start 2024-2026,tug,0,26,0.0,0.0,12.9
+start 2024-2026,stair,0,26,0.0,0.0,12.9
+start 2024-2026,strength,0,26,0.0,0.0,12.9
+start 2024-2026,sarcopenia_frailty,0,26,0.0,0.0,12.9
+start 2024-2026,lep_cs,0,26,0.0,0.0,12.9
+start 2024-2026,named_battery,0,26,0.0,0.0,12.9
+start 2024-2026,battery_any,0,26,0.0,0.0,12.9
+start 2024-2026,sixmwd,1,26,3.8,0.7,18.9
+start 2024-2026,vo2,1,26,3.8,0.7,18.9
+start 2024-2026,objective_any,1,26,3.8,0.7,18.9
+start 2024-2026,objective_excl_vo2,1,26,3.8,0.7,18.9
+start 2024-2026,objective_incl_activity,2,26,7.7,2.1,24.1
+start 2024-2026,activity,1,26,3.8,0.7,18.9
+start 2024-2026,lean,3,26,11.5,4.0,29.0
+start 2024-2026,bc_any,8,26,30.8,16.5,50.0
+start 2024-2026,pro_pf,8,26,30.8,16.5,50.0
+start 2024-2026,pro_pf_excl_kccq,7,26,26.9,13.7,46.1
+BMI>=27-eligibility broadened (n=62),grip,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),chair,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),sppb_named,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),gait,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),tug,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),stair,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),strength,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),sarcopenia_frailty,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),lep_cs,1,62,1.6,0.3,8.6
+BMI>=27-eligibility broadened (n=62),named_battery,0,62,0.0,0.0,5.8
+BMI>=27-eligibility broadened (n=62),battery_any,1,62,1.6,0.3,8.6
+BMI>=27-eligibility broadened (n=62),sixmwd,5,62,8.1,3.5,17.5
+BMI>=27-eligibility broadened (n=62),vo2,1,62,1.6,0.3,8.6
+BMI>=27-eligibility broadened (n=62),objective_any,5,62,8.1,3.5,17.5
+BMI>=27-eligibility broadened (n=62),objective_excl_vo2,5,62,8.1,3.5,17.5
+BMI>=27-eligibility broadened (n=62),objective_incl_activity,6,62,9.7,4.5,19.5
+BMI>=27-eligibility broadened (n=62),activity,2,62,3.2,0.9,11.0
+BMI>=27-eligibility broadened (n=62),lean,5,62,8.1,3.5,17.5
+BMI>=27-eligibility broadened (n=62),bc_any,15,62,24.2,15.2,36.2
+BMI>=27-eligibility broadened (n=62),pro_pf,29,62,46.8,34.9,59.0
+BMI>=27-eligibility broadened (n=62),pro_pf_excl_kccq,25,62,40.3,29.0,52.7

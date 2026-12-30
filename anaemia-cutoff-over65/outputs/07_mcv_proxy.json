@@ -1,0 +1,142 @@
+{
+ "all_66_80_with_both|men": {
+  "scope": "all_66_80_with_both",
+  "sex": "men",
+  "n": 978,
+  "n_ferritin_lt15": 13,
+  "n_ferritin_gt_upper": 331,
+  "n_mcv_lt80": 41,
+  "vs_replete_15_upper": {
+   "tp": 611,
+   "fn": 23,
+   "fp": 326,
+   "tn": 18,
+   "sens": 0.964,
+   "spec": 0.052,
+   "sens_wt": 0.981,
+   "spec_wt": 0.024,
+   "ppv_replete_given_mcv_ok": 0.652
+  },
+  "vs_not_deficient_ge15": {
+   "tp": 933,
+   "fn": 32,
+   "fp": 4,
+   "tn": 9,
+   "sens": 0.967,
+   "spec": 0.692,
+   "sens_wt": 0.984,
+   "spec_wt": 0.489,
+   "ppv_replete_given_mcv_ok": 0.996
+  },
+  "mcv_lt80_by_ferritin": {
+   "lt15": 9,
+   "15_upper": 23,
+   "gt_upper": 9
+  }
+ },
+ "all_66_80_with_both|women": {
+  "scope": "all_66_80_with_both",
+  "sex": "women",
+  "n": 921,
+  "n_ferritin_lt15": 20,
+  "n_ferritin_gt_upper": 289,
+  "n_mcv_lt80": 44,
+  "vs_replete_15_upper": {
+   "tp": 586,
+   "fn": 26,
+   "fp": 291,
+   "tn": 18,
+   "sens": 0.958,
+   "spec": 0.058,
+   "sens_wt": 0.981,
+   "spec_wt": 0.046,
+   "ppv_replete_given_mcv_ok": 0.668
+  },
+  "vs_not_deficient_ge15": {
+   "tp": 865,
+   "fn": 36,
+   "fp": 12,
+   "tn": 8,
+   "sens": 0.96,
+   "spec": 0.4,
+   "sens_wt": 0.98,
+   "spec_wt": 0.478,
+   "ppv_replete_given_mcv_ok": 0.986
+  },
+  "mcv_lt80_by_ferritin": {
+   "lt15": 8,
+   "15_upper": 26,
+   "gt_upper": 10
+  }
+ },
+ "braat_like_other_exclusions|men": {
+  "scope": "braat_like_other_exclusions",
+  "sex": "men",
+  "n": 225,
+  "n_ferritin_lt15": 4,
+  "n_ferritin_gt_upper": 69,
+  "n_mcv_lt80": 8,
+  "vs_replete_15_upper": {
+   "tp": 148,
+   "fn": 4,
+   "fp": 69,
+   "tn": 4,
+   "sens": 0.974,
+   "spec": 0.055,
+   "sens_wt": 0.984,
+   "spec_wt": 0.028,
+   "ppv_replete_given_mcv_ok": 0.682
+  },
+  "vs_not_deficient_ge15": {
+   "tp": 216,
+   "fn": 5,
+   "fp": 1,
+   "tn": 3,
+   "sens": 0.977,
+   "spec": 0.75,
+   "sens_wt": 0.989,
+   "spec_wt": 0.377,
+   "ppv_replete_given_mcv_ok": 0.995
+  },
+  "mcv_lt80_by_ferritin": {
+   "lt15": 3,
+   "15_upper": 4,
+   "gt_upper": 1
+  }
+ },
+ "braat_like_other_exclusions|women": {
+  "scope": "braat_like_other_exclusions",
+  "sex": "women",
+  "n": 231,
+  "n_ferritin_lt15": 1,
+  "n_ferritin_gt_upper": 67,
+  "n_mcv_lt80": 8,
+  "vs_replete_15_upper": {
+   "tp": 157,
+   "fn": 6,
+   "fp": 66,
+   "tn": 2,
+   "sens": 0.963,
+   "spec": 0.029,
+   "sens_wt": 0.983,
+   "spec_wt": 0.015,
+   "ppv_replete_given_mcv_ok": 0.704
+  },
+  "vs_not_deficient_ge15": {
+   "tp": 222,
+   "fn": 8,
+   "fp": 1,
+   "tn": 0,
+   "sens": 0.965,
+   "spec": 0.0,
+   "sens_wt": 0.984,
+   "spec_wt": 0.0,
+   "ppv_replete_given_mcv_ok": 0.996
+  },
+  "mcv_lt80_by_ferritin": {
+   "lt15": 0,
+   "15_upper": 6,
+   "gt_upper": 2
+  }
+ }
+}

@@ -1,0 +1,2 @@
+arm,outcome,comparison,n_complete_case,events_lsm8,fib4_auc_w_complete_case,safe_auc_w_complete_case,auc_difference_safe_minus_fib4,ci_lo,ci_hi,se,B,seed,ci_method
+Prediabetes,LSM>=8,"SAFE (BMI capped at 40) minus FIB-4, paired",1897,193,0.5180729861128901,0.6551924343124134,0.13711944819952326,0.10486087670285542,0.16743470950282063,0.016050702699173757,2000,20261229,"paired PSU-within-strata cluster bootstrap, B=2000, seed 20261229 (same resample for both scores in each replicate)"

@@ -1,0 +1,10 @@
+outcome,contrast,n,adj_est,ci_lo,ci_hi,p
+Pulse (bpm),PM (aft+eve) vs morning,20592,1.875,1.455,2.296,1.0601165830789046e-12
+Pulse (bpm),afternoon vs morning,20592,1.772,1.29,2.254,5.285113004884101e-10
+Pulse (bpm),evening vs morning,20592,2.115,1.581,2.649,5.4908353756100285e-11
+Pulse >=90 bpm (%),PM (aft+eve) vs morning,20592,2.76,1.794,3.726,3.400753634915622e-07
+Pulse >=90 bpm (%),afternoon vs morning,20592,2.44,1.235,3.645,0.00014569226724713892
+Pulse >=90 bpm (%),evening vs morning,20592,3.503,1.852,5.154,7.530303556343079e-05
+Pulse >=100 bpm (%),PM (aft+eve) vs morning,20592,0.86,0.293,1.426,0.003523430092142469
+Pulse >=100 bpm (%),afternoon vs morning,20592,0.833,0.172,1.493,0.014330506638785642
+Pulse >=100 bpm (%),evening vs morning,20592,0.923,0.171,1.675,0.01698813936674789

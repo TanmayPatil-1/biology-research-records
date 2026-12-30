@@ -1,0 +1,7 @@
+# Pinned version for a clean install (Python 3.12, verified 2026-12-29 in
+# sibling records only; no clean install is verified in this record, and
+# other Python versions are untested for this record). matplotlib only draws the figure and does not affect
+# any number in results/; the analysis script is standard-library only.
+# Pinned to 3.8.4 instead of the 3.6.3 used for the committed figure
+# because 3.6.3 has no Python 3.12 wheel (it would need a source build).
+matplotlib==3.8.4

@@ -1,0 +1,16 @@
+# Pinned 2026-12-29; clean install verified on Python 3.12.3 only
+# (other Python versions are untested for this record; these pins
+# have wheels for Python 3.9-3.12 and no Python 3.13+ wheels —
+# that range is wheel availability, not a verified-version claim). Install into a virtual environment, not with a bare
+# `pip install` (PEP 668 externally-managed Pythons refuse that);
+# reproduce.sh does this automatically. numpy/pandas/scipy are the exact
+# versions the committed results were verified with (Python 3.12.3).
+# matplotlib was
+# verified at 3.6.3 (OS package; no Python 3.12 wheel exists on PyPI, so
+# it cannot be pip-installed into a fresh 3.12 venv) and is pinned here
+# to 3.8.4 (installable on 3.12; same pin as sibling records); see README
+# "Reproduction" for the environment record and rerun check.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+matplotlib==3.8.4

@@ -1,0 +1,113 @@
+
+MODERN n=8457 by session {0.0: 4212, 1.0: 3116, 2.0: 1129} TSAT nonmiss 7786 hsCRP nonmiss 7789 hsCRP by session {0.0: 3883, 1.0: 2848, 2.0: 1058}
+hsCRP quantiles mg/L {0.0: 0.11, 0.25: 0.85, 0.5: 1.98, 0.75: 4.46, 0.9: 8.71, 0.99: 38.87, 1.0: 246.86}
+replicate modern tsat20: adjE +19.144pp SE 2.520 p 3.06e-14 n=7661 M/A/E [20.2, 22.05, 39.84]
+replicate modern fer30: adjE -0.986pp SE 1.377 p 0.474 n=7774 M/A/E [13.38, 12.76, 12.82]
+replicate modern idlab: adjE +16.715pp SE 2.366 p 1.63e-12 n=7640 M/A/E [25.68, 26.5, 42.93]
+replicate modern discord: adjE +17.819pp SE 2.239 p 1.74e-15 n=7640 M/A/E [12.16, 13.96, 30.07]
+replicate modern ida: adjE +0.751pp SE 1.039 p 0.47 n=7636 M/A/E [4.32, 4.73, 4.87]
+
+CHECK1 ses=False n=4862 (morn 3819, eve 1043) weighted eve share 0.2299
+ propensity eve: min 0.1074 p1 0.1254 med 0.2304 p99 0.3421 max 0.3714
+ propensity morn: min 0.0955 p1 0.1123 med 0.2131 p99 0.3317 max 0.3994
+  session 0 ESS survey 1598 -> IPW 1555 of n 3819; stabilized factor min 0.85 med 0.98 max 1.28
+  session 2 ESS survey 457 -> IPW 469 of n 1043; stabilized factor min 0.62 med 1.00 max 2.14
+ balance var: eve_mean morn_mean SMD_survey SMD_ipw
+  age      44.1796 48.2495 -0.245 +0.002
+  female   0.4844 0.5087 -0.049 -0.003
+  bmi      30.2710 29.6510 +0.086 +0.001
+  race1    0.0826 0.0896 -0.025 -0.006
+  race2    0.0898 0.0691 +0.076 -0.010
+  race3    0.6403 0.6306 +0.020 -0.000
+  race4    0.1000 0.1073 -0.024 +0.001
+  race6    0.0498 0.0594 -0.043 +0.005
+  race7    0.0374 0.0439 -0.033 +0.013
+  MAX |SMD| pre 0.245 post 0.013
+  fast hrs eve 5.52 morn 12.02 (descriptive, not balanced by design)
+  IPW tsat20: morn 20.31% eve 39.66% diff +19.35pp SE 2.58 95%CI [+14.28,+24.41] p 6.82e-14 n=4862 (crude diff +19.89)
+  IPW fer30: morn 13.64% eve 13.00% diff -0.64pp SE 1.39 95%CI [-3.37,+2.08] p 0.643 n=4847 (crude diff -0.57)
+  IPW idlab: morn 25.84% eve 42.92% diff +17.08pp SE 2.28 95%CI [+12.60,+21.55] p 7.26e-14 n=4847 (crude diff +17.50)
+  IPW discord: morn 12.20% eve 29.92% diff +17.72pp SE 2.31 95%CI [+13.20,+22.25] p 1.67e-14 n=4847 (crude diff +18.07)
+  IPW ida: morn 4.18% eve 5.07% diff +0.89pp SE 1.00 95%CI [-1.06,+2.84] p 0.37 n=4844 (crude diff +0.65)
+  IPW+regression tsat20: adjE +19.37pp SE 2.47 p 4.61e-15 n=4862
+  IPW+regression fer30: adjE -0.57pp SE 1.45 p 0.694 n=4847
+
+CHECK1 ses=True n=4203 (morn 3293, eve 910) weighted eve share 0.2311
+ propensity eve: min 0.1089 p1 0.1179 med 0.2294 p99 0.3605 max 0.3879
+ propensity morn: min 0.0873 p1 0.1080 med 0.2140 p99 0.3352 max 0.3848
+  session 0 ESS survey 1389 -> IPW 1347 of n 3293; stabilized factor min 0.84 med 0.98 max 1.25
+  session 2 ESS survey 395 -> IPW 414 of n 910; stabilized factor min 0.60 med 1.01 max 2.12
+ balance var: eve_mean morn_mean SMD_survey SMD_ipw
+  age      44.3079 47.9997 -0.224 -0.002
+  female   0.4864 0.5119 -0.051 -0.000
+  bmi      30.2999 29.7422 +0.077 -0.005
+  race1    0.0798 0.0849 -0.019 -0.003
+  race2    0.0807 0.0638 +0.065 -0.007
+  race3    0.6577 0.6494 +0.017 -0.005
+  race4    0.0987 0.1029 -0.014 +0.000
+  race6    0.0464 0.0553 -0.040 +0.002
+  race7    0.0367 0.0437 -0.035 +0.021
+  educ1    0.0288 0.0336 -0.028 -0.002
+  educ2    0.0701 0.0724 -0.009 +0.000
+  educ3    0.2883 0.2537 +0.078 +0.004
+  educ4    0.3132 0.3117 +0.003 -0.002
+  educ5    0.2997 0.3286 -0.062 -0.001
+  pir      3.1924 3.1434 +0.030 -0.011
+  MAX |SMD| pre 0.224 post 0.021
+  fast hrs eve 5.57 morn 12.06 (descriptive, not balanced by design)
+  IPW tsat20: morn 20.31% eve 39.89% diff +19.58pp SE 2.64 95%CI [+14.41,+24.76] p 1.22e-13 n=4203 (crude diff +19.76)
+  IPW fer30: morn 13.72% eve 12.58% diff -1.14pp SE 1.38 95%CI [-3.85,+1.58] p 0.412 n=4188 (crude diff -1.32)
+  IPW idlab: morn 25.87% eve 43.34% diff +17.48pp SE 2.32 95%CI [+12.93,+22.02] p 5.02e-14 n=4188 (crude diff +17.33)
+  IPW discord: morn 12.15% eve 30.76% diff +18.61pp SE 2.44 95%CI [+13.82,+23.40] p 2.66e-14 n=4188 (crude diff +18.65)
+  IPW ida: morn 4.26% eve 5.05% diff +0.79pp SE 0.90 95%CI [-0.97,+2.56] p 0.38 n=4187 (crude diff +0.60)
+  IPW+regression tsat20: adjE +19.57pp SE 2.44 p 1.05e-15 n=4203
+  IPW+regression fer30: adjE -1.13pp SE 1.30 p 0.385 n=4188
+
+CHECK2 hsCRP by session: median/IQR, %<=10, %<3, %<=1 mg/L
+ s=0 n=3883 med 1.98 q25 0.85 q75 4.43 wtd %<=10 92.0 %<3 66.2 %<=1 32.2
+ s=1 n=2848 med 1.95 q25 0.84 q75 4.54 wtd %<=10 93.8 %<3 65.2 %<=1 31.4
+ s=2 n=1058 med 1.98 q25 0.90 q75 4.44 wtd %<=10 93.6 %<3 62.0 %<=1 28.3
+ all with hsCRP: n=7789 by session {0.0: 3883, 1.0: 2848, 2.0: 1058}
+   tsat20: M/A/E [20.15, 22.06, 40.06] adjE +19.46pp SE 2.46 95%CI [+14.65,+24.28] p 2.3e-15 n=7626
+   fer30: M/A/E [13.48, 12.73, 12.9] adjE -0.96pp SE 1.38 95%CI [-3.67,+1.75] p 0.488 n=7644
+   idlab: M/A/E [25.64, 26.49, 43.17] adjE +17.06pp SE 2.29 95%CI [+12.56,+21.55] p 1.06e-13 n=7605
+   discord: M/A/E [12.11, 13.93, 30.24] adjE +18.05pp SE 2.19 95%CI [+13.75,+22.35] p 1.94e-16 n=7605
+   ida: M/A/E [4.27, 4.7, 4.9] adjE +0.83pp SE 1.05 95%CI [-1.22,+2.88] p 0.427 n=7601
+ hsCRP<=10 mg/L: n=7154 by session {0.0: 3547, 1.0: 2630, 2.0: 977}
+   tsat20: M/A/E [17.64, 19.98, 37.48] adjE +19.13pp SE 2.47 95%CI [+14.29,+23.96] p 8.94e-15 n=7012
+   fer30: M/A/E [13.73, 12.87, 13.32] adjE -0.92pp SE 1.49 95%CI [-3.85,+2.01] p 0.538 n=7029
+   idlab: M/A/E [23.49, 24.7, 40.81] adjE +16.63pp SE 2.21 95%CI [+12.29,+20.97] p 5.85e-14 n=6992
+   discord: M/A/E [9.7, 12.01, 27.46] adjE +17.59pp SE 2.11 95%CI [+13.46,+21.72] p 7.13e-17 n=6992
+   ida: M/A/E [3.98, 4.05, 4.3] adjE +0.41pp SE 1.16 95%CI [-1.85,+2.68] p 0.721 n=6989
+ hsCRP<3 mg/L: n=4889 by session {0.0: 2435, 1.0: 1782, 2.0: 672}
+   tsat20: M/A/E [13.94, 15.74, 32.87] adjE +18.39pp SE 3.04 95%CI [+12.44,+24.34] p 1.37e-09 n=4797
+   fer30: M/A/E [13.7, 13.31, 13.81] adjE -0.68pp SE 1.84 95%CI [-4.29,+2.93] p 0.713 n=4809
+   idlab: M/A/E [20.59, 21.59, 37.27] adjE +15.88pp SE 2.83 95%CI [+10.33,+21.43] p 2.06e-08 n=4784
+   discord: M/A/E [6.83, 8.55, 23.47] adjE +16.62pp SE 2.59 95%CI [+11.55,+21.69] p 1.34e-10 n=4784
+   ida: M/A/E [3.59, 4.11, 3.81] adjE +0.17pp SE 1.41 95%CI [-2.59,+2.93] p 0.904 n=4781
+ hsCRP<=1 mg/L: n=2324 by session {0.0: 1150, 1.0: 876, 2.0: 298}
+   tsat20: M/A/E [11.97, 13.22, 29.76] adjE +18.05pp SE 5.67 95%CI [+6.94,+29.16] p 0.00145 n=2277
+   fer30: M/A/E [15.62, 14.43, 17.98] adjE +2.49pp SE 3.69 95%CI [-4.74,+9.73] p 0.499 n=2283
+   idlab: M/A/E [21.35, 20.23, 36.12] adjE +15.32pp SE 4.92 95%CI [+5.67,+24.98] p 0.00186 n=2269
+   discord: M/A/E [5.61, 5.82, 18.23] adjE +13.01pp SE 3.46 95%CI [+6.23,+19.79] p 0.000169 n=2269
+   ida: M/A/E [2.83, 4.29, 5.33] adjE +2.56pp SE 2.64 95%CI [-2.61,+7.72] p 0.331 n=2267
+ hsCRP>10 (excluded group): n=635 by session {0.0: 336, 1.0: 218, 2.0: 81}
+   tsat20: M/A/E [48.88, 53.68, 77.51] adjE +30.04pp SE 8.96 95%CI [+12.48,+47.60] p 0.000798 n=614
+   fer30: M/A/E [10.57, 10.54, 6.76] adjE -3.31pp SE 3.77 95%CI [-10.71,+4.08] p 0.38 n=615
+   idlab: M/A/E [50.25, 53.83, 77.37] adjE +28.61pp SE 9.24 95%CI [+10.50,+46.72] p 0.00196 n=613
+   discord: M/A/E [39.69, 43.23, 70.58] adjE +31.90pp SE 9.31 95%CI [+13.66,+50.14] p 0.000608 n=613
+   ida: M/A/E [7.61, 14.64, 13.69] adjE +7.61pp SE 4.75 95%CI [-1.71,+16.93] p 0.11 n=612
+
+OLD n=8918 by session {0.0: 4420, 1.0: 3211, 2.0: 1287} TSAT nonmiss 8322
+
+CHECK3 era difference (modern - 1999-2002), independent samples
+ tsat20 eve: old +21.728 (SE 1.484, n=8043) modern +19.144 (SE 2.520, n=7661) diff -2.583pp SE 2.925 95%CI [-8.32,+3.15] z -0.883 p 0.377
+ tsat20 aft: old +2.484 (SE 1.589, n=8043) modern +1.429 (SE 1.141, n=7661) diff -1.055pp SE 1.956 95%CI [-4.89,+2.78] z -0.539 p 0.59
+ fer30 eve: old +1.361 (SE 1.779, n=8084) modern -0.986 (SE 1.377, n=7774) diff -2.347pp SE 2.250 95%CI [-6.76,+2.06] z -1.043 p 0.297
+ fer30 aft: old -0.622 (SE 1.105, n=8084) modern -0.369 (SE 1.215, n=7774) diff +0.253pp SE 1.642 95%CI [-2.97,+3.47] z +0.154 p 0.878
+ idlab eve: old +19.460 (SE 1.497, n=8032) modern +16.715 (SE 2.366, n=7640) diff -2.746pp SE 2.800 95%CI [-8.23,+2.74] z -0.980 p 0.327
+ idlab aft: old +2.822 (SE 1.742, n=8032) modern +0.589 (SE 1.336, n=7640) diff -2.233pp SE 2.196 95%CI [-6.54,+2.07] z -1.017 p 0.309
+ discord eve: old +18.342 (SE 1.669, n=8032) modern +17.819 (SE 2.239, n=7640) diff -0.523pp SE 2.792 95%CI [-6.00,+4.95] z -0.187 p 0.851
+ discord aft: old +3.446 (SE 1.531, n=8032) modern +1.299 (SE 0.954, n=7640) diff -2.147pp SE 1.804 95%CI [-5.68,+1.39] z -1.190 p 0.234
+ ida eve: old +1.123 (SE 0.614, n=8025) modern +0.751 (SE 1.039, n=7636) diff -0.372pp SE 1.207 95%CI [-2.74,+1.99] z -0.309 p 0.758
+ ida aft: old +0.668 (SE 0.489, n=8025) modern +0.184 (SE 0.677, n=7636) diff -0.485pp SE 0.835 95%CI [-2.12,+1.15] z -0.580 p 0.562

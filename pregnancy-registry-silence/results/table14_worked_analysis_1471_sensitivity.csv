@@ -1,0 +1,7 @@
+step,trials,events_max_period,denominator_trials,women,events_in_denominator_subset,events_per_1000_women,note
+Unadjusted kept event trials (SUPERSEDED headline; sensitivity only),1571,5521,1534,764095,5244,6.86,"1,571 base; 6.86 superseded by audited 7.20/1,000 (4,700/652,907; cohort-mix average) - do not quote as headline"
+Dropped: only expanded wish/negation/partner/pre-existing reasons,30,185,29,49678,184,,all pregnan* reason types match BAD_TYPE in this script
+Dropped: extra gyn/fertility keyword in condition/intervention,75,1065,70,74951,946,,"18 keywords: fertilization, preterm, infant, menstrual, menopause, ovarian, uterine, cervical, vaginal, hysterectomy, endometriosis, polycystic, amenorrhea, dysmenorrhea, ovulation, birth, first, labor pain, pelvic floor"
+Dropped: both rules (overlap),5,54,5,3997,54,,counted in both rows above
+Dropped: either rule (net removal),100,1196,94,120632,1076,,"net -100 trials / -1,196 events from headline on snapshot"
+Worked-analysis sensitivity base (kept),1471,4325,1440,643463,4168,6.48,"1,471 base; NOT headline; keyword screen judged overbroad; contraception classifier-v2 strictness-tier rates (table11) use this base: v2 adopted and validated for required/tier on fresh held-out n=199 (required sensitivity 0.988 event / 0.999 non-event, specificity 0.999 / 0.977; tier agreement 0.973, kappa_w 0.990; single blinded AI coder, human second coder still owed); dual (sensitivity 0.716) and male-partner (0.778) sub-panels descriptive/cautioned; required 42.5% vs 43.9% sign not established"

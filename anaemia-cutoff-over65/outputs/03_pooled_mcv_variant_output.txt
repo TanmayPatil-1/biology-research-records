@@ -1,0 +1,32 @@
+
+== POOLED 3 cycles, NO ferritin exclusion ==
+18-65 men: n_healthy=2213 p5=134.9 90%CI[133.0,136.0] median=151.0 pct_healthy_below_cutoff=1.9%
+18-65 women: n_healthy=2575 p5=113.9 90%CI[112.0,114.0] median=133.0 pct_healthy_below_cutoff=9.3%
+66-80 men: n_healthy=550 p5=121.0 90%CI[117.5,124.9] median=146.0 pct_healthy_below_cutoff=9.5%
+66-80 women: n_healthy=572 p5=121.0 90%CI[119.0,122.0] median=135.0 pct_healthy_below_cutoff=4.3%
+sex gap 18-65: 90%CI [19.0,23.0]
+sex gap 66-80: 90%CI [-3.3,4.0]
+
+== POOLED 3 cycles, no ferritin + MCV>=80 ==
+18-65 men: n_healthy=2128 p5=135.0 90%CI[135.0,136.0] median=151.0 pct_healthy_below_cutoff=1.5%
+18-65 women: n_healthy=2389 p5=119.0 90%CI[118.0,119.0] median=134.0 pct_healthy_below_cutoff=5.7%
+66-80 men: n_healthy=531 p5=124.0 90%CI[121.0,127.0] median=147.0 pct_healthy_below_cutoff=8.2%
+66-80 women: n_healthy=557 p5=122.0 90%CI[121.0,122.0] median=135.0 pct_healthy_below_cutoff=3.6%
+sex gap 18-65: 90%CI [15.0,18.0]
+sex gap 66-80: 90%CI [-1.0,5.9]
+
+== 2017-20 only, NO ferritin (bias check vs first version with-ferritin) ==
+18-65 men: n_healthy=928 p5=137.0 90%CI[136.0,138.0] median=153.0 pct_healthy_below_cutoff=1.2%
+18-65 women: n_healthy=1069 p5=111.0 90%CI[111.0,114.0] median=134.0 pct_healthy_below_cutoff=9.6%
+66-80 men: n_healthy=227 p5=119.0 90%CI[116.0,127.0] median=146.5 pct_healthy_below_cutoff=12.4%
+66-80 women: n_healthy=231 p5=123.1 90%CI[122.8,124.0] median=136.0 pct_healthy_below_cutoff=2.3%
+sex gap 18-65: 90%CI [22.0,27.0]
+sex gap 66-80: 90%CI [-8.0,3.9]
+
+Per-cycle no-ferritin p5 66-80:
+2015-16 men n= 123 p5= 119.4
+2015-16 women n= 124 p5= 122.1
+2017-20 men n= 227 p5= 119.0
+2017-20 women n= 231 p5= 123.1
+2021-23 men n= 200 p5= 127.3
+2021-23 women n= 217 p5= 116.0

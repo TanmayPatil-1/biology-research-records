@@ -1,0 +1,6 @@
+measure,trials,denominator_trials,pct,matching_outcome_titles,note
+Any fetal/pregnancy outcome-measure title matching expanded pattern (abortion|ectopic|miscarriage|stillbirth|live birth|fetal/foetal death/demise|neonatal death|birth defect|congenital anomaly|termination of pregnancy),5,1571,0.32,12,"resultsSection outcomeMeasuresModule titles only; pattern same as AE scan in code/03; titles counted per trial, trials can carry several"
+"Of those: pregnancy-target trials (pregnancy was population/goal, hand read)",4,1571,0.25,10,3 of the 4 are among the 13 hand-audited pregnancy-target trials in code/03; the 4th is a preeclampsia-prevention trial in pregnant participants (1 event) not in that exclusion list
+"Of those: false positive (ectopic ventricular/supraventricular beats, cardiology)",1,1571,0.06,2,'ectopic' pattern hit unrelated to pregnancy
+Non-pregnancy-target trials with a genuine fetal/pregnancy outcome-measure title,0,1571,0.0,0,derived: 5 hits - 4 pregnancy-target - 1 false positive
+Definite-contamination-adjusted: any matching outcome-measure title,1,1549,0.06,,"derived: 5 unadjusted hits - 4 pregnancy-target (all definite-contamination, incl. the preeclampsia-prevention trial in pregnant participants) = 1 cardiology false positive; genuine fetal/pregnancy outcome titles 0/1549 adjusted"

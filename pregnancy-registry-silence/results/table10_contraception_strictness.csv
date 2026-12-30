@@ -1,0 +1,11 @@
+component,plain_label,event_k,event_n,event_pct,event_ci_lo,event_ci_hi,nonevent_k,nonevent_n,nonevent_pct,nonevent_ci_lo,nonevent_ci_hi
+preg_mention,Pregnancy mentioned in eligibility text (validated mention; fresh n=199 sensitivity 1.00 pooled),837,1332,62.8,60.2,65.4,1583,2500,63.3,61.4,65.2
+contra_mention,Contraception / birth control mentioned in eligibility text (validated classifier v2; fresh n=199 sensitivity 1.00 / specificity 1.00 pooled),580,1332,43.5,40.9,46.2,1116,2500,44.6,42.7,46.6
+contra_required,"Contraception required in eligibility text (validated classifier v2; fresh held-out n=199 sensitivity 0.988 event / 0.999 non-event, specificity 0.999 / 0.977; event-vs-non-event difference sign not established)",566,1332,42.5,39.9,45.2,1098,2500,43.9,42.0,45.9
+highly_effective,'Highly effective' contraception specified (validated classifier v2; fresh n=199 sensitivity 1.00 / specificity 1.00 pooled),115,1332,8.6,7.2,10.3,161,2500,6.4,5.5,7.5
+dual_method,"Dual / two-method contraception specified (classifier v2, CAUTION: fresh n=199 sensitivity only 0.716 pooled, specificity 1.00 - descriptive, understates prevalence)",111,1332,8.3,7.0,9.9,208,2500,8.3,7.3,9.5
+pregnancy_test,Pregnancy test / hCG mentioned (validated mention; fresh n=199 sensitivity 0.954 pooled),299,1332,22.4,20.3,24.8,682,2500,27.3,25.6,29.1
+wocbp_mention,Women of childbearing potential (WOCBP) defined/mentioned (validated classifier v2; fresh n=199 sensitivity 0.991 pooled),475,1332,35.7,33.1,38.3,905,2500,36.2,34.3,38.1
+abstinence_option,"Abstinence named as an option (validated classifier v2; fresh n=199 sensitivity 1.00 pooled, specificity 0.972)",152,1332,11.4,9.8,13.2,341,2500,13.6,12.4,15.0
+male_partner_req,"Male-partner contraception requirement (classifier v2, CAUTION: fresh n=199 sensitivity only 0.778 pooled, specificity 0.990 - descriptive, understates prevalence)",170,1332,12.8,11.1,14.7,424,2500,17.0,15.5,18.5
+post_tx_duration_specified,"Post-treatment contraception duration specified (validated classifier v2; fresh n=199 sensitivity 0.977 pooled, specificity 0.995)",238,1332,17.9,15.9,20.0,453,2500,18.1,16.7,19.7

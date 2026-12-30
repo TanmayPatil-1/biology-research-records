@@ -1,0 +1,10 @@
+measure,n_validated,n_unvalidated,events_validated,events_unvalidated,validated_pct,unvalidated_pct,diff_pp,ci95_lo_pp,ci95_hi_pp,odds_ratio,or_ci95_lo,or_ci95_hi,note
+any_uncertain,16056,5743,5081,1811,31.65,31.53,-0.11,-1.51,1.29,0.995,0.932,1.062,
+any_signal_flag,16056,5743,3290,1720,20.49,29.95,9.46,8.12,10.8,1.659,1.55,1.776,"any of 4 flags: baseline_drift, static_noise, burst_noise, electrodes_problems; excludes extra_beats and pacemaker"
+contradiction,16056,5743,38,0,0.24,0.0,-0.24,-0.31,-0.16,,,,"odds ratio undefined (0 events in not-certainly-validated stratum), hence blank; pp-difference CI is a Wald interval"
+baseline_drift_flag,16056,5743,1491,107,9.29,1.86,-7.42,-7.99,-6.85,0.185,0.152,0.226,
+static_noise_flag,16056,5743,1904,1356,11.86,23.61,11.75,10.55,12.96,2.297,2.126,2.482,
+burst_noise_flag,16056,5743,279,333,1.74,5.8,4.06,3.42,4.7,3.481,2.96,4.093,
+electrodes_problems_flag,16056,5743,29,1,0.18,0.02,-0.16,-0.24,-0.09,0.096,0.013,0.707,
+extra_beats_flag,16056,5743,1208,741,7.52,12.9,5.38,4.42,6.34,1.821,1.653,2.006,
+pacemaker_flag,16056,5743,99,192,0.62,3.34,2.73,2.25,3.21,5.575,4.366,7.119,

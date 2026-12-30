@@ -1,0 +1,5 @@
+variant,weighting,age_band,sex,n_healthy,hb_p5_g_L,ci90_lo_g_L,ci90_hi_g_L,ci_method,healthy_median_g_L,pct_healthy_below_extrapolated_who_cutoff,extrapolated_who_cutoff_g_L,source,status
+pooled_2015_2023_no_ferritin_mcv_ge_80,CDC duration-scaled MEC (2/7.2; 3.2/7.2; 2/7.2),18-65,men,2128,136.0,134.0,137.0,Woodruff full-design,152.0,1.4,130,"replication analysis",calibration
+pooled_2015_2023_no_ferritin_mcv_ge_80,CDC duration-scaled MEC (2/7.2; 3.2/7.2; 2/7.2),18-65,women,2389,119.0,117.0,120.0,Woodruff full-design,134.0,5.6,120,"replication analysis",calibration
+pooled_2015_2023_no_ferritin_mcv_ge_80,CDC duration-scaled MEC (2/7.2; 3.2/7.2; 2/7.2),66-80,men,531,124.0,117.0,127.0,Woodruff full-design,147.0,8.8,130,"replication analysis","DOWNGRADED pooled estimate - exclusion-sensitive; not headline"
+pooled_2015_2023_no_ferritin_mcv_ge_80,CDC duration-scaled MEC (2/7.2; 3.2/7.2; 2/7.2),66-80,women,557,122.0,120.0,123.0,Woodruff full-design,135.0,3.3,120,"replication analysis","DOWNGRADED pooled estimate - heterogeneous across cycles; not headline"

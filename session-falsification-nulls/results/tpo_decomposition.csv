@@ -1,0 +1,5 @@
+cycle,n_measured,adj_eve_morn_pp,adj_aft_morn_pp,raw_morn_pct,raw_aft_pct,raw_eve_pct,eve_events,eve_n,note
+2007-08,5051,-0.44,-1.53,12.24,10.61,11.29,81,776,inside bound
+2009-10,1887,-10.04,-4.27,16.23,11.85,5.35,20,290,drives pooled fail; small evening cell
+2011-12,1553,0.21,2.59,11.12,13.04,10.26,25,245,null; only cycle overlapping 2011-18 evening claims
+pooled_2007-12,8491,-2.28,-1.30,12.80,11.36,9.86,126,1311,adj eve p=.040 exceeds ±2.0pp bound (strict material failure)

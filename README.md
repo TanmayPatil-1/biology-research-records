@@ -1,0 +1,1271 @@
+# Biology Research Records
+
+Version v0.1.0-preliminary · Released 2026-12-29 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+
+## Plain-language summary
+
+Twenty research records — nineteen analyses and one synthesis of
+related analyses (`draw-time-labels`) — of public clinical and
+population-health data, by Tanmay Patil, an undergraduate at the
+University of Florida, made with substantial AI assistance (see the
+[AI-use disclosure](#ai-use-disclosure); each record carries its own).
+
+Most records ask one plain question: **how do labels differ with
+measurement and reporting choices?** For example,
+the time of day a test is taken, a fixed cutoff, or how a registry form
+is filled in.
+
+You do not need a specialist background to read them. Each record starts
+with a plain-language summary, then states its exact claim and its
+limits.
+
+> **Every record here is Preliminary.** That means no record has yet
+> met everything that would make it **Settled**: (1) an independent
+> re-run from the source data, (2) an audit of its written claims
+> against its results files, (3) any record-specific gates its
+> package names beyond those two checks, and (4) a promotion logged
+> in the package. Passing both checks alone does not make a record
+> Settled: a record that has passed both checks but still has named
+> gates open, or whose promotion has not been logged yet, is still
+> Preliminary. What checking is recorded differs by
+> record — see the [AI-use disclosure](#ai-use-disclosure). See also
+> [Status labels](#status-labels-preliminary-vs-settled). Preliminary
+> records are **not clinical guidance**, and their numbers may change as
+> checking continues.
+> Status does not transfer or inherit through citation, grouping, or linking.
+> Correction logging is not uniform: 18 of the 20 records carry a
+> `CHANGELOG.md` recording fixes and changes; the other 2 —
+> `draw-time-labels` (the synthesis bundle) and
+> `ctgov-design-field-census` — have no separate changelog, so
+> check the package `README.md` and other package docs for any
+> correction note.
+
+**Contents:** [Plain-language summary](#plain-language-summary) ·
+[Records](#records) ·
+[Session / draw-time family](#session--draw-time-family-index) ·
+[How to read](#how-to-read-3-steps) ·
+[Words used](#words-used-across-these-records) ·
+[Records in detail](#records-in-detail) ·
+[Status labels](#status-labels-preliminary-vs-settled) ·
+[AI-use disclosure](#ai-use-disclosure) ·
+[How to cite](#how-to-cite) · [Licensing](#licensing) ·
+[Contact](#contact)
+
+## Records
+
+All 20 records, all **Preliminary** — including any record that has
+passed both Settled checks (an independent re-run and a claims audit)
+but still has record-specific gates open, or whose promotion has not
+been logged yet; passing both checks alone does not make a record
+Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+Each record below links to its folder, which starts with a
+plain-language summary; the same claims in full are under
+[Records in detail](#records-in-detail). Quote a number only with its
+qualifiers — read the record first. (pp = percentage points;
+AE = adverse event; see [Words used](#words-used-across-these-records).)
+
+- **[draw-time-labels](draw-time-labels/)** — **Preliminary** · NHANES (multiple cycles)
+  Synthesis (no pooled number — cite the component records): several
+  lab/screening labels are much more or less common by attended exam
+  session, comparison markers flat — near a cutoff, label rates differ by
+  attended time of day (attended session is not assigned session).
+- **[afternoon-tsh-nhanes](afternoon-tsh-nhanes/)** — **Preliminary** · NHANES 2007–2012
+  A borderline thyroid (subclinical hypothyroidism) label differed by
+  attended session (not assigned session): 4.15% morning, 2.07% afternoon,
+  and 4.21% evening — an attended-evening rebound to about the morning level.
+- **[iron-tsat-session](iron-tsat-session/)** — **Preliminary** · NHANES 1999–2002; 2017–Mar 2020
+  In two eras (1999–2002; 2017–Mar 2020), far more evening than morning
+  attendees fell below TSAT <20% (2017–Mar 2020: 20.2% to 39.8%), while
+  ferritin stayed flat in both — the iron-deficiency *label* differs by
+  attended session, not iron-deficiency anemia.
+- **[wbc-session-labels](wbc-session-labels/)** — **Preliminary** · NHANES 2011–2018
+  White-blood-cell labels by attended session, every cycle: "too high" more
+  common among evening than morning attendees (2011–12: 2.41% to 6.89%;
+  2013–18: 3.46–5.06% to 9.69–11.05%), "too low" less common (2011–12: 3.93%
+  to 1.07%; 2013–18: 2.55–3.59% to 0.36–0.88%) — era-split, analyzer changed
+  after 2011–12.
+- **[htn-session-screening](htn-session-screening/)** — **Preliminary** · NHANES 2011–2018
+  More evening than morning attendees screen positive for high blood
+  pressure (adjusted attended-evening +6.49 pp among people not on BP medication;
+  +6.67 pp overall) — a screening number, not a diagnosis.
+- **[evening-hypokalemia-session](evening-hypokalemia-session/)** — **Preliminary** · NHANES 2011–2018, with held-out eras
+  A low-potassium label (K <3.5) is about twice as common among evening
+  attendees as morning attendees (morning 3.49% to evening 6.90%, 2011–2018;
+  adjusted attended-evening +3.64 pp, replicated at +2.90 pp in held-out 1999–2010).
+- **[pulse-session-panel](pulse-session-panel/)** — **Preliminary** · NHANES 2011–2018
+  Pulse is about 1.9 bpm higher in afternoon/evening attendees than morning
+  attendees (adjusted), and more cross round-number cutoffs (≥90 bpm: 7.0%
+  morning to 10.9% evening), while weight/BMI show no detectable
+  attended-session difference.
+- **[session-falsification-nulls](session-falsification-nulls/)** — **Preliminary** · NHANES 2011–2018; 2007–2012 (anti-TPO)
+  Attended-session controls mostly flat: HbA1c, sodium, and MCV pass
+  pre-stated bounds; height behaves (adjusted attended-evening −0.14 cm, p = .47; not
+  an equivalence pass); two labels inconclusive; but evening-attendee
+  anti-TPO (−2.28 pp, adjusted n = 8,491) exceeds its ±2.0 pp bound — "no material selection
+  detected," never "selection excluded."
+- **[anaemia-cutoff-over65](anaemia-cutoff-over65/)** — **Preliminary** · NHANES 2015–2023
+  Braat-inspired: cutoff evidenced only to age 65; at 76–80 the
+  healthy-reference 5th centile (not a cutoff) is below it in men (116.5 vs
+  130 g/L), while women (118.4 g/L, interval includes 120) do not exclude it
+  — conditional on unverified exclusion codings.
+- **[fib4-prediabetes](fib4-prediabetes/)** — **Preliminary** · NHANES 2017–Mar 2020
+  FIB-4 (liver-fibrosis score) barely sorts prediabetes risk: AUC 0.522
+  (0.50 = no discrimination) for LSM ≥ 8 kPa (elastography surrogate, not
+  biopsy); LSM ≥ 8 in 9.9% / 10.0% / 30.2% in low/intermediate/high bands —
+  supplements unretrieved; clinical/methods + codebook gates open.
+- **[single-reading-abi](single-reading-abi/)** — **Preliminary** · NHANES 1999–2004 + linked mortality
+  Ages 40–59: of those flagged PAD/borderline by one ankle-brachial reading,
+  42.9% change category under the two-reading average, only 32.2% leave
+  PAD/borderline entirely (rest move between them) — consistent with first
+  arm reading running high; mortality/≥60/subgroup: exploratory appendix,
+  not core.
+- **[spirometry-age11-cliff](spirometry-age11-cliff/)** — **Preliminary** · NHANES 2007–2010
+  At age 11, required blowing-out time doubles; FEV1/FVC is lower just after
+  in most windows, near zero in quality-A/B tests at ±24 months
+  (bandwidth-sensitive; FEV1 itself does not jump); share ≤0.80 rises +6.2
+  pp at ±36 months, not significant (p = 0.097); no asthma-control claim.
+- **[ptbxl-label-source-audit](ptbxl-label-source-audit/)** — **Preliminary** · PTB-XL v1.0.3
+  In a popular ECG dataset, 26.3% of records (5,743/21,799) are not
+  certainly human-validated (potentially machine-only, not proven never
+  human-checked) — that group is essentially one site and device,
+  and is absent from the validation/test sets (0%). The broad flag is
+  already published (Wagner et al.; de Vos et al.; Chatterjee, Chan &
+  Komeili); this record claims only an audit of how that known group is
+  composed, search-bounded, with no priority claim.
+- **[pregnancy-registry-silence](pregnancy-registry-silence/)** — **Preliminary** · ClinicalTrials.gov
+  Leaving trials due to pregnancy: audited 7.20 per 1,000 women enrolled
+  (4,700/652,907; sensitivity 7.0–7.4; cohort-mix average); safety tables:
+  live-birth adverse-event (AE) term 0/1,549 (AE-term search only), refined
+  adverse fetal-outcome AE terms 409/1,549 = 26.4%.
+- **[deadline-bunching-on-time-invisible](deadline-bunching-on-time-invisible/)** — **Preliminary** · ClinicalTrials.gov
+  Industry bunching at the 12-month deadline (2024 held-out, each trial at
+  least 728 days past primary completion at the 2026-12-29 pull, so day-365
+  outcomes are fully determined: 447/1,101 = 40.6% in days 331–365 vs
+  253/867 = 29.2% for sponsor-class OTHER only — `leadSponsor.class` =
+  OTHER, a mixed academic/hospital/nonprofit/other class, with NIH, federal,
+  network, individual, other-government and unknown classes excluded —
+  +11.42 pp); many submissions made on time (submitted ≤365 days) were not
+  posted by day 365 (157/627 = 25.0% industry vs 192/481 = 39.9%
+  sponsor-class-OTHER, −14.88 pp); bunching gap attenuates in descriptive
+  2025H1 (+1.23 pp) — timing, not rule-breaking (component percentages
+  rounded to one decimal; gaps canonical).
+- **[ctgov-posted-but-uninterpretable](ctgov-posted-but-uninterpretable/)** — **Preliminary** · ClinicalTrials.gov
+  28.4% of phase 3 randomized multi-group primary outcomes posted, zero
+  statistical analyses (99/349); limitations empty 89.6% (1,075/1,200 pooled);
+  baseline sex/race present 100% (1,200/1,200 each);
+  subgroup-title proxy 0.7% (8/1,200), hand-checked to true demographic
+  breakouts in 4/8 proxy hits — 4/1,200 = 0.3% sampled (validation 2/5 hits,
+  2/600 = 0.3% of that sample; not a census rate, proxy can miss
+  outcome-title breakouts; percentages rounded to one decimal).
+- **[ctgov-design-field-census](ctgov-design-field-census/)** — **Preliminary** · ClinicalTrials.gov
+  75.3% of 8,281 trials coded both "randomized" and "single group" list two
+  or more arms (exact census). Single-group overall: no census — a
+  non-random sample (n=1,000) found 10.1% multi-arm, which may not represent
+  all 126,495 — not a registry-wide rate.
+- **[pllr-pregnancy-letter-persistence](pllr-pregnancy-letter-persistence/)** — **Preliminary** · DailyMed / FDA NDC Directory
+  492 of 3,481 marketed generic names (14.1% rounded, conservative phrase-based floor)
+  have a label revised in 2024 or later still carrying "Pregnancy Category" in its
+  pregnancy section, years after removal was due in 2018–2020 — phrase-based
+  count, not parser-readable-letter labels.
+- **[geriatric-label-insufficiency](geriatric-label-insufficiency/)** — **Preliminary** · FDA Drugs@FDA / openFDA labels
+  About 4 in 10 labels (drugs approved 2012–2025, geriatric-use section
+  present) say studies lacked enough patients aged 65+ to tell if they
+  respond differently (216 of 535 labels, 40.4%); no detected improvement
+  over time (CI includes no change); classifier fresh blinded holdout
+  accuracy 141 of 150 (94.0% point estimate; Wilson 95% CI 89.0–96.8,
+  lower bound below 90%).
+- **[glp1-function-gap](glp1-function-gap/)** — **Preliminary** · ClinicalTrials.gov
+  56 large, long semaglutide/tirzepatide obesity trials, screened from
+  891 deduped registry records pulled with no condition filter (not 891
+  eligible trials): named grip/chair-stand/walking-speed/strength
+  outcomes prespecified: 0 of 56; any objective performance test 5 of 56,
+  all heart-failure/kidney-disease trials (post-hoc subset excluding all
+  6 heart-failure/kidney-disease trials: 0 of 50, not the headline);
+  aged-65+ share extractable: 0 of 20 with posted results.
+
+One record synthesizes the exam-session work: `draw-time-labels` (the
+plain-language synthesis, including potassium and the nulls panel; it is
+the single canonical bundle, superseding an earlier four-label draft
+merged into it on 2026-12-29). The component folders
+(afternoon-tsh-nhanes, iron-tsat-session, wbc-session-labels,
+htn-session-screening, evening-hypokalemia-session) carry the
+per-analyte methods, claim/non-claim discipline, and limits, and
+should be cited for any analyte-specific number. The pulse methods
+panel (pulse-session-panel) is a family member omitted from the
+bundle by scope, not because it was null; cite it for pulse numbers. The falsification record
+([session-falsification-nulls](session-falsification-nulls/)) carries
+the full controls battery behind the bundle's nulls panel and should be
+cited alongside any session record when selection is at issue.
+
+## Session / draw-time family index
+
+One family, eight packaged members. Start with the bundle for the
+plain-language synthesis, cite the component record (or panel) for any
+analyte-specific number, and read the bundle's nulls panel before quoting
+any of them — it is the falsification check the whole family must carry. All are Preliminary;
+attended session is not assigned session in every member.
+Checking recorded per member (2026-12-29): the TSH record's
+`CHANGELOG.md` records both Settled checks (independent re-run +
+claims audit), and the iron, WBC, HTN screening, potassium, pulse,
+and nulls packages likewise record both checks in their
+`CHANGELOG.md` files — "independent" meaning a separate team
+within the same AI-assisted programme, not peer review. Passing
+both checks alone does not make any of them Settled: no promotion
+is logged for any member, all eight stay Preliminary, and the
+bundle is promoted last, only after its components, with no
+status inheritance in either direction. The bundle's own
+per-component status list is in
+[draw-time-labels](draw-time-labels/).
+
+In the Role column, **Record** means a standalone packaged write-up that
+carries its own claim, limits, results, and reproduction path — cite that
+record for its numbers. **Panel** means a packaged supporting or methods
+record (here WBC and pulse): it is still a Preliminary record and is cited
+the same way, but it is presented as supporting context or measurement
+methods rather than as a standalone headline claim. Role is not a status:
+every member below is Preliminary, whatever its role.
+
+Quote a number only with its qualifiers — read the member record first.
+
+- **[TSH — afternoon-tsh-nhanes](afternoon-tsh-nhanes/)**
+  - One-line claim: Subclinical hypothyroidism label by attended session: 4.15% morning vs 2.07% afternoon (4.21% evening, an attended-evening rebound), free T4 flat.
+  - Role: **Record** (standalone primary)
+- **[Iron / TSAT — iron-tsat-session](iron-tsat-session/)**
+  - One-line claim: Two-era replicated: TSAT <20% 28.9% morning / 32.4% afternoon / 50.2% evening attendees in 1999–2002 (adjusted attended-evening +21.73 pp) and 20.2% morning to 39.8% evening attendees in 2017–Mar 2020 (adjusted attended-evening +19.14 pp), ferritin flat in both eras.
+  - Role: **Record**
+- **[WBC — wbc-session-labels](wbc-session-labels/)**
+  - One-line claim: Leukocytosis more common and leukopenia less common among evening than morning attendees in all 4 cycles (adjusted attended-evening +5.35 / −2.45 pp pooled; era-split prevalences in the package — analyzer changed after 2011–12; the sole pooled raw pair is the descriptive non-Hispanic Black subgroup note, which mixes analyzer eras and reads only as a within-subgroup session ordering).
+  - Role: **Panel** (record-grade; textbook peak, low stakes)
+- **[HTN screening — htn-session-screening](htn-session-screening/)**
+  - One-line claim: Single-visit BP ≥130/80 screening prevalence higher among evening attendees (adjusted attended-evening +6.49 pp untreated; +6.67 pp overall) — screening only, never diagnosis.
+  - Role: **Record**
+- **[Potassium — evening-hypokalemia-session](evening-hypokalemia-session/)**
+  - One-line claim: K <3.5 label 3.49% morning / 4.95% afternoon / 6.90% evening attendees (2011–2018; adjusted attended-evening +3.64 pp), replicated at +2.90 pp in held-out 1999–2010.
+  - Role: **Record**
+- **[Pulse — pulse-session-panel](pulse-session-panel/)**
+  - One-line claim: Pulse ~+1.88 bpm among afternoon/evening vs morning attendees; ≥90 bpm 7.0% morning attendees → 10.9% evening attendees, weight/BMI flat.
+  - Role: **Panel** (methods panel)
+- **[Nulls — session-falsification-nulls](session-falsification-nulls/)**
+  - One-line claim: Trait-like controls HbA1c, sodium, and MCV pass pre-stated attended-session bounds; height behaves (adjusted attended-evening −0.14 cm, p = .47; not an equivalence pass); HbA1c ≥6.5% and Na <135 labels inconclusive; evening-attendee anti-TPO −2.28 pp (adjusted n = 8,491) exceeds its ±2.0 pp bound (2009–10-driven).
+  - Role: **Record** (falsification anchor)
+- **[Bundle — draw-time-labels](draw-time-labels/)**
+  - One-line claim: Synthesis: near-threshold labels differ by attended session in analyte-specific directions while comparison markers stay flat — label instability, not a pooled effect.
+  - Role: **Record** (synthesis; cite components for numbers)
+
+**Nulls / falsification panel (read with every member above):**
+the full record is
+[session-falsification-nulls](session-falsification-nulls/), summarized
+in the nulls panel in [draw-time-labels](draw-time-labels/) — HbA1c mean,
+sodium, and MCV are flat by attended session within pre-stated bounds; two binary
+labels are inconclusive; anti-TPO positivity is lower among evening
+attendees than morning attendees (adjusted −2.28 pp, adjusted n = 8,491), exceeding its
+±2.0 pp bound and driven by the 2009–10 cycle. That cell
+is printed, not hidden: selection language for this family is "no material
+selection detected in-cohort," never "selection excluded."
+
+## How to read (3 steps)
+
+Each folder in the list above is one digital research record, structured
+in broadly the same way, so you can read any of them in a few minutes.
+They are not all fully self-contained — three records disclose a limit
+of that kind in their own package:
+
+- [draw-time-labels](draw-time-labels/) is a synthesis with no analysis
+  code of its own; its numbers reproduce from its component records, not
+  from this folder alone.
+- [glp1-function-gap](glp1-function-gap/) reproduces offline only from
+  its shipped frozen derived tables; the 891-record funnel and the
+  selection of the 56 trials cannot be rerun offline from raw payloads
+  (the raw extracts are not redistributed), though per-step funnel
+  lists with exclusion reasons ship in the package so selection is
+  auditable record-by-record, and a live re-pull
+  (`bash reproduce.sh --live`) will differ as the registry changes.
+- [pregnancy-registry-silence](pregnancy-registry-silence/) ships its
+  n=30 single-coder hand-validation codes and codebook so they can be
+  checked trial by trial, but its `reproduce.sh` verifies those codes
+  rather than redoing the hand coding.
+
+1. **Start with the plain-language summary** at the top of the record's
+   `README.md`. It says, without jargon, what was asked and what was found.
+2. **Read the exact claim, its qualifiers, and the headline table and
+   figure.** Every record states the precise claim it is making, what it
+   is *not* claiming, and the load-bearing limits (for example,
+   "attended session is not assigned session" or "screening prevalence,
+   never a diagnosis"). Read those before quoting any number — a number
+   without its qualifiers is not the finding — then the full outputs if
+   you want detail.
+3. **Check the status.** **Preliminary** means at least one Settled
+   requirement is still outstanding: not yet through both Settled
+   checks — an independent re-run from the source data and an audit
+   of the written claims against the results files — or still held
+   by a record-specific gate its package names, or no promotion
+   logged yet; numbers may change, and the checking recorded so far
+   differs by record (see the [AI-use disclosure](#ai-use-disclosure)).
+   **Settled** is reserved for records that have passed both checks,
+   cleared any such gates, and had a promotion logged in the package
+   (see [Status labels](#status-labels-preliminary-vs-settled) below).
+   Passing both checks alone does not make a record Settled. Every
+   record here is currently Preliminary.
+
+Where things live inside a package (names vary slightly by record; the
+record's README is authoritative):
+
+- `README.md` — the write-up: question, claim, methods in brief, results,
+  limits, and package-specific reproduction steps. The synthesis record
+  (draw-time-labels) has no analysis code of its own and points to its
+  component records.
+- `code/` or `analysis/` — the analysis scripts, usually numbered in the
+  order they should be run. Download scripts (`download_data.py`,
+  `download_nhanes.py`, or similar) fetch the public source data.
+- `data/` — provenance notes and, where the source terms allow, frozen
+  extracts of public registry or label records. Participant-level source
+  data (for example NHANES survey microdata or PTB-XL ECG records) are
+  **not** redistributed in this repository; you download those from the
+  provider yourself. Each package's data notes say which case applies.
+- `results/` (sometimes `outputs/`) — the committed result tables and
+  summary files the README numbers come from.
+- `figures/` — the figures shown in the README.
+- `reproduce.sh` and, where present, `requirements.txt` — a one-command
+  reproduction chain and the Python dependencies. Every record has a
+  `reproduce.sh`; 19 of the 20 records have a `requirements.txt` (the
+  synthesis record, draw-time-labels, has none — it needs no installs).
+- `CHANGELOG.md` — present in 18 of the 20 records only, recording
+  fixes and changes for that record. The other 2 records
+  (`draw-time-labels` and `ctgov-design-field-census`) have no
+  separate changelog; check their `README.md` and other package docs
+  for any correction note.
+- License files (`LICENSE-MIT`, `LICENSE-CC-BY-4.0`) — see
+  [Licensing](#licensing) for what they cover.
+- At the repository root, [`MANIFEST.sha256`](MANIFEST.sha256) lists a
+  SHA-256 checksum for shipped files, so any file can be verified against
+  this record: run `sha256sum -c MANIFEST.sha256` from the root (the
+  manifest does not list itself).
+
+To reproduce a record yourself, open its folder, read its `README.md`
+first — it states that record's exact path, including the three
+exceptions above — then run `./reproduce.sh` from inside the folder
+(`bash reproduce.sh` does the same thing). You need bash, an internet
+connection for most records, and Python 3.9–3.12 (the pinned
+packages have no ready-made installs for Python 3.13+, so do not
+use 3.13+ for a fresh install; that range is wheel availability,
+not a verified-version claim — each record's `requirements.txt`
+(where it has one) and `reproduce.sh` state the exact Python
+version its clean install was verified on, or that none is
+verified in that record, and other versions are untested for
+that record). Do not
+install the dependencies yourself first, and do not use a bare
+`pip install`: many current Linux/macOS Pythons refuse that (PEP 668,
+"externally managed environment"). The script checks whether the
+exact pinned versions in the record's `requirements.txt` are already
+installed; if they are not, it creates a virtual environment (a
+`.venv`) in a scratch folder **outside** the package tree and
+installs the pins there only, leaving your system Python alone. (The
+one exception is the synthesis record `draw-time-labels`, which needs
+no installs at all.) Downloads and
+intermediate files also go to that scratch folder, not into the
+package — by default a temporary folder that is deleted when the
+script ends; set `OPENBIOLOGY_SCRATCH=/path/with/room` to choose the
+location and keep the downloads for reuse (it must be outside the
+package folder). The source data remain under their provider's terms
+and are not redistributed here. If creating the `.venv` fails on
+Debian/Ubuntu, install the venv support first
+(`sudo apt install python3-venv`, or the version-matched package such
+as `python3.12-venv`) and re-run — never use
+`--break-system-packages`. A couple of records need one extra tool or
+file (for example poppler, or the GLI workbook); their `README.md`
+and script say so.
+
+Exit status means the same thing in every record: **0 = full**
+(every output/step the script claims to regenerate or run was
+regenerated/run in that run; final line `REPRODUCE_STATUS=FULL`),
+**1 = hard failure**, and **3 = partial/degraded** (everything that
+could run ran, but a named section was not regenerated — currently
+possible in `spirometry-age11-cliff` without the GLI tables,
+`single-reading-abi` without the NCHS mortality files, and
+`pregnancy-registry-silence` if its network-dependent duplicate
+search is skipped or its contraception-table inputs are not
+staged; final banner `REPRODUCE_STATUS=PARTIAL`, and any
+committed full outputs left on disk are stale copies, not
+reproductions). `OPENBIOLOGY_ALLOW_PARTIAL=1` keeps the partial
+banner/status line but exits 0 for callers who knowingly accept a
+partial run. Most scripts also finish by checking the headline
+numbers against the committed record and exit nonzero on a mismatch. Judge the match at
+the precision the numbers are printed to: last-digit differences in
+result files can occur, and figure files may differ byte-for-byte
+because figures are redrawn with matplotlib 3.8.4 while the committed
+ones were made with 3.6.3 — that alone is not a mismatch. Records
+that pull live registry or label data will also drift as the source
+changes; the record's `README.md` says which. If your numbers differ
+beyond that, that is exactly the kind of independent check these
+Preliminary records need; please open an issue.
+
+On Windows: these are bash scripts and have not been tested on
+Windows. Run them inside WSL (Windows Subsystem for Linux), with
+Python 3.9–3.12 installed there (see each record for the exact
+version its clean install was verified on). Git Bash is untested
+and may fail —
+the scripts expect Unix paths such as `.venv/bin/python` — and native
+Windows shells (PowerShell, cmd) will not run them at all.
+
+## Words used across these records
+
+- **Preliminary** — at least one Settled requirement is still
+  outstanding: not yet through both Settled checks (independent
+  re-run from source data + claims audit against the results files),
+  or still held by a record-specific gate its package names, or no
+  promotion logged yet. Passing both checks alone does not make a
+  record Settled; numbers may change, and recorded checking differs
+  by record (see [Status labels](#status-labels-preliminary-vs-settled)).
+- **Settled** — all requirements met and recorded: an independent
+  re-run from the source data, an audit of the written claims
+  against the results files, any record-specific gates its package
+  names cleared, and a promotion logged in the package.
+- **Record / Panel** — in the session-family index, a Record is a
+  standalone packaged write-up carrying its own claim, limits, results,
+  and reproduction path; a Panel is a packaged supporting or methods
+  record, cited the same way but not presented as a standalone headline
+  claim. Neither word is a status — every record here is Preliminary.
+- **Session** — the examination session a person actually attended
+  (morning, afternoon, or evening), not a session they were assigned to.
+  People could switch, so session is not randomly assigned.
+- **Draw time** — the time of day blood was drawn. A label that changes with draw time is not, by itself, a
+  diagnosis or proof anyone was misdiagnosed.
+- **NHANES** — the National Health and Nutrition Examination Survey, a
+  nationally representative U.S. health survey.
+- **pp** — percentage points, the arithmetic difference between two
+  percentages (3.49% vs 6.90% is a difference of about 3.4 pp,
+  not 3.4%).
+- **CI** — confidence interval, a range of values compatible with
+  the data; **SE** — standard error, a measure of uncertainty in an
+  estimate; **OR** — odds ratio. **WBC** — white blood cells.
+  **bpm** — beats per minute. **mmHg** — millimetres of mercury,
+  the unit blood pressure is measured in.
+- **Analyte** — the substance a lab test measures (for example TSH,
+  iron markers, potassium).
+- **TSAT** — transferrin saturation, an iron measure. **HbA1c** — a
+  longer-term blood-sugar measure. **MCV** — average red-blood-cell size.
+  **Anti-TPO** — thyroid antibodies. **CKD** — chronic kidney disease.
+- **Anaemia / haemoglobin** — British spellings of anemia / hemoglobin,
+  used in the anaemia record following WHO wording; other records use
+  the U.S. spellings. They mean the same thing.
+
+## Records in detail
+
+One-line claims condensed from each package — the package
+README is the authoritative statement. Every record below is
+Preliminary; jump to a record's detail section on this page
+(these links stay on this page; links to each record's own folder
+are under Records above):
+
+[draw-time-labels — detail on this page](#draw-time-labels) ·
+[afternoon-tsh-nhanes — detail on this page](#afternoon-tsh-nhanes) ·
+[iron-tsat-session — detail on this page](#iron-tsat-session) ·
+[wbc-session-labels — detail on this page](#wbc-session-labels) ·
+[htn-session-screening — detail on this page](#htn-session-screening) ·
+[anaemia-cutoff-over65 — detail on this page](#anaemia-cutoff-over65) ·
+[fib4-prediabetes — detail on this page](#fib4-prediabetes) ·
+[single-reading-abi — detail on this page](#single-reading-abi) ·
+[ptbxl-label-source-audit — detail on this page](#ptbxl-label-source-audit) ·
+[pregnancy-registry-silence — detail on this page](#pregnancy-registry-silence) ·
+[spirometry-age11-cliff — detail on this page](#spirometry-age11-cliff) ·
+[evening-hypokalemia-session — detail on this page](#evening-hypokalemia-session) ·
+[pulse-session-panel — detail on this page](#pulse-session-panel) ·
+[session-falsification-nulls — detail on this page](#session-falsification-nulls) ·
+[deadline-bunching-on-time-invisible — detail on this page](#deadline-bunching-on-time-invisible) ·
+[ctgov-posted-but-uninterpretable — detail on this page](#ctgov-posted-but-uninterpretable) ·
+[ctgov-design-field-census — detail on this page](#ctgov-design-field-census) ·
+[pllr-pregnancy-letter-persistence — detail on this page](#pllr-pregnancy-letter-persistence) ·
+[geriatric-label-insufficiency — detail on this page](#geriatric-label-insufficiency) ·
+[glp1-function-gap — detail on this page](#glp1-function-gap)
+
+<a id="draw-time-labels"></a>
+
+### draw-time-labels — Preliminary
+
+[draw-time-labels](draw-time-labels/) — *Preliminary.*
+Several near-threshold labels (subclinical hypothyroidism, TSAT <20%,
+leukocytosis/leukopenia, single-visit measured BP ≥130/80, hypokalemia)
+move with attended NHANES exam session in analyte-specific directions,
+while comparison markers (ferritin <30, free T4, PHQ-9) stay flat and
+calcium is flat among evening attendees (small afternoon residual disclosed in
+the bundle's nulls panel) — label instability, not a pooled
+cross-analyte effect.
+Plain-language synthesis of the session records, including potassium
+and a nulls panel; cite the component records for analyte-specific
+numbers.
+
+<a id="afternoon-tsh-nhanes"></a>
+
+### afternoon-tsh-nhanes — Preliminary
+
+[afternoon-tsh-nhanes](afternoon-tsh-nhanes/) — *Preliminary.*
+Subclinical hypothyroidism prevalence by attended exam session
+(attended session is not assigned session; no causal claim) was 4.15%
+among morning attendees, 2.07% among afternoon attendees, and 4.21%
+among evening attendees (adjusted afternoon-vs-morning OR 0.50, 95% CI
+0.31–0.79), with free T4 flat across attended sessions.
+
+<a id="iron-tsat-session"></a>
+
+### iron-tsat-session — Preliminary
+
+[iron-tsat-session](iron-tsat-session/) — *Preliminary.*
+By attended exam session (attended session is not assigned session;
+no causal claim), in both 1999–2002 (TSAT <20% 28.9% morning / 32.4%
+afternoon / 50.2% evening attendees; adjusted attended-evening +21.73 pp) and
+2017–Mar 2020 (TSAT <20% rose from 20.2% among morning attendees to
+39.8% among evening attendees, adjusted attended-evening +19.14 pp), far more
+evening attendees crossed the
+TSAT cutoff, while ferritin <30 was flat in both eras (the pooled
+women 20–49 ferritin average masks opposite per-cycle contrasts
+either side of a 2004 ferritin assay change — disclosed in the iron
+record). In plain terms:
+the iron-deficiency *label* (TSAT <20% or ferritin <30) is much more
+common among evening attendees because of the TSAT part, even though
+the stored-iron marker (ferritin) does not move — label instability,
+not iron-deficiency anemia, whose label barely moved in either era.
+
+<a id="wbc-session-labels"></a>
+
+### wbc-session-labels — Preliminary
+
+[wbc-session-labels](wbc-session-labels/) — *Preliminary.*
+Leukocytosis (WBC >11) by attended exam session (attended session is
+not assigned session; no causal claim) rose from morning attendees to
+evening attendees in every cycle
+(2011–12: 2.41% → 6.89%; 2013–18 cycles: 3.46–5.06% → 9.69–11.05%;
+pooled adjusted attended-evening +5.35 pp) while leukopenia (WBC <4) fell
+(2011–12: 3.93% → 1.07%; 2013–18 cycles: 2.55–3.59% → 0.36–0.88%;
+pooled adjusted −2.45 pp), with descriptive race-asymmetric tails. Whole-sample
+prevalences are era-split: the CBC analyzer changed after 2011–12 and shifted
+levels, so pooled raw percentages would mix analyzer eras (the sole
+pooled raw pair in the package is the descriptive non-Hispanic Black
+subgroup note, inseparable from that caution).
+
+<a id="htn-session-screening"></a>
+
+### htn-session-screening — Preliminary
+
+[htn-session-screening](htn-session-screening/) — *Preliminary.*
+Single-visit measured BP ≥130/80 screening prevalence by attended
+exam session (attended session is not assigned session; no causal
+claim) was 35.9%/39.0%/38.9% among morning/afternoon/evening
+attendees overall (adjusted attended-evening +6.67 pp, 95% CI 4.34–9.00) and
+29.42%/32.28%/33.84% for morning/afternoon/evening attendees among
+adults not taking BP medication (adjusted attended-evening +6.49 pp, 95% CI
+4.01–8.97) — screening prevalence only, never a diagnosis claim.
+
+<a id="anaemia-cutoff-over65"></a>
+
+### anaemia-cutoff-over65 — Preliminary
+
+[anaemia-cutoff-over65](anaemia-cutoff-over65/) — *Preliminary.*
+Braat-inspired (own pre-stated exclusions, MCV≥80 proxy; not a Braat
+replication; mmc1 codings unverified) healthy-reference exclusions: haemoglobin 5th centiles roughly consistent with extrapolated
+WHO 130/120 g/L at 66–70; by 76–80 men 116.5 [116.0–120.1] (below 130)
+but women 118.4 [115.0–122.0] does not exclude 120; pooled 66–80 headline
+downgraded (definition-sensitive).
+
+<a id="fib4-prediabetes"></a>
+
+### fib4-prediabetes — Preliminary
+
+[fib4-prediabetes](fib4-prediabetes/) — *Preliminary.*
+FIB-4 did not sort liver-stiffness risk in prediabetes (AUC 0.522 for
+LSM ≥ 8 kPa (elastography surrogate, not biopsy); intermediate band
+yield equal to the rule-out band, 10.0% vs 9.9%; capped-BMI SAFE AUC
+0.655 — 0.690 was a bug, corrected).
+
+<a id="single-reading-abi"></a>
+
+### single-reading-abi — Preliminary
+
+[single-reading-abi](single-reading-abi/) — *Preliminary.*
+At ages 40–59, where pressures were measured twice, classifying
+ankle-brachial index by the single first reading instead of the mean of
+two: among those flagged PAD/borderline by the single reading, 42.9%
+(weighted) change category under the mean, but only 32.2% (weighted)
+exit PAD/borderline entirely — the remaining 10.7 points of that 42.9%
+move between PAD and borderline. The pattern is consistent with
+first-reading brachial (arm) elevation (+1.89 mmHg weighted; averaging
+the arm readings alone removes 81% weighted / 89% unweighted of the PAD
+excess; exploratory-appendix mortality hazard ratio for people flagged
+only by the single reading: 0.92 base to 1.00 fuller — appendix/
+exploratory, Preliminary, not part of the 40–59 core).
+
+<a id="ptbxl-label-source-audit"></a>
+
+### ptbxl-label-source-audit — Preliminary
+
+[ptbxl-label-source-audit](ptbxl-label-source-audit/) — *Preliminary.*
+26.3% of records (5,743/21,799) are not certainly human-validated
+(`validated_by_human=False`; potentially machine-only, not proven never
+human-checked); that stratum is near-perfectly confounded
+with site/device and is present in training folds (33.0%) but absent from
+validation/test folds (0%) — a benchmark-composition caveat, not evidence
+of label error. The broad flag is already published (Wagner et al.;
+de Vos et al.; Chatterjee, Chan & Komeili); this package claims only
+the composition audit of that known stratum, search-bounded, with no
+first, discovery, or priority claim.
+
+<a id="pregnancy-registry-silence"></a>
+
+### pregnancy-registry-silence — Preliminary
+
+[pregnancy-registry-silence](pregnancy-registry-silence/) —
+*Preliminary.* In plain words: in the safety-table wording searched,
+harmful fetal outcomes appear as labelled safety entries while a
+live birth never does, and the pooled rate below averages very
+different trials together rather than predicting any single trial.
+The supplement tallies below count extra files for parts of the
+sampled-publication set, not the whole set. Audited pregnancy-withdrawal rate **7.20 per 1,000
+women enrolled (4,700/652,907; 95% CI 6.99–7.41; sensitivity
+7.0–7.4), a cohort-mix average (stratum rates 1.97–23.29/1,000 by
+phase, 2.86–10.50/1,000 by start era)** after removing 22 definite-contamination (pregnant-cohort)
+trials + 1 duplicate, true-pregnancy reasons only, sequential-period
+sum; the unadjusted 6.86/1,000 is superseded (labelled sensitivity
+only). Contamination-adjusted, a live-birth adverse-event term
+appears in 0/1,549 trials that recorded pregnancy as a reason for
+non-completion (AE-term search only, ≥1 affected; unadjusted
+0/1,571; other registry fields not searched cohort-wide for normal
+outcomes), while a refined adverse fetal-outcome AE term appears in
+409/1,549 = 26.4% (unadjusted 419/1,571 = 26.7%; unrefined
+414/1,549 adjusted / 424/1,571 unadjusted sensitivities).
+Person-level counting bound (an upper bound, not an estimate):
+at most ≤726/4,731 (≤15.35%) of maximum-period
+pregnancy-withdrawal events can be accounted for by a refined
+adverse-outcome AE count, so ≥84.65% have no adverse outcome
+accounted for in the AE tables (constructed maximum-period
+denominator, not all pregnancies).
+Base: 1,571 of 80,279 completed/terminated trials with results first
+posted from 2008 onward (1,549 adjusted / 1,548 audited-rate cohort;
+ClinicalTrials.gov snapshot 2026-12-29);
+in the 24 sampled located publications, 9/24 report a pregnancy
+count, 0/24 any fetal outcome and 0/24 a live-birth count on
+material searched as of 2026-12-29 (priority supplements 1/11 retrieved and searched; supplements of the other 13 full-text rows inventoried 13/13 and supplement rows checked 9/13 (8 text-searched: 6 via PMC OA files and ITCA 650 via publisher supplement, no pregnancy matches, and SUPREME supplement searched, 1 pregnancy discontinuation (CORE, after Week 4, PASI90 fast responders, Fig S2), no outcome stated, other terms no hits; ravulizumab-301 appendix read in sections via PMC supplement file, pregnancy mention eligibility/contraception only, no pregnancy count or fetal/live-birth outcome statement in the sections read) — FUTURE 5 supplementary CONSORT reports 1 placebo-arm pregnancy discontinuation and SUPREME supplement reports 1 pregnancy discontinuation (CORE, after Week 4, PASI90 fast responders, Fig S2), no outcome stated, no fetal/live-birth content in searched/read supplements — 4/13 no supplement in the retrieved PMC version, 0/13 confirmed but unretrieved; sampled-publication and supplement searches dated 2026-12-29, so
+full texts or supplements not retrieved by then remain unchecked and
+the 0/24 counts are scoped to material searched by that date). Lawful attempts on 2026-12-29 left the REPLACE appendix (riociguat in pulmonary arterial hypertension; Hoeper et al. 2021, doi:10.1016/S2213-2600(20)30532-4; NCT02891850; PMID 33773120) not retrieved or searched behind a publisher bot-wall as of 2026-12-29 (not assessable, no silence or zero-hit finding), the AURORA 2 supplement unretrieved behind a publisher bot-wall, ASSURE abstract-only with its full text paywalled (supplement existence not established), and the SLE-BRAVE-I appendix unretrieved and paywalled; none of that unsearched material is counted as silent or as a zero-hit finding, and the priority-supplement tally remained 1/11 retrieved and searched as of that date.
+AE-term outcome visibility in safety
+tables is adverse-only — a registry-visibility finding, not
+evidence about follow-up outside the registry. (The package
+`CHANGELOG.md` logs a same-day correction of an earlier strict-term
+headline; that superseded figure must not be quoted.)
+
+<a id="spirometry-age11-cliff"></a>
+
+### spirometry-age11-cliff — Preliminary
+
+[spirometry-age11-cliff](spirometry-age11-cliff/) — *Preliminary.*
+The spirometry protocol doubles the minimum exhalation time at the 11th
+birthday (3 s at ages 6–10 → 6 s at ages 11–79); at that birthday forced
+expiratory time jumps +1.37 s and FEV1/FVC is lower by ~0.01–0.02 in
+most windows (−0.0108 at ±36 months, p = 0.048; near zero, −0.0005, in
+quality-A/B tests at ±24 months). The share at or below the 0.80 ratio
+line rises +6.2 percentage points at ±36 months, but that rise is not
+statistically significant (p = 0.097, primary uniform kernel; interval
+includes zero). There is no detectable jump in FEV1 z-score, and no
+asthma-control claim is made (the asthma subgroup is
+inconclusive/underpowered).
+
+<a id="evening-hypokalemia-session"></a>
+
+### evening-hypokalemia-session — Preliminary
+
+[evening-hypokalemia-session](evening-hypokalemia-session/) —
+*Preliminary.* Hypokalemia label (K <3.5) by attended exam session
+(attended session is not assigned session; no causal claim):
+3.49% morning attendees, 4.95% afternoon attendees, 6.90% evening
+attendees in NHANES 2011–2018
+(adjusted attended-evening − morning +3.64 pp), replicated in
+held-out 1999–2010 (adjusted attended-evening − morning +2.90 pp
+[95% CI 2.01, 3.78], n = 27,027), positive in all six held-out
+cycles and in 10/10 cycles across the held-out and discovery eras;
+a single K <3.5 value is a label, not a diagnosis.
+
+<a id="pulse-session-panel"></a>
+
+### pulse-session-panel — Preliminary
+
+[pulse-session-panel](pulse-session-panel/) — *Preliminary.*
+Adjusted pulse +1.88 bpm among afternoon/evening attendees vs morning
+attendees, by attended exam session (attended session is not assigned
+session; no causal claim) (NHANES 2011–2018, cohort n=21,399, pulse
+available for n=20,592); pulse ≥90 bpm 7.0% among morning attendees,
+9.4% among afternoon attendees, 10.9% among evening attendees;
+weight/BMI/waist show no detectable attended-session difference. A
+methods panel for adjusting by attended session, not a diagnosis
+claim.
+
+<a id="session-falsification-nulls"></a>
+
+### session-falsification-nulls — Preliminary
+
+[session-falsification-nulls](session-falsification-nulls/) —
+*Preliminary.* Falsification controls for the session records
+(attended session is not assigned session; no causal claim) against
+pre-stated equivalence bounds: HbA1c mean, sodium, and MCV pass;
+height behaves (adjusted attended-evening −0.14 cm [−0.53, 0.25], p = .47;
+not an equivalence pass); the HbA1c ≥6.5% and Na <135 binary labels
+are inconclusive
+(estimates inside their bounds, intervals too wide for equivalence);
+anti-TPO positivity among evening attendees vs morning attendees
+is adjusted −2.28 pp (p = .040; adjusted n = 8,491), exceeding its ±2.0 pp bound,
+decomposed as −0.44 / −10.04 / +0.21 pp across
+2007–08 / 2009–10 / 2011–12 (20 events among evening attendees
+in 2009–10), in the direction opposite the evening-attendee
+TSH rebound. Evening attendees are
+younger (SMD −0.27); afternoon attendees resemble morning attendees
+(|SMD| ≤ 0.045). Licensed wording is "no material selection detected
+in-cohort," never "selection excluded"; label-level equivalence is
+unproven and no causal claim is made.
+
+<a id="deadline-bunching-on-time-invisible"></a>
+
+### deadline-bunching-on-time-invisible — Preliminary
+
+[deadline-bunching-on-time-invisible](deadline-bunching-on-time-invisible/) — *Preliminary.* In a confirmatory held-out cohort (primary completion
+in 2024, n=2,049; each trial at least 728 days past primary completion at
+the 2026-12-29 pull, so day-365 outcomes are fully determined),
+447/1,101 = 40.6% of industry-led trials first submitted results in days
+331–365 vs 253/867 = 29.2% of sponsor-class-OTHER trials
+(`leadSponsor.class` = OTHER only, a mixed academic/hospital/nonprofit/
+other class; NIH, federal, network, individual, other-government and
+unknown sponsor classes excluded) (+11.42 pp), and only
+157/627 = 25.0% of industry submissions made on time (submitted ≤365 days)
+were publicly posted by day 365 vs 192/481 = 39.9% (−14.88 pp) —
+submission timing, not
+rule-breaking; the
+descriptive 2025H1 cohort attenuates (bunching gap +1.23 pp; component percentages rounded to one decimal, gaps canonical).
+
+<a id="ctgov-posted-but-uninterpretable"></a>
+
+### ctgov-posted-but-uninterpretable — Preliminary
+
+[ctgov-posted-but-uninterpretable](ctgov-posted-but-uninterpretable/) — *Preliminary.* Among Phase 2/3 trials completed 2018–2023 with results
+posted (two disjoint samples of 600, pooled n=1,200), 28.4% (99/349)
+of Phase 3 randomized trials with a multi-group primary outcome post
+it with zero statistical analyses, the Limitations & Caveats field
+is empty in 89.6% (1,075/1,200), and a subgroup-indicating
+outcome/adverse-event group title
+(a search proxy) appears in 0.7% (8/1,200), hand-checking to true
+demographic breakouts in 4 of the 8 proxy hits, i.e. 0.3% of sampled
+trials (4/1,200 pooled; validation 2 of 5 hits, 2/600 = 0.3% of that
+sample — not a census true rate, as the proxy can miss breakouts
+carried in outcome titles), despite baseline sex/race in 100%
+(1,200/1,200 each) — visibility in the public record, never
+noncompliance, and a persistence composite, not a
+discovery (percentages rounded to one decimal).
+
+<a id="ctgov-design-field-census"></a>
+
+### ctgov-design-field-census — Preliminary
+
+[ctgov-design-field-census](ctgov-design-field-census/) — *Preliminary.* Among the 8,281 interventional ClinicalTrials.gov
+records coded both *Randomized* (allocation) and *Single Group
+Assignment* (intervention model), 75.3% list two or more arms and
+57.4% list two or more arms including a comparator — in most of these
+records at least one design field is wrong, and the arm list usually
+shows it is the "single group" label. For single-group records
+overall (126,495), there is no census: a non-random era-stratified
+sample (first 250 API-returned records per era, n=1,000) found 10.1%
+multi-arm (era-reweighted estimate ≈12,855 of 125,965 era-dated
+records) — a sample result that may not represent the whole group,
+not a registry-wide rate; the reverse error is small
+(0.7% of randomized, double-masked records list a single arm). A
+registry data-quality audit only: it says nothing about whether any
+individual trial was well conducted.
+
+<a id="pllr-pregnancy-letter-persistence"></a>
+
+### pllr-pregnancy-letter-persistence — Preliminary
+
+[pllr-pregnancy-letter-persistence](pllr-pregnancy-letter-persistence/) — *Preliminary.* In a 2026-12-29 snapshot of FDA Structured Product
+Labels joined to the NDC Directory, 492 of 3,481 marketed generic names
+(14.1% rounded, a conservative phrase-based floor) had a label revised in 2024 or later still
+carrying the "Pregnancy Category" phrase in its pregnancy section,
+years after the PLLR removal deadlines (2018; last cohort 2020) —
+persistence in the public label corpus, not proof of noncompliance.
+
+<a id="geriatric-label-insufficiency"></a>
+
+### geriatric-label-insufficiency — Preliminary
+
+[geriatric-label-insufficiency](geriatric-label-insufficiency/) — *Preliminary.* In a 2026-12-29 snapshot of current FDA labels for
+ingredient-deduped new drugs approved 2012–2025 with a geriatric-use
+section, 216 of 535 labels (40.4%) carry a statement that studies did
+not include enough patients aged 65+ to determine whether they respond
+differently (90 of 210, 42.9%, for 2021–2025 approvals vs 106 of 277,
+38.3%, for 2012–2019 — difference +4.6 percentage points, 95% CI
+−4.2 to +13.4, so no detected improvement; the interval includes no
+change and up to about 4 percentage points of improvement, and does
+not establish a rise; 198 of 511,
+38.7%, in the geriatric-relevant subset), and only 13 of 535 (2.4%)
+mention age 85 at all. Classifier fresh blinded holdout accuracy was
+141 of 150 (94.0% point estimate, Wilson 95% CI 89.0–96.8; the lower
+bound is below 90%, so this is not ≥90% with 95% confidence) — a dated
+census of label text, not evidence about safety or efficacy in older
+patients.
+
+<a id="glp1-function-gap"></a>
+
+### glp1-function-gap — Preliminary
+
+[glp1-function-gap](glp1-function-gap/) — *Preliminary.* Among
+56 large (enrollment ≥100), long (≥52 weeks), phase 2/3
+semaglutide/tirzepatide obesity trials (2019–2026 starts,
+ClinicalTrials.gov pull 2026-12-29), screened from 891 deduped
+interventional semaglutide/tirzepatide registry records pulled with no
+condition filter at the query stage (the 891 were not all eligible
+trials), named grip, chair-stand,
+walking-speed, and strength outcomes were prespecified in 0 of 56
+trials and any objective performance test in 5 of 56 (all
+heart-failure or kidney-disease trials; the 0 of 50 figure for the
+post-hoc subset excluding all 6 heart-failure/kidney-disease trials
+is descriptive only, not the headline denominator),
+while patient-reported physical function appeared in 26 of 56; in
+0 of 20 trials with posted results was the percentage aged 65+
+extractable — a registry prespecification/reporting gap, not proof
+function was never measured.
+
+## Status labels: Preliminary vs Settled
+
+**Settled** requires all of: (1) an independent re-run from the
+source data, (2) an audit of the written claims against the results
+files, (3) any record-specific gates the package names, and (4) a
+promotion logged in the package. Passing both checks alone does not
+make a record Settled. **Preliminary** includes records that have
+passed both checks but still have named gates open, and records
+whose promotion has not been logged yet. Status depends on all of
+these, applied to the record itself:
+
+- **Preliminary** — at least one requirement is still outstanding: a
+  Settled check not recorded as passed in the package, or a
+  record-specific gate the package names (for example, retrieving a
+  cited supplement, an independent clinical/methods review, a
+  codebook checklist, a core-vs-appendix scope limit, or checking
+  exclusion codings against a supplement such as Braat mmc1), or no
+  promotion has been logged yet. Numbers may change. Correction logging differs
+  by record: 18 of the 20 records carry a `CHANGELOG.md` recording fixes
+  and changes; the other 2 (`draw-time-labels` and
+  `ctgov-design-field-census`) have no separate changelog, so check
+  the package `README.md` and other package docs for any correction
+  note.
+  Every record in this repository is
+  currently Preliminary — including records that have passed both
+  Settled checks but still have named gates open, and records that
+  have passed both checks with no promotion logged. Passing both
+  checks alone does not make a record Settled.
+- **Settled** — only when all requirements are met and recorded in
+  the package: (1) an independent re-run from the source data (fresh
+  environment, scripts in order; for a synthesis record, a re-run of its
+  component records) reproduces the reported numbers, (2) an audit of
+  the README's claims against the results files passes, (3) any
+  record-specific gates the package names have cleared and are recorded
+  as cleared, and (4) a promotion has been logged in the package.
+  Passing both checks alone does not make a record Settled, whether
+  because named gates remain open or because no promotion has been
+  logged yet. A record whose
+  rerun packaging is unfinished cannot pass check (1) until that lands.
+  Promotion is a logged changelog event, not a silent edit — recorded
+  in the package's `CHANGELOG.md`, created at promotion if the package
+  does not have one yet (2 of the 20 records currently do not).
+  Publishing
+  a record, or any person's sign-off, neither promotes it nor is
+  required to promote one.
+
+Why each record is Preliminary today:
+
+- **draw-time-labels** — synthesis of the session records; it
+  carries their limits (attended session is not assigned session; fasting
+  is bundled with session; no gold-standard session; no pooled cross-analyte
+  effect; eras differ, so counterfactual label counts are not summable).
+  The iron era question is closed, not pending: the evening TSAT excess
+  replicated across two eras (1999–2002, +21.73 pp; 2017–Mar 2020,
+  +19.14 pp, ferritin flat in both), and the iron record's four named
+  checks (balance/reweighting, low-inflammation subset, era-difference
+  test, conference-abstract search) are now run — see
+  [iron-tsat-session](iron-tsat-session/). No re-run of the synthesis
+  itself is recorded in its package (it has no analysis code of its
+  own), and no claims audit is recorded for it. The bundle is promoted
+  last, only after its component records; status does not transfer or
+  inherit through citation, grouping, or linking, in either direction.
+- **afternoon-tsh-nhanes** — its `CHANGELOG.md` records both Settled
+  checks: an independent re-run (recorded; fresh download, reproduced
+  all 6 result files and 3 figures byte-identically in that rerun's
+  environment — SCH 4.15% / 2.07% / 4.21%, adjusted afternoon-vs-morning
+  OR 0.496; byte-identity is not claimed under the later pinned
+  environment, where a recorded cold run was numeric-exact at printed
+  precision: 3 result CSVs byte-identical, 3 JSONs float noise only,
+  figure bytes differing under the pinned matplotlib) and a claims-audit pass
+  (completed 2026-12-29, with its three conditional README fixes
+  applied and verified), and the free-T4 falsification check behaves
+  as predicted. It is still Preliminary: no promotion is logged, and
+  known limits remain (attended session is not assigned session;
+  session is bundled with fasting state; no exact clock time).
+- **iron-tsat-session** — full package (code, results, figures); the two-era contrast is
+  replicated, ferritin is flat in both eras, and its four named checks are
+  now run with no named check outstanding, but it stays Preliminary: the
+  TSAT threshold sits near the median (discordance framing), sessions were
+  attended not assigned, fasting is collinear with session, and 2021–23
+  TSAT is unmeasurable in NHANES. No misdiagnosis, false-positive, harm,
+  or iron-deficiency-anaemia claim is made. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **wbc-session-labels** — full package (code, results, figures); held-out-cycle replication
+  and matched-fasting contrasts support the label-burden claim, but
+  neutropenia is secondary (not significant fasting-adjusted), the ≥65
+  leukocytosis contrast is not significant, and Hispanic evening rates are
+  exploratory. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **htn-session-screening** — the outcome is
+  single-visit screening prevalence, never diagnosis, cycle heterogeneity
+  exists (2017–2018 weakest, not significant), and session mix is stable
+  over time, so this is not a trend explanation. Its package now
+  records both Settled checks — an independent re-run and a
+  claims-audit pass (2026-12-29; see its `CHANGELOG.md` for scope).
+  Passing both checks alone does not make it Settled: no promotion
+  is logged, so it stays Preliminary.
+- **anaemia-cutoff-over65** — explicitly Preliminary. Replication work found
+  per-cycle heterogeneity (including a 2021–23 reversal in women),
+  sensitivity of the pooled men's estimate to the "healthy" exclusion
+  definition (124 → 127–129 g/L under stricter exclusions), and an MCV
+  proxy for ferritin; the reframed, Braat-inspired claim is conditional
+  on checking the exclusion codings against the Braat mmc1 supplement (unverified; age-band
+  design CIs are now computed). The age-graded pattern (centiles fall
+  steeply after 70) is the robust signal; the pooled headline is not
+  settled, and a 5th centile is not a clinical cutoff. Its
+  `CHANGELOG.md` records an independent re-run (figure hash identical,
+  headline matched exactly); a claims audit is not yet recorded, and
+  the Braat mmc1 gate above is still open.
+- **fib4-prediabetes** — its package records
+  both Settled checks completed 2026-12-29 — an independent re-run
+  (fresh CDC/NCHS download) reproducing, in that recorded rerun, all
+  result files and both figures byte-identically to the
+  then-committed copies (byte-identity scoped to that rerun and those
+  committed files; see its `CHANGELOG.md`), and a
+  claims audit that passed with minor flags (since addressed or
+  disclosed in the package). It stays Preliminary on its other named
+  gates, not for lack of a claims audit: the Semmler and Liang
+  supplements have not been directly retrieved, and independent
+  clinical/methods review plus the codebook checklist in its
+  `METHODS_NOTE.md` remain open. A prior clipping bug and stale
+  sensitivity values had to be corrected during packaging (disclosed in
+  `METHODS_NOTE.md`), and the outcome is an elastography surrogate, not
+  biopsy. No priority claim is made.
+- **single-reading-abi** — the package itself is labeled an exploratory
+  research record. The 40–59 duplicate-measurement result is direct and
+  the robustness appendix script has been run end-to-end, but transporting
+  the error structure to age ≥60 (where only single readings exist) is an
+  assumption, and the age-60 discontinuity appendix is fragile and not
+  headlined. Its `CHANGELOG.md` records an independent re-run
+  reproducing the regenerated result files and figure PNGs
+  byte-identically to the committed copies in that recorded rerun,
+  except `results_appendix.json`
+  (only its `runtime_sec` timing field, never byte-identical
+  between runs), `results_variant_cis.json` (provenance hashes),
+  and figure PDFs (embedded creation date) — byte-identity is not
+  claimed for those excepted files; see its `CHANGELOG.md` — and a
+  claims-audit pass
+  that is core-scoped only: the package's written scope partition
+  limits the checked core to the ages 40–59 duplicate-measurement
+  result, while the age-60, age-≥60 transport, mortality, subgroup,
+  and robustness material is exploratory appendix (mortality placed
+  wholly in the appendix pending explicit owner confirmation). It
+  stays Preliminary; a bare Settled label would overclaim the
+  appendix.
+- **ptbxl-label-source-audit** — metadata-only analysis, newly packaged.
+  Its `CHANGELOG.md` records both Settled checks: an independent
+  re-run reproducing the result CSVs and `summary.json`
+  byte-identically (byte-identity scoped to the results, not the
+  figure PNGs: the committed figures were drawn with an earlier
+  matplotlib than the pinned one, so a rerun under the pinned
+  requirements regenerates the same figures with different PNG
+  bytes, numbers unaffected; see its `CHANGELOG.md`) and a
+  claims-audit pass (completed 2026-12-29, conditional fixes applied
+  and verified). It is still Preliminary: no promotion is logged.
+  "Not certainly human-validated" means *potentially* machine-only labels
+  (the broad 26.3% flag is already published: Wagner et al. 2020; de Vos
+  et al. 2023; Chatterjee, Chan & Komeili, PatchECG, Sci Rep 2026,
+  doi:10.1038/s41598-026-41549-5 — this package claims only the composition
+  audit, search-bounded), and label source is near-perfectly confounded
+  with site/device, so the result shows domain shift, not label error. Any
+  model-performance claim would need waveform-level work with a custom
+  split, which has not been done.
+- **pregnancy-registry-silence** — hand validation (n=30, single coder;
+  blind AI replication κ=1.00 on substantive registry fields),
+  publication spot-check (24/29 found), expanded MedDRA scan, top-51
+  contamination audit, cohort-wide period-logic/reason audit (audited
+  rate 7.20/1,000, cohort-mix average), and definite-contamination-adjusted visibility
+  (409/1,549 refined adverse, 0/1,549 live-birth AE term) are done; the
+  claim was reframed to adverse-vs-live-birth AE-term visibility.
+  Phase/era/intervention-type stratification is done
+  (`results/table16_stratification.csv` in the package).
+  Contraception classifier v2 is adopted (code, tables 10–11, and
+  figure regenerated; panel wording updated): rebuild passed fresh
+  held-out validation — required sensitivity 0.988 event / 0.999
+  non-event, from a single blinded AI coder (not human; a human
+  second coder is still owed); v2 required rates 42.5% event vs
+  43.9% non-event, sign of the difference not established;
+  superseded keyword-hit rates are not prevalence. Still pending:
+  a human second coder; supplement checks (1/11 retrieved and
+  searched, no pregnancy matches; 3 confirmed-but-unretrieved as of 2026-12-29 (REPLACE, AURORA 2, SLE-BRAVE-I; REPLACE appendix not retrieved or searched (publisher bot-wall as of 2026-12-29), not counted as silent or as a zero-hit finding; including other bot-wall/paywall-blocked material, not counted as silent or zero-hit);
+  7/24 still abstract-level incl. ASSURE recheck attempted 2026-12-29 still abstract-only, 1 further
+  full-text row relinked; other 13 full-text-row supplements inventoried 13/13, 9/13 rows checked (8 text-searched: 6 via PMC OA files and ITCA 650 via publisher supplement, no pregnancy matches, and SUPREME supplement searched, 1 pregnancy discontinuation (CORE, after Week 4, PASI90 fast responders, Fig S2), no outcome stated, other terms no hits; ravulizumab-301 appendix read in sections via PMC supplement file, pregnancy mention eligibility/contraception only, no pregnancy count or fetal/live-birth outcome statement in the sections read), 4/13 no supplement in retrieved PMC version, 0/13 confirmed but unretrieved); and drug-class (ATC)
+  stratification (open — open-source mapping hits a structural
+  coverage ceiling, so mapped-subset class rates would be
+  selection-biased). The record stays Preliminary. Duplicate search
+  and prior-work citation verification are done. Checking recorded in
+  the package is partial only: its audited-rate algorithm and duplicate
+  search verified against frozen inputs, not a full independent re-run
+  against the live registry, and no claims audit is recorded. The rate is
+  a lower-bound-style per-enrolled-woman measure, not a pregnancy
+  incidence or follow-up rate, and registry silence does not mean no
+  follow-up occurred.
+- **spirometry-age11-cliff** — magnitude is bandwidth-sensitive (quote
+  FEV1/FVC −0.01 to −0.02, not a precise point estimate; the quality-A/B
+  ±24-month estimate is near zero, and the ≤0.80 share rise of +6.2 pp at
+  ±36 months is not statistically significant, p = 0.097), the
+  discontinuity is local with no persistence claim, and the asthma
+  subgroup is inconclusive/underpowered, so no asthma-control
+  reclassification claim is made. The no-prior-paper statement covers
+  targeted searches dated 2026-12-29 only; a full literature sweep remains
+  outstanding. Its `CHANGELOG.md` records both Settled checks: an
+  independent re-run reproducing, in that recorded rerun, the
+  `results/` files and figure PNGs byte-identically (figure PDFs
+  differing only in embedded metadata; plus a later full spot rerun
+  with headlines exact and figure PDFs differing only in
+  creation-date bytes — see its `CHANGELOG.md` for file-level scope)
+  and a claims-audit
+  pass with the stated qualifiers load-bearing. It is still
+  Preliminary: no promotion is logged, and the literature sweep
+  above remains outstanding.
+
+- **evening-hypokalemia-session** — write-up, code, and results are now
+  packaged. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary. Attended session is not
+  assigned session, fasting is bundled with session, and a single
+  K <3.5 value is a label, not a diagnosis.
+- **pulse-session-panel** — methods-panel grade by design: a diurnal pulse
+  rise is known physiology, the 2017–18 cycle estimate is larger than the
+  others for unexplained reasons, and threshold crossings are labels, not
+  diagnoses. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **session-falsification-nulls** — the anti-TPO attended-evening
+  cell (adjusted −2.28 pp, adjusted n = 8,491, vs its ±2.0 pp pre-stated bound) is a
+  standing strict failure of that bound, decomposed but not
+  erased; binary-label intervals admit roughly ±1.4–3.4 pp of selection,
+  so label-level equivalence is unproven; anti-TPO was measured in a
+  subsample with MEC rather than subsample weights; decomposition and
+  sensitivity checks are post-hoc. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope), and its frozen-tree re-assertion rerun
+  (recorded, numeric-exact, anti-TPO −2.28 pp vs its ±2.0 pp bound
+  intact) is now recorded in-package, closing that gate. Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **deadline-bunching-on-time-invisible** — the 2018–2024 pattern was
+  confirmed in a disjoint held-out cohort under pre-stated thresholds, but
+  the 2025H1 cohort attenuates and censoring explanations cannot be
+  separated yet; registry timing only, no sponsor-intent claim. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **ctgov-posted-but-uninterpretable** — all four legs confirmed in a
+  disjoint validation sample under pre-stated criteria, but the
+  no-analysis leg is a decade-old finding being replicated, analysis entry
+  is only conditionally required, and the subgroup leg is a group-title
+  proxy. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **ctgov-design-field-census** — the headline (75.3% of the 8,281
+  randomized-plus-single-group records list ≥2 arms) is census-grade,
+  but the wider ~1-in-10 figure is only what a non-random
+  era-stratified sample (first 250 API-returned per era, n=1,000)
+  showed; it is not a measured rate for all 126,495 single-group
+  records, and a full census of that group has not been done.
+  Its package records an internal live re-run reproducing every count
+  exactly only; independent re-run and claims audit not yet recorded.
+- **pllr-pregnancy-letter-persistence** — single-day snapshot
+  (2026-12-29); shares are phrase-based conservative floors (numerator requires a
+  2024+ label revision, denominator is all marketed generics), "marketed"
+  means listed as marketed in the NDC Directory, and exemptions or
+  listing artifacts may explain individual labels — persistence is not
+  proven noncompliance. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **geriatric-label-insufficiency** — single-day snapshot
+  (2026-12-29); raw label text/PDFs are not redistributed, so
+  reproduction re-fetches from FDA and numbers are snapshot-dependent.
+  The classifier holdout is 141 of 150 (94.0%) as a point estimate,
+  with its confidence-interval lower bound (89.0%) below the gate.
+  Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+- **glp1-function-gap** — registry prespecification only: absence from
+  the ClinicalTrials.gov record does not prove strength/function was
+  never measured. Raw registry extracts are not redistributed, so a
+  fresh re-pull will differ as the registry changes; the 0 of 50
+  subset excluding heart-failure/kidney-disease trials is post-hoc. Its package now records both Settled checks — an independent
+  re-run and a claims-audit pass (2026-12-29; see its
+  `CHANGELOG.md` for scope). Passing both checks alone does not
+  make it Settled: no promotion is logged, so it stays Preliminary.
+
+## AI-use disclosure
+
+These records were produced with substantial AI assistance (Muse agents
+directed by Tanmay Patil, December 29, 2026): AI tools were used in
+proposing candidate questions, literature and novelty checks, adversarial
+try-to-break reviews, writing analysis code, drafting these write-ups,
+and packaging these records. Where code is packaged, reported numbers
+are outputs of the committed scripts on the cited public-use data; the
+synthesis record's numbers come from its component records. Responsibility
+for the work is Tanmay Patil's. Each package README carries its own
+specific disclosure, and each package's README and `CHANGELOG.md` (where
+present) are the authoritative record of what checking it has had —
+checking differs by record, as follows. Two scope rules for the lists
+below: (a) "independent" means a separate team within the same
+AI-assisted programme, not an external reviewer and not peer review;
+(b) the lists count only checking recorded in the package itself
+(its `README.md` or `CHANGELOG.md`). A re-run or audit run elsewhere
+in the programme but not yet logged in the package does not count
+toward the Settled checks, and is not credited here, until it is
+logged in that package.
+
+- **Independent re-run recorded (17 records):**
+  `afternoon-tsh-nhanes`, `anaemia-cutoff-over65`,
+  `ctgov-posted-but-uninterpretable`,
+  `deadline-bunching-on-time-invisible`,
+  `evening-hypokalemia-session`, `fib4-prediabetes`,
+  `geriatric-label-insufficiency`, `glp1-function-gap`,
+  `htn-session-screening`, `iron-tsat-session`, `pllr-pregnancy-letter-persistence`,
+  `ptbxl-label-source-audit`, `pulse-session-panel`,
+  `session-falsification-nulls`, `single-reading-abi`,
+  `spirometry-age11-cliff`, and `wbc-session-labels` each record
+  in their package an independent re-run (a separate team within
+  this programme, packaged code, source data re-fetched where the
+  package requires it) reproducing their headline numbers. The
+  scope differs by record and is stated in each package: the
+  NHANES/PTB-XL records reproduce their committed results
+  byte-identically or numeric-exact within the tolerance their
+  package states (`anaemia-cutoff-over65`: figure hash
+  identical, headline exact; `single-reading-abi`: except
+  `runtime_sec` in `results_appendix.json`, provenance hashes in
+  `results_variant_cis.json`, and figure-PDF creation dates); the registry- and label-snapshot
+  records (`ctgov-posted-but-uninterpretable`,
+  `deadline-bunching-on-time-invisible`,
+  `geriatric-label-insufficiency`, `glp1-function-gap`,
+  `pllr-pregnancy-letter-persistence`) reproduced their
+  headlines on a live re-pull, and a later re-pull is expected
+  to move as the source changes. That is one of the two Settled
+  checks, not peer review. Sixteen of the seventeen also record a
+  claims-audit pass completed 2026-12-29 — all of the above
+  except `anaemia-cutoff-over65` — including
+  `single-reading-abi` core-scoped to the ages 40–59
+  duplicate-measurement result, with its appendix exploratory
+  (see its scope partition), and `fib4-prediabetes` (passed
+  with minor flags, since addressed or disclosed). Passing both
+  checks alone does not make a record Settled: no promotion is
+  logged for any of the sixteen, `fib4-prediabetes` also remains
+  Preliminary on its other named gates — the Semmler and Liang
+  supplements not directly retrieved, independent
+  clinical/methods review, and the codebook checklist — and all
+  sixteen are still Preliminary. The seventeenth,
+  `anaemia-cutoff-over65`, records no claims audit yet and still
+  has its Braat mmc1 gate open.
+- **Internal re-run recorded, no independent re-run recorded
+  (1 record):** `ctgov-design-field-census` records a live
+  re-run of its committed script reproducing every count exactly,
+  with no separate-team (independent) re-run and no claims audit
+  recorded in its package; it is counted here as internal, which
+  is not an independent check.
+- **Partial internal check recorded (1 record):**
+  `pregnancy-registry-silence` records its audited-rate
+  algorithm and duplicate-registration search verified against
+  frozen inputs — not a full re-run against the live registry,
+  which will drift.
+- **No re-run recorded (1 record):** `draw-time-labels` (the
+  synthesis, which has no analysis code of its own and no
+  `CHANGELOG.md` yet) records no re-run or claims audit of its
+  own in its README; its offline checker is a partial
+  transcription guard against its component records, not either
+  Settled check.
+
+Every record here is Preliminary under the definition in
+[Status labels](#status-labels-preliminary-vs-settled) — Settled
+requires an independent re-run, a claims audit, any record-specific
+gates its package names cleared, and a promotion logged in the
+package; passing both checks alone does not make a record Settled —
+and has not been peer-reviewed. Sixteen records record both Settled
+checks (independent re-run plus claims audit) completed on
+2026-12-29 — `afternoon-tsh-nhanes`,
+`ctgov-posted-but-uninterpretable`,
+`deadline-bunching-on-time-invisible`,
+`evening-hypokalemia-session`, `fib4-prediabetes`,
+`geriatric-label-insufficiency`, `glp1-function-gap`,
+`htn-session-screening`, `iron-tsat-session`, `pllr-pregnancy-letter-persistence`,
+`ptbxl-label-source-audit`, `pulse-session-panel`,
+`session-falsification-nulls`, `single-reading-abi` (claims audit
+core-scoped, appendix exploratory), `spirometry-age11-cliff`, and
+`wbc-session-labels` — and all sixteen stay Preliminary: passing
+both checks alone does not make a record Settled, no promotion is
+logged for any of them, and `fib4-prediabetes` has the other named
+gates above still open. For the other 4 records
+(`anaemia-cutoff-over65`, `ctgov-design-field-census`,
+`draw-time-labels`, and `pregnancy-registry-silence`), a claims
+audit is not yet recorded.
+Independent checking is welcomed and should
+precede any citation or clinical use.
+
+## How to cite
+
+Cite the repository, the specific record, and the date you accessed it —
+and, because every record is Preliminary and numbers may change, the
+commit you read and the record's Preliminary status. For example:
+
+> Patil, T. (2026). Subclinical hypothyroidism labels differ by attended exam session: near-threshold TSH classification in NHANES 2007–2012 [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`afternoon-tsh-nhanes/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.1.0-preliminary (2026-12-29; no DOI assigned). Accessed on the date you accessed it, at the commit you read. Preliminary digital research record (not peer-reviewed), December 29, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Source data: NHANES 2007–2012 public-use files (CDC/NCHS). Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms.
+
+In short: author, year, record title and folder, this repository,
+"Preliminary research record", commit hash, and access date.
+
+Carry the record's load-bearing qualifiers (the "read before citing"
+limits in each package README) into any citation. Do not cite a synthesis
+record (`draw-time-labels`) for an
+analyte-specific number; cite the component record instead.
+
+## Licensing
+
+In plain terms: you may reuse the code, and you may reuse the writing and
+figures with credit. The underlying datasets are not ours to license.
+
+- **Code** (analysis and download scripts): MIT License — see
+  [`LICENSE`](LICENSE) (per-package copies are named `LICENSE-MIT`).
+- **Written notes, figures, and derived aggregate results/data**:
+  Creative Commons Attribution 4.0 International (CC BY 4.0) — see
+  [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0).
+- **Third-party data are not relicensed here.** Source datasets (NHANES,
+  PTB-XL, ClinicalTrials.gov, FDA label sources, and linked mortality
+  files) remain under their providers' terms. Packages cite provenance
+  and redistribute no participant-level data; where a package ships a
+  frozen extract of public trial- or label-level records, that extract
+  stays under its provider's terms and is not covered by the CC BY 4.0
+  grant above.
+  If you reuse a result, credit this repository
+  as above and the original data provider as the record specifies.
+
+## Contact
+
+Tanmay Patil — via GitHub issues on this repository.
+
+---
+
+[Back to top](#biology-research-records) · [Records](#records) · [How to read](#how-to-read-3-steps) · [Words used](#words-used-across-these-records) ·
+[Records in detail](#records-in-detail) · [Status labels](#status-labels-preliminary-vs-settled)

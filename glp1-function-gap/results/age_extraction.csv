@@ -1,0 +1,57 @@
+nct,acronym,has_results,age_form,pct_ge65_extractable,mean_age,sd_age,cat_titles,pct_ge65,pct_ge65_normal_approx
+NCT03811574,STEP 6,True,continuous mean/SD,False,51.0,11.0,,,10.15574181715657
+NCT04074161,STEP 8,True,continuous mean/SD,False,49.0,13.0,,,10.920459330962085
+NCT04184622,SURMOUNT-1,True,continuous mean/SD,False,44.9,12.5,,,5.391758938992497
+NCT04788511,STEP-HFpEF,True,continuous mean/SD,False,68.0,10.0,,,61.79114221889526
+NCT04657003,SURMOUNT-2,True,continuous mean/SD,False,54.2,10.6,,,15.413283663407407
+NCT04657016,SURMOUNT-3,True,continuous mean/SD,False,45.6,12.18,,,5.56053331012113
+NCT04660643,SURMOUNT-4,True,continuous mean/SD,False,47.71,12.59,,,8.482766312869217
+NCT04847557,,True,continuous mean/SD,False,65.2,10.7,,,50.74564308693381
+NCT04844918,SURMOUNT-J,True,continuous mean/SD,False,50.8,10.74,,,9.305741402475142
+NCT04916470,STEP HFpEF DM,True,continuous mean/SD,False,68.0,9.0,,,63.055865981823636
+NCT05024032,SURMOUNT-CN,True,continuous mean/SD,False,36.1,9.07,,,0.07204542994031504
+NCT05040971,STEP 10,True,continuous mean/SD,False,53.0,11.0,,,13.765644326098126
+NCT05035095,OASIS 1,True,continuous mean/SD,False,50.0,13.0,,,12.428162410859112
+NCT05064735,,True,continuous mean/SD,False,56.0,10.0,,,18.406012534675952
+NCT05132088,OASIS 2,True,continuous mean/SD,False,49.0,11.0,,,7.289757047598799
+NCT05173714,,False,no results,False,,,,,
+NCT05412004,SURMOUNT-OSA,True,"categorical, bins straddle 65",False,,,<50years=224; >=50years=245,,
+NCT05556512,SURMOUNT-MMO,False,no results,False,,,,,
+NCT05564117,OASIS 4,True,continuous mean/SD,False,48.0,13.0,,,9.548884673392877
+NCT05567796,REDEFINE 1,False,no results,False,,,,,
+NCT05087342,LSS,False,no results,False,,,,,
+NCT05646706,STEP UP,True,continuous mean/SD,False,47.0,12.0,,,6.6807201268858085
+NCT05649137,,True,continuous mean/SD,False,56.0,10.0,,,18.406012534675952
+NCT05394519,REDEFINE 2,False,no results,False,,,,,
+NCT05536804,TREASURE-CKD,False,no results,False,,,,,
+NCT05813925,,False,no results,False,,,,,
+NCT05822830,SURMOUNT-5,True,continuous mean/SD,False,44.7,12.84,,,5.693937501803714
+NCT06005012,SAMARA,False,no results,False,,,,,
+NCT06047548,,False,no results,False,,,,,
+NCT06131437,,False,no results,False,,,,,
+NCT06299098,COURAGE,False,no results,False,,,,,
+NCT06423599,FIT-HF,False,no results,False,,,,,
+NCT06388187,,False,no results,False,,,,,
+NCT06662383,TRIUMPH-5,False,no results,False,,,,,
+NCT06918405,,False,no results,False,,,,,
+NCT06780449,,False,no results,False,,,,,
+NCT06582875,,False,no results,False,,,,,
+NCT06499857,SEMINAL-AF,False,no results,False,,,,,
+NCT07011667,,False,no results,False,,,,,
+NCT06937086,COMMIT-UC,False,no results,False,,,,,
+NCT06937099,COMMIT-CD,False,no results,False,,,,,
+NCT06847399,LIBERATE,False,no results,False,,,,,
+NCT07150975,,False,no results,False,,,,,
+NCT06909006,OBES1TY,False,no results,False,,,,,
+NCT07285902,,False,no results,False,,,,,
+NCT07284979,KaiNETIC-3,False,no results,False,,,,,
+NCT07481747,SURMOUNT-1,False,no results,False,,,,,
+NCT07446998,PLATEAU,False,no results,False,,,,,
+NCT07400107,AMAZE 8,False,no results,False,,,,,
+NCT07564414,,False,no results,False,,,,,
+NCT07770841,OASIS 5,False,no results,False,,,,,
+NCT07743983,,False,no results,False,,,,,
+NCT07668414,AMAZE 7,False,no results,False,,,,,
+NCT07881458,AMPLIFY-2,False,no results,False,,,,,
+NCT07846865,TIRZE-PAP,False,no results,False,,,,,
+NCT07881432,AMPLIFY-1,False,no results,False,,,,,

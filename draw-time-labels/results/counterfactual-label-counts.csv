@@ -1,0 +1,3 @@
+label,contrast,era_population,estimate,reading,provenance
+Subclinical hypothyroidism,all-morning vs all-afternoon testing,2007-2012,8.15M vs 4.06M labels (difference 4.09M; 95% CI 1.58-6.59M),labels not diagnoses,afternoon-tsh-nhanes package
+TSAT below 20%,all-evening vs all-morning draws,1999-2002 adult population (~180.3M),+39.2M additional labels (+35.1M combined iron-deficiency labels; +33.1M discordant),labels not diagnoses or harms,iron-tsat-session package

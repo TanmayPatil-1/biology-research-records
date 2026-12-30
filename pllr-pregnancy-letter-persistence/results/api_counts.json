@@ -1,0 +1,17 @@
+{
+  "label_rx_total": 37696,
+  "label_rx_phrase_anywhere": 7696,
+  "label_rx_phrase_section": 5952,
+  "label_rx_phrase_section_eff24": 4244,
+  "label_rx_phrase_anywhere_eff24": 5604,
+  "label_rx_eff24": 31453,
+  "label_rx_eff24_repack_marker": 17126,
+  "label_rx_phrase_section_eff24_repack_marker": 2864,
+  "label_rx_phrase_section_repack_marker_alldates": 3934,
+  "ndc_rx": 57443,
+  "ndc_rx_finished": 57315,
+  "ndc_rx_finished_origpack": 34659,
+  "ndc_rx_finished_origpack_listing_expired": 0,
+  "ndc_rx_finished_origpack_future_start": 0,
+  "ndc_rx_finished_origpack_end_past_or_today": 0
+}

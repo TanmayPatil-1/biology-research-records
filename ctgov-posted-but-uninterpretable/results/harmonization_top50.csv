@@ -1,0 +1,51 @@
+rank,reason_string,participants,trials,canonical_category
+1,Subject Received Alternative Authorised Vaccine,7959,1,admin_external
+2,"Consent withdrawal, not due to a (S)AE",3441,1,withdrawal_subject
+3,Protocol Specified Withdrawal Criterion Met,2279,1,protocol
+4,Progressive Disease,742,12,progression
+5,Entered Expanded Access Program (EAP)/Navigator,627,1,admin_transition
+6,Ongoing in Study,478,2,admin_transition
+7,"Completed Study, but not positive for influenza by RT-PCR (not included in ITTI population)",396,1,admin_transition
+8,Migrated/moved from the study area,385,1,lost_followup
+9,Disease progression,355,6,progression
+10,Disease Relapse,332,1,progression
+11,Reason Not Specified,316,5,unspecified
+12,Did not fulfill rand criteria for DBT,264,1,eligibility
+13,Study terminated by sponsor,242,1,sponsor
+14,Study Ended by Sponsor,228,4,sponsor
+15,Miscellaneous,174,5,unspecified
+16,Withdrew Consent,142,4,withdrawal_subject
+17,Reason not Specified,124,6,unspecified
+18,103 did not complete the survey,103,1,unspecified
+19,Disease progression/relapse,97,1,progression
+20,Survival follow-up discontinued by sponsor,95,1,sponsor
+21,Ongoing in study,95,1,admin_transition
+22,Alive and on study,94,1,admin_transition
+23,Study Concluded by Sponsor,92,1,sponsor
+24,Subject choice,89,1,withdrawal_subject
+25,"Other, not specified",88,4,unspecified
+26,Lack of Efficacy or Use of antifungal therapy,84,1,lack_efficacy
+27,Study closure by Sponsor,68,1,sponsor
+28,Withdrew consent,66,4,withdrawal_subject
+29,Protocol Deviation,64,9,protocol
+30,Global Deterioration of Health Status,61,1,other_clinical
+31,Screen Failure,58,5,eligibility
+32,Consent withdrawn by subject,58,1,withdrawal_subject
+33,Patient Decision,57,1,withdrawal_subject
+34,Progressive disease,56,4,progression
+35,Other Reasons,55,1,unspecified
+36,Withdrawal by parent/guardian,53,2,withdrawal_subject
+37,Participant decision,53,3,withdrawal_subject
+38,Lack of Qualifying Event,52,1,other_clinical
+39,Study Terminated By Sponsor,52,1,sponsor
+40,Ineligible,49,6,eligibility
+41,Wish for pregnancy,44,1,withdrawal_subject
+42,Did not receive tranfusion,44,1,other_clinical
+43,Disease Progression,43,2,progression
+44,Did not move forward with 2nd Transplant,39,1,other_clinical
+45,Site Terminated by Sponsor,38,4,sponsor
+46,Study Completed by Sponsor,38,1,sponsor
+47,Investigator's Discretion,37,2,physician
+48,Discontinued,36,1,unspecified
+49,Sponsor Decision,36,4,sponsor
+50,Did not meet inclusion criteria,32,2,eligibility

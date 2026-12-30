@@ -1,0 +1,26 @@
+{
+ "overall_verdict": "MATERIAL-FAILURE",
+ "A_n": 21399,
+ "A_session": {
+  "0.0": 10329,
+  "1.0": 7952,
+  "2.0": 3118
+ },
+ "B_n": 16903,
+ "B_session": {
+  "0.0": 8245,
+  "1.0": 6099,
+  "2.0": 2559
+ },
+ "verdicts": {
+  "HbA1c_mean_pct": "PASS",
+  "HbA1c_ge6.5": "INCONCLUSIVE",
+  "antiTPO_pos_gt9": "MATERIAL",
+  "log10_TPO_titer": "PASS",
+  "sodium_mean": "PASS",
+  "Na_lt135": "INCONCLUSIVE",
+  "Na_gt145": "PASS",
+  "MCV_fL_extra": "PASS",
+  "height_cm_posctl": "INCONCLUSIVE"
+ }
+}
