@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 76 records (26 Settled, 50 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 77 records (26 Settled, 50 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 76 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 77 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -236,6 +236,8 @@ not direct evidence about trial conduct.
 - [`fibroscan-wand-mix`](fibroscan-wand-mix/) (Preliminary): wand mix changes who crosses liver cutoffs — CAP +17.0/+13.1 dB/m with XL in BMI 30–<40 overlap, LSM labels cross by threshold (≥6 depressed, ≥12 inflated).
 
 - [`hev-igm-audit`](hev-igm-audit/) (Preliminary): IgM reflex-only if IgG+ in 2021-23; 1.616% floor, not trend-comparable.
+
+- [`dietary-respondent-rd`](dietary-respondent-rd/) (Preliminary): respondent protocol step at age 12 changes reported intake — no-helper +76.2pp, foods -1.79 at 144 screening months, body-size falsification null.
 
 ---
 

@@ -1,0 +1,4 @@
+# Exact == pins only. Verified 2026-12-30 with Python 3.12.3;
+# direct pins exact, transitive deps unpinned.
+numpy==1.26.4
+pandas==2.1.4

@@ -1,8 +1,8 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 76 records (26 Settled, 50 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 77 records (26 Settled, 50 Preliminary)](README.md)
 
-Version v0.26.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.27.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 67 research records by Tanmay Patil (26 Settled, 50 Preliminary; Settled is not peer review), made with
@@ -550,6 +550,8 @@ background.
 - [finasteride-query-artifact](./finasteride-query-artifact/) — Path 5 — Preliminary
 
 - [cgm-identity-fragmentation](./cgm-identity-fragmentation/) — Path 5 — Preliminary
+
+- [dietary-respondent-rd](./dietary-respondent-rd/) — Path 4 — Preliminary
 
 ## Before you quote anything
 

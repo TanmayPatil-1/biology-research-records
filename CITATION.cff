@@ -45,7 +45,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.26.0"
+version: "v0.27.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -616,7 +616,7 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/finasteride-query-artifact"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.26.0. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.27.0. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32."
   - type: generic
     title: "Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) (cgm-identity-fragmentation/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
     authors:
@@ -624,4 +624,13 @@ references:
         given-names: Tanmay
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cgm-identity-fragmentation"
-    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.26.0. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only."
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.27.0. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only."
+  - type: generic
+            title: "Reported foods drop at the 12th birthday when the NHANES dietary-recall helper disappears (dietary-respondent-rd/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+            authors:
+              - family-names: Patil
+                given-names: Tanmay
+            year: 2026
+            url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/dietary-respondent-rd"
+            abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.27.0. Also: Screening-age primary; foods-led headline, energy as range; telephone-era outcome underpowered."
+        

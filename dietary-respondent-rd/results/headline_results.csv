@@ -1,0 +1,115 @@
+spec,outcome,n,jump,se,t
+"Months 2005-10 exam 144 bw24",main_self,2262,0.1168,0.0348,3.35
+"Months 2005-10 exam 144 bw24",help_none,2262,0.6999,0.0444,15.77
+"Months 2005-10 exam 144 bw24",help_parent,2262,-0.5601,0.0378,-14.81
+"Months 2005-10 exam 144 bw24",help_self,2262,-0.0959,0.0340,-2.82
+"Months 2005-10 exam 144 bw24",DR1TKCAL,2262,-192.4016,107.4596,-1.79
+"Months 2005-10 exam 144 bw24",DR1TNUMF,2262,-1.2281,0.5539,-2.22
+"Months 2005-10 exam 144 bw24",DR1TSUGR,2262,-7.6428,8.9603,-0.85
+"Months 2005-10 exam 144 bw24",sugar_pct,2262,0.7801,1.1906,0.66
+"Months 2005-10 exam 144 bw24",DR1TFIBE,2262,0.0627,0.9534,0.07
+"Months 2005-10 exam 144 bw24",DR1TSODI,2262,-391.9124,225.5163,-1.74
+"Months 2005-10 exam 144 bw24",DR1TCAFF,2262,-8.9762,8.7066,-1.03
+"Months 2005-10 exam 144 bw24",prot_pct,2262,-0.8917,0.4602,-1.94
+"Months 2005-10 exam 144 bw24",fat_pct,2262,-1.8342,0.9227,-1.99
+"Months 2005-10 exam 144 bw24",kcal_kg,2254,-4.2939,2.6522,-1.62
+"Months 2005-10 exam 144 bw24",BMXHT,2253,-0.2430,0.7826,-0.31
+"Months 2005-10 exam 144 bw24",BMXBMI,2253,0.0804,0.6639,0.12
+"Months 2005-10 exam 144 bw24",BMXWT,2254,0.1010,1.6251,0.06
+"Months 2005-10 exam 144 bw24",female,2262,-0.0017,0.0612,-0.03
+"Months 2005-10 exam 144 bw24",weekend,2262,0.0170,0.0530,0.32
+"Months 2005-10 exam 144 bw24",INDFMPIR,2129,-0.1013,0.2716,-0.37
+"Months 2005-10 screening 144 bw24",help_none,2287,0.7620,0.0294,25.94
+"Months 2005-10 screening 144 bw24",help_parent,2287,-0.5959,0.0361,-16.49
+"Months 2005-10 screening 144 bw24",DR1TKCAL,2287,-234.3240,89.2995,-2.62
+"Months 2005-10 screening 144 bw24",DR1TNUMF,2287,-1.7916,0.4899,-3.66
+"Months 2005-10 exam 108 bw24",help_none,2215,-0.0365,0.0390,-0.94
+"Months 2005-10 exam 108 bw24",DR1TKCAL,2215,-64.7107,53.6559,-1.21
+"Months 2005-10 exam 108 bw24",DR1TNUMF,2215,-0.4095,0.6562,-0.62
+"Months 2005-10 exam 72 bw24",help_none,2279,-0.0300,0.0414,-0.73
+"Months 2005-10 exam 72 bw24",DR1TKCAL,2289,-11.3503,64.4541,-0.18
+"Months 2005-10 exam 72 bw24",DR1TNUMF,2289,0.0662,0.6169,0.11
+"Months 2005-10 exam 72 bw24",sugar_pct,2289,1.9086,0.7993,2.39
+"Months 2005-10 exam 72 bw24",weekend,2289,-0.1154,0.0457,-2.53
+"Months 2005-10 exam 72 bw24",INDFMPIR,2160,0.5029,0.2335,2.15
+"Months exam 144 bw12",help_none,1185,0.6014,0.0686,8.77
+"Months exam 144 bw12",DR1TKCAL,1185,-153.6897,147.3514,-1.04
+"Months exam 144 bw12",DR1TNUMF,1185,-1.2310,0.8112,-1.52
+"Months exam 144 bw36",help_none,3392,0.7682,0.0334,22.98
+"Months exam 144 bw36",DR1TKCAL,3392,-167.9297,92.4866,-1.82
+"Months exam 144 bw36",DR1TNUMF,3392,-1.3451,0.4570,-2.94
+"Months exam 144 bw24 donut>=2",DR1TKCAL,2110,-295.1760,105.0664,-2.81
+"Months exam 144 bw24 donut>=2",DR1TNUMF,2110,-1.6755,0.5889,-2.85
+"Months exam 144 bw24 donut>=3",DR1TKCAL,2021,-373.8563,116.7700,-3.20
+"Months exam 144 bw24 donut>=3",DR1TNUMF,2021,-1.9133,0.6419,-2.98
+"Months exam 144 bw24 donut>=4",DR1TKCAL,1926,-356.6388,130.1517,-2.74
+"Months exam 144 bw24 donut>=4",DR1TNUMF,1926,-1.6254,0.6628,-2.45
+"Placebo 90mo bw24",help_none,2208,0.0469,0.0284,1.65
+"Placebo 90mo bw24",DR1TKCAL,2214,5.0859,73.0986,0.07
+"Placebo 90mo bw24",DR1TNUMF,2214,0.5132,0.4663,1.10
+"Placebo 126mo bw24",help_none,2253,-0.2464,0.0275,-8.97
+"Placebo 126mo bw24",DR1TKCAL,2253,61.6605,75.3109,0.82
+"Placebo 126mo bw24",DR1TNUMF,2253,0.1249,0.7110,0.18
+"Placebo 162mo bw24",help_none,2319,-0.2876,0.0381,-7.55
+"Placebo 162mo bw24",DR1TKCAL,2319,-153.0481,163.7441,-0.93
+"Placebo 162mo bw24",DR1TNUMF,2319,-0.2186,0.7906,-0.28
+"Year 2005-23 11.5 bw2.5",main_self,7760,0.1027,0.0206,4.99
+"Year 2005-23 11.5 bw2.5",help_none,7759,0.6952,0.0235,29.54
+"Year 2005-23 11.5 bw2.5",help_parent,7759,-0.5598,0.0264,-21.21
+"Year 2005-23 11.5 bw2.5",help_self,7759,-0.1006,0.0183,-5.49
+"Year 2005-23 11.5 bw2.5",DR1TKCAL,7760,-264.8222,52.8980,-5.01
+"Year 2005-23 11.5 bw2.5",DR1TNUMF,7760,-2.0116,0.2944,-6.83
+"Year 2005-23 11.5 bw2.5",DR1TSUGR,7760,-17.1798,4.2340,-4.06
+"Year 2005-23 11.5 bw2.5",sugar_pct,7760,-0.1775,0.6234,-0.28
+"Year 2005-23 11.5 bw2.5",DR1TFIBE,7760,-0.2205,0.5674,-0.39
+"Year 2005-23 11.5 bw2.5",DR1TSODI,7760,-397.0900,100.2179,-3.96
+"Year 2005-23 11.5 bw2.5",DR1TCAFF,7760,-9.4088,3.3935,-2.77
+"Year 2005-23 11.5 bw2.5",prot_pct,7760,0.1257,0.3469,0.36
+"Year 2005-23 11.5 bw2.5",fat_pct,7760,-0.5789,0.5295,-1.09
+"Year 2005-23 11.5 bw2.5",kcal_kg,7728,-4.2511,1.3423,-3.17
+"Year 2005-23 11.5 bw2.5",BMXHT,7723,0.2715,0.4665,0.58
+"Year 2005-23 11.5 bw2.5",BMXBMI,7723,-0.4811,0.3625,-1.33
+"Year 2005-23 11.5 bw2.5",BMXWT,7728,-0.9843,0.9745,-1.01
+"Year 2005-23 11.5 bw2.5",female,7760,-0.0473,0.0327,-1.45
+"Year 2005-23 11.5 bw2.5",weekend,7760,-0.0260,0.0290,-0.90
+"Year 2005-23 11.5 bw2.5",INDFMPIR,7218,-0.1343,0.1307,-1.03
+"Year 2011-23 11.5 bw2.5",help_none,4419,0.6283,0.0328,19.16
+"Year 2011-23 11.5 bw2.5",DR1TKCAL,4420,-261.7974,69.3092,-3.78
+"Year 2011-23 11.5 bw2.5",DR1TNUMF,4420,-2.0229,0.3962,-5.11
+"Year 2011-23 11.5 bw2.5",sugar_pct,4420,-0.3597,0.8497,-0.42
+"Year cycle D 2005 11.5 bw2.5",help_none,1290,0.8451,0.0392,21.58
+"Year cycle D 2005 11.5 bw2.5",help_parent,1290,-0.7385,0.0443,-16.67
+"Year cycle D 2005 11.5 bw2.5",DR1TKCAL,1290,-308.6849,137.1831,-2.25
+"Year cycle D 2005 11.5 bw2.5",DR1TNUMF,1290,-1.4047,0.5773,-2.43
+"Year cycle E 2007 11.5 bw2.5",help_none,998,0.7670,0.0564,13.59
+"Year cycle E 2007 11.5 bw2.5",help_parent,998,-0.6489,0.0469,-13.84
+"Year cycle E 2007 11.5 bw2.5",DR1TKCAL,998,-233.1765,156.1206,-1.49
+"Year cycle E 2007 11.5 bw2.5",DR1TNUMF,998,-2.7220,0.7640,-3.56
+"Year cycle F 2009 11.5 bw2.5",help_none,1052,0.8421,0.0213,39.56
+"Year cycle F 2009 11.5 bw2.5",help_parent,1052,-0.6673,0.0454,-14.71
+"Year cycle F 2009 11.5 bw2.5",DR1TKCAL,1052,-227.1427,111.3199,-2.04
+"Year cycle F 2009 11.5 bw2.5",DR1TNUMF,1052,-1.3060,0.7067,-1.85
+"Year cycle G 2011 11.5 bw2.5",help_none,1000,0.7563,0.0651,11.62
+"Year cycle G 2011 11.5 bw2.5",help_parent,1000,-0.5315,0.0834,-6.37
+"Year cycle G 2011 11.5 bw2.5",DR1TKCAL,1000,-358.2668,197.9923,-1.81
+"Year cycle G 2011 11.5 bw2.5",DR1TNUMF,1000,-2.6381,0.6879,-3.84
+"Year cycle H 2013 11.5 bw2.5",help_none,1015,0.8816,0.0320,27.58
+"Year cycle H 2013 11.5 bw2.5",help_parent,1015,-0.6379,0.0639,-9.98
+"Year cycle H 2013 11.5 bw2.5",DR1TKCAL,1015,-265.4675,155.4886,-1.71
+"Year cycle H 2013 11.5 bw2.5",DR1TNUMF,1015,-1.7489,1.2160,-1.44
+"Year cycle I 2015 11.5 bw2.5",help_none,996,0.8657,0.0241,35.88
+"Year cycle I 2015 11.5 bw2.5",help_parent,996,-0.7154,0.0587,-12.20
+"Year cycle I 2015 11.5 bw2.5",DR1TKCAL,996,-287.0308,140.6254,-2.04
+"Year cycle I 2015 11.5 bw2.5",DR1TNUMF,996,-2.2996,0.7441,-3.09
+"Year cycle J 2017 11.5 bw2.5",help_none,824,0.7642,0.0521,14.68
+"Year cycle J 2017 11.5 bw2.5",help_parent,824,-0.7310,0.0710,-10.29
+"Year cycle J 2017 11.5 bw2.5",DR1TKCAL,824,-437.5776,139.1351,-3.14
+"Year cycle J 2017 11.5 bw2.5",DR1TNUMF,824,-2.6933,0.8765,-3.07
+"Year cycle L 2021 11.5 bw2.5",help_none,584,0.0135,0.0936,0.14
+"Year cycle L 2021 11.5 bw2.5",help_parent,584,0.0325,0.0849,0.38
+"Year cycle L 2021 11.5 bw2.5",DR1TKCAL,585,6.6214,128.0615,0.05
+"Year cycle L 2021 11.5 bw2.5",DR1TNUMF,585,-0.8944,0.8809,-1.02
+"Months 144 boys",DR1TKCAL,1140,-264.2796,139.9858,-1.89
+"Months 144 boys",DR1TNUMF,1140,-1.1914,0.7180,-1.66
+"Months 144 girls",DR1TKCAL,1122,-127.6082,143.0686,-0.89
+"Months 144 girls",DR1TNUMF,1122,-1.2770,0.6870,-1.86

@@ -1,6 +1,6 @@
 # Biology Research Records
 
-Version v0.26.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.27.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **26 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 50 are Preliminary.** Settled means a record has met everything that
+> **26 of 77 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 50 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 75 of the 76 records carry a `CHANGELOG.md` recording fixes and
+> 76 of the 77 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 76 records with one-line findings](#records), or the
+- Browse [all 77 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-76 records: 26 **Settled** (1 core-only, exploratory appendix still Preliminary), 50 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+77 records: 26 **Settled** (1 core-only, exploratory appendix still Preliminary), 50 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -437,6 +437,13 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   partial/backfilled) as filer naming shifts. Reporting-system audit
   only; not incidence or brand safety.
 
+- **[dietary-respondent-rd](dietary-respondent-rd/)** — **Preliminary** · NHANES 2005–2023
+  At 144 screening months (2005–10, n=2,262) the no-helper share jumps
+  +76.2pp (SE 2.9) and reported foods fall -1.79 (0.49); energy -234 kcal
+  (89) with bandwidth range disclosed. Height/BMI falsification null;
+  2021–23 telephone first stage vanishes, outcome contrast underpowered
+  and period-confounded. Reporting-regime change, not true intake change.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -582,7 +589,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 58 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 77 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 58 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -865,7 +872,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 77 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -1624,6 +1631,13 @@ Exact generic-name search misses 28.2% of QBJ reports; 2026 capture
 collapse is a naming/backfill/partial-year artifact. QBJ alone is
 not the CGM universe; adjacent codes listed.
 
+### dietary-respondent-rd — Preliminary
+
+[dietary-respondent-rd](dietary-respondent-rd/) — *Preliminary.*
+Screening-age birthday RD: helper loss +76.2pp, foods -1.79, energy
+range-disclosed, falsification/placebo/donut checks logged. Day-2
+replication and uptake census pending.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1642,11 +1656,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 75 of the 76 records carry a `CHANGELOG.md` recording fixes
+  by record: 76 of the 77 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 76 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 77 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 55 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.

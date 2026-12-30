@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 76 records (26 Settled, 50 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 77 records (26 Settled, 50 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 76 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 77 records, 26 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -1203,14 +1203,14 @@ Plain text:
 
 ### `finasteride-query-artifact` — Preliminary
 
-> Patil, T. (2026). Counting topical finasteride reports in openFDA the obvious way overstates them 12-fold (query-precision audit) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`finasteride-query-artifact/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.26.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32.
+> Patil, T. (2026). Counting topical finasteride reports in openFDA the obvious way overstates them 12-fold (query-precision audit) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`finasteride-query-artifact/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.27.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32.
 
 ```bibtex
 @misc{patil2026_finasteride_query_artifact,
   author = {Patil, Tanmay},
   title = {Counting topical finasteride reports in openFDA the obvious way overstates them 12-fold (query-precision audit) [Preliminary, not peer-reviewed; AI-assisted]},
   year = {2026},
-  howpublished = {Biology Research Records, GitHub repository (finasteride-query-artifact/), version v0.26.0 (cite the commit you read)},
+  howpublished = {Biology Research Records, GitHub repository (finasteride-query-artifact/), version v0.27.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Also: Snapshot 2026-10-28; 2026 Jan-Sep partial; reports not cases/incidence; 12.3x is query-vs-record-check, not vs FDA adjudicated 32.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/finasteride-query-artifact}
 }
@@ -1218,15 +1218,31 @@ Plain text:
 
 ### `cgm-identity-fragmentation` — Preliminary
 
-> Patil, T. (2026). Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cgm-identity-fragmentation/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.26.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only.
+> Patil, T. (2026). Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`cgm-identity-fragmentation/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.27.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only.
 
 ```bibtex
 @misc{patil2026_cgm_identity_fragmentation,
   author = {Patil, Tanmay},
   title = {Searching MAUDE for continuous glucose monitors by one generic name misses 28% of reports (identity-fragmentation audit, QBJ) [Preliminary, not peer-reviewed; AI-assisted]},
   year = {2026},
-  howpublished = {Biology Research Records, GitHub repository (cgm-identity-fragmentation/), version v0.26.0 (cite the commit you read)},
+  howpublished = {Biology Research Records, GitHub repository (cgm-identity-fragmentation/), version v0.27.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Also: Snapshot 2026-12-09; 2026 Jan-Nov partial/backfilled; not incidence, no denominator, brand counts are string fragmentation only.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/cgm-identity-fragmentation}
 }
 ```
+
+        ### `dietary-respondent-rd` — Preliminary
+
+        > Patil, T. (2026). Reported foods drop at the 12th birthday when the NHANES dietary-recall helper disappears [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`dietary-respondent-rd/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.27.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Screening-age primary; foods-led headline, energy as range; telephone-era outcome underpowered.
+
+        ```bibtex
+        @misc{patil2026_dietary_respondent_rd,
+          author = {Patil, Tanmay},
+          title = {Reported foods drop at the 12th birthday when the NHANES dietary-recall helper disappears [Preliminary, not peer-reviewed; AI-assisted]},
+          year = {2026},
+          howpublished = {Biology Research Records, GitHub repository (dietary-respondent-rd/), version v0.27.0 (cite the commit you read)},
+          note = {Preliminary digital research record, not peer-reviewed. Also: Screening-age primary; foods-led headline, energy as range; telephone-era outcome underpowered.},
+          url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/dietary-respondent-rd}
+        }
+        ```
+        
