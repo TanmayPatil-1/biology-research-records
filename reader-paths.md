@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 151 records (16 Settled, 135 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 152 records (16 Settled, 136 Preliminary)](README.md)
 
-Version v0.96.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.97.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-151 records by Tanmay Patil (16 Settled, 135 Preliminary; Settled is not peer review), made with
+152 records by Tanmay Patil (16 Settled, 136 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 135 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 136 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 135 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 136 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 135 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 136 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 135 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 136 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -800,3 +800,5 @@ public datasets and registries, not clinical guidance.
 - [medically-tailored-meals-model-arithmetic-audit](medically-tailored-meals-model-arithmetic-audit/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: audit-only incoherence set in Hager et al. 2022 MTM national model (6,309,998 eligible; $38.7B saved, $24.8B cost, $13.6B net printed, $185.1B/10yr) — expenditure pool k=4, 0 RCT, printed SE 6.5 unattainable under IV-RE from supplement cells (recomputed -19.61%, SE 3.27; wider printed SE is conservative), two costing regimes ~419 vs ~315 implied meals/person vs stated 320 dose, five internal 1-year net values {$13.6B,$13.8B,$13.9B,$14.0B,$14.07B}, simulation widths matching independent per-stratum draws not a common effect draw, savings-only discounting pattern, and Deng 2025 identical 47%/19.7% points with supplement/erratum unverified. Triple conservatism may understate net and >97% cost-saving may hold at correct SE; this does not show MTMs do not work, inconsistency is not fraud, and no literal Medicaid §1115 formula reliance was traced in targeted searches (search-grade null; framing/advocacy plus same-team reuse only).
 
 - [cetirizine-levocetirizine-pruritus-warning-propagation](cetirizine-levocetirizine-pruritus-warning-propagation/) — Preliminary. In single-substance SPL documents frozen 2026-12-30 effective on/after 2026-09-01, exact warning present in 33/88 cetirizine OTC documents (applications any-present 12/23, all-present 8/23) and 1/17 levocetirizine OTC documents (applications any-present 1/5, 11/17 one application); levocetirizine Rx eff>=2026-01-01 12/17 (different date floor); documents, not cartons, patients, or sales; absence is not noncompliance (no dated OTC deadline identified, ANDA timing unverified).
+
+- [sepsis-gates-sep1-rory](sepsis-gates-sep1-rory/) — Preliminary. NY crude -1.4pp AND adjusted -3.2pp at Q10 only (Kahn, adults only, pediatric primary null); SEP-1 compliance 50% (2017) to 64% (2024) with ecological population mortality 52.5 to 52.4/100k and no lives estimand, no pooled effect (AIM 2025); Townsend 5.67->4.06pp stringent, shock null, never bare; headline windows zero patient overlap (2015-09-30 / 2015-10-01), deaths never summed; derived VBP swing 0.2875% of base DRG ($28,750/$10M, derived not observed, HAC zero). Preliminary, not peer reviewed.

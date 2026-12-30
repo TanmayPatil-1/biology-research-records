@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="title desc">
+<title id="title">Two sepsis gates, two denominators</title>
+<desc id="desc">Panel A: New York crude minus 1.4 percentage points and adjusted minus 3.2 at quarter 10 only, quote both. Panel B: SEP-1 compliance 50 to 64 percent (coded inpatients) and population mortality 52.5 to 52.4 per 100,000 residents (ecological, flat). Windows do not overlap: NY ends 30 Sep 2015, SEP-1 reporting begins 1 Oct 2015. Deaths never summed.</desc>
+<style>
+  .h{font:700 20px sans-serif;fill:#111}.s{font:700 15px sans-serif;fill:#111}
+  .t{font:13px sans-serif;fill:#222}.small{font:11.5px sans-serif;fill:#444}
+  .barA{fill:#2563eb}.barB{fill:#7c3aed}.barC{fill:#0f766e}.barD{fill:#b45309}
+  .axis{stroke:#666;stroke-width:1}.box{fill:#f8fafc;stroke:#cbd5e1}
+</style>
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="24" y="34" class="h">Two sepsis gates, two denominators — Preliminary, not peer reviewed</text>
+
+<rect x="24" y="52" width="430" height="330" class="box"/>
+<text x="40" y="80" class="s">A. New York Rory's Regulations (2011–15)</text>
+<text x="40" y="100" class="small">1,012,410 coded admissions, 509 hospitals; NY vs FL/MD/MA/NJ</text>
+<text x="40" y="138" class="t">Crude DiD −1.4 pp</text>
+<text x="40" y="156" class="small">NY 26.3%→22.0% vs controls 22.0%→19.1%</text>
+<rect x="40" y="166" width="140" height="26" class="barA"/>
+<text x="40" y="224" class="t">Adjusted −3.2 pp (−5.4, −1.0) at Q10 ONLY</text>
+<text x="40" y="242" class="small">Quote both together; never apply −3.2 beyond Q10</text>
+<rect x="40" y="252" width="320" height="26" class="barB"/>
+<line x1="40" y1="300" x2="420" y2="300" class="axis"/>
+<text x="40" y="320" class="small">Bar length ∝ percentage points. Adjusted = 2.29× crude:</text>
+<text x="40" y="338" class="small">the model is load-bearing.</text>
+<text x="40" y="362" class="small">Window ends 30 Sep 2015.</text>
+
+<rect x="474" y="52" width="422" height="330" class="box"/>
+<text x="490" y="80" class="s">B. Federal SEP-1 (ecological national averages)</text>
+<text x="490" y="100" class="small">Different denominators — documents ≠ lives</text>
+<text x="490" y="132" class="t">Documented compliance (coded inpatients)</text>
+<rect x="490" y="142" width="200" height="22" class="barC"/>
+<text x="698" y="158" class="t">50% (2017)</text>
+<rect x="490" y="172" width="256" height="22" class="barC"/>
+<text x="754" y="188" class="t">64% (2024)</text>
+<text x="490" y="224" class="t">Population mortality (per 100k residents)</text>
+<rect x="490" y="234" width="262" height="22" class="barD"/>
+<text x="760" y="250" class="t">52.5 (2015)</text>
+<rect x="490" y="264" width="262" height="22" class="barD"/>
+<text x="760" y="280" class="t">52.4 (2024)</text>
+<text x="490" y="312" class="small">Flat ecological mortality: no lives effect shown</text>
+<text x="490" y="330" class="small">in either direction. Reporting begins 1 Oct 2015.</text>
+<text x="490" y="354" class="small">Implementation studies: mortality nulls.</text>
+<text x="490" y="372" class="small">AIM 2025: no pooled effect — never quote one.</text>
+
+<rect x="24" y="400" width="872" height="92" class="box"/>
+<text x="40" y="428" class="s">Partition: zero patient overlap in headline windows (30 Sep 2015 → 1 Oct 2015)</text>
+<text x="40" y="452" class="t">Same NY hospitals later enter SEP-1; NY deaths ⊂ national numerator. Deaths NEVER summed across gates.</text>
+<text x="40" y="474" class="small">Townsend patient-level: 5.67pp → 4.06pp stringent, shock null — never bare. Dollars in README are derived, not observed.</text>
+</svg>
