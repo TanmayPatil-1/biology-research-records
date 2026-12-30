@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 66 records (16 Settled, 50 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 67 records (16 Settled, 51 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 66 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 50 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 67 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 51 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.20.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.21.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.20.0; cite the commit you actually read. No DOI
+status as of v0.21.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 50 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 51 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 66 records itself (e.g. “a collection of
-  research records (16 Settled, 50 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 66 records to support one number.
+  you are referring to the set of 67 records itself (e.g. “a collection of
+  research records (16 Settled, 51 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 67 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 63 digital research records (16 Settled, 50 Preliminary) (62 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.15.0 (cite the commit you read). Digital research records (16 Settled, 50 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 66 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 63 digital research records (16 Settled, 51 Preliminary) (62 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 51 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.15.0 (cite the commit you read). Digital research records (16 Settled, 51 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 67 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 63 digital research records (16 Settled, 50 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 50 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 63 digital research records (16 Settled, 51 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 51 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.15.0 (cite the commit you read)},
-  note         = {62 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 50 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 66 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {62 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 51 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 67 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 66 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 67 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -1024,14 +1024,14 @@ Plain text:
 
 Plain text:
 
-> Patil, T. (2026). Bariatric surgery guideline-vs-payer-template discordance by payer among insured US adults, NHANES 2021-23 (Preliminary): 33.3M insured adults met ASMBS 2022 criteria but not their payer-template rule - 20.6M in the ASMBS recommend tier and 12.6M in the consider tier, medium comorbidity definition; discordant-with-template is not a denial and not a recommendation for surgery [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`bariatric-payer-discordance/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.20.0 (cite the commit you read). Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation.
+> Patil, T. (2026). Bariatric surgery guideline-vs-payer-template discordance by payer among insured US adults, NHANES 2021-23 (Preliminary): 33.3M insured adults met ASMBS 2022 criteria but not their payer-template rule - 20.6M in the ASMBS recommend tier and 12.6M in the consider tier, medium comorbidity definition; discordant-with-template is not a denial and not a recommendation for surgery [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`bariatric-payer-discordance/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.21.0 (cite the commit you read). Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation.
 
 ```bibtex
 @misc{patil2026_bariatric_payer_discordance,
   author = {Patil, Tanmay},
   title = {Bariatric surgery guideline-vs-payer-template discordance by payer among insured US adults, NHANES 2021-23 (Preliminary): 33.3M insured adults met ASMBS 2022 criteria but not their payer-template rule - 20.6M in the ASMBS recommend tier and 12.6M in the consider tier, medium comorbidity definition; discordant-with-template is not a denial and not a recommendation for surgery [Preliminary, not peer-reviewed; AI-assisted]},
   year = {2026},
-  howpublished = {Biology Research Records, GitHub repository (bariatric-payer-discordance/), version v0.20.0 (cite the commit you read)},
+  howpublished = {Biology Research Records, GitHub repository (bariatric-payer-discordance/), version v0.21.0 (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Insured known-payer discordant 33.26M [28.98-37.55] = recommend 20.64M + consider 12.63M (medium definition); Medicare 12.15M/58.2% vs template-eligible 8.73M, only one of three large payers where discordant exceeds template-eligible; uninsured/unknown separate; tier flip, plan-mix bounds; plain expansion scooped (STEPS 2026); discordant is not denial/demand/recommendation.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/bariatric-payer-discordance}
 }
@@ -1092,16 +1092,20 @@ Plain text:
 
 ### `hev-igm-audit` — Preliminary
 
-> Patil, T. (2026). Hepatitis E IgM in NHANES is not trend-comparable: 2021-2023 figure is a reflex-assumed floor [Preliminary, not peer-reviewed; AI-assisted] (`hev-igm-audit/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records, version v0.20.0. Also: Aggregates only; independent rerun exact; Zhao 2026 trend crosses break.
+> Patil, T. (2026). Hepatitis E IgM in NHANES is not trend-comparable: 2021-2023 figure is a reflex-assumed floor [Preliminary, not peer-reviewed; AI-assisted] (`hev-igm-audit/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records, version v0.21.0. Also: Aggregates only; independent rerun exact; Zhao 2026 trend crosses break.
 
 ### `cms-star-label-transport` — Preliminary
 
-> Patil, T. (2026). CMS star labels October 2026: dialysis carryover census and opposite era drift by program [Preliminary, not peer-reviewed; AI-assisted] (`cms-star-label-transport/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records, version v0.20.0. Also: 33/33 rerun checks exact; prior Dec 2026 reporting credited.
+> Patil, T. (2026). CMS star labels October 2026: dialysis carryover census and opposite era drift by program [Preliminary, not peer-reviewed; AI-assisted] (`cms-star-label-transport/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records, version v0.21.0. Also: 33/33 rerun checks exact; prior Dec 2026 reporting credited.
 
 ### `benchmark-prior` — Preliminary
 
-> Patil, T. (2026). Always answering C scores 37.7% on Gu et al. deposited JAMA subset; NEJM balanced; no deposit file identifiable as model output [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`benchmark-prior/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.20.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Aggregate counts only; field C range corrected 25.4-47.9% in n>=47 strata.
+> Patil, T. (2026). Always answering C scores 37.7% on Gu et al. deposited JAMA subset; NEJM balanced; no deposit file identifiable as model output [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`benchmark-prior/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.21.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Aggregate counts only; field C range corrected 25.4-47.9% in n>=47 strata.
 
 ### `long-covid-harmonization` — Preliminary
 
-> Patil, T. (2026). BRFSS and NHIS current long COVID differ by ratio 1.8-2.0 by denominator; do not average [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`long-covid-harmonization/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.20.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Aggregates only, raw microdata excluded; format-vs-mode confounded.
+> Patil, T. (2026). BRFSS and NHIS current long COVID differ by ratio 1.8-2.0 by denominator; do not average [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`long-covid-harmonization/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.21.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: Aggregates only, raw microdata excluded; format-vs-mode confounded.
+
+### `rural-gap` — Preliminary
+
+> Patil, T. (2026). Both groups worse in rural counties, Black-White ratio smaller there: leveling-down replication [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`rural-gap/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.21.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Also: n=1,433 YPLL counties, 45.8% counties report Black YPLL covering 97.7% Black pop.
