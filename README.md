@@ -90,6 +90,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   lab/screening labels are much more or less common by attended exam
   session, comparison markers flat — near a cutoff, label rates differ by
   attended time of day (attended session is not assigned session).
+  Includes a [wounded cognition companion appendix](draw-time-labels/appendix-cognition.md)
+  inside the bundle — not a standalone or component record, and not
+  a label claim (its bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move).
 - **[afternoon-tsh-nhanes](afternoon-tsh-nhanes/)** — **Settled** · NHANES 2007–2012
   A borderline thyroid (subclinical hypothyroidism) label differed by
   attended session (not assigned session): 4.15% morning, 2.07% afternoon,
@@ -270,7 +273,7 @@ Quote a number only with its qualifiers — read the member record first.
   - Role: **Record** (falsification anchor)
 - **[Bundle — draw-time-labels](draw-time-labels/)**
   - One-line claim: Synthesis: near-threshold labels differ by attended session in analyte-specific directions while comparison markers stay flat — label instability, not a pooled effect.
-  - Role: **Record** (synthesis; cite components for numbers)
+  - Role: **Record** (synthesis; cite components for numbers). The bundle also carries a [wounded cognition companion appendix](draw-time-labels/appendix-cognition.md) — an appendix inside this member, not a ninth family member and not counted in the family or record totals above.
 
 **Nulls / falsification panel (read with every member above):**
 the full record is
@@ -646,7 +649,9 @@ the bundle's nulls panel) — label instability, not a pooled
 cross-analyte effect.
 Plain-language synthesis of the session records, including potassium
 and a nulls panel; cite the component records for analyte-specific
-numbers.
+numbers. The bundle's [wounded cognition companion appendix](draw-time-labels/appendix-cognition.md)
+is part of this Preliminary record only: its bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move by attended session, interview order
+changed between cycles, and it adds no standalone record.
 
 <a id="afternoon-tsh-nhanes"></a>
 

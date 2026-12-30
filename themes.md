@@ -81,7 +81,11 @@ Tanmay Patil; session figures are by attended session, not assigned)
 - [`draw-time-labels`](draw-time-labels/) — the synthesis bundle for this family; it has no
   single pooled number, so cite the component records above. The
   bundle is itself Preliminary and neither inherits the components'
-  checking nor promotes them.
+  checking nor promotes them. Its [wounded cognition companion appendix](draw-time-labels/appendix-cognition.md)
+  is not a supporting record for this theme and adds no record to
+  the counts above: a memory score differed by attended session
+  while the bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move, and
+  interview order changed between cycles.
 
 **The check that must travel with it.** [`session-falsification-nulls`](session-falsification-nulls/)
 tested controls that should not differ by attended session: HbA1c, sodium,
@@ -94,6 +98,9 @@ never "selection excluded."
 misdiagnosed, that one session is the "right" one, or that changing
 appointment times would change health outcomes. Attended session is
 not assigned session, and fasting state is bundled with session.
+The bundle's wounded cognition appendix is a caution in the same
+direction — when in a visit a test is administered may matter as
+much as when in the day — not evidence for this theme.
 
 **Strongest counterargument / limit.** People who attend evening exams
 differ from morning attendees (evening attendees are younger, SMD

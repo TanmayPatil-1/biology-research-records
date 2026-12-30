@@ -25,6 +25,13 @@ adjusted attended-evening contrast), not a session assigned to
 them. No number, result, or status changed, and this record
 remains **Preliminary**.
 
+Addition noted 2026-12-30: a wounded cognition companion appendix
+was added after the nulls panel (see Contents). It is a Preliminary
+appendix inside this Preliminary bundle — not a component record, not
+a standalone record, and not a label claim, because its
+bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move by attended session. No
+record count or status changed.
+
 **Data:** [NHANES public-use data (CDC/NCHS)](https://wwwn.cdc.gov/nchs/NHANES/continuousnhanes/overviewlab.aspx?BeginYear=2011)
 — no participant-level data in this package.
 **License:** notes/figures/results [CC BY 4.0](LICENSE-CC-BY-4.0);
@@ -45,11 +52,12 @@ This bundle is promoted last, only after its component records; it does
 not inherit Settled status from them, nor they from it.
 
 **Contents:** [Plain-language summary](#plain-language-summary) ·
-[Component status](#component-status-all-preliminary) ·
+[Component status](#component-status-components-settled-this-bundle-preliminary) ·
 [Words used in this record](#words-used-in-this-record) ·
 [Key numbers (results at a glance)](#key-numbers-results-at-a-glance) ·
 [Each label, briefly](#each-label-briefly) ·
 [Nulls panel: labels that did not move](#nulls-panel-labels-that-did-not-move) ·
+[Cognition companion appendix (wounded)](#companion-appendix-wounded-an-afternoon-episodic-memory-dip-that-may-be-interview-order-not-clock-time) ·
 [How many labels could move? (illustrative counts)](#how-many-labels-could-move-illustrative-counts) ·
 [Claim discipline: what this record does and does not claim](#claim-discipline-what-this-record-does-and-does-not-claim) ·
 [Limits (read before citing)](#limits-read-before-citing) ·
@@ -103,8 +111,12 @@ not include every session record in the family. In particular,
 the pulse methods panel
 ([`../pulse-session-panel/`](../pulse-session-panel/)) is
 omitted here by scope, not because it was null — cite that
-record for pulse numbers. This bundle is also not the primary
-claim: the thyroid (TSH) record
+record for pulse numbers. A wounded cognition companion appendix
+follows the nulls panel: a memory score differed by attended
+session while the bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move, and
+interview order changed between cycles, so it is a protocol-order
+caution, not a label claim and not a component record. This
+bundle is also not the primary claim: the thyroid (TSH) record
 ([`../afternoon-tsh-nhanes/`](../afternoon-tsh-nhanes/)) is the
 standalone primary record, and each label below should be cited
 from its own component record.
@@ -169,7 +181,11 @@ ready and installs last, after the components. Still owed before
 any bundle status change: a bundle-level checking record (its own
 re-run/claims-audit basis, not transcription alone) and a logged
 promotion. Component promotions logged 2026-12-30 do not promote
-this bundle.
+this bundle. The cognition companion appendix is not a component
+record: it has no separate status, checking record, or promotion
+path, is not counted among this family's records, and inherits
+nothing from the components; it is read only as part of this
+Preliminary bundle, wound first.
 
 ## Words used in this record
 
@@ -458,6 +474,16 @@ Read each result together with its reading.
   - Result: **Anti-TPO > 9 IU/mL: adj eve −2.28 pp (adjusted n = 8,491), p = .040, exceeds ±2.0 pp bound; decomposition 2007–08 −0.44, 2009–10 −10.04 pp (20 eve events), 2011–12 +0.21; direction opposite TSH rebound**
   - Reading: The one flagged exception — printed verbatim, not hidden. One noisy cycle×attended-session cell, not a general evening-attendee selection gradient; afternoon-attendee contrast −1.30 pp (p = .23) is inside the bound.
 
+One further measure is reported separately, as a wounded companion
+appendix rather than a null or a label: cognition in older
+attendees, where a memory score differed by attended session but
+the bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move. It is omitted from
+this bundle's label claims for that reason, and because cognition's
+position in the private interview changed between cycles, session
+and interview order cannot be separated there.
+
+See [appendix-cognition.md](appendix-cognition.md) — wounded companion, not a finding; interview order is confounded with cycle. Reproduce with `python3 code/cognition_appendix.py` (downloads public NHANES files; aggregate CSV in `results/cognition-appendix.csv`).
+
 ## How many labels could move? (illustrative counts)
 
 If everyone had been tested in one session instead of another, the
@@ -645,6 +671,13 @@ claim by this bundle.
   blood-pressure conditions requires repeat and confirmatory
   testing. Nothing here changes that, and this bundle makes no
   recommendation about any individual's testing or care.
+- **Cognition appendix (wounded).** The companion appendix makes
+  no circadian, diagnostic, or testing-time claim: its
+  bottom-quartile composite (sample-defined, not a clinical cutoff) showed no detected move by attended session,
+  its memory-score difference was concentrated in the cycle where
+  cognition came at the end of the private interview, and evening
+  attendees were few. Quote it only with that wound attached, and
+  never as a ninth family member or a standalone record.
 
 ## Data source
 
@@ -835,7 +868,10 @@ work is Tanmay Patil's.
 Please cite the member record (for example
 `afternoon-tsh-nhanes`) rather than this bundle when using a
 single label's numbers, and retain the "Preliminary" status
-and the attended-session caveat in any citation.
+and the attended-session caveat in any citation. Cite the
+cognition companion appendix only as part of this bundle (it has
+no standalone citation entry), retaining "Preliminary",
+"wounded", and the interview-order caveat.
 
 License: code is under the [MIT License](LICENSE-MIT). Written
 notes, figures, and derived aggregate results authored for this

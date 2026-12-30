@@ -1,0 +1,39 @@
+outcome,contrast,estimate,ci_lo,ci_hi,p,analytic_n,note
+CERAD immediate total /30,adjusted afternoon vs morning,-0.545153,-0.91326,-0.177046,0.005169,2855,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,adjusted evening vs morning,-0.287013,-1.003724,0.429697,0.4356,2855,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,adjusted non-morning vs morning,-0.496327,-0.845063,-0.147591,0.007065,2855,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,"adjusted non-morning vs morning (SD units, unweighted sample SD denominator)",-0.100509,-0.17113,-0.029888,0.007065,2855,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,"adjusted non-morning vs morning, 2011-12 cognition at end of interview (stratified model)",-0.838123,-1.364837,-0.311408,0.003989,1313,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,"adjusted non-morning vs morning, 2013-14 cognition at beginning of interview (stratified model)",-0.208401,-0.615289,0.198488,0.323742,1542,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,cycle interaction non-morning x 2013-14 (pooled interaction model),0.599666,-0.057663,1.256996,0.078816,2855,wounded companion; interview order confounded with cycle
+CERAD immediate total /30,adjusted afternoon vs morning plus age-squared fasting language,-0.303891,-1.064195,0.456413,0.43647,2816,wounded companion; interview order confounded with cycle
+CERAD delayed /10,adjusted afternoon vs morning,-0.243899,-0.456376,-0.031423,0.028138,2850,wounded companion; interview order confounded with cycle
+CERAD delayed /10,adjusted evening vs morning,-0.11807,-0.556609,0.320468,0.599652,2850,wounded companion; interview order confounded with cycle
+CERAD delayed /10,adjusted non-morning vs morning,-0.220062,-0.426454,-0.01367,0.040882,2850,wounded companion; interview order confounded with cycle
+CERAD delayed /10,"adjusted non-morning vs morning (SD units, unweighted sample SD denominator)",-0.091275,-0.17688,-0.00567,0.040882,2850,wounded companion; interview order confounded with cycle
+CERAD delayed /10,"adjusted non-morning vs morning, 2011-12 cognition at end of interview (stratified model)",-0.473752,-0.795905,-0.151598,0.00723,1310,wounded companion; interview order confounded with cycle
+CERAD delayed /10,"adjusted non-morning vs morning, 2013-14 cognition at beginning of interview (stratified model)",-0.000949,-0.232551,0.230653,0.993648,1540,wounded companion; interview order confounded with cycle
+CERAD delayed /10,cycle interaction non-morning x 2013-14 (pooled interaction model),0.464552,0.067009,0.862094,0.02553,2850,wounded companion; interview order confounded with cycle
+CERAD delayed /10,adjusted afternoon vs morning plus age-squared fasting language,-0.044502,-0.396051,0.307046,0.804892,2811,wounded companion; interview order confounded with cycle
+Animal fluency,adjusted afternoon vs morning,-0.002142,-0.56828,0.563996,0.994108,2836,wounded companion; interview order confounded with cycle
+Animal fluency,adjusted evening vs morning,-0.116423,-1.038212,0.805365,0.805327,2836,wounded companion; interview order confounded with cycle
+Animal fluency,adjusted non-morning vs morning,-0.023725,-0.553389,0.505939,0.930332,2836,wounded companion; interview order confounded with cycle
+Animal fluency,"adjusted non-morning vs morning (SD units, unweighted sample SD denominator)",-0.004273,-0.099675,0.091129,0.930332,2836,wounded companion; interview order confounded with cycle
+Animal fluency,"adjusted non-morning vs morning, 2011-12 cognition at end of interview (stratified model)",-0.1344,-0.973359,0.70456,0.755703,1303,wounded companion; interview order confounded with cycle
+Animal fluency,"adjusted non-morning vs morning, 2013-14 cognition at beginning of interview (stratified model)",0.068043,-0.600149,0.736235,0.843194,1533,wounded companion; interview order confounded with cycle
+Animal fluency,cycle interaction non-morning x 2013-14 (pooled interaction model),0.199819,-0.876026,1.275665,0.717112,2836,wounded companion; interview order confounded with cycle
+Animal fluency,adjusted afternoon vs morning plus age-squared fasting language,-0.184104,-1.03763,0.669421,0.673975,2797,wounded companion; interview order confounded with cycle
+DSST /133,adjusted afternoon vs morning,0.986907,-0.279116,2.25293,0.131796,2756,wounded companion; interview order confounded with cycle
+DSST /133,adjusted evening vs morning,1.868619,-0.405527,4.142765,0.11254,2756,wounded companion; interview order confounded with cycle
+DSST /133,adjusted non-morning vs morning,1.15389,-0.08506,2.39284,0.072913,2756,wounded companion; interview order confounded with cycle
+DSST /133,"adjusted non-morning vs morning (SD units, unweighted sample SD denominator)",0.066167,-0.004878,0.137211,0.072913,2756,wounded companion; interview order confounded with cycle
+DSST /133,"adjusted non-morning vs morning, 2011-12 cognition at end of interview (stratified model)",0.473418,-0.884441,1.831278,0.499627,1288,wounded companion; interview order confounded with cycle
+DSST /133,"adjusted non-morning vs morning, 2013-14 cognition at beginning of interview (stratified model)",1.775,-0.216271,3.76627,0.0912,1468,wounded companion; interview order confounded with cycle
+DSST /133,cycle interaction non-morning x 2013-14 (pooled interaction model),1.30926,-1.052061,3.67058,0.281497,2756,wounded companion; interview order confounded with cycle
+DSST /133,adjusted afternoon vs morning plus age-squared fasting language,1.356017,-0.917786,3.62982,0.247077,2720,wounded companion; interview order confounded with cycle
+"Bottom-quartile composite (sample-defined, not a clinical cutoff), percentage points",adjusted afternoon vs morning,0.882194,-2.82316,4.587547,0.642441,2901,wounded companion; interview order confounded with cycle
+"Bottom-quartile composite (sample-defined, not a clinical cutoff), percentage points",adjusted evening vs morning,-2.475821,-8.732557,3.780914,0.441042,2901,wounded companion; interview order confounded with cycle
+"Bottom-quartile composite (sample-defined, not a clinical cutoff), percentage points",adjusted non-morning vs morning,0.251192,-3.359639,3.862023,0.892001,2901,wounded companion; interview order confounded with cycle
+Composite z,adjusted afternoon vs morning,-0.040076,-0.103796,0.023643,0.222477,2901,wounded companion; interview order confounded with cycle
+Composite z,adjusted evening vs morning,-0.011124,-0.122849,0.1006,0.845929,2901,wounded companion; interview order confounded with cycle
+Composite z,adjusted non-morning vs morning,-0.034636,-0.095202,0.02593,0.26681,2901,wounded companion; interview order confounded with cycle
