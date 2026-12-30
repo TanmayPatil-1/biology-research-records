@@ -248,3 +248,10 @@ references:
       - family-names: Patil
         given-names: Tanmay
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/youth-acr-confirmation"
+
+  - type: dataset
+    title: "Few sampled NHANES albuminuria papers state the 2007 urine-creatinine correction; skipping it changes 2005-06 estimates"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/urine-creatinine-correction-uptake"

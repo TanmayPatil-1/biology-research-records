@@ -1,6 +1,6 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 24 records (16 Settled, 8 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 25 records (16 Settled, 9 Preliminary)](README.md)
 
 Version v0.4.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
@@ -524,7 +524,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 8 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 9 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -536,10 +536,13 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 8 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 9 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
 
 
 - [youth-acr-confirmation](youth-acr-confirmation/) — Preliminary. Among youth 6-19 with both samples, random-positive ACR>=30 was 13.33%, both-positive 1.98%, confirmation 14.88% vs 48.93% at age 50+ (chosen contrast). Not KDIGO persistence or CKD; qualitative phenomenon prior art, observed quantification is the claim.
+
+
+- [urine-creatinine-correction-uptake](urine-creatinine-correction-uptake/) — Preliminary. 1/33 full primary + 1/33 partial stated urine correction; 2005-06 albuminuria 9.62% raw to 10.08% corrected (+0.457pp SE 0.126). Trend difference is not statistically significant; stated is not done.
