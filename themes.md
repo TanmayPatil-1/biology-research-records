@@ -1,6 +1,6 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 46 records (16 Settled, 30 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 47 records (16 Settled, 31 Preliminary)](README.md)
 
 
 > **Status — read this first.** Of the 42 records, 17 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 26 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
@@ -154,6 +154,8 @@ of any change in the person.
   is clinically correct; dominant-hand-only 7.35% at age ≥60, so the headline is conservative.
 
 - [`whtr-vs-waist-measure-choice`](whtr-vs-waist-measure-choice/) (Preliminary): sanctioned measure choice decides the label — WHtR+ 94.2% vs waist+ 55.5% in the ADA 2026 deciding BMI band; waist-only implementation would flip 58.4% of band men vs 15.1% of band women (threshold algebra, hypothetical implementation).
+
+- [`ckm-gates`](ckm-gates/) (Preliminary): score gate vs birthday — PREVENT-HF ≥5% yield 41.2% vs age ≥62 43.5% at NT-proBNP ≥125, nominally ahead at higher cutoffs (CIs include 0); ADA 2027 narrows screening scope for ~5.0M diagnosed diabetics.
 
 **What this does not prove.** It does not prove the anaemia cutoff
 should change (a 5th centile is not a clinical cutoff), that any

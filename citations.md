@@ -1,6 +1,6 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 46 records (16 Settled, 30 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 47 records (16 Settled, 31 Preliminary)](README.md)
 
 > **Status — not peer-reviewed, not clinical guidance.** Of the 42 records, 17 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 26 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `curcumin-meta-unit-audit`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
@@ -114,7 +114,7 @@ summary of the folder.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
   you are referring to the set of 42 records itself (e.g. “a collection of
   research records (16 Settled, 29 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 46 records to support one number.
+  finding. Do not list all 47 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -823,5 +823,22 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (whtr-vs-waist-measure-choice/) (cite the commit you read)},
   note = {Preliminary digital research record, not peer-reviewed. Preliminary. Band WHtR+ 94.2% vs waist+ 55.5%; flip shares hypothetical single-measure implementation; intermediate metabolic burden, no equivalence claim.},
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/whtr-vs-waist-measure-choice}
+}
+```
+
+### `ckm-gates` — Preliminary
+
+Plain text:
+
+> Patil, T. (2026). CKM gates: at the guideline NT-proBNP criterion the PREVENT-HF gate sorts like a flag-matched age rule; at higher cutoffs it does not [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil)] (`ckm-gates/`). Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records (cite the commit you read). Preliminary. Both-halves threshold table, corrected cohort, ADA-2027 narrowing with diagnosed count; biomarker sorting is not incident-HF validation.
+
+```bibtex
+@misc{patil2026_ckm_gates,
+  author = {Patil, Tanmay},
+  title = {CKM gates: at the guideline NT-proBNP criterion the PREVENT-HF gate sorts like a flag-matched age rule; at higher cutoffs it does not [Preliminary, not peer-reviewed; AI-assisted]},
+  year = {2026},
+  howpublished = {Biology Research Records, GitHub repository (ckm-gates/) (cite the commit you read)},
+  note = {Preliminary digital research record, not peer-reviewed. Preliminary. Both-halves threshold table, corrected cohort, ADA-2027 narrowing with diagnosed count; biomarker sorting is not incident-HF validation.},
+  url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/ckm-gates}
 }
 ```

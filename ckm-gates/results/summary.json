@@ -1,0 +1,6834 @@
+{
+ "source_urls": {
+  "DEMO": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.xpt",
+  "BPX": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/BPX.xpt",
+  "BMX": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/BMX.xpt",
+  "LAB13": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB13.xpt",
+  "LAB18": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB18.xpt",
+  "LAB10": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB10.xpt",
+  "LAB16": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB16.xpt",
+  "DIQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DIQ.xpt",
+  "SMQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/SMQ.xpt",
+  "BPQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/BPQ.xpt",
+  "MCQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/MCQ.xpt",
+  "SSBNP_A": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/SSBNP_A.xpt",
+  "DEMO_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.xpt",
+  "BPX_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/BPX_B.xpt",
+  "BMX_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/BMX_B.xpt",
+  "L13_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L13_B.xpt",
+  "L40_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L40_B.xpt",
+  "L10_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L10_B.xpt",
+  "L16_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/L16_B.xpt",
+  "DIQ_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DIQ_B.xpt",
+  "SMQ_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/SMQ_B.xpt",
+  "BPQ_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/BPQ_B.xpt",
+  "MCQ_B": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/MCQ_B.xpt",
+  "DEMO_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.xpt",
+  "BPX_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/BPX_C.xpt",
+  "BMX_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/BMX_C.xpt",
+  "L13_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/L13_C.xpt",
+  "L40_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/L40_C.xpt",
+  "L10_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/L10_C.xpt",
+  "L16_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/L16_C.xpt",
+  "DIQ_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DIQ_C.xpt",
+  "SMQ_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/SMQ_C.xpt",
+  "BPQ_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/BPQ_C.xpt",
+  "MCQ_C": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/MCQ_C.xpt",
+  "P_DEMO": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt",
+  "P_BPXO": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.xpt",
+  "P_BMX": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.xpt",
+  "P_TCHOL": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_TCHOL.xpt",
+  "P_HDL": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HDL.xpt",
+  "P_BIOPRO": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BIOPRO.xpt",
+  "P_DIQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DIQ.xpt",
+  "P_SMQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SMQ.xpt",
+  "P_BPQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPQ.xpt",
+  "P_MCQ": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_MCQ.xpt",
+  "P_GHB": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GHB.xpt",
+  "P_ALB_CR": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_ALB_CR.xpt",
+  "P_RXQ_RX": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RXQ_RX.xpt",
+  "P_CBC": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_CBC.xpt",
+  "DEMO_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+  "BPXO_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt",
+  "BMX_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+  "TCHOL_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TCHOL_L.xpt",
+  "HDL_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HDL_L.xpt",
+  "BIOPRO_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BIOPRO_L.xpt",
+  "DIQ_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.xpt",
+  "SMQ_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SMQ_L.xpt",
+  "BPQ_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.xpt",
+  "MCQ_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/MCQ_L.xpt",
+  "GHB_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.xpt",
+  "ALB_CR_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/ALB_CR_L.xpt",
+  "RXQ_RX_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RXQ_RX_L.xpt",
+  "CBC_L": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/CBC_L.xpt"
+ },
+ "sha256": {
+  "DEMO": "a17bd1ebfd6007b8dc93f16259cb090678eb6c467a39363b7e932bba15febf89",
+  "BPX": "ab99dc870f4d5fbec80642ad4b72bde73cb50d0ae630f01c9e74de5a309759f4",
+  "BMX": "6b9bc4d998c0004fc42b213cc7f5bf347df937707f46d6d25fab926723a60500",
+  "LAB13": "45fb87d575f6a16d52dbfc59d70fe7ad95bded2e96262b4c768a7ccdf736b096",
+  "LAB18": "36dc6f02045ceb61e146885bb04400fd580c9c35cc3bfc4269e314f0e06fe9c0",
+  "LAB10": "af0f1ef9c342f085e9b699115f92745f70e9cee1a0142fbc968d806d7656a553",
+  "LAB16": "93e47660c2c647d368549b1ff940eee4aa12015906395cfa432721fc4c00feea",
+  "DIQ": "85f1816a9d1809290012c2e58741f266ef811a63e51f75f7856538593c89cf7d",
+  "SMQ": "fb1505ea08e310a5cb703ccae0e220aede3da812674e9e53f832fe76e31c2ce3",
+  "BPQ": "38d0e06bfbe8d01b2fe7af8d18622960fe7a21dd78312bbee7123df21af8c574",
+  "MCQ": "3bf45a296282a80baa23b4651c655cf422a235a08a142aa2ab5dd7ca963a2e5a",
+  "SSBNP_A": "2d3a4ff657d70ecd3b55c626f02a0fab28da400efbc9cec8210247e601e79897",
+  "DEMO_B": "6458dc2307cee244ab6ba26f70ec78c7b842ffc68e668bc43f0ab6b9737937d9",
+  "BPX_B": "d4214e708ccd12816a00e681f310e1e0eca14ac933c3b1cab21b1e000b871ad8",
+  "BMX_B": "55715d4387960f88e48a2adf44da0b270a83290b1edf7c8e4ecc0eb2c29c59cf",
+  "L13_B": "28b32f39fdfc2a2b6d48fbaf62415ff70ef55ee3c28ec930679b0040e2f6481b",
+  "L40_B": "16f907f3a945cc24d053a9492a3f90edd3e0335f70ba047bbd9952ba6a00e182",
+  "L10_B": "39ce5bbda8caed4246c89687b7e0f2853c8311274e301821593d631308108fd3",
+  "L16_B": "730e2cf809f940ef7240187006bc11542996692305ce1ae27cc6471f1369167e",
+  "DIQ_B": "795aece6fa9a755744a4c1171cfce827fc3798ac4a4a04c894facac8176efb61",
+  "SMQ_B": "179d7ad46de9478824d475de0e6425f474b34dd4798066a552acd31b89f07fde",
+  "BPQ_B": "c11d1a051c6a9da5f57ed946ea1a3636640eddf7efcbcf73283081f76e3fea63",
+  "MCQ_B": "6e31c8d78e1ab0d1aaa8f012411641d6b51bc9601c2237d999d0acdddd04de01",
+  "DEMO_C": "2a2fdb88263337bfa06f0516bfb419631595f0a0ee88fb96069bed13d1857c6f",
+  "BPX_C": "4df5a7dbd9e3b882b34ad516e80d09abbd0688a46d011711e7f9cdecf53ece36",
+  "BMX_C": "b3d3e431b5964ea8b5807035044322fcf32f3878d814d4a844204e51c793f090",
+  "L13_C": "d62321a2f8b5b949a4898e89d4010c67c0425ecd5fb2632c0d56999ae8bbdb69",
+  "L40_C": "a5642b8aa6e90ee0961562572f7152d47df67a318dd41cb164e3a2fe4aaaae4d",
+  "L10_C": "423d73cdd3d37e07b6bbd506bd3d2f39ce5700eebd495fc59e57337a07e122b3",
+  "L16_C": "577f7ca1af1b146c9eba640b8a5a2b33de731d97cb40de91d07b49df9b1545b4",
+  "DIQ_C": "e64a1db590d733c812359abb0da6fdc3f20860ec3f89aec24442df994e90befe",
+  "SMQ_C": "fbfe1e4b286ab43fdc3fd84c3830bb241b8b5ca84b3ab5902b8808e4136efc2c",
+  "BPQ_C": "b31db89674d59073106581ed41c265c387a70000dce0cb984a865e82cd9b63a0",
+  "MCQ_C": "42487737067c5dbdf533bb91b5f752d1fff1dfa9eed91c7ae54ab5e49b65b019",
+  "P_DEMO": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913",
+  "P_BPXO": "5edbcb81e99fe8dad38deb8b642570278b200c525d88ffa29ae3ceb4dd38bde4",
+  "P_BMX": "7038d0da3169420a4a3cbaec09ac586a701b38e1c7b925431b60e13ac24fed66",
+  "P_TCHOL": "759cd9c408b5d1b91f6cfb5d5e67920a301f7478c0e90ce7adf4bbd277a45ac8",
+  "P_HDL": "04a344f00fe34b3dc4202ee9e47cf61e67d1f985d7c9ece228e25caa85c7fbd7",
+  "P_BIOPRO": "f242cb9f9da5787f77d81ffb02822350e01cea4adf072d23bc96eb008182010c",
+  "P_DIQ": "79153f799fc2171792771c4aa250029c62807f14915f1f81405b03233b1e5ae3",
+  "P_SMQ": "29b7f6c59ab570c042c866312f0eb4329009e85fadbda6f9427a8bf31ecb3a3f",
+  "P_BPQ": "88af3557dd185cee2533c94c5302b361e89a54eb50754704f35d4e8120868c02",
+  "P_MCQ": "1de8e4e184ed375fddc053dbb5b82db13ee55e4d4d0ae12da9e407537230125c",
+  "P_GHB": "dac9e423f56041c2ec46486cb16be16d3347e0a81a575985882ffad5a60e1195",
+  "P_ALB_CR": "c493f6b74cc0608bb7083b92e074fc3070b9e614fd5e1e34d0ce943e0f6116bf",
+  "P_RXQ_RX": "0ee30345ccfee5ce0ff55e51fca4dec7389d3a8e985c59485d13400e9ec2ee2e",
+  "P_CBC": "8a910eacc0fad8d3b817bb01699c5d90761c60be3b2daaaf025396b58de96ef8",
+  "DEMO_L": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+  "BPXO_L": "189aa9bed689d2c69cf8d780b01de85073276fea5694dd52cdf696229f9054a6",
+  "BMX_L": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+  "TCHOL_L": "5c3312e555bb0706fd97cbd63fcbc9e78f00bda8d2d149732d9dd368169b25d3",
+  "HDL_L": "c1bb43df5ca366f470b411c043f4aee7ae6552a7f4bca1178bc87b24fb9a7300",
+  "BIOPRO_L": "912b345aad6b71d53a3bc299a7f3bb0d5530e9fa5b6e76d2d00103979861a476",
+  "DIQ_L": "9535a023673ae869afae19d842d8679e06f6a464606ac15900686b41ef05090f",
+  "SMQ_L": "abbefebfa5585b1e19c079fa14be20c113a4649318070197214b258d05b93c50",
+  "BPQ_L": "0acde3af0526c375942fe0735e3bf69a0422bcbc606f98a478209d2f47baa4b5",
+  "MCQ_L": "0889bb3eaa5adedf1a11c4af2d4776fc4c4c3cfdeea24fcedb77c4636b478f61",
+  "GHB_L": "67aee0353160e2392dc0a33bece99b90764a630c76d82415ac4639105ad9dd03",
+  "ALB_CR_L": "6f34b5fec046488bea4d4fd1af3b0ce79be47c69bfb5ad251f4206ec9146815f",
+  "RXQ_RX_L": "b801ca006aa8b505f597c4b28221e6f8c8b033781f214c16d45a114c5b564211",
+  "CBC_L": "4405da2a5899dcd11e3ef4dbec0b4d2fca6d736a3efa7a85afee668baa95923f"
+ },
+ "era_1999_2004": {
+  "frame_n": 9052,
+  "cohort_n": 7307,
+  "design_df": 44,
+  "nt125_prevalence": {
+   "pct": 15.25,
+   "lo": 14.1,
+   "hi": 16.39,
+   "se_pp": 0.57,
+   "df": 44,
+   "n_num": 1309,
+   "n_den": 7307
+  },
+  "prevent_ge5": {
+   "flag_share": {
+    "pct": 17.96,
+    "lo": 17.02,
+    "hi": 18.9,
+    "se_pp": 0.47,
+    "df": 44,
+    "n_num": 2067,
+    "n_den": 7307
+   },
+   "yield": {
+    "pct": 41.22,
+    "lo": 38.1,
+    "hi": 44.35,
+    "se_pp": 1.55,
+    "df": 44,
+    "n_num": 820,
+    "n_den": 2067
+   },
+   "sensitivity": {
+    "pct": 48.57,
+    "lo": 45.13,
+    "hi": 52.01,
+    "se_pp": 1.71,
+    "df": 44,
+    "n_num": 820,
+    "n_den": 1309
+   },
+   "specificity": {
+    "pct": 87.54,
+    "lo": 86.58,
+    "hi": 88.5,
+    "se_pp": 0.48,
+    "df": 44,
+    "n_num": 4751,
+    "n_den": 5998
+   }
+  },
+  "yield_below_gate": {
+   "pct": 9.56,
+   "lo": 8.46,
+   "hi": 10.65,
+   "se_pp": 0.54,
+   "df": 44,
+   "n_num": 489,
+   "n_den": 5240
+  },
+  "yield_band_5_10": {
+   "pct": 31.98,
+   "lo": 28.66,
+   "hi": 35.3,
+   "se_pp": 1.65,
+   "df": 44,
+   "n_num": 328,
+   "n_den": 1123
+  },
+  "mean_age": {
+   "cohort": {
+    "mean": 48.46,
+    "lo": 48.03,
+    "hi": 48.88,
+    "n": 7307
+   },
+   "gate": {
+    "mean": 66.72,
+    "lo": 66.2,
+    "hi": 67.25,
+    "n": 2067
+   },
+   "below": {
+    "mean": 44.46,
+    "lo": 44.04,
+    "hi": 44.87,
+    "n": 5240
+   },
+   "ntpos_below_gate": {
+    "mean": 49.98,
+    "lo": 49.2,
+    "hi": 50.76,
+    "n": 489
+   },
+   "ntpos_gate": {
+    "mean": 69.71,
+    "lo": 69.05,
+    "hi": 70.37,
+    "n": 820
+   }
+  },
+  "truncation_audit": {
+   "caps_max_seqn_f4_mcq": {
+    "1999": 4967,
+    "2001": 15577,
+    "2003": 26584
+   },
+   "cohort_n_truncated_mcq": 7772,
+   "wrongly_included_n": 465,
+   "trunc_gate_yield": {
+    "pct": 44.62,
+    "lo": 41.67,
+    "hi": 47.57,
+    "se_pp": 1.46,
+    "df": 44,
+    "n_num": 1031,
+    "n_den": 2399
+   },
+   "trunc_sensitivity": {
+    "pct": 52.95,
+    "lo": 49.87,
+    "hi": 56.03,
+    "se_pp": 1.53,
+    "df": 44,
+    "n_num": 1031,
+    "n_den": 1555
+   },
+   "trunc_band_yield": {
+    "pct": 34.64,
+    "lo": 31.22,
+    "hi": 38.07,
+    "se_pp": 1.7,
+    "df": 44,
+    "n_num": 394,
+    "n_den": 1243
+   },
+   "extra_gate_share": {
+    "pct": 60.11,
+    "lo": 54.73,
+    "hi": 65.5,
+    "se_pp": 2.67,
+    "df": 44,
+    "n_num": 332,
+    "n_den": 465
+   },
+   "extra_yield": {
+    "pct": 48.38,
+    "lo": 41.85,
+    "hi": 54.92,
+    "se_pp": 3.24,
+    "df": 44,
+    "n_num": 246,
+    "n_den": 465
+   },
+   "extra_mean_age": {
+    "mean": 61.14,
+    "lo": 59.83,
+    "hi": 62.46,
+    "n": 465
+   }
+  },
+  "age_frontier": {
+   "55": {
+    "flag_share": {
+     "pct": 28.81,
+     "lo": 27.25,
+     "hi": 30.37,
+     "se_pp": 0.77,
+     "df": 44,
+     "n_num": 2945,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 33.67,
+     "lo": 31.22,
+     "hi": 36.11,
+     "se_pp": 1.21,
+     "df": 44,
+     "n_num": 1010,
+     "n_den": 2945
+    },
+    "sensitivity": {
+     "pct": 63.62,
+     "lo": 60.19,
+     "hi": 67.05,
+     "se_pp": 1.7,
+     "df": 44,
+     "n_num": 1010,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 77.45,
+     "lo": 75.85,
+     "hi": 79.05,
+     "se_pp": 0.79,
+     "df": 44,
+     "n_num": 4063,
+     "n_den": 5998
+    }
+   },
+   "56": {
+    "flag_share": {
+     "pct": 27.08,
+     "lo": 25.6,
+     "hi": 28.56,
+     "se_pp": 0.73,
+     "df": 44,
+     "n_num": 2835,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 34.91,
+     "lo": 32.33,
+     "hi": 37.48,
+     "se_pp": 1.28,
+     "df": 44,
+     "n_num": 994,
+     "n_den": 2835
+    },
+    "sensitivity": {
+     "pct": 61.99,
+     "lo": 58.64,
+     "hi": 65.35,
+     "se_pp": 1.66,
+     "df": 44,
+     "n_num": 994,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 79.2,
+     "lo": 77.66,
+     "hi": 80.75,
+     "se_pp": 0.77,
+     "df": 44,
+     "n_num": 4157,
+     "n_den": 5998
+    }
+   },
+   "57": {
+    "flag_share": {
+     "pct": 25.1,
+     "lo": 23.64,
+     "hi": 26.56,
+     "se_pp": 0.72,
+     "df": 44,
+     "n_num": 2713,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 36.52,
+     "lo": 33.75,
+     "hi": 39.29,
+     "se_pp": 1.38,
+     "df": 44,
+     "n_num": 975,
+     "n_den": 2713
+    },
+    "sensitivity": {
+     "pct": 60.13,
+     "lo": 56.81,
+     "hi": 63.45,
+     "se_pp": 1.65,
+     "df": 44,
+     "n_num": 975,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 81.2,
+     "lo": 79.67,
+     "hi": 82.72,
+     "se_pp": 0.76,
+     "df": 44,
+     "n_num": 4260,
+     "n_den": 5998
+    }
+   },
+   "58": {
+    "flag_share": {
+     "pct": 23.39,
+     "lo": 22.05,
+     "hi": 24.73,
+     "se_pp": 0.67,
+     "df": 44,
+     "n_num": 2610,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 38.04,
+     "lo": 35.37,
+     "hi": 40.71,
+     "se_pp": 1.33,
+     "df": 44,
+     "n_num": 957,
+     "n_den": 2610
+    },
+    "sensitivity": {
+     "pct": 58.35,
+     "lo": 55.08,
+     "hi": 61.63,
+     "se_pp": 1.62,
+     "df": 44,
+     "n_num": 957,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 82.9,
+     "lo": 81.57,
+     "hi": 84.23,
+     "se_pp": 0.66,
+     "df": 44,
+     "n_num": 4345,
+     "n_den": 5998
+    }
+   },
+   "59": {
+    "flag_share": {
+     "pct": 22.29,
+     "lo": 20.99,
+     "hi": 23.58,
+     "se_pp": 0.64,
+     "df": 44,
+     "n_num": 2534,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 39.21,
+     "lo": 36.43,
+     "hi": 41.98,
+     "se_pp": 1.38,
+     "df": 44,
+     "n_num": 944,
+     "n_den": 2534
+    },
+    "sensitivity": {
+     "pct": 57.31,
+     "lo": 54.18,
+     "hi": 60.44,
+     "se_pp": 1.55,
+     "df": 44,
+     "n_num": 944,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 84.01,
+     "lo": 82.75,
+     "hi": 85.28,
+     "se_pp": 0.63,
+     "df": 44,
+     "n_num": 4408,
+     "n_den": 5998
+    }
+   },
+   "60": {
+    "flag_share": {
+     "pct": 20.68,
+     "lo": 19.43,
+     "hi": 21.92,
+     "se_pp": 0.62,
+     "df": 44,
+     "n_num": 2437,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 40.73,
+     "lo": 37.8,
+     "hi": 43.66,
+     "se_pp": 1.45,
+     "df": 44,
+     "n_num": 926,
+     "n_den": 2437
+    },
+    "sensitivity": {
+     "pct": 55.23,
+     "lo": 51.92,
+     "hi": 58.54,
+     "se_pp": 1.64,
+     "df": 44,
+     "n_num": 926,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 85.54,
+     "lo": 84.37,
+     "hi": 86.71,
+     "se_pp": 0.58,
+     "df": 44,
+     "n_num": 4487,
+     "n_den": 5998
+    }
+   },
+   "61": {
+    "flag_share": {
+     "pct": 19.04,
+     "lo": 17.9,
+     "hi": 20.18,
+     "se_pp": 0.56,
+     "df": 44,
+     "n_num": 2251,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 42.21,
+     "lo": 39.34,
+     "hi": 45.08,
+     "se_pp": 1.42,
+     "df": 44,
+     "n_num": 886,
+     "n_den": 2251
+    },
+    "sensitivity": {
+     "pct": 52.71,
+     "lo": 49.52,
+     "hi": 55.9,
+     "se_pp": 1.58,
+     "df": 44,
+     "n_num": 886,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 87.02,
+     "lo": 85.98,
+     "hi": 88.05,
+     "se_pp": 0.51,
+     "df": 44,
+     "n_num": 4633,
+     "n_den": 5998
+    }
+   },
+   "62": {
+    "flag_share": {
+     "pct": 17.67,
+     "lo": 16.53,
+     "hi": 18.81,
+     "se_pp": 0.57,
+     "df": 44,
+     "n_num": 2079,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 43.5,
+     "lo": 40.3,
+     "hi": 46.71,
+     "se_pp": 1.59,
+     "df": 44,
+     "n_num": 847,
+     "n_den": 2079
+    },
+    "sensitivity": {
+     "pct": 50.42,
+     "lo": 47.29,
+     "hi": 53.56,
+     "se_pp": 1.55,
+     "df": 44,
+     "n_num": 847,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 88.22,
+     "lo": 87.16,
+     "hi": 89.28,
+     "se_pp": 0.52,
+     "df": 44,
+     "n_num": 4766,
+     "n_den": 5998
+    }
+   },
+   "63": {
+    "flag_share": {
+     "pct": 16.33,
+     "lo": 15.32,
+     "hi": 17.33,
+     "se_pp": 0.5,
+     "df": 44,
+     "n_num": 1917,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 44.67,
+     "lo": 41.27,
+     "hi": 48.07,
+     "se_pp": 1.69,
+     "df": 44,
+     "n_num": 802,
+     "n_den": 1917
+    },
+    "sensitivity": {
+     "pct": 47.83,
+     "lo": 44.72,
+     "hi": 50.93,
+     "se_pp": 1.54,
+     "df": 44,
+     "n_num": 802,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 89.34,
+     "lo": 88.39,
+     "hi": 90.29,
+     "se_pp": 0.47,
+     "df": 44,
+     "n_num": 4883,
+     "n_den": 5998
+    }
+   },
+   "64": {
+    "flag_share": {
+     "pct": 15.07,
+     "lo": 14.11,
+     "hi": 16.04,
+     "se_pp": 0.48,
+     "df": 44,
+     "n_num": 1764,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 45.96,
+     "lo": 42.51,
+     "hi": 49.4,
+     "se_pp": 1.71,
+     "df": 44,
+     "n_num": 760,
+     "n_den": 1764
+    },
+    "sensitivity": {
+     "pct": 45.43,
+     "lo": 42.48,
+     "hi": 48.38,
+     "se_pp": 1.46,
+     "df": 44,
+     "n_num": 760,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 90.39,
+     "lo": 89.49,
+     "hi": 91.29,
+     "se_pp": 0.45,
+     "df": 44,
+     "n_num": 4994,
+     "n_den": 5998
+    }
+   },
+   "65": {
+    "flag_share": {
+     "pct": 13.73,
+     "lo": 12.77,
+     "hi": 14.68,
+     "se_pp": 0.47,
+     "df": 44,
+     "n_num": 1618,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 47.48,
+     "lo": 43.97,
+     "hi": 50.98,
+     "se_pp": 1.74,
+     "df": 44,
+     "n_num": 720,
+     "n_den": 1618
+    },
+    "sensitivity": {
+     "pct": 42.74,
+     "lo": 39.55,
+     "hi": 45.94,
+     "se_pp": 1.59,
+     "df": 44,
+     "n_num": 720,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 91.49,
+     "lo": 90.64,
+     "hi": 92.35,
+     "se_pp": 0.42,
+     "df": 44,
+     "n_num": 5100,
+     "n_den": 5998
+    }
+   },
+   "66": {
+    "flag_share": {
+     "pct": 12.5,
+     "lo": 11.58,
+     "hi": 13.41,
+     "se_pp": 0.45,
+     "df": 44,
+     "n_num": 1472,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 49.71,
+     "lo": 46.06,
+     "hi": 53.37,
+     "se_pp": 1.81,
+     "df": 44,
+     "n_num": 683,
+     "n_den": 1472
+    },
+    "sensitivity": {
+     "pct": 40.75,
+     "lo": 37.63,
+     "hi": 43.87,
+     "se_pp": 1.55,
+     "df": 44,
+     "n_num": 683,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 92.58,
+     "lo": 91.77,
+     "hi": 93.4,
+     "se_pp": 0.4,
+     "df": 44,
+     "n_num": 5209,
+     "n_den": 5998
+    }
+   },
+   "67": {
+    "flag_share": {
+     "pct": 11.33,
+     "lo": 10.52,
+     "hi": 12.14,
+     "se_pp": 0.4,
+     "df": 44,
+     "n_num": 1335,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 51.33,
+     "lo": 47.59,
+     "hi": 55.08,
+     "se_pp": 1.86,
+     "df": 44,
+     "n_num": 641,
+     "n_den": 1335
+    },
+    "sensitivity": {
+     "pct": 38.15,
+     "lo": 35.08,
+     "hi": 41.23,
+     "se_pp": 1.53,
+     "df": 44,
+     "n_num": 641,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 93.49,
+     "lo": 92.78,
+     "hi": 94.2,
+     "se_pp": 0.35,
+     "df": 44,
+     "n_num": 5304,
+     "n_den": 5998
+    }
+   },
+   "68": {
+    "flag_share": {
+     "pct": 10.14,
+     "lo": 9.39,
+     "hi": 10.89,
+     "se_pp": 0.37,
+     "df": 44,
+     "n_num": 1214,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 52.18,
+     "lo": 48.0,
+     "hi": 56.35,
+     "se_pp": 2.07,
+     "df": 44,
+     "n_num": 595,
+     "n_den": 1214
+    },
+    "sensitivity": {
+     "pct": 34.7,
+     "lo": 31.78,
+     "hi": 37.63,
+     "se_pp": 1.45,
+     "df": 44,
+     "n_num": 595,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 94.28,
+     "lo": 93.6,
+     "hi": 94.95,
+     "se_pp": 0.33,
+     "df": 44,
+     "n_num": 5379,
+     "n_den": 5998
+    }
+   },
+   "69": {
+    "flag_share": {
+     "pct": 9.03,
+     "lo": 8.36,
+     "hi": 9.7,
+     "se_pp": 0.33,
+     "df": 44,
+     "n_num": 1080,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 53.26,
+     "lo": 48.73,
+     "hi": 57.78,
+     "se_pp": 2.25,
+     "df": 44,
+     "n_num": 545,
+     "n_den": 1080
+    },
+    "sensitivity": {
+     "pct": 31.54,
+     "lo": 28.42,
+     "hi": 34.67,
+     "se_pp": 1.55,
+     "df": 44,
+     "n_num": 545,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 95.02,
+     "lo": 94.39,
+     "hi": 95.65,
+     "se_pp": 0.31,
+     "df": 44,
+     "n_num": 5463,
+     "n_den": 5998
+    }
+   },
+   "70": {
+    "flag_share": {
+     "pct": 8.08,
+     "lo": 7.47,
+     "hi": 8.69,
+     "se_pp": 0.3,
+     "df": 44,
+     "n_num": 968,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 54.87,
+     "lo": 50.08,
+     "hi": 59.65,
+     "se_pp": 2.37,
+     "df": 44,
+     "n_num": 503,
+     "n_den": 968
+    },
+    "sensitivity": {
+     "pct": 29.07,
+     "lo": 26.09,
+     "hi": 32.05,
+     "se_pp": 1.48,
+     "df": 44,
+     "n_num": 503,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 95.7,
+     "lo": 95.13,
+     "hi": 96.26,
+     "se_pp": 0.28,
+     "df": 44,
+     "n_num": 5533,
+     "n_den": 5998
+    }
+   }
+  },
+  "prevent_frontier": {
+   "2": {
+    "flag_share": {
+     "pct": 33.75,
+     "lo": 32.08,
+     "hi": 35.41,
+     "se_pp": 0.83,
+     "df": 44,
+     "n_num": 3339,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 30.8,
+     "lo": 28.36,
+     "hi": 33.25,
+     "se_pp": 1.21,
+     "df": 44,
+     "n_num": 1057,
+     "n_den": 3339
+    },
+    "sensitivity": {
+     "pct": 68.18,
+     "lo": 64.38,
+     "hi": 71.98,
+     "se_pp": 1.89,
+     "df": 44,
+     "n_num": 1057,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 72.45,
+     "lo": 70.65,
+     "hi": 74.25,
+     "se_pp": 0.89,
+     "df": 44,
+     "n_num": 3716,
+     "n_den": 5998
+    }
+   },
+   "3": {
+    "flag_share": {
+     "pct": 26.67,
+     "lo": 25.26,
+     "hi": 28.09,
+     "se_pp": 0.7,
+     "df": 44,
+     "n_num": 2820,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 34.45,
+     "lo": 31.8,
+     "hi": 37.09,
+     "se_pp": 1.31,
+     "df": 44,
+     "n_num": 975,
+     "n_den": 2820
+    },
+    "sensitivity": {
+     "pct": 60.26,
+     "lo": 56.83,
+     "hi": 63.69,
+     "se_pp": 1.7,
+     "df": 44,
+     "n_num": 975,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 79.37,
+     "lo": 77.87,
+     "hi": 80.87,
+     "se_pp": 0.75,
+     "df": 44,
+     "n_num": 4153,
+     "n_den": 5998
+    }
+   },
+   "4": {
+    "flag_share": {
+     "pct": 21.63,
+     "lo": 20.39,
+     "hi": 22.86,
+     "se_pp": 0.61,
+     "df": 44,
+     "n_num": 2395,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 38.53,
+     "lo": 35.43,
+     "hi": 41.62,
+     "se_pp": 1.54,
+     "df": 44,
+     "n_num": 901,
+     "n_den": 2395
+    },
+    "sensitivity": {
+     "pct": 54.65,
+     "lo": 51.09,
+     "hi": 58.21,
+     "se_pp": 1.77,
+     "df": 44,
+     "n_num": 901,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 84.31,
+     "lo": 83.05,
+     "hi": 85.58,
+     "se_pp": 0.63,
+     "df": 44,
+     "n_num": 4504,
+     "n_den": 5998
+    }
+   },
+   "5": {
+    "flag_share": {
+     "pct": 17.96,
+     "lo": 17.02,
+     "hi": 18.9,
+     "se_pp": 0.47,
+     "df": 44,
+     "n_num": 2067,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 41.22,
+     "lo": 38.1,
+     "hi": 44.35,
+     "se_pp": 1.55,
+     "df": 44,
+     "n_num": 820,
+     "n_den": 2067
+    },
+    "sensitivity": {
+     "pct": 48.57,
+     "lo": 45.13,
+     "hi": 52.01,
+     "se_pp": 1.71,
+     "df": 44,
+     "n_num": 820,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 87.54,
+     "lo": 86.58,
+     "hi": 88.5,
+     "se_pp": 0.48,
+     "df": 44,
+     "n_num": 4751,
+     "n_den": 5998
+    }
+   },
+   "6": {
+    "flag_share": {
+     "pct": 15.31,
+     "lo": 14.47,
+     "hi": 16.16,
+     "se_pp": 0.42,
+     "df": 44,
+     "n_num": 1782,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 44.48,
+     "lo": 41.05,
+     "hi": 47.91,
+     "se_pp": 1.7,
+     "df": 44,
+     "n_num": 759,
+     "n_den": 1782
+    },
+    "sensitivity": {
+     "pct": 44.68,
+     "lo": 41.53,
+     "hi": 47.83,
+     "se_pp": 1.56,
+     "df": 44,
+     "n_num": 759,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 89.97,
+     "lo": 89.12,
+     "hi": 90.82,
+     "se_pp": 0.42,
+     "df": 44,
+     "n_num": 4975,
+     "n_den": 5998
+    }
+   },
+   "7.5": {
+    "flag_share": {
+     "pct": 11.54,
+     "lo": 10.88,
+     "hi": 12.21,
+     "se_pp": 0.33,
+     "df": 44,
+     "n_num": 1402,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 48.98,
+     "lo": 45.53,
+     "hi": 52.44,
+     "se_pp": 1.71,
+     "df": 44,
+     "n_num": 656,
+     "n_den": 1402
+    },
+    "sensitivity": {
+     "pct": 37.09,
+     "lo": 34.19,
+     "hi": 39.99,
+     "se_pp": 1.44,
+     "df": 44,
+     "n_num": 656,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 93.05,
+     "lo": 92.48,
+     "hi": 93.62,
+     "se_pp": 0.28,
+     "df": 44,
+     "n_num": 5252,
+     "n_den": 5998
+    }
+   },
+   "10": {
+    "flag_share": {
+     "pct": 7.37,
+     "lo": 6.81,
+     "hi": 7.94,
+     "se_pp": 0.28,
+     "df": 44,
+     "n_num": 944,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 54.5,
+     "lo": 50.1,
+     "hi": 58.9,
+     "se_pp": 2.18,
+     "df": 44,
+     "n_num": 492,
+     "n_den": 944
+    },
+    "sensitivity": {
+     "pct": 26.36,
+     "lo": 23.91,
+     "hi": 28.8,
+     "se_pp": 1.21,
+     "df": 44,
+     "n_num": 492,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 96.04,
+     "lo": 95.57,
+     "hi": 96.51,
+     "se_pp": 0.23,
+     "df": 44,
+     "n_num": 5546,
+     "n_den": 5998
+    }
+   },
+   "15": {
+    "flag_share": {
+     "pct": 2.65,
+     "lo": 2.25,
+     "hi": 3.05,
+     "se_pp": 0.2,
+     "df": 44,
+     "n_num": 353,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 58.87,
+     "lo": 52.72,
+     "hi": 65.01,
+     "se_pp": 3.05,
+     "df": 44,
+     "n_num": 204,
+     "n_den": 353
+    },
+    "sensitivity": {
+     "pct": 10.23,
+     "lo": 8.64,
+     "hi": 11.81,
+     "se_pp": 0.79,
+     "df": 44,
+     "n_num": 204,
+     "n_den": 1309
+    },
+    "specificity": {
+     "pct": 98.71,
+     "lo": 98.43,
+     "hi": 99.0,
+     "se_pp": 0.14,
+     "df": 44,
+     "n_num": 5849,
+     "n_den": 5998
+    }
+   }
+  },
+  "paired_gate_minus_age": {
+   "60": {
+    "yield_diff_pp": {
+     "pct": 0.49,
+     "lo": -1.54,
+     "hi": 2.52,
+     "se_pp": 1.01,
+     "df": 44,
+     "est1": 41.22,
+     "est2": 40.73
+    },
+    "sensitivity_diff_pp": {
+     "pct": -6.66,
+     "lo": -8.97,
+     "hi": -4.36,
+     "se_pp": 1.14,
+     "df": 44,
+     "est1": 48.57,
+     "est2": 55.23
+    },
+    "specificity_diff_pp": {
+     "pct": 2.0,
+     "lo": 1.01,
+     "hi": 2.99,
+     "se_pp": 0.49,
+     "df": 44,
+     "est1": 87.54,
+     "est2": 85.54
+    },
+    "flag_share_diff_pp": {
+     "pct": -2.71,
+     "lo": -3.66,
+     "hi": -1.76,
+     "se_pp": 0.47,
+     "df": 44,
+     "est1": 17.96,
+     "est2": 20.68
+    }
+   },
+   "61": {
+    "yield_diff_pp": {
+     "pct": -0.99,
+     "lo": -2.87,
+     "hi": 0.9,
+     "se_pp": 0.93,
+     "df": 44,
+     "est1": 41.22,
+     "est2": 42.21
+    },
+    "sensitivity_diff_pp": {
+     "pct": -4.14,
+     "lo": -6.1,
+     "hi": -2.19,
+     "se_pp": 0.97,
+     "df": 44,
+     "est1": 48.57,
+     "est2": 52.71
+    },
+    "specificity_diff_pp": {
+     "pct": 0.52,
+     "lo": -0.36,
+     "hi": 1.41,
+     "se_pp": 0.44,
+     "df": 44,
+     "est1": 87.54,
+     "est2": 87.02
+    },
+    "flag_share_diff_pp": {
+     "pct": -1.08,
+     "lo": -1.91,
+     "hi": -0.24,
+     "se_pp": 0.41,
+     "df": 44,
+     "est1": 17.96,
+     "est2": 19.04
+    }
+   },
+   "62": {
+    "yield_diff_pp": {
+     "pct": -2.28,
+     "lo": -4.19,
+     "hi": -0.37,
+     "se_pp": 0.95,
+     "df": 44,
+     "est1": 41.22,
+     "est2": 43.5
+    },
+    "sensitivity_diff_pp": {
+     "pct": -1.86,
+     "lo": -3.91,
+     "hi": 0.2,
+     "se_pp": 1.02,
+     "df": 44,
+     "est1": 48.57,
+     "est2": 50.42
+    },
+    "specificity_diff_pp": {
+     "pct": -0.68,
+     "lo": -1.51,
+     "hi": 0.16,
+     "se_pp": 0.41,
+     "df": 44,
+     "est1": 87.54,
+     "est2": 88.22
+    },
+    "flag_share_diff_pp": {
+     "pct": 0.29,
+     "lo": -0.5,
+     "hi": 1.09,
+     "se_pp": 0.39,
+     "df": 44,
+     "est1": 17.96,
+     "est2": 17.67
+    }
+   },
+   "63": {
+    "yield_diff_pp": {
+     "pct": -3.44,
+     "lo": -5.42,
+     "hi": -1.47,
+     "se_pp": 0.98,
+     "df": 44,
+     "est1": 41.22,
+     "est2": 44.67
+    },
+    "sensitivity_diff_pp": {
+     "pct": 0.74,
+     "lo": -1.52,
+     "hi": 3.0,
+     "se_pp": 1.12,
+     "df": 44,
+     "est1": 48.57,
+     "est2": 47.83
+    },
+    "specificity_diff_pp": {
+     "pct": -1.8,
+     "lo": -2.57,
+     "hi": -1.03,
+     "se_pp": 0.38,
+     "df": 44,
+     "est1": 87.54,
+     "est2": 89.34
+    },
+    "flag_share_diff_pp": {
+     "pct": 1.64,
+     "lo": 0.89,
+     "hi": 2.38,
+     "se_pp": 0.37,
+     "df": 44,
+     "est1": 17.96,
+     "est2": 16.33
+    }
+   },
+   "65": {
+    "yield_diff_pp": {
+     "pct": -6.25,
+     "lo": -8.16,
+     "hi": -4.35,
+     "se_pp": 0.94,
+     "df": 44,
+     "est1": 41.22,
+     "est2": 47.48
+    },
+    "sensitivity_diff_pp": {
+     "pct": 5.82,
+     "lo": 3.53,
+     "hi": 8.11,
+     "se_pp": 1.14,
+     "df": 44,
+     "est1": 48.57,
+     "est2": 42.74
+    },
+    "specificity_diff_pp": {
+     "pct": -3.95,
+     "lo": -4.58,
+     "hi": -3.32,
+     "se_pp": 0.31,
+     "df": 44,
+     "est1": 87.54,
+     "est2": 91.49
+    },
+    "flag_share_diff_pp": {
+     "pct": 4.24,
+     "lo": 3.61,
+     "hi": 4.86,
+     "se_pp": 0.31,
+     "df": 44,
+     "est1": 17.96,
+     "est2": 13.73
+    }
+   }
+  },
+  "sex_specific_age_F60_M65": {
+   "flag_share": {
+    "pct": 17.66,
+    "lo": 16.56,
+    "hi": 18.75,
+    "se_pp": 0.54,
+    "df": 44,
+    "n_num": 2055,
+    "n_den": 7307
+   },
+   "yield": {
+    "pct": 45.2,
+    "lo": 41.89,
+    "hi": 48.51,
+    "se_pp": 1.64,
+    "df": 44,
+    "n_num": 869,
+    "n_den": 2055
+   },
+   "sensitivity": {
+    "pct": 52.34,
+    "lo": 49.31,
+    "hi": 55.38,
+    "se_pp": 1.51,
+    "df": 44,
+    "n_num": 869,
+    "n_den": 1309
+   },
+   "specificity": {
+    "pct": 88.58,
+    "lo": 87.58,
+    "hi": 89.58,
+    "se_pp": 0.5,
+    "df": 44,
+    "n_num": 4812,
+    "n_den": 5998
+   }
+  },
+  "paired_gate_minus_sex_age": {
+   "yield_diff_pp": {
+    "pct": -3.98,
+    "lo": -6.23,
+    "hi": -1.72,
+    "se_pp": 1.12,
+    "df": 44,
+    "est1": 41.22,
+    "est2": 45.2
+   },
+   "sensitivity_diff_pp": {
+    "pct": -3.78,
+    "lo": -6.25,
+    "hi": -1.31,
+    "se_pp": 1.23,
+    "df": 44,
+    "est1": 48.57,
+    "est2": 52.34
+   },
+   "specificity_diff_pp": {
+    "pct": -1.04,
+    "lo": -1.91,
+    "hi": -0.17,
+    "se_pp": 0.43,
+    "df": 44,
+    "est1": 87.54,
+    "est2": 88.58
+   },
+   "flag_share_diff_pp": {
+    "pct": 0.31,
+    "lo": -0.49,
+    "hi": 1.11,
+    "se_pp": 0.4,
+    "df": 44,
+    "est1": 17.96,
+    "est2": 17.66
+   }
+  },
+  "threshold_table": {
+   "nt_ge125": {
+    "prevalence": {
+     "pct": 15.25,
+     "lo": 14.1,
+     "hi": 16.39,
+     "se_pp": 0.57,
+     "df": 44,
+     "n_num": 1309,
+     "n_den": 7307
+    },
+    "gate": {
+     "flag_share": {
+      "pct": 17.96,
+      "lo": 17.02,
+      "hi": 18.9,
+      "se_pp": 0.47,
+      "df": 44,
+      "n_num": 2067,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 41.22,
+      "lo": 38.1,
+      "hi": 44.35,
+      "se_pp": 1.55,
+      "df": 44,
+      "n_num": 820,
+      "n_den": 2067
+     },
+     "sensitivity": {
+      "pct": 48.57,
+      "lo": 45.13,
+      "hi": 52.01,
+      "se_pp": 1.71,
+      "df": 44,
+      "n_num": 820,
+      "n_den": 1309
+     },
+     "specificity": {
+      "pct": 87.54,
+      "lo": 86.58,
+      "hi": 88.5,
+      "se_pp": 0.48,
+      "df": 44,
+      "n_num": 4751,
+      "n_den": 5998
+     }
+    },
+    "age62": {
+     "flag_share": {
+      "pct": 17.67,
+      "lo": 16.53,
+      "hi": 18.81,
+      "se_pp": 0.57,
+      "df": 44,
+      "n_num": 2079,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 43.5,
+      "lo": 40.3,
+      "hi": 46.71,
+      "se_pp": 1.59,
+      "df": 44,
+      "n_num": 847,
+      "n_den": 2079
+     },
+     "sensitivity": {
+      "pct": 50.42,
+      "lo": 47.29,
+      "hi": 53.56,
+      "se_pp": 1.55,
+      "df": 44,
+      "n_num": 847,
+      "n_den": 1309
+     },
+     "specificity": {
+      "pct": 88.22,
+      "lo": 87.16,
+      "hi": 89.28,
+      "se_pp": 0.52,
+      "df": 44,
+      "n_num": 4766,
+      "n_den": 5998
+     }
+    },
+    "paired_gate_minus_age62": {
+     "yield_diff_pp": {
+      "pct": -2.28,
+      "lo": -4.19,
+      "hi": -0.37,
+      "se_pp": 0.95,
+      "df": 44,
+      "est1": 41.22,
+      "est2": 43.5
+     },
+     "sensitivity_diff_pp": {
+      "pct": -1.86,
+      "lo": -3.91,
+      "hi": 0.2,
+      "se_pp": 1.02,
+      "df": 44,
+      "est1": 48.57,
+      "est2": 50.42
+     },
+     "specificity_diff_pp": {
+      "pct": -0.68,
+      "lo": -1.51,
+      "hi": 0.16,
+      "se_pp": 0.41,
+      "df": 44,
+      "est1": 87.54,
+      "est2": 88.22
+     },
+     "flag_share_diff_pp": {
+      "pct": 0.29,
+      "lo": -0.5,
+      "hi": 1.09,
+      "se_pp": 0.39,
+      "df": 44,
+      "est1": 17.96,
+      "est2": 17.67
+     }
+    },
+    "yield_below_gate": {
+     "pct": 9.56,
+     "lo": 8.46,
+     "hi": 10.65,
+     "se_pp": 0.54,
+     "df": 44,
+     "n_num": 489,
+     "n_den": 5240
+    },
+    "yield_band_5_10": {
+     "pct": 31.98,
+     "lo": 28.66,
+     "hi": 35.3,
+     "se_pp": 1.65,
+     "df": 44,
+     "n_num": 328,
+     "n_den": 1123
+    }
+   },
+   "nt_age_adjusted_125_250_500": {
+    "prevalence": {
+     "pct": 7.81,
+     "lo": 7.05,
+     "hi": 8.56,
+     "se_pp": 0.38,
+     "df": 44,
+     "n_num": 590,
+     "n_den": 7307
+    },
+    "gate": {
+     "flag_share": {
+      "pct": 17.96,
+      "lo": 17.02,
+      "hi": 18.9,
+      "se_pp": 0.47,
+      "df": 44,
+      "n_num": 2067,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 15.93,
+      "lo": 13.78,
+      "hi": 18.07,
+      "se_pp": 1.06,
+      "df": 44,
+      "n_num": 317,
+      "n_den": 2067
+     },
+     "sensitivity": {
+      "pct": 36.65,
+      "lo": 32.23,
+      "hi": 41.07,
+      "se_pp": 2.19,
+      "df": 44,
+      "n_num": 317,
+      "n_den": 590
+     },
+     "specificity": {
+      "pct": 83.62,
+      "lo": 82.66,
+      "hi": 84.57,
+      "se_pp": 0.47,
+      "df": 44,
+      "n_num": 4967,
+      "n_den": 6717
+     }
+    },
+    "age62": {
+     "flag_share": {
+      "pct": 17.67,
+      "lo": 16.53,
+      "hi": 18.81,
+      "se_pp": 0.57,
+      "df": 44,
+      "n_num": 2079,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 15.41,
+      "lo": 13.1,
+      "hi": 17.72,
+      "se_pp": 1.15,
+      "df": 44,
+      "n_num": 308,
+      "n_den": 2079
+     },
+     "sensitivity": {
+      "pct": 34.89,
+      "lo": 30.46,
+      "hi": 39.31,
+      "se_pp": 2.2,
+      "df": 44,
+      "n_num": 308,
+      "n_den": 590
+     },
+     "specificity": {
+      "pct": 83.79,
+      "lo": 82.63,
+      "hi": 84.94,
+      "se_pp": 0.57,
+      "df": 44,
+      "n_num": 4946,
+      "n_den": 6717
+     }
+    },
+    "paired_gate_minus_age62": {
+     "yield_diff_pp": {
+      "pct": 0.52,
+      "lo": -0.85,
+      "hi": 1.88,
+      "se_pp": 0.68,
+      "df": 44,
+      "est1": 15.93,
+      "est2": 15.41
+     },
+     "sensitivity_diff_pp": {
+      "pct": 1.76,
+      "lo": -0.98,
+      "hi": 4.51,
+      "se_pp": 1.36,
+      "df": 44,
+      "est1": 36.65,
+      "est2": 34.89
+     },
+     "specificity_diff_pp": {
+      "pct": -0.17,
+      "lo": -1.05,
+      "hi": 0.72,
+      "se_pp": 0.44,
+      "df": 44,
+      "est1": 83.62,
+      "est2": 83.79
+     },
+     "flag_share_diff_pp": {
+      "pct": 0.29,
+      "lo": -0.5,
+      "hi": 1.09,
+      "se_pp": 0.39,
+      "df": 44,
+      "est1": 17.96,
+      "est2": 17.67
+     }
+    },
+    "yield_below_gate": {
+     "pct": 6.03,
+     "lo": 5.26,
+     "hi": 6.79,
+     "se_pp": 0.38,
+     "df": 44,
+     "n_num": 273,
+     "n_den": 5240
+    },
+    "yield_band_5_10": {
+     "pct": 11.29,
+     "lo": 8.84,
+     "hi": 13.74,
+     "se_pp": 1.21,
+     "df": 44,
+     "n_num": 114,
+     "n_den": 1123
+    }
+   },
+   "nt_ge250": {
+    "prevalence": {
+     "pct": 4.95,
+     "lo": 4.34,
+     "hi": 5.56,
+     "se_pp": 0.3,
+     "df": 44,
+     "n_num": 467,
+     "n_den": 7307
+    },
+    "gate": {
+     "flag_share": {
+      "pct": 17.96,
+      "lo": 17.02,
+      "hi": 18.9,
+      "se_pp": 0.47,
+      "df": 44,
+      "n_num": 2067,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 18.19,
+      "lo": 15.96,
+      "hi": 20.42,
+      "se_pp": 1.11,
+      "df": 44,
+      "n_num": 358,
+      "n_den": 2067
+     },
+     "sensitivity": {
+      "pct": 66.02,
+      "lo": 61.39,
+      "hi": 70.66,
+      "se_pp": 2.3,
+      "df": 44,
+      "n_num": 358,
+      "n_den": 467
+     },
+     "specificity": {
+      "pct": 84.54,
+      "lo": 83.67,
+      "hi": 85.41,
+      "se_pp": 0.43,
+      "df": 44,
+      "n_num": 5131,
+      "n_den": 6840
+     }
+    },
+    "age62": {
+     "flag_share": {
+      "pct": 17.67,
+      "lo": 16.53,
+      "hi": 18.81,
+      "se_pp": 0.57,
+      "df": 44,
+      "n_num": 2079,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 17.92,
+      "lo": 15.36,
+      "hi": 20.48,
+      "se_pp": 1.27,
+      "df": 44,
+      "n_num": 353,
+      "n_den": 2079
+     },
+     "sensitivity": {
+      "pct": 63.99,
+      "lo": 59.04,
+      "hi": 68.95,
+      "se_pp": 2.46,
+      "df": 44,
+      "n_num": 353,
+      "n_den": 467
+     },
+     "specificity": {
+      "pct": 84.74,
+      "lo": 83.63,
+      "hi": 85.85,
+      "se_pp": 0.55,
+      "df": 44,
+      "n_num": 5114,
+      "n_den": 6840
+     }
+    },
+    "paired_gate_minus_age62": {
+     "yield_diff_pp": {
+      "pct": 0.27,
+      "lo": -1.14,
+      "hi": 1.68,
+      "se_pp": 0.7,
+      "df": 44,
+      "est1": 18.19,
+      "est2": 17.92
+     },
+     "sensitivity_diff_pp": {
+      "pct": 2.03,
+      "lo": -2.14,
+      "hi": 6.21,
+      "se_pp": 2.07,
+      "df": 44,
+      "est1": 66.02,
+      "est2": 63.99
+     },
+     "specificity_diff_pp": {
+      "pct": -0.2,
+      "lo": -1.06,
+      "hi": 0.66,
+      "se_pp": 0.43,
+      "df": 44,
+      "est1": 84.54,
+      "est2": 84.74
+     },
+     "flag_share_diff_pp": {
+      "pct": 0.29,
+      "lo": -0.5,
+      "hi": 1.09,
+      "se_pp": 0.39,
+      "df": 44,
+      "est1": 17.96,
+      "est2": 17.67
+     }
+    },
+    "yield_below_gate": {
+     "pct": 2.05,
+     "lo": 1.66,
+     "hi": 2.44,
+     "se_pp": 0.19,
+     "df": 44,
+     "n_num": 109,
+     "n_den": 5240
+    },
+    "yield_band_5_10": {
+     "pct": 11.36,
+     "lo": 8.84,
+     "hi": 13.88,
+     "se_pp": 1.25,
+     "df": 44,
+     "n_num": 114,
+     "n_den": 1123
+    }
+   },
+   "nt_ge300": {
+    "prevalence": {
+     "pct": 3.67,
+     "lo": 3.07,
+     "hi": 4.26,
+     "se_pp": 0.29,
+     "df": 44,
+     "n_num": 359,
+     "n_den": 7307
+    },
+    "gate": {
+     "flag_share": {
+      "pct": 17.96,
+      "lo": 17.02,
+      "hi": 18.9,
+      "se_pp": 0.47,
+      "df": 44,
+      "n_num": 2067,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 14.14,
+      "lo": 12.09,
+      "hi": 16.2,
+      "se_pp": 1.02,
+      "df": 44,
+      "n_num": 288,
+      "n_den": 2067
+     },
+     "sensitivity": {
+      "pct": 69.26,
+      "lo": 64.12,
+      "hi": 74.4,
+      "se_pp": 2.55,
+      "df": 44,
+      "n_num": 288,
+      "n_den": 359
+     },
+     "specificity": {
+      "pct": 83.99,
+      "lo": 83.15,
+      "hi": 84.83,
+      "se_pp": 0.42,
+      "df": 44,
+      "n_num": 5169,
+      "n_den": 6948
+     }
+    },
+    "age62": {
+     "flag_share": {
+      "pct": 17.67,
+      "lo": 16.53,
+      "hi": 18.81,
+      "se_pp": 0.57,
+      "df": 44,
+      "n_num": 2079,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 13.87,
+      "lo": 11.53,
+      "hi": 16.22,
+      "se_pp": 1.16,
+      "df": 44,
+      "n_num": 277,
+      "n_den": 2079
+     },
+     "sensitivity": {
+      "pct": 66.84,
+      "lo": 60.93,
+      "hi": 72.75,
+      "se_pp": 2.93,
+      "df": 44,
+      "n_num": 277,
+      "n_den": 359
+     },
+     "specificity": {
+      "pct": 84.2,
+      "lo": 83.09,
+      "hi": 85.31,
+      "se_pp": 0.55,
+      "df": 44,
+      "n_num": 5146,
+      "n_den": 6948
+     }
+    },
+    "paired_gate_minus_age62": {
+     "yield_diff_pp": {
+      "pct": 0.27,
+      "lo": -0.84,
+      "hi": 1.38,
+      "se_pp": 0.55,
+      "df": 44,
+      "est1": 14.14,
+      "est2": 13.87
+     },
+     "sensitivity_diff_pp": {
+      "pct": 2.42,
+      "lo": -2.31,
+      "hi": 7.16,
+      "se_pp": 2.35,
+      "df": 44,
+      "est1": 69.26,
+      "est2": 66.84
+     },
+     "specificity_diff_pp": {
+      "pct": -0.21,
+      "lo": -1.04,
+      "hi": 0.62,
+      "se_pp": 0.41,
+      "df": 44,
+      "est1": 83.99,
+      "est2": 84.2
+     },
+     "flag_share_diff_pp": {
+      "pct": 0.29,
+      "lo": -0.5,
+      "hi": 1.09,
+      "se_pp": 0.39,
+      "df": 44,
+      "est1": 17.96,
+      "est2": 17.67
+     }
+    },
+    "yield_below_gate": {
+     "pct": 1.37,
+     "lo": 1.02,
+     "hi": 1.73,
+     "se_pp": 0.17,
+     "df": 44,
+     "n_num": 71,
+     "n_den": 5240
+    },
+    "yield_band_5_10": {
+     "pct": 8.37,
+     "lo": 6.34,
+     "hi": 10.39,
+     "se_pp": 1.01,
+     "df": 44,
+     "n_num": 88,
+     "n_den": 1123
+    }
+   },
+   "nt_ge450": {
+    "prevalence": {
+     "pct": 1.99,
+     "lo": 1.61,
+     "hi": 2.36,
+     "se_pp": 0.19,
+     "df": 44,
+     "n_num": 198,
+     "n_den": 7307
+    },
+    "gate": {
+     "flag_share": {
+      "pct": 17.96,
+      "lo": 17.02,
+      "hi": 18.9,
+      "se_pp": 0.47,
+      "df": 44,
+      "n_num": 2067,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 8.18,
+      "lo": 6.88,
+      "hi": 9.47,
+      "se_pp": 0.64,
+      "df": 44,
+      "n_num": 166,
+      "n_den": 2067
+     },
+     "sensitivity": {
+      "pct": 73.98,
+      "lo": 66.55,
+      "hi": 81.41,
+      "se_pp": 3.69,
+      "df": 44,
+      "n_num": 166,
+      "n_den": 198
+     },
+     "specificity": {
+      "pct": 83.17,
+      "lo": 82.29,
+      "hi": 84.06,
+      "se_pp": 0.44,
+      "df": 44,
+      "n_num": 5208,
+      "n_den": 7109
+     }
+    },
+    "age62": {
+     "flag_share": {
+      "pct": 17.67,
+      "lo": 16.53,
+      "hi": 18.81,
+      "se_pp": 0.57,
+      "df": 44,
+      "n_num": 2079,
+      "n_den": 7307
+     },
+     "yield": {
+      "pct": 7.95,
+      "lo": 6.58,
+      "hi": 9.32,
+      "se_pp": 0.68,
+      "df": 44,
+      "n_num": 158,
+      "n_den": 2079
+     },
+     "sensitivity": {
+      "pct": 70.74,
+      "lo": 63.56,
+      "hi": 77.92,
+      "se_pp": 3.56,
+      "df": 44,
+      "n_num": 158,
+      "n_den": 198
+     },
+     "specificity": {
+      "pct": 83.4,
+      "lo": 82.3,
+      "hi": 84.51,
+      "se_pp": 0.55,
+      "df": 44,
+      "n_num": 5188,
+      "n_den": 7109
+     }
+    },
+    "paired_gate_minus_age62": {
+     "yield_diff_pp": {
+      "pct": 0.23,
+      "lo": -0.55,
+      "hi": 1.01,
+      "se_pp": 0.39,
+      "df": 44,
+      "est1": 8.18,
+      "est2": 7.95
+     },
+     "sensitivity_diff_pp": {
+      "pct": 3.24,
+      "lo": -3.17,
+      "hi": 9.64,
+      "se_pp": 3.18,
+      "df": 44,
+      "est1": 73.98,
+      "est2": 70.74
+     },
+     "specificity_diff_pp": {
+      "pct": -0.23,
+      "lo": -1.05,
+      "hi": 0.58,
+      "se_pp": 0.4,
+      "df": 44,
+      "est1": 83.17,
+      "est2": 83.4
+     },
+     "flag_share_diff_pp": {
+      "pct": 0.29,
+      "lo": -0.5,
+      "hi": 1.09,
+      "se_pp": 0.39,
+      "df": 44,
+      "est1": 17.96,
+      "est2": 17.67
+     }
+    },
+    "yield_below_gate": {
+     "pct": 0.63,
+     "lo": 0.38,
+     "hi": 0.88,
+     "se_pp": 0.13,
+     "df": 44,
+     "n_num": 32,
+     "n_den": 5240
+    },
+    "yield_band_5_10": {
+     "pct": 4.42,
+     "lo": 2.88,
+     "hi": 5.96,
+     "se_pp": 0.77,
+     "df": 44,
+     "n_num": 45,
+     "n_den": 1123
+    }
+   }
+  },
+  "discordance_gate_x_age62": {
+   "both": {
+    "share_of_cohort": {
+     "pct": 13.81,
+     "lo": 12.94,
+     "hi": 14.68,
+     "se_pp": 0.43,
+     "df": 44,
+     "n_num": 1698,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 47.05,
+     "lo": 43.51,
+     "hi": 50.59,
+     "se_pp": 1.76,
+     "df": 44,
+     "n_num": 738,
+     "n_den": 1698
+    },
+    "mean_age": {
+     "mean": 70.51,
+     "lo": 70.24,
+     "hi": 70.78,
+     "n": 1698
+    },
+    "mean_hf": {
+     "mean": 11.04,
+     "lo": 10.71,
+     "hi": 11.36,
+     "n": 1698
+    },
+    "diabetes_share": {
+     "pct": 19.36,
+     "lo": 16.96,
+     "hi": 21.75,
+     "se_pp": 1.19,
+     "df": 44,
+     "n_num": 418,
+     "n_den": 1698
+    }
+   },
+   "gate_only": {
+    "share_of_cohort": {
+     "pct": 4.15,
+     "lo": 3.66,
+     "hi": 4.65,
+     "se_pp": 0.25,
+     "df": 44,
+     "n_num": 369,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 21.84,
+     "lo": 16.9,
+     "hi": 26.79,
+     "se_pp": 2.45,
+     "df": 44,
+     "n_num": 82,
+     "n_den": 369
+    },
+    "mean_age": {
+     "mean": 54.12,
+     "lo": 53.18,
+     "hi": 55.06,
+     "n": 369
+    },
+    "mean_hf": {
+     "mean": 8.17,
+     "lo": 7.62,
+     "hi": 8.71,
+     "n": 369
+    },
+    "diabetes_share": {
+     "pct": 64.72,
+     "lo": 57.47,
+     "hi": 71.97,
+     "se_pp": 3.6,
+     "df": 44,
+     "n_num": 233,
+     "n_den": 369
+    }
+   },
+   "age62_only": {
+    "share_of_cohort": {
+     "pct": 3.86,
+     "lo": 3.27,
+     "hi": 4.46,
+     "se_pp": 0.3,
+     "df": 44,
+     "n_num": 381,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 30.82,
+     "lo": 25.23,
+     "hi": 36.42,
+     "se_pp": 2.78,
+     "df": 44,
+     "n_num": 109,
+     "n_den": 381
+    },
+    "mean_age": {
+     "mean": 64.47,
+     "lo": 64.22,
+     "hi": 64.71,
+     "n": 381
+    },
+    "mean_hf": {
+     "mean": 3.77,
+     "lo": 3.66,
+     "hi": 3.87,
+     "n": 381
+    },
+    "diabetes_share": {
+     "pct": 0.57,
+     "lo": -0.52,
+     "hi": 1.66,
+     "se_pp": 0.54,
+     "df": 44,
+     "n_num": 2,
+     "n_den": 381
+    }
+   },
+   "neither": {
+    "share_of_cohort": {
+     "pct": 78.18,
+     "lo": 76.99,
+     "hi": 79.36,
+     "se_pp": 0.59,
+     "df": 44,
+     "n_num": 4859,
+     "n_den": 7307
+    },
+    "yield": {
+     "pct": 8.51,
+     "lo": 7.56,
+     "hi": 9.46,
+     "se_pp": 0.47,
+     "df": 44,
+     "n_num": 380,
+     "n_den": 4859
+    },
+    "mean_age": {
+     "mean": 43.47,
+     "lo": 43.09,
+     "hi": 43.84,
+     "n": 4859
+    },
+    "mean_hf": {
+     "mean": 1.03,
+     "lo": 0.99,
+     "hi": 1.07,
+     "n": 4859
+    },
+    "diabetes_share": {
+     "pct": 3.42,
+     "lo": 2.75,
+     "hi": 4.1,
+     "se_pp": 0.33,
+     "df": 44,
+     "n_num": 214,
+     "n_den": 4859
+    }
+   }
+  },
+  "within_age_bands": {
+   "30-49": {
+    "cohort_n": 3556,
+    "gate_share": {
+     "pct": 1.5,
+     "lo": 1.0,
+     "hi": 1.99,
+     "se_pp": 0.25,
+     "df": 44,
+     "n_num": 66,
+     "n_den": 3556
+    },
+    "yield_gate": {
+     "pct": 12.74,
+     "lo": 3.11,
+     "hi": 22.37,
+     "se_pp": 4.78,
+     "df": 44,
+     "n_num": 8,
+     "n_den": 66
+    },
+    "yield_below": {
+     "pct": 6.54,
+     "lo": 5.49,
+     "hi": 7.59,
+     "se_pp": 0.52,
+     "df": 44,
+     "n_num": 193,
+     "n_den": 3490
+    },
+    "yield_diff_pp": {
+     "pct": 6.2,
+     "lo": -3.31,
+     "hi": 15.72,
+     "se_pp": 4.72,
+     "df": 44,
+     "est1": 12.74,
+     "est2": 6.54
+    },
+    "yield_ratio": {
+     "ratio": 1.949,
+     "lo": 0.924,
+     "hi": 4.112
+    },
+    "sensitivity_within_band": {
+     "pct": 2.87,
+     "lo": 0.43,
+     "hi": 5.32,
+     "se_pp": 1.21,
+     "df": 44,
+     "n_num": 8,
+     "n_den": 201
+    },
+    "yield_band_5_10": {
+     "pct": 5.93,
+     "lo": -0.99,
+     "hi": 12.84,
+     "se_pp": 3.43,
+     "df": 44,
+     "n_num": 4,
+     "n_den": 54
+    }
+   },
+   "50-59": {
+    "cohort_n": 1314,
+    "gate_share": {
+     "pct": 10.85,
+     "lo": 8.97,
+     "hi": 12.74,
+     "se_pp": 0.93,
+     "df": 44,
+     "n_num": 167,
+     "n_den": 1314
+    },
+    "yield_gate": {
+     "pct": 22.39,
+     "lo": 14.81,
+     "hi": 29.97,
+     "se_pp": 3.76,
+     "df": 44,
+     "n_num": 40,
+     "n_den": 167
+    },
+    "yield_below": {
+     "pct": 13.08,
+     "lo": 11.28,
+     "hi": 14.89,
+     "se_pp": 0.9,
+     "df": 44,
+     "n_num": 142,
+     "n_den": 1147
+    },
+    "yield_diff_pp": {
+     "pct": 9.3,
+     "lo": 2.01,
+     "hi": 16.6,
+     "se_pp": 3.62,
+     "df": 44,
+     "est1": 22.39,
+     "est2": 13.08
+    },
+    "yield_ratio": {
+     "ratio": 1.711,
+     "lo": 1.232,
+     "hi": 2.377
+    },
+    "sensitivity_within_band": {
+     "pct": 17.24,
+     "lo": 11.98,
+     "hi": 22.5,
+     "se_pp": 2.61,
+     "df": 44,
+     "n_num": 40,
+     "n_den": 182
+    },
+    "yield_band_5_10": {
+     "pct": 21.63,
+     "lo": 13.37,
+     "hi": 29.9,
+     "se_pp": 4.1,
+     "df": 44,
+     "n_num": 29,
+     "n_den": 132
+    }
+   },
+   "60-69": {
+    "cohort_n": 1469,
+    "gate_share": {
+     "pct": 54.83,
+     "lo": 50.77,
+     "hi": 58.9,
+     "se_pp": 2.02,
+     "df": 44,
+     "n_num": 883,
+     "n_den": 1469
+    },
+    "yield_gate": {
+     "pct": 34.89,
+     "lo": 31.02,
+     "hi": 38.77,
+     "se_pp": 1.92,
+     "df": 44,
+     "n_num": 274,
+     "n_den": 883
+    },
+    "yield_below": {
+     "pct": 27.74,
+     "lo": 23.14,
+     "hi": 32.34,
+     "se_pp": 2.28,
+     "df": 44,
+     "n_num": 149,
+     "n_den": 586
+    },
+    "yield_diff_pp": {
+     "pct": 7.15,
+     "lo": 0.99,
+     "hi": 13.32,
+     "se_pp": 3.06,
+     "df": 44,
+     "est1": 34.89,
+     "est2": 27.74
+    },
+    "yield_ratio": {
+     "ratio": 1.258,
+     "lo": 1.025,
+     "hi": 1.543
+    },
+    "sensitivity_within_band": {
+     "pct": 60.43,
+     "lo": 54.69,
+     "hi": 66.17,
+     "se_pp": 2.85,
+     "df": 44,
+     "n_num": 274,
+     "n_den": 423
+    },
+    "yield_band_5_10": {
+     "pct": 31.68,
+     "lo": 27.04,
+     "hi": 36.32,
+     "se_pp": 2.3,
+     "df": 44,
+     "n_num": 172,
+     "n_den": 634
+    }
+   },
+   "70-79": {
+    "cohort_n": 968,
+    "gate_share": {
+     "pct": 97.85,
+     "lo": 96.65,
+     "hi": 99.04,
+     "se_pp": 0.59,
+     "df": 44,
+     "n_num": 951,
+     "n_den": 968
+    },
+    "yield_gate": {
+     "pct": 55.33,
+     "lo": 50.5,
+     "hi": 60.16,
+     "se_pp": 2.4,
+     "df": 44,
+     "n_num": 498,
+     "n_den": 951
+    },
+    "yield_below": {
+     "pct": 33.91,
+     "lo": 11.44,
+     "hi": 56.38,
+     "se_pp": 11.15,
+     "df": 44,
+     "n_num": 5,
+     "n_den": 17
+    },
+    "yield_diff_pp": {
+     "pct": 21.42,
+     "lo": -1.5,
+     "hi": 44.34,
+     "se_pp": 11.37,
+     "df": 44,
+     "est1": 55.33,
+     "est2": 33.91
+    },
+    "yield_ratio": {
+     "ratio": 1.632,
+     "lo": 0.837,
+     "hi": 3.18
+    },
+    "sensitivity_within_band": {
+     "pct": 98.67,
+     "lo": 97.34,
+     "hi": 99.99,
+     "se_pp": 0.66,
+     "df": 44,
+     "n_num": 498,
+     "n_den": 503
+    },
+    "yield_band_5_10": {
+     "pct": 45.56,
+     "lo": 39.75,
+     "hi": 51.37,
+     "se_pp": 2.88,
+     "df": 44,
+     "n_num": 123,
+     "n_den": 303
+    }
+   },
+   "30-59": {
+    "cohort_n": 4870,
+    "gate_share": {
+     "pct": 3.97,
+     "lo": 3.37,
+     "hi": 4.57,
+     "se_pp": 0.3,
+     "df": 44,
+     "n_num": 233,
+     "n_den": 4870
+    },
+    "yield_gate": {
+     "pct": 19.72,
+     "lo": 13.45,
+     "hi": 25.99,
+     "se_pp": 3.11,
+     "df": 44,
+     "n_num": 48,
+     "n_den": 233
+    },
+    "yield_below": {
+     "pct": 8.15,
+     "lo": 7.22,
+     "hi": 9.07,
+     "se_pp": 0.46,
+     "df": 44,
+     "n_num": 335,
+     "n_den": 4637
+    },
+    "yield_diff_pp": {
+     "pct": 11.57,
+     "lo": 5.35,
+     "hi": 17.79,
+     "se_pp": 3.09,
+     "df": 44,
+     "est1": 19.72,
+     "est2": 8.15
+    },
+    "yield_ratio": {
+     "ratio": 2.421,
+     "lo": 1.751,
+     "hi": 3.347
+    },
+    "sensitivity_within_band": {
+     "pct": 9.1,
+     "lo": 6.25,
+     "hi": 11.96,
+     "se_pp": 1.42,
+     "df": 44,
+     "n_num": 48,
+     "n_den": 383
+    },
+    "yield_band_5_10": {
+     "pct": 17.43,
+     "lo": 10.87,
+     "hi": 24.0,
+     "se_pp": 3.26,
+     "df": 44,
+     "n_num": 33,
+     "n_den": 186
+    }
+   },
+   "50-69": {
+    "cohort_n": 2783,
+    "gate_share": {
+     "pct": 27.34,
+     "lo": 24.99,
+     "hi": 29.7,
+     "se_pp": 1.17,
+     "df": 44,
+     "n_num": 1050,
+     "n_den": 2783
+    },
+    "yield_gate": {
+     "pct": 31.79,
+     "lo": 28.29,
+     "hi": 35.29,
+     "se_pp": 1.74,
+     "df": 44,
+     "n_num": 314,
+     "n_den": 1050
+    },
+    "yield_below": {
+     "pct": 16.5,
+     "lo": 14.59,
+     "hi": 18.41,
+     "se_pp": 0.95,
+     "df": 44,
+     "n_num": 291,
+     "n_den": 1733
+    },
+    "yield_diff_pp": {
+     "pct": 15.29,
+     "lo": 11.34,
+     "hi": 19.24,
+     "se_pp": 1.96,
+     "df": 44,
+     "est1": 31.79,
+     "est2": 16.5
+    },
+    "yield_ratio": {
+     "ratio": 1.927,
+     "lo": 1.645,
+     "hi": 2.257
+    },
+    "sensitivity_within_band": {
+     "pct": 42.03,
+     "lo": 37.92,
+     "hi": 46.14,
+     "se_pp": 2.04,
+     "df": 44,
+     "n_num": 314,
+     "n_den": 605
+    },
+    "yield_band_5_10": {
+     "pct": 29.01,
+     "lo": 24.94,
+     "hi": 33.07,
+     "se_pp": 2.02,
+     "df": 44,
+     "n_num": 201,
+     "n_den": 766
+    }
+   }
+  },
+  "strata": {
+   "female": {
+    "cohort_n": 3658,
+    "gate": {
+     "flag_share": {
+      "pct": 17.5,
+      "lo": 16.18,
+      "hi": 18.81,
+      "se_pp": 0.65,
+      "df": 44,
+      "n_num": 940,
+      "n_den": 3658
+     },
+     "yield": {
+      "pct": 51.16,
+      "lo": 47.22,
+      "hi": 55.11,
+      "se_pp": 1.96,
+      "df": 44,
+      "n_num": 452,
+      "n_den": 940
+     },
+     "sensitivity": {
+      "pct": 41.0,
+      "lo": 36.64,
+      "hi": 45.37,
+      "se_pp": 2.17,
+      "df": 44,
+      "n_num": 452,
+      "n_den": 861
+     },
+     "specificity": {
+      "pct": 89.07,
+      "lo": 87.95,
+      "hi": 90.18,
+      "se_pp": 0.55,
+      "df": 44,
+      "n_num": 2309,
+      "n_den": 2797
+     },
+     "yield_below": {
+      "pct": 15.61,
+      "lo": 13.64,
+      "hi": 17.58,
+      "se_pp": 0.98,
+      "df": 44,
+      "n_num": 409,
+      "n_den": 2718
+     },
+     "below_share": {
+      "pct": 82.5,
+      "lo": 81.19,
+      "hi": 83.82,
+      "se_pp": 0.65,
+      "df": 44,
+      "n_num": 2718,
+      "n_den": 3658
+     }
+    },
+    "matched_age": {
+     "cutoff": 64,
+     "flag_share": {
+      "pct": 16.81,
+      "lo": 15.54,
+      "hi": 18.08,
+      "se_pp": 0.63,
+      "df": 44,
+      "n_num": 888,
+      "n_den": 3658
+     },
+     "yield": {
+      "pct": 52.56,
+      "lo": 48.6,
+      "hi": 56.53,
+      "se_pp": 1.97,
+      "df": 44,
+      "n_num": 438,
+      "n_den": 888
+     },
+     "sensitivity": {
+      "pct": 40.47,
+      "lo": 37.3,
+      "hi": 43.64,
+      "se_pp": 1.57,
+      "df": 44,
+      "n_num": 438,
+      "n_den": 861
+     },
+     "specificity": {
+      "pct": 89.8,
+      "lo": 88.59,
+      "hi": 91.01,
+      "se_pp": 0.6,
+      "df": 44,
+      "n_num": 2347,
+      "n_den": 2797
+     },
+     "paired_yield_diff_pp": {
+      "pct": -1.4,
+      "lo": -4.05,
+      "hi": 1.25,
+      "se_pp": 1.31,
+      "df": 44,
+      "est1": 51.16,
+      "est2": 52.56
+     },
+     "paired_sens_diff_pp": {
+      "pct": 0.53,
+      "lo": -2.56,
+      "hi": 3.63,
+      "se_pp": 1.53,
+      "df": 44,
+      "est1": 41.0,
+      "est2": 40.47
+     }
+    }
+   },
+   "male": {
+    "cohort_n": 3649,
+    "gate": {
+     "flag_share": {
+      "pct": 18.47,
+      "lo": 17.39,
+      "hi": 19.55,
+      "se_pp": 0.54,
+      "df": 44,
+      "n_num": 1127,
+      "n_den": 3649
+     },
+     "yield": {
+      "pct": 31.05,
+      "lo": 27.7,
+      "hi": 34.41,
+      "se_pp": 1.67,
+      "df": 44,
+      "n_num": 368,
+      "n_den": 1127
+     },
+     "sensitivity": {
+      "pct": 70.47,
+      "lo": 64.2,
+      "hi": 76.74,
+      "se_pp": 3.11,
+      "df": 44,
+      "n_num": 368,
+      "n_den": 448
+     },
+     "specificity": {
+      "pct": 86.14,
+      "lo": 85.0,
+      "hi": 87.28,
+      "se_pp": 0.56,
+      "df": 44,
+      "n_num": 2442,
+      "n_den": 3201
+     },
+     "yield_below": {
+      "pct": 2.95,
+      "lo": 2.11,
+      "hi": 3.78,
+      "se_pp": 0.41,
+      "df": 44,
+      "n_num": 80,
+      "n_den": 2522
+     },
+     "below_share": {
+      "pct": 81.53,
+      "lo": 80.45,
+      "hi": 82.61,
+      "se_pp": 0.54,
+      "df": 44,
+      "n_num": 2522,
+      "n_den": 3649
+     }
+    },
+    "matched_age": {
+     "cutoff": 60,
+     "flag_share": {
+      "pct": 18.38,
+      "lo": 17.22,
+      "hi": 19.54,
+      "se_pp": 0.58,
+      "df": 44,
+      "n_num": 1190,
+      "n_den": 3649
+     },
+     "yield": {
+      "pct": 30.73,
+      "lo": 27.35,
+      "hi": 34.12,
+      "se_pp": 1.68,
+      "df": 44,
+      "n_num": 371,
+      "n_den": 1190
+     },
+     "sensitivity": {
+      "pct": 69.42,
+      "lo": 62.43,
+      "hi": 76.4,
+      "se_pp": 3.46,
+      "df": 44,
+      "n_num": 371,
+      "n_den": 448
+     },
+     "specificity": {
+      "pct": 86.14,
+      "lo": 85.03,
+      "hi": 87.26,
+      "se_pp": 0.55,
+      "df": 44,
+      "n_num": 2382,
+      "n_den": 3201
+     },
+     "paired_yield_diff_pp": {
+      "pct": 0.32,
+      "lo": -1.74,
+      "hi": 2.38,
+      "se_pp": 1.02,
+      "df": 44,
+      "est1": 31.05,
+      "est2": 30.73
+     },
+     "paired_sens_diff_pp": {
+      "pct": 1.05,
+      "lo": -3.65,
+      "hi": 5.76,
+      "se_pp": 2.33,
+      "df": 44,
+      "est1": 70.47,
+      "est2": 69.42
+     }
+    }
+   },
+   "NH White": {
+    "cohort_n": 3685,
+    "gate": {
+     "flag_share": {
+      "pct": 18.67,
+      "lo": 17.49,
+      "hi": 19.86,
+      "se_pp": 0.59,
+      "df": 44,
+      "n_num": 1032,
+      "n_den": 3685
+     },
+     "yield": {
+      "pct": 44.2,
+      "lo": 40.42,
+      "hi": 47.98,
+      "se_pp": 1.87,
+      "df": 44,
+      "n_num": 470,
+      "n_den": 1032
+     },
+     "sensitivity": {
+      "pct": 48.97,
+      "lo": 44.75,
+      "hi": 53.19,
+      "se_pp": 2.09,
+      "df": 44,
+      "n_num": 470,
+      "n_den": 773
+     },
+     "specificity": {
+      "pct": 87.47,
+      "lo": 86.26,
+      "hi": 88.68,
+      "se_pp": 0.6,
+      "df": 44,
+      "n_num": 2350,
+      "n_den": 2912
+     },
+     "yield_below": {
+      "pct": 10.57,
+      "lo": 9.18,
+      "hi": 11.97,
+      "se_pp": 0.69,
+      "df": 44,
+      "n_num": 303,
+      "n_den": 2653
+     },
+     "below_share": {
+      "pct": 81.33,
+      "lo": 80.14,
+      "hi": 82.51,
+      "se_pp": 0.59,
+      "df": 44,
+      "n_num": 2653,
+      "n_den": 3685
+     }
+    },
+    "matched_age": {
+     "cutoff": 63,
+     "flag_share": {
+      "pct": 18.04,
+      "lo": 16.73,
+      "hi": 19.35,
+      "se_pp": 0.65,
+      "df": 44,
+      "n_num": 1040,
+      "n_den": 3685
+     },
+     "yield": {
+      "pct": 46.99,
+      "lo": 42.91,
+      "hi": 51.07,
+      "se_pp": 2.03,
+      "df": 44,
+      "n_num": 487,
+      "n_den": 1040
+     },
+     "sensitivity": {
+      "pct": 50.3,
+      "lo": 46.39,
+      "hi": 54.21,
+      "se_pp": 1.94,
+      "df": 44,
+      "n_num": 487,
+      "n_den": 773
+     },
+     "specificity": {
+      "pct": 88.5,
+      "lo": 87.25,
+      "hi": 89.75,
+      "se_pp": 0.62,
+      "df": 44,
+      "n_num": 2359,
+      "n_den": 2912
+     },
+     "paired_yield_diff_pp": {
+      "pct": -2.79,
+      "lo": -5.37,
+      "hi": -0.21,
+      "se_pp": 1.28,
+      "df": 44,
+      "est1": 44.2,
+      "est2": 46.99
+     },
+     "paired_sens_diff_pp": {
+      "pct": -1.33,
+      "lo": -3.88,
+      "hi": 1.22,
+      "se_pp": 1.27,
+      "df": 44,
+      "est1": 48.97,
+      "est2": 50.3
+     }
+    }
+   },
+   "NH Black": {
+    "cohort_n": 1342,
+    "gate": {
+     "flag_share": {
+      "pct": 19.17,
+      "lo": 16.51,
+      "hi": 21.82,
+      "se_pp": 1.32,
+      "df": 44,
+      "n_num": 391,
+      "n_den": 1342
+     },
+     "yield": {
+      "pct": 31.95,
+      "lo": 25.42,
+      "hi": 38.48,
+      "se_pp": 3.24,
+      "df": 44,
+      "n_num": 125,
+      "n_den": 391
+     },
+     "sensitivity": {
+      "pct": 52.1,
+      "lo": 43.87,
+      "hi": 60.33,
+      "se_pp": 4.08,
+      "df": 44,
+      "n_num": 125,
+      "n_den": 192
+     },
+     "specificity": {
+      "pct": 85.22,
+      "lo": 82.75,
+      "hi": 87.69,
+      "se_pp": 1.23,
+      "df": 44,
+      "n_num": 884,
+      "n_den": 1150
+     },
+     "yield_below": {
+      "pct": 6.96,
+      "lo": 5.27,
+      "hi": 8.66,
+      "se_pp": 0.84,
+      "df": 44,
+      "n_num": 67,
+      "n_den": 951
+     },
+     "below_share": {
+      "pct": 80.83,
+      "lo": 78.18,
+      "hi": 83.49,
+      "se_pp": 1.32,
+      "df": 44,
+      "n_num": 951,
+      "n_den": 1342
+     }
+    },
+    "matched_age": {
+     "cutoff": 58,
+     "flag_share": {
+      "pct": 18.54,
+      "lo": 16.18,
+      "hi": 20.89,
+      "se_pp": 1.17,
+      "df": 44,
+      "n_num": 410,
+      "n_den": 1342
+     },
+     "yield": {
+      "pct": 28.72,
+      "lo": 23.1,
+      "hi": 34.34,
+      "se_pp": 2.79,
+      "df": 44,
+      "n_num": 118,
+      "n_den": 410
+     },
+     "sensitivity": {
+      "pct": 45.29,
+      "lo": 38.87,
+      "hi": 51.72,
+      "se_pp": 3.19,
+      "df": 44,
+      "n_num": 118,
+      "n_den": 192
+     },
+     "specificity": {
+      "pct": 85.03,
+      "lo": 82.58,
+      "hi": 87.47,
+      "se_pp": 1.21,
+      "df": 44,
+      "n_num": 858,
+      "n_den": 1150
+     },
+     "paired_yield_diff_pp": {
+      "pct": 3.23,
+      "lo": -0.94,
+      "hi": 7.4,
+      "se_pp": 2.07,
+      "df": 44,
+      "est1": 31.95,
+      "est2": 28.72
+     },
+     "paired_sens_diff_pp": {
+      "pct": 6.81,
+      "lo": 0.22,
+      "hi": 13.4,
+      "se_pp": 3.27,
+      "df": 44,
+      "est1": 52.1,
+      "est2": 45.29
+     }
+    }
+   },
+   "Hispanic": {
+    "cohort_n": 2054,
+    "gate": {
+     "flag_share": {
+      "pct": 13.34,
+      "lo": 10.61,
+      "hi": 16.06,
+      "se_pp": 1.35,
+      "df": 44,
+      "n_num": 592,
+      "n_den": 2054
+     },
+     "yield": {
+      "pct": 32.99,
+      "lo": 25.57,
+      "hi": 40.41,
+      "se_pp": 3.68,
+      "df": 44,
+      "n_num": 212,
+      "n_den": 592
+     },
+     "sensitivity": {
+      "pct": 43.86,
+      "lo": 31.44,
+      "hi": 56.28,
+      "se_pp": 6.16,
+      "df": 44,
+      "n_num": 212,
+      "n_den": 319
+     },
+     "specificity": {
+      "pct": 90.07,
+      "lo": 87.89,
+      "hi": 92.24,
+      "se_pp": 1.08,
+      "df": 44,
+      "n_num": 1355,
+      "n_den": 1735
+     },
+     "yield_below": {
+      "pct": 6.5,
+      "lo": 4.64,
+      "hi": 8.36,
+      "se_pp": 0.92,
+      "df": 44,
+      "n_num": 107,
+      "n_den": 1462
+     },
+     "below_share": {
+      "pct": 86.66,
+      "lo": 83.94,
+      "hi": 89.39,
+      "se_pp": 1.35,
+      "df": 44,
+      "n_num": 1462,
+      "n_den": 2054
+     }
+    },
+    "matched_age": {
+     "cutoff": 61,
+     "flag_share": {
+      "pct": 12.91,
+      "lo": 10.62,
+      "hi": 15.19,
+      "se_pp": 1.14,
+      "df": 44,
+      "n_num": 661,
+      "n_den": 2054
+     },
+     "yield": {
+      "pct": 36.32,
+      "lo": 30.17,
+      "hi": 42.48,
+      "se_pp": 3.06,
+      "df": 44,
+      "n_num": 237,
+      "n_den": 661
+     },
+     "sensitivity": {
+      "pct": 46.73,
+      "lo": 35.87,
+      "hi": 57.59,
+      "se_pp": 5.39,
+      "df": 44,
+      "n_num": 237,
+      "n_den": 319
+     },
+     "specificity": {
+      "pct": 90.87,
+      "lo": 89.27,
+      "hi": 92.46,
+      "se_pp": 0.79,
+      "df": 44,
+      "n_num": 1311,
+      "n_den": 1735
+     },
+     "paired_yield_diff_pp": {
+      "pct": -3.33,
+      "lo": -8.58,
+      "hi": 1.91,
+      "se_pp": 2.6,
+      "df": 44,
+      "est1": 32.99,
+      "est2": 36.32
+     },
+     "paired_sens_diff_pp": {
+      "pct": -2.87,
+      "lo": -8.79,
+      "hi": 3.05,
+      "se_pp": 2.94,
+      "df": 44,
+      "est1": 43.86,
+      "est2": 46.73
+     }
+    }
+   },
+   "Other race": {
+    "cohort_n": 226,
+    "gate": {
+     "flag_share": {
+      "pct": 15.6,
+      "lo": 11.06,
+      "hi": 20.15,
+      "se_pp": 2.25,
+      "df": 44,
+      "n_num": 52,
+      "n_den": 226
+     },
+     "yield": {
+      "pct": 25.68,
+      "lo": 13.05,
+      "hi": 38.3,
+      "se_pp": 6.27,
+      "df": 44,
+      "n_num": 13,
+      "n_den": 52
+     },
+     "sensitivity": {
+      "pct": 39.52,
+      "lo": 20.99,
+      "hi": 58.06,
+      "se_pp": 9.2,
+      "df": 44,
+      "n_num": 13,
+      "n_den": 25
+     },
+     "specificity": {
+      "pct": 87.09,
+      "lo": 82.7,
+      "hi": 91.49,
+      "se_pp": 2.18,
+      "df": 44,
+      "n_num": 162,
+      "n_den": 201
+     },
+     "yield_below": {
+      "pct": 7.26,
+      "lo": 3.04,
+      "hi": 11.49,
+      "se_pp": 2.1,
+      "df": 44,
+      "n_num": 12,
+      "n_den": 174
+     },
+     "below_share": {
+      "pct": 84.4,
+      "lo": 79.85,
+      "hi": 88.94,
+      "se_pp": 2.25,
+      "df": 44,
+      "n_num": 174,
+      "n_den": 226
+     }
+    },
+    "matched_age": {
+     "cutoff": 61,
+     "flag_share": {
+      "pct": 14.89,
+      "lo": 9.97,
+      "hi": 19.8,
+      "se_pp": 2.44,
+      "df": 44,
+      "n_num": 56,
+      "n_den": 226
+     },
+     "yield": {
+      "pct": 21.68,
+      "lo": 9.68,
+      "hi": 33.68,
+      "se_pp": 5.96,
+      "df": 44,
+      "n_num": 11,
+      "n_den": 56
+     },
+     "sensitivity": {
+      "pct": 31.84,
+      "lo": 11.95,
+      "hi": 51.73,
+      "se_pp": 9.87,
+      "df": 44,
+      "n_num": 11,
+      "n_den": 25
+     },
+     "specificity": {
+      "pct": 87.03,
+      "lo": 82.59,
+      "hi": 91.46,
+      "se_pp": 2.2,
+      "df": 44,
+      "n_num": 156,
+      "n_den": 201
+     },
+     "paired_yield_diff_pp": {
+      "pct": 4.0,
+      "lo": -8.88,
+      "hi": 16.87,
+      "se_pp": 6.39,
+      "df": 44,
+      "est1": 25.68,
+      "est2": 21.68
+     },
+     "paired_sens_diff_pp": {
+      "pct": 7.69,
+      "lo": -12.26,
+      "hi": 27.63,
+      "se_pp": 9.9,
+      "df": 44,
+      "est1": 39.52,
+      "est2": 31.84
+     }
+    }
+   },
+   "diabetes": {
+    "cohort_n": 867,
+    "gate": {
+     "flag_share": {
+      "pct": 66.52,
+      "lo": 62.45,
+      "hi": 70.58,
+      "se_pp": 2.02,
+      "df": 44,
+      "n_num": 651,
+      "n_den": 867
+     },
+     "yield": {
+      "pct": 28.0,
+      "lo": 23.17,
+      "hi": 32.83,
+      "se_pp": 2.4,
+      "df": 44,
+      "n_num": 203,
+      "n_den": 651
+     },
+     "sensitivity": {
+      "pct": 89.44,
+      "lo": 83.25,
+      "hi": 95.62,
+      "se_pp": 3.07,
+      "df": 44,
+      "n_num": 203,
+      "n_den": 215
+     },
+     "specificity": {
+      "pct": 39.51,
+      "lo": 34.67,
+      "hi": 44.35,
+      "se_pp": 2.4,
+      "df": 44,
+      "n_num": 204,
+      "n_den": 652
+     },
+     "yield_below": {
+      "pct": 6.57,
+      "lo": 2.66,
+      "hi": 10.47,
+      "se_pp": 1.94,
+      "df": 44,
+      "n_num": 12,
+      "n_den": 216
+     },
+     "below_share": {
+      "pct": 33.48,
+      "lo": 29.42,
+      "hi": 37.55,
+      "se_pp": 2.02,
+      "df": 44,
+      "n_num": 216,
+      "n_den": 867
+     }
+    },
+    "matched_age": {
+     "cutoff": 50,
+     "flag_share": {
+      "pct": 67.83,
+      "lo": 62.92,
+      "hi": 72.73,
+      "se_pp": 2.43,
+      "df": 44,
+      "n_num": 662,
+      "n_den": 867
+     },
+     "yield": {
+      "pct": 28.73,
+      "lo": 24.32,
+      "hi": 33.15,
+      "se_pp": 2.19,
+      "df": 44,
+      "n_num": 207,
+      "n_den": 662
+     },
+     "sensitivity": {
+      "pct": 93.59,
+      "lo": 88.21,
+      "hi": 98.96,
+      "se_pp": 2.67,
+      "df": 44,
+      "n_num": 207,
+      "n_den": 215
+     },
+     "specificity": {
+      "pct": 38.95,
+      "lo": 33.51,
+      "hi": 44.39,
+      "se_pp": 2.7,
+      "df": 44,
+      "n_num": 197,
+      "n_den": 652
+     },
+     "paired_yield_diff_pp": {
+      "pct": -0.73,
+      "lo": -3.04,
+      "hi": 1.58,
+      "se_pp": 1.15,
+      "df": 44,
+      "est1": 28.0,
+      "est2": 28.73
+     },
+     "paired_sens_diff_pp": {
+      "pct": -4.15,
+      "lo": -11.57,
+      "hi": 3.28,
+      "se_pp": 3.68,
+      "df": 44,
+      "est1": 89.44,
+      "est2": 93.59
+     }
+    }
+   },
+   "no diabetes": {
+    "cohort_n": 6440,
+    "gate": {
+     "flag_share": {
+      "pct": 13.71,
+      "lo": 12.86,
+      "hi": 14.56,
+      "se_pp": 0.42,
+      "df": 44,
+      "n_num": 1416,
+      "n_den": 6440
+     },
+     "yield": {
+      "pct": 46.85,
+      "lo": 43.29,
+      "hi": 50.41,
+      "se_pp": 1.77,
+      "df": 44,
+      "n_num": 617,
+      "n_den": 1416
+     },
+     "sensitivity": {
+      "pct": 43.51,
+      "lo": 39.82,
+      "hi": 47.2,
+      "se_pp": 1.83,
+      "df": 44,
+      "n_num": 617,
+      "n_den": 1094
+     },
+     "specificity": {
+      "pct": 91.45,
+      "lo": 90.7,
+      "hi": 92.21,
+      "se_pp": 0.38,
+      "df": 44,
+      "n_num": 4547,
+      "n_den": 5346
+     },
+     "yield_below": {
+      "pct": 9.66,
+      "lo": 8.56,
+      "hi": 10.76,
+      "se_pp": 0.54,
+      "df": 44,
+      "n_num": 477,
+      "n_den": 5024
+     },
+     "below_share": {
+      "pct": 86.29,
+      "lo": 85.44,
+      "hi": 87.14,
+      "se_pp": 0.42,
+      "df": 44,
+      "n_num": 5024,
+      "n_den": 6440
+     }
+    },
+    "matched_age": {
+     "cutoff": 64,
+     "flag_share": {
+      "pct": 13.9,
+      "lo": 12.93,
+      "hi": 14.87,
+      "se_pp": 0.48,
+      "df": 44,
+      "n_num": 1411,
+      "n_den": 6440
+     },
+     "yield": {
+      "pct": 46.19,
+      "lo": 42.77,
+      "hi": 49.62,
+      "se_pp": 1.7,
+      "df": 44,
+      "n_num": 607,
+      "n_den": 1411
+     },
+     "sensitivity": {
+      "pct": 43.51,
+      "lo": 40.43,
+      "hi": 46.59,
+      "se_pp": 1.53,
+      "df": 44,
+      "n_num": 607,
+      "n_den": 1094
+     },
+     "specificity": {
+      "pct": 91.22,
+      "lo": 90.39,
+      "hi": 92.06,
+      "se_pp": 0.42,
+      "df": 44,
+      "n_num": 4542,
+      "n_den": 5346
+     },
+     "paired_yield_diff_pp": {
+      "pct": 0.66,
+      "lo": -1.57,
+      "hi": 2.88,
+      "se_pp": 1.1,
+      "df": 44,
+      "est1": 46.85,
+      "est2": 46.19
+     },
+     "paired_sens_diff_pp": {
+      "pct": -0.0,
+      "lo": -2.24,
+      "hi": 2.24,
+      "se_pp": 1.11,
+      "df": 44,
+      "est1": 43.51,
+      "est2": 43.51
+     }
+    }
+   }
+  },
+  "auc": {
+   "prevent_hf_continuous": {
+    "est": 0.7545,
+    "lo": 0.7315,
+    "hi": 0.7774,
+    "se": 0.0114
+   },
+   "age_continuous": {
+    "est": 0.7709,
+    "lo": 0.7491,
+    "hi": 0.7927,
+    "se": 0.0108
+   },
+   "diff_hf_minus_age": {
+    "est": -0.0164,
+    "lo": -0.0247,
+    "hi": -0.0082,
+    "se": 0.0041
+   },
+   "hf_within_30_59": {
+    "est": 0.6139,
+    "lo": 0.5814,
+    "hi": 0.6463,
+    "se": 0.0161
+   },
+   "age_within_30_59": {
+    "est": 0.6425,
+    "lo": 0.6098,
+    "hi": 0.6752,
+    "se": 0.0162
+   },
+   "hf_within_50_69": {
+    "est": 0.6433,
+    "lo": 0.6103,
+    "hi": 0.6762,
+    "se": 0.0164
+   },
+   "age_within_50_69": {
+    "est": 0.65,
+    "lo": 0.6221,
+    "hi": 0.6778,
+    "se": 0.0138
+   },
+   "hf_within_60_69": {
+    "est": 0.5717,
+    "lo": 0.5292,
+    "hi": 0.6143,
+    "se": 0.0211
+   },
+   "age_within_60_69": {
+    "est": 0.5802,
+    "lo": 0.5374,
+    "hi": 0.623,
+    "se": 0.0212
+   },
+   "hf_within_70_79": {
+    "est": 0.5889,
+    "lo": 0.552,
+    "hi": 0.6259,
+    "se": 0.0183
+   },
+   "age_within_70_79": {
+    "est": 0.5947,
+    "lo": 0.5598,
+    "hi": 0.6297,
+    "se": 0.0173
+   }
+  },
+  "logistic_gate_adj_5y_age_sex": {
+   "or": 1.916,
+   "or_lo": 1.511,
+   "or_hi": 2.43
+  },
+  "ckm_staging_cohort": {
+   "core_complete_n": 7180,
+   "cohort_n": 7307,
+   "with_nt_stage3": {
+    "stage0": {
+     "pct": 14.0,
+     "lo": 12.62,
+     "hi": 15.38,
+     "se_pp": 0.68,
+     "df": 44,
+     "n_num": 777,
+     "n_den": 7180
+    },
+    "stage1": {
+     "pct": 17.54,
+     "lo": 16.25,
+     "hi": 18.84,
+     "se_pp": 0.64,
+     "df": 44,
+     "n_num": 1147,
+     "n_den": 7180
+    },
+    "stage2": {
+     "pct": 51.12,
+     "lo": 49.45,
+     "hi": 52.79,
+     "se_pp": 0.83,
+     "df": 44,
+     "n_num": 3674,
+     "n_den": 7180
+    },
+    "stage3": {
+     "pct": 17.34,
+     "lo": 16.19,
+     "hi": 18.49,
+     "se_pp": 0.57,
+     "df": 44,
+     "n_num": 1582,
+     "n_den": 7180
+    },
+    "stage2_3_share": {
+     "pct": 68.46,
+     "lo": 66.46,
+     "hi": 70.45,
+     "se_pp": 0.99,
+     "df": 44,
+     "n_num": 5256,
+     "n_den": 7180
+    },
+    "gate_share_in_stage2_3": {
+     "pct": 25.07,
+     "lo": 23.88,
+     "hi": 26.25,
+     "se_pp": 0.59,
+     "df": 44,
+     "n_num": 1944,
+     "n_den": 5256
+    },
+    "gate_yield_in_stage2_3": {
+     "pct": 42.04,
+     "lo": 38.96,
+     "hi": 45.13,
+     "se_pp": 1.53,
+     "df": 44,
+     "n_num": 786,
+     "n_den": 1944
+    },
+    "band_yield_in_stage2_3": {
+     "pct": 33.61,
+     "lo": 30.39,
+     "hi": 36.82,
+     "se_pp": 1.6,
+     "df": 44,
+     "n_num": 322,
+     "n_den": 1044
+    },
+    "below_gate_yield_in_stage2_3": {
+     "pct": 15.39,
+     "lo": 13.8,
+     "hi": 16.99,
+     "se_pp": 0.79,
+     "df": 44,
+     "n_num": 483,
+     "n_den": 3312
+    },
+    "age62_yield_in_stage2_3": {
+     "pct": 47.06,
+     "lo": 43.63,
+     "hi": 50.49,
+     "se_pp": 1.7,
+     "df": 44,
+     "n_num": 813,
+     "n_den": 1867
+    }
+   },
+   "excl_nt_stage3": {
+    "stage0": {
+     "pct": 15.62,
+     "lo": 14.18,
+     "hi": 17.06,
+     "se_pp": 0.71,
+     "df": 44,
+     "n_num": 865,
+     "n_den": 7180
+    },
+    "stage1": {
+     "pct": 19.44,
+     "lo": 18.03,
+     "hi": 20.85,
+     "se_pp": 0.7,
+     "df": 44,
+     "n_num": 1269,
+     "n_den": 7180
+    },
+    "stage2": {
+     "pct": 60.18,
+     "lo": 58.26,
+     "hi": 62.1,
+     "se_pp": 0.95,
+     "df": 44,
+     "n_num": 4407,
+     "n_den": 7180
+    },
+    "stage3": {
+     "pct": 4.76,
+     "lo": 4.32,
+     "hi": 5.19,
+     "se_pp": 0.22,
+     "df": 44,
+     "n_num": 639,
+     "n_den": 7180
+    },
+    "stage2_3_share": {
+     "pct": 64.94,
+     "lo": 62.88,
+     "hi": 67.0,
+     "se_pp": 1.02,
+     "df": 44,
+     "n_num": 5046,
+     "n_den": 7180
+    },
+    "gate_share_in_stage2_3": {
+     "pct": 25.78,
+     "lo": 24.56,
+     "hi": 27.01,
+     "se_pp": 0.61,
+     "df": 44,
+     "n_num": 1903,
+     "n_den": 5046
+    },
+    "gate_yield_in_stage2_3": {
+     "pct": 40.6,
+     "lo": 37.42,
+     "hi": 43.78,
+     "se_pp": 1.58,
+     "df": 44,
+     "n_num": 745,
+     "n_den": 1903
+    },
+    "band_yield_in_stage2_3": {
+     "pct": 31.0,
+     "lo": 27.72,
+     "hi": 34.28,
+     "se_pp": 1.63,
+     "df": 44,
+     "n_num": 287,
+     "n_den": 1009
+    },
+    "below_gate_yield_in_stage2_3": {
+     "pct": 9.96,
+     "lo": 8.68,
+     "hi": 11.24,
+     "se_pp": 0.64,
+     "df": 44,
+     "n_num": 314,
+     "n_den": 3143
+    },
+    "age62_yield_in_stage2_3": {
+     "pct": 44.23,
+     "lo": 40.66,
+     "hi": 47.79,
+     "se_pp": 1.77,
+     "df": 44,
+     "n_num": 740,
+     "n_den": 1794
+    }
+   }
+  }
+ },
+ "modern_2017_mar2020": {
+  "tag": "P",
+  "statin_src": "rx_drug_names",
+  "design_df": 25,
+  "cohort_all": {
+   "total": {
+    "M": 143.24,
+    "lo_M": 131.17,
+    "hi_M": 155.3,
+    "n": 4874,
+    "df": 25
+   },
+   "share": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 4874,
+    "n_den": 4874
+   }
+  },
+  "gate_all_adults": {
+   "total": {
+    "M": 35.24,
+    "lo_M": 30.44,
+    "hi_M": 40.05,
+    "n": 1499,
+    "df": 25
+   },
+   "share": {
+    "pct": 24.6,
+    "lo": 22.27,
+    "hi": 26.94,
+    "se_pp": 1.14,
+    "df": 25,
+    "n_num": 1499,
+    "n_den": 4874
+   }
+  },
+  "gate_band_all": {
+   "total": {
+    "M": 20.68,
+    "lo_M": 17.43,
+    "hi_M": 23.92,
+    "n": 806,
+    "df": 25
+   },
+   "share": {
+    "pct": 14.44,
+    "lo": 12.75,
+    "hi": 16.12,
+    "se_pp": 0.82,
+    "df": 25,
+    "n_num": 806,
+    "n_den": 4874
+   }
+  },
+  "diabetics_applicable": {
+   "total": {
+    "M": 19.78,
+    "lo_M": 16.96,
+    "hi_M": 22.6,
+    "n": 926,
+    "df": 25
+   },
+   "share": {
+    "pct": 13.81,
+    "lo": 12.5,
+    "hi": 15.11,
+    "se_pp": 0.63,
+    "df": 25,
+    "n_num": 926,
+    "n_den": 4874
+   }
+  },
+  "dm_gate_ge5": {
+   "total": {
+    "M": 13.63,
+    "lo_M": 11.52,
+    "hi_M": 15.73,
+    "n": 686,
+    "df": 25
+   },
+   "share": {
+    "pct": 68.89,
+    "lo": 63.19,
+    "hi": 74.59,
+    "se_pp": 2.77,
+    "df": 25,
+    "n_num": 686,
+    "n_den": 926
+   }
+  },
+  "dm_band_5_10": {
+   "total": {
+    "M": 5.87,
+    "lo_M": 4.53,
+    "hi_M": 7.22,
+    "n": 285,
+    "df": 25
+   },
+   "share": {
+    "pct": 29.68,
+    "lo": 24.78,
+    "hi": 34.58,
+    "se_pp": 2.38,
+    "df": 25,
+    "n_num": 285,
+    "n_den": 926
+   }
+  },
+  "dm_ge10": {
+   "total": {
+    "M": 7.76,
+    "lo_M": 6.41,
+    "hi_M": 9.1,
+    "n": 401,
+    "df": 25
+   },
+   "share": {
+    "pct": 39.21,
+    "lo": 33.76,
+    "hi": 44.66,
+    "se_pp": 2.65,
+    "df": 25,
+    "n_num": 401,
+    "n_den": 926
+   }
+  },
+  "dm_below_lt5_deflagged_vs2026": {
+   "total": {
+    "M": 6.15,
+    "lo_M": 4.63,
+    "hi_M": 7.67,
+    "n": 240,
+    "df": 25
+   },
+   "share": {
+    "pct": 31.11,
+    "lo": 25.41,
+    "hi": 36.81,
+    "se_pp": 2.77,
+    "df": 25,
+    "n_num": 240,
+    "n_den": 926
+   }
+  },
+  "dm_3_5": {
+   "total": {
+    "M": 2.98,
+    "lo_M": 1.88,
+    "hi_M": 4.08,
+    "n": 117,
+    "df": 25
+   },
+   "share": {
+    "pct": 15.07,
+    "lo": 10.42,
+    "hi": 19.73,
+    "se_pp": 2.26,
+    "df": 25,
+    "n_num": 117,
+    "n_den": 926
+   }
+  },
+  "dm_lt3": {
+   "total": {
+    "M": 3.17,
+    "lo_M": 2.37,
+    "hi_M": 3.97,
+    "n": 123,
+    "df": 25
+   },
+   "share": {
+    "pct": 16.03,
+    "lo": 12.49,
+    "hi": 19.57,
+    "se_pp": 1.72,
+    "df": 25,
+    "n_num": 123,
+    "n_den": 926
+   }
+  },
+  "dmdx_gate_ge5": {
+   "total": {
+    "M": 11.54,
+    "lo_M": 9.67,
+    "hi_M": 13.41,
+    "n": 581,
+    "df": 25
+   },
+   "share": {
+    "pct": 69.53,
+    "lo": 63.61,
+    "hi": 75.46,
+    "se_pp": 2.88,
+    "df": 25,
+    "n_num": 581,
+    "n_den": 766
+   }
+  },
+  "dm_share_of_all_gate": {
+   "pct": 38.66,
+   "lo": 35.29,
+   "hi": 42.04,
+   "se_pp": 1.64,
+   "df": 25,
+   "n_num": 686,
+   "n_den": 1499
+  },
+  "dm_mean_hf": {
+   "mean": 9.74,
+   "lo": 8.96,
+   "hi": 10.53,
+   "n": 926
+  },
+  "gate_dm_mean_hf": {
+   "mean": 12.8,
+   "lo": 11.89,
+   "hi": 13.72,
+   "n": 686
+  },
+  "below_dm_mean_hf": {
+   "mean": 2.97,
+   "lo": 2.73,
+   "hi": 3.22,
+   "n": 240
+  },
+  "age_dm": {
+   "mean": {
+    "mean": 57.6,
+    "lo": 56.2,
+    "hi": 59.01,
+    "n": 926
+   },
+   "age30_49": {
+    "pct": 26.31,
+    "lo": 21.51,
+    "hi": 31.11,
+    "se_pp": 2.33,
+    "df": 25,
+    "n_num": 201,
+    "n_den": 926
+   },
+   "age50_59": {
+    "pct": 29.12,
+    "lo": 23.88,
+    "hi": 34.36,
+    "se_pp": 2.54,
+    "df": 25,
+    "n_num": 232,
+    "n_den": 926
+   },
+   "age60_69": {
+    "pct": 25.46,
+    "lo": 20.52,
+    "hi": 30.4,
+    "se_pp": 2.4,
+    "df": 25,
+    "n_num": 326,
+    "n_den": 926
+   },
+   "age70_79": {
+    "pct": 19.11,
+    "lo": 15.2,
+    "hi": 23.02,
+    "se_pp": 1.9,
+    "df": 25,
+    "n_num": 167,
+    "n_den": 926
+   }
+  },
+  "age_gate_dm": {
+   "mean": {
+    "mean": 63.16,
+    "lo": 62.05,
+    "hi": 64.27,
+    "n": 686
+   },
+   "age30_49": {
+    "pct": 4.85,
+    "lo": 2.46,
+    "hi": 7.24,
+    "se_pp": 1.16,
+    "df": 25,
+    "n_num": 45,
+    "n_den": 686
+   },
+   "age50_59": {
+    "pct": 31.35,
+    "lo": 24.46,
+    "hi": 38.23,
+    "se_pp": 3.34,
+    "df": 25,
+    "n_num": 155,
+    "n_den": 686
+   },
+   "age60_69": {
+    "pct": 36.06,
+    "lo": 29.49,
+    "hi": 42.63,
+    "se_pp": 3.19,
+    "df": 25,
+    "n_num": 319,
+    "n_den": 686
+   },
+   "age70_79": {
+    "pct": 27.74,
+    "lo": 22.41,
+    "hi": 33.08,
+    "se_pp": 2.59,
+    "df": 25,
+    "n_num": 167,
+    "n_den": 686
+   }
+  },
+  "age_band_dm": {
+   "mean": {
+    "mean": 56.68,
+    "lo": 55.5,
+    "hi": 57.85,
+    "n": 285
+   },
+   "age30_49": {
+    "pct": 10.36,
+    "lo": 4.81,
+    "hi": 15.9,
+    "se_pp": 2.69,
+    "df": 25,
+    "n_num": 40,
+    "n_den": 285
+   },
+   "age50_59": {
+    "pct": 56.79,
+    "lo": 45.35,
+    "hi": 68.24,
+    "se_pp": 5.56,
+    "df": 25,
+    "n_num": 111,
+    "n_den": 285
+   },
+   "age60_69": {
+    "pct": 30.96,
+    "lo": 21.49,
+    "hi": 40.43,
+    "se_pp": 4.6,
+    "df": 25,
+    "n_num": 128,
+    "n_den": 285
+   },
+   "age70_79": {
+    "pct": 1.89,
+    "lo": 0.15,
+    "hi": 3.63,
+    "se_pp": 0.85,
+    "df": 25,
+    "n_num": 6,
+    "n_den": 285
+   }
+  },
+  "age_below_dm": {
+   "mean": {
+    "mean": 45.29,
+    "lo": 44.04,
+    "hi": 46.55,
+    "n": 240
+   },
+   "age30_49": {
+    "pct": 73.83,
+    "lo": 66.69,
+    "hi": 80.97,
+    "se_pp": 3.47,
+    "df": 25,
+    "n_num": 156,
+    "n_den": 240
+   },
+   "age50_59": {
+    "pct": 24.2,
+    "lo": 17.11,
+    "hi": 31.28,
+    "se_pp": 3.44,
+    "df": 25,
+    "n_num": 77,
+    "n_den": 240
+   },
+   "age60_69": {
+    "pct": 1.97,
+    "lo": 0.39,
+    "hi": 3.56,
+    "se_pp": 0.77,
+    "df": 25,
+    "n_num": 7,
+    "n_den": 240
+   },
+   "age70_79": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 0,
+    "n_den": 240
+   }
+  },
+  "gate_share_dm_by_age": {
+   "30-49": {
+    "pct": 12.7,
+    "lo": 6.81,
+    "hi": 18.59,
+    "se_pp": 2.86,
+    "df": 25,
+    "n_num": 45,
+    "n_den": 201
+   },
+   "50-59": {
+    "pct": 74.16,
+    "lo": 64.7,
+    "hi": 83.61,
+    "se_pp": 4.59,
+    "df": 25,
+    "n_num": 155,
+    "n_den": 232
+   },
+   "60-69": {
+    "pct": 97.59,
+    "lo": 95.67,
+    "hi": 99.51,
+    "se_pp": 0.93,
+    "df": 25,
+    "n_num": 319,
+    "n_den": 326
+   },
+   "70-79": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 167,
+    "n_den": 167
+   }
+  },
+  "gate_share_all_by_age": {
+   "30-49": {
+    "pct": 1.2,
+    "lo": 0.67,
+    "hi": 1.73,
+    "se_pp": 0.26,
+    "df": 25,
+    "n_num": 52,
+    "n_den": 2104
+   },
+   "50-59": {
+    "pct": 15.92,
+    "lo": 12.17,
+    "hi": 19.67,
+    "se_pp": 1.82,
+    "df": 25,
+    "n_num": 199,
+    "n_den": 1088
+   },
+   "60-69": {
+    "pct": 54.51,
+    "lo": 49.03,
+    "hi": 60.0,
+    "se_pp": 2.66,
+    "df": 25,
+    "n_num": 717,
+    "n_den": 1144
+   },
+   "70-79": {
+    "pct": 98.28,
+    "lo": 96.74,
+    "hi": 99.83,
+    "se_pp": 0.75,
+    "df": 25,
+    "n_num": 531,
+    "n_den": 538
+   }
+  },
+  "overlap_gate_dm": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 37.94,
+    "lo": 31.89,
+    "hi": 43.99,
+    "se_pp": 2.94,
+    "df": 25,
+    "n_num": 253,
+    "n_den": 686
+   },
+   "egfr_lt60": {
+    "pct": 13.26,
+    "lo": 9.64,
+    "hi": 16.89,
+    "se_pp": 1.76,
+    "df": 25,
+    "n_num": 98,
+    "n_den": 686
+   },
+   "uacr_ge30_measured": {
+    "pct": 30.02,
+    "lo": 24.58,
+    "hi": 35.45,
+    "se_pp": 2.64,
+    "df": 25,
+    "n_num": 204,
+    "n_den": 682
+   },
+   "ascvd_risk_ge5": {
+    "pct": 91.89,
+    "lo": 87.43,
+    "hi": 96.36,
+    "se_pp": 2.17,
+    "df": 25,
+    "n_num": 629,
+    "n_den": 686
+   },
+   "ascvd_risk_ge10": {
+    "pct": 47.36,
+    "lo": 40.45,
+    "hi": 54.26,
+    "se_pp": 3.35,
+    "df": 25,
+    "n_num": 344,
+    "n_den": 686
+   },
+   "sbp_ge140": {
+    "pct": 30.68,
+    "lo": 22.87,
+    "hi": 38.5,
+    "se_pp": 3.79,
+    "df": 25,
+    "n_num": 240,
+    "n_den": 686
+   },
+   "on_bptx": {
+    "pct": 66.63,
+    "lo": 60.18,
+    "hi": 73.09,
+    "se_pp": 3.13,
+    "df": 25,
+    "n_num": 447,
+    "n_den": 686
+   },
+   "on_statin_or_cholmed": {
+    "pct": 54.16,
+    "lo": 47.47,
+    "hi": 60.86,
+    "se_pp": 3.25,
+    "df": 25,
+    "n_num": 365,
+    "n_den": 686
+   },
+   "female": {
+    "pct": 48.9,
+    "lo": 42.93,
+    "hi": 54.88,
+    "se_pp": 2.9,
+    "df": 25,
+    "n_num": 327,
+    "n_den": 686
+   },
+   "bmi_ge35": {
+    "pct": 38.93,
+    "lo": 32.42,
+    "hi": 45.43,
+    "se_pp": 3.16,
+    "df": 25,
+    "n_num": 246,
+    "n_den": 686
+   },
+   "diabetes": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 686,
+    "n_den": 686
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 62.97,
+    "lo": 56.99,
+    "hi": 68.95,
+    "se_pp": 2.91,
+    "df": 25,
+    "n_num": 433,
+    "n_den": 686
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 6.81,
+    "lo": 2.6,
+    "hi": 11.02,
+    "se_pp": 2.04,
+    "df": 25,
+    "n_num": 47,
+    "n_den": 686
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 0,
+    "n_den": 686
+   }
+  },
+  "overlap_band_dm": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 29.08,
+    "lo": 22.4,
+    "hi": 35.75,
+    "se_pp": 3.24,
+    "df": 25,
+    "n_num": 67,
+    "n_den": 285
+   },
+   "egfr_lt60": {
+    "pct": 0.77,
+    "lo": -0.21,
+    "hi": 1.76,
+    "se_pp": 0.48,
+    "df": 25,
+    "n_num": 4,
+    "n_den": 285
+   },
+   "uacr_ge30_measured": {
+    "pct": 28.8,
+    "lo": 22.15,
+    "hi": 35.46,
+    "se_pp": 3.23,
+    "df": 25,
+    "n_num": 65,
+    "n_den": 284
+   },
+   "ascvd_risk_ge5": {
+    "pct": 81.19,
+    "lo": 71.27,
+    "hi": 91.1,
+    "se_pp": 4.81,
+    "df": 25,
+    "n_num": 228,
+    "n_den": 285
+   },
+   "ascvd_risk_ge10": {
+    "pct": 8.55,
+    "lo": 3.3,
+    "hi": 13.79,
+    "se_pp": 2.55,
+    "df": 25,
+    "n_num": 31,
+    "n_den": 285
+   },
+   "sbp_ge140": {
+    "pct": 22.18,
+    "lo": 11.25,
+    "hi": 33.11,
+    "se_pp": 5.31,
+    "df": 25,
+    "n_num": 60,
+    "n_den": 285
+   },
+   "on_bptx": {
+    "pct": 61.33,
+    "lo": 47.74,
+    "hi": 74.92,
+    "se_pp": 6.6,
+    "df": 25,
+    "n_num": 148,
+    "n_den": 285
+   },
+   "on_statin_or_cholmed": {
+    "pct": 49.33,
+    "lo": 38.77,
+    "hi": 59.88,
+    "se_pp": 5.13,
+    "df": 25,
+    "n_num": 132,
+    "n_den": 285
+   },
+   "female": {
+    "pct": 51.31,
+    "lo": 43.35,
+    "hi": 59.28,
+    "se_pp": 3.87,
+    "df": 25,
+    "n_num": 158,
+    "n_den": 285
+   },
+   "bmi_ge35": {
+    "pct": 36.48,
+    "lo": 24.19,
+    "hi": 48.77,
+    "se_pp": 5.97,
+    "df": 25,
+    "n_num": 92,
+    "n_den": 285
+   },
+   "diabetes": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 285,
+    "n_den": 285
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 35.92,
+    "lo": 28.03,
+    "hi": 43.8,
+    "se_pp": 3.83,
+    "df": 25,
+    "n_num": 90,
+    "n_den": 285
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 15.81,
+    "lo": 6.27,
+    "hi": 25.34,
+    "se_pp": 4.63,
+    "df": 25,
+    "n_num": 47,
+    "n_den": 285
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 0,
+    "n_den": 285
+   }
+  },
+  "overlap_below_dm": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 24.28,
+    "lo": 17.29,
+    "hi": 31.27,
+    "se_pp": 3.4,
+    "df": 25,
+    "n_num": 56,
+    "n_den": 240
+   },
+   "egfr_lt60": {
+    "pct": 0.15,
+    "lo": -0.16,
+    "hi": 0.47,
+    "se_pp": 0.15,
+    "df": 25,
+    "n_num": 1,
+    "n_den": 240
+   },
+   "uacr_ge30_measured": {
+    "pct": 24.13,
+    "lo": 17.12,
+    "hi": 31.13,
+    "se_pp": 3.4,
+    "df": 25,
+    "n_num": 55,
+    "n_den": 240
+   },
+   "ascvd_risk_ge5": {
+    "pct": 12.37,
+    "lo": 7.35,
+    "hi": 17.39,
+    "se_pp": 2.44,
+    "df": 25,
+    "n_num": 45,
+    "n_den": 240
+   },
+   "ascvd_risk_ge10": {
+    "pct": 0.24,
+    "lo": -0.27,
+    "hi": 0.76,
+    "se_pp": 0.25,
+    "df": 25,
+    "n_num": 1,
+    "n_den": 240
+   },
+   "sbp_ge140": {
+    "pct": 4.51,
+    "lo": 0.74,
+    "hi": 8.27,
+    "se_pp": 1.83,
+    "df": 25,
+    "n_num": 12,
+    "n_den": 240
+   },
+   "on_bptx": {
+    "pct": 22.17,
+    "lo": 10.87,
+    "hi": 33.46,
+    "se_pp": 5.49,
+    "df": 25,
+    "n_num": 48,
+    "n_den": 240
+   },
+   "on_statin_or_cholmed": {
+    "pct": 29.41,
+    "lo": 19.79,
+    "hi": 39.03,
+    "se_pp": 4.67,
+    "df": 25,
+    "n_num": 76,
+    "n_den": 240
+   },
+   "female": {
+    "pct": 45.58,
+    "lo": 37.38,
+    "hi": 53.78,
+    "se_pp": 3.98,
+    "df": 25,
+    "n_num": 127,
+    "n_den": 240
+   },
+   "bmi_ge35": {
+    "pct": 31.79,
+    "lo": 18.95,
+    "hi": 44.63,
+    "se_pp": 6.23,
+    "df": 25,
+    "n_num": 69,
+    "n_den": 240
+   },
+   "diabetes": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 240,
+    "n_den": 240
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 24.52,
+    "lo": 17.71,
+    "hi": 31.34,
+    "se_pp": 3.31,
+    "df": 25,
+    "n_num": 57,
+    "n_den": 240
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 66.34,
+    "lo": 57.53,
+    "hi": 75.14,
+    "se_pp": 4.27,
+    "df": 25,
+    "n_num": 151,
+    "n_den": 240
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 0,
+    "n_den": 240
+   }
+  },
+  "overlap_gate_all": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 28.09,
+    "lo": 24.92,
+    "hi": 31.26,
+    "se_pp": 1.54,
+    "df": 25,
+    "n_num": 468,
+    "n_den": 1499
+   },
+   "egfr_lt60": {
+    "pct": 13.94,
+    "lo": 10.96,
+    "hi": 16.92,
+    "se_pp": 1.45,
+    "df": 25,
+    "n_num": 227,
+    "n_den": 1499
+   },
+   "uacr_ge30_measured": {
+    "pct": 17.76,
+    "lo": 14.38,
+    "hi": 21.13,
+    "se_pp": 1.64,
+    "df": 25,
+    "n_num": 323,
+    "n_den": 1488
+   },
+   "ascvd_risk_ge5": {
+    "pct": 89.12,
+    "lo": 85.62,
+    "hi": 92.63,
+    "se_pp": 1.7,
+    "df": 25,
+    "n_num": 1349,
+    "n_den": 1499
+   },
+   "ascvd_risk_ge10": {
+    "pct": 32.65,
+    "lo": 29.13,
+    "hi": 36.16,
+    "se_pp": 1.71,
+    "df": 25,
+    "n_num": 574,
+    "n_den": 1499
+   },
+   "sbp_ge140": {
+    "pct": 33.74,
+    "lo": 29.36,
+    "hi": 38.12,
+    "se_pp": 2.13,
+    "df": 25,
+    "n_num": 584,
+    "n_den": 1499
+   },
+   "on_bptx": {
+    "pct": 59.15,
+    "lo": 55.73,
+    "hi": 62.58,
+    "se_pp": 1.66,
+    "df": 25,
+    "n_num": 885,
+    "n_den": 1499
+   },
+   "on_statin_or_cholmed": {
+    "pct": 43.44,
+    "lo": 38.03,
+    "hi": 48.84,
+    "se_pp": 2.62,
+    "df": 25,
+    "n_num": 641,
+    "n_den": 1499
+   },
+   "female": {
+    "pct": 47.43,
+    "lo": 43.39,
+    "hi": 51.46,
+    "se_pp": 1.96,
+    "df": 25,
+    "n_num": 686,
+    "n_den": 1499
+   },
+   "bmi_ge35": {
+    "pct": 29.25,
+    "lo": 25.68,
+    "hi": 32.82,
+    "se_pp": 1.73,
+    "df": 25,
+    "n_num": 428,
+    "n_den": 1499
+   },
+   "diabetes": {
+    "pct": 38.66,
+    "lo": 35.29,
+    "hi": 42.04,
+    "se_pp": 1.64,
+    "df": 25,
+    "n_num": 686,
+    "n_den": 1499
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 46.97,
+    "lo": 43.42,
+    "hi": 50.52,
+    "se_pp": 1.72,
+    "df": 25,
+    "n_num": 787,
+    "n_den": 1499
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 9.37,
+    "lo": 6.32,
+    "hi": 12.42,
+    "se_pp": 1.48,
+    "df": 25,
+    "n_num": 122,
+    "n_den": 1499
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 6.01,
+    "lo": 3.47,
+    "hi": 8.55,
+    "se_pp": 1.23,
+    "df": 25,
+    "n_num": 59,
+    "n_den": 1499
+   }
+  },
+  "broad_diabetics_incl_cvd": {
+   "total": {
+    "M": 26.83,
+    "lo_M": 24.15,
+    "hi_M": 29.5,
+    "n": 1227,
+    "df": 25
+   },
+   "share": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 1227,
+    "n_den": 1227
+   }
+  },
+  "broad_hf_history": {
+   "total": {
+    "M": 2.44,
+    "lo_M": 1.72,
+    "hi_M": 3.16,
+    "n": 119,
+    "df": 25
+   },
+   "share": {
+    "pct": 9.09,
+    "lo": 6.37,
+    "hi": 11.81,
+    "se_pp": 1.32,
+    "df": 25,
+    "n_num": 119,
+    "n_den": 1227
+   }
+  },
+  "broad_any_cvd_history": {
+   "total": {
+    "M": 7.05,
+    "lo_M": 5.64,
+    "hi_M": 8.45,
+    "n": 301,
+    "df": 25
+   },
+   "share": {
+    "pct": 26.27,
+    "lo": 20.79,
+    "hi": 31.75,
+    "se_pp": 2.66,
+    "df": 25,
+    "n_num": 301,
+    "n_den": 1227
+   }
+  },
+  "broad_gate_mechanical_outofscope": {
+   "total": {
+    "M": 20.32,
+    "lo_M": 17.96,
+    "hi_M": 22.68,
+    "n": 968,
+    "df": 25
+   },
+   "share": {
+    "pct": 75.75,
+    "lo": 70.79,
+    "hi": 80.72,
+    "se_pp": 2.41,
+    "df": 25,
+    "n_num": 968,
+    "n_den": 1227
+   }
+  },
+  "dm_frame": {
+   "total": {
+    "M": 30.92,
+    "lo_M": 27.97,
+    "hi_M": 33.86,
+    "n": 1546,
+    "df": 25
+   },
+   "share": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 1546,
+    "n_den": 1546
+   }
+  },
+  "dm_applicable_share_of_frame": {
+   "pct": 63.97,
+   "lo": 58.79,
+   "hi": 69.16,
+   "se_pp": 2.52,
+   "df": 25,
+   "n_num": 926,
+   "n_den": 1546
+  },
+  "staging_30_79_cohort": {
+   "denominator": {
+    "M": 140.94,
+    "lo_M": 128.84,
+    "hi_M": 153.05,
+    "n": 4764,
+    "df": 25
+   },
+   "n": 4764,
+   "stage0": {
+    "pct": 9.41,
+    "lo": 7.77,
+    "hi": 11.06,
+    "se_pp": 0.8,
+    "df": 25,
+    "n_num": 334,
+    "n_den": 4764
+   },
+   "stage1": {
+    "pct": 21.22,
+    "lo": 19.38,
+    "hi": 23.05,
+    "se_pp": 0.89,
+    "df": 25,
+    "n_num": 893,
+    "n_den": 4764
+   },
+   "stage2": {
+    "pct": 64.2,
+    "lo": 62.19,
+    "hi": 66.22,
+    "se_pp": 0.98,
+    "df": 25,
+    "n_num": 3167,
+    "n_den": 4764
+   },
+   "stage3": {
+    "pct": 5.17,
+    "lo": 4.42,
+    "hi": 5.91,
+    "se_pp": 0.36,
+    "df": 25,
+    "n_num": 370,
+    "n_den": 4764
+   },
+   "stage4": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 25,
+    "n_num": 0,
+    "n_den": 4764
+   },
+   "stage2plus": {
+    "pct": 69.37,
+    "lo": 67.39,
+    "hi": 71.35,
+    "se_pp": 0.96,
+    "df": 25,
+    "n_num": 3537,
+    "n_den": 4764
+   },
+   "stage2_3": {
+    "pct": 69.37,
+    "lo": 67.39,
+    "hi": 71.35,
+    "se_pp": 0.96,
+    "df": 25,
+    "n_num": 3537,
+    "n_den": 4764
+   },
+   "gate_share_in_stage2_3": {
+    "pct": 32.25,
+    "lo": 29.23,
+    "hi": 35.27,
+    "se_pp": 1.47,
+    "df": 25,
+    "n_num": 1380,
+    "n_den": 3537
+   },
+   "stage2_3_share_of_gate": {
+    "pct": 91.59,
+    "lo": 88.79,
+    "hi": 94.38,
+    "se_pp": 1.36,
+    "df": 25,
+    "n_num": 1380,
+    "n_den": 1449
+   }
+  },
+  "staging_adults20plus": {
+   "denominator": {
+    "M": 200.59,
+    "lo_M": 183.21,
+    "hi_M": 217.97,
+    "n": 6795,
+    "df": 25
+   },
+   "n": 6795,
+   "stage0": {
+    "pct": 12.06,
+    "lo": 10.09,
+    "hi": 14.04,
+    "se_pp": 0.96,
+    "df": 25,
+    "n_num": 600,
+    "n_den": 6795
+   },
+   "stage1": {
+    "pct": 20.77,
+    "lo": 19.35,
+    "hi": 22.18,
+    "se_pp": 0.69,
+    "df": 25,
+    "n_num": 1255,
+    "n_den": 6795
+   },
+   "stage2": {
+    "pct": 51.94,
+    "lo": 49.31,
+    "hi": 54.58,
+    "se_pp": 1.28,
+    "df": 25,
+    "n_num": 3555,
+    "n_den": 6795
+   },
+   "stage3": {
+    "pct": 5.75,
+    "lo": 5.08,
+    "hi": 6.41,
+    "se_pp": 0.32,
+    "df": 25,
+    "n_num": 590,
+    "n_den": 6795
+   },
+   "stage4": {
+    "pct": 9.48,
+    "lo": 7.87,
+    "hi": 11.09,
+    "se_pp": 0.78,
+    "df": 25,
+    "n_num": 795,
+    "n_den": 6795
+   },
+   "stage2plus": {
+    "pct": 67.17,
+    "lo": 64.69,
+    "hi": 69.65,
+    "se_pp": 1.2,
+    "df": 25,
+    "n_num": 4940,
+    "n_den": 6795
+   },
+   "stage2_3": {
+    "pct": 57.69,
+    "lo": 54.83,
+    "hi": 60.55,
+    "se_pp": 1.39,
+    "df": 25,
+    "n_num": 4145,
+    "n_den": 6795
+   }
+  },
+  "gate_census_adults20plus": {
+   "denominator": {
+    "M": 200.59,
+    "lo_M": 183.21,
+    "hi_M": 217.97,
+    "n": 6795,
+    "df": 25
+   },
+   "stage2plus_annual_egfr_uacr": {
+    "total": {
+     "M": 134.73,
+     "lo_M": 124.87,
+     "hi_M": 144.6,
+     "n": 4940,
+     "df": 25
+    },
+    "share": {
+     "pct": 67.17,
+     "lo": 64.69,
+     "hi": 69.65,
+     "se_pp": 1.2,
+     "df": 25,
+     "n_num": 4940,
+     "n_den": 6795
+    },
+    "age_auc": 0.74
+   },
+   "fib4_eligibility": {
+    "total": {
+     "M": 126.09,
+     "lo_M": 116.22,
+     "hi_M": 135.96,
+     "n": 4625,
+     "df": 25
+    },
+    "share": {
+     "pct": 62.86,
+     "lo": 60.45,
+     "hi": 65.27,
+     "se_pp": 1.17,
+     "df": 25,
+     "n_num": 4625,
+     "n_den": 6795
+    },
+    "age_auc": 0.7
+   },
+   "jaccard_stage2plus_fib4elig": 0.784,
+   "fib4_ge1p3_among_eligible": {
+    "pct": 28.79,
+    "lo": 25.92,
+    "hi": 31.67,
+    "se_pp": 1.4,
+    "df": 25,
+    "n_num": 1496,
+    "n_den": 4602
+   },
+   "fib4_agebanded_referral_eligible35plus": {
+    "pct": 20.02,
+    "lo": 17.79,
+    "hi": 22.25,
+    "se_pp": 1.08,
+    "df": 25,
+    "n_num": 873,
+    "n_den": 3974
+   },
+   "stage2plus_with_htn": {
+    "pct": 72.96,
+    "lo": 70.67,
+    "hi": 75.25,
+    "se_pp": 1.11,
+    "df": 25,
+    "n_num": 3788,
+    "n_den": 4940
+   },
+   "stage2plus_with_diabetes": {
+    "pct": 21.2,
+    "lo": 20.11,
+    "hi": 22.29,
+    "se_pp": 0.53,
+    "df": 25,
+    "n_num": 1302,
+    "n_den": 4940
+   },
+   "stage2plus_increment_beyond_dm_or_htn": {
+    "pct": 22.38,
+    "lo": 20.37,
+    "hi": 24.4,
+    "se_pp": 0.98,
+    "df": 25,
+    "n_num": 882,
+    "n_den": 4940
+   }
+  },
+  "tg_threshold": {
+   "stage2crit_tg135": {
+    "pct": 69.17,
+    "lo": 66.89,
+    "hi": 71.46,
+    "se_pp": 1.11,
+    "df": 25,
+    "n_num": 5021,
+    "n_den": 6795
+   },
+   "stage2crit_tg150": {
+    "pct": 66.32,
+    "lo": 63.79,
+    "hi": 68.85,
+    "se_pp": 1.23,
+    "df": 25,
+    "n_num": 4881,
+    "n_den": 6795
+   },
+   "reclassified_down": {
+    "total": {
+     "M": 5.73,
+     "lo_M": 4.4,
+     "hi_M": 7.06,
+     "n": 140,
+     "df": 25
+    },
+    "share": {
+     "pct": 2.86,
+     "lo": 2.26,
+     "hi": 3.45,
+     "se_pp": 0.29,
+     "df": 25,
+     "n_num": 140,
+     "n_den": 6795
+    }
+   }
+  }
+ },
+ "modern_2021_2023": {
+  "tag": "L",
+  "statin_src": "cholmed_proxy",
+  "design_df": 15,
+  "cohort_all": {
+   "total": {
+    "M": 152.03,
+    "lo_M": 131.77,
+    "hi_M": 172.28,
+    "n": 3861,
+    "df": 15
+   },
+   "share": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 3861,
+    "n_den": 3861
+   }
+  },
+  "gate_all_adults": {
+   "total": {
+    "M": 37.67,
+    "lo_M": 33.12,
+    "hi_M": 42.21,
+    "n": 1327,
+    "df": 15
+   },
+   "share": {
+    "pct": 24.78,
+    "lo": 22.36,
+    "hi": 27.19,
+    "se_pp": 1.13,
+    "df": 15,
+    "n_num": 1327,
+    "n_den": 3861
+   }
+  },
+  "gate_band_all": {
+   "total": {
+    "M": 21.54,
+    "lo_M": 18.9,
+    "hi_M": 24.18,
+    "n": 742,
+    "df": 15
+   },
+   "share": {
+    "pct": 14.17,
+    "lo": 12.39,
+    "hi": 15.95,
+    "se_pp": 0.83,
+    "df": 15,
+    "n_num": 742,
+    "n_den": 3861
+   }
+  },
+  "diabetics_applicable": {
+   "total": {
+    "M": 20.56,
+    "lo_M": 18.0,
+    "hi_M": 23.12,
+    "n": 607,
+    "df": 15
+   },
+   "share": {
+    "pct": 13.53,
+    "lo": 11.99,
+    "hi": 15.06,
+    "se_pp": 0.72,
+    "df": 15,
+    "n_num": 607,
+    "n_den": 3861
+   }
+  },
+  "dm_gate_ge5": {
+   "total": {
+    "M": 14.22,
+    "lo_M": 12.45,
+    "hi_M": 15.99,
+    "n": 472,
+    "df": 15
+   },
+   "share": {
+    "pct": 69.14,
+    "lo": 65.35,
+    "hi": 72.93,
+    "se_pp": 1.78,
+    "df": 15,
+    "n_num": 472,
+    "n_den": 607
+   }
+  },
+  "dm_band_5_10": {
+   "total": {
+    "M": 6.24,
+    "lo_M": 5.19,
+    "hi_M": 7.3,
+    "n": 187,
+    "df": 15
+   },
+   "share": {
+    "pct": 30.35,
+    "lo": 26.05,
+    "hi": 34.65,
+    "se_pp": 2.02,
+    "df": 15,
+    "n_num": 187,
+    "n_den": 607
+   }
+  },
+  "dm_ge10": {
+   "total": {
+    "M": 7.98,
+    "lo_M": 6.73,
+    "hi_M": 9.22,
+    "n": 285,
+    "df": 15
+   },
+   "share": {
+    "pct": 38.79,
+    "lo": 35.19,
+    "hi": 42.38,
+    "se_pp": 1.69,
+    "df": 15,
+    "n_num": 285,
+    "n_den": 607
+   }
+  },
+  "dm_below_lt5_deflagged_vs2026": {
+   "total": {
+    "M": 6.35,
+    "lo_M": 5.12,
+    "hi_M": 7.57,
+    "n": 135,
+    "df": 15
+   },
+   "share": {
+    "pct": 30.86,
+    "lo": 27.07,
+    "hi": 34.65,
+    "se_pp": 1.78,
+    "df": 15,
+    "n_num": 135,
+    "n_den": 607
+   }
+  },
+  "dm_3_5": {
+   "total": {
+    "M": 2.78,
+    "lo_M": 1.96,
+    "hi_M": 3.59,
+    "n": 68,
+    "df": 15
+   },
+   "share": {
+    "pct": 13.5,
+    "lo": 9.94,
+    "hi": 17.07,
+    "se_pp": 1.67,
+    "df": 15,
+    "n_num": 68,
+    "n_den": 607
+   }
+  },
+  "dm_lt3": {
+   "total": {
+    "M": 3.57,
+    "lo_M": 2.5,
+    "hi_M": 4.64,
+    "n": 67,
+    "df": 15
+   },
+   "share": {
+    "pct": 17.36,
+    "lo": 13.02,
+    "hi": 21.69,
+    "se_pp": 2.03,
+    "df": 15,
+    "n_num": 67,
+    "n_den": 607
+   }
+  },
+  "dmdx_gate_ge5": {
+   "total": {
+    "M": 12.28,
+    "lo_M": 10.7,
+    "hi_M": 13.86,
+    "n": 411,
+    "df": 15
+   },
+   "share": {
+    "pct": 70.94,
+    "lo": 66.18,
+    "hi": 75.7,
+    "se_pp": 2.23,
+    "df": 15,
+    "n_num": 411,
+    "n_den": 518
+   }
+  },
+  "dm_share_of_all_gate": {
+   "pct": 37.74,
+   "lo": 32.62,
+   "hi": 42.87,
+   "se_pp": 2.41,
+   "df": 15,
+   "n_num": 472,
+   "n_den": 1327
+  },
+  "dm_mean_hf": {
+   "mean": 9.6,
+   "lo": 9.06,
+   "hi": 10.13,
+   "n": 607
+  },
+  "gate_dm_mean_hf": {
+   "mean": 12.58,
+   "lo": 11.87,
+   "hi": 13.29,
+   "n": 472
+  },
+  "below_dm_mean_hf": {
+   "mean": 2.91,
+   "lo": 2.65,
+   "hi": 3.17,
+   "n": 135
+  },
+  "age_dm": {
+   "mean": {
+    "mean": 57.37,
+    "lo": 56.48,
+    "hi": 58.25,
+    "n": 607
+   },
+   "age30_49": {
+    "pct": 26.15,
+    "lo": 22.97,
+    "hi": 29.33,
+    "se_pp": 1.49,
+    "df": 15,
+    "n_num": 107,
+    "n_den": 607
+   },
+   "age50_59": {
+    "pct": 28.82,
+    "lo": 25.15,
+    "hi": 32.49,
+    "se_pp": 1.72,
+    "df": 15,
+    "n_num": 147,
+    "n_den": 607
+   },
+   "age60_69": {
+    "pct": 26.92,
+    "lo": 23.09,
+    "hi": 30.75,
+    "se_pp": 1.8,
+    "df": 15,
+    "n_num": 207,
+    "n_den": 607
+   },
+   "age70_79": {
+    "pct": 18.11,
+    "lo": 14.02,
+    "hi": 22.19,
+    "se_pp": 1.92,
+    "df": 15,
+    "n_num": 146,
+    "n_den": 607
+   }
+  },
+  "age_gate_dm": {
+   "mean": {
+    "mean": 62.77,
+    "lo": 61.83,
+    "hi": 63.72,
+    "n": 472
+   },
+   "age30_49": {
+    "pct": 8.98,
+    "lo": 4.45,
+    "hi": 13.51,
+    "se_pp": 2.12,
+    "df": 15,
+    "n_num": 22,
+    "n_den": 472
+   },
+   "age50_59": {
+    "pct": 26.98,
+    "lo": 21.14,
+    "hi": 32.82,
+    "se_pp": 2.74,
+    "df": 15,
+    "n_num": 102,
+    "n_den": 472
+   },
+   "age60_69": {
+    "pct": 37.85,
+    "lo": 33.15,
+    "hi": 42.54,
+    "se_pp": 2.2,
+    "df": 15,
+    "n_num": 202,
+    "n_den": 472
+   },
+   "age70_79": {
+    "pct": 26.19,
+    "lo": 20.6,
+    "hi": 31.79,
+    "se_pp": 2.62,
+    "df": 15,
+    "n_num": 146,
+    "n_den": 472
+   }
+  },
+  "age_band_dm": {
+   "mean": {
+    "mean": 57.38,
+    "lo": 56.3,
+    "hi": 58.46,
+    "n": 187
+   },
+   "age30_49": {
+    "pct": 18.46,
+    "lo": 10.84,
+    "hi": 26.09,
+    "se_pp": 3.58,
+    "df": 15,
+    "n_num": 19,
+    "n_den": 187
+   },
+   "age50_59": {
+    "pct": 38.56,
+    "lo": 29.91,
+    "hi": 47.21,
+    "se_pp": 4.06,
+    "df": 15,
+    "n_num": 66,
+    "n_den": 187
+   },
+   "age60_69": {
+    "pct": 38.0,
+    "lo": 32.36,
+    "hi": 43.65,
+    "se_pp": 2.65,
+    "df": 15,
+    "n_num": 89,
+    "n_den": 187
+   },
+   "age70_79": {
+    "pct": 4.98,
+    "lo": 1.98,
+    "hi": 7.97,
+    "se_pp": 1.4,
+    "df": 15,
+    "n_num": 13,
+    "n_den": 187
+   }
+  },
+  "age_below_dm": {
+   "mean": {
+    "mean": 45.26,
+    "lo": 43.63,
+    "hi": 46.9,
+    "n": 135
+   },
+   "age30_49": {
+    "pct": 64.61,
+    "lo": 56.24,
+    "hi": 72.99,
+    "se_pp": 3.93,
+    "df": 15,
+    "n_num": 85,
+    "n_den": 135
+   },
+   "age50_59": {
+    "pct": 32.95,
+    "lo": 23.77,
+    "hi": 42.12,
+    "se_pp": 4.31,
+    "df": 15,
+    "n_num": 45,
+    "n_den": 135
+   },
+   "age60_69": {
+    "pct": 2.44,
+    "lo": -0.22,
+    "hi": 5.1,
+    "se_pp": 1.25,
+    "df": 15,
+    "n_num": 5,
+    "n_den": 135
+   },
+   "age70_79": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 0,
+    "n_den": 135
+   }
+  },
+  "gate_share_dm_by_age": {
+   "30-49": {
+    "pct": 23.74,
+    "lo": 11.67,
+    "hi": 35.81,
+    "se_pp": 5.66,
+    "df": 15,
+    "n_num": 22,
+    "n_den": 107
+   },
+   "50-59": {
+    "pct": 64.72,
+    "lo": 56.02,
+    "hi": 73.43,
+    "se_pp": 4.08,
+    "df": 15,
+    "n_num": 102,
+    "n_den": 147
+   },
+   "60-69": {
+    "pct": 97.2,
+    "lo": 94.04,
+    "hi": 100.36,
+    "se_pp": 1.48,
+    "df": 15,
+    "n_num": 202,
+    "n_den": 207
+   },
+   "70-79": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 146,
+    "n_den": 146
+   }
+  },
+  "gate_share_all_by_age": {
+   "30-49": {
+    "pct": 1.85,
+    "lo": 0.83,
+    "hi": 2.86,
+    "se_pp": 0.48,
+    "df": 15,
+    "n_num": 24,
+    "n_den": 1422
+   },
+   "50-59": {
+    "pct": 14.92,
+    "lo": 10.98,
+    "hi": 18.87,
+    "se_pp": 1.85,
+    "df": 15,
+    "n_num": 129,
+    "n_den": 726
+   },
+   "60-69": {
+    "pct": 51.18,
+    "lo": 46.68,
+    "hi": 55.69,
+    "se_pp": 2.11,
+    "df": 15,
+    "n_num": 566,
+    "n_den": 1088
+   },
+   "70-79": {
+    "pct": 97.07,
+    "lo": 95.29,
+    "hi": 98.84,
+    "se_pp": 0.83,
+    "df": 15,
+    "n_num": 608,
+    "n_den": 625
+   }
+  },
+  "overlap_gate_dm": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 32.01,
+    "lo": 26.49,
+    "hi": 37.52,
+    "se_pp": 2.59,
+    "df": 15,
+    "n_num": 160,
+    "n_den": 472
+   },
+   "egfr_lt60": {
+    "pct": 13.95,
+    "lo": 9.92,
+    "hi": 17.97,
+    "se_pp": 1.89,
+    "df": 15,
+    "n_num": 75,
+    "n_den": 472
+   },
+   "uacr_ge30_measured": {
+    "pct": 25.59,
+    "lo": 21.47,
+    "hi": 29.71,
+    "se_pp": 1.93,
+    "df": 15,
+    "n_num": 119,
+    "n_den": 464
+   },
+   "ascvd_risk_ge5": {
+    "pct": 89.33,
+    "lo": 84.82,
+    "hi": 93.84,
+    "se_pp": 2.12,
+    "df": 15,
+    "n_num": 434,
+    "n_den": 472
+   },
+   "ascvd_risk_ge10": {
+    "pct": 42.57,
+    "lo": 37.96,
+    "hi": 47.19,
+    "se_pp": 2.16,
+    "df": 15,
+    "n_num": 216,
+    "n_den": 472
+   },
+   "sbp_ge140": {
+    "pct": 23.6,
+    "lo": 19.4,
+    "hi": 27.81,
+    "se_pp": 1.97,
+    "df": 15,
+    "n_num": 120,
+    "n_den": 472
+   },
+   "on_bptx": {
+    "pct": 64.7,
+    "lo": 58.94,
+    "hi": 70.45,
+    "se_pp": 2.7,
+    "df": 15,
+    "n_num": 309,
+    "n_den": 472
+   },
+   "on_statin_or_cholmed": {
+    "pct": 58.31,
+    "lo": 53.55,
+    "hi": 63.07,
+    "se_pp": 2.23,
+    "df": 15,
+    "n_num": 291,
+    "n_den": 472
+   },
+   "female": {
+    "pct": 44.18,
+    "lo": 38.33,
+    "hi": 50.02,
+    "se_pp": 2.74,
+    "df": 15,
+    "n_num": 234,
+    "n_den": 472
+   },
+   "bmi_ge35": {
+    "pct": 40.87,
+    "lo": 35.06,
+    "hi": 46.68,
+    "se_pp": 2.73,
+    "df": 15,
+    "n_num": 171,
+    "n_den": 472
+   },
+   "diabetes": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 472,
+    "n_den": 472
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 54.06,
+    "lo": 51.65,
+    "hi": 56.48,
+    "se_pp": 1.13,
+    "df": 15,
+    "n_num": 270,
+    "n_den": 472
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 9.35,
+    "lo": 5.16,
+    "hi": 13.55,
+    "se_pp": 1.97,
+    "df": 15,
+    "n_num": 32,
+    "n_den": 472
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 0,
+    "n_den": 472
+   }
+  },
+  "overlap_band_dm": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 21.06,
+    "lo": 14.16,
+    "hi": 27.96,
+    "se_pp": 3.24,
+    "df": 15,
+    "n_num": 36,
+    "n_den": 187
+   },
+   "egfr_lt60": {
+    "pct": 5.64,
+    "lo": 0.85,
+    "hi": 10.43,
+    "se_pp": 2.25,
+    "df": 15,
+    "n_num": 10,
+    "n_den": 187
+   },
+   "uacr_ge30_measured": {
+    "pct": 17.22,
+    "lo": 11.33,
+    "hi": 23.1,
+    "se_pp": 2.76,
+    "df": 15,
+    "n_num": 28,
+    "n_den": 185
+   },
+   "ascvd_risk_ge5": {
+    "pct": 76.71,
+    "lo": 67.66,
+    "hi": 85.76,
+    "se_pp": 4.25,
+    "df": 15,
+    "n_num": 151,
+    "n_den": 187
+   },
+   "ascvd_risk_ge10": {
+    "pct": 10.37,
+    "lo": 3.78,
+    "hi": 16.97,
+    "se_pp": 3.09,
+    "df": 15,
+    "n_num": 18,
+    "n_den": 187
+   },
+   "sbp_ge140": {
+    "pct": 13.13,
+    "lo": 6.5,
+    "hi": 19.76,
+    "se_pp": 3.11,
+    "df": 15,
+    "n_num": 25,
+    "n_den": 187
+   },
+   "on_bptx": {
+    "pct": 49.62,
+    "lo": 40.17,
+    "hi": 59.08,
+    "se_pp": 4.44,
+    "df": 15,
+    "n_num": 89,
+    "n_den": 187
+   },
+   "on_statin_or_cholmed": {
+    "pct": 53.8,
+    "lo": 46.55,
+    "hi": 61.05,
+    "se_pp": 3.4,
+    "df": 15,
+    "n_num": 107,
+    "n_den": 187
+   },
+   "female": {
+    "pct": 49.28,
+    "lo": 39.92,
+    "hi": 58.64,
+    "se_pp": 4.39,
+    "df": 15,
+    "n_num": 115,
+    "n_den": 187
+   },
+   "bmi_ge35": {
+    "pct": 34.08,
+    "lo": 25.06,
+    "hi": 43.1,
+    "se_pp": 4.23,
+    "df": 15,
+    "n_num": 53,
+    "n_den": 187
+   },
+   "diabetes": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 187,
+    "n_den": 187
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 27.14,
+    "lo": 22.71,
+    "hi": 31.58,
+    "se_pp": 2.08,
+    "df": 15,
+    "n_num": 48,
+    "n_den": 187
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 20.29,
+    "lo": 11.89,
+    "hi": 28.69,
+    "se_pp": 3.94,
+    "df": 15,
+    "n_num": 30,
+    "n_den": 187
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 0,
+    "n_den": 187
+   }
+  },
+  "overlap_below_dm": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 22.55,
+    "lo": 13.21,
+    "hi": 31.89,
+    "se_pp": 4.38,
+    "df": 15,
+    "n_num": 30,
+    "n_den": 135
+   },
+   "egfr_lt60": {
+    "pct": 1.84,
+    "lo": -1.19,
+    "hi": 4.88,
+    "se_pp": 1.42,
+    "df": 15,
+    "n_num": 2,
+    "n_den": 135
+   },
+   "uacr_ge30_measured": {
+    "pct": 21.46,
+    "lo": 12.93,
+    "hi": 29.99,
+    "se_pp": 4.0,
+    "df": 15,
+    "n_num": 29,
+    "n_den": 134
+   },
+   "ascvd_risk_ge5": {
+    "pct": 16.73,
+    "lo": 11.12,
+    "hi": 22.35,
+    "se_pp": 2.64,
+    "df": 15,
+    "n_num": 23,
+    "n_den": 135
+   },
+   "ascvd_risk_ge10": {
+    "pct": 0.91,
+    "lo": 0.15,
+    "hi": 1.66,
+    "se_pp": 0.36,
+    "df": 15,
+    "n_num": 2,
+    "n_den": 135
+   },
+   "sbp_ge140": {
+    "pct": 0.56,
+    "lo": -0.67,
+    "hi": 1.79,
+    "se_pp": 0.58,
+    "df": 15,
+    "n_num": 1,
+    "n_den": 135
+   },
+   "on_bptx": {
+    "pct": 19.83,
+    "lo": 7.94,
+    "hi": 31.72,
+    "se_pp": 5.58,
+    "df": 15,
+    "n_num": 29,
+    "n_den": 135
+   },
+   "on_statin_or_cholmed": {
+    "pct": 40.22,
+    "lo": 31.71,
+    "hi": 48.73,
+    "se_pp": 3.99,
+    "df": 15,
+    "n_num": 52,
+    "n_den": 135
+   },
+   "female": {
+    "pct": 56.1,
+    "lo": 44.26,
+    "hi": 67.94,
+    "se_pp": 5.56,
+    "df": 15,
+    "n_num": 84,
+    "n_den": 135
+   },
+   "bmi_ge35": {
+    "pct": 33.12,
+    "lo": 19.92,
+    "hi": 46.32,
+    "se_pp": 6.19,
+    "df": 15,
+    "n_num": 46,
+    "n_den": 135
+   },
+   "diabetes": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 135,
+    "n_den": 135
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 22.83,
+    "lo": 13.54,
+    "hi": 32.12,
+    "se_pp": 4.36,
+    "df": 15,
+    "n_num": 31,
+    "n_den": 135
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 62.79,
+    "lo": 55.27,
+    "hi": 70.3,
+    "se_pp": 3.53,
+    "df": 15,
+    "n_num": 85,
+    "n_den": 135
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 0,
+    "n_den": 135
+   }
+  },
+  "overlap_gate_all": {
+   "ckd_egfr60_or_uacr30": {
+    "pct": 26.76,
+    "lo": 23.0,
+    "hi": 30.52,
+    "se_pp": 1.77,
+    "df": 15,
+    "n_num": 361,
+    "n_den": 1327
+   },
+   "egfr_lt60": {
+    "pct": 14.1,
+    "lo": 11.12,
+    "hi": 17.08,
+    "se_pp": 1.4,
+    "df": 15,
+    "n_num": 199,
+    "n_den": 1327
+   },
+   "uacr_ge30_measured": {
+    "pct": 17.48,
+    "lo": 14.41,
+    "hi": 20.55,
+    "se_pp": 1.44,
+    "df": 15,
+    "n_num": 221,
+    "n_den": 1309
+   },
+   "ascvd_risk_ge5": {
+    "pct": 88.44,
+    "lo": 85.49,
+    "hi": 91.38,
+    "se_pp": 1.38,
+    "df": 15,
+    "n_num": 1199,
+    "n_den": 1327
+   },
+   "ascvd_risk_ge10": {
+    "pct": 31.86,
+    "lo": 28.53,
+    "hi": 35.2,
+    "se_pp": 1.56,
+    "df": 15,
+    "n_num": 439,
+    "n_den": 1327
+   },
+   "sbp_ge140": {
+    "pct": 28.09,
+    "lo": 24.31,
+    "hi": 31.88,
+    "se_pp": 1.77,
+    "df": 15,
+    "n_num": 381,
+    "n_den": 1327
+   },
+   "on_bptx": {
+    "pct": 56.65,
+    "lo": 53.6,
+    "hi": 59.69,
+    "se_pp": 1.43,
+    "df": 15,
+    "n_num": 748,
+    "n_den": 1327
+   },
+   "on_statin_or_cholmed": {
+    "pct": 47.77,
+    "lo": 45.18,
+    "hi": 50.36,
+    "se_pp": 1.22,
+    "df": 15,
+    "n_num": 646,
+    "n_den": 1327
+   },
+   "female": {
+    "pct": 47.06,
+    "lo": 44.31,
+    "hi": 49.82,
+    "se_pp": 1.29,
+    "df": 15,
+    "n_num": 659,
+    "n_den": 1327
+   },
+   "bmi_ge35": {
+    "pct": 27.89,
+    "lo": 24.27,
+    "hi": 31.51,
+    "se_pp": 1.7,
+    "df": 15,
+    "n_num": 336,
+    "n_den": 1327
+   },
+   "diabetes": {
+    "pct": 37.74,
+    "lo": 32.62,
+    "hi": 42.87,
+    "se_pp": 2.41,
+    "df": 15,
+    "n_num": 472,
+    "n_den": 1327
+   },
+   "proxy_ckd_or_ascvdrisk10": {
+    "pct": 44.74,
+    "lo": 40.93,
+    "hi": 48.55,
+    "se_pp": 1.79,
+    "df": 15,
+    "n_num": 609,
+    "n_den": 1327
+   },
+   "no_ckd_and_ascvdrisk_lt5": {
+    "pct": 9.63,
+    "lo": 6.54,
+    "hi": 12.71,
+    "se_pp": 1.45,
+    "df": 15,
+    "n_num": 107,
+    "n_den": 1327
+   },
+   "no_trigger_dm_ckd_sbp140_ascvd5": {
+    "pct": 5.27,
+    "lo": 3.34,
+    "hi": 7.19,
+    "se_pp": 0.9,
+    "df": 15,
+    "n_num": 65,
+    "n_den": 1327
+   }
+  },
+  "broad_diabetics_incl_cvd": {
+   "total": {
+    "M": 27.45,
+    "lo_M": 24.5,
+    "hi_M": 30.4,
+    "n": 837,
+    "df": 15
+   },
+   "share": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 837,
+    "n_den": 837
+   }
+  },
+  "broad_hf_history": {
+   "total": {
+    "M": 2.51,
+    "lo_M": 1.98,
+    "hi_M": 3.04,
+    "n": 88,
+    "df": 15
+   },
+   "share": {
+    "pct": 9.14,
+    "lo": 7.11,
+    "hi": 11.16,
+    "se_pp": 0.95,
+    "df": 15,
+    "n_num": 88,
+    "n_den": 837
+   }
+  },
+  "broad_any_cvd_history": {
+   "total": {
+    "M": 6.89,
+    "lo_M": 5.94,
+    "hi_M": 7.84,
+    "n": 230,
+    "df": 15
+   },
+   "share": {
+    "pct": 25.09,
+    "lo": 22.09,
+    "hi": 28.1,
+    "se_pp": 1.41,
+    "df": 15,
+    "n_num": 230,
+    "n_den": 837
+   }
+  },
+  "broad_gate_mechanical_outofscope": {
+   "total": {
+    "M": 20.66,
+    "lo_M": 18.55,
+    "hi_M": 22.77,
+    "n": 694,
+    "df": 15
+   },
+   "share": {
+    "pct": 75.25,
+    "lo": 72.13,
+    "hi": 78.37,
+    "se_pp": 1.46,
+    "df": 15,
+    "n_num": 694,
+    "n_den": 837
+   }
+  },
+  "dm_frame": {
+   "total": {
+    "M": 31.7,
+    "lo_M": 28.08,
+    "hi_M": 35.33,
+    "n": 1167,
+    "df": 15
+   },
+   "share": {
+    "pct": 100.0,
+    "lo": 100.0,
+    "hi": 100.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 1167,
+    "n_den": 1167
+   }
+  },
+  "dm_applicable_share_of_frame": {
+   "pct": 64.86,
+   "lo": 61.38,
+   "hi": 68.33,
+   "se_pp": 1.63,
+   "df": 15,
+   "n_num": 607,
+   "n_den": 1167
+  },
+  "staging_30_79_cohort": {
+   "denominator": {
+    "M": 147.71,
+    "lo_M": 127.77,
+    "hi_M": 167.65,
+    "n": 3749,
+    "df": 15
+   },
+   "n": 3749,
+   "stage0": {
+    "pct": 10.88,
+    "lo": 9.27,
+    "hi": 12.5,
+    "se_pp": 0.76,
+    "df": 15,
+    "n_num": 378,
+    "n_den": 3749
+   },
+   "stage1": {
+    "pct": 22.2,
+    "lo": 20.58,
+    "hi": 23.82,
+    "se_pp": 0.76,
+    "df": 15,
+    "n_num": 769,
+    "n_den": 3749
+   },
+   "stage2": {
+    "pct": 61.3,
+    "lo": 58.59,
+    "hi": 64.01,
+    "se_pp": 1.27,
+    "df": 15,
+    "n_num": 2299,
+    "n_den": 3749
+   },
+   "stage3": {
+    "pct": 5.62,
+    "lo": 4.66,
+    "hi": 6.58,
+    "se_pp": 0.45,
+    "df": 15,
+    "n_num": 303,
+    "n_den": 3749
+   },
+   "stage4": {
+    "pct": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "se_pp": 0.0,
+    "df": 15,
+    "n_num": 0,
+    "n_den": 3749
+   },
+   "stage2plus": {
+    "pct": 66.92,
+    "lo": 64.41,
+    "hi": 69.42,
+    "se_pp": 1.18,
+    "df": 15,
+    "n_num": 2602,
+    "n_den": 3749
+   },
+   "stage2_3": {
+    "pct": 66.92,
+    "lo": 64.41,
+    "hi": 69.42,
+    "se_pp": 1.18,
+    "df": 15,
+    "n_num": 2602,
+    "n_den": 3749
+   },
+   "gate_share_in_stage2_3": {
+    "pct": 33.3,
+    "lo": 30.32,
+    "hi": 36.28,
+    "se_pp": 1.4,
+    "df": 15,
+    "n_num": 1158,
+    "n_den": 2602
+   },
+   "stage2_3_share_of_gate": {
+    "pct": 91.17,
+    "lo": 88.77,
+    "hi": 93.58,
+    "se_pp": 1.13,
+    "df": 15,
+    "n_num": 1158,
+    "n_den": 1271
+   }
+  },
+  "staging_adults20plus": {
+   "denominator": {
+    "M": 203.66,
+    "lo_M": 178.5,
+    "hi_M": 228.82,
+    "n": 5020,
+    "df": 15
+   },
+   "n": 5020,
+   "stage0": {
+    "pct": 12.43,
+    "lo": 10.64,
+    "hi": 14.23,
+    "se_pp": 0.84,
+    "df": 15,
+    "n_num": 523,
+    "n_den": 5020
+   },
+   "stage1": {
+    "pct": 22.19,
+    "lo": 20.45,
+    "hi": 23.93,
+    "se_pp": 0.82,
+    "df": 15,
+    "n_num": 963,
+    "n_den": 5020
+   },
+   "stage2": {
+    "pct": 50.08,
+    "lo": 47.44,
+    "hi": 52.71,
+    "se_pp": 1.24,
+    "df": 15,
+    "n_num": 2483,
+    "n_den": 5020
+   },
+   "stage3": {
+    "pct": 6.29,
+    "lo": 5.16,
+    "hi": 7.41,
+    "se_pp": 0.53,
+    "df": 15,
+    "n_num": 441,
+    "n_den": 5020
+   },
+   "stage4": {
+    "pct": 9.01,
+    "lo": 7.88,
+    "hi": 10.14,
+    "se_pp": 0.53,
+    "df": 15,
+    "n_num": 610,
+    "n_den": 5020
+   },
+   "stage2plus": {
+    "pct": 65.37,
+    "lo": 62.68,
+    "hi": 68.06,
+    "se_pp": 1.26,
+    "df": 15,
+    "n_num": 3534,
+    "n_den": 5020
+   },
+   "stage2_3": {
+    "pct": 56.36,
+    "lo": 53.86,
+    "hi": 58.87,
+    "se_pp": 1.18,
+    "df": 15,
+    "n_num": 2924,
+    "n_den": 5020
+   }
+  },
+  "gate_census_adults20plus": {
+   "denominator": {
+    "M": 203.66,
+    "lo_M": 178.5,
+    "hi_M": 228.82,
+    "n": 5020,
+    "df": 15
+   },
+   "stage2plus_annual_egfr_uacr": {
+    "total": {
+     "M": 133.13,
+     "lo_M": 119.41,
+     "hi_M": 146.85,
+     "n": 3534,
+     "df": 15
+    },
+    "share": {
+     "pct": 65.37,
+     "lo": 62.68,
+     "hi": 68.06,
+     "se_pp": 1.26,
+     "df": 15,
+     "n_num": 3534,
+     "n_den": 5020
+    },
+    "age_auc": 0.74
+   },
+   "fib4_eligibility": {
+    "total": {
+     "M": 121.94,
+     "lo_M": 109.06,
+     "hi_M": 134.82,
+     "n": 3213,
+     "df": 15
+    },
+    "share": {
+     "pct": 59.87,
+     "lo": 55.92,
+     "hi": 63.83,
+     "se_pp": 1.86,
+     "df": 15,
+     "n_num": 3213,
+     "n_den": 5020
+    },
+    "age_auc": 0.688
+   },
+   "jaccard_stage2plus_fib4elig": 0.775,
+   "fib4_ge1p3_among_eligible": {
+    "pct": 28.95,
+    "lo": 25.89,
+    "hi": 32.0,
+    "se_pp": 1.43,
+    "df": 15,
+    "n_num": 1161,
+    "n_den": 3189
+   },
+   "fib4_agebanded_referral_eligible35plus": {
+    "pct": 18.94,
+    "lo": 16.93,
+    "hi": 20.96,
+    "se_pp": 0.94,
+    "df": 15,
+    "n_num": 593,
+    "n_den": 2847
+   },
+   "stage2plus_with_htn": {
+    "pct": 73.66,
+    "lo": 71.45,
+    "hi": 75.88,
+    "se_pp": 1.04,
+    "df": 15,
+    "n_num": 2731,
+    "n_den": 3534
+   },
+   "stage2plus_with_diabetes": {
+    "pct": 21.35,
+    "lo": 19.47,
+    "hi": 23.23,
+    "se_pp": 0.88,
+    "df": 15,
+    "n_num": 871,
+    "n_den": 3534
+   },
+   "stage2plus_increment_beyond_dm_or_htn": {
+    "pct": 20.79,
+    "lo": 18.97,
+    "hi": 22.62,
+    "se_pp": 0.86,
+    "df": 15,
+    "n_num": 606,
+    "n_den": 3534
+   }
+  },
+  "tg_threshold": {
+   "stage2crit_tg135": {
+    "pct": 66.45,
+    "lo": 63.69,
+    "hi": 69.2,
+    "se_pp": 1.29,
+    "df": 15,
+    "n_num": 3564,
+    "n_den": 5020
+   },
+   "stage2crit_tg150": {
+    "pct": 64.37,
+    "lo": 61.61,
+    "hi": 67.14,
+    "se_pp": 1.3,
+    "df": 15,
+    "n_num": 3468,
+    "n_den": 5020
+   },
+   "reclassified_down": {
+    "total": {
+     "M": 4.22,
+     "lo_M": 3.07,
+     "hi_M": 5.37,
+     "n": 96,
+     "df": 15
+    },
+    "share": {
+     "pct": 2.07,
+     "lo": 1.55,
+     "hi": 2.59,
+     "se_pp": 0.24,
+     "df": 15,
+     "n_num": 96,
+     "n_den": 5020
+    }
+   }
+  }
+ },
+ "era_transport_scenario": {
+  "assumption": "conditional exchangeability: era cell yields transport to modern age-decade x sex mix; unmeasured era forces net sign unknown; scenario only, never a modern yield estimate",
+  "gate_yield_standardized_to_modern_gate_mix_pct": {
+   "est": 39.9871,
+   "lo": 37.2584,
+   "hi": 42.7158,
+   "se": 1.3539
+  },
+  "band_yield_standardized_to_modern_band_mix_pct": {
+   "est": 30.7927,
+   "lo": 27.7487,
+   "hi": 33.8367,
+   "se": 1.5104
+  },
+  "composition_gate_positive": {
+   "era": {
+    "mean_age": {
+     "mean": 66.72,
+     "lo": 66.2,
+     "hi": 67.25,
+     "n": 2067
+    },
+    "diabetes": {
+     "pct": 29.84,
+     "lo": 27.12,
+     "hi": 32.57,
+     "se_pp": 1.35,
+     "df": 44,
+     "n_num": 651,
+     "n_den": 2067
+    },
+    "bmi_ge35": {
+     "pct": 20.21,
+     "lo": 17.5,
+     "hi": 22.93,
+     "se_pp": 1.35,
+     "df": 44,
+     "n_num": 366,
+     "n_den": 2067
+    },
+    "mean_sbp": {
+     "mean": 141.08,
+     "lo": 139.71,
+     "hi": 142.45,
+     "n": 2067
+    },
+    "flag_share": {
+     "pct": 17.96,
+     "lo": 17.02,
+     "hi": 18.9,
+     "se_pp": 0.47,
+     "df": 44,
+     "n_num": 2067,
+     "n_den": 7307
+    }
+   },
+   "modern_2017_20": {
+    "mean_age": {
+     "mean": 66.53,
+     "lo": 65.87,
+     "hi": 67.18,
+     "n": 1499
+    },
+    "diabetes": {
+     "pct": 38.66,
+     "lo": 35.29,
+     "hi": 42.04,
+     "se_pp": 1.64,
+     "df": 25,
+     "n_num": 686,
+     "n_den": 1499
+    },
+    "bmi_ge35": {
+     "pct": 29.25,
+     "lo": 25.68,
+     "hi": 32.82,
+     "se_pp": 1.73,
+     "df": 25,
+     "n_num": 428,
+     "n_den": 1499
+    },
+    "mean_sbp": {
+     "mean": 132.58,
+     "lo": 130.95,
+     "hi": 134.21,
+     "n": 1499
+    },
+    "flag_share": {
+     "pct": 24.6,
+     "lo": 22.27,
+     "hi": 26.94,
+     "se_pp": 1.14,
+     "df": 25,
+     "n_num": 1499,
+     "n_den": 4874
+    }
+   }
+  }
+ },
+ "kill_triggers": {
+  "K_B_worse_at_125_and_no_better_250": {
+   "yield_diff_125": {
+    "pct": -2.28,
+    "lo": -4.19,
+    "hi": -0.37,
+    "se_pp": 0.95,
+    "df": 44,
+    "est1": 41.22,
+    "est2": 43.5
+   },
+   "sens_diff_250": {
+    "pct": 2.03,
+    "lo": -2.14,
+    "hi": 6.21,
+    "se_pp": 2.07,
+    "df": 44,
+    "est1": 66.02,
+    "est2": 63.99
+   },
+   "triggered": false
+  },
+  "K_C_stage23_band_yield_lt15": {
+   "band_yield": {
+    "pct": 31.0,
+    "lo": 27.72,
+    "hi": 34.28,
+    "se_pp": 1.63,
+    "df": 44,
+    "n_num": 287,
+    "n_den": 1009
+   },
+   "triggered": false
+  }
+ }
+}
