@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 116 records (16 Settled, 100 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 117 records (16 Settled, 101 Preliminary)](README.md)
 
-Version v0.60.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.61.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-116 research records by Tanmay Patil (16 Settled, 100 Preliminary; Settled is not peer review), made with
+117 records by Tanmay Patil (16 Settled, 101 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 100 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 101 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 100 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 101 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -583,7 +583,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 100 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 101 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -595,7 +595,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 100 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 101 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -730,3 +730,5 @@ public datasets and registries, not clinical guidance.
 - [`wuenic-mcv-dropout`](wuenic-mcv-dropout/) (Preliminary): Preliminary. MCV2>MCV1 in 212/1,771 country-years (12.0%, 6.0% of births), 27.6% where MCV2 scheduled age 6+. Artifact, not coverage error; Peck/Yilmaz own mechanism. Independent rerun exact.
 
 - [paq-domain-format-splice](paq-domain-format-splice/) — Preliminary. NHANES adult activity changed construct Aug 2021–Aug 2023 (GPAQ work+transport+leisure, typical week, ≥10-min bouts → leisure-only NHIS-style frequency×minutes, no bout rule). Meeting ≥150 moderate-equivalent min/week, adults ≥18, interview-weighted: all-domain 2017–18 67.39% (n=5,804) → leisure-only new-format 2021–23 54.75% (n=8,031) is a naive −12.64pp splice, while leisure-restricted both eras 38.11% (n=5,846) → 54.75% is +16.64pp and format-inconsistent; neither contrast estimates true behaviour change — the trend sign is construct-chosen. Search-derived census of papers pooling across the break: 21 codable, 16 classifiable, naive 7/16 = 43.8% of classifiable (33.3% of codable), harmonised 7, acknowledged-only 2, unstated 5 (unstated ≠ misuse); original 16 second-coded 15/16 agreement. Independent fresh-CDC rerun exact pre-2021, headline under missing-excluded handling; reproduce FULL. Attacker 20/30 conditional. No first/priority claim; Whitfield/NHIS/Kaggle prior art credited.
+
+- [arthritis-type-code-swap](arthritis-type-code-swap/) — Preliminary. NHANES arthritis type reversed codes in 2011 (pre-2011 1=RA/2=OA; 2011+ 1=OA/2=RA, order flip and longer OA label bundled). Naive code-1 adult share 3.85% (2009–10) → 11.34% (2011–12) is manufactured; harmonised RA flat 3.85% → 3.62%; harmonised OA age-adjusted 9.26% → 12.03% as don't-know falls 8.40% → 5.90%, so OA change is bounded +0.27 to +2.77pp, not a point trend. Census of 32 codable papers pooling across 2011: stated definitions naive 15, harmonised 1, acknowledged-only 2, unstated 14 — 15/16 classifiable (93.8%) naive as stated in a variable-naming-enriched frame, not misuse prevalence, unstated ≠ misuse. Signature audit of the 15 naive-stated papers: 1 proven implemented swap (exact count match), 5 lean swap including one 3-paper duplicate cohort, 5 strong correct, 2 lean correct, 2 indeterminate — implemented range 1–6/15 papers, correct majority, harm minority but real. Dual-coding 32/32 (blind imperfect, disclosed); fresh-download rerun MATCH headline cells. Attacker 22/30 with evidenced flips. No discovery claim; CDC footnote/Foster/Fu prior art credited.

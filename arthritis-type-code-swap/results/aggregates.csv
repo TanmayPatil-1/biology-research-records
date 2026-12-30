@@ -1,0 +1,1258 @@
+section,cycle,years,denominator,measure,estimate_pct,se_pp,n_denominator,n_numerator,note
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_RA,4.1082,0.3518,5925,346,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_OA,8.4634,0.6812,5925,531,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_PsA,,,5925,,no such response category this cycle
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_Other,3.474,0.4236,5925,219,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0145,0.0146,5925,1,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_DK,9.585,0.543,5925,658,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,4.1082,0.3518,5925,346,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,8.4634,0.6812,5925,531,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,4.1082,0.3518,5925,346,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,8.4634,0.6812,5925,531,
+pop_crude,E,2007-08,pop_adults20_MCQ160A_1or2,arthritis_any,25.6452,1.372,5925,1755,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,harmonised_RA,16.0193,1.1279,1755,346,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,harmonised_OA,33.0021,1.6208,1755,531,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,harmonised_PsA,,,1755,,no such response category this cycle
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,harmonised_Other,13.5465,1.2914,1755,219,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,harmonised_Refused,0.0566,0.0557,1755,1,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,harmonised_DK,37.3756,1.8026,1755,658,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,naive_RA_earlymap_code1,16.0193,1.1279,1755,346,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,naive_OA_earlymap_code2,33.0021,1.6208,1755,531,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,naive_OA_latemap_code1,16.0193,1.1279,1755,346,
+cond_inclDK,E,2007-08,cond_arthritis_inclDKref,naive_RA_latemap_code2,33.0021,1.6208,1755,531,
+cond_named,E,2007-08,cond_named_exclDKref,harmonised_RA,25.6031,1.3925,1096,346,
+cond_named,E,2007-08,cond_named_exclDKref,harmonised_OA,52.7461,2.0828,1096,531,
+cond_named,E,2007-08,cond_named_exclDKref,harmonised_PsA,,,1096,,no such response category this cycle
+cond_named,E,2007-08,cond_named_exclDKref,harmonised_Other,21.6509,2.1366,1096,219,
+cond_named,E,2007-08,cond_named_exclDKref,harmonised_Refused,0.0,0.0,1096,0,
+cond_named,E,2007-08,cond_named_exclDKref,harmonised_DK,0.0,0.0,1096,0,
+cond_named,E,2007-08,cond_named_exclDKref,naive_RA_earlymap_code1,25.6031,1.3925,1096,346,
+cond_named,E,2007-08,cond_named_exclDKref,naive_OA_earlymap_code2,52.7461,2.0828,1096,531,
+cond_named,E,2007-08,cond_named_exclDKref,naive_OA_latemap_code1,25.6031,1.3925,1096,346,
+cond_named,E,2007-08,cond_named_exclDKref,naive_RA_latemap_code2,52.7461,2.0828,1096,531,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,harmonised_RA,32.6782,1.6733,877,346,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,harmonised_OA,67.3218,1.6733,877,531,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,harmonised_PsA,,,877,,no such response category this cycle
+cond_RAOAonly,E,2007-08,cond_RAOA_only,harmonised_Other,0.0,0.0,877,0,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,harmonised_Refused,0.0,0.0,877,0,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,harmonised_DK,0.0,0.0,877,0,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,naive_RA_earlymap_code1,32.6782,1.6733,877,346,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,naive_OA_earlymap_code2,67.3218,1.6733,877,531,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,naive_OA_latemap_code1,32.6782,1.6733,877,346,
+cond_RAOAonly,E,2007-08,cond_RAOA_only,naive_RA_latemap_code2,67.3218,1.6733,877,531,
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_RA,4.2904,0.3533,5925,346,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_OA,9.4089,0.6266,5925,531,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_Other,3.593,0.4026,5925,219,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0183,0.0182,5925,1,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_DK,10.2692,0.4742,5925,658,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,4.2904,0.3533,5925,346,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,9.4089,0.6266,5925,531,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,4.2904,0.3533,5925,346,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,9.4089,0.6266,5925,531,direct std P-cycle 3-band
+pop_ageadj3,E,2007-08,pop_adults20_MCQ160A_1or2,arthritis_any,27.5798,1.1207,5925,1755,direct std P-cycle 3-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_RA,4.3081,0.3564,5925,346,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_OA,9.4772,0.6445,5925,531,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_Other,3.6183,0.4094,5925,219,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0174,0.0172,5925,1,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,harmonised_DK,10.3163,0.4804,5925,658,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,4.3081,0.3564,5925,346,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,9.4772,0.6445,5925,531,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,4.3081,0.3564,5925,346,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,9.4772,0.6445,5925,531,direct std P-cycle 5-band
+pop_ageadj5,E,2007-08,pop_adults20_MCQ160A_1or2,arthritis_any,27.7374,1.1591,5925,1755,direct std P-cycle 5-band
+pop_ageband,E,2007-08,pop_age20-39,harmonised_OA,1.3652,0.33,1908,29,
+pop_ageband,E,2007-08,pop_age20-39,harmonised_RA,1.0947,0.2466,1908,21,
+pop_ageband,E,2007-08,pop_age20-39,harmonised_DK,2.7009,0.4182,1908,50,
+pop_ageband,E,2007-08,pop_age20-39,harmonised_Other,2.065,0.4209,1908,34,
+pop_ageband,E,2007-08,pop_age20-39,arthritis_any,7.2258,0.5502,1908,134,
+pop_ageband,E,2007-08,pop_age40-59,harmonised_OA,7.5114,1.0562,1870,121,
+pop_ageband,E,2007-08,pop_age40-59,harmonised_RA,5.1807,0.5936,1870,120,
+pop_ageband,E,2007-08,pop_age40-59,harmonised_DK,10.2302,1.0953,1870,183,
+pop_ageband,E,2007-08,pop_age40-59,harmonised_Other,3.7476,0.7087,1870,75,
+pop_ageband,E,2007-08,pop_age40-59,arthritis_any,26.6699,2.3199,1870,499,
+pop_ageband,E,2007-08,pop_age60+,harmonised_OA,21.332,1.0754,2147,381,
+pop_ageband,E,2007-08,pop_age60+,harmonised_RA,7.1408,0.5723,2147,205,
+pop_ageband,E,2007-08,pop_age60+,harmonised_DK,19.4839,0.8647,2147,425,
+pop_ageband,E,2007-08,pop_age60+,harmonised_Other,5.267,0.6374,2147,110,
+pop_ageband,E,2007-08,pop_age60+,arthritis_any,53.2853,1.4766,2147,1122,
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,harmonised_RA,19.7151,,1755,346,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,harmonised_OA,30.2564,,1755,531,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,harmonised_Other,12.4786,,1755,219,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.057,,1755,1,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,harmonised_DK,37.4929,,1755,658,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,19.7151,,1755,346,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,30.2564,,1755,531,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,19.7151,,1755,346,unweighted; codebook-count replication
+unweighted_cond_inclDK,E,2007-08,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,30.2564,,1755,531,unweighted; codebook-count replication
+dk_allocation_OA,E,2007-08,pop_crude,OA_plus_0_of_DK,8.4634,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_ageadj3,OA_plus_0_of_DK,9.4089,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_crude,OA_plus_0.25_of_DK,10.8597,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_ageadj3,OA_plus_0.25_of_DK,11.9762,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_crude,OA_plus_0.5_of_DK,13.256,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_ageadj3,OA_plus_0.5_of_DK,14.5435,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_crude,OA_plus_prorata_named_of_DK,13.5192,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_ageadj3,OA_plus_prorata_named_of_DK,14.8255,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_crude,OA_plus_1_of_DK,18.0485,,5925,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,E,2007-08,pop_ageadj3,OA_plus_1_of_DK,19.6781,,5925,,"allocation bound/scenario, not an estimate"
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_RA,3.8451,0.2713,6201,316,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_OA,8.5753,0.5644,6201,514,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.215,0.0989,6201,8,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_Other,3.217,0.312,6201,226,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0741,0.0519,6201,5,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_DK,7.9386,0.4853,6201,605,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,3.8451,0.2713,6201,316,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,8.5753,0.5644,6201,514,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,3.8451,0.2713,6201,316,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,8.5753,0.5644,6201,514,
+pop_crude,F,2009-10,pop_adults20_MCQ160A_1or2,arthritis_any,23.865,0.8754,6201,1674,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,harmonised_RA,16.1117,1.0504,1674,316,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,harmonised_OA,35.9327,1.8918,1674,514,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,harmonised_PsA,0.9008,0.4,1674,8,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,harmonised_Other,13.4799,1.3137,1674,226,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,harmonised_Refused,0.3104,0.215,1674,5,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,harmonised_DK,33.2645,1.5565,1674,605,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,naive_RA_earlymap_code1,16.1117,1.0504,1674,316,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,naive_OA_earlymap_code2,35.9327,1.8918,1674,514,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,naive_OA_latemap_code1,16.1117,1.0504,1674,316,
+cond_inclDK,F,2009-10,cond_arthritis_inclDKref,naive_RA_latemap_code2,35.9327,1.8918,1674,514,
+cond_named,F,2009-10,cond_named_exclDKref,harmonised_RA,24.2555,1.5925,1064,316,
+cond_named,F,2009-10,cond_named_exclDKref,harmonised_OA,54.0951,2.5572,1064,514,
+cond_named,F,2009-10,cond_named_exclDKref,harmonised_PsA,1.3561,0.6038,1064,8,
+cond_named,F,2009-10,cond_named_exclDKref,harmonised_Other,20.2933,1.7729,1064,226,
+cond_named,F,2009-10,cond_named_exclDKref,harmonised_Refused,0.0,0.0,1064,0,
+cond_named,F,2009-10,cond_named_exclDKref,harmonised_DK,0.0,0.0,1064,0,
+cond_named,F,2009-10,cond_named_exclDKref,naive_RA_earlymap_code1,24.2555,1.5925,1064,316,
+cond_named,F,2009-10,cond_named_exclDKref,naive_OA_earlymap_code2,54.0951,2.5572,1064,514,
+cond_named,F,2009-10,cond_named_exclDKref,naive_OA_latemap_code1,24.2555,1.5925,1064,316,
+cond_named,F,2009-10,cond_named_exclDKref,naive_RA_latemap_code2,54.0951,2.5572,1064,514,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,harmonised_RA,30.9576,2.2968,830,316,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,harmonised_OA,69.0424,2.2968,830,514,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,harmonised_PsA,0.0,0.0,830,0,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,harmonised_Other,0.0,0.0,830,0,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,harmonised_Refused,0.0,0.0,830,0,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,harmonised_DK,0.0,0.0,830,0,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,naive_RA_earlymap_code1,30.9576,2.2968,830,316,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,naive_OA_earlymap_code2,69.0424,2.2968,830,514,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,naive_OA_latemap_code1,30.9576,2.2968,830,316,
+cond_RAOAonly,F,2009-10,cond_RAOA_only,naive_RA_latemap_code2,69.0424,2.2968,830,514,
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_RA,4.0695,0.2649,6201,316,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_OA,9.2592,0.5168,6201,514,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.2163,0.0986,6201,8,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_Other,3.3615,0.3058,6201,226,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0771,0.053,6201,5,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_DK,8.4041,0.4484,6201,605,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,4.0695,0.2649,6201,316,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,9.2592,0.5168,6201,514,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,4.0695,0.2649,6201,316,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,9.2592,0.5168,6201,514,direct std P-cycle 3-band
+pop_ageadj3,F,2009-10,pop_adults20_MCQ160A_1or2,arthritis_any,25.3876,0.5455,6201,1674,direct std P-cycle 3-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_RA,4.0931,0.2664,6201,316,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_OA,9.3423,0.5188,6201,514,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.2167,0.1006,6201,8,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_Other,3.3744,0.3147,6201,226,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0769,0.0524,6201,5,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,harmonised_DK,8.4475,0.4518,6201,605,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,4.0931,0.2664,6201,316,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,9.3423,0.5188,6201,514,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,4.0931,0.2664,6201,316,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,9.3423,0.5188,6201,514,direct std P-cycle 5-band
+pop_ageadj5,F,2009-10,pop_adults20_MCQ160A_1or2,arthritis_any,25.5509,0.5536,6201,1674,direct std P-cycle 5-band
+pop_ageband,F,2009-10,pop_age20-39,harmonised_OA,1.188,0.2285,2079,25,
+pop_ageband,F,2009-10,pop_age20-39,harmonised_RA,1.1497,0.1941,2079,29,
+pop_ageband,F,2009-10,pop_age20-39,harmonised_DK,2.2739,0.442,2079,45,
+pop_ageband,F,2009-10,pop_age20-39,harmonised_Other,1.306,0.3045,2079,27,
+pop_ageband,F,2009-10,pop_age20-39,arthritis_any,5.9498,0.697,2079,127,
+pop_ageband,F,2009-10,pop_age40-59,harmonised_OA,8.1792,0.7073,2055,138,
+pop_ageband,F,2009-10,pop_age40-59,harmonised_RA,3.9091,0.4244,2055,104,
+pop_ageband,F,2009-10,pop_age40-59,harmonised_DK,8.1241,0.6562,2055,187,
+pop_ageband,F,2009-10,pop_age40-59,harmonised_Other,3.3836,0.6692,2055,77,
+pop_ageband,F,2009-10,pop_age40-59,arthritis_any,24.0324,0.9468,2055,513,
+pop_ageband,F,2009-10,pop_age60+,harmonised_OA,20.2777,1.4909,2067,351,
+pop_ageband,F,2009-10,pop_age60+,harmonised_RA,7.7911,0.6055,2067,183,
+pop_ageband,F,2009-10,pop_age60+,harmonised_DK,16.1528,1.0701,2067,373,
+pop_ageband,F,2009-10,pop_age60+,harmonised_Other,5.8266,0.4836,2067,122,
+pop_ageband,F,2009-10,pop_age60+,arthritis_any,50.494,1.0932,2067,1034,
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,harmonised_RA,18.8769,,1674,316,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,harmonised_OA,30.7049,,1674,514,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,harmonised_PsA,0.4779,,1674,8,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,harmonised_Other,13.5006,,1674,226,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.2987,,1674,5,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,harmonised_DK,36.141,,1674,605,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,18.8769,,1674,316,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,30.7049,,1674,514,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,18.8769,,1674,316,unweighted; codebook-count replication
+unweighted_cond_inclDK,F,2009-10,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,30.7049,,1674,514,unweighted; codebook-count replication
+dk_allocation_OA,F,2009-10,pop_crude,OA_plus_0_of_DK,8.5753,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_ageadj3,OA_plus_0_of_DK,9.2592,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_crude,OA_plus_0.25_of_DK,10.56,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_ageadj3,OA_plus_0.25_of_DK,11.3602,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_crude,OA_plus_0.5_of_DK,12.5446,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_ageadj3,OA_plus_0.5_of_DK,13.4612,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_crude,OA_plus_prorata_named_of_DK,12.8697,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_ageadj3,OA_plus_prorata_named_of_DK,13.8054,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_crude,OA_plus_1_of_DK,16.5139,,6201,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,F,2009-10,pop_ageadj3,OA_plus_1_of_DK,17.6633,,6201,,"allocation bound/scenario, not an estimate"
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_OA,11.3448,0.7244,5550,576,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_RA,3.6238,0.3559,5550,249,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.447,0.127,5550,17,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_Other,1.9148,0.4785,5550,104,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0,0.0,5550,0,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_DK,5.6447,0.5265,5550,419,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,11.3448,0.7244,5550,576,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.6238,0.3559,5550,249,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,11.3448,0.7244,5550,576,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.6238,0.3559,5550,249,
+pop_crude,G,2011-12,pop_adults20_MCQ160A_1or2,arthritis_any,22.9752,1.3138,5550,1365,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,harmonised_OA,49.3786,2.2166,1365,576,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,harmonised_RA,15.7727,1.3025,1365,249,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,harmonised_PsA,1.9456,0.5342,1365,17,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,harmonised_Other,8.3342,1.7131,1365,104,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,harmonised_Refused,0.0,0.0,1365,0,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,harmonised_DK,24.5688,2.2807,1365,419,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,naive_RA_earlymap_code1,49.3786,2.2166,1365,576,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,naive_OA_earlymap_code2,15.7727,1.3025,1365,249,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,naive_OA_latemap_code1,49.3786,2.2166,1365,576,
+cond_inclDK,G,2011-12,cond_arthritis_inclDKref,naive_RA_latemap_code2,15.7727,1.3025,1365,249,
+cond_named,G,2011-12,cond_named_exclDKref,harmonised_OA,65.4618,2.443,946,576,
+cond_named,G,2011-12,cond_named_exclDKref,harmonised_RA,20.9101,1.698,946,249,
+cond_named,G,2011-12,cond_named_exclDKref,harmonised_PsA,2.5794,0.6746,946,17,
+cond_named,G,2011-12,cond_named_exclDKref,harmonised_Other,11.0487,2.2019,946,104,
+cond_named,G,2011-12,cond_named_exclDKref,harmonised_Refused,0.0,0.0,946,0,
+cond_named,G,2011-12,cond_named_exclDKref,harmonised_DK,0.0,0.0,946,0,
+cond_named,G,2011-12,cond_named_exclDKref,naive_RA_earlymap_code1,65.4618,2.443,946,576,
+cond_named,G,2011-12,cond_named_exclDKref,naive_OA_earlymap_code2,20.9101,1.698,946,249,
+cond_named,G,2011-12,cond_named_exclDKref,naive_OA_latemap_code1,65.4618,2.443,946,576,
+cond_named,G,2011-12,cond_named_exclDKref,naive_RA_latemap_code2,20.9101,1.698,946,249,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,harmonised_OA,75.7906,1.8841,825,576,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,harmonised_RA,24.2094,1.8841,825,249,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,harmonised_PsA,0.0,0.0,825,0,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,harmonised_Other,0.0,0.0,825,0,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,harmonised_Refused,0.0,0.0,825,0,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,harmonised_DK,0.0,0.0,825,0,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,naive_RA_earlymap_code1,75.7906,1.8841,825,576,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,naive_OA_earlymap_code2,24.2094,1.8841,825,249,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,naive_OA_latemap_code1,75.7906,1.8841,825,576,
+cond_RAOAonly,G,2011-12,cond_RAOA_only,naive_RA_latemap_code2,24.2094,1.8841,825,249,
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_OA,12.032,0.6261,5550,576,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_RA,3.6434,0.3382,5550,249,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.4162,0.1142,5550,17,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_Other,1.9072,0.4382,5550,104,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0,0.0,5550,0,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_DK,5.9042,0.5524,5550,419,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,12.032,0.6261,5550,576,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.6434,0.3382,5550,249,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,12.032,0.6261,5550,576,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.6434,0.3382,5550,249,direct std P-cycle 3-band
+pop_ageadj3,G,2011-12,pop_adults20_MCQ160A_1or2,arthritis_any,23.903,1.0185,5550,1365,direct std P-cycle 3-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_OA,12.0884,0.6329,5550,576,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_RA,3.6558,0.3424,5550,249,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.4135,0.114,5550,17,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_Other,1.913,0.4365,5550,104,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0,0.0,5550,0,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,harmonised_DK,5.9302,0.5426,5550,419,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,12.0884,0.6329,5550,576,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.6558,0.3424,5550,249,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,12.0884,0.6329,5550,576,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.6558,0.3424,5550,249,direct std P-cycle 5-band
+pop_ageadj5,G,2011-12,pop_adults20_MCQ160A_1or2,arthritis_any,24.0009,0.9878,5550,1365,direct std P-cycle 5-band
+pop_ageband,G,2011-12,pop_age20-39,harmonised_OA,2.4415,0.4885,1955,43,
+pop_ageband,G,2011-12,pop_age20-39,harmonised_RA,0.9467,0.3198,1955,14,
+pop_ageband,G,2011-12,pop_age20-39,harmonised_DK,1.1867,0.2061,1955,25,
+pop_ageband,G,2011-12,pop_age20-39,harmonised_Other,0.4307,0.1265,1955,12,
+pop_ageband,G,2011-12,pop_age20-39,arthritis_any,5.0302,0.8097,1955,95,
+pop_ageband,G,2011-12,pop_age40-59,harmonised_OA,9.6091,1.0428,1809,150,
+pop_ageband,G,2011-12,pop_age40-59,harmonised_RA,5.0399,0.5618,1809,97,
+pop_ageband,G,2011-12,pop_age40-59,harmonised_DK,5.6523,0.8479,1809,119,
+pop_ageband,G,2011-12,pop_age40-59,harmonised_Other,2.8912,1.0801,1809,43,
+pop_ageband,G,2011-12,pop_age40-59,arthritis_any,24.2145,2.1665,1809,417,
+pop_ageband,G,2011-12,pop_age60+,harmonised_OA,26.432,1.5685,1786,383,
+pop_ageband,G,2011-12,pop_age60+,harmonised_RA,5.3086,0.7207,1786,138,
+pop_ageband,G,2011-12,pop_age60+,harmonised_DK,11.909,1.3868,1786,275,
+pop_ageband,G,2011-12,pop_age60+,harmonised_Other,2.5673,0.6466,1786,49,
+pop_ageband,G,2011-12,pop_age60+,arthritis_any,46.4125,1.5473,1786,853,
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,harmonised_OA,42.1978,,1365,576,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,harmonised_RA,18.2418,,1365,249,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,harmonised_PsA,1.2454,,1365,17,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,harmonised_Other,7.619,,1365,104,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.0,,1365,0,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,harmonised_DK,30.696,,1365,419,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,42.1978,,1365,576,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,18.2418,,1365,249,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,42.1978,,1365,576,unweighted; codebook-count replication
+unweighted_cond_inclDK,G,2011-12,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,18.2418,,1365,249,unweighted; codebook-count replication
+dk_allocation_OA,G,2011-12,pop_crude,OA_plus_0_of_DK,11.3448,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_ageadj3,OA_plus_0_of_DK,12.032,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_crude,OA_plus_0.25_of_DK,12.756,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_ageadj3,OA_plus_0.25_of_DK,13.508,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_crude,OA_plus_0.5_of_DK,14.1672,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_ageadj3,OA_plus_0.5_of_DK,14.9841,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_crude,OA_plus_prorata_named_of_DK,15.04,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_ageadj3,OA_plus_prorata_named_of_DK,15.897,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_crude,OA_plus_1_of_DK,16.9896,,5550,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,G,2011-12,pop_ageadj3,OA_plus_1_of_DK,17.9362,,5550,,"allocation bound/scenario, not an estimate"
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_OA,14.446,0.6162,5756,694,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_RA,3.7837,0.3828,5756,254,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.3509,0.1223,5756,21,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_Other,2.4321,0.2516,5756,138,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0335,0.0324,5756,1,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_DK,5.4925,0.3425,5756,400,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,14.446,0.6162,5756,694,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.7837,0.3828,5756,254,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,14.446,0.6162,5756,694,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.7837,0.3828,5756,254,
+pop_crude,H,2013-14,pop_adults20_MCQ160A_1or2,arthritis_any,26.5387,0.679,5756,1508,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,harmonised_OA,54.4339,1.7219,1508,694,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,harmonised_RA,14.2573,1.3128,1508,254,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,harmonised_PsA,1.3224,0.4555,1508,21,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,harmonised_Other,9.1642,0.8885,1508,138,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,harmonised_Refused,0.1262,0.1225,1508,1,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,harmonised_DK,20.696,1.4347,1508,400,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,naive_RA_earlymap_code1,54.4339,1.7219,1508,694,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,naive_OA_earlymap_code2,14.2573,1.3128,1508,254,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,naive_OA_latemap_code1,54.4339,1.7219,1508,694,
+cond_inclDK,H,2013-14,cond_arthritis_inclDKref,naive_RA_latemap_code2,14.2573,1.3128,1508,254,
+cond_named,H,2013-14,cond_named_exclDKref,harmonised_OA,68.749,2.0165,1107,694,
+cond_named,H,2013-14,cond_named_exclDKref,harmonised_RA,18.0067,1.5969,1107,254,
+cond_named,H,2013-14,cond_named_exclDKref,harmonised_PsA,1.6701,0.5782,1107,21,
+cond_named,H,2013-14,cond_named_exclDKref,harmonised_Other,11.5742,1.0595,1107,138,
+cond_named,H,2013-14,cond_named_exclDKref,harmonised_Refused,0.0,0.0,1107,0,
+cond_named,H,2013-14,cond_named_exclDKref,harmonised_DK,0.0,0.0,1107,0,
+cond_named,H,2013-14,cond_named_exclDKref,naive_RA_earlymap_code1,68.749,2.0165,1107,694,
+cond_named,H,2013-14,cond_named_exclDKref,naive_OA_earlymap_code2,18.0067,1.5969,1107,254,
+cond_named,H,2013-14,cond_named_exclDKref,naive_OA_latemap_code1,68.749,2.0165,1107,694,
+cond_named,H,2013-14,cond_named_exclDKref,naive_RA_latemap_code2,18.0067,1.5969,1107,254,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,harmonised_OA,79.2444,1.8763,948,694,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,harmonised_RA,20.7556,1.8763,948,254,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,harmonised_PsA,0.0,0.0,948,0,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,harmonised_Other,0.0,0.0,948,0,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,harmonised_Refused,0.0,0.0,948,0,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,harmonised_DK,0.0,0.0,948,0,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,naive_RA_earlymap_code1,79.2444,1.8763,948,694,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,naive_OA_earlymap_code2,20.7556,1.8763,948,254,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,naive_OA_latemap_code1,79.2444,1.8763,948,694,
+cond_RAOAonly,H,2013-14,cond_RAOA_only,naive_RA_latemap_code2,20.7556,1.8763,948,254,
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_OA,15.0355,0.4635,5756,694,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_RA,3.8453,0.4109,5756,254,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.3558,0.1255,5756,21,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_Other,2.4532,0.2519,5756,138,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0309,0.0297,5756,1,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_DK,5.6753,0.3593,5756,400,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,15.0355,0.4635,5756,694,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.8453,0.4109,5756,254,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,15.0355,0.4635,5756,694,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.8453,0.4109,5756,254,direct std P-cycle 3-band
+pop_ageadj3,H,2013-14,pop_adults20_MCQ160A_1or2,arthritis_any,27.3961,0.6386,5756,1508,direct std P-cycle 3-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_OA,15.1025,0.4546,5756,694,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_RA,3.8817,0.4066,5756,254,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.3597,0.1259,5756,21,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_Other,2.4598,0.2491,5756,138,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0324,0.031,5756,1,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,harmonised_DK,5.7015,0.3583,5756,400,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,15.1025,0.4546,5756,694,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.8817,0.4066,5756,254,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,15.1025,0.4546,5756,694,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.8817,0.4066,5756,254,direct std P-cycle 5-band
+pop_ageadj5,H,2013-14,pop_adults20_MCQ160A_1or2,arthritis_any,27.5377,0.6085,5756,1508,direct std P-cycle 5-band
+pop_ageband,H,2013-14,pop_age20-39,harmonised_OA,2.7613,0.42,1953,48,
+pop_ageband,H,2013-14,pop_age20-39,harmonised_RA,1.1452,0.3303,1953,22,
+pop_ageband,H,2013-14,pop_age20-39,harmonised_DK,1.2429,0.3781,1953,27,
+pop_ageband,H,2013-14,pop_age20-39,harmonised_Other,1.0792,0.264,1953,22,
+pop_ageband,H,2013-14,pop_age20-39,arthritis_any,6.3889,0.5739,1953,123,
+pop_ageband,H,2013-14,pop_age40-59,harmonised_OA,13.1088,0.6864,1971,192,
+pop_ageband,H,2013-14,pop_age40-59,harmonised_RA,4.5094,0.508,1971,96,
+pop_ageband,H,2013-14,pop_age40-59,harmonised_DK,5.4589,0.6419,1971,118,
+pop_ageband,H,2013-14,pop_age40-59,harmonised_Other,2.9532,0.4988,1971,55,
+pop_ageband,H,2013-14,pop_age40-59,arthritis_any,26.5179,1.0625,1971,470,
+pop_ageband,H,2013-14,pop_age60+,harmonised_OA,32.1179,1.5288,1832,454,
+pop_ageband,H,2013-14,pop_age60+,harmonised_RA,6.3548,0.7249,1832,136,
+pop_ageband,H,2013-14,pop_age60+,harmonised_DK,11.2941,0.9463,1832,255,
+pop_ageband,H,2013-14,pop_age60+,harmonised_Other,3.5445,0.6306,1832,61,
+pop_ageband,H,2013-14,pop_age60+,arthritis_any,53.8568,1.7857,1832,915,
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,harmonised_OA,46.0212,,1508,694,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,harmonised_RA,16.8435,,1508,254,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,harmonised_PsA,1.3926,,1508,21,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,harmonised_Other,9.1512,,1508,138,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.0663,,1508,1,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,harmonised_DK,26.5252,,1508,400,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,46.0212,,1508,694,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,16.8435,,1508,254,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,46.0212,,1508,694,unweighted; codebook-count replication
+unweighted_cond_inclDK,H,2013-14,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,16.8435,,1508,254,unweighted; codebook-count replication
+dk_allocation_OA,H,2013-14,pop_crude,OA_plus_0_of_DK,14.446,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_ageadj3,OA_plus_0_of_DK,15.0355,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_crude,OA_plus_0.25_of_DK,15.8192,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_ageadj3,OA_plus_0.25_of_DK,16.4543,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_crude,OA_plus_0.5_of_DK,17.1923,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_ageadj3,OA_plus_0.5_of_DK,17.8732,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_crude,OA_plus_prorata_named_of_DK,18.2221,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_ageadj3,OA_plus_prorata_named_of_DK,18.9372,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_crude,OA_plus_1_of_DK,19.9385,,5756,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,H,2013-14,pop_ageadj3,OA_plus_1_of_DK,20.7108,,5756,,"allocation bound/scenario, not an estimate"
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_OA,12.9409,0.6333,5708,616,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_RA,3.8569,0.4036,5708,292,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.4068,0.1099,5708,18,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_Other,2.8669,0.3935,5708,142,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0,0.0,5708,0,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_DK,6.4944,0.4777,5708,402,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,12.9409,0.6333,5708,616,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.8569,0.4036,5708,292,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,12.9409,0.6333,5708,616,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.8569,0.4036,5708,292,
+pop_crude,I,2015-16,pop_adults20_MCQ160A_1or2,arthritis_any,26.5659,1.0094,5708,1470,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,harmonised_OA,48.7124,2.4284,1470,616,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,harmonised_RA,14.5183,1.3881,1470,292,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,harmonised_PsA,1.5314,0.3843,1470,18,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,harmonised_Other,10.7917,1.371,1470,142,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,harmonised_Refused,0.0,0.0,1470,0,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,harmonised_DK,24.4462,1.1511,1470,402,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,naive_RA_earlymap_code1,48.7124,2.4284,1470,616,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,naive_OA_earlymap_code2,14.5183,1.3881,1470,292,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,naive_OA_latemap_code1,48.7124,2.4284,1470,616,
+cond_inclDK,I,2015-16,cond_arthritis_inclDKref,naive_RA_latemap_code2,14.5183,1.3881,1470,292,
+cond_named,I,2015-16,cond_named_exclDKref,harmonised_OA,64.4738,2.7105,1068,616,
+cond_named,I,2015-16,cond_named_exclDKref,harmonised_RA,19.2158,1.8477,1068,292,
+cond_named,I,2015-16,cond_named_exclDKref,harmonised_PsA,2.0269,0.5225,1068,18,
+cond_named,I,2015-16,cond_named_exclDKref,harmonised_Other,14.2834,1.8688,1068,142,
+cond_named,I,2015-16,cond_named_exclDKref,harmonised_Refused,0.0,0.0,1068,0,
+cond_named,I,2015-16,cond_named_exclDKref,harmonised_DK,0.0,0.0,1068,0,
+cond_named,I,2015-16,cond_named_exclDKref,naive_RA_earlymap_code1,64.4738,2.7105,1068,616,
+cond_named,I,2015-16,cond_named_exclDKref,naive_OA_earlymap_code2,19.2158,1.8477,1068,292,
+cond_named,I,2015-16,cond_named_exclDKref,naive_OA_latemap_code1,64.4738,2.7105,1068,616,
+cond_named,I,2015-16,cond_named_exclDKref,naive_RA_latemap_code2,19.2158,1.8477,1068,292,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,harmonised_OA,77.0392,2.2599,908,616,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,harmonised_RA,22.9608,2.2599,908,292,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,harmonised_PsA,0.0,0.0,908,0,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,harmonised_Other,0.0,0.0,908,0,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,harmonised_Refused,0.0,0.0,908,0,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,harmonised_DK,0.0,0.0,908,0,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,naive_RA_earlymap_code1,77.0392,2.2599,908,616,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,naive_OA_earlymap_code2,22.9608,2.2599,908,292,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,naive_OA_latemap_code1,77.0392,2.2599,908,616,
+cond_RAOAonly,I,2015-16,cond_RAOA_only,naive_RA_latemap_code2,22.9608,2.2599,908,292,
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_OA,13.285,0.5962,5708,616,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_RA,3.9347,0.4026,5708,292,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.4061,0.1063,5708,18,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_Other,2.8707,0.3762,5708,142,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0,0.0,5708,0,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_DK,6.5977,0.3879,5708,402,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.285,0.5962,5708,616,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.9347,0.4026,5708,292,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.285,0.5962,5708,616,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.9347,0.4026,5708,292,direct std P-cycle 3-band
+pop_ageadj3,I,2015-16,pop_adults20_MCQ160A_1or2,arthritis_any,27.0942,0.6649,5708,1470,direct std P-cycle 3-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_OA,13.3251,0.6094,5708,616,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_RA,3.9335,0.3998,5708,292,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.4068,0.1059,5708,18,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_Other,2.8694,0.3791,5708,142,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0,0.0,5708,0,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,harmonised_DK,6.6131,0.3856,5708,402,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.3251,0.6094,5708,616,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,3.9335,0.3998,5708,292,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.3251,0.6094,5708,616,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,3.9335,0.3998,5708,292,direct std P-cycle 5-band
+pop_ageadj5,I,2015-16,pop_adults20_MCQ160A_1or2,arthritis_any,27.1479,0.6378,5708,1470,direct std P-cycle 5-band
+pop_ageband,I,2015-16,pop_age20-39,harmonised_OA,1.9945,0.3249,1950,33,
+pop_ageband,I,2015-16,pop_age20-39,harmonised_RA,1.1102,0.2428,1950,24,
+pop_ageband,I,2015-16,pop_age20-39,harmonised_DK,1.6199,0.3039,1950,34,
+pop_ageband,I,2015-16,pop_age20-39,harmonised_Other,1.0848,0.4241,1950,16,
+pop_ageband,I,2015-16,pop_age20-39,arthritis_any,5.8984,0.7979,1950,108,
+pop_ageband,I,2015-16,pop_age40-59,harmonised_OA,11.2326,1.0657,1862,183,
+pop_ageband,I,2015-16,pop_age40-59,harmonised_RA,3.6393,0.6462,1862,87,
+pop_ageband,I,2015-16,pop_age40-59,harmonised_DK,6.9637,0.8186,1862,108,
+pop_ageband,I,2015-16,pop_age40-59,harmonised_Other,3.8759,0.9116,1862,57,
+pop_ageband,I,2015-16,pop_age40-59,arthritis_any,26.3322,1.539,1862,444,
+pop_ageband,I,2015-16,pop_age60+,harmonised_OA,29.3197,1.6811,1896,400,
+pop_ageband,I,2015-16,pop_age60+,harmonised_RA,7.6958,0.8213,1896,181,
+pop_ageband,I,2015-16,pop_age60+,harmonised_DK,12.209,0.8138,1896,260,
+pop_ageband,I,2015-16,pop_age60+,harmonised_Other,3.8812,0.3702,1896,69,
+pop_ageband,I,2015-16,pop_age60+,arthritis_any,53.6502,1.3724,1896,918,
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,harmonised_OA,41.9048,,1470,616,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,harmonised_RA,19.8639,,1470,292,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,harmonised_PsA,1.2245,,1470,18,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,harmonised_Other,9.6599,,1470,142,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.0,,1470,0,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,harmonised_DK,27.3469,,1470,402,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,41.9048,,1470,616,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,19.8639,,1470,292,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,41.9048,,1470,616,unweighted; codebook-count replication
+unweighted_cond_inclDK,I,2015-16,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,19.8639,,1470,292,unweighted; codebook-count replication
+dk_allocation_OA,I,2015-16,pop_crude,OA_plus_0_of_DK,12.9409,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_ageadj3,OA_plus_0_of_DK,13.285,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_crude,OA_plus_0.25_of_DK,14.5645,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_ageadj3,OA_plus_0.25_of_DK,14.9344,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_crude,OA_plus_0.5_of_DK,16.1881,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_ageadj3,OA_plus_0.5_of_DK,16.5838,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_crude,OA_plus_prorata_named_of_DK,17.1281,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_ageadj3,OA_plus_prorata_named_of_DK,17.5388,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_crude,OA_plus_1_of_DK,19.4353,,5708,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,I,2015-16,pop_ageadj3,OA_plus_1_of_DK,19.8827,,5708,,"allocation bound/scenario, not an estimate"
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_OA,13.9813,0.9831,5552,711,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_RA,4.3226,0.484,5552,337,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.3637,0.1375,5552,26,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_Other,2.9457,0.4455,5552,175,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0484,0.0312,5552,3,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_DK,6.2848,0.581,5552,443,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.9813,0.9831,5552,711,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.3226,0.484,5552,337,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.9813,0.9831,5552,711,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.3226,0.484,5552,337,
+pop_crude,J,2017-18,pop_adults20_MCQ160A_1or2,arthritis_any,27.9464,1.4865,5552,1695,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,harmonised_OA,50.0288,2.389,1695,711,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,harmonised_RA,15.4674,1.3856,1695,337,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,harmonised_PsA,1.3014,0.4822,1695,26,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,harmonised_Other,10.5407,1.3256,1695,175,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,harmonised_Refused,0.1731,0.1093,1695,3,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,harmonised_DK,22.4887,2.1032,1695,443,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,naive_RA_earlymap_code1,50.0288,2.389,1695,711,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,naive_OA_earlymap_code2,15.4674,1.3856,1695,337,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,naive_OA_latemap_code1,50.0288,2.389,1695,711,
+cond_inclDK,J,2017-18,cond_arthritis_inclDKref,naive_RA_latemap_code2,15.4674,1.3856,1695,337,
+cond_named,J,2017-18,cond_named_exclDKref,harmonised_OA,64.6883,2.8349,1249,711,
+cond_named,J,2017-18,cond_named_exclDKref,harmonised_RA,19.9996,1.5231,1249,337,
+cond_named,J,2017-18,cond_named_exclDKref,harmonised_PsA,1.6827,0.6442,1249,26,
+cond_named,J,2017-18,cond_named_exclDKref,harmonised_Other,13.6293,1.6195,1249,175,
+cond_named,J,2017-18,cond_named_exclDKref,harmonised_Refused,0.0,0.0,1249,0,
+cond_named,J,2017-18,cond_named_exclDKref,harmonised_DK,0.0,0.0,1249,0,
+cond_named,J,2017-18,cond_named_exclDKref,naive_RA_earlymap_code1,64.6883,2.8349,1249,711,
+cond_named,J,2017-18,cond_named_exclDKref,naive_OA_earlymap_code2,19.9996,1.5231,1249,337,
+cond_named,J,2017-18,cond_named_exclDKref,naive_OA_latemap_code1,64.6883,2.8349,1249,711,
+cond_named,J,2017-18,cond_named_exclDKref,naive_RA_latemap_code2,19.9996,1.5231,1249,337,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,harmonised_OA,76.3843,2.0851,1048,711,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,harmonised_RA,23.6157,2.0851,1048,337,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,harmonised_PsA,0.0,0.0,1048,0,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,harmonised_Other,0.0,0.0,1048,0,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,harmonised_Refused,0.0,0.0,1048,0,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,harmonised_DK,0.0,0.0,1048,0,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,naive_RA_earlymap_code1,76.3843,2.0851,1048,711,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,naive_OA_earlymap_code2,23.6157,2.0851,1048,337,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,naive_OA_latemap_code1,76.3843,2.0851,1048,711,
+cond_RAOAonly,J,2017-18,cond_RAOA_only,naive_RA_latemap_code2,23.6157,2.0851,1048,337,
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_OA,14.0893,0.8232,5552,711,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_RA,4.3446,0.4509,5552,337,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.361,0.1367,5552,26,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_Other,2.955,0.4246,5552,175,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0487,0.0313,5552,3,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_DK,6.3302,0.5568,5552,443,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,14.0893,0.8232,5552,711,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.3446,0.4509,5552,337,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,14.0893,0.8232,5552,711,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.3446,0.4509,5552,337,direct std P-cycle 3-band
+pop_ageadj3,J,2017-18,pop_adults20_MCQ160A_1or2,arthritis_any,28.1288,1.0349,5552,1695,direct std P-cycle 3-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_OA,14.0632,0.833,5552,711,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_RA,4.3289,0.4441,5552,337,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.3571,0.1342,5552,26,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_Other,2.9567,0.4218,5552,175,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0487,0.0315,5552,3,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,harmonised_DK,6.315,0.5625,5552,443,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,14.0632,0.833,5552,711,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.3289,0.4441,5552,337,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,14.0632,0.833,5552,711,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.3289,0.4441,5552,337,direct std P-cycle 5-band
+pop_ageadj5,J,2017-18,pop_adults20_MCQ160A_1or2,arthritis_any,28.0696,1.0425,5552,1695,direct std P-cycle 5-band
+pop_ageband,J,2017-18,pop_age20-39,harmonised_OA,2.2516,0.4497,1686,37,
+pop_ageband,J,2017-18,pop_age20-39,harmonised_RA,1.2023,0.4029,1686,19,
+pop_ageband,J,2017-18,pop_age20-39,harmonised_DK,2.1954,0.4045,1686,36,
+pop_ageband,J,2017-18,pop_age20-39,harmonised_Other,1.1456,0.1452,1686,20,
+pop_ageband,J,2017-18,pop_age20-39,arthritis_any,6.9223,0.6926,1686,114,
+pop_ageband,J,2017-18,pop_age40-59,harmonised_OA,13.7819,1.4228,1725,193,
+pop_ageband,J,2017-18,pop_age40-59,harmonised_RA,4.7992,0.683,1725,94,
+pop_ageband,J,2017-18,pop_age40-59,harmonised_DK,5.6058,0.7742,1725,113,
+pop_ageband,J,2017-18,pop_age40-59,harmonised_Other,3.4964,0.8037,1725,58,
+pop_ageband,J,2017-18,pop_age40-59,arthritis_any,28.4838,1.8937,1725,471,
+pop_ageband,J,2017-18,pop_age60+,harmonised_OA,28.7851,1.5117,2141,481,
+pop_ageband,J,2017-18,pop_age60+,harmonised_RA,7.6305,1.0779,2141,224,
+pop_ageband,J,2017-18,pop_age60+,harmonised_DK,12.1711,1.1892,2141,294,
+pop_ageband,J,2017-18,pop_age60+,harmonised_Other,4.5261,0.873,2141,97,
+pop_ageband,J,2017-18,pop_age60+,arthritis_any,53.4162,1.5461,2141,1110,
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,harmonised_OA,41.9469,,1695,711,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,harmonised_RA,19.882,,1695,337,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,harmonised_PsA,1.5339,,1695,26,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,harmonised_Other,10.3245,,1695,175,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.177,,1695,3,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,harmonised_DK,26.1357,,1695,443,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,41.9469,,1695,711,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,19.882,,1695,337,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,41.9469,,1695,711,unweighted; codebook-count replication
+unweighted_cond_inclDK,J,2017-18,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,19.882,,1695,337,unweighted; codebook-count replication
+dk_allocation_OA,J,2017-18,pop_crude,OA_plus_0_of_DK,13.9813,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_ageadj3,OA_plus_0_of_DK,14.0893,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_crude,OA_plus_0.25_of_DK,15.5524,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_ageadj3,OA_plus_0.25_of_DK,15.6719,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_crude,OA_plus_0.5_of_DK,17.1236,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_ageadj3,OA_plus_0.5_of_DK,17.2544,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_crude,OA_plus_prorata_named_of_DK,18.0468,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_ageadj3,OA_plus_prorata_named_of_DK,18.1842,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_crude,OA_plus_1_of_DK,20.266,,5552,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,J,2017-18,pop_ageadj3,OA_plus_1_of_DK,20.4195,,5552,,"allocation bound/scenario, not an estimate"
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_OA,13.8288,0.8333,9206,1182,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_RA,4.4139,0.351,9206,574,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.38,0.0942,9206,45,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_Other,3.2077,0.4205,9206,316,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0263,0.0185,9206,3,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_DK,6.0293,0.4708,9206,692,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.8288,0.8333,9206,1182,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.4139,0.351,9206,574,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.8288,0.8333,9206,1182,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.4139,0.351,9206,574,
+pop_crude,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,arthritis_any,27.886,1.2991,9206,2812,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,harmonised_OA,49.5905,2.1595,2812,1182,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,harmonised_RA,15.8284,1.0491,2812,574,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,harmonised_PsA,1.3626,0.3351,2812,45,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,harmonised_Other,11.503,1.2394,2812,316,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,harmonised_Refused,0.0944,0.0656,2812,3,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,harmonised_DK,21.6212,1.4536,2812,692,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,naive_RA_earlymap_code1,49.5905,2.1595,2812,1182,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,naive_OA_earlymap_code2,15.8284,1.0491,2812,574,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,naive_OA_latemap_code1,49.5905,2.1595,2812,1182,
+cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref,naive_RA_latemap_code2,15.8284,1.0491,2812,574,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,harmonised_OA,63.3466,2.442,2117,1182,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,harmonised_RA,20.219,1.2848,2117,574,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,harmonised_PsA,1.7405,0.4382,2117,45,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,harmonised_Other,14.6938,1.5507,2117,316,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,harmonised_Refused,0.0,0.0,2117,0,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,harmonised_DK,0.0,0.0,2117,0,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,naive_RA_earlymap_code1,63.3466,2.442,2117,1182,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,naive_OA_earlymap_code2,20.219,1.2848,2117,574,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,naive_OA_latemap_code1,63.3466,2.442,2117,1182,
+cond_named,P,2017-Mar2020,cond_named_exclDKref,naive_RA_latemap_code2,20.219,1.2848,2117,574,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,harmonised_OA,75.8046,1.778,1756,1182,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,harmonised_RA,24.1954,1.778,1756,574,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,harmonised_PsA,0.0,0.0,1756,0,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,harmonised_Other,0.0,0.0,1756,0,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,harmonised_Refused,0.0,0.0,1756,0,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,harmonised_DK,0.0,0.0,1756,0,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,naive_RA_earlymap_code1,75.8046,1.778,1756,1182,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,naive_OA_earlymap_code2,24.1954,1.778,1756,574,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,naive_OA_latemap_code1,75.8046,1.778,1756,1182,
+cond_RAOAonly,P,2017-Mar2020,cond_RAOA_only,naive_RA_latemap_code2,24.1954,1.778,1756,574,
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_OA,13.8288,0.6828,9206,1182,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_RA,4.4139,0.3278,9206,574,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.38,0.0945,9206,45,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_Other,3.2077,0.4089,9206,316,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0263,0.0185,9206,3,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_DK,6.0293,0.4209,9206,692,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.8288,0.6828,9206,1182,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.4139,0.3278,9206,574,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.8288,0.6828,9206,1182,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.4139,0.3278,9206,574,direct std P-cycle 3-band
+pop_ageadj3,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,arthritis_any,27.886,0.9412,9206,2812,direct std P-cycle 3-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_OA,13.8288,0.6815,9206,1182,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_RA,4.4139,0.3258,9206,574,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.38,0.0947,9206,45,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_Other,3.2077,0.4085,9206,316,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.0263,0.0185,9206,3,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,harmonised_DK,6.0293,0.4211,9206,692,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.8288,0.6815,9206,1182,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.4139,0.3258,9206,574,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.8288,0.6815,9206,1182,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.4139,0.3258,9206,574,direct std P-cycle 5-band
+pop_ageadj5,P,2017-Mar2020,pop_adults20_MCQ160A_1or2,arthritis_any,27.886,0.9108,9206,2812,direct std P-cycle 5-band
+pop_ageband,P,2017-Mar2020,pop_age20-39,harmonised_OA,2.4874,0.3731,2798,64,
+pop_ageband,P,2017-Mar2020,pop_age20-39,harmonised_RA,1.3512,0.3173,2798,33,
+pop_ageband,P,2017-Mar2020,pop_age20-39,harmonised_DK,2.0666,0.3913,2798,54,
+pop_ageband,P,2017-Mar2020,pop_age20-39,harmonised_Other,1.6046,0.3334,2798,49,
+pop_ageband,P,2017-Mar2020,pop_age20-39,arthritis_any,7.6511,0.6024,2798,205,
+pop_ageband,P,2017-Mar2020,pop_age40-59,harmonised_OA,12.7546,1.1193,3001,322,
+pop_ageband,P,2017-Mar2020,pop_age40-59,harmonised_RA,5.3697,0.5376,3001,186,
+pop_ageband,P,2017-Mar2020,pop_age40-59,harmonised_DK,5.257,0.493,3001,183,
+pop_ageband,P,2017-Mar2020,pop_age40-59,harmonised_Other,3.7678,0.6877,3001,112,
+pop_ageband,P,2017-Mar2020,pop_age40-59,arthritis_any,27.8207,1.5714,3001,823,
+pop_ageband,P,2017-Mar2020,pop_age60+,harmonised_OA,28.803,1.2879,3407,796,
+pop_ageband,P,2017-Mar2020,pop_age60+,harmonised_RA,7.0281,0.7555,3407,355,
+pop_ageband,P,2017-Mar2020,pop_age60+,harmonised_DK,11.7166,0.8403,3407,455,
+pop_ageband,P,2017-Mar2020,pop_age60+,harmonised_Other,4.5075,0.6078,3407,155,
+pop_ageband,P,2017-Mar2020,pop_age60+,arthritis_any,52.4782,1.3777,3407,1784,
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,harmonised_OA,42.0341,,2812,1182,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,harmonised_RA,20.4125,,2812,574,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,harmonised_PsA,1.6003,,2812,45,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,harmonised_Other,11.2376,,2812,316,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.1067,,2812,3,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,harmonised_DK,24.6088,,2812,692,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,42.0341,,2812,1182,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,20.4125,,2812,574,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,42.0341,,2812,1182,unweighted; codebook-count replication
+unweighted_cond_inclDK,P,2017-Mar2020,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,20.4125,,2812,574,unweighted; codebook-count replication
+dk_allocation_OA,P,2017-Mar2020,pop_crude,OA_plus_0_of_DK,13.8288,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_ageadj3,OA_plus_0_of_DK,13.8288,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_crude,OA_plus_0.25_of_DK,15.3361,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_ageadj3,OA_plus_0.25_of_DK,15.3361,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_crude,OA_plus_0.5_of_DK,16.8435,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_ageadj3,OA_plus_0.5_of_DK,16.8435,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_crude,OA_plus_prorata_named_of_DK,17.6482,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_ageadj3,OA_plus_prorata_named_of_DK,17.6482,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_crude,OA_plus_1_of_DK,19.8581,,9206,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,P,2017-Mar2020,pop_ageadj3,OA_plus_1_of_DK,19.8581,,9206,,"allocation bound/scenario, not an estimate"
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_OA,13.7173,0.5147,7790,1297,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_RA,4.4641,0.3863,7790,419,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.7224,0.1149,7790,61,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_Other,2.9262,0.2597,7790,254,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.1179,0.0721,7790,5,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_DK,5.092,0.2753,7790,496,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.7173,0.5147,7790,1297,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.4641,0.3863,7790,419,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.7173,0.5147,7790,1297,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.4641,0.3863,7790,419,
+pop_crude,L,2021-23,pop_adults20_MCQ160A_1or2,arthritis_any,27.0399,0.8256,7790,2532,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,harmonised_OA,50.73,1.7398,2532,1297,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,harmonised_RA,16.5095,1.1354,2532,419,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,harmonised_PsA,2.6715,0.4307,2532,61,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,harmonised_Other,10.8218,0.8842,2532,254,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,harmonised_Refused,0.4359,0.2631,2532,5,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,harmonised_DK,18.8314,0.8073,2532,496,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,naive_RA_earlymap_code1,50.73,1.7398,2532,1297,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,naive_OA_earlymap_code2,16.5095,1.1354,2532,419,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,naive_OA_latemap_code1,50.73,1.7398,2532,1297,
+cond_inclDK,L,2021-23,cond_arthritis_inclDKref,naive_RA_latemap_code2,16.5095,1.1354,2532,419,
+cond_named,L,2021-23,cond_named_exclDKref,harmonised_OA,62.837,2.0093,2031,1297,
+cond_named,L,2021-23,cond_named_exclDKref,harmonised_RA,20.4495,1.4038,2031,419,
+cond_named,L,2021-23,cond_named_exclDKref,harmonised_PsA,3.309,0.5357,2031,61,
+cond_named,L,2021-23,cond_named_exclDKref,harmonised_Other,13.4045,1.0732,2031,254,
+cond_named,L,2021-23,cond_named_exclDKref,harmonised_Refused,0.0,0.0,2031,0,
+cond_named,L,2021-23,cond_named_exclDKref,harmonised_DK,0.0,0.0,2031,0,
+cond_named,L,2021-23,cond_named_exclDKref,naive_RA_earlymap_code1,62.837,2.0093,2031,1297,
+cond_named,L,2021-23,cond_named_exclDKref,naive_OA_earlymap_code2,20.4495,1.4038,2031,419,
+cond_named,L,2021-23,cond_named_exclDKref,naive_OA_latemap_code1,62.837,2.0093,2031,1297,
+cond_named,L,2021-23,cond_named_exclDKref,naive_RA_latemap_code2,20.4495,1.4038,2031,419,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,harmonised_OA,75.4468,1.8032,1716,1297,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,harmonised_RA,24.5532,1.8032,1716,419,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,harmonised_PsA,0.0,0.0,1716,0,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,harmonised_Other,0.0,0.0,1716,0,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,harmonised_Refused,0.0,0.0,1716,0,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,harmonised_DK,0.0,0.0,1716,0,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,naive_RA_earlymap_code1,75.4468,1.8032,1716,1297,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,naive_OA_earlymap_code2,24.5532,1.8032,1716,419,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,naive_OA_latemap_code1,75.4468,1.8032,1716,1297,
+cond_RAOAonly,L,2021-23,cond_RAOA_only,naive_RA_latemap_code2,24.5532,1.8032,1716,419,
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_OA,13.4331,0.3978,7790,1297,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_RA,4.4101,0.3666,7790,419,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.7182,0.1161,7790,61,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_Other,2.9016,0.2562,7790,254,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.1179,0.0713,7790,5,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_DK,4.9914,0.2624,7790,496,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.4331,0.3978,7790,1297,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.4101,0.3666,7790,419,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.4331,0.3978,7790,1297,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.4101,0.3666,7790,419,direct std P-cycle 3-band
+pop_ageadj3,L,2021-23,pop_adults20_MCQ160A_1or2,arthritis_any,26.5724,0.6106,7790,2532,direct std P-cycle 3-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_OA,13.4621,0.3954,7790,1297,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_RA,4.4221,0.3686,7790,419,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_PsA,0.7217,0.1159,7790,61,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_Other,2.9083,0.2564,7790,254,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_Refused,0.1193,0.0712,7790,5,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,harmonised_DK,4.9989,0.2646,7790,496,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,naive_RA_earlymap_code1,13.4621,0.3954,7790,1297,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,naive_OA_earlymap_code2,4.4221,0.3686,7790,419,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,naive_OA_latemap_code1,13.4621,0.3954,7790,1297,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,naive_RA_latemap_code2,4.4221,0.3686,7790,419,direct std P-cycle 5-band
+pop_ageadj5,L,2021-23,pop_adults20_MCQ160A_1or2,arthritis_any,26.6325,0.6075,7790,2532,direct std P-cycle 5-band
+pop_ageband,L,2021-23,pop_age20-39,harmonised_OA,1.4677,0.3345,2081,37,
+pop_ageband,L,2021-23,pop_age20-39,harmonised_RA,1.6475,0.4065,2081,28,
+pop_ageband,L,2021-23,pop_age20-39,harmonised_DK,0.8282,0.234,2081,19,
+pop_ageband,L,2021-23,pop_age20-39,harmonised_Other,1.3018,0.2337,2081,28,
+pop_ageband,L,2021-23,pop_age20-39,arthritis_any,5.476,0.6696,2081,117,
+pop_ageband,L,2021-23,pop_age40-59,harmonised_OA,12.4285,0.7437,2217,279,
+pop_ageband,L,2021-23,pop_age40-59,harmonised_RA,4.7349,0.6556,2217,114,
+pop_ageband,L,2021-23,pop_age40-59,harmonised_DK,4.5629,0.4818,2217,109,
+pop_ageband,L,2021-23,pop_age40-59,harmonised_Other,3.4097,0.4737,2217,79,
+pop_ageband,L,2021-23,pop_age40-59,arthritis_any,26.4176,1.0415,2217,605,
+pop_ageband,L,2021-23,pop_age60+,harmonised_OA,29.0833,1.1777,3492,981,
+pop_ageband,L,2021-23,pop_age60+,harmonised_RA,7.3847,0.8507,3492,277,
+pop_ageband,L,2021-23,pop_age60+,harmonised_DK,10.5274,0.5943,3492,368,
+pop_ageband,L,2021-23,pop_age60+,harmonised_Other,4.2571,0.434,3492,147,
+pop_ageband,L,2021-23,pop_age60+,arthritis_any,52.3112,1.2396,3492,1810,
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,harmonised_OA,51.2243,,2532,1297,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,harmonised_RA,16.5482,,2532,419,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,harmonised_PsA,2.4092,,2532,61,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,harmonised_Other,10.0316,,2532,254,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,harmonised_Refused,0.1975,,2532,5,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,harmonised_DK,19.5893,,2532,496,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,naive_RA_earlymap_code1,51.2243,,2532,1297,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,naive_OA_earlymap_code2,16.5482,,2532,419,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,naive_OA_latemap_code1,51.2243,,2532,1297,unweighted; codebook-count replication
+unweighted_cond_inclDK,L,2021-23,cond_arthritis_inclDKref_unwtd,naive_RA_latemap_code2,16.5482,,2532,419,unweighted; codebook-count replication
+dk_allocation_OA,L,2021-23,pop_crude,OA_plus_0_of_DK,13.7173,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_ageadj3,OA_plus_0_of_DK,13.4331,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_crude,OA_plus_0.25_of_DK,14.9903,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_ageadj3,OA_plus_0.25_of_DK,14.6809,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_crude,OA_plus_0.5_of_DK,16.2633,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_ageadj3,OA_plus_0.5_of_DK,15.9288,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_crude,OA_plus_prorata_named_of_DK,16.917,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_ageadj3,OA_plus_prorata_named_of_DK,16.5696,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_crude,OA_plus_1_of_DK,18.8093,,7790,,"allocation bound/scenario, not an estimate"
+dk_allocation_OA,L,2021-23,pop_ageadj3,OA_plus_1_of_DK,18.4245,,7790,,"allocation bound/scenario, not an estimate"
+contrast_pop_crude,E->F,E->F,pop_crude,harmonised_RA,-0.2631,0.4443,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,harmonised_OA,0.1119,0.8846,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,harmonised_Other,-0.257,0.5261,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,harmonised_DK,-1.6465,0.7282,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,harmonised_Refused,0.0596,0.0539,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,naive_RA_earlymap_code1,-0.2631,0.4443,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,naive_OA_latemap_code1,-0.2631,0.4443,,,pp difference; independent cycles
+contrast_pop_crude,E->F,E->F,pop_crude,arthritis_any,-1.7802,1.6275,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,harmonised_RA,-0.2209,0.4416,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,harmonised_OA,-0.1497,0.8122,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,harmonised_Other,-0.2315,0.5056,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,harmonised_DK,-1.8651,0.6526,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,harmonised_Refused,0.0588,0.0561,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,naive_RA_earlymap_code1,-0.2209,0.4416,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,naive_OA_latemap_code1,-0.2209,0.4416,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->F,E->F,pop_ageadj3,arthritis_any,-2.1922,1.2464,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,harmonised_RA,-0.2151,0.445,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,harmonised_OA,-0.135,0.8274,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,harmonised_Other,-0.2439,0.5164,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,harmonised_DK,-1.8688,0.6595,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,harmonised_Refused,0.0595,0.0552,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,naive_RA_earlymap_code1,-0.2151,0.445,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,naive_OA_latemap_code1,-0.2151,0.445,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->F,E->F,pop_ageadj5,arthritis_any,-2.1865,1.2845,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,harmonised_RA,0.0924,1.5413,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,harmonised_OA,2.9307,2.4912,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,harmonised_Other,-0.0666,1.8421,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,harmonised_DK,-4.111,2.3816,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,harmonised_Refused,0.2538,0.2221,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,naive_RA_earlymap_code1,0.0924,1.5413,,,pp difference; independent cycles
+contrast_cond_inclDK,E->F,E->F,cond_inclDK,naive_OA_latemap_code1,0.0924,1.5413,,,pp difference; independent cycles
+contrast_cond_named,E->F,E->F,cond_named,harmonised_RA,-1.3476,2.1155,,,pp difference; independent cycles
+contrast_cond_named,E->F,E->F,cond_named,harmonised_OA,1.3491,3.2981,,,pp difference; independent cycles
+contrast_cond_named,E->F,E->F,cond_named,harmonised_Other,-1.3575,2.7764,,,pp difference; independent cycles
+contrast_cond_named,E->F,E->F,cond_named,naive_RA_earlymap_code1,-1.3476,2.1155,,,pp difference; independent cycles
+contrast_cond_named,E->F,E->F,cond_named,naive_OA_latemap_code1,-1.3476,2.1155,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->F,E->F,cond_RAOAonly,harmonised_RA,-1.7206,2.8417,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->F,E->F,cond_RAOAonly,harmonised_OA,1.7206,2.8417,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->F,E->F,cond_RAOAonly,naive_RA_earlymap_code1,-1.7206,2.8417,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->F,E->F,cond_RAOAonly,naive_OA_latemap_code1,-1.7206,2.8417,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,harmonised_RA,-0.8382,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,harmonised_OA,0.4485,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,harmonised_Other,1.022,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,harmonised_DK,-1.3519,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,harmonised_Refused,0.2417,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,naive_RA_earlymap_code1,-0.8382,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->F,E->F,unweighted_cond_inclDK,naive_OA_latemap_code1,-0.8382,,,,pp difference; independent cycles
+dk_accounting,E->F,E->F,pop_ageadj3,sum_category_deltas,-2.4085,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,E->F,E->F,pop_ageadj3,delta_arthritis_any,-2.1922,,,,
+dk_accounting,E->F,E->F,pop_ageadj3,DKplusOther_decline_pp,2.0967,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,E->F,E->F,pop_ageadj3,DKplusOther_decline_over_OA_rise,-1400.358,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,E->F,E->F,pop_crude,sum_category_deltas,-1.9951,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,E->F,E->F,pop_crude,delta_arthritis_any,-1.7802,,,,
+dk_accounting,E->F,E->F,pop_crude,DKplusOther_decline_pp,1.9035,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,E->F,E->F,pop_crude,DKplusOther_decline_over_OA_rise,1700.9192,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,F->G,F->G,pop_crude,harmonised_RA,-0.2212,0.4475,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,harmonised_OA,2.7695,0.9182,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,harmonised_PsA,0.232,0.1609,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,harmonised_Other,-1.3022,0.5712,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,harmonised_DK,-2.2939,0.716,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,harmonised_Refused,-0.0741,0.0519,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,naive_RA_earlymap_code1,7.4998,0.7735,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,naive_OA_latemap_code1,7.4998,0.7735,,,pp difference; independent cycles
+contrast_pop_crude,F->G,F->G,pop_crude,arthritis_any,-0.8898,1.5787,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,harmonised_RA,-0.426,0.4296,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,harmonised_OA,2.7728,0.8118,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,harmonised_PsA,0.1999,0.1508,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,harmonised_Other,-1.4543,0.5343,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,harmonised_DK,-2.4999,0.7115,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,harmonised_Refused,-0.0771,0.053,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,naive_RA_earlymap_code1,7.9625,0.6798,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,naive_OA_latemap_code1,7.9625,0.6798,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->G,F->G,pop_ageadj3,arthritis_any,-1.4846,1.1553,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,harmonised_RA,-0.4373,0.4338,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,harmonised_OA,2.7461,0.8183,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,harmonised_PsA,0.1968,0.1521,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,harmonised_Other,-1.4614,0.5381,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,harmonised_DK,-2.5173,0.7061,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,harmonised_Refused,-0.0769,0.0524,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,naive_RA_earlymap_code1,7.9954,0.6866,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,naive_OA_latemap_code1,7.9954,0.6866,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->G,F->G,pop_ageadj5,arthritis_any,-1.5499,1.1323,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,harmonised_RA,-0.339,1.6733,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,harmonised_OA,13.4459,2.9141,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,harmonised_PsA,1.0449,0.6673,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,harmonised_Other,-5.1457,2.1588,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,harmonised_DK,-8.6957,2.7612,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,harmonised_Refused,-0.3104,0.215,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,naive_RA_earlymap_code1,33.267,2.4529,,,pp difference; independent cycles
+contrast_cond_inclDK,F->G,F->G,cond_inclDK,naive_OA_latemap_code1,33.267,2.4529,,,pp difference; independent cycles
+contrast_cond_named,F->G,F->G,cond_named,harmonised_RA,-3.3454,2.328,,,pp difference; independent cycles
+contrast_cond_named,F->G,F->G,cond_named,harmonised_OA,11.3667,3.5366,,,pp difference; independent cycles
+contrast_cond_named,F->G,F->G,cond_named,harmonised_PsA,1.2233,0.9054,,,pp difference; independent cycles
+contrast_cond_named,F->G,F->G,cond_named,harmonised_Other,-9.2446,2.8269,,,pp difference; independent cycles
+contrast_cond_named,F->G,F->G,cond_named,naive_RA_earlymap_code1,41.2064,2.9163,,,pp difference; independent cycles
+contrast_cond_named,F->G,F->G,cond_named,naive_OA_latemap_code1,41.2064,2.9163,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->G,F->G,cond_RAOAonly,harmonised_RA,-6.7482,2.9708,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->G,F->G,cond_RAOAonly,harmonised_OA,6.7482,2.9708,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->G,F->G,cond_RAOAonly,naive_RA_earlymap_code1,44.8331,2.9708,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->G,F->G,cond_RAOAonly,naive_OA_latemap_code1,44.8331,2.9708,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,harmonised_RA,-0.6352,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,harmonised_OA,11.4929,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,harmonised_PsA,0.7675,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,harmonised_Other,-5.8815,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,harmonised_DK,-5.445,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,harmonised_Refused,-0.2987,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,naive_RA_earlymap_code1,23.3209,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->G,F->G,unweighted_cond_inclDK,naive_OA_latemap_code1,23.3209,,,,pp difference; independent cycles
+dk_accounting,F->G,F->G,pop_ageadj3,sum_category_deltas,-1.4846,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,F->G,F->G,pop_ageadj3,delta_arthritis_any,-1.4846,,,,
+dk_accounting,F->G,F->G,pop_ageadj3,DKplusOther_decline_pp,3.9541,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,F->G,F->G,pop_ageadj3,DKplusOther_decline_over_OA_rise,142.6063,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,F->G,F->G,pop_crude,sum_category_deltas,-0.8898,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,F->G,F->G,pop_crude,delta_arthritis_any,-0.8898,,,,
+dk_accounting,F->G,F->G,pop_crude,DKplusOther_decline_pp,3.596,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,F->G,F->G,pop_crude,DKplusOther_decline_over_OA_rise,129.8446,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,G->H,G->H,pop_crude,harmonised_RA,0.1599,0.5227,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,harmonised_OA,3.1012,0.951,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,harmonised_PsA,-0.0961,0.1763,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,harmonised_Other,0.5173,0.5406,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,harmonised_DK,-0.1523,0.6281,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,harmonised_Refused,0.0335,0.0324,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,naive_RA_earlymap_code1,3.1012,0.951,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,naive_OA_latemap_code1,3.1012,0.951,,,pp difference; independent cycles
+contrast_pop_crude,G->H,G->H,pop_crude,arthritis_any,3.5635,1.4789,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,harmonised_RA,0.2018,0.5322,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,harmonised_OA,3.0035,0.779,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,harmonised_PsA,-0.0603,0.1697,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,harmonised_Other,0.546,0.5054,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,harmonised_DK,-0.2289,0.659,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,harmonised_Refused,0.0309,0.0297,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,naive_RA_earlymap_code1,3.0035,0.779,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,naive_OA_latemap_code1,3.0035,0.779,,,pp difference; independent cycles
+contrast_pop_ageadj3,G->H,G->H,pop_ageadj3,arthritis_any,3.4931,1.2021,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,harmonised_RA,0.226,0.5315,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,harmonised_OA,3.0141,0.7792,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,harmonised_PsA,-0.0538,0.1698,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,harmonised_Other,0.5468,0.5026,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,harmonised_DK,-0.2287,0.6502,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,harmonised_Refused,0.0324,0.031,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,naive_RA_earlymap_code1,3.0141,0.7792,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,naive_OA_latemap_code1,3.0141,0.7792,,,pp difference; independent cycles
+contrast_pop_ageadj5,G->H,G->H,pop_ageadj5,arthritis_any,3.5367,1.1601,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,harmonised_RA,-1.5154,1.8493,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,harmonised_OA,5.0553,2.8068,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,harmonised_PsA,-0.6233,0.702,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,harmonised_Other,0.83,1.9298,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,harmonised_DK,-3.8728,2.6944,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,harmonised_Refused,0.1262,0.1225,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,naive_RA_earlymap_code1,5.0553,2.8068,,,pp difference; independent cycles
+contrast_cond_inclDK,G->H,G->H,cond_inclDK,naive_OA_latemap_code1,5.0553,2.8068,,,pp difference; independent cycles
+contrast_cond_named,G->H,G->H,cond_named,harmonised_RA,-2.9034,2.3309,,,pp difference; independent cycles
+contrast_cond_named,G->H,G->H,cond_named,harmonised_OA,3.2871,3.1677,,,pp difference; independent cycles
+contrast_cond_named,G->H,G->H,cond_named,harmonised_PsA,-0.9092,0.8885,,,pp difference; independent cycles
+contrast_cond_named,G->H,G->H,cond_named,harmonised_Other,0.5255,2.4435,,,pp difference; independent cycles
+contrast_cond_named,G->H,G->H,cond_named,naive_RA_earlymap_code1,3.2871,3.1677,,,pp difference; independent cycles
+contrast_cond_named,G->H,G->H,cond_named,naive_OA_latemap_code1,3.2871,3.1677,,,pp difference; independent cycles
+contrast_cond_RAOAonly,G->H,G->H,cond_RAOAonly,harmonised_RA,-3.4537,2.659,,,pp difference; independent cycles
+contrast_cond_RAOAonly,G->H,G->H,cond_RAOAonly,harmonised_OA,3.4537,2.659,,,pp difference; independent cycles
+contrast_cond_RAOAonly,G->H,G->H,cond_RAOAonly,naive_RA_earlymap_code1,3.4537,2.659,,,pp difference; independent cycles
+contrast_cond_RAOAonly,G->H,G->H,cond_RAOAonly,naive_OA_latemap_code1,3.4537,2.659,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,harmonised_RA,-1.3983,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,harmonised_OA,3.8234,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,harmonised_PsA,0.1472,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,harmonised_Other,1.5321,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,harmonised_DK,-4.1708,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,harmonised_Refused,0.0663,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,naive_RA_earlymap_code1,3.8234,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,G->H,G->H,unweighted_cond_inclDK,naive_OA_latemap_code1,3.8234,,,,pp difference; independent cycles
+dk_accounting,G->H,G->H,pop_ageadj3,sum_category_deltas,3.4931,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,G->H,G->H,pop_ageadj3,delta_arthritis_any,3.4931,,,,
+dk_accounting,G->H,G->H,pop_ageadj3,DKplusOther_decline_pp,-0.3172,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,G->H,G->H,pop_ageadj3,DKplusOther_decline_over_OA_rise,-10.5599,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,G->H,G->H,pop_crude,sum_category_deltas,3.5635,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,G->H,G->H,pop_crude,delta_arthritis_any,3.5635,,,,
+dk_accounting,G->H,G->H,pop_crude,DKplusOther_decline_pp,-0.365,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,G->H,G->H,pop_crude,DKplusOther_decline_over_OA_rise,-11.7694,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,H->I,H->I,pop_crude,harmonised_RA,0.0732,0.5563,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,harmonised_OA,-1.5052,0.8836,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,harmonised_PsA,0.0559,0.1644,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,harmonised_Other,0.4348,0.467,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,harmonised_DK,1.0019,0.5878,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,harmonised_Refused,-0.0335,0.0324,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,naive_RA_earlymap_code1,-1.5052,0.8836,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,naive_OA_latemap_code1,-1.5052,0.8836,,,pp difference; independent cycles
+contrast_pop_crude,H->I,H->I,pop_crude,arthritis_any,0.0272,1.2165,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,harmonised_RA,0.0894,0.5753,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,harmonised_OA,-1.7505,0.7552,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,harmonised_PsA,0.0503,0.1645,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,harmonised_Other,0.4175,0.4527,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,harmonised_DK,0.9224,0.5287,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,harmonised_Refused,-0.0309,0.0297,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,naive_RA_earlymap_code1,-1.7505,0.7552,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,naive_OA_latemap_code1,-1.7505,0.7552,,,pp difference; independent cycles
+contrast_pop_ageadj3,H->I,H->I,pop_ageadj3,arthritis_any,-0.3019,0.9219,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,harmonised_RA,0.0518,0.5703,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,harmonised_OA,-1.7774,0.7603,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,harmonised_PsA,0.0472,0.1645,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,harmonised_Other,0.4096,0.4536,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,harmonised_DK,0.9115,0.5264,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,harmonised_Refused,-0.0324,0.031,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,naive_RA_earlymap_code1,-1.7774,0.7603,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,naive_OA_latemap_code1,-1.7774,0.7603,,,pp difference; independent cycles
+contrast_pop_ageadj5,H->I,H->I,pop_ageadj5,arthritis_any,-0.3898,0.8815,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,harmonised_RA,0.2609,1.9105,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,harmonised_OA,-5.7215,2.977,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,harmonised_PsA,0.2091,0.5959,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,harmonised_Other,1.6275,1.6337,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,harmonised_DK,3.7502,1.8394,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,harmonised_Refused,-0.1262,0.1225,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,naive_RA_earlymap_code1,-5.7215,2.977,,,pp difference; independent cycles
+contrast_cond_inclDK,H->I,H->I,cond_inclDK,naive_OA_latemap_code1,-5.7215,2.977,,,pp difference; independent cycles
+contrast_cond_named,H->I,H->I,cond_named,harmonised_RA,1.2091,2.4421,,,pp difference; independent cycles
+contrast_cond_named,H->I,H->I,cond_named,harmonised_OA,-4.2751,3.3783,,,pp difference; independent cycles
+contrast_cond_named,H->I,H->I,cond_named,harmonised_PsA,0.3568,0.7793,,,pp difference; independent cycles
+contrast_cond_named,H->I,H->I,cond_named,harmonised_Other,2.7092,2.1483,,,pp difference; independent cycles
+contrast_cond_named,H->I,H->I,cond_named,naive_RA_earlymap_code1,-4.2751,3.3783,,,pp difference; independent cycles
+contrast_cond_named,H->I,H->I,cond_named,naive_OA_latemap_code1,-4.2751,3.3783,,,pp difference; independent cycles
+contrast_cond_RAOAonly,H->I,H->I,cond_RAOAonly,harmonised_RA,2.2051,2.9373,,,pp difference; independent cycles
+contrast_cond_RAOAonly,H->I,H->I,cond_RAOAonly,harmonised_OA,-2.2051,2.9373,,,pp difference; independent cycles
+contrast_cond_RAOAonly,H->I,H->I,cond_RAOAonly,naive_RA_earlymap_code1,-2.2051,2.9373,,,pp difference; independent cycles
+contrast_cond_RAOAonly,H->I,H->I,cond_RAOAonly,naive_OA_latemap_code1,-2.2051,2.9373,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,harmonised_RA,3.0204,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,harmonised_OA,-4.1165,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,harmonised_PsA,-0.1681,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,harmonised_Other,0.5087,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,harmonised_DK,0.8217,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,harmonised_Refused,-0.0663,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,naive_RA_earlymap_code1,-4.1165,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,H->I,H->I,unweighted_cond_inclDK,naive_OA_latemap_code1,-4.1165,,,,pp difference; independent cycles
+dk_accounting,H->I,H->I,pop_ageadj3,sum_category_deltas,-0.3019,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,H->I,H->I,pop_ageadj3,delta_arthritis_any,-0.3019,,,,
+dk_accounting,H->I,H->I,pop_ageadj3,DKplusOther_decline_pp,-1.3398,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,H->I,H->I,pop_ageadj3,DKplusOther_decline_over_OA_rise,76.5392,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,H->I,H->I,pop_crude,sum_category_deltas,0.0272,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,H->I,H->I,pop_crude,delta_arthritis_any,0.0272,,,,
+dk_accounting,H->I,H->I,pop_crude,DKplusOther_decline_pp,-1.4368,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,H->I,H->I,pop_crude,DKplusOther_decline_over_OA_rise,95.456,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,I->J,I->J,pop_crude,harmonised_RA,0.4657,0.6302,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,harmonised_OA,1.0404,1.1694,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,harmonised_PsA,-0.0432,0.176,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,harmonised_Other,0.0788,0.5944,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,harmonised_DK,-0.2096,0.7522,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,harmonised_Refused,0.0484,0.0312,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,naive_RA_earlymap_code1,1.0404,1.1694,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,naive_OA_latemap_code1,1.0404,1.1694,,,pp difference; independent cycles
+contrast_pop_crude,I->J,I->J,pop_crude,arthritis_any,1.3805,1.7968,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,harmonised_RA,0.4099,0.6044,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,harmonised_OA,0.8043,1.0164,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,harmonised_PsA,-0.0451,0.1732,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,harmonised_Other,0.0843,0.5673,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,harmonised_DK,-0.2675,0.6786,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,harmonised_Refused,0.0487,0.0313,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,naive_RA_earlymap_code1,0.8043,1.0164,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,naive_OA_latemap_code1,0.8043,1.0164,,,pp difference; independent cycles
+contrast_pop_ageadj3,I->J,I->J,pop_ageadj3,arthritis_any,1.0346,1.2301,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,harmonised_RA,0.3954,0.5975,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,harmonised_OA,0.7381,1.0321,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,harmonised_PsA,-0.0497,0.171,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,harmonised_Other,0.0873,0.5672,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,harmonised_DK,-0.2981,0.6819,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,harmonised_Refused,0.0487,0.0315,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,naive_RA_earlymap_code1,0.7381,1.0321,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,naive_OA_latemap_code1,0.7381,1.0321,,,pp difference; independent cycles
+contrast_pop_ageadj5,I->J,I->J,pop_ageadj5,arthritis_any,0.9217,1.2221,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,harmonised_RA,0.9491,1.9613,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,harmonised_OA,1.3164,3.4066,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,harmonised_PsA,-0.2301,0.6166,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,harmonised_Other,-0.251,1.9071,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,harmonised_DK,-1.9576,2.3976,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,harmonised_Refused,0.1731,0.1093,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,naive_RA_earlymap_code1,1.3164,3.4066,,,pp difference; independent cycles
+contrast_cond_inclDK,I->J,I->J,cond_inclDK,naive_OA_latemap_code1,1.3164,3.4066,,,pp difference; independent cycles
+contrast_cond_named,I->J,I->J,cond_named,harmonised_RA,0.7838,2.3945,,,pp difference; independent cycles
+contrast_cond_named,I->J,I->J,cond_named,harmonised_OA,0.2145,3.9222,,,pp difference; independent cycles
+contrast_cond_named,I->J,I->J,cond_named,harmonised_PsA,-0.3442,0.8295,,,pp difference; independent cycles
+contrast_cond_named,I->J,I->J,cond_named,harmonised_Other,-0.6541,2.4729,,,pp difference; independent cycles
+contrast_cond_named,I->J,I->J,cond_named,naive_RA_earlymap_code1,0.2145,3.9222,,,pp difference; independent cycles
+contrast_cond_named,I->J,I->J,cond_named,naive_OA_latemap_code1,0.2145,3.9222,,,pp difference; independent cycles
+contrast_cond_RAOAonly,I->J,I->J,cond_RAOAonly,harmonised_RA,0.6549,3.0749,,,pp difference; independent cycles
+contrast_cond_RAOAonly,I->J,I->J,cond_RAOAonly,harmonised_OA,-0.6549,3.0749,,,pp difference; independent cycles
+contrast_cond_RAOAonly,I->J,I->J,cond_RAOAonly,naive_RA_earlymap_code1,-0.6549,3.0749,,,pp difference; independent cycles
+contrast_cond_RAOAonly,I->J,I->J,cond_RAOAonly,naive_OA_latemap_code1,-0.6549,3.0749,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,harmonised_RA,0.0181,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,harmonised_OA,0.0421,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,harmonised_PsA,0.3094,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,harmonised_Other,0.6646,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,harmonised_DK,-1.2112,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,harmonised_Refused,0.177,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,naive_RA_earlymap_code1,0.0421,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,I->J,I->J,unweighted_cond_inclDK,naive_OA_latemap_code1,0.0421,,,,pp difference; independent cycles
+dk_accounting,I->J,I->J,pop_ageadj3,sum_category_deltas,1.0346,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,I->J,I->J,pop_ageadj3,delta_arthritis_any,1.0346,,,,
+dk_accounting,I->J,I->J,pop_ageadj3,DKplusOther_decline_pp,0.1833,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,I->J,I->J,pop_ageadj3,DKplusOther_decline_over_OA_rise,22.7831,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,I->J,I->J,pop_crude,sum_category_deltas,1.3805,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,I->J,I->J,pop_crude,delta_arthritis_any,1.3805,,,,
+dk_accounting,I->J,I->J,pop_crude,DKplusOther_decline_pp,0.1308,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,I->J,I->J,pop_crude,DKplusOther_decline_over_OA_rise,12.568,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,J->L,J->L,pop_crude,harmonised_RA,0.1416,0.6192,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,harmonised_OA,-0.2639,1.1097,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,harmonised_PsA,0.3587,0.1792,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,harmonised_Other,-0.0195,0.5157,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,harmonised_DK,-1.1928,0.6429,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,harmonised_Refused,0.0695,0.0786,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,naive_RA_earlymap_code1,-0.2639,1.1097,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,naive_OA_latemap_code1,-0.2639,1.1097,,,pp difference; independent cycles
+contrast_pop_crude,J->L,J->L,pop_crude,arthritis_any,-0.9065,1.7004,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,harmonised_RA,0.0655,0.5811,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,harmonised_OA,-0.6562,0.9143,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,harmonised_PsA,0.3572,0.1793,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,harmonised_Other,-0.0534,0.4959,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,harmonised_DK,-1.3387,0.6156,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,harmonised_Refused,0.0692,0.0778,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,naive_RA_earlymap_code1,-0.6562,0.9143,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,naive_OA_latemap_code1,-0.6562,0.9143,,,pp difference; independent cycles
+contrast_pop_ageadj3,J->L,J->L,pop_ageadj3,arthritis_any,-1.5564,1.2016,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,harmonised_RA,0.0932,0.5771,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,harmonised_OA,-0.6011,0.9221,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,harmonised_PsA,0.3646,0.1773,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,harmonised_Other,-0.0484,0.4936,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,harmonised_DK,-1.3161,0.6216,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,harmonised_Refused,0.0706,0.0779,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,naive_RA_earlymap_code1,-0.6011,0.9221,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,naive_OA_latemap_code1,-0.6011,0.9221,,,pp difference; independent cycles
+contrast_pop_ageadj5,J->L,J->L,pop_ageadj5,arthritis_any,-1.4371,1.2066,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,harmonised_RA,1.0421,1.7914,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,harmonised_OA,0.7012,2.9554,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,harmonised_PsA,1.3701,0.6465,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,harmonised_Other,0.2811,1.5934,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,harmonised_DK,-3.6573,2.2528,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,harmonised_Refused,0.2627,0.2849,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,naive_RA_earlymap_code1,0.7012,2.9554,,,pp difference; independent cycles
+contrast_cond_inclDK,J->L,J->L,cond_inclDK,naive_OA_latemap_code1,0.7012,2.9554,,,pp difference; independent cycles
+contrast_cond_named,J->L,J->L,cond_named,harmonised_RA,0.4499,2.0714,,,pp difference; independent cycles
+contrast_cond_named,J->L,J->L,cond_named,harmonised_OA,-1.8514,3.4747,,,pp difference; independent cycles
+contrast_cond_named,J->L,J->L,cond_named,harmonised_PsA,1.6263,0.8378,,,pp difference; independent cycles
+contrast_cond_named,J->L,J->L,cond_named,harmonised_Other,-0.2248,1.9429,,,pp difference; independent cycles
+contrast_cond_named,J->L,J->L,cond_named,naive_RA_earlymap_code1,-1.8514,3.4747,,,pp difference; independent cycles
+contrast_cond_named,J->L,J->L,cond_named,naive_OA_latemap_code1,-1.8514,3.4747,,,pp difference; independent cycles
+contrast_cond_RAOAonly,J->L,J->L,cond_RAOAonly,harmonised_RA,0.9376,2.7567,,,pp difference; independent cycles
+contrast_cond_RAOAonly,J->L,J->L,cond_RAOAonly,harmonised_OA,-0.9376,2.7567,,,pp difference; independent cycles
+contrast_cond_RAOAonly,J->L,J->L,cond_RAOAonly,naive_RA_earlymap_code1,-0.9376,2.7567,,,pp difference; independent cycles
+contrast_cond_RAOAonly,J->L,J->L,cond_RAOAonly,naive_OA_latemap_code1,-0.9376,2.7567,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,harmonised_RA,-3.3338,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,harmonised_OA,9.2774,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,harmonised_PsA,0.8752,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,harmonised_Other,-0.2929,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,harmonised_DK,-6.5464,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,harmonised_Refused,0.0205,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,naive_RA_earlymap_code1,9.2774,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,J->L,J->L,unweighted_cond_inclDK,naive_OA_latemap_code1,9.2774,,,,pp difference; independent cycles
+dk_accounting,J->L,J->L,pop_ageadj3,sum_category_deltas,-1.5564,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,J->L,J->L,pop_ageadj3,delta_arthritis_any,-1.5564,,,,
+dk_accounting,J->L,J->L,pop_ageadj3,DKplusOther_decline_pp,1.3921,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,J->L,J->L,pop_ageadj3,DKplusOther_decline_over_OA_rise,-212.1304,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,J->L,J->L,pop_crude,sum_category_deltas,-0.9065,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,J->L,J->L,pop_crude,delta_arthritis_any,-0.9065,,,,
+dk_accounting,J->L,J->L,pop_crude,DKplusOther_decline_pp,1.2123,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,J->L,J->L,pop_crude,DKplusOther_decline_over_OA_rise,-459.368,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,F->L,F->L,pop_crude,harmonised_RA,0.6191,0.472,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,harmonised_OA,5.142,0.7638,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,harmonised_PsA,0.5074,0.1516,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,harmonised_Other,-0.2908,0.406,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,harmonised_DK,-2.8466,0.5579,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,harmonised_Refused,0.0438,0.0889,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,naive_RA_earlymap_code1,9.8723,0.5818,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,naive_OA_latemap_code1,9.8723,0.5818,,,pp difference; independent cycles
+contrast_pop_crude,F->L,F->L,pop_crude,arthritis_any,3.1749,1.2033,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,harmonised_RA,0.3407,0.4523,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,harmonised_OA,4.1739,0.6521,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,harmonised_PsA,0.5019,0.1523,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,harmonised_Other,-0.4599,0.399,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,harmonised_DK,-3.4126,0.5195,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,harmonised_Refused,0.0408,0.0888,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,naive_RA_earlymap_code1,9.3636,0.4779,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,naive_OA_latemap_code1,9.3636,0.4779,,,pp difference; independent cycles
+contrast_pop_ageadj3,F->L,F->L,pop_ageadj3,arthritis_any,1.1848,0.8188,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,harmonised_RA,0.3291,0.4548,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,harmonised_OA,4.1199,0.6523,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,harmonised_PsA,0.5051,0.1535,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,harmonised_Other,-0.4661,0.4059,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,harmonised_DK,-3.4486,0.5236,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,harmonised_Refused,0.0423,0.0884,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,naive_RA_earlymap_code1,9.3691,0.4768,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,naive_OA_latemap_code1,9.3691,0.4768,,,pp difference; independent cycles
+contrast_pop_ageadj5,F->L,F->L,pop_ageadj5,arthritis_any,1.0816,0.8219,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,harmonised_RA,0.3978,1.5468,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,harmonised_OA,14.7973,2.5701,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,harmonised_PsA,1.7707,0.5878,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,harmonised_Other,-2.658,1.5835,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,harmonised_DK,-14.4332,1.7534,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,harmonised_Refused,0.1254,0.3398,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,naive_RA_earlymap_code1,34.6183,2.0323,,,pp difference; independent cycles
+contrast_cond_inclDK,F->L,F->L,cond_inclDK,naive_OA_latemap_code1,34.6183,2.0323,,,pp difference; independent cycles
+contrast_cond_named,F->L,F->L,cond_named,harmonised_RA,-3.8059,2.123,,,pp difference; independent cycles
+contrast_cond_named,F->L,F->L,cond_named,harmonised_OA,8.7418,3.2522,,,pp difference; independent cycles
+contrast_cond_named,F->L,F->L,cond_named,harmonised_PsA,1.9529,0.8072,,,pp difference; independent cycles
+contrast_cond_named,F->L,F->L,cond_named,harmonised_Other,-6.8888,2.0724,,,pp difference; independent cycles
+contrast_cond_named,F->L,F->L,cond_named,naive_RA_earlymap_code1,38.5815,2.5638,,,pp difference; independent cycles
+contrast_cond_named,F->L,F->L,cond_named,naive_OA_latemap_code1,38.5815,2.5638,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->L,F->L,cond_RAOAonly,harmonised_RA,-6.4044,2.9201,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->L,F->L,cond_RAOAonly,harmonised_OA,6.4044,2.9201,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->L,F->L,cond_RAOAonly,naive_RA_earlymap_code1,44.4892,2.9201,,,pp difference; independent cycles
+contrast_cond_RAOAonly,F->L,F->L,cond_RAOAonly,naive_OA_latemap_code1,44.4892,2.9201,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,harmonised_RA,-2.3288,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,harmonised_OA,20.5194,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,harmonised_PsA,1.9313,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,harmonised_Other,-3.469,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,harmonised_DK,-16.5517,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,harmonised_Refused,-0.1012,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,naive_RA_earlymap_code1,32.3474,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,F->L,F->L,unweighted_cond_inclDK,naive_OA_latemap_code1,32.3474,,,,pp difference; independent cycles
+dk_accounting,F->L,F->L,pop_ageadj3,sum_category_deltas,1.1848,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,F->L,F->L,pop_ageadj3,delta_arthritis_any,1.1848,,,,
+dk_accounting,F->L,F->L,pop_ageadj3,DKplusOther_decline_pp,3.8725,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,F->L,F->L,pop_ageadj3,DKplusOther_decline_over_OA_rise,92.7794,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,F->L,F->L,pop_crude,sum_category_deltas,3.1749,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,F->L,F->L,pop_crude,delta_arthritis_any,3.1749,,,,
+dk_accounting,F->L,F->L,pop_crude,DKplusOther_decline_pp,3.1374,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,F->L,F->L,pop_crude,DKplusOther_decline_over_OA_rise,61.0142,,,,percent: 100*(DK+Other decline)/(OA delta)
+contrast_pop_crude,E->L,E->L,pop_crude,harmonised_RA,0.356,0.5225,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,harmonised_OA,5.2539,0.8537,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,harmonised_Other,-0.5478,0.4969,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,harmonised_DK,-4.493,0.6088,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,harmonised_Refused,0.1033,0.0736,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,naive_RA_earlymap_code1,9.6092,0.6234,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,naive_OA_latemap_code1,9.6092,0.6234,,,pp difference; independent cycles
+contrast_pop_crude,E->L,E->L,pop_crude,arthritis_any,1.3947,1.6012,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,harmonised_RA,0.1198,0.5091,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,harmonised_OA,4.0242,0.7422,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,harmonised_Other,-0.6914,0.4772,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,harmonised_DK,-5.2777,0.542,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,harmonised_Refused,0.0996,0.0735,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,naive_RA_earlymap_code1,9.1427,0.532,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,naive_OA_latemap_code1,9.1427,0.532,,,pp difference; independent cycles
+contrast_pop_ageadj3,E->L,E->L,pop_ageadj3,arthritis_any,-1.0074,1.2763,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,harmonised_RA,0.114,0.5127,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,harmonised_OA,3.9849,0.7562,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,harmonised_Other,-0.71,0.483,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,harmonised_DK,-5.3174,0.5484,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,harmonised_Refused,0.1019,0.0733,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,naive_RA_earlymap_code1,9.154,0.5323,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,naive_OA_latemap_code1,9.154,0.5323,,,pp difference; independent cycles
+contrast_pop_ageadj5,E->L,E->L,pop_ageadj5,arthritis_any,-1.1049,1.3087,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,harmonised_RA,0.4902,1.6004,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,harmonised_OA,17.728,2.3778,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,harmonised_Other,-2.7246,1.565,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,harmonised_DK,-18.5442,1.9751,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,harmonised_Refused,0.3792,0.269,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,naive_RA_earlymap_code1,34.7107,2.0734,,,pp difference; independent cycles
+contrast_cond_inclDK,E->L,E->L,cond_inclDK,naive_OA_latemap_code1,34.7107,2.0734,,,pp difference; independent cycles
+contrast_cond_named,E->L,E->L,cond_named,harmonised_RA,-5.1535,1.9774,,,pp difference; independent cycles
+contrast_cond_named,E->L,E->L,cond_named,harmonised_OA,10.0909,2.894,,,pp difference; independent cycles
+contrast_cond_named,E->L,E->L,cond_named,harmonised_Other,-8.2463,2.391,,,pp difference; independent cycles
+contrast_cond_named,E->L,E->L,cond_named,naive_RA_earlymap_code1,37.2339,2.4446,,,pp difference; independent cycles
+contrast_cond_named,E->L,E->L,cond_named,naive_OA_latemap_code1,37.2339,2.4446,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->L,E->L,cond_RAOAonly,harmonised_RA,-8.1249,2.46,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->L,E->L,cond_RAOAonly,harmonised_OA,8.1249,2.46,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->L,E->L,cond_RAOAonly,naive_RA_earlymap_code1,42.7686,2.46,,,pp difference; independent cycles
+contrast_cond_RAOAonly,E->L,E->L,cond_RAOAonly,naive_OA_latemap_code1,42.7686,2.46,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,harmonised_RA,-3.1669,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,harmonised_OA,20.9679,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,harmonised_Other,-2.447,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,harmonised_DK,-17.9036,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,harmonised_Refused,0.1405,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,naive_RA_earlymap_code1,31.5092,,,,pp difference; independent cycles
+contrast_unweighted_cond_inclDK,E->L,E->L,unweighted_cond_inclDK,naive_OA_latemap_code1,31.5092,,,,pp difference; independent cycles
+dk_accounting,E->L,E->L,pop_ageadj3,sum_category_deltas,-1.7256,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,E->L,E->L,pop_ageadj3,delta_arthritis_any,-1.0074,,,,
+dk_accounting,E->L,E->L,pop_ageadj3,DKplusOther_decline_pp,5.9692,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,E->L,E->L,pop_ageadj3,DKplusOther_decline_over_OA_rise,148.3332,,,,percent: 100*(DK+Other decline)/(OA delta)
+dk_accounting,E->L,E->L,pop_crude,sum_category_deltas,0.6724,,,,"equals delta arthritis_any except E->* (PsA category absent in E, delta skipped)"
+dk_accounting,E->L,E->L,pop_crude,delta_arthritis_any,1.3947,,,,
+dk_accounting,E->L,E->L,pop_crude,DKplusOther_decline_pp,5.0408,,,,pp of pop share released by DK+Other (negative = grew)
+dk_accounting,E->L,E->L,pop_crude,DKplusOther_decline_over_OA_rise,95.9447,,,,percent: 100*(DK+Other decline)/(OA delta)

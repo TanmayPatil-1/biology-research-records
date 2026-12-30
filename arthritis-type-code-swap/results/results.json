@@ -1,0 +1,87 @@
+{
+  "status": "Preliminary",
+  "peer_reviewed": false,
+  "settled_is_peer_review": false,
+  "census": {
+    "codable": 32,
+    "naive_stated": 15,
+    "harmonised_stated": 1,
+    "acknowledged_only": 2,
+    "unstated": 14,
+    "classifiable": 16,
+    "naive_share_classifiable_pct": 93.8,
+    "naive_share_codable_pct": 46.9,
+    "qualifier": "stated-definition share in variable-naming-enriched frame; not misuse prevalence; unstated is not misuse",
+    "sensitivities_min_classifiable_pct": 91.7,
+    "sensitivities_min_codable_pct": 39.3
+  },
+  "adult_population_share_pct": {
+    "naive_code1": {
+      "2009-10": [
+        3.85,
+        0.27
+      ],
+      "2011-12": [
+        11.34,
+        0.72
+      ]
+    },
+    "harmonised_RA": {
+      "2009-10": [
+        3.85,
+        0.27
+      ],
+      "2011-12": [
+        3.62,
+        0.36
+      ]
+    },
+    "harmonised_OA_ageadj": {
+      "2009-10": 9.26,
+      "2011-12": 12.03
+    },
+    "dont_know_ageadj": {
+      "2009-10": 8.4,
+      "2011-12": 5.9
+    },
+    "OA_change_bounds_pp": [
+      0.27,
+      2.77
+    ],
+    "DK_plus_other_decline_over_OA_rise_pct": 143
+  },
+  "conditional_incl_dk_weighted_pct": {
+    "naive_code1": {
+      "2009-10": 16.11,
+      "2011-12": 49.38
+    },
+    "harmonised_RA": {
+      "2009-10": 16.11,
+      "2011-12": 15.77
+    }
+  },
+  "pending_gates": [
+    "fully blind coding + source verification of all 32",
+    "full-series fresh rerun",
+    "external review before Settled"
+  ],
+  "signature_audit": {
+    "naive_stated_checked": 15,
+    "proven_swap": 1,
+    "lean_swap": 5,
+    "strong_correct": 5,
+    "lean_correct": 2,
+    "indeterminate": 2,
+    "implemented_range_papers": "1-6/15",
+    "implemented_range_cohorts": "1-4/13",
+    "qualifier": "majority of checkable naive-stated papers implemented correctly; 93.8% is never implemented-misuse prevalence"
+  },
+  "dual_coding": {
+    "n": 32,
+    "agreement": "32/32",
+    "kappa": 1.0,
+    "blind": "imperfect, aggregate margins known, disclosed",
+    "source_verified": "17/32"
+  },
+  "fresh_rerun": "MATCH exact all headline cells, fresh CDC download 2009-10/2011-12/2017-Mar2020 standard"
+}
