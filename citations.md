@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 158 records (16 Settled, 142 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 159 records (16 Settled, 143 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 158 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 142 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 159 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 143 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.103.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.104.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.103.0; cite the commit you actually read. No DOI
+status as of v0.104.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 142 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 143 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 158 records itself (e.g. “a collection of
-  research records (16 Settled, 142 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 158 records to support one number.
+  you are referring to the set of 159 records itself (e.g. “a collection of
+  research records (16 Settled, 143 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 159 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 158 records (16 Settled, 142 Preliminary) (157 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 142 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.103.0 (cite the commit you read). Digital research records (16 Settled, 142 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 158 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 159 records (16 Settled, 143 Preliminary) (158 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 143 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.104.0 (cite the commit you read). Digital research records (16 Settled, 143 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 159 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 158 records (16 Settled, 142 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 142 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 159 records (16 Settled, 143 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 143 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {157 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 142 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 158 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {158 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 143 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 159 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 158 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 159 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2427,5 +2427,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (dpd-boxed-warning-propagation/), version v0.103.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: in the 2026-12-29 snapshot, about 15 months after the 2025-10-03 Xeloda supplement added boxed DPD/DPYD-testing language, 3 of 9 capecitabine ANDA applications with Prescription status, a listed SPL, and an active NDC listing list only pre-duty SPLs without the phrase — read as 2 plus Accord mechanism-unresolved (six supplements approved 2026-06-09 content unverified; ASHP reported Accord temporarily discontinued 2026-12-16), with MSN the one marketed-verified stale case and Teyro marketing unverified; 6 are applicant-hit (2 mixed). In the separate IV fluorouracil stratum under dated 505(o)(4) letters, 0 of 14 applications are all-miss. Strata never pooled; documents are not patients; listed is not shipped; absence is not noncompliance (no dated capecitabine deadline found); DailyMed rescue 0 of 18.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/dpd-boxed-warning-propagation}
+}
+```
+
+### `nhanes-audiometry-age-band-flip` — Preliminary
+
+> Patil, T. (2026). NHANES audiometry age-band flip: pooled hearing-loss headline mixes ages 20-69 and 70+ cycles — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`nhanes-audiometry-age-band-flip/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.104.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Preliminary, AI-assisted, not peer reviewed: Mo et al. (2024) pooled 19.1% hearing-loss headline (n=15,498) mixes five NHANES cycles examining ages 20-69 (14.2-15.6%) with three examining ages 70+ (64.5-79.9%); no cycle examined all adults 20+, so 19.1% is a disjoint-band mixture, not an adult prevalence, and pooled severity/subgroup increases do not estimate change in a fixed adult population. Mo disclosed the alternating bands; band-restricted cells are quotable (20-69: 15.6% to 14.9% crude endpoints, no clear change established; 70+: 79.9% to 64.5% across the 2017 instrument change). Sensitivity illustration only, not a corrected prevalence; no correction/critique found in sources searched 2026-12-30.
+
+```bibtex
+@misc{patil2026_nhanes_audiometry_age_band_flip,
+  author       = {Patil, Tanmay},
+  title        = {NHANES audiometry age-band flip: pooled hearing-loss headline mixes ages 20-69 and 70+ cycles — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (nhanes-audiometry-age-band-flip/), version v0.104.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: Mo et al. (2024) pooled 19.1% hearing-loss headline (n=15,498) mixes five NHANES cycles examining ages 20-69 (14.2-15.6%) with three examining ages 70+ (64.5-79.9%); no cycle examined all adults 20+, so 19.1% is a disjoint-band mixture, not an adult prevalence, and pooled severity/subgroup increases do not estimate change in a fixed adult population. Mo disclosed the alternating bands; band-restricted cells are quotable (20-69: 15.6% to 14.9% crude endpoints, no clear change established; 70+: 79.9% to 64.5% across the 2017 instrument change). Sensitivity illustration only, not a corrected prevalence; no correction/critique found in sources searched 2026-12-30.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/nhanes-audiometry-age-band-flip}
 }
 ```
