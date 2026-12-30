@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 124 Preliminary).
-# Version v0.85.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 125 Preliminary).
+# Version v0.86.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 124 are Preliminary (single-reading-abi
+  16 records are Settled and 125 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 124 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 125 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  140 records (139 analyses and one synthesis, draw-time-labels; 16 Settled, 124 Preliminary) by Tanmay
+  141 records (140 analyses and one synthesis, draw-time-labels; 16 Settled, 125 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 140 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 141 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.85.0"
+version: "v0.86.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1137,3 +1137,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-masking-label-who-masked"
     abstract: "Preliminary, December 30, 2026, version v0.85.0. SINGLE participant-masked 38.6% (27,919/72,248; outcomes assessor modal 47.6%); DOUBLE explicit no-participant 13.1% plus empty who list 9.7% (modern explicit 17.9% in 2024-2026). Legitimate count-of-roles semantics, not sponsor error; label-only uptake is one clean family plus two weakened, no explicit participant-blinded percentage receipt, projections cohort-checked; human second coder owed."
+  - type: generic
+    title: "Salicylic-acid wart removers: diabetes/circulation warning in label documents (salicylic-wart-diabetes-warning/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/salicylic-wart-diabetes-warning"
+    abstract: "Preliminary, December 30, 2026, version v0.86.0. 34/217 documents (15.7%) have no diabetes/circulation language anywhere in the openFDA document, 33/217 (15.2%) after DailyMed full-text rescue of 1/34; monograph eligibility not yet frozen per document, cartons unchecked, documents are not products/patients, absence is not proof of noncompliance."
