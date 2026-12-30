@@ -1,0 +1,111 @@
+item,value,unit,source_location
+patients_2022,32542,patient-years,Table 2
+patients_2023,46014,patient-years,Table 2
+patients_2024,59752,patient-years,Table 2
+patient_years_total,138308,patient-years,Table 2 sum / Results text
+labour_training_cost_3y,2667098,EUR,Table 9 / abstract
+additional_medication_cost_3y,5182864,EUR,Table 9 / abstract
+total_direct_costs_3y,7849962,EUR,Table 9 / abstract
+table10_savings_printed,1147267,EUR,Table 10 stated total
+table10_savings_formula,1147231,EUR,Table 4 rates x 2 visits/patient-year x prices
+table11_savings_printed,6609827,EUR,Table 11 stated total
+table11_savings_own_inputs,7489327,EUR,Table 2 N x Table 5 incidence x reduction x Table 6 cost
+table11_correction,879500,EUR,own-inputs minus printed
+overstatement_stroke_fatalMI_CVD_wrong_incidence,783987,EUR,646628 + 137359
+understatement_nonfatal_angina_revasc_wrong_price,1663486,EUR,six rows priced at 864.79
+tables_savings_sum,7757094,EUR,Table 10 + Table 11 printed
+abstract_stated_reduction,7787765.60,EUR,Results text (abstract rounds to 7787765)
+gap_abstract_vs_tables,30671.60,EUR,abstract minus tables
+headline_net_printed,92869,EUR,Abstract / Results / Table 13
+net_from_tables,92868,EUR,costs minus tables
+net_from_abstract_legs,62196,EUR,costs minus abstract reduction
+net_own_inputs,-786632,EUR,costs minus corrected savings
+corrected_savings,8636594,EUR,Table 10 printed + Table 11 own-inputs
+per_patient_year_headline,0.67,EUR,92869 / 138308
+per_patient_year_abstract_legs,0.45,EUR,62196 / 138308
+per_patient_year_own_inputs,-5.69,EUR,-786632 / 138308
+avoided_events_printed,2742,events,Table 12 stated total
+avoided_events_own_inputs,2377,events,Table 2 N x Table 5 risk reductions
+sensitivity_minus5_net_printed,480723,EUR,Table 13
+sensitivity_minus5_net_own_inputs,-354802,EUR,costs minus 0.95 x corrected savings
+breakeven_benefit_decline_own_inputs,9.1,percent,1 - costs/corrected savings
+patients_dmt2_cvd_2022,10217,patient-years,Table 2
+patients_dmt2_cvd_2023,14447,patient-years,Table 2
+patients_dmt2_cvd_2024,18760,patient-years,Table 2
+patients_cvd_2022,22325,patient-years,Table 2
+patients_cvd_2023,31567,patient-years,Table 2
+patients_cvd_2024,40992,patient-years,Table 2
+visits_per_patient_year,2,visits,Methods / Table 10 basis
+table4_reference_patients,33706,patients,Table 4 denominator
+t10_clinic_outpatient_avoided,7219.1,services,Table 4
+t10_clinic_outpatient_price,10.4,EUR,Table 4
+t10_clinic_outpatient_printed,616150,EUR,Table 10
+t10_specialty_office_avoided,1346,services,Table 4
+t10_specialty_office_price,18.93,EUR,Table 4
+t10_specialty_office_printed,209128,EUR,Table 10
+t10_employee_work_days_avoided,277,services,Table 4
+t10_employee_work_days_price,47.19,EUR,Table 4
+t10_employee_work_days_printed,107280,EUR,Table 10
+t10_laboratory_avoided,240,services,Table 4
+t10_laboratory_price,8.1,EUR,Table 4
+t10_laboratory_printed,15951,EUR,Table 10
+t10_urgent_care_avoided,355,services,Table 4
+t10_urgent_care_price,54.13,EUR,Table 4
+t10_urgent_care_printed,157712,EUR,Table 10
+t10_hospital_admission_avoided,41,services,Table 4
+t10_hospital_admission_price,120.13,EUR,Table 4
+t10_hospital_admission_printed,40422,EUR,Table 10
+t10_nursing_home_avoided,3,services,Table 4
+t10_nursing_home_price,20.0,EUR,Table 4
+t10_nursing_home_printed,492,EUR,Table 10
+t10_home_health_avoided,1,services,Table 4
+t10_home_health_price,16.02,EUR,Table 4
+t10_home_health_printed,131,EUR,Table 10
+t11_heart_failure_dmt2_cvd_incidence_per_1000,23.86,per 1000 patient-years,Table 5
+t11_heart_failure_dmt2_cvd_risk_reduction,0.36,share,Table 5
+t11_heart_failure_dmt2_cvd_event_cost,4832.19,EUR,Table 6 total
+t11_heart_failure_dmt2_cvd_printed,1802380,EUR,Table 11 total
+t11_heart_failure_cvd_incidence_per_1000,9.7,per 1000 patient-years,Table 5
+t11_heart_failure_cvd_risk_reduction,0.36,share,Table 5
+t11_heart_failure_cvd_event_cost,4832.19,EUR,Table 6 total
+t11_heart_failure_cvd_printed,1601073,EUR,Table 11 total
+t11_stroke_dmt2_cvd_incidence_per_1000,14.6,per 1000 patient-years,Table 5
+t11_stroke_dmt2_cvd_risk_reduction,0.315,share,Table 5
+t11_stroke_dmt2_cvd_event_cost,3135.45,EUR,Table 6 total
+t11_stroke_dmt2_cvd_printed,626172,EUR,Table 11 total
+t11_stroke_cvd_incidence_per_1000,7.7,per 1000 patient-years,Table 5
+t11_stroke_cvd_risk_reduction,0.315,share,Table 5
+t11_stroke_cvd_event_cost,3135.45,EUR,Table 6 total
+t11_stroke_cvd_printed,1368224,EUR,Table 11 total
+t11_mi_fatal_dmt2_cvd_incidence_per_1000,18.0,per 1000 patient-years,Table 5
+t11_mi_fatal_dmt2_cvd_risk_reduction,0.18,share,Table 5
+t11_mi_fatal_dmt2_cvd_event_cost,864.79,EUR,Table 6 total
+t11_mi_fatal_dmt2_cvd_printed,121670,EUR,Table 11 total
+t11_mi_fatal_cvd_incidence_per_1000,8.7,per 1000 patient-years,Table 5
+t11_mi_fatal_cvd_risk_reduction,0.18,share,Table 5
+t11_mi_fatal_cvd_event_cost,864.79,EUR,Table 6 total
+t11_mi_fatal_cvd_printed,265857,EUR,Table 11 total
+t11_mi_nonfatal_dmt2_cvd_incidence_per_1000,27.8,per 1000 patient-years,Table 5
+t11_mi_nonfatal_dmt2_cvd_risk_reduction,0.18,share,Table 5
+t11_mi_nonfatal_dmt2_cvd_event_cost,2982.2,EUR,Table 6 total
+t11_mi_nonfatal_dmt2_cvd_printed,187913,EUR,Table 11 total
+t11_mi_nonfatal_cvd_incidence_per_1000,13.0,per 1000 patient-years,Table 5
+t11_mi_nonfatal_cvd_risk_reduction,0.18,share,Table 5
+t11_mi_nonfatal_cvd_event_cost,2982.2,EUR,Table 6 total
+t11_mi_nonfatal_cvd_printed,192007,EUR,Table 11 total
+t11_angina_dmt2_cvd_incidence_per_1000,21.6,per 1000 patient-years,Table 5
+t11_angina_dmt2_cvd_risk_reduction,0.18,share,Table 5
+t11_angina_dmt2_cvd_event_cost,2303.51,EUR,Table 6 total
+t11_angina_dmt2_cvd_printed,146004,EUR,Table 11 total
+t11_angina_cvd_incidence_per_1000,14.6,per 1000 patient-years,Table 5
+t11_angina_cvd_risk_reduction,0.18,share,Table 5
+t11_angina_cvd_event_cost,2303.51,EUR,Table 6 total
+t11_angina_cvd_printed,215639,EUR,Table 11 total
+t11_revascularization_dmt2_cvd_incidence_per_1000,3.85,per 1000 patient-years,Table 5
+t11_revascularization_dmt2_cvd_risk_reduction,0.18,share,Table 5
+t11_revascularization_dmt2_cvd_event_cost,2237.83,EUR,Table 6 total
+t11_revascularization_dmt2_cvd_printed,26024,EUR,Table 11 total
+t11_revascularization_cvd_incidence_per_1000,3.85,per 1000 patient-years,Table 5
+t11_revascularization_cvd_risk_reduction,0.18,share,Table 5
+t11_revascularization_cvd_event_cost,2237.83,EUR,Table 6 total
+t11_revascularization_cvd_printed,56864,EUR,Table 11 total

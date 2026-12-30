@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+<title id="title">Printed vs corrected 3-year net budget impact, Mucalo et al. Healthcare 2022 Croatia CMM model</title>
+<desc id="desc">Bar chart. Printed net +92,869 euros, a small net cost, +0.67 euros per patient-year. Corrected net minus 786,632 euros, a modelled saving, minus 5.69 euros per patient-year, assuming Tables 5 and 6 inputs were intended. Over 138,308 patient-years, not unique patients. Corrected figure is a recalculation, not observed savings.</desc>
+<rect width="720" height="520" fill="#ffffff"/>
+<text x="360" y="34" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#111111">3-year net: printed vs corrected (euros)</text>
+<text x="360" y="58" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Mucalo et al., Healthcare 2022 — Croatia pharmacist CMM model</text>
+<!-- zero line -->
+<line x1="80" y1="150" x2="640" y2="150" stroke="#111111" stroke-width="2"/>
+<text x="72" y="155" text-anchor="end" font-family="sans-serif" font-size="13" fill="#111111">0</text>
+<text x="640" y="138" text-anchor="end" font-family="sans-serif" font-size="12" fill="#333333">net cost (above) / modelled saving (below)</text>
+<!-- printed bar: +92869 up -->
+<rect x="170" y="119" width="130" height="31" fill="#c55a11" stroke="#111111"/>
+<text x="235" y="105" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111111">+€92,869</text>
+<text x="235" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111111">As printed</text>
+<text x="235" y="198" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333333">+€0.67 / patient-year</text>
+<!-- corrected bar: -786632 down, 260px -->
+<rect x="420" y="150" width="130" height="260" fill="#1f6f8b" stroke="#111111"/>
+<text x="485" y="438" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111111">−€786,632</text>
+<text x="485" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff" font-weight="bold">Corrected*</text>
+<text x="485" y="198" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#ffffff">−€5.69 / patient-year</text>
+<text x="360" y="472" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333333">*Assuming Tables 5/6 inputs intended. Model recalculation, not observed savings.</text>
+<text x="360" y="492" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333333">138,308 patient-years (not unique patients). Preliminary, not peer reviewed.</text>
+</svg>

@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 155 records (16 Settled, 139 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 156 records (16 Settled, 140 Preliminary)](README.md)
 
-Version v0.100.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.101.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-155 records by Tanmay Patil (16 Settled, 139 Preliminary; Settled is not peer review), made with
+156 records by Tanmay Patil (16 Settled, 140 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 139 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 140 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 139 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 140 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 139 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 140 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 139 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 140 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -808,3 +808,5 @@ public datasets and registries, not clinical guidance.
 - [michigan-prenatal-syphilis-repeat-screen](michigan-prenatal-syphilis-repeat-screen/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: in Michigan Medicaid deliveries, early-third-window (93-30 days pre-delivery, proxy not statutory concordance) syphilis screening rose 37.1% (2017) to 53.7% (2023) and both-window screening 30.1% to 45.0%, about the size of the US commercial multiple-test rise 28.8% to 43.9% (2017-2021, different definitions/payer, do not pool); about 5.1k more 2023 deliveries had an early-third screen than at 2017 rates (descriptive, deliveries not tests, not law-attributable), 46.3% still had none, gains smallest in Wayne County, early/ever screening fell, and statewide congenital syphilis showed no consistent reduction vs synthetic control 2020-2023 (+1.3% main model p=0.64; augmented log +19.2% p=0.02). Medicaid-only process joined ecologically to statewide outcome; treatment unmeasured; no CS cases averted shown.
 
 - [fluoroquinolone-aortic-warning-lag](fluoroquinolone-aortic-warning-lag/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: eight years after FDA's 2018-12-20 Drug Safety Communication requiring an aortic aneurysm/dissection warning for systemic (oral/intravenous) fluoroquinolones, 215/252 systemic SPL documents carry it in warning fields (effective-2026 documents 114/120; any-section companion 217/252 and 115/120), and 39/41 applications (any-listed) have at least one document carrying it — the 2 all-absent applications are ANDA208682 moxifloxacin tablets (3/3 documents absent) and ANDA076126 ciprofloxacin tablets (15/15 absent; combined 18/18, DailyMed full-text rescue 0/18 for the pair), both with active finished-product listings (listed is not shipped). Documents are not cartons/prescriptions/patients, absence is not proven per-holder noncompliance, all 6 effective-2026 absent documents are not flagged original-packager; never quote the all-routes pooled count bare (ophthalmic/otic excluded by design) or the exact-phrase alias trap.
+
+- [croatia-cmm-budget-impact](croatia-cmm-budget-impact/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: in Mucalo et al. Healthcare 2022 (Croatia CMM model), Results-text savings €7,787,765.60 (abstract: €7,787,765) exceed the paper's own tables (€7,757,094) by €30,671.60, and Table 11 contains two reference-type substitutions (consistent with locked spreadsheet references; workbook not seen) — correcting only those, assuming Tables 5/6 inputs were intended, flips the modelled 3-year net from +€92,869 (+€0.67 per patient-year) to −€786,632 (−€5.69 per patient-year) over 138,308 patient-years (not unique patients), dominant in-model versus the discussion's 'not necessarily dominant… modest cost'. This is a model correction, not observed savings; affordability is unchanged either way, amounts are small, inconsistency is not fraud, no budget appropriation on the printed figure was traced, and authors/journal were not contacted.
