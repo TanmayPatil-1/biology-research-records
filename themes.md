@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 29 records (16 Settled, 13 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 30 records (16 Settled, 14 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 23 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 13 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 23 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 14 are Preliminary (`anaemia-cutoff-over65`, `fib4-prediabetes`, `pregnancy-registry-silence`, `grip-combined-cutoff`, `certain-agreements`, `ckd-screening-frontier`, and the `draw-time-labels` synthesis bundle). Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -215,6 +215,8 @@ replicated), and the Certain-Agreements field was characterised by a
 [`certain-agreements`](certain-agreements/) census. A visibility gap in a form is evidence about the form,
 not direct evidence about trial conduct.
 
+- [`smartwatch-ecg`](smartwatch-ecg/) (Preliminary): who gets a label at all depends on heart rate — post-exercise inconclusive 27.4% (89/325) vs 9.9% pre, 100% above 100 bpm by documented gate.
+
 ---
 
 ## Theme 4 — Labels and registries often say, in their own text, that a group or outcome is under-described
@@ -396,7 +398,7 @@ AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.5.0. Guide page (records cited are 16 Settled, 7 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.6.0. Guide page (records cited are 16 Settled, 7 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 

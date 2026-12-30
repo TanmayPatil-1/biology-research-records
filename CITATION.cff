@@ -31,7 +31,7 @@ message: >-
 title: "Biology Research Records [16 Settled, 7 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  Twenty-one digital research records (twenty-one analyses and one
+  Thirty digital research records (twenty-nine analyses and one
   synthesis, draw-time-labels; 16 Settled, 7 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
@@ -279,3 +279,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ckd-screening-frontier"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Pooled NHANES 2011-Aug 2023: diabetes-only flagging misses 51.7% of high-risk single-measure findings (single-visit is not confirmed CKD); diagnosed-only core captures 84.5%. No screening recommendation."
+  - type: generic
+    title: "Garmin Venu 3 ECG inconclusive rate rises after exercise in 32 healthy young adults (smartwatch-ecg/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/smartwatch-ecg"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.6.0. Also: 32 healthy volunteers, 647 windows; yield only, no AFib accuracy or recovery-time claim."

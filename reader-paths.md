@@ -491,7 +491,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-All twenty-one records appear in at least one path (16 Settled,
+All thirty records appear in at least one path (16 Settled,
 7 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
@@ -522,6 +522,8 @@ background.
 - [grip-combined-cutoff](./grip-combined-cutoff/) — Path 4 — Preliminary
 - [ckd-screening-frontier](./ckd-screening-frontier/) — Preliminary
 - [certain-agreements](./certain-agreements/) — Path 5 — Preliminary
+
+- [smartwatch-ecg](./smartwatch-ecg/) — Path 4 — Preliminary
 
 ## Before you quote anything
 

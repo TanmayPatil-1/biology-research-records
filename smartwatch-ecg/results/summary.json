@@ -1,0 +1,10 @@
+{
+  "participants": 32,
+  "windows": 647,
+  "paired_diff_pp": 17.7,
+  "bootstrap95": [
+    9.3,
+    26.9
+  ],
+  "afib_labels": 3
+}
