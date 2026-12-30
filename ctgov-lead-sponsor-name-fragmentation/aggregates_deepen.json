@@ -1,0 +1,49 @@
+{
+ "snapshot_date": "2026-12-30",
+ "registry_total_studies": 618020,
+ "missing_lead_sponsor_name": 0,
+ "redacted_lead_sponsor_name": 994,
+ "novartis_era_bands_start_date": {
+  "note": "Essie search-term bands, dated studies only; band sums below totals. not_pharmaceuticals = exact Novartis plus other Novartis variants.",
+  "bands": ["before_2010", "2010_2014", "2015_2019", "2020_2024", "2025_2026", "2024_only"],
+  "novartis_pharmaceuticals": [658, 756, 470, 580, 216, 94],
+  "novartis_not_pharmaceuticals": [708, 155, 22, 19, 0, 2],
+  "fragment_share_percent": [51.8, 17.0, 4.5, 3.2, 0.0, 2.1]
+ },
+ "pfizer_historical_strings_era": {
+  "wyeth_string_total": 484,
+  "wyeth_pre_2010_share_percent": 98.7,
+  "wyeth_since_2015": 0,
+  "upjohn_exact_string_total": 434,
+  "upjohn_pre_2015_share_percent": 97.4
+ },
+ "merck_collision": {
+  "search_merck": 2772,
+  "merck_sharp_and_dohme_phrase": 2204,
+  "exact_merck_sharp_and_dohme_llc": 2172,
+  "merck_kgaa": 345,
+  "other_merck_strings": 223,
+  "emd_serono_missed_by_merck_search": 179,
+  "starts_2025_2026": {"total": 183, "msd": 165, "kgaa": 11, "other": 7}
+ },
+ "gsk": {"exact_gsk": 0, "search_gsk": 137, "exact_glaxosmithkline": 3664},
+ "within_2024_control": {
+  "cohort": "interventional studies starting 2024",
+  "n": 30933,
+  "distinct_raw_names": 8562,
+  "distinct_normalized_range": [8552, 8556],
+  "normalization": "suffix/pharma-word normalization, rule-dependent count reported as range",
+  "industry_top12_identical_raw_vs_normalized": true
+ },
+ "second_coder": {
+  "items": 60,
+  "agreement": "50/60 = 83.3%",
+  "cohens_kappa": 0.78,
+  "original_counts": {"SAME": 14, "SUB": 16, "HIST": 8, "DISTINCT": 18, "COLLISION": 4},
+  "second_counts": {"SAME": 12, "SUB": 14, "HIST": 7, "DISTINCT": 23, "COLLISION": 4},
+  "trial_weighted_distinct_upper_bound": "957/3147 = 30.4%",
+  "kill_threshold_percent": 40,
+  "kill_fires": false
+ },
+ "independent_rerun": "2026-12-30, zero drift on headline cells"
+}

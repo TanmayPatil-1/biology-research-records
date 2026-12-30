@@ -1,0 +1,1 @@
+Bar chart of the Novartis non-Pharmaceuticals fragment share by start era: 51.8 percent before 2010, 17.0 percent in 2010 to 2014, 4.5 percent in 2015 to 2019, 3.2 percent in 2020 to 2024, and 0 percent in 2025 to 2026. The era table in README.md gives the same values.

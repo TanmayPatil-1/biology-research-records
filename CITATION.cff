@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 107 Preliminary).
-# Version v0.67.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 108 Preliminary).
+# Version v0.68.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 107 are Preliminary (single-reading-abi
+  16 records are Settled and 108 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 107 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 108 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  123 records (122 analyses and one synthesis, draw-time-labels; 16 Settled, 107 Preliminary) by Tanmay
+  124 records (123 analyses and one synthesis, draw-time-labels; 16 Settled, 108 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 123 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 124 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.67.0"
+version: "v0.68.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1001,3 +1001,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/noaa-storm-events-join-deletion"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; source data not relicensed. Version/snapshot v0.67.0. Also: See also the grain/join records grouped in Theme 3 of themes.md."
+  - type: generic
+    title: "ClinicalTrials.gov lead-sponsor names: historical fragmentation in all-time raw-name tables, no public registry/AACT sponsor entity identifier (ctgov-lead-sponsor-name-fragmentation/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ctgov-lead-sponsor-name-fragmentation"
+    abstract: "Preliminary, 2026-12-30, version v0.68.0. All-time raw-name grouping splits the Novartis corporate group (\"Novartis Pharmaceuticals\" 2,735 + \"Novartis\" 714 = 3,449 named-fragment subtotal, largest fragment 79.3% of that subtotal and at most 75.0% of the 3,646 search universe) because ClinicalTrials.gov has no public registry/AACT sponsor entity identifier (name + agency class only; canonical IDs are proprietary downstream) — historical scope inseparable: fragment share 51.8% of dated starts before 2010, 2.1% in 2024, 0% in 2025–26, within-2024 control flat (8,562 raw vs about 8,552–8,556 normalized distinct names, industry top-12 identical), known/vendor-solved problem, subsidiary/historical rollups are labelled analyst choices in a sensitivity table (never same-legal-entity claims), 53,398 distinct raw names is context (mostly legitimately distinct sponsors), and the live consequence is a disclosed-design blog league table splitting the two Novartis names (ConductScience ranks 5/13 by total trials)."

@@ -1,0 +1,304 @@
+{
+ "unique_lead_sponsor_names": 53398,
+ "missing": 0,
+ "top_exact_names": [
+  {
+   "value": "Assiut University",
+   "studiesCount": 5132
+  },
+  {
+   "value": "Cairo University",
+   "studiesCount": 5039
+  },
+  {
+   "value": "GlaxoSmithKline",
+   "studiesCount": 3664
+  },
+  {
+   "value": "Assistance Publique - H\u00f4pitaux de Paris",
+   "studiesCount": 3622
+  },
+  {
+   "value": "National Cancer Institute (NCI)",
+   "studiesCount": 3562
+  },
+  {
+   "value": "AstraZeneca",
+   "studiesCount": 3519
+  },
+  {
+   "value": "Pfizer",
+   "studiesCount": 3347
+  },
+  {
+   "value": "Mayo Clinic",
+   "studiesCount": 3294
+  },
+  {
+   "value": "M.D. Anderson Cancer Center",
+   "studiesCount": 3058
+  },
+  {
+   "value": "Novartis Pharmaceuticals",
+   "studiesCount": 2735
+  },
+  {
+   "value": "National Taiwan University Hospital",
+   "studiesCount": 2629
+  },
+  {
+   "value": "Massachusetts General Hospital",
+   "studiesCount": 2608
+  },
+  {
+   "value": "National Institute of Allergy and Infectious Diseases (NIAID)",
+   "studiesCount": 2452
+  },
+  {
+   "value": "Boehringer Ingelheim",
+   "studiesCount": 2311
+  },
+  {
+   "value": "Riphah International University",
+   "studiesCount": 2277
+  },
+  {
+   "value": "University of California, San Francisco",
+   "studiesCount": 2179
+  },
+  {
+   "value": "Stanford University",
+   "studiesCount": 2178
+  },
+  {
+   "value": "Merck Sharp & Dohme LLC",
+   "studiesCount": 2172
+  },
+  {
+   "value": "Eli Lilly and Company",
+   "studiesCount": 2121
+  },
+  {
+   "value": "Hoffmann-La Roche",
+   "studiesCount": 2109
+  },
+  {
+   "value": "Duke University",
+   "studiesCount": 2069
+  },
+  {
+   "value": "Ain Shams University",
+   "studiesCount": 1984
+  },
+  {
+   "value": "Memorial Sloan Kettering Cancer Center",
+   "studiesCount": 1968
+  },
+  {
+   "value": "Seoul National University Hospital",
+   "studiesCount": 1913
+  },
+  {
+   "value": "Hospices Civils de Lyon",
+   "studiesCount": 1879
+  },
+  {
+   "value": "Johns Hopkins University",
+   "studiesCount": 1821
+  },
+  {
+   "value": "Washington University School of Medicine",
+   "studiesCount": 1809
+  },
+  {
+   "value": "Yale University",
+   "studiesCount": 1787
+  },
+  {
+   "value": "VA Office of Research and Development",
+   "studiesCount": 1786
+  },
+  {
+   "value": "Sun Yat-sen University",
+   "studiesCount": 1701
+  },
+  {
+   "value": "Bayer",
+   "studiesCount": 1681
+  },
+  {
+   "value": "University of Pennsylvania",
+   "studiesCount": 1672
+  },
+  {
+   "value": "Sanofi",
+   "studiesCount": 1576
+  },
+  {
+   "value": "Bristol-Myers Squibb",
+   "studiesCount": 1570
+  },
+  {
+   "value": "University of Colorado, Denver",
+   "studiesCount": 1553
+  },
+  {
+   "value": "University of Michigan",
+   "studiesCount": 1512
+  },
+  {
+   "value": "Chinese University of Hong Kong",
+   "studiesCount": 1470
+  },
+  {
+   "value": "University Health Network, Toronto",
+   "studiesCount": 1450
+  },
+  {
+   "value": "University of Washington",
+   "studiesCount": 1446
+  },
+  {
+   "value": "NYU Langone Health",
+   "studiesCount": 1436
+  },
+  {
+   "value": "Northwestern University",
+   "studiesCount": 1433
+  },
+  {
+   "value": "Novo Nordisk A/S",
+   "studiesCount": 1429
+  },
+  {
+   "value": "Yonsei University",
+   "studiesCount": 1427
+  },
+  {
+   "value": "University of Pittsburgh",
+   "studiesCount": 1425
+  },
+  {
+   "value": "University of Alabama at Birmingham",
+   "studiesCount": 1423
+  },
+  {
+   "value": "Emory University",
+   "studiesCount": 1409
+  },
+  {
+   "value": "University of North Carolina, Chapel Hill",
+   "studiesCount": 1380
+  },
+  {
+   "value": "Wake Forest University Health Sciences",
+   "studiesCount": 1356
+  },
+  {
+   "value": "University of British Columbia",
+   "studiesCount": 1351
+  },
+  {
+   "value": "Fudan University",
+   "studiesCount": 1328
+  },
+  {
+   "value": "University of Aarhus",
+   "studiesCount": 1307
+  },
+  {
+   "value": "The University of Hong Kong",
+   "studiesCount": 1304
+  },
+  {
+   "value": "University of Florida",
+   "studiesCount": 1297
+  },
+  {
+   "value": "Brigham and Women's Hospital",
+   "studiesCount": 1273
+  },
+  {
+   "value": "University Hospital, Montpellier",
+   "studiesCount": 1271
+  },
+  {
+   "value": "Sohag University",
+   "studiesCount": 1269
+  },
+  {
+   "value": "University of Minnesota",
+   "studiesCount": 1225
+  },
+  {
+   "value": "University of Wisconsin, Madison",
+   "studiesCount": 1198
+  },
+  {
+   "value": "University of California, Los Angeles",
+   "studiesCount": 1178
+  },
+  {
+   "value": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+   "studiesCount": 1168
+  }
+ ],
+ "essie_search_counts": {
+  "Novartis": 3646,
+  "Pfizer": 3915,
+  "Merck": 2772,
+  "Sanofi": 2351,
+  "Astellas": 943,
+  "Janssen": 1745,
+  "AbbVie": 1213,
+  "GSK": 137,
+  "AstraZeneca": 3522,
+  "GlaxoSmithKline": 3664,
+  "Bayer": 1681,
+  "Boehringer Ingelheim": 2311,
+  "Vanderbilt University": 1368
+ },
+ "clusters_exact_lower_bound": {
+  "Novartis": {
+   "fragments": {
+    "Novartis Pharmaceuticals": 2735,
+    "Novartis": 714
+   },
+   "cluster_total_lower_bound": 3449,
+   "largest_fragment_share": 0.793
+  },
+  "Roche_group": {
+   "fragments": {
+    "Hoffmann-La Roche": 2109,
+    "Genentech, Inc.": 527
+   },
+   "cluster_total_lower_bound": 2636,
+   "largest_fragment_share": 0.8001
+  },
+  "Pfizer_historical": {
+   "fragments": {
+    "Pfizer": 3347,
+    "Wyeth is now a wholly owned subsidiary of Pfizer": 484,
+    "Pfizer's Upjohn has merged with Mylan to form Viatris Inc.": 434
+   },
+   "cluster_total_lower_bound": 4265,
+   "largest_fragment_share": 0.7848
+  },
+  "JnJ": {
+   "fragments": {
+    "Janssen Research & Development, LLC": 937,
+    "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.": 465
+   },
+   "cluster_total_lower_bound": 1402,
+   "largest_fragment_share": 0.6683
+  },
+  "Vanderbilt": {
+   "fragments": {
+    "Vanderbilt University Medical Center": 845,
+    "Vanderbilt University": 523
+   },
+   "cluster_total_lower_bound": 1368,
+   "largest_fragment_share": 0.6177
+  }
+ }
+}
