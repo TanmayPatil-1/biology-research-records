@@ -1,0 +1,681 @@
+{
+ "ancestry_rows": 316362,
+ "initial_rows": 278880,
+ "initial_studies": 247771,
+ "date_min": "2005-03-10",
+ "date_max": "2026-11-20",
+ "stages": {
+  "initial": 278880,
+  "replication": 37482
+ },
+ "missing_N_initial": 21,
+ "summed": [
+  {
+   "label": "initial_all",
+   "rows": 278880,
+   "studies": 247771,
+   "summed_N": 21263151266.0,
+   "exact_euro_pct": 91.36638576270005,
+   "any_euro_pct": 92.45900982906548,
+   "frac_euro_pct": 91.69754629470533,
+   "uk_any_share_pct": 81.1552552494549,
+   "uk_only_share_pct": 74.49725375527505
+  },
+  {
+   "label": "initial+replication",
+   "rows": 316362,
+   "studies": 247773,
+   "summed_N": 21776494473.0,
+   "exact_euro_pct": 90.98770768438732,
+   "any_euro_pct": 92.16359816261598,
+   "frac_euro_pct": 91.34677104368696,
+   "uk_any_share_pct": 80.31967906352564,
+   "uk_only_share_pct": 73.46733918003277
+  },
+  {
+   "label": "UK_any_rows",
+   "rows": 108170,
+   "studies": 102748,
+   "summed_N": 17256164684.0,
+   "exact_euro_pct": 98.0263710376166,
+   "any_euro_pct": 98.81214842490431,
+   "frac_euro_pct": 98.25225020488381,
+   "uk_any_share_pct": 100.0,
+   "uk_only_share_pct": 91.79596999145097
+  },
+  {
+   "label": "UK_only_rows",
+   "rows": 100034,
+   "studies": 96196,
+   "summed_N": 15840463755.0,
+   "exact_euro_pct": 98.79087093053356,
+   "any_euro_pct": 98.92384058549932,
+   "frac_euro_pct": 98.84852144879643,
+   "uk_any_share_pct": 100.0,
+   "uk_only_share_pct": 100.0
+  },
+  {
+   "label": "excl_UK_any",
+   "rows": 170710,
+   "studies": 149849,
+   "summed_N": 4006986582.0,
+   "exact_euro_pct": 62.68503124725462,
+   "any_euro_pct": 65.09909643116444,
+   "frac_euro_pct": 63.46958799881239,
+   "uk_any_share_pct": 0.0,
+   "uk_only_share_pct": 0.0
+  },
+  {
+   "label": "excl_UK_only",
+   "rows": 178846,
+   "studies": 155882,
+   "summed_N": 5422687511.0,
+   "exact_euro_pct": 69.6783781166696,
+   "any_euro_pct": 73.57429315089294,
+   "frac_euro_pct": 70.80850142322669,
+   "uk_any_share_pct": 26.106998165176034,
+   "uk_only_share_pct": 0.0
+  },
+  {
+   "label": "excl_NR",
+   "rows": 270001,
+   "studies": 241925,
+   "summed_N": 21129732846.0,
+   "exact_euro_pct": 91.94329598292924,
+   "any_euro_pct": 93.04281915103206,
+   "frac_euro_pct": 92.27654754539233,
+   "uk_any_share_pct": 81.30301064006174,
+   "uk_only_share_pct": 74.62911307932208
+  },
+  {
+   "label": "single_label_only",
+   "rows": 264691,
+   "studies": 237664,
+   "summed_N": 20993238215.0,
+   "exact_euro_pct": 92.5410963855916,
+   "any_euro_pct": 92.5410963855916,
+   "frac_euro_pct": 92.5410963855916,
+   "uk_any_share_pct": 81.39660608333644,
+   "uk_only_share_pct": 75.2277435060773
+  }
+ ],
+ "fractional_shares_pct": {
+  "European": 91.698,
+  "East Asian": 3.753,
+  "African American or Afro-Caribbean": 1.884,
+  "Hispanic or Latin American": 0.972,
+  "NR": 0.787,
+  "South Asian": 0.424,
+  "African unspecified": 0.271,
+  "Central Asian": 0.056,
+  "Greater Middle Eastern": 0.048,
+  "Other admixed ancestry": 0.035,
+  "Asian unspecified": 0.031,
+  "Sub-Saharan African": 0.017,
+  "Other": 0.011,
+  "South East Asian": 0.01,
+  "Native American": 0.003,
+  "Oceanian": 0.001,
+  "Aboriginal Australian": 0.0
+ },
+ "study": {
+  "n": 247771,
+  "euro_only_pct": 66.2656243063151,
+  "any_euro_pct": 74.68751387369788,
+  "median_summed_N": 6136.0
+ },
+ "publication": {
+  "n": 7926,
+  "euro_only_pct": 51.48877113298006,
+  "any_euro_pct": 70.26242745394903,
+  "median_summed_N": 7624.5
+ },
+ "year_bands": [
+  {
+   "label": "2005-2010",
+   "rows": 1081,
+   "studies": 963,
+   "summed_N": 6202295.0,
+   "exact_euro_pct": 89.07091649139552,
+   "any_euro_pct": 91.06917681277656,
+   "frac_euro_pct": 90.05127978932838,
+   "uk_any_share_pct": 39.30261298438723,
+   "uk_only_share_pct": 4.519568966003713,
+   "study_euro_only_pct": 70.50882658359295,
+   "study_any_euro_pct": 79.75077881619937,
+   "non_euro_studies": 284
+  },
+  {
+   "label": "2011-2016",
+   "rows": 5294,
+   "studies": 4394,
+   "summed_N": 68958721.0,
+   "exact_euro_pct": 86.00918656829496,
+   "any_euro_pct": 86.36666564624944,
+   "frac_euro_pct": 86.15180519855252,
+   "uk_any_share_pct": 41.165000725579006,
+   "uk_only_share_pct": 14.260006359456696,
+   "study_euro_only_pct": 61.85707783340919,
+   "study_any_euro_pct": 72.8720983158853,
+   "non_euro_studies": 1676
+  },
+  {
+   "label": "2017-2019",
+   "rows": 13118,
+   "studies": 11290,
+   "summed_N": 900194843.0,
+   "exact_euro_pct": 94.54152282896382,
+   "any_euro_pct": 96.09691209928427,
+   "frac_euro_pct": 95.28213018992358,
+   "uk_any_share_pct": 81.43390730355473,
+   "uk_only_share_pct": 73.6392159047283,
+   "study_euro_only_pct": 73.81753764393268,
+   "study_any_euro_pct": 81.61204605845882,
+   "non_euro_studies": 2956
+  },
+  {
+   "label": "2020-2022",
+   "rows": 79597,
+   "studies": 66136,
+   "summed_N": 5111565530.0,
+   "exact_euro_pct": 92.39738080791072,
+   "any_euro_pct": 94.3379118921322,
+   "frac_euro_pct": 92.94585482123227,
+   "uk_any_share_pct": 88.33089920300797,
+   "uk_only_share_pct": 80.38924687325685,
+   "study_euro_only_pct": 65.84462320067739,
+   "study_any_euro_pct": 72.32520866094109,
+   "non_euro_studies": 22589
+  },
+  {
+   "label": "2023-2026",
+   "rows": 179790,
+   "studies": 164988,
+   "summed_N": 15176229877.0,
+   "exact_euro_pct": 90.85607601988751,
+   "any_euro_pct": 91.63863404623889,
+   "frac_euro_pct": 91.09034694394698,
+   "uk_any_share_pct": 78.92068470939385,
+   "uk_only_share_pct": 72.86595256282438,
+   "study_euro_only_pct": 66.01025529129392,
+   "study_any_euro_pct": 75.17940698717483,
+   "non_euro_studies": 56079
+  }
+ ],
+ "yearly": [
+  {
+   "label": "2005",
+   "rows": 4,
+   "studies": 2,
+   "summed_N": 1032.0,
+   "exact_euro_pct": 86.24031007751938,
+   "any_euro_pct": 86.24031007751938,
+   "frac_euro_pct": 86.24031007751938,
+   "uk_any_share_pct": 0.0,
+   "uk_only_share_pct": 0.0,
+   "year": 2005,
+   "study_euro_only_pct": 50.0
+  },
+  {
+   "label": "2006",
+   "rows": 9,
+   "studies": 8,
+   "summed_N": 5701.0,
+   "exact_euro_pct": 67.72496053323978,
+   "any_euro_pct": 67.72496053323978,
+   "frac_euro_pct": 67.72496053323978,
+   "uk_any_share_pct": 0.0,
+   "uk_only_share_pct": 0.0,
+   "year": 2006,
+   "study_euro_only_pct": 62.5
+  },
+  {
+   "label": "2007",
+   "rows": 123,
+   "studies": 122,
+   "summed_N": 293605.0,
+   "exact_euro_pct": 87.49442277890363,
+   "any_euro_pct": 87.49442277890363,
+   "frac_euro_pct": 87.49442277890363,
+   "uk_any_share_pct": 26.301663800003407,
+   "uk_only_share_pct": 20.105924626624205,
+   "year": 2007,
+   "study_euro_only_pct": 72.1311475409836
+  },
+  {
+   "label": "2008",
+   "rows": 194,
+   "studies": 176,
+   "summed_N": 1027139.0,
+   "exact_euro_pct": 97.2056362381333,
+   "any_euro_pct": 97.64900368888729,
+   "frac_euro_pct": 97.42473998163831,
+   "uk_any_share_pct": 34.954275906182126,
+   "uk_only_share_pct": 5.5325520693888555,
+   "year": 2008,
+   "study_euro_only_pct": 84.6590909090909
+  },
+  {
+   "label": "2009",
+   "rows": 308,
+   "studies": 268,
+   "summed_N": 1688806.0,
+   "exact_euro_pct": 89.89487247203054,
+   "any_euro_pct": 91.30290868222875,
+   "frac_euro_pct": 90.56604826977505,
+   "uk_any_share_pct": 25.849268654895827,
+   "uk_only_share_pct": 4.436507212788206,
+   "year": 2009,
+   "study_euro_only_pct": 70.52238805970148
+  },
+  {
+   "label": "2010",
+   "rows": 443,
+   "studies": 387,
+   "summed_N": 3186012.0,
+   "exact_euro_pct": 86.19600302823719,
+   "any_euro_pct": 89.1967764088773,
+   "frac_euro_pct": 87.67809621139742,
+   "uk_any_share_pct": 49.116826929716524,
+   "uk_only_share_pct": 2.8102216815253676,
+   "year": 2010,
+   "study_euro_only_pct": 63.82428940568475
+  },
+  {
+   "label": "2011",
+   "rows": 507,
+   "studies": 443,
+   "summed_N": 3481564.0,
+   "exact_euro_pct": 82.09962534079511,
+   "any_euro_pct": 82.18903917894372,
+   "frac_euro_pct": 82.13474174250423,
+   "uk_any_share_pct": 42.25126983160442,
+   "uk_only_share_pct": 3.9296994109543872,
+   "year": 2011,
+   "study_euro_only_pct": 58.69074492099323
+  },
+  {
+   "label": "2012",
+   "rows": 553,
+   "studies": 465,
+   "summed_N": 4109938.0,
+   "exact_euro_pct": 73.79928845641953,
+   "any_euro_pct": 76.15647729965757,
+   "frac_euro_pct": 74.94139611514011,
+   "uk_any_share_pct": 40.37430734964858,
+   "uk_only_share_pct": 4.443716669205229,
+   "year": 2012,
+   "study_euro_only_pct": 57.8494623655914
+  },
+  {
+   "label": "2013",
+   "rows": 652,
+   "studies": 561,
+   "summed_N": 5680692.0,
+   "exact_euro_pct": 78.2461538136551,
+   "any_euro_pct": 79.25103138842944,
+   "frac_euro_pct": 78.46164692611393,
+   "uk_any_share_pct": 38.068918364171125,
+   "uk_only_share_pct": 2.254126785961992,
+   "year": 2013,
+   "study_euro_only_pct": 57.39750445632799
+  },
+  {
+   "label": "2014",
+   "rows": 1165,
+   "studies": 1023,
+   "summed_N": 7982467.0,
+   "exact_euro_pct": 87.7342931702693,
+   "any_euro_pct": 88.00687807415927,
+   "frac_euro_pct": 87.85445443536857,
+   "uk_any_share_pct": 61.39406526829362,
+   "uk_only_share_pct": 3.8023708710602877,
+   "year": 2014,
+   "study_euro_only_pct": 77.90811339198436
+  },
+  {
+   "label": "2015",
+   "rows": 1038,
+   "studies": 800,
+   "summed_N": 13338371.0,
+   "exact_euro_pct": 88.36120992585977,
+   "any_euro_pct": 88.6358686529262,
+   "frac_euro_pct": 88.46484726908055,
+   "uk_any_share_pct": 22.79399036059201,
+   "uk_only_share_pct": 1.8892786832814892,
+   "year": 2015,
+   "study_euro_only_pct": 59.62499999999999
+  },
+  {
+   "label": "2016",
+   "rows": 1379,
+   "studies": 1102,
+   "summed_N": 34365689.0,
+   "exact_euro_pct": 87.83513404896378,
+   "any_euro_pct": 87.9254654257041,
+   "frac_euro_pct": 87.8774105183807,
+   "uk_any_share_pct": 44.092839226939404,
+   "uk_only_share_pct": 25.695678617123026,
+   "year": 2016,
+   "study_euro_only_pct": 53.81125226860254
+  },
+  {
+   "label": "2017",
+   "rows": 2922,
+   "studies": 2450,
+   "summed_N": 39818989.0,
+   "exact_euro_pct": 83.13135976405628,
+   "any_euro_pct": 84.76358101407347,
+   "frac_euro_pct": 83.89549720504313,
+   "uk_any_share_pct": 55.31524670302403,
+   "uk_only_share_pct": 16.9447546747106,
+   "year": 2017,
+   "study_euro_only_pct": 75.10204081632654
+  },
+  {
+   "label": "2018",
+   "rows": 6752,
+   "studies": 6272,
+   "summed_N": 703709255.0,
+   "exact_euro_pct": 97.51187896484323,
+   "any_euro_pct": 98.03655033640278,
+   "frac_euro_pct": 97.77381303589648,
+   "uk_any_share_pct": 90.14221917544626,
+   "uk_only_share_pct": 85.91367254364162,
+   "year": 2018,
+   "study_euro_only_pct": 88.3609693877551
+  },
+  {
+   "label": "2019",
+   "rows": 3444,
+   "studies": 2568,
+   "summed_N": 156666599.0,
+   "exact_euro_pct": 84.09943781316144,
+   "any_euro_pct": 90.2650398378789,
+   "frac_euro_pct": 86.98415171868682,
+   "uk_any_share_pct": 48.95665284723517,
+   "uk_only_share_pct": 32.914947620711416,
+   "year": 2019,
+   "study_euro_only_pct": 37.07165109034268
+  },
+  {
+   "label": "2020",
+   "rows": 4288,
+   "studies": 3587,
+   "summed_N": 291908868.0,
+   "exact_euro_pct": 83.21071869594589,
+   "any_euro_pct": 88.10840786104518,
+   "frac_euro_pct": 84.30533844931097,
+   "uk_any_share_pct": 64.82108964226465,
+   "uk_only_share_pct": 41.571463666530335,
+   "year": 2020,
+   "study_euro_only_pct": 70.1979369947031
+  },
+  {
+   "label": "2021",
+   "rows": 31478,
+   "studies": 29272,
+   "summed_N": 3989117185.0,
+   "exact_euro_pct": 95.38084211481996,
+   "any_euro_pct": 95.72170176795646,
+   "frac_euro_pct": 95.52967966370926,
+   "uk_any_share_pct": 95.68691026057185,
+   "uk_only_share_pct": 91.00180211928269,
+   "year": 2021,
+   "study_euro_only_pct": 82.22875102487018
+  },
+  {
+   "label": "2022",
+   "rows": 43831,
+   "studies": 33277,
+   "summed_N": 830539477.0,
+   "exact_euro_pct": 81.2965133745232,
+   "any_euro_pct": 89.88098647597458,
+   "frac_euro_pct": 83.57250539633577,
+   "uk_any_share_pct": 61.26262749579091,
+   "uk_only_share_pct": 43.05992994960311,
+   "year": 2022,
+   "study_euro_only_pct": 50.963127685788976
+  },
+  {
+   "label": "2023",
+   "rows": 22450,
+   "studies": 21248,
+   "summed_N": 722868980.0,
+   "exact_euro_pct": 88.49031466255475,
+   "any_euro_pct": 90.97214131390726,
+   "frac_euro_pct": 89.36817242455197,
+   "uk_any_share_pct": 68.38363142930825,
+   "uk_only_share_pct": 54.90864886746143,
+   "year": 2023,
+   "study_euro_only_pct": 50.50357680722891
+  },
+  {
+   "label": "2024",
+   "rows": 42551,
+   "studies": 33490,
+   "summed_N": 2833891673.0,
+   "exact_euro_pct": 78.91155714617183,
+   "any_euro_pct": 79.28619838955997,
+   "frac_euro_pct": 79.03761122346896,
+   "uk_any_share_pct": 24.743439549250546,
+   "uk_only_share_pct": 20.142407398223792,
+   "year": 2024,
+   "study_euro_only_pct": 57.653030755449386
+  },
+  {
+   "label": "2025",
+   "rows": 64911,
+   "studies": 62312,
+   "summed_N": 2613921155.0,
+   "exact_euro_pct": 85.91339094923848,
+   "any_euro_pct": 87.41500942479652,
+   "frac_euro_pct": 86.34368518772601,
+   "uk_any_share_pct": 85.06279891980904,
+   "uk_only_share_pct": 78.29351371541273,
+   "year": 2025,
+   "study_euro_only_pct": 68.21960457054821
+  },
+  {
+   "label": "2026",
+   "rows": 49878,
+   "studies": 47938,
+   "summed_N": 9005548069.0,
+   "exact_euro_pct": 96.23935716732444,
+   "any_euro_pct": 96.80516837181295,
+   "frac_euro_pct": 96.39912472707125,
+   "uk_any_share_pct": 95.03234715341787,
+   "uk_only_share_pct": 89.32318263549318,
+   "year": 2026,
+   "study_euro_only_pct": 75.85005632275022
+  }
+ ],
+ "concentration": {
+  "top1_pub_share_pct": 31.86659017863754,
+  "top10_pub_share_pct": 73.15671670865308,
+  "top100_pub_share_pct": 89.57451609468318
+ },
+ "large_rows": {
+  "N>100000": {
+   "rows": 52930,
+   "share_summed_pct": 88.51561396779088,
+   "exact_euro_pct": 94.12849923540395
+  },
+  "N<=100000": {
+   "rows": 225929,
+   "share_summed_pct": 11.484386032209116,
+   "exact_euro_pct": 70.07746625064298
+  },
+  "N>400000": {
+   "rows": 27861,
+   "share_summed_pct": 61.241658050103624,
+   "exact_euro_pct": 97.87987329387336
+  },
+  "N<=400000": {
+   "rows": 250998,
+   "share_summed_pct": 38.758341949896376,
+   "exact_euro_pct": 81.07449101102593
+  }
+ },
+ "cohort_join": {
+  "studies_in_ancestry": 247771,
+  "matched": 232705,
+  "matched_summed_N_share_pct": 96.97637995442363,
+  "cohort_missing_studies": 15066
+ },
+ "cohorts": {
+  "UKB_or_UKBB": {
+   "studies": 77214,
+   "summed_N": 16804042151.0,
+   "share_summed_pct": 79.02893574326322,
+   "exact_euro_pct": 97.6858325901256,
+   "excl_exact_euro_pct": 67.55170706335137
+  },
+  "UKB_only": {
+   "studies": 71666,
+   "summed_N": 15912896257.0,
+   "share_summed_pct": 74.83790176691677,
+   "exact_euro_pct": 97.61671367754208,
+   "excl_exact_euro_pct": 72.77646443861308
+  },
+  "FinnGen_FG": {
+   "studies": 760,
+   "summed_N": 603398060.0,
+   "share_summed_pct": 2.837764038131261,
+   "exact_euro_pct": 81.1679106160865,
+   "excl_exact_euro_pct": 91.66424702256435
+  },
+  "BBJ": {
+   "studies": 5100,
+   "summed_N": 609699418.0,
+   "share_summed_pct": 2.8673991468748836,
+   "exact_euro_pct": 30.604441383934535,
+   "excl_exact_euro_pct": 93.1601063667389
+  },
+  "MVP": {
+   "studies": 8114,
+   "summed_N": 2338522526.0,
+   "share_summed_pct": 10.998005407313833,
+   "exact_euro_pct": 74.76134065684856,
+   "excl_exact_euro_pct": 93.41827658490699
+  }
+ },
+ "cohort_top": [
+  {
+   "token": "UKB",
+   "studies": 71666,
+   "share_pct": 74.83790176691677,
+   "euro_pct": 97.61671367754208
+  },
+  {
+   "token": "MVP",
+   "studies": 8114,
+   "share_pct": 10.998005407313833,
+   "euro_pct": 74.76134065684856
+  },
+  {
+   "token": "UKBB",
+   "studies": 5548,
+   "share_pct": 4.191033976346448,
+   "euro_pct": 98.92006605598522
+  },
+  {
+   "token": "EB",
+   "studies": 1556,
+   "share_pct": 2.906915519095005,
+   "euro_pct": 91.61390723823824
+  },
+  {
+   "token": "BBJ",
+   "studies": 5100,
+   "share_pct": 2.8673991468748836,
+   "euro_pct": 30.604441383934535
+  },
+  {
+   "token": "FinnGen",
+   "studies": 760,
+   "share_pct": 2.837764038131261,
+   "euro_pct": 81.1679106160865
+  },
+  {
+   "token": "NR",
+   "studies": 9633,
+   "share_pct": 1.6390149918994608,
+   "euro_pct": 88.23948048883842
+  },
+  {
+   "token": "CMUH",
+   "studies": 1149,
+   "share_pct": 1.124214064084813,
+   "euro_pct": 0.664677384419211
+  },
+  {
+   "token": "HUNT",
+   "studies": 1372,
+   "share_pct": 1.0812278016740513,
+   "euro_pct": 68.25260074893379
+  },
+  {
+   "token": "BioVU",
+   "studies": 408,
+   "share_pct": 0.970170923487988,
+   "euro_pct": 76.47940029117707
+  }
+ ],
+ "ukb_by_band": [
+  {
+   "band": "2005-2010",
+   "summed_N": 6202295.0,
+   "ukb_share_pct": 0.0,
+   "uk_any_share_pct": 39.30261298438723,
+   "exact_euro_pct": 89.07091649139552,
+   "excl_ukb_euro_pct": 89.07091649139552
+  },
+  {
+   "band": "2011-2016",
+   "summed_N": 68958721.0,
+   "ukb_share_pct": 0.0,
+   "uk_any_share_pct": 41.165000725579006,
+   "exact_euro_pct": 86.00918656829496,
+   "excl_ukb_euro_pct": 86.00918656829496
+  },
+  {
+   "band": "2017-2019",
+   "summed_N": 900194843.0,
+   "ukb_share_pct": 61.98273399795515,
+   "uk_any_share_pct": 81.43390730355473,
+   "exact_euro_pct": 94.54152282896382,
+   "excl_ukb_euro_pct": 85.64211016451686
+  },
+  {
+   "band": "2020-2022",
+   "summed_N": 5111565530.0,
+   "ukb_share_pct": 86.1117204341113,
+   "uk_any_share_pct": 88.33089920300797,
+   "exact_euro_pct": 92.39738080791072,
+   "excl_ukb_euro_pct": 70.36344574829305
+  },
+  {
+   "band": "2023-2026",
+   "summed_N": 15176229877.0,
+   "ukb_share_pct": 78.045864177048,
+   "uk_any_share_pct": 78.92068470939385,
+   "exact_euro_pct": 90.85607601988751,
+   "excl_ukb_euro_pct": 64.67236563288907
+  }
+ ],
+ "dedup_heuristics": {
+  "identical_rec_label_N_once": {
+   "summed_N": 5058295001.0,
+   "euro_pct": 81.53535183662966
+  },
+  "maxN_per_rec_label": {
+   "summed_N": 403606514.0,
+   "euro_pct": 70.89390856560853
+  },
+  "capped_50k": {
+   "summed_N": 4930067014.0,
+   "euro_pct": 80.33062538001435
+  }
+ }
+}

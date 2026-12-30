@@ -1,0 +1,60 @@
+{
+ "ukb_sole_cohort": {
+  "rows": 72618,
+  "studies": 70029,
+  "summed_N": 15235341068.0,
+  "share_pct": 71.65137884506079,
+  "euro_pct": 99.08651846139294
+ },
+ "ukb_among_others": {
+  "rows": 13486,
+  "studies": 7185,
+  "summed_N": 1568701083.0,
+  "share_pct": 7.377556898202428,
+  "euro_pct": 84.0822676986703
+ },
+ "cohort_missing": {
+  "rows": 19944,
+  "studies": 15066,
+  "summed_N": 642916904.0,
+  "share_pct": 3.023620045576362,
+  "euro_pct": 83.7667329400317
+ },
+ "cohort_NR_other": {
+  "rows": 40881,
+  "studies": 25843,
+  "summed_N": 897393892.0,
+  "share_pct": 4.220418134516788,
+  "euro_pct": 86.20744467915323
+ },
+ "ukb_fractional_token_split": {
+  "summed_N": 15750823946.478222,
+  "share_pct": 74.07568026694122
+ },
+ "band_2005_2016": {
+  "cohort_present_summed_share": 9.447225939574846,
+  "ukb_share": 0.0
+ },
+ "band_2017_2019": {
+  "cohort_present_summed_share": 63.9991469046885,
+  "ukb_share": 61.98273399795515
+ },
+ "band_2020_2022": {
+  "cohort_present_summed_share": 95.36654595133402,
+  "ukb_share": 86.1117204341113
+ },
+ "band_2023_2026": {
+  "cohort_present_summed_share": 99.90816786439746,
+  "ukb_share": 78.045864177048
+ },
+ "top_pub": {
+  "share_pct": 31.86659017863754,
+  "studies": 15308,
+  "cohorts": {
+   "UKB": 15308
+  },
+  "years": [
+   2026
+  ]
+ }
+}
