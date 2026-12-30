@@ -1,0 +1,39 @@
+{
+  "slug": "firstmcp",
+  "status": "Preliminary",
+  "snapshot": "2026-12-29 modal versionHolder; fetched 2026-12-30",
+  "primary": {
+    "n_mcp": 5820,
+    "N_act_like_qc_concluded": 7881,
+    "pct": 73.85,
+    "wilson95": [
+      72.87,
+      74.81
+    ],
+    "pct_including_pending": 74.87,
+    "median_mcp_days": 49,
+    "p75": 105,
+    "p90": 258
+  },
+  "cohort": "interventional, start >=2017-01-18, first results submitted 2020-2023, ACT-like reconstruction",
+  "broad_proxy": {
+    "n": 7373,
+    "N": 15527,
+    "pct": 47.49
+  },
+  "falsification": {
+    "non_fda_pct": 1.21,
+    "phase1_highest_pct": 0.58,
+    "pre2020_submits_mcp": 0
+  },
+  "sponsor_act_like_pct": {
+    "INDUSTRY": 68.67,
+    "OTHER": 79.87
+  },
+  "era_act_like_pct": {
+    "2020": 65.85,
+    "2021": 69.7,
+    "2022": 76.79,
+    "2023": 78.26
+  }
+}

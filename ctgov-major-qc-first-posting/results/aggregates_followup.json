@@ -1,0 +1,638 @@
+{
+ "era_act_like_by_kind": {
+  "2020": {
+   "both": {
+    "n": 26,
+    "mcp": 14,
+    "pct": 53.85
+   },
+   "device": {
+    "n": 384,
+    "mcp": 265,
+    "pct": 69.01
+   },
+   "drug": {
+    "n": 855,
+    "mcp": 554,
+    "pct": 64.8
+   }
+  },
+  "2021": {
+   "both": {
+    "n": 42,
+    "mcp": 28,
+    "pct": 66.67
+   },
+   "device": {
+    "n": 472,
+    "mcp": 359,
+    "pct": 76.06
+   },
+   "drug": {
+    "n": 1354,
+    "mcp": 915,
+    "pct": 67.58
+   }
+  },
+  "2022": {
+   "both": {
+    "n": 27,
+    "mcp": 16,
+    "pct": 59.26
+   },
+   "device": {
+    "n": 495,
+    "mcp": 415,
+    "pct": 83.84
+   },
+   "drug": {
+    "n": 1572,
+    "mcp": 1177,
+    "pct": 74.87
+   }
+  },
+  "2023": {
+   "both": {
+    "n": 60,
+    "mcp": 44,
+    "pct": 73.33
+   },
+   "device": {
+    "n": 680,
+    "mcp": 578,
+    "pct": 85.0
+   },
+   "drug": {
+    "n": 1914,
+    "mcp": 1455,
+    "pct": 76.02
+   }
+  },
+  "2024": {
+   "both": {
+    "n": 37,
+    "mcp": 27,
+    "pct": 72.97
+   },
+   "device": {
+    "n": 681,
+    "mcp": 552,
+    "pct": 81.06
+   },
+   "drug": {
+    "n": 2026,
+    "mcp": 1567,
+    "pct": 77.34
+   }
+  },
+  "2025": {
+   "both": {
+    "n": 42,
+    "mcp": 29,
+    "pct": 69.05
+   },
+   "device": {
+    "n": 685,
+    "mcp": 579,
+    "pct": 84.53
+   },
+   "drug": {
+    "n": 2081,
+    "mcp": 1647,
+    "pct": 79.14
+   }
+  }
+ },
+ "era_act_like_kind_mix": {
+  "2020": {
+   "both": 26,
+   "drug": 855,
+   "device": 384
+  },
+  "2021": {
+   "device": 472,
+   "drug": 1354,
+   "both": 42
+  },
+  "2022": {
+   "drug": 1572,
+   "device": 495,
+   "both": 27
+  },
+  "2023": {
+   "drug": 1914,
+   "device": 680,
+   "both": 60
+  },
+  "2024": {
+   "device": 681,
+   "drug": 2026,
+   "both": 37
+  },
+  "2025": {
+   "drug": 2081,
+   "device": 685,
+   "both": 42
+  }
+ },
+ "era_act_like_by_sponsor": {
+  "2020": {
+   "FED": {
+    "n": 9,
+    "mcp": 7,
+    "pct": 77.78
+   },
+   "INDIV": {
+    "n": 2,
+    "mcp": 1,
+    "pct": 50.0
+   },
+   "INDUSTRY": {
+    "n": 663,
+    "mcp": 422,
+    "pct": 63.65
+   },
+   "NETWORK": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "NIH": {
+    "n": 23,
+    "mcp": 12,
+    "pct": 52.17
+   },
+   "OTHER": {
+    "n": 567,
+    "mcp": 391,
+    "pct": 68.96
+   }
+  },
+  "2021": {
+   "FED": {
+    "n": 12,
+    "mcp": 10,
+    "pct": 83.33
+   },
+   "INDIV": {
+    "n": 2,
+    "mcp": 2,
+    "pct": 100.0
+   },
+   "INDUSTRY": {
+    "n": 984,
+    "mcp": 635,
+    "pct": 64.53
+   },
+   "NETWORK": {
+    "n": 9,
+    "mcp": 6,
+    "pct": 66.67
+   },
+   "NIH": {
+    "n": 49,
+    "mcp": 24,
+    "pct": 48.98
+   },
+   "OTHER": {
+    "n": 811,
+    "mcp": 624,
+    "pct": 76.94
+   },
+   "OTHER_GOV": {
+    "n": 1,
+    "mcp": 1,
+    "pct": 100.0
+   }
+  },
+  "2022": {
+   "FED": {
+    "n": 14,
+    "mcp": 13,
+    "pct": 92.86
+   },
+   "INDIV": {
+    "n": 2,
+    "mcp": 2,
+    "pct": 100.0
+   },
+   "INDUSTRY": {
+    "n": 1084,
+    "mcp": 761,
+    "pct": 70.2
+   },
+   "NETWORK": {
+    "n": 6,
+    "mcp": 4,
+    "pct": 66.67
+   },
+   "NIH": {
+    "n": 33,
+    "mcp": 32,
+    "pct": 96.97
+   },
+   "OTHER": {
+    "n": 952,
+    "mcp": 794,
+    "pct": 83.4
+   },
+   "OTHER_GOV": {
+    "n": 3,
+    "mcp": 2,
+    "pct": 66.67
+   }
+  },
+  "2023": {
+   "FED": {
+    "n": 25,
+    "mcp": 22,
+    "pct": 88.0
+   },
+   "INDIV": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "INDUSTRY": {
+    "n": 1339,
+    "mcp": 977,
+    "pct": 72.96
+   },
+   "NETWORK": {
+    "n": 9,
+    "mcp": 8,
+    "pct": 88.89
+   },
+   "NIH": {
+    "n": 63,
+    "mcp": 46,
+    "pct": 73.02
+   },
+   "OTHER": {
+    "n": 1217,
+    "mcp": 1024,
+    "pct": 84.14
+   }
+  },
+  "2024": {
+   "FED": {
+    "n": 22,
+    "mcp": 19,
+    "pct": 86.36
+   },
+   "INDIV": {
+    "n": 5,
+    "mcp": 4,
+    "pct": 80.0
+   },
+   "INDUSTRY": {
+    "n": 1379,
+    "mcp": 997,
+    "pct": 72.3
+   },
+   "NETWORK": {
+    "n": 15,
+    "mcp": 13,
+    "pct": 86.67
+   },
+   "NIH": {
+    "n": 76,
+    "mcp": 62,
+    "pct": 81.58
+   },
+   "OTHER": {
+    "n": 1246,
+    "mcp": 1050,
+    "pct": 84.27
+   },
+   "OTHER_GOV": {
+    "n": 1,
+    "mcp": 1,
+    "pct": 100.0
+   }
+  },
+  "2025": {
+   "FED": {
+    "n": 36,
+    "mcp": 28,
+    "pct": 77.78
+   },
+   "INDUSTRY": {
+    "n": 1383,
+    "mcp": 1040,
+    "pct": 75.2
+   },
+   "NETWORK": {
+    "n": 18,
+    "mcp": 16,
+    "pct": 88.89
+   },
+   "NIH": {
+    "n": 76,
+    "mcp": 64,
+    "pct": 84.21
+   },
+   "OTHER": {
+    "n": 1292,
+    "mcp": 1105,
+    "pct": 85.53
+   },
+   "OTHER_GOV": {
+    "n": 2,
+    "mcp": 1,
+    "pct": 50.0
+   },
+   "UNKNOWN": {
+    "n": 1,
+    "mcp": 1,
+    "pct": 100.0
+   }
+  }
+ },
+ "era_act_like_by_phase": {
+  "2020": {
+   "NA": {
+    "n": 374,
+    "mcp": 259,
+    "pct": 69.25
+   },
+   "PHASE1": {
+    "n": 4,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "PHASE2": {
+    "n": 446,
+    "mcp": 290,
+    "pct": 65.02
+   },
+   "PHASE3": {
+    "n": 259,
+    "mcp": 162,
+    "pct": 62.55
+   },
+   "PHASE4": {
+    "n": 182,
+    "mcp": 122,
+    "pct": 67.03
+   }
+  },
+  "2021": {
+   "EARLY_PHASE1": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "NA": {
+    "n": 455,
+    "mcp": 349,
+    "pct": 76.7
+   },
+   "PHASE1": {
+    "n": 5,
+    "mcp": 1,
+    "pct": 20.0
+   },
+   "PHASE2": {
+    "n": 728,
+    "mcp": 491,
+    "pct": 67.45
+   },
+   "PHASE3": {
+    "n": 451,
+    "mcp": 292,
+    "pct": 64.75
+   },
+   "PHASE4": {
+    "n": 228,
+    "mcp": 169,
+    "pct": 74.12
+   }
+  },
+  "2022": {
+   "EARLY_PHASE1": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "NA": {
+    "n": 475,
+    "mcp": 402,
+    "pct": 84.63
+   },
+   "PHASE1": {
+    "n": 5,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "PHASE2": {
+    "n": 914,
+    "mcp": 691,
+    "pct": 75.6
+   },
+   "PHASE3": {
+    "n": 448,
+    "mcp": 318,
+    "pct": 70.98
+   },
+   "PHASE4": {
+    "n": 251,
+    "mcp": 197,
+    "pct": 78.49
+   }
+  },
+  "2023": {
+   "EARLY_PHASE1": {
+    "n": 2,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "NA": {
+    "n": 656,
+    "mcp": 557,
+    "pct": 84.91
+   },
+   "PHASE1": {
+    "n": 6,
+    "mcp": 1,
+    "pct": 16.67
+   },
+   "PHASE2": {
+    "n": 1093,
+    "mcp": 863,
+    "pct": 78.96
+   },
+   "PHASE3": {
+    "n": 586,
+    "mcp": 412,
+    "pct": 70.31
+   },
+   "PHASE4": {
+    "n": 311,
+    "mcp": 244,
+    "pct": 78.46
+   }
+  },
+  "2024": {
+   "EARLY_PHASE1": {
+    "n": 5,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "NA": {
+    "n": 655,
+    "mcp": 534,
+    "pct": 81.53
+   },
+   "PHASE1": {
+    "n": 4,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "PHASE2": {
+    "n": 1171,
+    "mcp": 915,
+    "pct": 78.14
+   },
+   "PHASE3": {
+    "n": 606,
+    "mcp": 453,
+    "pct": 74.75
+   },
+   "PHASE4": {
+    "n": 303,
+    "mcp": 244,
+    "pct": 80.53
+   }
+  },
+  "2025": {
+   "EARLY_PHASE1": {
+    "n": 5,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "NA": {
+    "n": 642,
+    "mcp": 548,
+    "pct": 85.36
+   },
+   "PHASE1": {
+    "n": 10,
+    "mcp": 0,
+    "pct": 0.0
+   },
+   "PHASE2": {
+    "n": 1250,
+    "mcp": 1017,
+    "pct": 81.36
+   },
+   "PHASE3": {
+    "n": 623,
+    "mcp": 465,
+    "pct": 74.64
+   },
+   "PHASE4": {
+    "n": 278,
+    "mcp": 225,
+    "pct": 80.94
+   }
+  }
+ },
+ "combined_by_year_act_like": {
+  "2020": {
+   "posted_n": 1265,
+   "posted_mcp": 833,
+   "pending_n": 29,
+   "pending_mcpRelease_pos": 24,
+   "combined_pct": 66.23
+  },
+  "2021": {
+   "posted_n": 1868,
+   "posted_mcp": 1302,
+   "pending_n": 67,
+   "pending_mcpRelease_pos": 65,
+   "combined_pct": 70.65
+  },
+  "2022": {
+   "posted_n": 2094,
+   "posted_mcp": 1608,
+   "pending_n": 119,
+   "pending_mcpRelease_pos": 114,
+   "combined_pct": 77.81
+  },
+  "2023": {
+   "posted_n": 2654,
+   "posted_mcp": 2077,
+   "pending_n": 173,
+   "pending_mcpRelease_pos": 168,
+   "combined_pct": 79.41
+  },
+  "2024": {
+   "posted_n": 2744,
+   "posted_mcp": 2146,
+   "pending_n": 214,
+   "pending_mcpRelease_pos": 209,
+   "combined_pct": 79.61
+  },
+  "2025": {
+   "posted_n": 2808,
+   "posted_mcp": 2255,
+   "pending_n": 271,
+   "pending_mcpRelease_pos": 259,
+   "combined_pct": 81.65
+  }
+ },
+ "outside_act_like_mcp_mature": {
+  "n": 205,
+  "fda": 158,
+  "fda_no_uslink": 153,
+  "fda_uslink_phase1only_or_feasibility": 5,
+  "nonfda": 47,
+  "phase": {
+   "PHASE1": 5,
+   "PHASE2": 81,
+   "PHASE3": 62,
+   "MISSING": 40,
+   "NA": 11,
+   "PHASE4": 6
+  },
+  "sponsor": {
+   "OTHER": 30,
+   "INDUSTRY": 167,
+   "NIH": 8
+  }
+ },
+ "nonfda_mcp_mature": {
+  "n": 47,
+  "us_site": 42,
+  "iv_types": {
+   "DEVICE": 39,
+   "COMBINATION_PRODUCT": 4,
+   "DRUG": 3,
+   "OTHER": 6,
+   "BIOLOGICAL": 1,
+   "BEHAVIORAL": 2
+  },
+  "phase": {
+   "MISSING": 40,
+   "PHASE3": 1,
+   "NA": 6
+  }
+ },
+ "alt_initiation_act_like_startpre2017_pcdpost": {
+  "n": 1671,
+  "mcp": 2,
+  "pct": 0.12,
+  "note": "excluded by NLM MCP procedure start-date criterion regardless of ACT status"
+ },
+ "handcheck": {
+  "counts": {
+   "n": 40,
+   "concordant": 40,
+   "mcp_present": 20,
+   "date_order_ok": 40
+  },
+  "discordant_details": [],
+  "method": "single-record GET /api/v2/studies/{nct} vs fields-filtered list extraction; public web label for firstMcpInfo date is 'Results First Posted with QC Comments' (glossary)"
+ }
+}

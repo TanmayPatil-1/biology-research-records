@@ -1,0 +1,1851 @@
+{
+ "snapshot_versionHolder": [
+  [
+   "2026-12-29",
+   47802
+  ]
+ ],
+ "posted_submit2017_2025_n": 47802,
+ "pending_est2020_2026_n": 9718,
+ "replication_broad_proxy": {
+  "n": 15527,
+  "mcp": 7373,
+  "pct": 47.49,
+  "broad_proxy": "7373/15527=47.49",
+  "fda_us": {
+   "fda_us": {
+    "n": 10156,
+    "mcp": 6764,
+    "pct": 66.6,
+    "wilson95": [
+     65.68,
+     67.51
+    ]
+   },
+   "not": {
+    "n": 5371,
+    "mcp": 609,
+    "pct": 11.34,
+    "wilson95": [
+     10.52,
+     12.21
+    ]
+   }
+  },
+  "fda": {
+   "fda": {
+    "n": 11173,
+    "mcp": 7317,
+    "pct": 65.49,
+    "wilson95": [
+     64.6,
+     66.36
+    ]
+   },
+   "nonfda": {
+    "n": 4354,
+    "mcp": 56,
+    "pct": 1.29,
+    "wilson95": [
+     0.99,
+     1.67
+    ]
+   }
+  }
+ },
+ "submit2020_2024": {
+  "n": 17785,
+  "mcp": 8242,
+  "pct": 46.34,
+  "wilson95": [
+   45.61,
+   47.08
+  ]
+ },
+ "submit2020_2023_mature": {
+  "n": 12985,
+  "mcp": 6025,
+  "pct": 46.4,
+  "wilson95": [
+   45.54,
+   47.26
+  ]
+ },
+ "submit2024": {
+  "n": 4800,
+  "mcp": 2217,
+  "pct": 46.19,
+  "wilson95": [
+   44.78,
+   47.6
+  ]
+ },
+ "by_submit_year_startge2017": {
+  "2017": {
+   "n": 14,
+   "mcp": 0,
+   "pct": 0.0,
+   "wilson95": [
+    -0.0,
+    21.53
+   ]
+  },
+  "2018": {
+   "n": 285,
+   "mcp": 0,
+   "pct": 0.0,
+   "wilson95": [
+    -0.0,
+    1.33
+   ]
+  },
+  "2019": {
+   "n": 1091,
+   "mcp": 0,
+   "pct": 0.0,
+   "wilson95": [
+    0.0,
+    0.35
+   ]
+  },
+  "2020": {
+   "n": 2110,
+   "mcp": 863,
+   "pct": 40.9,
+   "wilson95": [
+    38.82,
+    43.01
+   ]
+  },
+  "2021": {
+   "n": 2941,
+   "mcp": 1341,
+   "pct": 45.6,
+   "wilson95": [
+    43.8,
+    47.4
+   ]
+  },
+  "2022": {
+   "n": 3454,
+   "mcp": 1676,
+   "pct": 48.52,
+   "wilson95": [
+    46.86,
+    50.19
+   ]
+  },
+  "2023": {
+   "n": 4480,
+   "mcp": 2145,
+   "pct": 47.88,
+   "wilson95": [
+    46.42,
+    49.34
+   ]
+  },
+  "2024": {
+   "n": 4800,
+   "mcp": 2217,
+   "pct": 46.19,
+   "wilson95": [
+    44.78,
+    47.6
+   ]
+  },
+  "2025": {
+   "n": 5239,
+   "mcp": 2316,
+   "pct": 44.21,
+   "wilson95": [
+    42.87,
+    45.56
+   ]
+  }
+ },
+ "by_submit_year_act_like": {
+  "2017": {
+   "n": 5,
+   "mcp": 0,
+   "pct": 0.0,
+   "wilson95": [
+    0.0,
+    43.45
+   ]
+  },
+  "2018": {
+   "n": 141,
+   "mcp": 0,
+   "pct": 0.0,
+   "wilson95": [
+    0.0,
+    2.65
+   ]
+  },
+  "2019": {
+   "n": 626,
+   "mcp": 0,
+   "pct": 0.0,
+   "wilson95": [
+    0.0,
+    0.61
+   ]
+  },
+  "2020": {
+   "n": 1265,
+   "mcp": 833,
+   "pct": 65.85,
+   "wilson95": [
+    63.19,
+    68.41
+   ]
+  },
+  "2021": {
+   "n": 1868,
+   "mcp": 1302,
+   "pct": 69.7,
+   "wilson95": [
+    67.58,
+    71.74
+   ]
+  },
+  "2022": {
+   "n": 2094,
+   "mcp": 1608,
+   "pct": 76.79,
+   "wilson95": [
+    74.93,
+    78.55
+   ]
+  },
+  "2023": {
+   "n": 2654,
+   "mcp": 2077,
+   "pct": 78.26,
+   "wilson95": [
+    76.65,
+    79.79
+   ]
+  },
+  "2024": {
+   "n": 2744,
+   "mcp": 2146,
+   "pct": 78.21,
+   "wilson95": [
+    76.62,
+    79.71
+   ]
+  },
+  "2025": {
+   "n": 2808,
+   "mcp": 2255,
+   "pct": 80.31,
+   "wilson95": [
+    78.79,
+    81.74
+   ]
+  }
+ },
+ "headline_mature2020_2023": {
+  "tiers": {
+   "fda_us": {
+    "in": {
+     "n": 8272,
+     "mcp": 5530,
+     "pct": 66.85,
+     "wilson95": [
+      65.83,
+      67.86
+     ]
+    },
+    "out": {
+     "n": 4713,
+     "mcp": 495,
+     "pct": 10.5,
+     "wilson95": [
+      9.66,
+      11.41
+     ]
+    }
+   },
+   "act_like": {
+    "in": {
+     "n": 7881,
+     "mcp": 5820,
+     "pct": 73.85,
+     "wilson95": [
+      72.87,
+      74.81
+     ]
+    },
+    "out": {
+     "n": 5104,
+     "mcp": 205,
+     "pct": 4.02,
+     "wilson95": [
+      3.51,
+      4.59
+     ]
+    }
+   },
+   "act_like_strict": {
+    "in": {
+     "n": 7881,
+     "mcp": 5820,
+     "pct": 73.85,
+     "wilson95": [
+      72.87,
+      74.81
+     ]
+    },
+    "out": {
+     "n": 5104,
+     "mcp": 205,
+     "pct": 4.02,
+     "wilson95": [
+      3.51,
+      4.59
+     ]
+    }
+   },
+   "fda": {
+    "in": {
+     "n": 9110,
+     "mcp": 5978,
+     "pct": 65.62,
+     "wilson95": [
+      64.64,
+      66.59
+     ]
+    },
+    "out": {
+     "n": 3875,
+     "mcp": 47,
+     "pct": 1.21,
+     "wilson95": [
+      0.91,
+      1.61
+     ]
+    }
+   },
+   "us_site_strict": {
+    "in": {
+     "n": 10442,
+     "mcp": 5572,
+     "pct": 53.36,
+     "wilson95": [
+      52.4,
+      54.32
+     ]
+    },
+    "out": {
+     "n": 2543,
+     "mcp": 453,
+     "pct": 17.81,
+     "wilson95": [
+      16.38,
+      19.35
+     ]
+    }
+   }
+  },
+  "fda_x_us": {
+   "fda=False,us=False": {
+    "n": 1705,
+    "mcp": 5,
+    "pct": 0.29,
+    "wilson95": [
+     0.13,
+     0.68
+    ]
+   },
+   "fda=False,us=True": {
+    "n": 2170,
+    "mcp": 42,
+    "pct": 1.94,
+    "wilson95": [
+     1.44,
+     2.61
+    ]
+   },
+   "fda=True,us=False": {
+    "n": 838,
+    "mcp": 448,
+    "pct": 53.46,
+    "wilson95": [
+     50.08,
+     56.81
+    ]
+   },
+   "fda=True,us=True": {
+    "n": 8272,
+    "mcp": 5530,
+    "pct": 66.85,
+    "wilson95": [
+     65.83,
+     67.86
+    ]
+   }
+  },
+  "fda_kind": {
+   "both": {
+    "n": 158,
+    "mcp": 104,
+    "pct": 65.82,
+    "wilson95": [
+     58.13,
+     72.76
+    ]
+   },
+   "device": {
+    "n": 2072,
+    "mcp": 1623,
+    "pct": 78.33,
+    "wilson95": [
+     76.5,
+     80.05
+    ]
+   },
+   "drug": {
+    "n": 6880,
+    "mcp": 4251,
+    "pct": 61.79,
+    "wilson95": [
+     60.63,
+     62.93
+    ]
+   },
+   "neither": {
+    "n": 3875,
+    "mcp": 47,
+    "pct": 1.21,
+    "wilson95": [
+     0.91,
+     1.61
+    ]
+   }
+  },
+  "nonfda_detail": {
+   "BEHAVIORAL": {
+    "n": 1421,
+    "mcp": 1,
+    "pct": 0.07,
+    "wilson95": [
+     0.01,
+     0.4
+    ]
+   },
+   "BEHAVIORAL,COMBINATION_PRODUCT": {
+    "n": 3,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     56.15
+    ]
+   },
+   "BEHAVIORAL,DEVICE": {
+    "n": 9,
+    "mcp": 1,
+    "pct": 11.11,
+    "wilson95": [
+     1.99,
+     43.5
+    ]
+   },
+   "BEHAVIORAL,DIAGNOSTIC_TEST": {
+    "n": 2,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     65.76
+    ]
+   },
+   "BEHAVIORAL,DIETARY_SUPPLEMENT": {
+    "n": 7,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     -0.0,
+     35.43
+    ]
+   },
+   "BEHAVIORAL,DRUG": {
+    "n": 8,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     32.44
+    ]
+   },
+   "BEHAVIORAL,OTHER": {
+    "n": 122,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     3.05
+    ]
+   },
+   "BEHAVIORAL,PROCEDURE": {
+    "n": 4,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     48.99
+    ]
+   },
+   "BIOLOGICAL": {
+    "n": 120,
+    "mcp": 1,
+    "pct": 0.83,
+    "wilson95": [
+     0.15,
+     4.57
+    ]
+   },
+   "BIOLOGICAL,DEVICE": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     79.35
+    ]
+   },
+   "BIOLOGICAL,DIETARY_SUPPLEMENT": {
+    "n": 2,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     65.76
+    ]
+   },
+   "BIOLOGICAL,DRUG": {
+    "n": 38,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     9.18
+    ]
+   },
+   "BIOLOGICAL,OTHER": {
+    "n": 13,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     22.81
+    ]
+   },
+   "COMBINATION_PRODUCT": {
+    "n": 11,
+    "mcp": 1,
+    "pct": 9.09,
+    "wilson95": [
+     1.62,
+     37.74
+    ]
+   },
+   "COMBINATION_PRODUCT,DEVICE": {
+    "n": 1,
+    "mcp": 1,
+    "pct": 100.0,
+    "wilson95": [
+     20.65,
+     100.0
+    ]
+   },
+   "COMBINATION_PRODUCT,DRUG": {
+    "n": 3,
+    "mcp": 1,
+    "pct": 33.33,
+    "wilson95": [
+     6.15,
+     79.23
+    ]
+   },
+   "COMBINATION_PRODUCT,OTHER": {
+    "n": 2,
+    "mcp": 1,
+    "pct": 50.0,
+    "wilson95": [
+     9.45,
+     90.55
+    ]
+   },
+   "DEVICE": {
+    "n": 323,
+    "mcp": 34,
+    "pct": 10.53,
+    "wilson95": [
+     7.63,
+     14.35
+    ]
+   },
+   "DEVICE,DIAGNOSTIC_TEST": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     79.35
+    ]
+   },
+   "DEVICE,DRUG": {
+    "n": 11,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     25.88
+    ]
+   },
+   "DEVICE,OTHER": {
+    "n": 30,
+    "mcp": 3,
+    "pct": 10.0,
+    "wilson95": [
+     3.46,
+     25.62
+    ]
+   },
+   "DEVICE,PROCEDURE": {
+    "n": 5,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     43.45
+    ]
+   },
+   "DIAGNOSTIC_TEST": {
+    "n": 36,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     9.64
+    ]
+   },
+   "DIAGNOSTIC_TEST,DIETARY_SUPPLEMENT": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     79.35
+    ]
+   },
+   "DIAGNOSTIC_TEST,DRUG": {
+    "n": 2,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     65.76
+    ]
+   },
+   "DIAGNOSTIC_TEST,OTHER": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     79.35
+    ]
+   },
+   "DIETARY_SUPPLEMENT": {
+    "n": 71,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     5.13
+    ]
+   },
+   "DIETARY_SUPPLEMENT,DRUG": {
+    "n": 5,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     43.45
+    ]
+   },
+   "DIETARY_SUPPLEMENT,OTHER": {
+    "n": 21,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     15.46
+    ]
+   },
+   "DRUG": {
+    "n": 775,
+    "mcp": 1,
+    "pct": 0.13,
+    "wilson95": [
+     0.02,
+     0.73
+    ]
+   },
+   "DRUG,OTHER": {
+    "n": 53,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     6.76
+    ]
+   },
+   "DRUG,PROCEDURE": {
+    "n": 11,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     25.88
+    ]
+   },
+   "DRUG,RADIATION": {
+    "n": 7,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     -0.0,
+     35.43
+    ]
+   },
+   "GENETIC": {
+    "n": 4,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     48.99
+    ]
+   },
+   "OTHER": {
+    "n": 643,
+    "mcp": 2,
+    "pct": 0.31,
+    "wilson95": [
+     0.09,
+     1.13
+    ]
+   },
+   "OTHER,PROCEDURE": {
+    "n": 17,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     -0.0,
+     18.43
+    ]
+   },
+   "OTHER,RADIATION": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     79.35
+    ]
+   },
+   "PROCEDURE": {
+    "n": 86,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     4.28
+    ]
+   },
+   "PROCEDURE,RADIATION": {
+    "n": 1,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     79.35
+    ]
+   },
+   "RADIATION": {
+    "n": 3,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     56.15
+    ]
+   }
+  },
+  "sponsor_all": {
+   "FED": {
+    "n": 216,
+    "mcp": 52,
+    "pct": 24.07,
+    "wilson95": [
+     18.86,
+     30.2
+    ]
+   },
+   "INDIV": {
+    "n": 7,
+    "mcp": 5,
+    "pct": 71.43,
+    "wilson95": [
+     35.89,
+     91.78
+    ]
+   },
+   "INDUSTRY": {
+    "n": 5893,
+    "mcp": 2962,
+    "pct": 50.26,
+    "wilson95": [
+     48.99,
+     51.54
+    ]
+   },
+   "NETWORK": {
+    "n": 45,
+    "mcp": 18,
+    "pct": 40.0,
+    "wilson95": [
+     27.02,
+     54.55
+    ]
+   },
+   "NIH": {
+    "n": 312,
+    "mcp": 122,
+    "pct": 39.1,
+    "wilson95": [
+     33.85,
+     44.62
+    ]
+   },
+   "OTHER": {
+    "n": 6474,
+    "mcp": 2863,
+    "pct": 44.22,
+    "wilson95": [
+     43.02,
+     45.44
+    ]
+   },
+   "OTHER_GOV": {
+    "n": 38,
+    "mcp": 3,
+    "pct": 7.89,
+    "wilson95": [
+     2.72,
+     20.8
+    ]
+   }
+  },
+  "sponsor_act_like": {
+   "FED": {
+    "n": 60,
+    "mcp": 52,
+    "pct": 86.67,
+    "wilson95": [
+     75.83,
+     93.09
+    ]
+   },
+   "INDIV": {
+    "n": 7,
+    "mcp": 5,
+    "pct": 71.43,
+    "wilson95": [
+     35.89,
+     91.78
+    ]
+   },
+   "INDUSTRY": {
+    "n": 4070,
+    "mcp": 2795,
+    "pct": 68.67,
+    "wilson95": [
+     67.23,
+     70.08
+    ]
+   },
+   "NETWORK": {
+    "n": 25,
+    "mcp": 18,
+    "pct": 72.0,
+    "wilson95": [
+     52.42,
+     85.72
+    ]
+   },
+   "NIH": {
+    "n": 168,
+    "mcp": 114,
+    "pct": 67.86,
+    "wilson95": [
+     60.46,
+     74.45
+    ]
+   },
+   "OTHER": {
+    "n": 3547,
+    "mcp": 2833,
+    "pct": 79.87,
+    "wilson95": [
+     78.52,
+     81.16
+    ]
+   },
+   "OTHER_GOV": {
+    "n": 4,
+    "mcp": 3,
+    "pct": 75.0,
+    "wilson95": [
+     30.06,
+     95.44
+    ]
+   }
+  },
+  "phase_highest_all": {
+   "EARLY_PHASE1": {
+    "n": 148,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     2.53
+    ]
+   },
+   "MISSING": {
+    "n": 50,
+    "mcp": 40,
+    "pct": 80.0,
+    "wilson95": [
+     66.96,
+     88.76
+    ]
+   },
+   "NA": {
+    "n": 4745,
+    "mcp": 1578,
+    "pct": 33.26,
+    "wilson95": [
+     31.93,
+     34.61
+    ]
+   },
+   "PHASE1": {
+    "n": 1210,
+    "mcp": 7,
+    "pct": 0.58,
+    "wilson95": [
+     0.28,
+     1.19
+    ]
+   },
+   "PHASE2": {
+    "n": 3635,
+    "mcp": 2416,
+    "pct": 66.46,
+    "wilson95": [
+     64.91,
+     67.98
+    ]
+   },
+   "PHASE3": {
+    "n": 2075,
+    "mcp": 1246,
+    "pct": 60.05,
+    "wilson95": [
+     57.92,
+     62.14
+    ]
+   },
+   "PHASE4": {
+    "n": 1122,
+    "mcp": 738,
+    "pct": 65.78,
+    "wilson95": [
+     62.95,
+     68.49
+    ]
+   }
+  },
+  "phase_highest_act_like": {
+   "EARLY_PHASE1": {
+    "n": 4,
+    "mcp": 0,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     48.99
+    ]
+   },
+   "NA": {
+    "n": 1960,
+    "mcp": 1567,
+    "pct": 79.95,
+    "wilson95": [
+     78.12,
+     81.66
+    ]
+   },
+   "PHASE1": {
+    "n": 20,
+    "mcp": 2,
+    "pct": 10.0,
+    "wilson95": [
+     2.79,
+     30.1
+    ]
+   },
+   "PHASE2": {
+    "n": 3181,
+    "mcp": 2335,
+    "pct": 73.4,
+    "wilson95": [
+     71.84,
+     74.91
+    ]
+   },
+   "PHASE3": {
+    "n": 1744,
+    "mcp": 1184,
+    "pct": 67.89,
+    "wilson95": [
+     65.66,
+     70.04
+    ]
+   },
+   "PHASE4": {
+    "n": 972,
+    "mcp": 732,
+    "pct": 75.31,
+    "wilson95": [
+     72.5,
+     77.92
+    ]
+   }
+  },
+  "status_act_like": {
+   "ACTIVE_NOT_RECRUITING": {
+    "n": 114,
+    "mcp": 80,
+    "pct": 70.18,
+    "wilson95": [
+     61.23,
+     77.8
+    ]
+   },
+   "COMPLETED": {
+    "n": 5870,
+    "mcp": 4332,
+    "pct": 73.8,
+    "wilson95": [
+     72.66,
+     74.91
+    ]
+   },
+   "RECRUITING": {
+    "n": 2,
+    "mcp": 1,
+    "pct": 50.0,
+    "wilson95": [
+     9.45,
+     90.55
+    ]
+   },
+   "SUSPENDED": {
+    "n": 1,
+    "mcp": 1,
+    "pct": 100.0,
+    "wilson95": [
+     20.65,
+     100.0
+    ]
+   },
+   "TERMINATED": {
+    "n": 1876,
+    "mcp": 1394,
+    "pct": 74.31,
+    "wilson95": [
+     72.28,
+     76.23
+    ]
+   },
+   "UNKNOWN": {
+    "n": 18,
+    "mcp": 12,
+    "pct": 66.67,
+    "wilson95": [
+     43.75,
+     83.72
+    ]
+   }
+  },
+  "enroll_act_like": {
+   "1-9": {
+    "n": 1038,
+    "mcp": 762,
+    "pct": 73.41,
+    "wilson95": [
+     70.64,
+     76.01
+    ]
+   },
+   "10-99": {
+    "n": 4019,
+    "mcp": 3070,
+    "pct": 76.39,
+    "wilson95": [
+     75.05,
+     77.67
+    ]
+   },
+   "100-499": {
+    "n": 2139,
+    "mcp": 1545,
+    "pct": 72.23,
+    "wilson95": [
+     70.29,
+     74.09
+    ]
+   },
+   "500+": {
+    "n": 685,
+    "mcp": 443,
+    "pct": 64.67,
+    "wilson95": [
+     61.02,
+     68.16
+    ]
+   }
+  },
+  "start_partial_share": 0.01,
+  "pcd_partial_share": 0.03,
+  "delayed_posting_n": 0
+ },
+ "sponsor_act_like_phase234": {
+  "FED": {
+   "n": 35,
+   "mcp": 28,
+   "pct": 80.0,
+   "wilson95": [
+    64.11,
+    89.96
+   ]
+  },
+  "INDIV": {
+   "n": 5,
+   "mcp": 3,
+   "pct": 60.0,
+   "wilson95": [
+    23.07,
+    88.24
+   ]
+  },
+  "INDUSTRY": {
+   "n": 3227,
+   "mcp": 2138,
+   "pct": 66.25,
+   "wilson95": [
+    64.6,
+    67.86
+   ]
+  },
+  "NETWORK": {
+   "n": 21,
+   "mcp": 16,
+   "pct": 76.19,
+   "wilson95": [
+    54.91,
+    89.37
+   ]
+  },
+  "NIH": {
+   "n": 157,
+   "mcp": 110,
+   "pct": 70.06,
+   "wilson95": [
+    62.49,
+    76.68
+   ]
+  },
+  "OTHER": {
+   "n": 2448,
+   "mcp": 1953,
+   "pct": 79.78,
+   "wilson95": [
+    78.14,
+    81.32
+   ]
+  },
+  "OTHER_GOV": {
+   "n": 4,
+   "mcp": 3,
+   "pct": 75.0,
+   "wilson95": [
+    30.06,
+    95.44
+   ]
+  }
+ },
+ "timing_mature_all": {
+  "submit_to_mcp": {
+   "n": 6025,
+   "median": 26,
+   "p25": 22,
+   "p75": 28,
+   "p90": 30,
+   "p99": 62,
+   "min": 2,
+   "max": 1186,
+   "share_gt_30d": 7.6,
+   "share_gt_90d": 0.56,
+   "share_gt_180d": 0.28,
+   "share_gt_365d": 0.12,
+   "share_neg": 0.0
+  },
+  "mcp_to_qcpost": {
+   "n": 6025,
+   "median": 49,
+   "p25": 28,
+   "p75": 105,
+   "p90": 259,
+   "p99": 1092,
+   "min": 0,
+   "max": 2207,
+   "share_gt_30d": 71.62,
+   "share_gt_90d": 29.43,
+   "share_gt_180d": 14.94,
+   "share_gt_365d": 7.25,
+   "share_neg": 0.0
+  },
+  "submit_to_qcpost_mcp": {
+   "n": 6025,
+   "median": 76,
+   "p25": 54,
+   "p75": 134,
+   "p90": 295,
+   "p99": 1123,
+   "min": 4,
+   "max": 2218,
+   "share_gt_30d": 94.14,
+   "share_gt_90d": 40.51,
+   "share_gt_180d": 17.71,
+   "share_gt_365d": 7.98,
+   "share_neg": 0.0
+  },
+  "submit_to_qcpost_nomcp": {
+   "n": 6960,
+   "median": 66.0,
+   "p25": 27,
+   "p75": 294,
+   "p90": 582,
+   "p99": 1205,
+   "min": 1,
+   "max": 2289,
+   "share_gt_30d": 63.26,
+   "share_gt_90d": 43.18,
+   "share_gt_180d": 32.97,
+   "share_gt_365d": 20.0,
+   "share_neg": 0.0
+  },
+  "submit_to_qcsubmit_mcp": {
+   "n": 6025,
+   "median": 56,
+   "p25": 35,
+   "p75": 117,
+   "p90": 273,
+   "p99": 1103,
+   "min": 2,
+   "max": 2201,
+   "share_gt_30d": 81.49,
+   "share_gt_90d": 33.15,
+   "share_gt_180d": 15.98,
+   "share_gt_365d": 7.68,
+   "share_neg": 0.0
+  },
+  "submit_to_qcsubmit_nomcp": {
+   "n": 6960,
+   "median": 33.0,
+   "p25": 0,
+   "p75": 201,
+   "p90": 515,
+   "p99": 1176,
+   "min": 0,
+   "max": 2205,
+   "share_gt_30d": 51.12,
+   "share_gt_90d": 34.31,
+   "share_gt_180d": 26.78,
+   "share_gt_365d": 15.14,
+   "share_neg": 0.0
+  },
+  "pcd_to_submit_mcp": {
+   "n": 6025,
+   "median": 370,
+   "p25": 348,
+   "p75": 575,
+   "p90": 957,
+   "p99": 1583,
+   "min": -1825,
+   "max": 2363,
+   "share_gt_30d": 98.67,
+   "share_gt_90d": 96.96,
+   "share_gt_180d": 94.07,
+   "share_gt_365d": 52.1,
+   "share_neg": 0.51
+  },
+  "pcd_to_submit_nomcp": {
+   "n": 6960,
+   "median": 364.0,
+   "p25": 322,
+   "p75": 529,
+   "p90": 865,
+   "p99": 1508,
+   "min": -1492,
+   "max": 2362,
+   "share_gt_30d": 98.07,
+   "share_gt_90d": 95.8,
+   "share_gt_180d": 90.72,
+   "share_gt_365d": 45.43,
+   "share_neg": 0.56
+  },
+  "pcd_to_firstpublic_mcp": {
+   "n": 6025,
+   "median": 397,
+   "p25": 372,
+   "p75": 602,
+   "p90": 987,
+   "p99": 1628,
+   "min": -1782,
+   "max": 2388,
+   "share_gt_30d": 99.29,
+   "share_gt_90d": 97.54,
+   "share_gt_180d": 95.0,
+   "share_gt_365d": 77.41,
+   "share_neg": 0.46
+  },
+  "pcd_to_firstpublic_nomcp": {
+   "n": 6960,
+   "median": 521.5,
+   "p25": 384,
+   "p75": 854,
+   "p90": 1205,
+   "p99": 2197,
+   "min": -1453,
+   "max": 2991,
+   "share_gt_30d": 99.54,
+   "share_gt_90d": 98.46,
+   "share_gt_180d": 95.83,
+   "share_gt_365d": 82.27,
+   "share_neg": 0.37
+  },
+  "pcd_to_qcpost_mcp": {
+   "n": 6025,
+   "median": 494,
+   "p25": 410,
+   "p75": 785,
+   "p90": 1172,
+   "p99": 1993,
+   "min": -1782,
+   "max": 3163,
+   "share_gt_30d": 99.63,
+   "share_gt_90d": 98.85,
+   "share_gt_180d": 96.98,
+   "share_gt_365d": 86.92,
+   "share_neg": 0.32
+  },
+  "pcd_to_qcpost_nomcp": {
+   "n": 6960,
+   "median": 521.5,
+   "p25": 384,
+   "p75": 854,
+   "p90": 1205,
+   "p99": 2197,
+   "min": -1453,
+   "max": 2991,
+   "share_gt_30d": 99.54,
+   "share_gt_90d": 98.46,
+   "share_gt_180d": 95.83,
+   "share_gt_365d": 82.27,
+   "share_neg": 0.37
+  },
+  "pcd_to_submit_gt365_mcp": 52.1,
+  "pcd_to_submit_gt365_nomcp": 45.43
+ },
+ "timing_mature_act_like": {
+  "submit_to_mcp": {
+   "n": 5820,
+   "median": 26.0,
+   "p25": 22,
+   "p75": 28,
+   "p90": 30,
+   "p99": 62,
+   "min": 2,
+   "max": 1186,
+   "share_gt_30d": 7.54,
+   "share_gt_90d": 0.53,
+   "share_gt_180d": 0.27,
+   "share_gt_365d": 0.1,
+   "share_neg": 0.0
+  },
+  "mcp_to_qcpost": {
+   "n": 5820,
+   "median": 49.0,
+   "p25": 28,
+   "p75": 105,
+   "p90": 258,
+   "p99": 1099,
+   "min": 0,
+   "max": 2207,
+   "share_gt_30d": 71.48,
+   "share_gt_90d": 29.38,
+   "share_gt_180d": 14.88,
+   "share_gt_365d": 7.18,
+   "share_neg": 0.0
+  },
+  "submit_to_qcpost_mcp": {
+   "n": 5820,
+   "median": 76.0,
+   "p25": 54,
+   "p75": 134,
+   "p90": 292,
+   "p99": 1133,
+   "min": 4,
+   "max": 2218,
+   "share_gt_30d": 94.14,
+   "share_gt_90d": 40.52,
+   "share_gt_180d": 17.7,
+   "share_gt_365d": 7.89,
+   "share_neg": 0.0
+  },
+  "submit_to_qcpost_nomcp": {
+   "n": 2061,
+   "median": 25,
+   "p25": 22,
+   "p75": 28,
+   "p90": 31,
+   "p99": 211,
+   "min": 2,
+   "max": 1144,
+   "share_gt_30d": 10.04,
+   "share_gt_90d": 2.13,
+   "share_gt_180d": 1.31,
+   "share_gt_365d": 0.63,
+   "share_neg": 0.0
+  },
+  "submit_to_qcsubmit_mcp": {
+   "n": 5820,
+   "median": 56.0,
+   "p25": 35,
+   "p75": 117,
+   "p90": 268,
+   "p99": 1110,
+   "min": 2,
+   "max": 2201,
+   "share_gt_30d": 81.43,
+   "share_gt_90d": 33.14,
+   "share_gt_180d": 15.95,
+   "share_gt_365d": 7.61,
+   "share_neg": 0.0
+  },
+  "submit_to_qcsubmit_nomcp": {
+   "n": 2061,
+   "median": 0,
+   "p25": 0,
+   "p75": 0,
+   "p90": 0,
+   "p99": 168,
+   "min": 0,
+   "max": 1143,
+   "share_gt_30d": 4.37,
+   "share_gt_90d": 1.5,
+   "share_gt_180d": 0.97,
+   "share_gt_365d": 0.58,
+   "share_neg": 0.0
+  },
+  "pcd_to_submit_mcp": {
+   "n": 5820,
+   "median": 369.0,
+   "p25": 347,
+   "p75": 572,
+   "p90": 957,
+   "p99": 1575,
+   "min": -1825,
+   "max": 2363,
+   "share_gt_30d": 98.64,
+   "share_gt_90d": 96.87,
+   "share_gt_180d": 93.97,
+   "share_gt_365d": 51.82,
+   "share_neg": 0.52
+  },
+  "pcd_to_submit_nomcp": {
+   "n": 2061,
+   "median": 364,
+   "p25": 338,
+   "p75": 489,
+   "p90": 846,
+   "p99": 1417,
+   "min": -1474,
+   "max": 2030,
+   "share_gt_30d": 98.64,
+   "share_gt_90d": 97.43,
+   "share_gt_180d": 94.08,
+   "share_gt_365d": 38.43,
+   "share_neg": 0.68
+  },
+  "pcd_to_firstpublic_mcp": {
+   "n": 5820,
+   "median": 397.0,
+   "p25": 371,
+   "p75": 599,
+   "p90": 987,
+   "p99": 1615,
+   "min": -1782,
+   "max": 2388,
+   "share_gt_30d": 99.28,
+   "share_gt_90d": 97.47,
+   "share_gt_180d": 94.86,
+   "share_gt_365d": 77.15,
+   "share_neg": 0.46
+  },
+  "pcd_to_firstpublic_nomcp": {
+   "n": 2061,
+   "median": 388,
+   "p25": 364,
+   "p75": 526,
+   "p90": 898,
+   "p99": 1498,
+   "min": -1453,
+   "max": 2063,
+   "share_gt_30d": 99.22,
+   "share_gt_90d": 98.2,
+   "share_gt_180d": 95.44,
+   "share_gt_365d": 74.38,
+   "share_neg": 0.63
+  },
+  "pcd_to_qcpost_mcp": {
+   "n": 5820,
+   "median": 491.5,
+   "p25": 409,
+   "p75": 782,
+   "p90": 1171,
+   "p99": 1993,
+   "min": -1782,
+   "max": 3163,
+   "share_gt_30d": 99.62,
+   "share_gt_90d": 98.83,
+   "share_gt_180d": 96.89,
+   "share_gt_365d": 86.72,
+   "share_neg": 0.33
+  },
+  "pcd_to_qcpost_nomcp": {
+   "n": 2061,
+   "median": 388,
+   "p25": 364,
+   "p75": 526,
+   "p90": 898,
+   "p99": 1498,
+   "min": -1453,
+   "max": 2063,
+   "share_gt_30d": 99.22,
+   "share_gt_90d": 98.2,
+   "share_gt_180d": 95.44,
+   "share_gt_365d": 74.38,
+   "share_neg": 0.63
+  },
+  "pcd_to_submit_gt365_mcp": 51.82,
+  "pcd_to_submit_gt365_nomcp": 38.43
+ },
+ "mcp_to_post_by_submit_year_act_like": {
+  "2020": {
+   "n": 833,
+   "median": 36,
+   "p25": 21,
+   "p75": 70,
+   "p90": 178,
+   "p99": 1386,
+   "min": 0,
+   "max": 2207,
+   "share_gt_30d": 56.9,
+   "share_gt_90d": 18.85,
+   "share_gt_180d": 9.96,
+   "share_gt_365d": 5.04,
+   "share_neg": 0.0
+  },
+  "2021": {
+   "n": 1302,
+   "median": 48.0,
+   "p25": 28,
+   "p75": 100,
+   "p90": 276,
+   "p99": 1263,
+   "min": 0,
+   "max": 2114,
+   "share_gt_30d": 70.66,
+   "share_gt_90d": 28.34,
+   "share_gt_180d": 14.52,
+   "share_gt_365d": 7.6,
+   "share_neg": 0.0
+  },
+  "2022": {
+   "n": 1608,
+   "median": 56.0,
+   "p25": 34,
+   "p75": 122,
+   "p90": 294,
+   "p99": 1202,
+   "min": 1,
+   "max": 1638,
+   "share_gt_30d": 77.92,
+   "share_gt_90d": 33.08,
+   "share_gt_180d": 16.67,
+   "share_gt_365d": 8.58,
+   "share_neg": 0.0
+  },
+  "2023": {
+   "n": 2077,
+   "median": 52,
+   "p25": 28,
+   "p75": 112,
+   "p90": 250,
+   "p99": 1022,
+   "min": 0,
+   "max": 1344,
+   "share_gt_30d": 72.85,
+   "share_gt_90d": 31.39,
+   "share_gt_180d": 15.7,
+   "share_gt_365d": 6.69,
+   "share_neg": 0.0
+  }
+ },
+ "mcp_to_post_by_sponsor_act_like": {
+  "INDUSTRY": {
+   "n": 2795,
+   "median": 46,
+   "p25": 27,
+   "p75": 90,
+   "p90": 208,
+   "p99": 1055,
+   "min": 0,
+   "max": 2114,
+   "share_gt_30d": 70.02,
+   "share_gt_90d": 24.9,
+   "share_gt_180d": 11.95,
+   "share_gt_365d": 5.26,
+   "share_neg": 0.0
+  },
+  "OTHER": {
+   "n": 2833,
+   "median": 55,
+   "p25": 28,
+   "p75": 130,
+   "p90": 334,
+   "p99": 1243,
+   "min": 0,
+   "max": 2207,
+   "share_gt_30d": 72.54,
+   "share_gt_90d": 34.03,
+   "share_gt_180d": 18.04,
+   "share_gt_365d": 9.25,
+   "share_neg": 0.0
+  },
+  "NIH": {
+   "n": 114,
+   "median": 49.0,
+   "p25": 35,
+   "p75": 84,
+   "p90": 137,
+   "p99": 299,
+   "min": 5,
+   "max": 300,
+   "share_gt_30d": 80.7,
+   "share_gt_90d": 20.18,
+   "share_gt_180d": 6.14,
+   "share_gt_365d": 0.0,
+   "share_neg": 0.0
+  },
+  "FED": {
+   "n": 52,
+   "median": 57.5,
+   "p25": 35,
+   "p75": 156,
+   "p90": 404,
+   "p99": 1619,
+   "min": 3,
+   "max": 1619,
+   "share_gt_30d": 76.92,
+   "share_gt_90d": 36.54,
+   "share_gt_180d": 19.23,
+   "share_gt_365d": 11.54,
+   "share_neg": 0.0
+  }
+ },
+ "anomalies_posted2017_2025": {
+  "qcsubmit_before_submit": 7,
+  "mcp_eq_post": 10,
+  "mcp_after_post": 1
+ },
+ "mcp_total_posted2017_2025": 10561,
+ "pending": {
+  "n_interventional_startge2017_estge2020": 6473,
+  "firstMcp_present": 0,
+  "by_tier": {
+   "act_like": {
+    "n": 1900,
+    "mcpRelease_pos": 1651,
+    "mcpRelease_pos_pct": 86.89
+   },
+   "not_act_like": {
+    "n": 4573,
+    "mcpRelease_pos": 59,
+    "mcpRelease_pos_pct": 1.29
+   }
+  },
+  "by_fda": {
+   "fda": {
+    "n": 2305,
+    "mcpRelease_pos": 1690,
+    "mcpRelease_pos_pct": 73.32
+   },
+   "nonfda": {
+    "n": 4168,
+    "mcpRelease_pos": 20,
+    "mcpRelease_pos_pct": 0.48
+   }
+  },
+  "by_est_year": {
+   "2020": {
+    "n": 123,
+    "mcpRelease_pos": 26,
+    "mcpRelease_pos_pct": 21.14
+   },
+   "2021": {
+    "n": 237,
+    "mcpRelease_pos": 66,
+    "mcpRelease_pos_pct": 27.85
+   },
+   "2022": {
+    "n": 504,
+    "mcpRelease_pos": 118,
+    "mcpRelease_pos_pct": 23.41
+   },
+   "2023": {
+    "n": 690,
+    "mcpRelease_pos": 175,
+    "mcpRelease_pos_pct": 25.36
+   },
+   "2024": {
+    "n": 744,
+    "mcpRelease_pos": 212,
+    "mcpRelease_pos_pct": 28.49
+   },
+   "2025": {
+    "n": 952,
+    "mcpRelease_pos": 271,
+    "mcpRelease_pos_pct": 28.47
+   },
+   "2026": {
+    "n": 3223,
+    "mcpRelease_pos": 842,
+    "mcpRelease_pos_pct": 26.12
+   }
+  },
+  "mcpRelease_max_dist_top": [
+   [
+    0,
+    4763
+   ],
+   [
+    5,
+    162
+   ],
+   [
+    4,
+    143
+   ],
+   [
+    6,
+    142
+   ],
+   [
+    3,
+    127
+   ],
+   [
+    7,
+    124
+   ],
+   [
+    2,
+    114
+   ],
+   [
+    8,
+    104
+   ],
+   [
+    9,
+    95
+   ],
+   [
+    10,
+    75
+   ],
+   [
+    11,
+    67
+   ],
+   [
+    12,
+    63
+   ]
+  ],
+  "cycles_dist": [
+   [
+    1,
+    3925
+   ],
+   [
+    2,
+    1544
+   ],
+   [
+    3,
+    555
+   ],
+   [
+    4,
+    240
+   ],
+   [
+    5,
+    118
+   ],
+   [
+    6,
+    91
+   ]
+  ]
+ },
+ "combined_act_like_mature": {
+  "posted_n": 7881,
+  "posted_mcp": 5820,
+  "pending_n": 388,
+  "pending_mcpRelease_pos": 371,
+  "combined_pct_if_mcpRelease_is_mcp": 74.87,
+  "posted_only_pct": 73.85
+ }
+}
