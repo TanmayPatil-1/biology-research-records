@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 152 records (16 Settled, 136 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 153 records (16 Settled, 137 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 152 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 136 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 153 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 137 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.97.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.98.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.97.0; cite the commit you actually read. No DOI
+status as of v0.98.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 136 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 137 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 152 records itself (e.g. “a collection of
-  research records (16 Settled, 136 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 152 records to support one number.
+  you are referring to the set of 153 records itself (e.g. “a collection of
+  research records (16 Settled, 137 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 153 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 152 records (16 Settled, 136 Preliminary) (151 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 136 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.97.0 (cite the commit you read). Digital research records (16 Settled, 136 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 152 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 153 records (16 Settled, 137 Preliminary) (152 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 137 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.98.0 (cite the commit you read). Digital research records (16 Settled, 137 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 153 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 152 records (16 Settled, 136 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 136 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 153 records (16 Settled, 137 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 137 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {151 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 136 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 152 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {152 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 137 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 153 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 152 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 153 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2337,5 +2337,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (sepsis-gates-sep1-rory/), version v0.97.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. NY crude -1.4pp AND adjusted -3.2pp at Q10 only (Kahn, adults only, pediatric primary null); SEP-1 compliance 50% (2017) to 64% (2024) with ecological population mortality 52.5 to 52.4/100k and no lives estimand, no pooled effect (AIM 2025); Townsend 5.67->4.06pp stringent, shock null, never bare; headline windows zero patient overlap (2015-09-30 / 2015-10-01), deaths never summed; derived VBP swing 0.2875% of base DRG ($28,750/$10M, derived not observed, HAC zero). Preliminary, not peer reviewed.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/sepsis-gates-sep1-rory}
+}
+```
+
+### `minoxidil-spl-citation-mismatch` — Preliminary
+
+> Patil, T. (2026). Over-the-counter minoxidil label documents: cardiac stop-use wording absence and monograph citation mismatch — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`minoxidil-spl-citation-mismatch/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.98.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Preliminary, AI-assisted, not peer reviewed: among 231 OTC minoxidil SPL documents effective 2024-2026 (openFDA vintage 2026-12-29), 38 lack the entire cardiac stop-use cluster (0/38 on every phrase, DailyMed rescue 0/38); headline intersection is 15 active-listed documents citing a monograph/505G(a)(3) basis that does not cover minoxidil (M016 9 + 505G(a)(3) 6 + M032 0, of 42 active monograph/505G-cited), plus 7 ANDA-cited and 4 no-application-number active residue documents. Documents not products/cartons/patients, cartons unchecked, listed does not mean shipped, absence is not noncompliance, no per-product unapproved assertion; never quote 142/149 vs 28/55 bare (indication-mix manufacture).
+
+```bibtex
+@misc{patil2026_minoxidil_spl_citation_mismatch,
+  author       = {Patil, Tanmay},
+  title        = {Over-the-counter minoxidil label documents: cardiac stop-use wording absence and monograph citation mismatch — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (minoxidil-spl-citation-mismatch/), version v0.98.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: among 231 OTC minoxidil SPL documents effective 2024-2026 (openFDA vintage 2026-12-29), 38 lack the entire cardiac stop-use cluster (0/38 on every phrase, DailyMed rescue 0/38); headline intersection is 15 active-listed documents citing a monograph/505G(a)(3) basis that does not cover minoxidil (M016 9 + 505G(a)(3) 6 + M032 0, of 42 active monograph/505G-cited), plus 7 ANDA-cited and 4 no-application-number active residue documents. Documents not products/cartons/patients, cartons unchecked, listed does not mean shipped, absence is not noncompliance, no per-product unapproved assertion; never quote 142/149 vs 28/55 bare (indication-mix manufacture).},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/minoxidil-spl-citation-mismatch}
 }
 ```

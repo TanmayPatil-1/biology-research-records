@@ -1,0 +1,25 @@
+stratum,numerator,denominator,percent,source
+all_otc_minoxidil_documents_with_chest_pain_wording,193,231,83.5,openFDA label (reproduce.py)
+hair_regrowth_class_all,193,200,96.5,openFDA label+ndc (reproduce.py)
+hair_regrowth_anda_nda_cited,142,143,99.3,openFDA label+ndc (reproduce.py)
+hair_regrowth_monograph_cited,28,34,82.4,openFDA label+ndc (reproduce.py)
+hair_regrowth_other_citation,23,23,100.0,openFDA label+ndc (reproduce.py)
+active_listed_all,191,217,88.0,openFDA label+ndc (reproduce.py)
+active_anda_cited,137,144,95.1,openFDA label+ndc (reproduce.py)
+active_nda_cited,4,4,100.0,openFDA label+ndc (reproduce.py)
+active_M032_cited,8,8,100.0,openFDA label+ndc (reproduce.py)
+active_505G_a3_cited,17,23,73.9,openFDA label+ndc (reproduce.py)
+active_M016_cited,2,11,18.2,openFDA label+ndc (reproduce.py)
+active_no_application_number,23,27,85.2,openFDA label+ndc (reproduce.py)
+residue_documents_with_any_cluster_phrase,0,38,0.0,openFDA label (reproduce.py)
+residue_active_listed,26,38,68.4,openFDA label+ndc (reproduce.py)
+active_monograph_505G_cited_cluster_absent_headline,15,42,35.7,derived M016 9 + 505G 6 + M032 0 of 42 active monograph/505G-cited (see README denominator flow)
+active_monograph_505G_cited_cluster_present,27,42,64.3,derived presence is not a proxy for citation validity
+active_residue_5pct_strength,25,26,96.2,openFDA ndc (reproduce.py)
+residue_dailymed_spl_xml_rescue,0,38,0.0,DailyMed SPL XML check 2026-12-30 (not in reproduce.py)
+residue_dailymed_spl_graphic_elements,0,38,0.0,DailyMed SPL XML check 2026-12-30 (not in reproduce.py)
+retail_spotcheck_brands_with_online_retail_evidence,3,4,75.0,public retail spot-check 2026-12-30 selection not pre-registered aggregates only carries no weight
+retail_spotcheck_cluster_in_snippets,0,4,0.0,public retail spot-check 2026-12-30 snippets are not cartons
+effective_2024,33,33,100.0,openFDA label (reproduce.py)
+effective_2025,47,60,78.3,openFDA label (reproduce.py)
+effective_2026,113,138,81.9,openFDA label (reproduce.py)
