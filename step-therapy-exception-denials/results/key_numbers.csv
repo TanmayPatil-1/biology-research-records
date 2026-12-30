@@ -1,0 +1,12 @@
+measure,qualifier_inseparable,value
+Virginia denied share,"HD10 2026 executive summary only; 2023-2025 pooled; comprehensive carriers; fully-insured only; exact denominator not stated; requests not patients","~31% (33,722 denied; >100,000 requests)"
+Virginia appealed share of denied,"same Virginia executive-summary universe; requests not patients","4.37% (1,473 / 33,722; about 1 in 23)"
+Virginia reversed share of appeals,"same Virginia executive-summary universe; appealed denials are a selected subset; do not extrapolate to unappealed denials","50.9% (750 / 1,473)"
+Massachusetts 2024 not-authorized share,"DRAFT Oct 2026 report; 14 carriers; non-uniform definition; fully-insured only; requests not patients","34.2% (22,240 / 64,972)"
+Massachusetts 2024 internal appeals share,"same Massachusetts DRAFT universe; share of not-authorized requests","5.7% (about 1 in 18)"
+Massachusetts 2025 not-authorized share,"DRAFT Oct 2026 report; 14 carriers; non-uniform definition; fully-insured only; requests not patients; +71% request growth must not be characterized as an actual increase","35.6% (39,586 / 111,148)"
+Massachusetts 2025 internal appeals share,"same Massachusetts DRAFT universe; share of not-authorized requests","11.0% (about 1 in 9)"
+Massachusetts authorized on appeal,"DRAFT report; medical/surgical; as reported in package; not recomputed by reproduce.py","42.8%"
+Combined denied/not-authorized count,"count only; NO pooled rate (MA non-uniform; VA denominator unstated); VA 2023-2025 pooled 33,722 + MA 2024 22,240 + MA 2025 39,586; not annual; requests not patients","95,548 denied/not-authorized; >276,120 requests"
+Census states coded,"verified subset not universe; 21 documents are model-language variants not 21 independent experiments","21 states; 11 template families"
+Annual exception reporting in census,"coded yes in 2 of 21 coded states only; none-found coding elsewhere; VA one-off data call","2 (Kentucky; Massachusetts)"
