@@ -5,7 +5,7 @@
 Version v0.4.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Twenty-three research records by Tanmay Patil (16 Settled, 7 Preliminary; Settled is not peer review), made with
+Thirty-four research records by Tanmay Patil (16 Settled, 7 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -42,7 +42,7 @@ Most records ask one plain question: how do the labels people
 and trials end up with differ across measurement and reporting choices?
 
 Pick the path that sounds like you. You do not need to read
-all twenty-one, and you do not need to finish a path in one sitting.
+all thirty-four, and you do not need to finish a path in one sitting.
 
 ## Pick a path in 30 seconds
 
@@ -558,3 +558,5 @@ public datasets and registries, not clinical guidance.
 - **Preliminary** [`qt-torsade-monitoring-language`](qt-torsade-monitoring-language/) — label-language census; read limits before quoting. Documents, not drugs.
 
 - [cotinine-pool-composition](cotinine-pool-composition/) — Preliminary. Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
+
+- [proxy-self-general-health](./proxy-self-general-health/) — Preliminary. Proxy vs self general-health discordance; neither respondent is a gold standard.

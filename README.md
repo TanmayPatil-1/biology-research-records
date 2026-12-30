@@ -4,7 +4,7 @@ Version v0.7.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 202
 
 ## Plain-language summary
 
-Thirty research records — twenty-nine analyses and one synthesis of
+Thirty-four research records — thirty-three analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 33 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 16 are Preliminary.** Settled means a record has met everything that
+> **16 of 34 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 16 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 22 of the 23 records carry a `CHANGELOG.md` recording fixes and
+> 33 of the 34 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 1 — `draw-time-labels` (the synthesis bundle) —
 > has no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -50,7 +50,7 @@ limits.
 
 ## Start here
 
-New here? Pick a route — every route leads to the same 22
+New here? Pick a route — every route leads to the same 34
 records (16 Settled, 11 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
@@ -63,7 +63,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 33 records with one-line findings](#records), or the
+- Browse [all 34 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -78,7 +78,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-33 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+34 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 12 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -148,6 +148,8 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
   in most windows, near zero in quality-A/B tests at ±24 months
   (bandwidth-sensitive; FEV1 itself does not jump); share ≤0.80 rises +6.2
   pp at ±36 months, not significant (p = 0.097); no asthma-control claim.
+- **[proxy-self-general-health](proxy-self-general-health/)** — **Preliminary** · NHANES 2001–2018
+  Paired general-health answers at ages 12–15 (proxy household vs self examination) are discordant 61.73% vs 42.73% self/self control at 16–19 (excess 19.00pp, SE 1.03; age-group contrast, not randomised); household-better 46.79% vs MEC-better 14.93%; fair/poor 4.83% proxy vs 8.04% self. Johnson & Wang 2008 analysed one cycle; neither respondent is a gold standard.
 - **[ptbxl-label-source-audit](ptbxl-label-source-audit/)** — **Settled** · PTB-XL v1.0.3
   In a popular ECG dataset, 26.3% of records (5,743/21,799) are not
   certainly human-validated (potentially machine-only, not proven never
@@ -403,7 +405,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 33 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 16 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 34 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 16 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -425,9 +427,9 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 21 of the 23 records have a `requirements.txt` (the
+  `reproduce.sh`; 32 of the 34 records have a `requirements.txt` (the
   synthesis record, draw-time-labels, has none — it needs no installs).
-- `CHANGELOG.md` — present in 22 of the 23 records only, recording
+- `CHANGELOG.md` — present in 33 of the 34 records only, recording
   fixes and changes for that record. The other 1 record
   (`draw-time-labels`) has no separate changelog; check its
   `README.md` and other package docs for any correction note.
@@ -533,7 +535,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 33 records (16 Settled, 16 Preliminary);
+They group, explain, or collect the same 34 records (16 Settled, 16 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -545,7 +547,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 33 records for different readers.
+  through the 34 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -686,7 +688,7 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of the 33 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of the 34 records below are Settled (1 of them core-only, with an exploratory appendix still Preliminary), the rest Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
@@ -700,7 +702,7 @@ are under Records above):
 [single-reading-abi — detail on this page](#single-reading-abi) ·
 [ptbxl-label-source-audit — detail on this page](#ptbxl-label-source-audit) ·
 [pregnancy-registry-silence — detail on this page](#pregnancy-registry-silence) ·
-[spirometry-age11-cliff — detail on this page](#spirometry-age11-cliff) ·
+[spirometry-age11-cliff — detail on this page](#spirometry-age11-cliff) · [proxy-self-general-health — detail on this page](#proxy-self-general-health) ·
 [evening-hypokalemia-session — detail on this page](#evening-hypokalemia-session) ·
 [pulse-session-panel — detail on this page](#pulse-session-panel) ·
 [session-falsification-nulls — detail on this page](#session-falsification-nulls) ·
@@ -1221,6 +1223,12 @@ suspect count is 54 ever with 0 received in 2023/2024 under stated
 queries; CAERS routing shown alongside. Reporting-system count only;
 NPDS series and CAERS dedupe pending.
 
+<a id="proxy-self-general-health"></a>
+
+### proxy-self-general-health — Preliminary
+
+[proxy-self-general-health](proxy-self-general-health/) — *Preliminary.* NHANES 2001–2018 paired general health: discordance 61.73% (SE 0.75, n=6,857) at ages 12–15 (proxy household/self MEC) vs 42.73% (SE 0.86, n=6,668) at 16–19 (self/self), excess 19.00pp (SE 1.03), an age-group contrast not a randomised respondent effect. Household-better 46.79% vs control 28.15%; MEC-better 14.93% vs 14.57%. Fair/poor 4.83% proxy vs 8.04% self at 12–15. Johnson & Wang (Pediatrics 2008) analysed NHANES 2001–2002 ages 12–15; pooled nine-cycle/control quantification is this record's contribution, search-bounded. Independent rerun byte-identical and claims audit recorded 2026-12-30; proxy-identity/language gates open.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -1239,11 +1247,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 22 of the 23 records carry a `CHANGELOG.md` recording fixes
+  by record: 33 of the 34 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 1 (`draw-time-labels`) has no separate
   changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 33 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
+  Currently 16 of 34 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 12 are
   Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
@@ -1261,7 +1269,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 1 of the 23 records does not).
+  does not have one yet (currently 1 of the 34 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.

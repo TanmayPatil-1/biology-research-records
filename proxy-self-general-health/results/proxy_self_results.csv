@@ -1,0 +1,100 @@
+group,measure,est_pct,se_pct,n
+age 12,disc,65.39,1.49,1724
+age 12,household_better,49.61,1.63,1724
+age 12,mec_better,15.78,1.12,1724
+age 12,fp_household,4.16,0.53,1724
+age 12,fp_mec,7.35,0.69,1724
+age 12,fp_diff,-3.19,0.86,1724
+age 12,ev_household,75.79,1.25,1724
+age 12,ev_mec,60.01,1.69,1724
+age 12,ev_diff,15.79,1.75,1724
+age 13,disc,63.17,1.62,1724
+age 13,household_better,48.31,1.65,1724
+age 13,mec_better,14.86,1.06,1724
+age 13,fp_household,5.16,0.64,1724
+age 13,fp_mec,7.76,0.84,1724
+age 13,fp_diff,-2.59,0.91,1724
+age 13,ev_household,74.55,1.41,1724
+age 13,ev_mec,57.76,1.72,1724
+age 13,ev_diff,16.79,1.87,1724
+age 14,disc,61.37,1.64,1782
+age 14,household_better,47.18,1.53,1782
+age 14,mec_better,14.2,1.06,1782
+age 14,fp_household,4.72,0.57,1782
+age 14,fp_mec,8.11,0.74,1782
+age 14,fp_diff,-3.39,0.89,1782
+age 14,ev_household,75.78,1.27,1782
+age 14,ev_mec,59.36,1.61,1782
+age 14,ev_diff,16.42,1.72,1782
+age 15,disc,57.1,1.63,1627
+age 15,household_better,42.14,1.55,1627
+age 15,mec_better,14.96,1.22,1627
+age 15,fp_household,5.28,0.74,1627
+age 15,fp_mec,8.9,0.85,1627
+age 15,fp_diff,-3.62,0.93,1627
+age 15,ev_household,73.41,1.39,1627
+age 15,ev_mec,60.01,1.58,1627
+age 15,ev_diff,13.4,1.8,1627
+age 16,disc,44.2,1.68,1790
+age 16,household_better,30.74,1.51,1790
+age 16,mec_better,13.45,1.12,1790
+age 16,fp_household,6.62,0.64,1790
+age 16,fp_mec,9.49,0.81,1790
+age 16,fp_diff,-2.87,0.76,1790
+age 16,ev_household,63.06,1.4,1790
+age 16,ev_mec,56.0,1.73,1790
+age 16,ev_diff,7.06,1.44,1790
+age 17,disc,42.47,1.69,1700
+age 17,household_better,28.19,1.42,1700
+age 17,mec_better,14.28,1.29,1700
+age 17,fp_household,7.69,0.84,1700
+age 17,fp_mec,9.14,0.91,1700
+age 17,fp_diff,-1.45,0.83,1700
+age 17,ev_household,62.36,1.4,1700
+age 17,ev_mec,56.03,1.72,1700
+age 17,ev_diff,6.33,1.46,1700
+age 18,disc,43.08,1.4,1611
+age 18,household_better,28.08,1.3,1611
+age 18,mec_better,15.0,1.27,1611
+age 18,fp_household,9.22,1.06,1611
+age 18,fp_mec,11.66,1.02,1611
+age 18,fp_diff,-2.43,1.22,1611
+age 18,ev_household,57.12,1.86,1611
+age 18,ev_mec,51.7,1.96,1611
+age 18,ev_diff,5.42,1.57,1611
+age 19,disc,40.79,1.58,1567
+age 19,household_better,24.95,1.46,1567
+age 19,mec_better,15.84,1.0,1567
+age 19,fp_household,11.42,1.21,1567
+age 19,fp_mec,11.25,1.08,1567
+age 19,fp_diff,0.17,1.17,1567
+age 19,ev_household,54.24,1.86,1567
+age 19,ev_mec,48.11,2.13,1567
+age 19,ev_diff,6.13,1.48,1567
+12-15,disc,61.73,0.75,6857
+12-15,household_better,46.79,0.74,6857
+12-15,mec_better,14.93,0.62,6857
+12-15,fp_household,4.83,0.34,6857
+12-15,fp_mec,8.04,0.47,6857
+12-15,fp_diff,-3.21,0.49,6857
+12-15,ev_household,74.9,0.74,6857
+12-15,ev_mec,59.29,0.88,6857
+12-15,ev_diff,15.6,0.96,6857
+16-19,disc,42.73,0.86,6668
+16-19,household_better,28.15,0.75,6668
+16-19,mec_better,14.57,0.56,6668
+16-19,fp_household,8.6,0.47,6668
+16-19,fp_mec,10.32,0.52,6668
+16-19,fp_diff,-1.72,0.49,6668
+16-19,ev_household,59.47,0.92,6668
+16-19,ev_mec,53.2,1.06,6668
+16-19,ev_diff,6.27,0.67,6668
+20-39,disc,40.91,0.5,14608
+20-39,household_better,25.77,0.46,14608
+20-39,mec_better,15.14,0.4,14608
+20-39,fp_household,12.53,0.34,14608
+20-39,fp_mec,13.14,0.38,14608
+20-39,fp_diff,-0.61,0.35,14608
+20-39,ev_household,53.83,0.67,14608
+20-39,ev_mec,48.28,0.68,14608
+20-39,ev_diff,5.54,0.5,14608

@@ -112,7 +112,7 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 23 records itself (e.g. “a collection of
+  you are referring to the set of 34 records itself (e.g. “a collection of
   research records (16 Settled, 15 Preliminary) on measurement and labelling”), not for any single
   finding. Do not list all 30 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: twenty-three digital research records (16 Settled, 15 Preliminary) (twenty-two analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 7 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.7.0 (cite the commit you read). Digital research records (16 Settled, 11 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 23 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: thirty-four digital research records (16 Settled, 15 Preliminary) (thirty-three analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 7 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.7.0 (cite the commit you read). Digital research records (16 Settled, 11 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 34 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: twenty-three digital research records (16 Settled, 15 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 7 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: thirty-four digital research records (16 Settled, 15 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 7 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.7.0 (cite the commit you read)},
-  note         = {Twenty-two analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 11 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 23 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {Thirty-three analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 11 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 34 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 23 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 34 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -154,7 +154,7 @@ package requires extra credit or qualifier-carrying, that instruction is
 kept under “Also” — it is part of citing that record correctly, and
 the same Also text is embedded at the end of the plain-text citation, the
 BibTeX `note`, and the CITATION.cff reference `abstract`, so copying any
-one form carries the qualifier. All 23 records have an Also note.
+one form carries the qualifier. All 34 records have an Also note.
 
 ### `draw-time-labels`
 
@@ -704,3 +704,8 @@ Patil, T. (2026). cotinine-pool-composition [Preliminary, not peer-reviewed; AI-
   url = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/tianeptine-faers}
 }
 ```
+
+### proxy-self-general-health
+
+Patil, T. (2026). Who answers changes the answer: proxy vs self general-health discordance at ages 12–15 in NHANES 2001–2018 [Preliminary, not peer-reviewed; AI-assisted]. Biology Research Records, https://github.com/TanmayPatil-1/biology-research-records/tree/main/proxy-self-general-health (no DOI assigned). Also: excess over self/self control is an age-group contrast, not randomised; cite Johnson & Wang 2008.
+

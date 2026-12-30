@@ -417,3 +417,5 @@ record — not this synthesis — for any specific figure.
 - **[sleep-instrument-uptake](sleep-instrument-uptake/)** — Preliminary. Short sleep <7h 35.65% (2009–14) → 21.79% (2015–18) across the 2015 instrument change already documented by Wang et al. 2023; in a non-representative 24-paper convenience sample, 19/20 classifiable spanning papers pooled without era separation (the one that did is Wang itself). Sample counts, not field prevalence.
 
 - **[cotinine-pool-composition](cotinine-pool-composition/)** — Preliminary. Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
+
+- [proxy-self-general-health](proxy-self-general-health/) — Preliminary. Who answers: paired general-health discordance 61.73% at ages 12–15 (proxy/self) vs 42.73% self/self at 16–19; excess is an age-group contrast, neither respondent is truth, Johnson & Wang 2008 prior single-cycle analysis.
