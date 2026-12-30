@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 141 Preliminary).
-# Version v0.102.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 142 Preliminary).
+# Version v0.103.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 141 are Preliminary (single-reading-abi
+  16 records are Settled and 142 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 141 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 142 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  157 records (156 analyses and one synthesis, draw-time-labels; 16 Settled, 141 Preliminary) by Tanmay
+  158 records (157 analyses and one synthesis, draw-time-labels; 16 Settled, 142 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 157 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 158 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.102.0"
+version: "v0.103.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1273,3 +1273,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ketoconazole-monograph-citation-mismatch"
     abstract: "Preliminary, December 30, 2026, version v0.102.0. Preliminary, AI-assisted, not peer reviewed: of 25 OTC ketoconazole SPL documents effective 2024-2026 in openFDA (the entire OTC corpus), 19 documents (76.0% of documents) cite M005 (8), M032 (8), or 505G(a)(3) (3), none of which lists ketoconazole; M005+M032 alone are 16/25 documents. Comparator NDA020310 5 documents/1 labeler, no-application 1, ANDA 0. Documents, not products, cartons, patients, shipments, or sales; listed is not shipped; no individual product is asserted unapproved or noncompliant; no labeler contacted."
+  - type: generic
+    title: "DPD boxed-warning listed-document census: capecitabine 3 all-miss of 9 (2 plus Accord unresolved) vs IV fluorouracil 0 of 14 — Preliminary record (dpd-boxed-warning-propagation/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/dpd-boxed-warning-propagation"
+    abstract: "Preliminary, December 30, 2026, version v0.103.0. Preliminary, AI-assisted, not peer reviewed: in the 2026-12-29 snapshot, about 15 months after the 2025-10-03 Xeloda supplement added boxed DPD/DPYD-testing language, 3 of 9 capecitabine ANDA applications with Prescription status, a listed SPL, and an active NDC listing list only pre-duty SPLs without the phrase — read as 2 plus Accord mechanism-unresolved (six supplements approved 2026-06-09 content unverified; ASHP reported Accord temporarily discontinued 2026-12-16), with MSN the one marketed-verified stale case and Teyro marketing unverified; 6 are applicant-hit (2 mixed). In the separate IV fluorouracil stratum under dated 505(o)(4) letters, 0 of 14 applications are all-miss. Strata never pooled; documents are not patients; listed is not shipped; absence is not noncompliance (no dated capecitabine deadline found); DailyMed rescue 0 of 18."
