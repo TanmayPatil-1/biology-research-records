@@ -1498,10 +1498,18 @@ English-only, dated 2026-12-29.
 ## Reproduction
 
 **In short:** run `./reproduce.sh` (one command, below). Exit **0**
-means a full run; exit **3** means PARTIAL (the duplicate search was
-skipped/failed, or the contraception tables' stored inputs were not
-staged — committed tables remain the snapshot); exit **1** is a hard
-failure. The full exit-status contract is stated below.
+means FULL only — every scripted pipeline step ran and succeeded in
+that run, including the duplicate-registration search (table 17) and
+contraception-table regeneration (tables 10–11). Exit **3** means
+PARTIAL; exit **1** is a hard failure. **A default run from this
+package alone is PARTIAL (exit 3), not FULL:** tables 10–11's four
+stored inputs are not shipped and there is no live-fetch path for
+them in this freeze, so FULL is unattainable until all four stored
+inputs are staged in `OPENBIOLOGY_SCRATCH` (and the duplicate search
+succeeds in the same run). Committed tables for any skipped step
+remain the stale 2026-12-29 snapshot and must not be cited as
+reproduced by that run. The full exit-status contract is stated
+below.
 
 No raw registry dump or verbatim registry/publication text is
 redistributed in this package; the scripts fetch public records from the
@@ -1562,32 +1570,51 @@ python3 code/01_fetch_and_primary.py            # screen 80k trials; results/sum
 python3 code/02_robustness.py                   # wish/negation-only variants; results/summary_addendum.json
 python3 code/03_contamination_and_adverse_scan.py  # reason audit + expanded MedDRA scan + definite-contamination (22) visibility variant; trial-level audit CSV
 python3 code/07_audited_rate.py                    # audited rate: sequential-period sum + true-reason filter + definite/probable/duplicate lists; <scratch>/audited_rate_*.csv + snapshot-drift report
-python3 code/08_duplicate_search.py                # duplicate-registration search: exact-key/fingerprint groups + near-duplicate pairs + worst-case bounds; results/table17 aggregate (no NCT ids), candidate lists in scratch; optional/network-dependent in reproduce.sh
+python3 code/08_duplicate_search.py                # duplicate-registration search: exact-key/fingerprint groups + near-duplicate pairs + worst-case bounds; results/table17 aggregate (no NCT ids), candidate lists in scratch; must succeed for FULL in reproduce.sh (only fetch unavailability, exit 2/75, degrades to PARTIAL; other failures are hard exit 1)
 python3 code/make_figures.py                    # fig1+fig2 from results/ tables only
 python3 code/04_contraception_panel.py          # fig3 from results/table10+table11 only
 python3 code/05_b3_source_tables.py             # table14 (1,471 sensitivity) + table15 (hand/pub aggregates)
 python3 code/06_verify_hand_codes.py            # verify table15 aggregates vs shipped n=30 coded sheet (offline)
-python3 code/11_regenerate_contraception_tables.py  # tables 10-11 from staged stored inputs only (guarded optional in reproduce.sh; code/10 is its classifier library, not standalone)
+python3 code/11_regenerate_contraception_tables.py  # tables 10-11 from staged stored inputs only (must succeed for FULL in reproduce.sh; absent inputs = PARTIAL exit 3, partial/failed inputs = hard exit 1; code/10 is its classifier library, not standalone)
 ```
 
-**Exit-status contract:** `reproduce.sh` exits **0 only for a full
-run** (every step it claims to run ran, including the
-network-dependent `code/08_duplicate_search.py` and the
-staged-input `code/11_regenerate_contraception_tables.py`; final line
-`REPRODUCE_STATUS=FULL`). If code/08 is skipped/failed, the
-remaining steps still run, then the script prints a `PARTIAL`
-banner with `REPRODUCE_STATUS=PARTIAL` and **exits 3** — the
-duplicate-registration search (`results/table17_duplicate_search.csv`)
-was not rechecked and the committed table17 on disk is the stale
-2026-12-29 snapshot, so exit 0 would overclaim. The same PARTIAL
-exit 3 applies when code/11's four stored inputs are not staged
-(committed tables 10–11 remain the snapshot; staging 1–3 of 4 is a
-hard exit 1). Exit 1 is a hard
-failure. Callers who knowingly accept the skipped step(s)
-can set `OPENBIOLOGY_ALLOW_PARTIAL=1` to keep the banner/status
-line but exit 0. (Live-registry drift in the numbers themselves is
-separate: a full run whose counts moved with the registry still
-exits 0 and reports the drift.)
+**Exit-status contract (strict FULL):** `reproduce.sh` exits **0
+only for FULL** — every must-succeed step (environment/pins gates,
+code/01, 02, 03, 07, `make_figures`, code/04, 05, 06) and every
+must-succeed-for-FULL step (`code/08_duplicate_search.py`,
+`code/11_regenerate_contraception_tables.py`) ran and succeeded in
+that run; the final banner ends `REPRODUCE_STATUS=FULL`. FULL does
+not mean every shipped number was regenerated or the 2026-12-29
+snapshot numbers were matched: live-registry drift is reported, not
+treated as failure, committed snapshot tables are not overwritten on
+drift, and the FULL banner names what this script never regenerates
+— hand-validation/publication coding (table 15 constants verified
+against the shipped coded sheet only) and assembled snapshot
+aggregates (tables 1, 2, 4, 5, 6, 8, 9, 16, `summary.json`,
+`summary_reframed.json`); fig1/fig2 plot committed tables 7/9. If
+code/08 cannot fetch registry metadata (exit 2/75 only — any other
+code/08 failure is a deterministic hard exit 1, so a bug cannot hide
+as an optional skip) and/or code/11's four stored inputs are absent,
+the remaining must-succeed steps still run, then the script prints
+a `PARTIAL` banner naming each stale committed table, with
+`REPRODUCE_STATUS=PARTIAL reason=<tokens>` (stable tokens
+`duplicate_search_not_run`,
+`contraception_tables_not_regenerated`; comma-joined, in step
+order), and **exits 3** — table 17 was not rechecked and/or tables
+10–11 were not regenerated, and the committed copies on disk are
+the stale 2026-12-29 snapshot, so exit 0 would overclaim. Because
+tables 10–11's stored inputs are not shipped and no live-fetch path
+for them exists in this freeze, **the default run is documented
+PARTIAL-by-default (exit 3)**; staging 1–3 of 4 inputs, or code/11
+failing on present inputs, is a hard exit 1 with no FULL/PARTIAL
+status line, as is any must-succeed step failure.
+`OPENBIOLOGY_ALLOW_PARTIAL=1` is a named, documented exception to
+literal exit-0=FULL-only: it keeps the PARTIAL banner/status line
+(and prints `OPENBIOLOGY_ALLOW_PARTIAL=1 set: exiting 0 despite
+PARTIAL status. This is not a FULL reproduction.`) but exits 0, for
+callers who knowingly accept the skipped step(s) and read the
+status line, not just the exit code. **Exit 0 under this flag is
+not FULL.**
 
 To regenerate only the figures from the committed aggregate tables
 (no network needed): `python3 code/make_figures.py` and
@@ -1694,7 +1721,7 @@ README.md                  this file
 HAND_VALIDATION_CODEBOOK.md  n=30 hand-coding disclosure: sampling, coder/AI, field definitions, limits
 CHANGELOG.md               correction history
 .gitignore                 defense-in-depth ignore rules (screen is authority)
-reproduce.sh               one-command reproduction (fetch + audits + figures + hand-code verification; code/11 tables10+11 regen guarded optional, see below)
+reproduce.sh               one-command reproduction (fetch + audits + figures + hand-code verification; strict FULL incl. code/08+11, PARTIAL-by-default exit 3, see Reproduction)
 requirements.txt
 LICENSE-MIT / LICENSE-CC-BY-4.0
 code/
@@ -1708,7 +1735,7 @@ code/
   07_audited_rate.py                 audited rate (sequential periods, true reasons, contamination lists) -> <scratch>/audited_rate_*.csv
   08_duplicate_search.py             duplicate-registration search (exact-key/fingerprint groups, near-duplicate pairs, worst-case bounds) -> results/table17 aggregate; candidate lists in scratch
   10_contraception_classifier.py     classifier v2 (required/tier validated, dual/male cautioned); library imported by 11, not run standalone
-  11_regenerate_contraception_tables.py  table10+table11 from four stored snapshot inputs in scratch (event/nonevent details + cohort CSVs); guarded optional in reproduce.sh - code/01 live fetch does not produce those inputs, absent inputs = PARTIAL (committed tables remain snapshot), partial/mismatched inputs = hard failure
+  11_regenerate_contraception_tables.py  table10+table11 from four stored snapshot inputs in scratch (event/nonevent details + cohort CSVs); must succeed for FULL in reproduce.sh - code/01 live fetch does not produce those inputs, absent inputs = PARTIAL exit 3 (committed tables remain snapshot), partial/mismatched inputs = hard failure
 figures/                   fig1 + fig2 (make_figures.py), fig3 (04_contraception_panel.py)
 results/                   table1,2,4-17 CSVs + summary*.json (aggregates; table3 removed, see CHANGELOG)
                            + hand_validation_n30_codes.csv (derived per-trial hand codes + NCT/PMID IDs only)

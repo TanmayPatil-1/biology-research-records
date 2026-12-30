@@ -44,8 +44,13 @@ carried over unchanged. The adaptation is I/O only:
   package, not redistributed); an existing cache is reused unless
   --refresh-metadata is given, and --metadata-cache accepts a frozen
   cache so the snapshot can be reproduced offline. With --offline
-  and no cache the script exits 2 without writing anything
-  (reproduce.sh treats this step as optional/network-dependent);
+  and no cache the script exits 2 without writing anything; a live
+  fetch that is unavailable (connection/timeout error, HTTP 403/429/
+  5xx, or invalid JSON, after retries) exits 75 (EX_TEMPFAIL)
+  without writing anything. reproduce.sh treats this step as
+  must-succeed-for-FULL: exit 2/75 degrades the run to PARTIAL
+  (exit 3), while any other failure here (deterministic HTTP error,
+  bad/missing inputs, assertion) is a hard failure (exit 1);
 - outputs: the aggregate table17 rows are compared against the
   committed results/table17_duplicate_search.csv and never overwrite
   it on drift (a differing rerun writes
@@ -183,14 +188,45 @@ def load_cohort(event_trials, audited_path, ae_path, flow_cache):
     return rows, by, have
 
 
+# Exit 75 (EX_TEMPFAIL): registry-metadata fetch unavailable.
+# reproduce.sh degrades only exit 2 (offline/no cache) and exit 75
+# to PARTIAL; every other non-zero exit is a deterministic hard
+# failure (exit 1), so a bug cannot hide as an optional skip.
+FETCH_UNAVAILABLE_EXIT = 75
+
+
 def get(params, tries=4):
     for i in range(tries):
-        r = requests.get(API, params=params, headers=H, timeout=180)
-        if r.status_code == 200:
-            return r.json()
-        print(f" HTTP {r.status_code} try{i + 1}: {r.text[:200]}", flush=True)
-        time.sleep(5 * (i + 1))
-    raise RuntimeError(params)
+        try:
+            r = requests.get(API, params=params, headers=H, timeout=180)
+        except (requests.ConnectionError, requests.Timeout,
+                requests.exceptions.ChunkedEncodingError) as e:
+            # Transient transport failure; other RequestExceptions
+            # (bad URL/schema/header: programming errors) propagate
+            # and exit 1. Do not print params: they carry NCT ids.
+            print(f" fetch error try{i + 1}: {type(e).__name__}",
+                  flush=True)
+        else:
+            if r.status_code == 200:
+                try:
+                    return r.json()
+                except ValueError:
+                    print(f" invalid JSON try{i + 1}", flush=True)
+            elif r.status_code in (403, 429) or r.status_code >= 500:
+                # Blocked / rate-limited / server error: unavailable.
+                print(f" HTTP {r.status_code} try{i + 1}: "
+                      f"{r.text[:200]}", flush=True)
+            else:
+                # Deterministic client error (e.g. 400 bad request):
+                # retrying cannot help and degrading would hide a bug.
+                raise SystemExit(
+                    f"registry metadata fetch failed deterministically: "
+                    f"HTTP {r.status_code}: {r.text[:200]}")
+        if i + 1 < tries:
+            time.sleep(5 * (i + 1))
+    print("registry metadata fetch unavailable after "
+          f"{tries} tries; nothing written", flush=True)
+    raise SystemExit(FETCH_UNAVAILABLE_EXIT)
 
 
 def load_metadata(ncts, cache_path, refresh, offline):

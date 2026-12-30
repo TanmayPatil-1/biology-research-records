@@ -14,9 +14,14 @@
 # code/08_duplicate_search.py reruns the systematic duplicate-registration
 # search (exact-key/fingerprint groups, scored near-duplicate pairs,
 # worst-case removal bounds; aggregate record results/table17) from the
-# code/01+03+07 scratch files plus refetched registry metadata. It is
-# optional/network-dependent: if it cannot fetch metadata, the step is
-# skipped with a warning and the committed table17 remains the snapshot.
+# code/01+03+07 scratch files plus refetched registry metadata. It must
+# succeed for FULL. Only registry-metadata fetch unavailability degrades
+# the run to PARTIAL (code/08 exit 2 = offline/no cache, or exit 75 =
+# fetch unavailable); any other code/08 failure is deterministic (bad or
+# missing scratch inputs, assertion, code bug) and is a hard failure
+# (exit 1), so a bug cannot hide as an "optional step skipped". When
+# fetch unavailability degrades the run, the committed table17 remains
+# the stale snapshot.
 # code/10_contraception_classifier.py is the validated classifier v2
 # library (required/tier validated; dual/male cautioned); it is not run
 # standalone. code/11_regenerate_contraception_tables.py imports it to
@@ -34,17 +39,40 @@
 # four are present, or code/11 fails on present inputs (input mismatch,
 # classifier/table error), that is a hard failure (exit 1), never a
 # silent optional skip.
-# Exit-status contract (all OpenBiology records): exit 0 means FULL -
-# every step this script claims to run ran in this run. If code/08 is
-# skipped/failed and/or code/11's stored inputs are absent, the
-# remaining steps still run, then the script prints a PARTIAL banner +
-# REPRODUCE_STATUS=PARTIAL (reason lists each skipped step) and exits
-# 3, so the run cannot be mistaken (by a person or a script) for a full
-# reproduction - table17 was not rechecked and/or tables 10-11 were not
-# regenerated, and the committed copies on disk are the stale snapshot.
-# Exit 1 is a hard failure. OPENBIOLOGY_ALLOW_PARTIAL=1 keeps the
-# banner/status line but exits 0, for callers who knowingly accept the
-# skipped step(s).
+# Exit-status contract (strict FULL): exit 0 means FULL only - every
+# must-succeed step (environment/pins gates, code/01, 02, 03, 07,
+# make_figures, code/04, 05, 06) and every must-succeed-for-FULL step
+# (code/08 duplicate search, code/11 contraception tables 10-11) ran
+# and succeeded in this run. FULL does not mean every shipped number
+# was regenerated or the 2026-12-29 snapshot numbers were matched:
+# live-registry drift is reported, not treated as failure, committed
+# snapshot tables are not overwritten on drift, and the final FULL
+# banner names the aggregates this script never regenerates (hand/
+# publication coding verified only; tables 1, 2, 4, 5, 6, 8, 9, 16,
+# summary.json, summary_reframed.json; fig1/fig2 plot committed
+# tables 7/9).
+# PARTIAL-by-default: tables 10-11's four stored inputs are not shipped
+# and there is no live-fetch path for them in this freeze, so a default
+# run from the package alone exits 3 (PARTIAL), not 0, even when every
+# other step succeeds. FULL requires staging all four stored inputs in
+# OPENBIOLOGY_SCRATCH and code/08 succeeding in the same run.
+# If code/08 cannot fetch registry metadata (exit 2/75 only; any other
+# code/08 failure is hard exit 1) and/or code/11's stored inputs are
+# absent, the remaining must-succeed steps still run, then the script
+# prints a PARTIAL banner + REPRODUCE_STATUS=PARTIAL with stable reason
+# tokens (duplicate_search_not_run,
+# contraception_tables_not_regenerated; comma-joined, in step order)
+# and exits 3, so the run cannot be mistaken (by a person or a script)
+# for a full reproduction - table17 was not rechecked and/or tables
+# 10-11 were not regenerated, and the committed copies on disk are the
+# stale 2026-12-29 snapshot. Exit 1 is a hard failure (environment,
+# must-succeed step, deterministic code/08 failure, partially staged
+# code/11 inputs, or code/11 failure on present inputs) and prints no
+# FULL/PARTIAL status line. OPENBIOLOGY_ALLOW_PARTIAL=1 is a named,
+# documented exception to literal exit-0=FULL-only: it keeps the
+# PARTIAL banner/status line but exits 0, for callers who knowingly
+# accept the skipped step(s) and read the status line, not just the
+# exit code. Exit 0 under this flag is not FULL.
 # Python packages: if your python3 already has the exact pinned
 # versions in requirements.txt it uses it as-is; if not, it installs
 # the pins into a .venv in scratch (a bare `pip install` fails on
@@ -169,14 +197,21 @@ add_partial() {
   PARTIAL_DETAIL="${PARTIAL_DETAIL}$2
 "
 }
-if ! "$PY" code/08_duplicate_search.py; then
+code08_status=0
+"$PY" code/08_duplicate_search.py || code08_status=$?
+if [ "$code08_status" -eq 2 ] || [ "$code08_status" -eq 75 ]; then
+  # Fetch unavailability only (2 = offline/no metadata cache,
+  # 75 = EX_TEMPFAIL registry-metadata fetch unavailable): degrade.
   add_partial "duplicate_search_not_run" \
-    "code/08_duplicate_search.py was skipped/failed, so the systematic duplicate-registration search (results/table17_duplicate_search.csv) was NOT rechecked in this run; the committed table17 on disk is the stale 2026-12-29 snapshot. Do not cite it as reproduced by this run."
-  echo "WARNING: code/08 duplicate search skipped/failed (optional, network-dependent); committed results/table17_duplicate_search.csv remains the 2026-12-29 snapshot. This run will exit 3 (PARTIAL), not 0." >&2
+    "code/08_duplicate_search.py could not fetch registry metadata, so the systematic duplicate-registration search (results/table17_duplicate_search.csv) was NOT rechecked in this run; the committed table17 on disk is the stale 2026-12-29 snapshot. Do not cite it as reproduced by this run."
+  echo "WARNING: code/08 duplicate search could not fetch registry metadata (exit $code08_status); committed results/table17_duplicate_search.csv remains the 2026-12-29 snapshot. This run is PARTIAL, not FULL." >&2
+elif [ "$code08_status" -ne 0 ]; then
+  echo "ERROR: code/08_duplicate_search.py failed deterministically (exit $code08_status; only exit 2/75 fetch unavailability degrades to PARTIAL); hard failure, not an optional skip." >&2
+  exit 1
 fi
 # code/11 (importing code/10 classifier v2) regenerates tables 10-11
 # only from stored snapshot inputs staged in scratch; code/01's live
-# fetch does not produce them (see header). Guarded optional step:
+# fetch does not produce them (see header). Must-succeed-for-FULL step:
 # none present -> skip + PARTIAL; some present -> hard failure;
 # all present -> run, and any failure is a hard failure.
 CONTRA_INPUTS="event_details.json.gz nonevent_details.json.gz event_primary.csv nonevent_classified.csv"
@@ -192,8 +227,8 @@ done
 if [ "$contra_present" -eq 0 ]; then
   add_partial "contraception_tables_not_regenerated" \
     "code/11_regenerate_contraception_tables.py was skipped because none of its four stored snapshot inputs was staged in scratch, so results/table10_contraception_strictness.csv and results/table11_tier_distribution_and_rates.csv were NOT regenerated in this run (fig3 was plotted from them); the committed tables 10-11 on disk are the stale 2026-12-29 snapshot. Do not cite them as reproduced by this run."
-  echo "WARNING: code/11 contraception tables skipped (guarded optional, stored-snapshot only): none of its four stored inputs is in scratch ($OPENBIOLOGY_SCRATCH): $CONTRA_INPUTS" >&2
-  echo "code/01's live fetch does not produce those files; there is no live-fetch path for tables 10-11 in this freeze. To regenerate them, stage all four stored inputs in a scratch directory you set via OPENBIOLOGY_SCRATCH and re-run. Committed results/table10_contraception_strictness.csv and results/table11_tier_distribution_and_rates.csv remain the 2026-12-29 snapshot. This run will exit 3 (PARTIAL), not 0." >&2
+  echo "WARNING: code/11 contraception tables skipped (must-succeed-for-FULL, stored-snapshot only): none of its four stored inputs is in scratch ($OPENBIOLOGY_SCRATCH): $CONTRA_INPUTS" >&2
+  echo "code/01's live fetch does not produce those files; there is no live-fetch path for tables 10-11 in this freeze. To regenerate them, stage all four stored inputs in a scratch directory you set via OPENBIOLOGY_SCRATCH and re-run. Committed results/table10_contraception_strictness.csv and results/table11_tier_distribution_and_rates.csv remain the 2026-12-29 snapshot. This run is PARTIAL, not FULL." >&2
 elif [ "$contra_present" -ne 4 ]; then
   echo "ERROR: code/11 stored inputs are partially staged in scratch ($OPENBIOLOGY_SCRATCH); missing:$contra_missing" >&2
   echo "Stage all four stored inputs ($CONTRA_INPUTS) or remove the staged subset; refusing to skip silently or regenerate tables 10-11 from incomplete inputs. Hard failure." >&2
@@ -210,17 +245,38 @@ fi
 "$PY" code/05_b3_source_tables.py
 "$PY" code/06_verify_hand_codes.py
 if [ -n "$PARTIAL_REASON" ]; then
-  cat >&2 <<EOF
+  cat >&2 <<'EOF'
 ====================================================================
 PARTIAL REPRODUCTION - NOT A FULL REPRODUCTION
-$PARTIAL_DETAIL
+EOF
+  printf '%s' "$PARTIAL_DETAIL" >&2
+  cat >&2 <<EOF
+Not regenerated by this script: hand-validation/publication coding
+(table15 constants verified against the shipped coded sheet only) and
+assembled snapshot aggregates (tables 1, 2, 4, 5, 6, 8, 9, 16,
+summary.json, summary_reframed.json); fig1/fig2 plot committed
+tables 7/9.
 REPRODUCE_STATUS=PARTIAL reason=$PARTIAL_REASON
 ====================================================================
 EOF
   if [ "${OPENBIOLOGY_ALLOW_PARTIAL:-}" = "1" ]; then
-    echo "OPENBIOLOGY_ALLOW_PARTIAL=1 set: exiting 0 despite PARTIAL status." >&2
+    echo "OPENBIOLOGY_ALLOW_PARTIAL=1 set: exiting 0 despite PARTIAL status. This is not a FULL reproduction." >&2
     exit 0
   fi
   exit 3
 fi
-echo "REPRODUCE_STATUS=FULL"
+cat <<'EOF'
+====================================================================
+FULL REPRODUCTION (scripted pipeline) - every pipeline step ran in
+this run, including the duplicate-registration search (table17) and
+contraception-table regeneration (tables 10-11). Live-registry counts
+may drift from the committed 2026-12-29 snapshot; drift is reported
+above and committed snapshot tables were not overwritten on drift.
+Not regenerated by this script: hand-validation/publication coding
+(table15 constants verified against the shipped coded sheet only) and
+assembled snapshot aggregates (tables 1, 2, 4, 5, 6, 8, 9, 16,
+summary.json, summary_reframed.json); fig1/fig2 plot committed
+tables 7/9.
+REPRODUCE_STATUS=FULL
+====================================================================
+EOF

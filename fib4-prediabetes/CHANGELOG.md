@@ -24,6 +24,14 @@ outcomes, not biopsy outcomes.
 team within the same AI-assisted programme that produced the record
 — not external peer review.
 
+## 2026-12-29 — Transitive dependencies pinned; no numbers or status changed
+
+The 10 transitive dependencies of this record's direct pins (numpy, pandas and matplotlib) are now pinned to exact versions in `requirements.txt`, below the direct pins. Previously only the direct packages were pinned and transitive versions were resolved at install time, so a fresh install could drift. The pinned transitive versions are the ones a fresh Python 3.12.3 environment resolves and that were verified by clean installation (installed set matching the pins exactly, package checks clean); they are not in every case the older system-package versions used when the record was first audited, some of which have no Python 3.12 wheels. In particular python-dateutil is pinned at 4.0.0 (audited version 2.8.2), where it sits under the pinned pandas 2.1.4. This record was also rerun end to end from a fresh environment with an empty package cache, installing only the pinned set: installation checks passed, the installed set matched the pins exactly, reproduction exited 0, and the headlines matched (FIB-4 AUC 0.522, SAFE 0.655, paired difference +0.137).
+
+The `requirements.txt` comments also now state explicitly that the committed figure(s) were made with matplotlib 3.6.3 while 3.8.4 is pinned (3.6.3 has no Python 3.12 wheel), so regenerated figures may differ in bytes while carrying the same values.
+
+This was a reproducibility and documentation change only, made with AI assistance as part of the same programme that produced the record; it is not external peer review. No headline number changed and the record remains **Preliminary**.
+
 ## 2026-12-29 — Table rows name the surrogate outcome
 
 - Wording only; no number, result, or status changed. The AUC

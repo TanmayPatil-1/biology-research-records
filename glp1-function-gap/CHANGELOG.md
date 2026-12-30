@@ -19,6 +19,18 @@ stated.
 team within the same AI-assisted programme that produced the record
 — not external peer review.
 
+## 2026-12-29 — Transitive dependencies pinned; requirements comments corrected; reproduction status now states its scope; no numbers or status changed
+
+The 10 transitive dependencies of this record's direct pins (numpy, pandas, scipy and matplotlib) are now pinned to exact versions in `requirements.txt`, below the direct pins. Previously only the direct packages were pinned and transitive versions were resolved at install time, so a fresh install could drift. The pinned transitive versions are the ones a fresh Python 3.12.3 environment resolves and that were verified by clean installation (installed set matching the pins exactly, package checks clean); they are not in every case the older system-package versions used when the record was first audited, some of which have no Python 3.12 wheels. In particular python-dateutil is pinned at 4.0.0 (audited version 2.8.2), where it sits under the pinned pandas 2.1.4. This record was also rerun end to end from a fresh environment with an empty package cache, installing only the pinned set: installation checks passed, the installed set matched the pins exactly, reproduction exited 0, and the headline counts matched exactly (named objective measures 0/56, any objective performance 5/56, post-hoc subset excluding heart-failure/kidney trials 0/50).
+
+The matplotlib comment in `requirements.txt` now refers to the single committed figure. No pin or number changed by the comment corrections.
+
+The `requirements.txt` comments also now state explicitly that the committed figure(s) were made with matplotlib 3.6.3 while 3.8.4 is pinned (3.6.3 has no Python 3.12 wheel), so regenerated figures may differ in bytes while carrying the same values.
+
+`reproduce.sh` and the README no longer report a bare full-reproduction status. An offline run reports `REPRODUCE_STATUS=FULL scope=offline_frozen_inputs`: it regenerates the headline and summary tables from the shipped inputs and asserts the headlines (named measures 0/56, any objective performance 5/56, post-hoc subset 0/50), but it does not rerun the 891-to-56 trial funnel/selection, and six audit/provenance files are named as not regenerated (`funnel.csv`, `funnel_records.csv`, `funnel_step_survivors.csv`, `funnel_exclusion_counts.csv`, `funnel_exclusion_audit_sample.csv`, `pull_metadata.json`). A live run reports `REPRODUCE_STATUS=FULL scope=live_registry_rerun`: an end-to-end fresh registry pull, with drift from the 2026-12-29 snapshot reported rather than failed. A failed live run exits 1 and never silently falls back to offline. No numbers changed.
+
+This was a reproducibility and documentation change only, made with AI assistance as part of the same programme that produced the record; it is not external peer review. No headline number changed and the record remains **Preliminary**.
+
 ## 2026-12-29 (evening ET; 2026-12-30 UTC) — Figure title and alt text carry the qualifiers
 
 - Figure 1's in-image title now reads "Preliminary —

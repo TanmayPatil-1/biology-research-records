@@ -1,7 +1,25 @@
-# Pinned version for a clean install (Python 3.12, verified 2026-12-29 in
-# sibling records only; no clean install is verified in this record, and
-# other Python versions are untested for this record). matplotlib only draws the figure and does not affect
-# any number in results/; the analysis script is standard-library only.
-# Pinned to 3.8.4 instead of the 3.6.3 used for the committed figure
-# because 3.6.3 has no Python 3.12 wheel (it would need a source build).
+# Pinned version for a clean install (Python 3.12.3, verified in a
+# fresh-venv cold run; other Python versions are untested for this
+# record).
+# matplotlib is the only third-party package pinned here: the
+# analysis code is standard-library only, and matplotlib only draws
+# the figure and does not affect any number in results/. It is
+# pinned to 3.8.4 instead of the 3.6.3 used for the committed
+# figure because 3.6.3 has no Python 3.12 wheel (it would need a
+# source build).
+# Regenerated figure PNGs may therefore differ in bytes from the
+# committed 3.6.3 figures, at the same values.
 matplotlib==3.8.4
+
+# Transitive dependencies, exact-pinned 2026-12-29 from a verified clean
+# install (Python 3.12.3); direct pins above.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+numpy==2.6.0
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+tzdata==2026.6

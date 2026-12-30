@@ -26,6 +26,16 @@ reimplementation. For the avoidance of doubt, a future "Settled"
 label, if ever promoted and logged, would still not mean peer
 review or clinical guidance. Dates are 2026-12-29 unless stated.
 
+## 2026-12-29 — Transitive dependencies pinned; reproduction now checks its own headline numbers; no numbers or status changed
+
+The 10 transitive dependencies of this record's direct pins (numpy, pandas, scipy and matplotlib) are now pinned to exact versions in `requirements.txt`, below the direct pins. Previously only the direct packages were pinned and transitive versions were resolved at install time, so a fresh install could drift. The pinned transitive versions are the ones a fresh Python 3.12.3 environment resolves and that were verified by clean installation (installed set matching the pins exactly, package checks clean); they are not in every case the older system-package versions used when the record was first audited, some of which have no Python 3.12 wheels. In particular python-dateutil is pinned at 4.0.0 (audited version 2.8.2), where it sits under the pinned pandas 2.1.4. The identical pinned set shared with other records was verified by clean installation; this record itself was not rerun for this change.
+
+The `requirements.txt` comments also now state explicitly that the committed figure(s) were made with matplotlib 3.6.3 while 3.8.4 is pinned (3.6.3 has no Python 3.12 wheel), so regenerated figures may differ in bytes while carrying the same values.
+
+`reproduce.sh` now checks the regenerated headline values against this record before reporting success, and fails (exit 1, no success status) if they differ: afternoon/evening vs morning pulse +1.88 bpm [95% CI +1.46, +2.30] and pulse >=90 bpm +2.76 percentage points [+1.79, +3.73] (n=20,592). The check reads the contrast table the script just regenerated. It was tested against intact and deliberately perturbed values (perturbed values fail as intended); a fresh-download run with this gate in place passed end to end (exit 0, headline values matched). No results changed.
+
+This was a reproducibility and documentation change only, made with AI assistance as part of the same programme that produced the record; it is not external peer review. No headline number changed and the record remains **Preliminary**.
+
 ## 2026-12-29 — Summary and caption wording now says "attended"
 
 - Wording only; no number, result, or status changed. In the

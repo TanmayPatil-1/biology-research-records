@@ -22,6 +22,16 @@ label, if ever applied at a coordinated freeze, would likewise not
 mean peer review or clinical guidance. This record remains
 **Preliminary**.
 
+## 2026-12-29 — Transitive dependencies pinned; requirements comments corrected; no numbers or status changed
+
+The 10 transitive dependencies of this record's direct pins (numpy, pandas, scipy and matplotlib) are now pinned to exact versions in `requirements.txt`, below the direct pins. Previously only the direct packages were pinned and transitive versions were resolved at install time, so a fresh install could drift. The pinned transitive versions are the ones a fresh Python 3.12.3 environment resolves and that were verified by clean installation (installed set matching the pins exactly, package checks clean); they are not in every case the older system-package versions used when the record was first audited, some of which have no Python 3.12 wheels. In particular python-dateutil is pinned at 4.0.0 (audited version 2.8.2), where it sits under the pinned pandas 2.1.4. The identical pinned set shared with other records was verified by clean installation; this record itself was not rerun for this change.
+
+The matplotlib comment in `requirements.txt` now refers to the single committed figure. No pin or number changed by the comment corrections.
+
+The `requirements.txt` comments also now state explicitly that the committed figure(s) were made with matplotlib 3.6.3 while 3.8.4 is pinned (3.6.3 has no Python 3.12 wheel), so regenerated figures may differ in bytes while carrying the same values.
+
+This was a reproducibility and documentation change only, made with AI assistance as part of the same programme that produced the record; it is not external peer review. No headline number changed and the record remains **Preliminary**.
+
 ## 2026-12-29 — Summary and caption wording now says "attended"
 
 - Wording only; no number, result, or status changed. In the

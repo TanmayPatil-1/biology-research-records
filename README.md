@@ -385,10 +385,22 @@ that record). Do not
 install the dependencies yourself first, and do not use a bare
 `pip install`: many current Linux/macOS Pythons refuse that (PEP 668,
 "externally managed environment"). The script checks whether the
-exact pinned versions in the record's `requirements.txt` are already
-installed; if they are not, it creates a virtual environment (a
-`.venv`) in a scratch folder **outside** the package tree and
-installs the pins there only, leaving your system Python alone. Direct dependencies are exact-pinned in each record's `requirements.txt` (19/19 records that have one); transitive dependencies are not locked in this release, so a fresh install may resolve newer transitive versions than the audited environment — headline checks in each script are the guard against silent drift. (The
+record's direct pinned versions are already installed; if they are
+not, it creates a virtual environment (a `.venv`) in a scratch
+folder **outside** the package tree and installs the full pinned
+set from `requirements.txt` there only, leaving your system Python
+alone. Direct and transitive dependencies are exact-pinned in each
+record's `requirements.txt` (19/19 records that have one; the
+transitive pins come from a verified clean install on Python
+3.12.3), so a fresh virtual-environment install resolves that
+pinned set rather than whatever versions are newest that day. Those
+transitive pins freeze the verified clean-install environment,
+which is not in every case the older audited environment (some
+audited versions have no Python 3.12 wheels), and headline checks
+in each script remain the guard against silent drift. If your
+existing Python already has a record's direct pins, its script may
+use that Python as-is without checking every transitive pin; use a
+fresh environment if you need the full pinned set enforced. (The
 one exception is the synthesis record `draw-time-labels`, which needs
 no installs at all.) Downloads and
 intermediate files also go to that scratch folder, not into the
@@ -406,18 +418,32 @@ and script say so.
 
 Exit status means the same thing in every record: **0 = full**
 (every output/step the script claims to regenerate or run was
-regenerated/run in that run; final line `REPRODUCE_STATUS=FULL`),
+regenerated/run in that run; final line `REPRODUCE_STATUS=FULL`, or
+`REPRODUCE_STATUS=FULL scope=...` where a record declares a
+reproduction scope — currently `glp1-function-gap`, whose offline
+run ends `scope=offline_frozen_inputs` because it regenerates and
+asserts the headline tables from shipped derived inputs but does
+not rerun the 891-to-56 selection funnel, and whose `--live` run
+ends `scope=live_registry_rerun` because it reruns the funnel from
+a fresh registry pull and reports drift from the frozen snapshot
+rather than asserting the snapshot numbers; the declared scope
+is part of the claim, so an exact-match parser of the final line must
+accept it),
 **1 = hard failure**, and **3 = partial/degraded** (everything that
 could run ran, but a named section was not regenerated — currently
 possible in `spirometry-age11-cliff` without the GLI tables,
 `single-reading-abi` without the NCHS mortality files, and
-`pregnancy-registry-silence` if its network-dependent duplicate
-search is skipped or its contraception-table inputs are not
-staged; final banner `REPRODUCE_STATUS=PARTIAL`, and any
+`pregnancy-registry-silence` — which is PARTIAL-by-default: its
+contraception tables' stored inputs are not shipped, so a default
+run exits 3, and FULL additionally requires its duplicate search
+to succeed in the same run (only fetch unavailability degrades
+that step to PARTIAL; other failures are hard exit 1); final
+banner `REPRODUCE_STATUS=PARTIAL`, possibly with a
+`reason=...` suffix naming what was not regenerated, and any
 committed full outputs left on disk are stale copies, not
 reproductions). `OPENBIOLOGY_ALLOW_PARTIAL=1` keeps the partial
 banner/status line but exits 0 for callers who knowingly accept a
-partial run. Most scripts also finish by checking the headline
+partial run; exit 0 under that flag is not FULL. Most scripts also finish by checking the headline
 numbers against the committed record and exit nonzero on a mismatch. Judge the match at
 the precision the numbers are printed to: last-digit differences in
 result files can occur, and figure files may differ byte-for-byte

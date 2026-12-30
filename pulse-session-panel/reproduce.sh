@@ -97,4 +97,52 @@ fi
 
 "$PY" code/download_nhanes.py
 "$PY" code/analysis.py
+echo
+echo "Headline self-check against the committed record:"
+"$PY" - <<'PYEOF'
+import csv
+import sys
+
+# Adjusted attended PM (afternoon+evening) minus morning contrasts
+# only, at the precision printed in the README, read from the
+# results/table2_adjusted_contrasts.csv that code/analysis.py just
+# regenerated. Session = attended, not assigned; >=90 bpm is a
+# threshold label at one visit, not a diagnosis (see README).
+with open("results/table2_adjusted_contrasts.csv") as f:
+    rows = {(r["outcome"], r["contrast"]): r for r in csv.DictReader(f)}
+
+pm = "PM (aft+eve) vs morning"
+try:
+    pulse = rows[("Pulse (bpm)", pm)]
+    pulse90 = rows[("Pulse >=90 bpm (%)", pm)]
+except KeyError as exc:
+    print(f"  MISMATCH: headline row missing in "
+          f"results/table2_adjusted_contrasts.csv ({exc!r}) "
+          f"-- see README before citing.")
+    sys.exit(1)
+
+checks = [
+    ("Adjusted PM-AM pulse (bpm)", float(pulse["adj_est"]), 1.88),
+    ("Adjusted PM-AM pulse 95% CI lo (bpm)", float(pulse["ci_lo"]), 1.46),
+    ("Adjusted PM-AM pulse 95% CI hi (bpm)", float(pulse["ci_hi"]), 2.30),
+    ("Adjusted PM-AM pulse >=90 bpm (pp)",
+     float(pulse90["adj_est"]), 2.76),
+    ("Adjusted PM-AM pulse >=90 bpm 95% CI lo (pp)",
+     float(pulse90["ci_lo"]), 1.79),
+    ("Adjusted PM-AM pulse >=90 bpm 95% CI hi (pp)",
+     float(pulse90["ci_hi"]), 3.73),
+]
+for label, value, expected in checks:
+    print(f"  {label}: {value:+.2f} (README: {expected:+.2f})")
+print(f"  n: pulse {pulse['n']}, >=90 bpm {pulse90['n']} "
+      f"(README: 20592 both)")
+
+ok = (all(round(value, 2) == expected for _, value, expected in checks)
+      and int(pulse["n"]) == 20592 and int(pulse90["n"]) == 20592)
+if not ok:
+    print("  MISMATCH vs committed record -- see README before citing.")
+    sys.exit(1)
+print("  MATCH. Session = attended, not assigned; >=90 bpm is a "
+      "one-visit threshold label, not a diagnosis (see README).")
+PYEOF
 echo "REPRODUCE_STATUS=FULL"

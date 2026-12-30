@@ -19,7 +19,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 if ! command -v python3 >/dev/null 2>&1; then
-  printf '%s\n' "ERROR: python3 not found on PATH; install Python 3.12 (verified in sibling records; no clean install is verified in this record) first, then re-run: bash reproduce.sh" >&2
+  printf '%s\n' "ERROR: python3 not found on PATH; install Python 3.12.3 (the version verified for this record) first, then re-run: bash reproduce.sh" >&2
   exit 1
 fi
 # Raw downloads and trial/participant-level intermediates go to scratch

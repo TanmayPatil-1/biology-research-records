@@ -134,5 +134,68 @@ fi
 "$PY" code/download_nhanes.py
 for s in code/0[1-9]_*.py code/1[0-3]_*.py; do echo "== $s"; "$PY" "$s"; done
 "$PY" code/make_figure.py
+echo
+echo "Headline self-check against the committed record:"
+"$PY" - <<'PYEOF'
+import json
+import os
+import sys
+
+# Headline age band 76-80 (includes everyone top-coded at 80, i.e.
+# 80+), primary definition only (Braat-inspired, MCV>=80 proxy,
+# duration-pooled phlebotomy weights), at the precision printed in
+# the README. Reads the file code/13_ageband_design_cis.py just
+# regenerated into OUTPUTS_DIR -- not the committed
+# results/table8_age_bands_design_cis.csv, which reproduce.sh does
+# not rewrite, so checking that would check the record against
+# itself. Rao-Wu bootstrap in code/13 uses a fixed seed.
+path = os.path.join(os.environ.get("OUTPUTS_DIR", "outputs"),
+                    "13_ageband_design_results.json")
+try:
+    with open(path) as f:
+        data = json.load(f)
+    primary = data["braat_like_mcv_phleb"]
+    rao_wu = data["rao_wu_primary"]
+    men = primary["76-80_men"]
+    women = primary["76-80_women"]
+    men_ci = rao_wu["76-80_men_p5"]["ci90"]
+    women_ci = rao_wu["76-80_women_p5"]["ci90"]
+except (OSError, KeyError, TypeError) as exc:
+    print(f"  MISMATCH: headline rows missing/unreadable in {path} "
+          f"({exc!r}) -- see README before citing.")
+    sys.exit(1)
+
+checks = [
+    ("Men 76-80 healthy-reference p5 (g/L)", men["p5"], 116.5, 1),
+    ("Men 76-80 p5 Rao-Wu 90% CI lo (g/L)", men_ci[0], 116.0, 1),
+    ("Men 76-80 p5 Rao-Wu 90% CI hi (g/L)", men_ci[1], 120.1, 1),
+    ("Men 76-80 healthy below 130 (%)", men["pct_below"], 15.3, 1),
+    ("Women 76-80 healthy-reference p5 (g/L)", women["p5"], 118.4, 1),
+    ("Women 76-80 p5 Rao-Wu 90% CI lo (g/L)", women_ci[0], 115.0, 1),
+    ("Women 76-80 p5 Rao-Wu 90% CI hi (g/L)", women_ci[1], 122.0, 1),
+    ("Women 76-80 healthy below 120 (%)", women["pct_below"], 5.5, 1),
+]
+for label, value, expected, ndigits in checks:
+    print(f"  {label}: {value:.{ndigits}f} (README: {expected:.{ndigits}f})")
+print(f"  Men 76-80 n_healthy: {men['n']} (README: 174); "
+      f"women 76-80 n_healthy: {women['n']} (README: 194)")
+# The women's interval including the carried-over 120 cutoff is
+# part of the headline claim, not a footnote: assert it directly.
+women_ci_includes_120 = women_ci[0] <= 120 <= women_ci[1]
+print(f"  Women 76-80 Rao-Wu 90% CI includes 120: "
+      f"{women_ci_includes_120} (README: True)")
+
+ok = (all(round(value, ndigits) == expected
+          for _, value, expected, ndigits in checks)
+      and men["n"] == 174 and women["n"] == 194
+      and women_ci_includes_120)
+if not ok:
+    print("  MISMATCH vs committed record -- see README before citing.")
+    sys.exit(1)
+print("  MATCH. Preliminary, Braat-inspired (MCV>=80 proxy); 76-80 "
+      "includes top-coded 80+; healthy-reference centile, not a "
+      "clinical cutoff; women's CI includes 120 and does not "
+      "exclude the carried-over cutoff (see README).")
+PYEOF
 echo "Done. Results in results/; replication file outputs in $OUTPUTS_DIR (preserved outputs/ untouched)."
 echo "REPRODUCE_STATUS=FULL"
