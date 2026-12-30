@@ -1,0 +1,1964 @@
+{
+ "genuine_sample": [
+  {
+   "name": "tramadol",
+   "tml": "traMADol",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 767,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2
+   },
+   "pi_token_cases": {
+    "caps": 2,
+    "lower": 438,
+    "title": 93
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL - 37.5 mg/325 mg (30 Tablets Bottle) NDC 65862-922-30 Rx only Tramadol Hydrochloride and Acetaminophen Tablets USP CIV 37.5 mg/325 mg PHARMACIST: Dispense the Medication Guide prov",
+   "present_ctx": null,
+   "set_id": "6c2894df-eeeb-4b22-ab32-8ce1601bfdfa",
+   "effective": "20251117",
+   "year": "2025",
+   "brand": "Tramadol Hydrochloride and Acetaminophen",
+   "generic": "TRAMADOL HYDROCHLORIDE AND ACETAMINOPHEN",
+   "combo": true,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cisplatin",
+   "tml": "CISplatin",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 315,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 4
+   },
+   "pi_token_cases": {
+    "lower": 43,
+    "title": 22
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL AXYCIS (cisplatin) Injection - Container Label - 50 mg/50 mL (1 mg/mL) AXYCIS (cisplatin) Injection - Carton Label - 50 mg/50 m",
+   "present_ctx": null,
+   "set_id": "93edf309-993c-48ec-be90-27d89c86b62b",
+   "effective": "20261112",
+   "year": "2026",
+   "brand": "AXYCIS",
+   "generic": "CISPLATIN",
+   "combo": false,
+   "generic_product": false,
+   "stub": false
+  },
+  {
+   "name": "nicardipine",
+   "tml": "niCARdipine",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 7691,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 15,
+    "caps": 4
+   },
+   "pi_token_cases": {
+    "lower": 129,
+    "title": 16
+   },
+   "pdp_ctx": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL Container Label CARDENE I.V. Nicardipine Hydrochloride in 0.86% Sodium Chloride Injection For Intravenous Infusion Only. 20 mg in 200 mL (0.1 mg/mL) G",
+   "present_ctx": null,
+   "set_id": "5499cfac-9147-4d5d-a8cb-f8d64f1481af",
+   "effective": "20260413",
+   "year": "2026",
+   "brand": "Cardene IV",
+   "generic": "NICARDIPINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": false,
+   "stub": false
+  },
+  {
+   "name": "methyltestosterone",
+   "tml": "methylTESTOSTERone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 338,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2
+   },
+   "pi_token_cases": {
+    "caps": 4,
+    "title": 96,
+    "lower": 3
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 1.25 mg/2.5 mg Esterified Estrogens and Methyltestosterone Tablets, CIII 1.25 mg/2.5 mg NDC 62559-149-01 Rx Only 100 Tablets FS-label PRINCIPAL DISPLAY PANEL - 0.625 mg",
+   "present_ctx": null,
+   "set_id": "d42eeda8-d810-4481-a403-6a3520b9e69a",
+   "effective": "20250912",
+   "year": "2025",
+   "brand": "Esterified Estrogens and Methyltestosterone",
+   "generic": "ESTERIFIED ESTROGENS AND METHYLTESTOSTERONE",
+   "combo": true,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "risperidone",
+   "tml": "risperiDONE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 649,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 6
+   },
+   "pi_token_cases": {
+    "title": 141,
+    "lower": 368
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 69238-2108-6 Risperidone Tablets USP 0.25 mg Rx only 60 Tablets Amneal Pharmaceuticals LLC 0.25mg label NDC 69238-2109-6 Risperidone T",
+   "present_ctx": null,
+   "set_id": "e90c886c-132a-4df6-8604-cfe5ffa49d5b",
+   "effective": "20250213",
+   "year": "2025",
+   "brand": "Risperidone",
+   "generic": "RISPERIDONE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cyclosporine",
+   "tml": "cycloSPORINE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 1676,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 9
+   },
+   "pi_token_cases": {
+    "caps": 1,
+    "lower": 174,
+    "title": 34
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 0078-0240-15 25 mg 30 SOFT GELATIN CAPSULES SANDIMMUNE \u00ae Soft Gelatin Capsules (cyclosporine capsules, USP) Each 25 mg capsule contains: cyclosporine, USP 25 mg alcohol, USP dehydrated max 12.7% by volu",
+   "present_ctx": null,
+   "set_id": "5e5926a7-1de0-4b54-a5c0-286b6200ff82",
+   "effective": "20260710",
+   "year": "2026",
+   "brand": "Sandimmune",
+   "generic": "CYCLOSPORINE",
+   "combo": false,
+   "generic_product": false,
+   "stub": false
+  },
+  {
+   "name": "risperidone",
+   "tml": "risperiDONE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 509,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 6
+   },
+   "pi_token_cases": {
+    "title": 157,
+    "lower": 357
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL Risperidone Tablets USP, 0.25 mg NDC 68382-112-14 60 tablets Rx only Zydus Risperidone Tablets USP, 0.5 mg NDC 68382-113-",
+   "present_ctx": null,
+   "set_id": "713b5ac7-53d6-4139-8599-3028f789de4b",
+   "effective": "20250614",
+   "year": "2025",
+   "brand": "risperidone",
+   "generic": "RISPERIDONE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "buspirone",
+   "tml": "busPIRone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 1406,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 11
+   },
+   "pi_token_cases": {
+    "title": 30,
+    "lower": 170,
+    "caps": 2
+   },
+   "pdp_ctx": "PACKAGE LABEL/PRINCIPAL DISPLAY PANEL Buspirone Hydrochloride Tablets, USP 5 mg-Bottle of 100s NDC 11788-057-01 5mg-label-100 PACKAGE LABEL/PRINCIPAL DISPLAY",
+   "present_ctx": null,
+   "set_id": "55810b17-4796-49d0-90e4-8e075d62eda4",
+   "effective": "20260729",
+   "year": "2026",
+   "brand": "Buspirone hydrochloride",
+   "generic": "BUSPIRONE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "sulfadiazine",
+   "tml": "sulfADIAZINE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 786,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 3
+   },
+   "pi_token_cases": {
+    "title": 11,
+    "lower": 49
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 20 gram Tube Label NDC 59762-0131-0 GREENSTONE \u00ae BRAND silver sulfadiazine cream 1% 20 grams FOR TOPICAL USE ONLY. Avoid contact with the eye. DOSAGE AND USE See accompanying prescribi",
+   "present_ctx": null,
+   "set_id": "7a6a9590-9983-46ff-ae5c-fe95f4e16cb8",
+   "effective": "20251226",
+   "year": "2025",
+   "brand": "SILVER SULFADIAZINE",
+   "generic": "SILVER SULFADIAZINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "hydroxyzine",
+   "tml": "hydrOXYzine",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 2724,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 6,
+    "caps": 3
+   },
+   "pi_token_cases": {
+    "title": 19,
+    "lower": 22,
+    "caps": 3
+   },
+   "pdp_ctx": "NCIPAL DISPLAY PANEL - 1 mL (25 mg) PRINCIPAL DISPLAY PANEL \u2013 1 mL (25 mg) Container NDC 0517-4201-01 Rx Only Hydroxyzine HCl Injection, USP 25 mg/mL For Intramuscular Use Only 1 mL Single-Dose Vial PRINCIPAL DISPLAY PANEL \u2013 1 mL (",
+   "present_ctx": null,
+   "set_id": "8af7e5ce-d9d9-44cc-9f2f-4ddbc89e758a",
+   "effective": "20240605",
+   "year": "2024",
+   "brand": "Hydroxyzine Hydrochloride",
+   "generic": "HYDROXYZINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "methyltestosterone",
+   "tml": "methylTESTOSTERone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 272,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2
+   },
+   "pi_token_cases": {
+    "caps": 23,
+    "title": 17,
+    "lower": 2
+   },
+   "pdp_ctx": "PACKAGE LABEL-PRINCIPAL DISPLAY PANEL Esterified Estrogen and Methyltestosterone, 0.625 mg/1.25 mg - NDC 58657-407-01 - 100 Tablets Label Esterified Estrogen and Methyltestosterone , 1.25 mg",
+   "present_ctx": null,
+   "set_id": "1ab68a90-a2a6-b267-e063-6294a90ad751",
+   "effective": "20261213",
+   "year": "2026",
+   "brand": "ESTERIFIED ESTROGENS AND METHYLTESTOSTERONE",
+   "generic": "ESTERIFIED ESTROGENS, METHYLTESTOSTERONE",
+   "combo": true,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "trazodone",
+   "tml": "traZODone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 640,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 4
+   },
+   "pi_token_cases": {
+    "title": 68,
+    "lower": 167
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 64980-672-01 trazodone Hydrochloride Tablets, USP 50 mg Dispense the Medication Guide provided separately to each patient Rx only 10",
+   "present_ctx": null,
+   "set_id": "ef26e4f0-f31f-4efa-9938-28c886cf3d1d",
+   "effective": "20250402",
+   "year": "2025",
+   "brand": "TRAZODONE HYDROCHLORIDE",
+   "generic": "TRAZODONE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "methylprednisolone",
+   "tml": "methylPREDNISolone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 457,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 4
+   },
+   "pi_token_cases": {
+    "title": 9,
+    "lower": 38
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 68382-916-01 in bottle of 100 tablets Methylprednisolone tablets, USP R x only 100 tablets Zydus NDC 68382-917-11 in bottle of 25 tablets Methylprednisolone tablets, ",
+   "present_ctx": null,
+   "set_id": "eaa9c932-c659-4ef6-bf5a-186545d87320",
+   "effective": "20251110",
+   "year": "2025",
+   "brand": "methylprednisolone",
+   "generic": "METHYLPREDNISOLONE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "bupropion",
+   "tml": "buPROPion",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 5820,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 15
+   },
+   "pi_token_cases": {
+    "lower": 225,
+    "title": 25
+   },
+   "pdp_ctx": "NEL - NDC: 81968-045-30 - 30-count Bottle Label Rx only NDC 81968-045-30 Auvelity \u00ae (dextromethorphan HBr and bupropion HCl) extended-release tablets 45mg/105mg Attention: Dispense with the accompanying Medication Guide. 30 Table",
+   "present_ctx": null,
+   "set_id": "dcefda7c-9a68-278e-e053-2995a90aec79",
+   "effective": "20260817",
+   "year": "2026",
+   "brand": "AUVELITY",
+   "generic": "DEXTROMETHORPHAN HYDROBROMIDE, BUPROPION HYDROCHLORIDE",
+   "combo": true,
+   "generic_product": false,
+   "stub": false
+  },
+  {
+   "name": "clomipramine",
+   "tml": "clomiPRAMINE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 337,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 3
+   },
+   "pi_token_cases": {
+    "lower": 135,
+    "title": 28
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL Clomipramine Hydrochloride Capsules USP, 25 mg Rx only Bottle of 30 Capsules NDC 68180-492-06 Clomipramine Hydrochloride C",
+   "present_ctx": null,
+   "set_id": "ebad19b5-e5dd-4f77-ab97-d20ce0f24cb9",
+   "effective": "20241216",
+   "year": "2024",
+   "brand": "Clomipramine Hydrochloride",
+   "generic": "CLOMIPRAMINE HYDROCHLORIDE CAPSULES",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "glipizide",
+   "tml": "glipiZIDE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 545,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 6
+   },
+   "pi_token_cases": {
+    "lower": 215,
+    "title": 87
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 68382-184-01 in bottle of 100 tablets Glipizide and Metformin Hydrochloride Tablets USP, 2.5 mg/250 mg R x only 100 tablets ZYDUS NDC 68382-185-01 in bottle ",
+   "present_ctx": null,
+   "set_id": "1b18b903-eb52-4d08-b4a5-f984957eb116",
+   "effective": "20260627",
+   "year": "2026",
+   "brand": "Glipizide and Metformin Hydrochloride",
+   "generic": "GLIPIZIDE AND METFORMIN HYDROCHLORIDE",
+   "combo": true,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "methyltestosterone",
+   "tml": "methylTESTOSTERone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 435,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 4
+   },
+   "pi_token_cases": {
+    "caps": 25,
+    "title": 17,
+    "lower": 2
+   },
+   "pdp_ctx": "PACKAGE LABEL-PRINCIPAL DISPLAY PANEL Esterified Estrogen and Methyltestosterone, 0.625 mg/1.25 mg - NDC 69315-283-01 - 100 Tablets Label Esterified Estrogen and Methyltestosterone , 1.25 mg",
+   "present_ctx": null,
+   "set_id": "823629b9-cfb3-486b-b9aa-8efcfff67f67",
+   "effective": "20240110",
+   "year": "2024",
+   "brand": "ESTERIFIED ESTROGENS AND METHYLTESTOSTERONE",
+   "generic": "ESTERIFIED ESTROGENS, METHYLTESTOSTERONE",
+   "combo": true,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "nifedipine",
+   "tml": "NIFEdipine",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 418,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 3
+   },
+   "pi_token_cases": {
+    "title": 39,
+    "lower": 109,
+    "caps": 4
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 68382-685-01 in bottles of 100 tablets Nifedipine Extended-Release Tablets, 30 mg 100 Tablets Rx only NDC 68382-686-01 in bottles of 100 tablets Nifedipine Ext",
+   "present_ctx": null,
+   "set_id": "657221d5-9eb8-42f9-8cdc-39cefc386f51",
+   "effective": "20241211",
+   "year": "2024",
+   "brand": "Nifedipine",
+   "generic": "NIFEDIPINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "tramadol",
+   "tml": "traMADol",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 264,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 2,
+    "title": 1
+   },
+   "pi_token_cases": {
+    "caps": 3,
+    "lower": 483,
+    "title": 138
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - tramadol hydrochloride oral solution 5 mg/mL, 16 oz Bottle Label NDC 52817-615-16 Tramadol hydrochloride oral solution",
+   "present_ctx": null,
+   "set_id": "aea56ff9-94ac-47a8-8f15-8790d538973b",
+   "effective": "20261222",
+   "year": "2026",
+   "brand": "Tramadol Hydrochloride",
+   "generic": "TRAMADOL HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "glipizide",
+   "tml": "glipiZIDE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 209,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2
+   },
+   "pi_token_cases": {
+    "title": 13,
+    "lower": 121
+   },
+   "pdp_ctx": "PACKAGE LABEL-PRINCIPAL DISPLAY PANEL Glipizide Tablets, USP 2.5 mg - NDC 52817-385-10 - 100 Bottle Label Glipizide Tablets, USP 2.5 mg - NDC 52817-385-50 - ",
+   "present_ctx": null,
+   "set_id": "95ea4c96-84b9-4515-9494-a93d26820f70",
+   "effective": "20261123",
+   "year": "2026",
+   "brand": "Glipizide",
+   "generic": "GLIPIZIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "prednisolone",
+   "tml": "prednisoLONE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 1517,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 4,
+    "lower": 4
+   },
+   "pi_token_cases": {
+    "title": 37,
+    "lower": 57
+   },
+   "pdp_ctx": "Package/Label Display Panel \u2013 Tray Label 50 Cup Case NDC 60687-962-67/Cup NDC 60687-962-40 Prednisolone Sodium Phosphate Oral Solution Equivalent to prednisolone 15 mg/5 mL* *Each 5 mL (teaspoonful) contains 20.2 ",
+   "present_ctx": null,
+   "set_id": "9318c0a1-6871-45b2-86b1-953ac88a915f",
+   "effective": "20261203",
+   "year": "2026",
+   "brand": "Prednisolone Sodium Phosphate",
+   "generic": "PREDNISOLONE SODIUM PHOSPHATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cyclosporine",
+   "tml": "cycloSPORINE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 601,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 4
+   },
+   "pi_token_cases": {
+    "title": 20,
+    "lower": 44
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 68180-214-30 Cyclosporine Ophthalmic Emulsion 0.05% Preservative-Free Sterile 30 Single-Use Vials (0.4 mL each) Rx only LUPIN NDC 68180",
+   "present_ctx": null,
+   "set_id": "9aca2026-af86-4e97-925e-c202b87c46ac",
+   "effective": "20240901",
+   "year": "2024",
+   "brand": "CYCLOSPORINE",
+   "generic": "CYCLOSPORINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "glipizide",
+   "tml": "glipiZIDE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 615,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 3
+   },
+   "pi_token_cases": {
+    "title": 118,
+    "lower": 317
+   },
+   "pdp_ctx": "Package/Label Display Panel NDC 0093-7455-01 Glipizide and Metformin Hydrochloride Tablets, USP 2.5 mg/250 mg PHARMACIST: PLEASE DISPENSE WITH ACCOMPANYING PATIENT ",
+   "present_ctx": null,
+   "set_id": "03d9ce02-0559-494c-a53d-de9b9a64b606",
+   "effective": "20260611",
+   "year": "2026",
+   "brand": "Glipizide and Metformin Hydrochloride",
+   "generic": "GLIPIZIDE AND METFORMIN HYDROCHLORIDE",
+   "combo": true,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "hydromorphone",
+   "tml": "HYDROmorphone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 377,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2
+   },
+   "pi_token_cases": {
+    "title": 34,
+    "lower": 42
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 0641- 2341 -39 Rx only Hydromorphone HCl Injection, USP CII 40 mg per 20 mL (2 mg/mL) For Subcutaneous, Intramuscular or slow Intravenous use 20 m",
+   "present_ctx": null,
+   "set_id": "b325028e-0722-4c8c-9fdb-ab6fb0dc460c",
+   "effective": "20260302",
+   "year": "2026",
+   "brand": "Hydromorphone Hydrochloride",
+   "generic": "HYDROMORPHONE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "prednisolone",
+   "tml": "prednisoLONE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 349,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2,
+    "lower": 1
+   },
+   "pi_token_cases": {
+    "title": 73,
+    "lower": 41
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 237 mL Bottle Label NDC 0121-0773-08 Prednisolone Sodium Phosphate Oral Solution Equivalent to prednisolone 10 mg/5 mL Store at 20\u00b0 to 25\u00b0C (68\u00b0 to 77\u00b0F). [See",
+   "present_ctx": null,
+   "set_id": "93cd0ddd-1cf5-4064-9a4c-015819c0065a",
+   "effective": "20250210",
+   "year": "2025",
+   "brand": "Prednisolone Sodium Phosphate",
+   "generic": "PREDNISOLONE SODIUM PHOSPHATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cyclosporine",
+   "tml": "cycloSPORINE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 1444,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "lower": 12
+   },
+   "pi_token_cases": {
+    "lower": 497,
+    "title": 87
+   },
+   "pdp_ctx": "ilable no image NDC 0074\u20136479\u201332 No image available no image NDC 0074\u20133108\u201332 30 Capsules GENGRAF \u00ae Capsules (cyclosporine capsules, USP [MODIFIED]) 25 mg WARNING : Gengraf \u00ae Capsules (cyclosporine capsules, USP [ MODIFIED ]) is NOT",
+   "present_ctx": null,
+   "set_id": "e896cbfe-4745-4088-82a3-8dc10b75c41f",
+   "effective": "20240821",
+   "year": "2024",
+   "brand": "Gengraf",
+   "generic": "CYCLOSPORINE",
+   "combo": false,
+   "generic_product": false,
+   "stub": false
+  },
+  {
+   "name": "prednisone",
+   "tml": "predniSONE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 166,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 2
+   },
+   "pi_token_cases": {
+    "title": 5,
+    "lower": 28
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL Prednisone Tablets, USP 1 mg 100 counts container label Prednisone Tablets, USP 1 mg 1000 counts container label label-1",
+   "present_ctx": null,
+   "set_id": "7335a293-992b-490c-ab8a-66a7ca1eea30",
+   "effective": "20240216",
+   "year": "2024",
+   "brand": "Prednisone",
+   "generic": "PREDNISONE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "medroxyprogesterone",
+   "tml": "medroxyPROGESTERone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 204,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 1
+   },
+   "pi_token_cases": {
+    "lower": 202,
+    "title": 47
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 150 mg/mL Vial Label NDC 24201-150-01 Rx only Medroxyprogesterone Acetate Injectable Suspension, USP medroxy PROGESTER one acetate injectable suspension, USP 150 mg/mL Vial La",
+   "present_ctx": null,
+   "set_id": "0476eac5-d96c-4910-aa86-1ddeeefefe50",
+   "effective": "20250108",
+   "year": "2025",
+   "brand": "Medroxyprogesterone Acetate Injectable Suspension",
+   "generic": "MEDROXYPROGESTERONE ACETATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "hydromorphone",
+   "tml": "HYDROmorphone",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 1094,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 6
+   },
+   "pi_token_cases": {
+    "caps": 3,
+    "lower": 301,
+    "title": 70
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 2 mg Tablet Bottle Label NDC 0406-3243-01 100 TABLETS Hydromorphone Hydrochloride Tablets USP CII 2 mg Rx only Each tablet contains: Hydromorphone Hydrochloride USP ..... 2 mg P",
+   "present_ctx": null,
+   "set_id": "4c5c1cc8-c42b-46e3-ad68-8e22f57101f2",
+   "effective": "20260702",
+   "year": "2026",
+   "brand": "Hydromorphone Hydrochloride",
+   "generic": "HYDROMORPHONE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "glipizide",
+   "tml": "glipiZIDE",
+   "genuine": true,
+   "has_pdp": true,
+   "pdp_len": 380,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": false,
+   "pdp_token_cases": {
+    "title": 3
+   },
+   "pi_token_cases": {
+    "title": 38,
+    "lower": 206
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 16714-894-01 in bottle of 30 tablets Glipizide Extended-release Tablets USP, 2.5 mg R x only 30 tablets NDC 16714-895-01 in bottle of 100 tablets Glipizide ",
+   "present_ctx": null,
+   "set_id": "915636a4-092e-4e2e-9bc0-0d387d996977",
+   "effective": "20260105",
+   "year": "2026",
+   "brand": "Glipizide",
+   "generic": "GLIPIZIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  }
+ ],
+ "present_sample": [
+  {
+   "name": "hydromorphone",
+   "tml": "HYDROmorphone",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 5588,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 12,
+    "lower": 4
+   },
+   "pi_token_cases": {
+    "caps": 2,
+    "title": 168,
+    "lower": 81
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 1 mg/mL Syringe Label HYDROmorphone HCl Injection, USP PAA140442 CII 1 mg/mL PRINCIPAL DISPLAY PANEL - 1 mg/mL Syringe Label PRINCIPAL DISPLAY PA",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "HYDROmorphone",
+    "ctx": "PRINCIPAL DISPLAY PANEL - 1 mg/mL Syringe Label HYDROmorphone HCl Injection, USP PAA140442 CII 1 mg/mL PRINCIPAL DISPLAY PANEL - 1 mg/mL Syringe Label PRINCIPAL DISPLAY PA"
+   },
+   "set_id": "f9ca2ef5-46d8-475a-a26e-f7c8becd6db7",
+   "effective": "20260204",
+   "year": "2026",
+   "brand": "Hydromorphone Hydrochloride",
+   "generic": "HYDROMORPHONE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cyclosporine",
+   "tml": "cycloSPORINE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 392,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 3,
+    "lower": 1
+   },
+   "pi_token_cases": {
+    "lower": 617,
+    "title": 119
+   },
+   "pdp_ctx": "Package/Label Display Panel NDC 0172-7313-20 cycloSPORINE Oral Solution, USP MODIFIED 100 mg/mL Each mL Contains: cyclosporine, USP 100 mg dehydrated alcohol, USP 15.3",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "cycloSPORINE",
+    "ctx": "Package/Label Display Panel NDC 0172-7313-20 cycloSPORINE Oral Solution, USP MODIFIED 100 mg/mL Each mL Contains: cyclosporine, USP 100 mg dehydrated alcohol, USP 15.3"
+   },
+   "set_id": "f3dc2a50-1084-4190-a6f3-37034a04db86",
+   "effective": "20240701",
+   "year": "2024",
+   "brand": "Cyclosporine",
+   "generic": "CYCLOSPORINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "acetazolamide",
+   "tml": "acetaZOLAMIDE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 216,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 1
+   },
+   "pi_token_cases": {
+    "title": 43,
+    "lower": 46
+   },
+   "pdp_ctx": "PACKAGE LABEL \u2013 PRINCIPAL DISPLAY PANEL \u2013 Vial Label NDC 25021-839-20 Rx only AcetaZOLAMIDE for Injection, USP 500 mg per vial Single-Dose Vial For Intravenous Use PACKAGE LABEL \u2013 PRINCIPAL DISPLAY PAN",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "AcetaZOLAMIDE",
+    "ctx": "PACKAGE LABEL \u2013 PRINCIPAL DISPLAY PANEL \u2013 Vial Label NDC 25021-839-20 Rx only AcetaZOLAMIDE for Injection, USP 500 mg per vial Single-Dose Vial For Intravenous Use PACKAGE LABEL \u2013 PRINCIPAL DISPLAY PAN"
+   },
+   "set_id": "58093032-8480-4d0f-82be-92e643bdbea4",
+   "effective": "20260109",
+   "year": "2026",
+   "brand": "Acetazolamide",
+   "generic": "ACETAZOLAMIDE SODIUM",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "acetazolamide",
+   "tml": "acetaZOLAMIDE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 223,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 2
+   },
+   "pi_token_cases": {
+    "title": 31,
+    "lower": 48
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL AcetaZOLAMIDE Tablets USP, 125 mg - NDC 72888-047-01 - 100 Tablets Bottle Label AcetaZOLAMIDE Tablets USP, 250 mg - NDC 728",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "AcetaZOLAMIDE",
+    "ctx": "PRINCIPAL DISPLAY PANEL AcetaZOLAMIDE Tablets USP, 125 mg - NDC 72888-047-01 - 100 Tablets Bottle Label AcetaZOLAMIDE Tablets USP, 250 mg - NDC 728"
+   },
+   "set_id": "c24d31f0-a556-4e53-97a9-4e05e28ca40f",
+   "effective": "20251112",
+   "year": "2025",
+   "brand": "Acetazolamide",
+   "generic": "ACETAZOLAMIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "bupropion",
+   "tml": "buPROPion",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 127,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 1
+   },
+   "pi_token_cases": {
+    "title": 85,
+    "lower": 456
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 70756-830-30 ONCE DAILY buPROPion Hydrochloride Extended-Release Tablets (XL) GD) BUP",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "buPROPion",
+    "ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 70756-830-30 ONCE DAILY buPROPion Hydrochloride Extended-Release Tablets (XL) GD) BUP"
+   },
+   "set_id": "df959e1b-3f6d-42cf-8521-fe03b5a4ceb8",
+   "effective": "20260204",
+   "year": "2026",
+   "brand": "BUPROPION HCl ER (XL)",
+   "generic": "BUPROPION HCL ER",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "methylprednisolone",
+   "tml": "methylPREDNISolone",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 1083,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 4,
+    "lower": 4
+   },
+   "pi_token_cases": {
+    "title": 13,
+    "lower": 40
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL Rx Only NDC 65145- 192 -01 methylPREDNISolone Acetate Injectable Suspension, USP 40 mg/mL For Intramuscular, Intrasynovial and Soft Tissue Injection Only. ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "methylPREDNISolone",
+    "ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL Rx Only NDC 65145- 192 -01 methylPREDNISolone Acetate Injectable Suspension, USP 40 mg/mL For Intramuscular, Intrasynovial and Soft Tissue Injection Only. "
+   },
+   "set_id": "23f98766-7571-49cb-8c1a-58fabba53965",
+   "effective": "20260206",
+   "year": "2026",
+   "brand": "Methylprednisolone Acetate",
+   "generic": "METHYLPREDNISOLONE ACETATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "glipizide",
+   "tml": "glipiZIDE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 877,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 3
+   },
+   "pi_token_cases": {
+    "title": 42,
+    "lower": 253
+   },
+   "pdp_ctx": "\u2014\u2014\u2014PRINCIPAL DISPLAY PANEL - 2.5 mg\u2014\u2014\u2014 Rising \u00ae NDC 64980- 279 -03 glipiZIDE Extended-Release Tablets, USP 2.5 mg Pharmacist: Dispense the enclosed Patient Information Leaflet with the D",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "glipiZIDE",
+    "ctx": "\u2014\u2014\u2014PRINCIPAL DISPLAY PANEL - 2.5 mg\u2014\u2014\u2014 Rising \u00ae NDC 64980- 279 -03 glipiZIDE Extended-Release Tablets, USP 2.5 mg Pharmacist: Dispense the enclosed Patient Information Leaflet with the D"
+   },
+   "set_id": "0ffe361a-c99b-4f68-a7e2-a67a71c0c496",
+   "effective": "20260117",
+   "year": "2026",
+   "brand": "Glipizide",
+   "generic": "GLIPIZIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "hydroxyzine",
+   "tml": "hydrOXYzine",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 222,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 2
+   },
+   "pi_token_cases": {
+    "title": 13,
+    "lower": 26,
+    "caps": 1
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANNEL HydrOXYzine Pamoate Capsules, USP 25 mg - NDC 62135-816-12 - 120s Bottle Label HydrOXYzine Pamoate Capsules, USP 50 mg - ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "HydrOXYzine",
+    "ctx": "PRINCIPAL DISPLAY PANNEL HydrOXYzine Pamoate Capsules, USP 25 mg - NDC 62135-816-12 - 120s Bottle Label HydrOXYzine Pamoate Capsules, USP 50 mg - "
+   },
+   "set_id": "abe7280a-1f6a-404b-9874-7710121e2090",
+   "effective": "20261116",
+   "year": "2026",
+   "brand": "Hydroxyzine pamoate",
+   "generic": "HYDROXYZINE PAMOATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "buspirone",
+   "tml": "busPIRone",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 1603,
+   "name_in_pdp": true,
+   "tml_pdp": false,
+   "tml_pi": false,
+   "tml_spde": true,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "title": 22
+   },
+   "pi_token_cases": {
+    "title": 33,
+    "lower": 252
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL Buspirone HCL Tablets,USP 5 mg - NDC 72888-062-01 - 100 Tablets Bottle Buspirone HCL Tablets,USP 5 mg - NDC 72888-062-0",
+   "present_ctx": {
+    "field": "spl_product_data_elements",
+    "rendering": "busPIRone",
+    "ctx": "busPIRone HCl buspirone hydrochloride SILICON DIOXIDE LACTOSE MONOHYDRATE MAGNESIUM STEARATE MICROCRYSTALLINE CELLULOSE"
+   },
+   "set_id": "07a789a9-c9e8-4737-a56d-7d5405fe8100",
+   "effective": "20260107",
+   "year": "2026",
+   "brand": "busPIRone HCl",
+   "generic": "BUSPIRONE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "prednisone",
+   "tml": "predniSONE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 372,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2
+   },
+   "pi_token_cases": {
+    "title": 54,
+    "lower": 134
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 1 mg Tablet Bottle Carton NDC 43598-886-30 predniSONE Delayed-release Tablets 1 mg 30 Tablets Swallow whole. Do not crush, divide, or chew tablets. Rx Only carton1",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "predniSONE",
+    "ctx": "PRINCIPAL DISPLAY PANEL - 1 mg Tablet Bottle Carton NDC 43598-886-30 predniSONE Delayed-release Tablets 1 mg 30 Tablets Swallow whole. Do not crush, divide, or chew tablets. Rx Only carton1"
+   },
+   "set_id": "01bdc479-1f1f-af94-837c-12e7e861321a",
+   "effective": "20260923",
+   "year": "2026",
+   "brand": "Prednisone delayed release",
+   "generic": "PREDNISONE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "doxorubicin",
+   "tml": "DOXOrubicin",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 693,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2,
+    "caps": 2
+   },
+   "pi_token_cases": {
+    "title": 63,
+    "lower": 180
+   },
+   "pdp_ctx": "PACKAGE LABEL \u2013 PRINCIPAL DISPLAY PANEL \u2013 Vial Label NDC 25021-263-10 Rx only DOXOrubicin Hydrochloride Liposome Injection 20 mg per 10 mL (2 mg per mL) LIPOSOMAL FORMULATION- DO NOT SUBSTITUTE FOR D",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "DOXOrubicin",
+    "ctx": "PACKAGE LABEL \u2013 PRINCIPAL DISPLAY PANEL \u2013 Vial Label NDC 25021-263-10 Rx only DOXOrubicin Hydrochloride Liposome Injection 20 mg per 10 mL (2 mg per mL) LIPOSOMAL FORMULATION- DO NOT SUBSTITUTE FOR D"
+   },
+   "set_id": "c8eb4784-36e0-483f-9e5d-af0552e49bb5",
+   "effective": "20261117",
+   "year": "2026",
+   "brand": "Doxorubicin Hydrochloride Liposome",
+   "generic": "DOXORUBICIN HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "tramadol",
+   "tml": "traMADol",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 252,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 1,
+    "lower": 1
+   },
+   "pi_token_cases": {
+    "caps": 2,
+    "lower": 430,
+    "title": 130
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL - 50 mg (100 Tablets Bottle) NDC 59651-441-01 Rx only traMADOL Hydrochloride Tablets, USP CIV 50 mg PHARMACIST: Dispense the Medication Guide provided separately to each pa",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "traMADOL",
+    "ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL - 50 mg (100 Tablets Bottle) NDC 59651-441-01 Rx only traMADOL Hydrochloride Tablets, USP CIV 50 mg PHARMACIST: Dispense the Medication Guide provided separately to each pa"
+   },
+   "set_id": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+   "effective": "20260825",
+   "year": "2026",
+   "brand": "Tramadol Hydrochloride",
+   "generic": "TRAMADOL HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "bupropion",
+   "tml": "buPROPion",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 301,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 1,
+    "lower": 2
+   },
+   "pi_token_cases": {
+    "title": 97,
+    "lower": 557
+   },
+   "pdp_ctx": "NDC 24979-248-06 Once Daily buPROPion Hydrochloride Extended-release Tablets (XL) 450 mg Pharmacist: Dispense the accompanying Medication Guide to ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "buPROPion",
+    "ctx": "NDC 24979-248-06 Once Daily buPROPion Hydrochloride Extended-release Tablets (XL) 450 mg Pharmacist: Dispense the accompanying Medication Guide to "
+   },
+   "set_id": "98d5977f-9b32-46db-bd36-a2c4d1b0710a",
+   "effective": "20250829",
+   "year": "2025",
+   "brand": "bupropion hydrochloride",
+   "generic": "BUPROPION HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "prednisone",
+   "tml": "predniSONE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 443,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": true,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 3
+   },
+   "pi_token_cases": {
+    "title": 9,
+    "lower": 26,
+    "t2_variant": 1
+   },
+   "pdp_ctx": "PACKAGE LABEL.PRINCIPAL DISPLAY PANEL NDC 64380-835-06 PredniSONE Tablets, USP 2.5 mg 100 Tablets Rx only Strides Pharma Inc. 100s HDPE Container Label PACKAGE LABEL.PRINCIPAL",
+   "present_ctx": {
+    "field": "how_supplied",
+    "rendering": "PredniSONE",
+    "ctx": "HOW SUPPLIED PredniSONE Tablets USP 2.5 mg - white to off white color, circular, biconvex tablets debossed with \"P2.5\" on one side an"
+   },
+   "set_id": "52010a34-aadb-4561-ac4a-3ee53f5e3566",
+   "effective": "20251210",
+   "year": "2025",
+   "brand": "prednisone",
+   "generic": "PREDNISONE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cyclosporine",
+   "tml": "cycloSPORINE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 633,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 4
+   },
+   "pi_token_cases": {
+    "title": 18,
+    "lower": 44
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 60505-6202-1 30 Single-Use Vials (0.4 mL each) CycloSPORINE Ophthalmic Emulsion 0.05% Rx Only Sterile, Preservative-Free APOTEX CORP. NDC 60505-6202-1 30 Single-Use Vial",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "CycloSPORINE",
+    "ctx": "PRINCIPAL DISPLAY PANEL NDC 60505-6202-1 30 Single-Use Vials (0.4 mL each) CycloSPORINE Ophthalmic Emulsion 0.05% Rx Only Sterile, Preservative-Free APOTEX CORP. NDC 60505-6202-1 30 Single-Use Vial"
+   },
+   "set_id": "70c8a4a6-ebe2-457f-a626-400c338cec2d",
+   "effective": "20240923",
+   "year": "2024",
+   "brand": "Cyclosporine",
+   "generic": "CYCLOSPORINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "bupropion",
+   "tml": "buPROPion",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 5611,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 14,
+    "lower": 28
+   },
+   "pi_token_cases": {
+    "title": 105,
+    "lower": 452
+   },
+   "pdp_ctx": "Package/Label Display Panel NDC 50228-174-30 Twice-A-Day (After Initial Titration) buPROPion HCl Extended-Release Tablets, USP (SR) 100 mg PHARMACIST: Dispense the accompanying Medication Guide to each ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "buPROPion",
+    "ctx": "Package/Label Display Panel NDC 50228-174-30 Twice-A-Day (After Initial Titration) buPROPion HCl Extended-Release Tablets, USP (SR) 100 mg PHARMACIST: Dispense the accompanying Medication Guide to each "
+   },
+   "set_id": "092da413-ec60-4577-ac57-51e3e42d55c9",
+   "effective": "20261008",
+   "year": "2026",
+   "brand": "Bupropion Hydrochloride SR",
+   "generic": "BUPROPION HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "bupropion",
+   "tml": "buPROPion",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 1000,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2,
+    "lower": 2,
+    "title": 2
+   },
+   "pi_token_cases": {
+    "title": 98,
+    "lower": 507
+   },
+   "pdp_ctx": "PACKAGE LABEL-PRINCIPAL DISPLAY PANEL - 75 mg (100 Tablets Bottle) NDC 59651-874-01 Rx only buPROPion Hydrochloride Tablets, USP 75 mg WARNING: Do not use with other medicines that contain bupropion hydrochlorid",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "buPROPion",
+    "ctx": "PACKAGE LABEL-PRINCIPAL DISPLAY PANEL - 75 mg (100 Tablets Bottle) NDC 59651-874-01 Rx only buPROPion Hydrochloride Tablets, USP 75 mg WARNING: Do not use with other medicines that contain bupropion hydrochlorid"
+   },
+   "set_id": "6563b923-269f-40c3-b992-cbacdfca6e16",
+   "effective": "20261112",
+   "year": "2026",
+   "brand": "BUPROPION HYDROCHLORIDE",
+   "generic": "BUPROPION HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "diphenhydramine",
+   "tml": "diphenhydrAMINE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 1477,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "title": 6,
+    "t2_variant": 6
+   },
+   "pi_token_cases": {
+    "title": 17,
+    "lower": 8
+   },
+   "pdp_ctx": "PACKAGE LABEL - PRINCIPAL DISPLAY \u2013 Diphenhydramine 1 mL Carton Rx only NDC 76045-102-10 DiphenhydrAMINE HCl Injection, USP HIGH POTENCY 50 mg per mL For Intrave",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "DiphenhydrAMINE",
+    "ctx": "PACKAGE LABEL - PRINCIPAL DISPLAY \u2013 Diphenhydramine 1 mL Carton Rx only NDC 76045-102-10 DiphenhydrAMINE HCl Injection, USP HIGH POTENCY 50 mg per mL For Intravenous or Intramuscular Use. Do NOT place syringe on a "
+   },
+   "set_id": "6d1aa0e2-036d-4382-a458-fc0300dba7cb",
+   "effective": "20250403",
+   "year": "2025",
+   "brand": "Diphenhydramine Hydrochloride",
+   "generic": "DIPHENHYDRAMINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "nicardipine",
+   "tml": "niCARdipine",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 2184,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2,
+    "lower": 1
+   },
+   "pi_token_cases": {
+    "lower": 127,
+    "title": 14
+   },
+   "pdp_ctx": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL Container Label NDC 43066-029-01 Rx Only CARDENE I.V. (niCARdipine hydrochloride injection) 25 mg/10 mL (2.5 mg/mL) WARNING: MUST BE DILUTED BEFORE INFUSION For intravenous inf",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "niCARdipine",
+    "ctx": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL Container Label NDC 43066-029-01 Rx Only CARDENE I.V. (niCARdipine hydrochloride injection) 25 mg/10 mL (2.5 mg/mL) WARNING: MUST BE DILUTED BEFORE INFUSION For intravenous inf"
+   },
+   "set_id": "5749599d-ff2a-42e4-aa72-cd25013feee8",
+   "effective": "20251229",
+   "year": "2025",
+   "brand": "CARDENE IV",
+   "generic": "NICARDIPINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": false,
+   "stub": false
+  },
+  {
+   "name": "cyclosporine",
+   "tml": "cycloSPORINE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 319,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2
+   },
+   "pi_token_cases": {
+    "title": 18,
+    "lower": 44
+   },
+   "pdp_ctx": "Package/Label Display Panel NDC 71656-012-30 cycloSPORINE Ophthalmic Emulsion 0.05% Sterile, Preservative-Free Rx only 30 Single-Dose Vials (0.4 mL each) 30 Package/La",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "cycloSPORINE",
+    "ctx": "Package/Label Display Panel NDC 71656-012-30 cycloSPORINE Ophthalmic Emulsion 0.05% Sterile, Preservative-Free Rx only 30 Single-Dose Vials (0.4 mL each) 30 Package/La"
+   },
+   "set_id": "ff4dc2fc-667a-489a-b798-8d11cddfe716",
+   "effective": "20251209",
+   "year": "2025",
+   "brand": "CYCLOSPORINE",
+   "generic": "CYCLOSPORINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "nifedipine",
+   "tml": "NIFEdipine",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 387,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2
+   },
+   "pi_token_cases": {
+    "title": 38,
+    "lower": 99,
+    "caps": 2
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 70807-503-12 NIFEdipine Extended-Release Tablets, USP 90 mg 100 TABLETS Rx ONLY ELITE Pharmaceutical Solution, Inc. NDC 70807-503-13 ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "NIFEdipine",
+    "ctx": "PRINCIPAL DISPLAY PANEL NDC 70807-503-12 NIFEdipine Extended-Release Tablets, USP 90 mg 100 TABLETS Rx ONLY ELITE Pharmaceutical Solution, Inc. NDC 70807-503-13 "
+   },
+   "set_id": "1df07edb-630d-4c70-a68c-bdbc607ce850",
+   "effective": "20260113",
+   "year": "2026",
+   "brand": "nifedipine",
+   "generic": "NIFEDIPINE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "prednisolone",
+   "tml": "prednisoLONE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 361,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 3
+   },
+   "pi_token_cases": {
+    "title": 13,
+    "lower": 15
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 60219-2550-1 PrednisoLONE Acetate Ophthalmic Suspension USP, 1% Rx only 5 mL Amneal Pharmaceuticals LLC NDC 60219-2551-1 PrednisoLONE A",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "PrednisoLONE",
+    "ctx": "PRINCIPAL DISPLAY PANEL NDC 60219-2550-1 PrednisoLONE Acetate Ophthalmic Suspension USP, 1% Rx only 5 mL Amneal Pharmaceuticals LLC NDC 60219-2551-1 PrednisoLONE A"
+   },
+   "set_id": "8d8e8f9b-4d65-426f-8c57-451001cdd849",
+   "effective": "20250612",
+   "year": "2025",
+   "brand": "prednisolone acetate",
+   "generic": "PREDNISOLONE ACETATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "dobutamine",
+   "tml": "DOBUTamine",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 7413,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": true,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 6,
+    "lower": 9,
+    "title": 3
+   },
+   "pi_token_cases": {
+    "t1_exact": 2,
+    "title": 21,
+    "lower": 57
+   },
+   "pdp_ctx": "L - 250 mL Bag Label - 1,000 mcg/mL LOT: 12345678 EXP: YYYY-MMM 250 mL Single-dose container NDC 0409-0025-01 DOBUTamine in 5% Dextrose Injection, USP 250 mg/250 mL (1,000 mcg/mL) Drug additives should not be made to this solution",
+   "present_ctx": {
+    "field": "spl_unclassified_section",
+    "rendering": "DOBUTamine",
+    "ctx": "DOBUTamine in 5% Dextrose Injection, USP Flexible Plastic Container Rx only Hospira Logo"
+   },
+   "set_id": "9943a961-3b50-4847-8a84-d8414ce38daa",
+   "effective": "20261106",
+   "year": "2026",
+   "brand": "Dobutamine in Dextrose",
+   "generic": "DOBUTAMINE IN DEXTROSE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "acetazolamide",
+   "tml": "acetaZOLAMIDE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 220,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 1
+   },
+   "pi_token_cases": {
+    "title": 52,
+    "lower": 40
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL - 500 mg Capsule Bottle Label NDC 69367-209-01 Rx only AcetaZOLAMIDE Extended-Release Capsules 500 mg 100 Capsules Westminster Pharmaceuticals PRINCIPAL DISPLAY PANEL - 500 mg Ca",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "AcetaZOLAMIDE",
+    "ctx": "PRINCIPAL DISPLAY PANEL - 500 mg Capsule Bottle Label NDC 69367-209-01 Rx only AcetaZOLAMIDE Extended-Release Capsules 500 mg 100 Capsules Westminster Pharmaceuticals PRINCIPAL DISPLAY PANEL - 500 mg Ca"
+   },
+   "set_id": "417b1df2-63bc-473c-9e02-5f93dd45554d",
+   "effective": "20260217",
+   "year": "2026",
+   "brand": "Acetazolamide",
+   "generic": "ACETAZOLAMIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "chlorpromazine",
+   "tml": "chlorproMAZINE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 266,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 2
+   },
+   "pi_token_cases": {
+    "title": 15,
+    "lower": 37
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL chlorproMAZINE Hydrochloride Oral Concentrate, USP 30 mg/mL - NDC 72888-457-01 - 120 mL Bottle Label chlorproMAZINE Hydrochl",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "chlorproMAZINE",
+    "ctx": "PRINCIPAL DISPLAY PANEL chlorproMAZINE Hydrochloride Oral Concentrate, USP 30 mg/mL - NDC 72888-457-01 - 120 mL Bottle Label chlorproMAZINE Hydrochl"
+   },
+   "set_id": "02c56c39-99bd-44a4-8d9d-9d867c323968",
+   "effective": "20251016",
+   "year": "2025",
+   "brand": "chlorpromazine hydrochloride",
+   "generic": "CHLORPROMAZINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "diphenhydramine",
+   "tml": "diphenhydrAMINE",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 577,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": true,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "title": 2,
+    "t2_variant": 2
+   },
+   "pi_token_cases": {
+    "title": 15,
+    "lower": 11,
+    "t2_variant": 1
+   },
+   "pdp_ctx": "PACKAGE LABEL - PRINCIPAL DISPLAY - Diphenhydramine Hydrochloride 1 mL Single Dose Vial Label NDC 63323-664-00 660401 DiphenhydrAMINE Hydrochloride Injection, US",
+   "present_ctx": {
+    "field": "how_supplied",
+    "rendering": "DiphenhydrAMINE",
+    "ctx": "HOW SUPPLIED: DiphenhydrAMINE Hydrochloride Injection, USP in parenteral form is supplied as: Product Code Unit of Sale Strength Each RF660"
+   },
+   "set_id": "fc574e74-1fdc-4a61-a1ed-492ae43faed2",
+   "effective": "20250221",
+   "year": "2025",
+   "brand": "Diphenhydramine",
+   "generic": "DIPHENHYDRAMINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "medroxyprogesterone",
+   "tml": "medroxyPROGESTERone",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 629,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t2_variant": 3
+   },
+   "pi_token_cases": {
+    "lower": 204,
+    "title": 43
+   },
+   "pdp_ctx": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL NDC 70700-315-25 MedroxyPROGESTERone Acetate Injectable Suspension, USP 150 mg/mL Contraceptive Injection For Intramuscular Use Only Rx only 25 x ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "MedroxyPROGESTERone",
+    "ctx": "PACKAGE/LABEL PRINCIPAL DISPLAY PANEL NDC 70700-315-25 MedroxyPROGESTERone Acetate Injectable Suspension, USP 150 mg/mL Contraceptive Injection For Intramuscular Use Only Rx only 25 x "
+   },
+   "set_id": "24544a5d-0cf5-a099-b57c-6e0843a40532",
+   "effective": "20260213",
+   "year": "2026",
+   "brand": "Medroxyprogesterone Acetate",
+   "generic": "MEDROXYPROGESTERONE ACETATE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "tramadol",
+   "tml": "traMADol",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 227,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 1
+   },
+   "pi_token_cases": {
+    "caps": 2,
+    "lower": 448,
+    "title": 129
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL New NDC New Product Appearance NDC 0093-3301-01 traMADol Hydrochloride Tablets, USP CIV 50 mg PHARMACIST: Dispense the accompanying Medication Guide to each patient. ",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "traMADol",
+    "ctx": "PRINCIPAL DISPLAY PANEL New NDC New Product Appearance NDC 0093-3301-01 traMADol Hydrochloride Tablets, USP CIV 50 mg PHARMACIST: Dispense the accompanying Medication Guide to each patient. "
+   },
+   "set_id": "561f00e5-f69c-4369-ae4d-5eff86c4499f",
+   "effective": "20251231",
+   "year": "2025",
+   "brand": "Tramadol Hydrochloride",
+   "generic": "TRAMADOL HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "cisplatin",
+   "tml": "CISplatin",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 993,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": true,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 8
+   },
+   "pi_token_cases": {
+    "lower": 92,
+    "title": 40,
+    "caps": 1
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL NDC 0143-9504-01 Rx only CISplatin INJECTION 50 mg/50 mL (1 mg/mL) CISplatin doses greater than 100 mg/m 2 once every 3 to 4 weeks are rarely us",
+   "present_ctx": {
+    "field": "spl_product_data_elements",
+    "rendering": "CISplatin",
+    "ctx": "CISplatin Cisplatin CISPLATIN CISPLATIN SODIUM CHLORIDE HYDROCHLORIC ACID SODIUM HYDROXIDE WATER CISplatin Cisplatin CI"
+   },
+   "set_id": "76aea034-6d58-4390-a164-36aa09c1f101",
+   "effective": "20251119",
+   "year": "2025",
+   "brand": "CISplatin",
+   "generic": "CISPLATIN",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  },
+  {
+   "name": "nicardipine",
+   "tml": "niCARdipine",
+   "genuine": false,
+   "has_pdp": true,
+   "pdp_len": 736,
+   "name_in_pdp": true,
+   "tml_pdp": true,
+   "tml_pi": false,
+   "tml_spde": false,
+   "occurs": true,
+   "present": true,
+   "pdp_token_cases": {
+    "t1_exact": 6
+   },
+   "pi_token_cases": {
+    "title": 43,
+    "lower": 175
+   },
+   "pdp_ctx": "PRINCIPAL DISPLAY PANEL \u2013 niCARdipine Hydrochloride Injection, USP 10 mL Vial label NDC 71288- 204 -10 Rx Only niCARdipine Hydrochloride Injection,",
+   "present_ctx": {
+    "field": "package_label_principal_display_panel",
+    "rendering": "niCARdipine",
+    "ctx": "PRINCIPAL DISPLAY PANEL \u2013 niCARdipine Hydrochloride Injection, USP 10 mL Vial label NDC 71288- 204 -10 Rx Only niCARdipine Hydrochloride Injection,"
+   },
+   "set_id": "372a4381-7302-4df7-81bb-a9521907f867",
+   "effective": "20260810",
+   "year": "2026",
+   "brand": "nicardipine hydrochloride",
+   "generic": "NICARDIPINE HYDROCHLORIDE",
+   "combo": false,
+   "generic_product": true,
+   "stub": false
+  }
+ ]
+}

@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 65 Preliminary).
-# Version v0.29.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 66 Preliminary).
+# Version v0.30.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 65 are Preliminary (single-reading-abi
+  16 records are Settled and 66 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,10 +28,10 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 65 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 66 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  81 digital research records (80 analyses and one synthesis, draw-time-labels; 16 Settled, 65 Preliminary) by Tanmay
+  81 digital research records (80 analyses and one synthesis, draw-time-labels; 16 Settled, 66 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
@@ -44,7 +44,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.29.0"
+version: "v0.30.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -664,3 +664,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/audiometry-retest-capture"
     abstract: "Preliminary, December 30, 2026. 55.7% of 3,456 reconstructed crossover triggers captured (61.1% complete exams); substitution impact ≤0.14 pp. Completeness, not prevalence error."
+  - type: generic
+    title: "Tall-man lettering presence in principal-display-panel text: FDA-list label documents, ISMP-only contrast (lasa-tall-man-pdp/) [Preliminary, not peer-reviewed; AI-assisted]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/lasa-tall-man-pdp"
+    abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted; responsibility Tanmay Patil. Code MIT; text/figures/aggregates CC BY 4.0; source data not relicensed. Version v0.30.0. Also: Scoped universe only; exact/variant split; genuine 203 prestate, 197 after repairs; PDP transcription caveat."

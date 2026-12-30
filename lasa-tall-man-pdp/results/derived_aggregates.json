@@ -1,0 +1,126 @@
+{
+  "snapshot": "2026-12-30 openFDA (API last_updated 2026-12-29)",
+  "universe": "human Rx, is_original_packager:true, effective_time 2024-01-01..2026-12-30",
+  "fda_list": {
+    "docs": 570,
+    "names_with_docs": 38,
+    "names_listed": 43,
+    "zero_doc_names": [
+      "acetohexamide",
+      "chlorpropamide",
+      "sulfisoxazole",
+      "tolazamide",
+      "tolbutamide"
+    ],
+    "present_anywhere": {
+      "exact_fda_form_T1": 219,
+      "variant_only_T2": 94,
+      "total": 313,
+      "denominator": 570
+    },
+    "name_in_pdp": 515,
+    "tml_in_pdp": {
+      "exact_fda_form_T1": 202,
+      "variant_only_T2": 91,
+      "total": 293,
+      "denominator_name_in_pdp": 515,
+      "unconditional_denominator": 570
+    },
+    "genuine_absence_prestate": 203,
+    "genuine_names": 31,
+    "sensitivities": {
+      "spaced_token_pdp_repair": {
+        "present_anywhere": 316,
+        "tml_in_pdp": 296,
+        "genuine": 200
+      },
+      "silver_sulfadiazine_contaminant_docs_in_genuine": 3,
+      "genuine_after_both_repairs": 197,
+      "generic_name_denominator": {
+        "docs": 582,
+        "present": 323,
+        "tml_in_pdp": 303,
+        "name_in_pdp": 526,
+        "genuine": 204
+      },
+      "excluded_packager_rx": {
+        "docs": 1366,
+        "present": 457,
+        "tml_in_pdp": 312,
+        "name_in_pdp": 951
+      },
+      "combined_rx_pdp": "605/1466 (41.3%)",
+      "otc_original_packager": {
+        "docs": 977,
+        "present": 0
+      },
+      "pre2024_original_packager_rx": {
+        "docs": 100,
+        "present": 67,
+        "tml_in_pdp": 64,
+        "name_in_pdp": 93
+      },
+      "non_stub": {
+        "present": "311/562",
+        "tml_in_pdp": "291/507"
+      },
+      "stubs_in_universe": 8
+    },
+    "partition": [
+      {
+        "stratum": "single-substance generic",
+        "n": 491,
+        "present_anywhere": 303,
+        "name_in_pdp": 450,
+        "tml_in_pdp": 283,
+        "genuine": 149
+      },
+      {
+        "stratum": "single-substance brand",
+        "n": 50,
+        "present_anywhere": 9,
+        "name_in_pdp": 42,
+        "tml_in_pdp": 9,
+        "genuine": 33
+      },
+      {
+        "stratum": "combination generic",
+        "n": 22,
+        "present_anywhere": 1,
+        "name_in_pdp": 19,
+        "tml_in_pdp": 1,
+        "genuine": 17
+      },
+      {
+        "stratum": "combination brand",
+        "n": 7,
+        "present_anywhere": 0,
+        "name_in_pdp": 4,
+        "tml_in_pdp": 0,
+        "genuine": 4
+      }
+    ],
+    "single_generic_remainder": "450 name-in-PDP - 283 TML-in-PDP - 149 genuine = 18 present outside PDP and/or stub",
+    "era_present_anywhere": {
+      "2024": "59/104",
+      "2025": "98/168",
+      "2026": "156/298"
+    }
+  },
+  "ismp_only_prestated_10": {
+    "docs": 253,
+    "present_anywhere": 0,
+    "name_in_pdp": 213,
+    "tml_in_pdp": 0,
+    "expanded_25_names_present": "2/813"
+  },
+  "controls": {
+    "lisinopril_atorvastatin_clean": "0/53",
+    "metformin_ismp_table2_capped_package": "0/100 of 127",
+    "metformin_full_rescan": "0/127"
+  },
+  "validation": {
+    "original_ai_agent_context_reading": "present 30/30; genuine-absent 28/30 (seed 20261230); artifacts: spaced token, silver sulfadiazine",
+    "independent_fresh_sample_ai_agent": "present 30/30; genuine-absent 29/30 (seed 7772026); failure spaced medroxy PROGESTER one"
+  }
+}
