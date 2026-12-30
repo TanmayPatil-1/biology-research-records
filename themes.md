@@ -1,9 +1,9 @@
 # Themes across these records
 
-[Back to Biology Research Records — index of all 138 records (16 Settled, 122 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 139 records (16 Settled, 123 Preliminary)](README.md)
 
 
-> **Status — read this first.** Of the 138 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 122 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — read this first.** Of the 139 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 123 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > This page is a guide, not a record, and carries no status of its own. These records were made
 > with substantial AI assistance directed by Tanmay Patil.
 > Responsibility for the work is Tanmay Patil's. This page
@@ -12,7 +12,7 @@
 > number only together with its record's limits, and cite the component
 > record — not this synthesis — for any specific figure.
 >
-> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 122 Preliminary), none is peer-reviewed or clinical guidance, and each was
+> **Status does not transfer.** > Records named on this page carry their own status (16 Settled, 123 Preliminary), none is peer-reviewed or clinical guidance, and each was
 > produced with substantial AI assistance directed by Tanmay Patil; no
 > first, discovery, or priority claim is made for any of them. Being
 > grouped, linked, cited, or summarized here does not promote a record,
@@ -476,7 +476,7 @@ rather than promoted to one.
 ## How to read these themes
 
 Each theme is only as strong as its weakest qualifier. Records
-carry their own status (16 Settled, 122 Preliminary; Settled is not
+carry their own status (16 Settled, 123 Preliminary; Settled is not
 peer review), none is peer-reviewed or clinical guidance, and each was produced with substantial AI assistance directed by Tanmay
 Patil; checking differs by record, numbers may change, and no theme,
 bundle, or family grouping transfers status between records.
@@ -486,12 +486,12 @@ record — with its exact claim, limits, and results files — wins.
 ---
 
 **How to cite this page.** Patil, T. (2026). Themes across these
-records [Guide page — 16 Settled, 122 Preliminary records cited, not peer-reviewed; produced with substantial
+records [Guide page — 16 Settled, 123 Preliminary records cited, not peer-reviewed; produced with substantial
 AI assistance (Muse agents directed by Tanmay Patil); licenses:
 code MIT, written notes/figures/derived aggregate results/data
 CC BY 4.0]. Biology Research Records, GitHub repository
 https://github.com/TanmayPatil-1/biology-research-records,
-version v0.83.0. Guide page (records cited are 16 Settled, 122 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
+version v0.84.0. Guide page (records cited are 16 Settled, 123 Preliminary; not peer-reviewed), 2026-12-30. Cite the component
 record — not this synthesis — for any specific figure.
 
 
@@ -621,3 +621,5 @@ record — not this synthesis — for any specific figure.
 - **[benzodiazepine-boxed-harmonization-lag](benzodiazepine-boxed-harmonization-lag/)** — Preliminary. Harmonized-2020 boxed text in 414/496 label documents for 11 core benzodiazepine generics (clobazam outside frame); residue 82/496 concentrated in repackager documents (77/370) vs original packagers (5/126), top-4 repackagers 62/82; dependence language elsewhere 81/82; documents not patients, absence not by itself named-holder noncompliance.
 
 - **[methyl-salicylate-burn-warning](methyl-salicylate-burn-warning/)** — Preliminary. 122/332 OTC topical methyl salicylate label documents carry neither serious-burn language nor a heat prohibition; hand-adjudicated serious-burn naming 13/332, 12/251 in the high-concentration stratum; monograph M017 requires neither, so absence is not noncompliance; documents not users.
+
+- **[encode-preferred-default-per-analysis](encode-preferred-default-per-analysis/)** — Preliminary. Histone ChIP-seq 5,527 preferred files / 3,071 datasets (1.800x, 79.7% multi-file), TF 1.565x (mostly threshold-variant mixing), DNase 1.482x, GM DNase 2.000x, ATAC/eCLIP exactly 1.000x; per-analysis semantics, not an ENCODE miscount; bulk file-level filtering hazard only, no journal wrong number found.

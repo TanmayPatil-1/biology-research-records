@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 138 records (16 Settled, 122 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 139 records (16 Settled, 123 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 138 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 122 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 139 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 123 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.83.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.84.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.83.0; cite the commit you actually read. No DOI
+status as of v0.84.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 122 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 123 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 138 records itself (e.g. “a collection of
-  research records (16 Settled, 122 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 138 records to support one number.
+  you are referring to the set of 139 records itself (e.g. “a collection of
+  research records (16 Settled, 123 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 139 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 138 records (16 Settled, 122 Preliminary) (137 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 122 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.83.0 (cite the commit you read). Digital research records (16 Settled, 122 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 138 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 139 records (16 Settled, 123 Preliminary) (138 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 123 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.84.0 (cite the commit you read). Digital research records (16 Settled, 123 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 139 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 138 records (16 Settled, 122 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 122 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 139 records (16 Settled, 123 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 123 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {137 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 122 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 138 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {138 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 123 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 139 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 138 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 139 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2127,5 +2127,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (methyl-salicylate-burn-warning/), version v0.83.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. 122/332 OTC topical methyl salicylate label documents carry neither serious-burn language nor a heat prohibition; hand-adjudicated serious-burn naming 13/332, 12/251 in the high-concentration stratum; monograph M017 requires neither, so absence is not noncompliance; documents not users.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/methyl-salicylate-burn-warning}
+}
+```
+
+### `encode-preferred-default-per-analysis` — Preliminary
+
+> Patil, T. (2026). ENCODE preferred_default is per-analysis, not one-per-experiment: cross-assay census of preferred files per dataset [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`encode-preferred-default-per-analysis/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.84.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Histone ChIP-seq 5,527 preferred files / 3,071 datasets (1.800x, 79.7% multi-file), TF 1.565x (mostly threshold-variant mixing), DNase 1.482x, GM DNase 2.000x, ATAC/eCLIP exactly 1.000x; per-analysis semantics, not an ENCODE miscount; bulk file-level filtering hazard only, no journal wrong number found.
+
+```bibtex
+@misc{patil2026_encode_preferred_default_per_analysis,
+  author       = {Patil, Tanmay},
+  title        = {ENCODE preferred_default is per-analysis, not one-per-experiment: cross-assay census of preferred files per dataset [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (encode-preferred-default-per-analysis/), version v0.84.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Histone ChIP-seq 5,527 preferred files / 3,071 datasets (1.800x, 79.7% multi-file), TF 1.565x (mostly threshold-variant mixing), DNase 1.482x, GM DNase 2.000x, ATAC/eCLIP exactly 1.000x; per-analysis semantics, not an ENCODE miscount; bulk file-level filtering hazard only, no journal wrong number found.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/encode-preferred-default-per-analysis}
 }
 ```

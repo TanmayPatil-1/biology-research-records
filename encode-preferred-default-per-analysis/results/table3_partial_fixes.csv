@@ -1,0 +1,10 @@
+assay,fix,files,datasets,note
+TF ChIP-seq,output_type = IDR thresholded peaks only,3212,3210,drops 279 datasets whose default is conservative/optimal
+Histone ChIP-seq,output_type = pseudoreplicated peaks only,4207,2961,still 1.421x
+DNase-seq,any output_type restriction,2161,1458,all files are peaks; no help
+GM DNase-seq,any output_type restriction,92,46,all files are peaks; no help
+TF ChIP-seq,analyses.status=released file filter,3591,3489,residual +102
+Histone ChIP-seq,analyses.status=released file filter,3202,3071,residual +131
+DNase-seq,analyses.status=released file filter,1458,1458,exact
+GM DNase-seq,analyses.status=released file filter,46,46,exact
+all 7 bed assays,default_analysis join (this record),,,exact in every assay measured

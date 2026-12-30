@@ -1,0 +1,5 @@
+assay,preferred_default_files,datasets,files_per_dataset,datasets_with_gt1_file,pct_datasets_with_gt1_file,files_in_default_analysis,excess_non_default_analysis_files,excess_from_archived_analysis,pct_excess_archived,excess_within_default_analysis,md5_identical_multi_datasets,analyses_status_released_filter_files,released_filter_residual_vs_datasets
+TF ChIP-seq,5311,3489,1.522,1822,52.2,3488,1823,1721,94.4,0,0,3590,101
+Histone ChIP-seq,5453,3071,1.776,2375,77.3,3062,2391,2261,94.6,0,0,3192,121
+DNase-seq,2161,1458,1.482,703,48.2,1458,703,703,100.0,0,0,1458,0
+ATAC-seq,464,464,1.0,0,0.0,464,0,0,,0,0,464,0

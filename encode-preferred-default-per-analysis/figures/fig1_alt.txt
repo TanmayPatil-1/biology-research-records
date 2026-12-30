@@ -1,0 +1,10 @@
+Horizontal bar chart of released GRCh38 bed files with
+preferred_default=true per dataset, by assay, ENCODE portal census
+2026-12-30 (Preliminary): GM DNase 2.000x (100.0% of datasets have
+more than one preferred file), Histone 1.800x (79.7%), TF 1.565x
+(56.5%), DNase 1.482x (48.2%), Mint-ChIP 1.001x (0.1%), ATAC 1.000x
+(0.0%), eCLIP 1.000x (0.0%). A vertical line marks 1.0, one file per
+dataset. Scope: released GRCh38 bed slice only; the excess is
+entirely from non-default analyses, so this is per-analysis flag
+semantics, not an ENCODE miscount.
+Data table: results/table1_bed_census.csv.

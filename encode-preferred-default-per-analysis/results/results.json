@@ -1,0 +1,608 @@
+{
+ "date": "2026-12-30",
+ "bed": {
+  "TF ChIP-seq": {
+   "files": 5461,
+   "datasets": 3489,
+   "files_per_dataset": 1.565,
+   "multi_datasets": 1972,
+   "multi_share": 0.5652,
+   "same_output_type_multi": 2,
+   "in_default_files": 3489,
+   "non_default_files": 1972,
+   "non_default_share_files": 0.3611,
+   "datasets_with_in_default": 3489,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 1972,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     1870
+    ],
+    [
+     [
+      "released"
+     ],
+     102
+    ]
+   ],
+   "files_with_analyses_field": 5461,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 1413.0,
+   "median_maxmin_filesize_ratio_multi": 1.062,
+   "sum_file_size_naive": 1946137004,
+   "sum_file_size_in_default": 1184128174,
+   "output_type_subsets": {
+    "IDR thresholded peaks": {
+     "files": 3212,
+     "datasets": 3210
+    },
+    "conservative IDR thresholded peaks": {
+     "files": 272,
+     "datasets": 272
+    },
+    "optimal IDR thresholded peaks": {
+     "files": 1550,
+     "datasets": 1550
+    },
+    "peaks": {
+     "files": 161,
+     "datasets": 161
+    },
+    "pseudoreplicated IDR thresholded peaks": {
+     "files": 266,
+     "datasets": 266
+    }
+   },
+   "output_types_in_default": [
+    [
+     "IDR thresholded peaks",
+     3210
+    ],
+    [
+     "conservative IDR thresholded peaks",
+     272
+    ],
+    [
+     "optimal IDR thresholded peaks",
+     7
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "optimal IDR thresholded peaks",
+     1543
+    ],
+    [
+     "pseudoreplicated IDR thresholded peaks",
+     266
+    ],
+    [
+     "peaks",
+     161
+    ],
+    [
+     "IDR thresholded peaks",
+     2
+    ]
+   ],
+   "analyses_status_released_filter_total": 3591
+  },
+  "Histone ChIP-seq": {
+   "files": 5527,
+   "datasets": 3071,
+   "files_per_dataset": 1.8,
+   "multi_datasets": 2449,
+   "multi_share": 0.7975,
+   "same_output_type_multi": 1322,
+   "in_default_files": 3071,
+   "non_default_files": 2456,
+   "non_default_share_files": 0.4444,
+   "datasets_with_in_default": 3071,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 2449,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     2324
+    ],
+    [
+     [
+      "released"
+     ],
+     131
+    ],
+    [
+     [],
+     1
+    ]
+   ],
+   "files_with_analyses_field": 5526,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 1258,
+   "median_maxmin_filesize_ratio_multi": 1.063,
+   "sum_file_size_naive": 8151762131,
+   "sum_file_size_in_default": 4397383849,
+   "output_type_subsets": {
+    "IDR thresholded peaks": {
+     "files": 1,
+     "datasets": 1
+    },
+    "peaks": {
+     "files": 179,
+     "datasets": 179
+    },
+    "pseudoreplicated peaks": {
+     "files": 4207,
+     "datasets": 2961
+    },
+    "replicated peaks": {
+     "files": 1140,
+     "datasets": 1057
+    }
+   },
+   "output_types_in_default": [
+    [
+     "pseudoreplicated peaks",
+     2959
+    ],
+    [
+     "replicated peaks",
+     111
+    ],
+    [
+     "IDR thresholded peaks",
+     1
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "pseudoreplicated peaks",
+     1248
+    ],
+    [
+     "replicated peaks",
+     1029
+    ],
+    [
+     "peaks",
+     179
+    ]
+   ],
+   "analyses_status_released_filter_total": 3202
+  },
+  "DNase-seq": {
+   "files": 2161,
+   "datasets": 1458,
+   "files_per_dataset": 1.482,
+   "multi_datasets": 703,
+   "multi_share": 0.4822,
+   "same_output_type_multi": 703,
+   "in_default_files": 1458,
+   "non_default_files": 703,
+   "non_default_share_files": 0.3253,
+   "datasets_with_in_default": 1458,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 703,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     703
+    ]
+   ],
+   "files_with_analyses_field": 2161,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 918,
+   "median_maxmin_filesize_ratio_multi": 1.46,
+   "sum_file_size_naive": 2674173085,
+   "sum_file_size_in_default": 1559983359,
+   "output_type_subsets": {
+    "peaks": {
+     "files": 2161,
+     "datasets": 1458
+    }
+   },
+   "output_types_in_default": [
+    [
+     "peaks",
+     1458
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "peaks",
+     703
+    ]
+   ],
+   "analyses_status_released_filter_total": 1458
+  },
+  "ATAC-seq": {
+   "files": 464,
+   "datasets": 464,
+   "files_per_dataset": 1.0,
+   "multi_datasets": 0,
+   "multi_share": 0.0,
+   "same_output_type_multi": 0,
+   "in_default_files": 464,
+   "non_default_files": 0,
+   "non_default_share_files": 0.0,
+   "datasets_with_in_default": 464,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 0,
+   "nondefault_analysis_status": [],
+   "files_with_analyses_field": 464,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": null,
+   "median_maxmin_filesize_ratio_multi": null,
+   "sum_file_size_naive": 1937004528,
+   "sum_file_size_in_default": 1937004528,
+   "output_type_subsets": {
+    "pseudoreplicated peaks": {
+     "files": 439,
+     "datasets": 439
+    },
+    "replicated peaks": {
+     "files": 25,
+     "datasets": 25
+    }
+   },
+   "output_types_in_default": [
+    [
+     "pseudoreplicated peaks",
+     439
+    ],
+    [
+     "replicated peaks",
+     25
+    ]
+   ],
+   "output_types_non_default": [],
+   "analyses_status_released_filter_total": 464
+  },
+  "Mint-ChIP-seq": {
+   "files": 988,
+   "datasets": 987,
+   "files_per_dataset": 1.001,
+   "multi_datasets": 1,
+   "multi_share": 0.001,
+   "same_output_type_multi": 1,
+   "in_default_files": 987,
+   "non_default_files": 1,
+   "non_default_share_files": 0.001,
+   "datasets_with_in_default": 987,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 1,
+   "nondefault_analysis_status": [
+    [
+     [
+      "released"
+     ],
+     1
+    ]
+   ],
+   "files_with_analyses_field": 988,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 268,
+   "median_maxmin_filesize_ratio_multi": 1.104,
+   "sum_file_size_naive": 4938154577,
+   "sum_file_size_in_default": 4930498552,
+   "output_type_subsets": {
+    "pseudoreplicated peaks": {
+     "files": 988,
+     "datasets": 987
+    }
+   },
+   "output_types_in_default": [
+    [
+     "pseudoreplicated peaks",
+     987
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "pseudoreplicated peaks",
+     1
+    ]
+   ],
+   "analyses_status_released_filter_total": 988
+  },
+  "eCLIP": {
+   "files": 252,
+   "datasets": 252,
+   "files_per_dataset": 1.0,
+   "multi_datasets": 0,
+   "multi_share": 0.0,
+   "same_output_type_multi": 0,
+   "in_default_files": 252,
+   "non_default_files": 0,
+   "non_default_share_files": 0.0,
+   "datasets_with_in_default": 252,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 0,
+   "nondefault_analysis_status": [],
+   "files_with_analyses_field": 252,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": null,
+   "median_maxmin_filesize_ratio_multi": null,
+   "sum_file_size_naive": 378824090,
+   "sum_file_size_in_default": 378824090,
+   "output_type_subsets": {
+    "peaks": {
+     "files": 252,
+     "datasets": 252
+    }
+   },
+   "output_types_in_default": [
+    [
+     "peaks",
+     252
+    ]
+   ],
+   "output_types_non_default": [],
+   "analyses_status_released_filter_total": 252
+  },
+  "GM DNase-seq": {
+   "files": 92,
+   "datasets": 46,
+   "files_per_dataset": 2.0,
+   "multi_datasets": 46,
+   "multi_share": 1.0,
+   "same_output_type_multi": 46,
+   "in_default_files": 46,
+   "non_default_files": 46,
+   "non_default_share_files": 0.5,
+   "datasets_with_in_default": 46,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 46,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     46
+    ]
+   ],
+   "files_with_analyses_field": 92,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 1391.0,
+   "median_maxmin_filesize_ratio_multi": 1.386,
+   "sum_file_size_naive": 79833460,
+   "sum_file_size_in_default": 33489240,
+   "output_type_subsets": {
+    "peaks": {
+     "files": 92,
+     "datasets": 46
+    }
+   },
+   "output_types_in_default": [
+    [
+     "peaks",
+     46
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "peaks",
+     46
+    ]
+   ],
+   "analyses_status_released_filter_total": 46
+  }
+ },
+ "bigWig": {
+  "TF ChIP-seq": {
+   "files": 5311,
+   "datasets": 3489,
+   "files_per_dataset": 1.522,
+   "multi_datasets": 1822,
+   "multi_share": 0.5222,
+   "same_output_type_multi": 1822,
+   "in_default_files": 3488,
+   "non_default_files": 1823,
+   "non_default_share_files": 0.3432,
+   "datasets_with_in_default": 3488,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 1822,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     1721
+    ],
+    [
+     [
+      "released"
+     ],
+     102
+    ]
+   ],
+   "files_with_analyses_field": 5311,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 1411.0,
+   "median_maxmin_filesize_ratio_multi": 1.163,
+   "sum_file_size_naive": 6763121744517,
+   "sum_file_size_in_default": 4558432887626,
+   "output_type_subsets": {
+    "signal p-value": {
+     "files": 5311,
+     "datasets": 3489
+    }
+   },
+   "output_types_in_default": [
+    [
+     "signal p-value",
+     3488
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "signal p-value",
+     1823
+    ]
+   ],
+   "analyses_status_released_filter_total": 3590
+  },
+  "Histone ChIP-seq": {
+   "files": 5453,
+   "datasets": 3071,
+   "files_per_dataset": 1.776,
+   "multi_datasets": 2375,
+   "multi_share": 0.7734,
+   "same_output_type_multi": 2373,
+   "in_default_files": 3062,
+   "non_default_files": 2391,
+   "non_default_share_files": 0.4385,
+   "datasets_with_in_default": 3062,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 2375,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     2261
+    ],
+    [
+     [
+      "released"
+     ],
+     130
+    ]
+   ],
+   "files_with_analyses_field": 5453,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 1245,
+   "median_maxmin_filesize_ratio_multi": 1.116,
+   "sum_file_size_naive": 5352545442934,
+   "sum_file_size_in_default": 3198827198130,
+   "output_type_subsets": {
+    "fold change over control": {
+     "files": 2,
+     "datasets": 2
+    },
+    "signal p-value": {
+     "files": 5451,
+     "datasets": 3071
+    }
+   },
+   "output_types_in_default": [
+    [
+     "signal p-value",
+     3061
+    ],
+    [
+     "fold change over control",
+     1
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "signal p-value",
+     2390
+    ],
+    [
+     "fold change over control",
+     1
+    ]
+   ],
+   "analyses_status_released_filter_total": 3192
+  },
+  "DNase-seq": {
+   "files": 2161,
+   "datasets": 1458,
+   "files_per_dataset": 1.482,
+   "multi_datasets": 703,
+   "multi_share": 0.4822,
+   "same_output_type_multi": 703,
+   "in_default_files": 1458,
+   "non_default_files": 703,
+   "non_default_share_files": 0.3253,
+   "datasets_with_in_default": 1458,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 703,
+   "nondefault_analysis_status": [
+    [
+     [
+      "archived"
+     ],
+     703
+    ]
+   ],
+   "files_with_analyses_field": 2161,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": 1146,
+   "median_maxmin_filesize_ratio_multi": 1.044,
+   "sum_file_size_naive": 1393948449957,
+   "sum_file_size_in_default": 933802478033,
+   "output_type_subsets": {
+    "read-depth normalized signal": {
+     "files": 2161,
+     "datasets": 1458
+    }
+   },
+   "output_types_in_default": [
+    [
+     "read-depth normalized signal",
+     1458
+    ]
+   ],
+   "output_types_non_default": [
+    [
+     "read-depth normalized signal",
+     703
+    ]
+   ],
+   "analyses_status_released_filter_total": 1458
+  },
+  "ATAC-seq": {
+   "files": 464,
+   "datasets": 464,
+   "files_per_dataset": 1.0,
+   "multi_datasets": 0,
+   "multi_share": 0.0,
+   "same_output_type_multi": 0,
+   "in_default_files": 464,
+   "non_default_files": 0,
+   "non_default_share_files": 0.0,
+   "datasets_with_in_default": 464,
+   "excess_within_default": 0,
+   "multi_exactly_one_in": 0,
+   "nondefault_analysis_status": [],
+   "files_with_analyses_field": 464,
+   "md5_identical_multi_datasets": 0,
+   "median_gap_days_multi": null,
+   "median_maxmin_filesize_ratio_multi": null,
+   "sum_file_size_naive": 449468979950,
+   "sum_file_size_in_default": 449468979950,
+   "output_type_subsets": {
+    "signal p-value": {
+     "files": 464,
+     "datasets": 464
+    }
+   },
+   "output_types_in_default": [
+    [
+     "signal p-value",
+     464
+    ]
+   ],
+   "output_types_non_default": [],
+   "analyses_status_released_filter_total": 464
+  }
+ },
+ "portal": {
+  "released_preferred": 175445,
+  "pref_hg19_released": 45611,
+  "pref_GRCh38_released": 109927,
+  "all_files": 1659000,
+  "archived": 146787,
+  "revoked": 39538
+ }
+}
