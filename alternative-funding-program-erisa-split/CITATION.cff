@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use this record, please cite it as below. Preliminary, not
+  peer-reviewed, not clinical guidance; produced with substantial AI
+  assistance (Muse agents directed by Tanmay Patil). No first,
+  discovery, or priority claim. Licenses: code MIT; text, figure and
+  derived aggregates CC BY 4.0; source documents linked, not
+  relicensed. No DOI. Qualifiers inseparable: AFP means alternative
+  funding program, documents and employer counts are not covered
+  lives, the two receipt variants are unreconciled and never
+  averaged, and alter-terms laws reach state-regulated insurance/PBM conduct only.
+title: "Alternative funding programs (AFP): alter-terms laws reach state-regulated insurance/PBM conduct, not self-funded ERISA plan design; AFP routing associated with access 83% vs 95% (cohort 260/500) and 86% vs 97% (poster 299/547), two unreconciled variants never averaged - documents and employer counts are not covered lives [Preliminary, not peer-reviewed, not clinical guidance; AI-assisted (Muse agents directed by Tanmay Patil); code MIT, text/figure/aggregates CC BY 4.0]"
+authors:
+  - family-names: Patil
+    given-names: Tanmay
+date-released: "2026-12-30"
+type: dataset
+abstract: >-
+  Census of 23 documents (retrieved through 2026-12-30) on
+  alternative funding programs: enacted Indiana, Maryland, and New Jersey
+  alter-terms laws (scopes differ, none names AFPs; Maryland
+  terminates 2029-07-01) and a Texas advisory opinion (non-ERISA,
+  assumed facts) reach state-regulated insurance/PBM conduct only,
+  not self-funded ERISA plan design (67% of covered workers in
+  self-funded plans, worker share). AFP routing is
+  associated with access 83% vs 95% (cohort 260/500, median 32 vs 8
+  days) and 86% vs 97% (poster 299/547, median 33 vs 9 days); the
+  variants are unreconciled and never averaged. Indiana PBM
+  alter-terms text primary-verified; reach untested. Documents and employer counts are not
+  covered lives; exposed-lives figures are illustrative scenarios only, not bounds.

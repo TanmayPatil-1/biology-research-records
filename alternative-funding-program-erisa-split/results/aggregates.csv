@@ -1,0 +1,30 @@
+measure,value,denominator,percent,note
+census_documents,23,,,documents not covered lives
+census_family_court,1,23,4.3,document count
+census_family_federal-advocacy-to-DOL,1,23,4.3,document count
+census_family_federal-importation,1,23,4.3,document count
+census_family_federal-regulation,2,23,8.7,document count
+census_family_federal-statute,1,23,4.3,document count
+census_family_legal-commentary,1,23,4.3,document count
+census_family_lives-denominator,1,23,4.3,document count
+census_family_payer-vendor-example,1,23,4.3,document count
+census_family_peer-primer,1,23,4.3,document count
+census_family_peer-viewpoint,1,23,4.3,document count
+census_family_professional-guidance,1,23,4.3,document count
+census_family_professional-regulator,1,23,4.3,document count
+census_family_receipt-cohort,1,23,4.3,document count
+census_family_receipt-poster,1,23,4.3,document count
+census_family_receipt-survey,1,23,4.3,document count
+census_family_state-AG,1,23,4.3,document count
+census_family_state-statute,3,23,13.0,document count
+census_family_state-taskforce,1,23,4.3,document count
+census_family_vendor-survey,2,23,8.7,document count
+enacted_state_alter_terms_states,3,,,Indiana Maryland New Jersey; scope differs; state-regulated/PBM conduct only; Maryland terminates 2029-07-01
+indiana_alter_terms_subsection_e,1,,,IC 27-1-24.5-27.7(e) PBM alter-terms prohibition primary-verified; reach to every AFP arrangement untested
+cohort_access_gap_percentage_points,12,,,95 minus 83; trade-press variant n=260 AFP 500 control
+poster_access_gap_percentage_points,11,,,97 minus 86; poster variant n=299 AFP 547 control
+cohort_median_delay_gap_days,24,,,32 minus 8 median days; trade-press variant
+poster_median_delay_gap_days,24,,,33 minus 9 median days; poster variant
+self_funded_lives_approx_millions,103.2,,,154M times 67% worker share; approximation only
+exposed_lives_scenario_low_millions,8.3,,,illustrative scenario only: 8% respondent share applied as if count equals lives; not a bound
+exposed_lives_scenario_high_millions,14.4,,,illustrative scenario only: 14% employer share applied as if count equals lives; not a bound

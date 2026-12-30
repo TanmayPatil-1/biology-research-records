@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 124 records (16 Settled, 108 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 125 records (16 Settled, 109 Preliminary)](README.md)
 
-Version v0.68.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.69.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-124 records by Tanmay Patil (16 Settled, 108 Preliminary; Settled is not peer review), made with
+125 records by Tanmay Patil (16 Settled, 109 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 108 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 109 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 108 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 109 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -587,7 +587,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 108 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 109 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -599,7 +599,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 108 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 109 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -746,3 +746,5 @@ public datasets and registries, not clinical guidance.
 - [vaccine-syncope-observation](vaccine-syncope-observation/) — Preliminary. Three-document divergence, Preliminary, US only, 2026-12-30 snapshot: marketed-sensitivity label documents named syncope 55/72 (47 warnings-template, 8 postmarketing-only) but timed 15-minute observation instruction 1/72 (Gardasil 9, FDA-requested Merck text 2009); 54/55 named without timed, most carrying untimed 'procedures should be in place' template (10 labeler names — template effective-n, not independent omissions). Adolescent platform 9/9 named, 1/9 timed; broad youth sensitivity 27/29, 1/29. Current VISs 28/34 faint-named, 0/34 timed (present through 2018 editions, absent 2019 onward checked). Immunize.org standing-order templates checked 8/8 carry timed sentence verbatim. ACIP 'should consider' external standard, CDC guidance quoted separately, no generally applicable FDA mandate found; absence is not noncompliance or harm; documents are not practice. Independent rerun MATCH; attacker 20/30 after evidenced flip conditions (documents-only ceiling). No first/discovery claim; 2009 only-HPV-label prior art credited.
 
 - [ctgov-lead-sponsor-name-fragmentation](ctgov-lead-sponsor-name-fragmentation/) — Preliminary. All-time raw-name grouping splits the Novartis corporate group ("Novartis Pharmaceuticals" 2,735 + "Novartis" 714 = 3,449 named-fragment subtotal, largest fragment 79.3% of that subtotal and at most 75.0% of the 3,646 search universe) because ClinicalTrials.gov has no public registry/AACT sponsor entity identifier (name + agency class only; canonical IDs are proprietary downstream) — historical scope inseparable: fragment share 51.8% of dated starts before 2010, 2.1% in 2024, 0% in 2025–26, within-2024 control flat (8,562 raw vs about 8,552–8,556 normalized distinct names, industry top-12 identical), known/vendor-solved problem, subsidiary/historical rollups are labelled analyst choices in a sensitivity table (never same-legal-entity claims), 53,398 distinct raw names is context (mostly legitimately distinct sponsors), and the live consequence is a disclosed-design blog league table splitting the two Novartis names (ConductScience ranks 5/13 by total trials).
+
+- [alternative-funding-program-erisa-split](alternative-funding-program-erisa-split/) — Preliminary. Preliminary, 2026-12-30, documents and employer counts are not covered lives: enacted alter-terms prohibitions in Indiana (PBM-only, IC 27-1-24.5-27.7(e)), Maryland (terminates 2029-07-01), and New Jersey (self-insured excluded) — none names AFPs, scopes differ — plus Texas AG advisory KP-0555 (non-ERISA, assumed facts) constrain AFP-style coverage alteration only in state-regulated insurance/PBM conduct, not self-funded ERISA plan design (67% of covered workers in self-funded plans, worker share not lives). Vanderbilt receipt, two unreconciled variants never averaged or ranged: cohort 260/500 access 83% vs 95%, median 32 vs 8 days (trade-press); poster 299/547 access 86% vs 97%, median 33 vs 9 days; association not causation, no adjusted estimates, not peer-reviewed full text. AFP exposure in lives unknown; 8-14M figures are illustrative scenarios, not bounds. Attacker 20/30 conditional (documents/respondents-not-lives cap); claims fixes applied in publish lane including Indiana/Maryland enacted-text correction. No first/discovery claim; mechanism, receipt, and state census prior art credited.
