@@ -1,0 +1,30 @@
+frame,metric,n,N,note
+primary_original_packager_eff2024_2026_rx_oral,nmsc_present,113,121,openFDA generic_name HYDROCHLOROTHIAZIDE is_original_packager true
+primary_original_packager_eff2024_2026_rx_oral,nmsc_absent,8,121,includes 2 PDP-only thin SPLs
+primary_content_bearing,nmsc_absent,6,119,excludes 2 PDP-only Zydus SPLs with no PI text
+primary_content_bearing,metoprolol_tartrate_hctz_absent,4,4,one template family; 4 manufacturers 4 ANDAs; token-set similarity 0.908-0.939
+primary_content_bearing,losartan_hctz_absent,1,14,
+primary_content_bearing,single_agent_hctz_absent,1,16,oral solution 50 mg/5 mL
+primary_content_bearing,bisoprolol_hctz_absent_control,0,8,beta-blocker combo control complete
+primary,absent_ndc_listed_no_marketing_end_date,8,8,headline 6/6 listed; 1 Drugs@FDA marketing-status discontinued despite listing; listed is not dispensing
+primary,present_ndc_listed_first_ndc,113,113,
+primary_content_absent,sun_protection_counseling,0,6,present 113/113
+primary_content_absent,skin_screening_counseling,0,6,present 113/113
+primary_content_absent,photosensitivity_mention,6,6,present 96/113; old warning not NMSC substitute
+primary_present,nmsc_in_adverse_reactions,112,113,
+primary_present,nmsc_in_information_for_patients,97,113,
+primary_present,nmsc_in_precautions,48,113,
+all_packager_eff2024_2026,nmsc_absent,33,437,
+all_packager_content_bearing,nmsc_absent,31,435,non-original residue concentrated in repackagers
+substance_name_frame_original,nmsc_absent,8,122,adds 1 present doc with misspelled generic name HYDROCHOLOROTHIAZIDE
+pre2024_original,nmsc_absent,11,40,context only
+eff2024_original,nmsc_absent,3,16,
+eff2025_original,nmsc_absent,2,46,
+eff2026_original,nmsc_absent,3,59,includes PDP-only doc
+hand_validation_flagged_all_packager_absent,confirmed_absent,33,33,independent regex plus snippet inspection
+hand_validation_unflagged_present_sample,confirmed_present,30,30,seeded random sample seed 20261230
+dailymed_residue_setids_found,found,8,8,DailyMed spls.json setid lookup 2026-12-30
+primary_content_bearing,other_23_combinations_absent,0,23,
+primary_content_absent,melanoma_anywhere,0,6,DailyMed full-text confirmed
+primary_content_absent,dailymed_nmsc_sun_screening_rescue,0,6,positive control detected
+primary_content_absent,post2020_anda_approvals,2,6,approved 2025-01-08 and 2026-10-07

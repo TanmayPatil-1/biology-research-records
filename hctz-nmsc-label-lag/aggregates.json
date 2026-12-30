@@ -1,0 +1,205 @@
+[
+  {
+    "frame": "primary_original_packager_eff2024_2026_rx_oral",
+    "metric": "nmsc_present",
+    "n": "113",
+    "N": "121",
+    "note": "openFDA generic_name HYDROCHLOROTHIAZIDE is_original_packager true"
+  },
+  {
+    "frame": "primary_original_packager_eff2024_2026_rx_oral",
+    "metric": "nmsc_absent",
+    "n": "8",
+    "N": "121",
+    "note": "includes 2 PDP-only thin SPLs"
+  },
+  {
+    "frame": "primary_content_bearing",
+    "metric": "nmsc_absent",
+    "n": "6",
+    "N": "119",
+    "note": "excludes 2 PDP-only Zydus SPLs with no PI text"
+  },
+  {
+    "frame": "primary_content_bearing",
+    "metric": "metoprolol_tartrate_hctz_absent",
+    "n": "4",
+    "N": "4",
+    "note": "one template family; 4 manufacturers 4 ANDAs; token-set similarity 0.908-0.939"
+  },
+  {
+    "frame": "primary_content_bearing",
+    "metric": "losartan_hctz_absent",
+    "n": "1",
+    "N": "14",
+    "note": ""
+  },
+  {
+    "frame": "primary_content_bearing",
+    "metric": "single_agent_hctz_absent",
+    "n": "1",
+    "N": "16",
+    "note": "oral solution 50 mg/5 mL"
+  },
+  {
+    "frame": "primary_content_bearing",
+    "metric": "bisoprolol_hctz_absent_control",
+    "n": "0",
+    "N": "8",
+    "note": "beta-blocker combo control complete"
+  },
+  {
+    "frame": "primary",
+    "metric": "absent_ndc_listed_no_marketing_end_date",
+    "n": "8",
+    "N": "8",
+    "note": "headline 6/6 listed; 1 Drugs@FDA marketing-status discontinued despite listing; listed is not dispensing"
+  },
+  {
+    "frame": "primary",
+    "metric": "present_ndc_listed_first_ndc",
+    "n": "113",
+    "N": "113",
+    "note": ""
+  },
+  {
+    "frame": "primary_content_absent",
+    "metric": "sun_protection_counseling",
+    "n": "0",
+    "N": "6",
+    "note": "present 113/113"
+  },
+  {
+    "frame": "primary_content_absent",
+    "metric": "skin_screening_counseling",
+    "n": "0",
+    "N": "6",
+    "note": "present 113/113"
+  },
+  {
+    "frame": "primary_content_absent",
+    "metric": "photosensitivity_mention",
+    "n": "6",
+    "N": "6",
+    "note": "present 96/113; old warning not NMSC substitute"
+  },
+  {
+    "frame": "primary_present",
+    "metric": "nmsc_in_adverse_reactions",
+    "n": "112",
+    "N": "113",
+    "note": ""
+  },
+  {
+    "frame": "primary_present",
+    "metric": "nmsc_in_information_for_patients",
+    "n": "97",
+    "N": "113",
+    "note": ""
+  },
+  {
+    "frame": "primary_present",
+    "metric": "nmsc_in_precautions",
+    "n": "48",
+    "N": "113",
+    "note": ""
+  },
+  {
+    "frame": "all_packager_eff2024_2026",
+    "metric": "nmsc_absent",
+    "n": "33",
+    "N": "437",
+    "note": ""
+  },
+  {
+    "frame": "all_packager_content_bearing",
+    "metric": "nmsc_absent",
+    "n": "31",
+    "N": "435",
+    "note": "non-original residue concentrated in repackagers"
+  },
+  {
+    "frame": "substance_name_frame_original",
+    "metric": "nmsc_absent",
+    "n": "8",
+    "N": "122",
+    "note": "adds 1 present doc with misspelled generic name HYDROCHOLOROTHIAZIDE"
+  },
+  {
+    "frame": "pre2024_original",
+    "metric": "nmsc_absent",
+    "n": "11",
+    "N": "40",
+    "note": "context only"
+  },
+  {
+    "frame": "eff2024_original",
+    "metric": "nmsc_absent",
+    "n": "3",
+    "N": "16",
+    "note": ""
+  },
+  {
+    "frame": "eff2025_original",
+    "metric": "nmsc_absent",
+    "n": "2",
+    "N": "46",
+    "note": ""
+  },
+  {
+    "frame": "eff2026_original",
+    "metric": "nmsc_absent",
+    "n": "3",
+    "N": "59",
+    "note": "includes PDP-only doc"
+  },
+  {
+    "frame": "hand_validation_flagged_all_packager_absent",
+    "metric": "confirmed_absent",
+    "n": "33",
+    "N": "33",
+    "note": "independent regex plus snippet inspection"
+  },
+  {
+    "frame": "hand_validation_unflagged_present_sample",
+    "metric": "confirmed_present",
+    "n": "30",
+    "N": "30",
+    "note": "seeded random sample seed 20261230"
+  },
+  {
+    "frame": "dailymed_residue_setids_found",
+    "metric": "found",
+    "n": "8",
+    "N": "8",
+    "note": "DailyMed spls.json setid lookup 2026-12-30"
+  },
+  {
+    "frame": "primary_content_bearing",
+    "metric": "other_23_combinations_absent",
+    "n": 0,
+    "N": 23,
+    "note": ""
+  },
+  {
+    "frame": "primary_content_absent",
+    "metric": "melanoma_anywhere",
+    "n": 0,
+    "N": 6,
+    "note": "DailyMed full-text confirmed"
+  },
+  {
+    "frame": "primary_content_absent",
+    "metric": "dailymed_nmsc_sun_screening_rescue",
+    "n": 0,
+    "N": 6,
+    "note": "positive control detected"
+  },
+  {
+    "frame": "primary_content_absent",
+    "metric": "post2020_anda_approvals",
+    "n": 2,
+    "N": 6,
+    "note": "approved 2025-01-08 and 2026-10-07"
+  }
+]
