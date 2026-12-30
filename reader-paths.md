@@ -5,7 +5,7 @@
 Version v0.4.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-Thirty-four research records by Tanmay Patil (16 Settled, 7 Preliminary; Settled is not peer review), made with
+Thirty-five research records by Tanmay Patil (16 Settled, 7 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
@@ -560,3 +560,5 @@ public datasets and registries, not clinical guidance.
 - [cotinine-pool-composition](cotinine-pool-composition/) — Preliminary. Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
 
 - [proxy-self-general-health](./proxy-self-general-health/) — Preliminary. Proxy vs self general-health discordance; neither respondent is a gold standard.
+
+- [ige-panel-size-cliff](./ige-panel-size-cliff/) — Preliminary. IgE panel-size inflation; sensitization is not allergic disease.

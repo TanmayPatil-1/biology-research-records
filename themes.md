@@ -419,3 +419,5 @@ record — not this synthesis — for any specific figure.
 - **[cotinine-pool-composition](cotinine-pool-composition/)** — Preliminary. Current cigarette smokers fell from 75.5% to 57.1% of the cotinine ≥10 ng/mL pool while nonsmokers rose 20.2% → 42.4% (unclassified 4.3% → 0.5%); source of most nonsmoker membership not identified. SMDANY derivation changed 2021–23 despite stale codebook text.
 
 - [proxy-self-general-health](proxy-self-general-health/) — Preliminary. Who answers: paired general-health discordance 61.73% at ages 12–15 (proxy/self) vs 42.73% self/self at 16–19; excess is an age-group contrast, neither respondent is truth, Johnson & Wang 2008 prior single-cycle analysis.
+
+- [ige-panel-size-cliff](ige-panel-size-cliff/) — Preliminary. Panel size: any-sensitization ages 6–11 is 40.83% on 9 allergens vs 45.31% on 19 (+4.48pp); boundary single years imprecise, sensitization is not allergic disease.
