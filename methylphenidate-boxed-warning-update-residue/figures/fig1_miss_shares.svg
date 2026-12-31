@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="figtitle figdesc">
+<title id="figtitle">Share missing the exact phrase abuse, misuse, and addiction, documents only, 2026-12-31</title>
+<desc id="figdesc">Bar chart with four bars: PI-bearing documents 10 of 74, 13.5 percent; latest document per application 6 of 47 applications, 12.8 percent; documents effective in 2026, 2 of 27, 7.4 percent; DailyMed second check of the 10 misses, 0 of 10 rescued, 0 percent. The pre-2023 boxed warning remains in the missing documents. Full numbers are in results/table_key_numbers.csv.</desc>
+<rect width="760" height="300" fill="white"/>
+<text x="20" y="32" font-size="17" font-weight="bold">Share missing the exact phrase "abuse, misuse, and addiction"</text>
+<text x="20" y="52" font-size="14">Documents only, 2026-12-31 snapshot. Pre-2023 boxed warning retained in misses.</text>
+<text x="238" y="88" text-anchor="end" font-size="15">PI-bearing documents</text><rect x="250" y="70" width="297" height="26" fill="#34558b"/><text x="557" y="88" font-size="15">10 of 74 (13.5%)</text>
+<text x="238" y="143" text-anchor="end" font-size="15">Latest per application</text><rect x="250" y="125" width="282" height="26" fill="#34558b"/><text x="542" y="143" font-size="15">6 of 47 (12.8%)</text>
+<text x="238" y="198" text-anchor="end" font-size="15">Documents effective in 2026</text><rect x="250" y="180" width="163" height="26" fill="#34558b"/><text x="423" y="198" font-size="15">2 of 27 (7.4%)</text>
+<text x="238" y="253" text-anchor="end" font-size="15">DailyMed rescue of misses</text><rect x="250" y="235" width="2" height="26" fill="#34558b"/><text x="262" y="253" font-size="15">0 of 10 (0.0%)</text>
+</svg>

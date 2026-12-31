@@ -50,7 +50,7 @@ In the public-use P_DEMO (2017–Mar 2020) and DEMO_L (2021–23) files, INDFMIN
 of NHANES adults aged 20 and over with missing poverty income ratio
 (PIR), by survey cycle, with standard-error bars. Values: 1999–2000
 12.40% (SE 1.40, n=4,880); 2001–02 7.14% (SE 0.98, n=5,411);
-2003–04 5.63% (SE 0.75, n=3,626); 2005–06 trough 3.93% (SE 0.30,
+2003–04 5.89% (SE 0.75, n=3,626); 2005–06 trough 3.93% (SE 0.30,
 n=4,979); 2007–08 7.90% (SE 0.84, n=5,935); 2009–10 8.15% (SE 0.87,
 n=6,218); 2011–12 6.48% (SE 0.70, n=5,560); 2013–14 6.68%
 (SE 0.53, n=5,769); 2015–16 8.45% (SE 0.67, n=5,719); 2017–18

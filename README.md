@@ -1,10 +1,10 @@
 # Biology Research Records
 
-Version v0.111.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.112.0 · Released 2026-12-31 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 ## Plain-language summary
 
-163 records — 162 analyses and one synthesis of
+164 records — 163 analyses and one synthesis of
 related analyses (`draw-time-labels`) — of public clinical and
 population-health data, by Tanmay Patil, an undergraduate at the
 University of Florida, made with substantial AI assistance (see the
@@ -19,7 +19,7 @@ You do not need a specialist background to read them. Each record starts
 with a plain-language summary, then states its exact claim and its
 limits.
 
-> **16 of 163 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 147 are Preliminary.** Settled means a record has met everything that
+> **16 of 164 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary); 148 are Preliminary.** Settled means a record has met everything that
 > makes it **Settled**: (1) an independent re-run from the source
 > data, (2) an audit of its written claims against its results
 > files, (3) any record-specific gates its package names beyond
@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 161 of the 163 records carry a `CHANGELOG.md` recording fixes and
+> 162 of the 164 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 2 — `draw-time-labels` (the synthesis bundle) and
 > `medically-tailored-meals-model-arithmetic-audit` — have no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -50,7 +50,7 @@ limits.
 
 ## Start here
 
-New here? Pick a route — every route leads to the same 163 records (16 Settled, 147 Preliminary; not peer-reviewed, not clinical guidance;
+New here? Pick a route — every route leads to the same 164 records (16 Settled, 148 Preliminary; not peer-reviewed, not clinical guidance;
 numbers may change), made with substantial AI assistance directed by
 Tanmay Patil. No claim of being first, a discovery, or priority is
 made. For the exam-session records, label rates differ by attended
@@ -62,7 +62,7 @@ claim is made.
 status. More, including reproducing a record:
 [How to read (3 steps)](#how-to-read-3-steps).
 
-- Browse [all 163 records with one-line findings](#records), or the
+- Browse [all 164 records with one-line findings](#records), or the
   [exam-session / draw-time family](#session--draw-time-family-index)
   (eight members: seven Settled components and the Preliminary synthesis bundle; status does not inherit).
 - Read by theme or starting point:
@@ -77,7 +77,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-163 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 147 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+164 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 148 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -725,6 +725,9 @@ AE = adverse event; see [Words used](#words-used-across-these-records).)
 - **[elevidys-age-gate](elevidys-age-gate/)** — **Preliminary** · 29-document convenience sample of retrieved public U.S. payer/PBM/state policy documents for Elevidys (delandistrogene moxeparvovec-rokl), full text coded, access date 2026-12-30, no exhaustive search protocol, compared with the current FDA label (ambulatory, 4 years and older, no upper ceiling, after the November 14, 2025 restriction; label is not a coverage mandate)
   Preliminary, AI-assisted, not peer reviewed, document-descriptive only: in a 29-document convenience sample of retrieved public payer/PBM/state policies (document counts only, no enrollment weighting, not covered lives, denial rates, access, or harm), partition 7 cap below age 6 + 2 cap below age 8 (2 documents, 1 Evernorth template) + 12 no upper ceiling as written + 1 Excellus split + 7 no-coverage = 29, against the FDA label ambulatory 4 years and older with no ceiling; sensitivity excluding flagged upcoming/stale/undated documents leaves 25 documents with <6 = 3, and 23 documents with <6 = 3 and no-ceiling = 10, so discordance survives but the unqualified 7 does not; silence is not denial, ambulatory definitions are operationalizations of an undefined label term, same-coder double-code 6/29, and nothing here estimates requests, denials, access, or outcomes. Distinct from bariatric-payer-discordance; never pool.
 
+- **[methylphenidate-boxed-warning-update-residue](methylphenidate-boxed-warning-update-residue/)** — **Preliminary** · openFDA/DailyMed label-document census, snapshot 2026-12-31
+  Preliminary, AI-assisted, not peer reviewed, documents only: 10 of 74 PI-bearing methylphenidate hydrochloride SPL documents contained no full-text occurrence of the FDA-required 2023 boxed-warning title phrase "abuse, misuse, and addiction" (9 of 10 original-packager; 6 of 47 applications latest-per-application; 2 of 27 documents effective in 2026; DailyMed rescue 0 of 10). A pre-2023 abuse-and-dependence boxed warning section remains in 8 of the 10; 2 have no boxed-warning section in the SPL at all (abuse/dependence body text present in all 10) — never a uniform "no boxed warning" finding. Hit is not updated; listed is not shipped; absence is not noncompliance and no FDA implementation deadline was retrieved. Documents, not patients or dispensing.
+
 One record synthesizes the exam-session work: `draw-time-labels` (the
 plain-language synthesis, including potassium and the nulls panel; it is
 the single canonical bundle, superseding an earlier four-label draft
@@ -879,7 +882,7 @@ of that kind in their own package:
    **Settled** is reserved for records that have passed both checks,
    cleared any such gates, and had a promotion logged in the package
    (see [Status labels](#status-labels-preliminary-vs-settled) below).
-   Passing both checks alone does not make a record Settled. Currently 16 of 163 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 147 are Preliminary (see the Records list).
+   Passing both checks alone does not make a record Settled. Currently 16 of 164 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 148 are Preliminary (see the Records list).
 
 Where things live inside a package (names vary slightly by record; the
 record's README is authoritative):
@@ -901,8 +904,8 @@ record's README is authoritative):
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
   reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 139 of the 163 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 161 of the 163 records, recording
+  `reproduce.sh`; 139 of the 164 records carry a `requirements.txt`.
+- `CHANGELOG.md` — present in 162 of the 164 records, recording
   fixes and changes for that record. The other 2 records
   (`draw-time-labels`, `medically-tailored-meals-model-arithmetic-audit`)
   have no separate changelog; check its
@@ -1009,7 +1012,7 @@ Windows shells (PowerShell, cmd) will not run them at all.
 ## Guides and companions
 
 Three companion pages and one citation file sit beside this index.
-They group, explain, or collect the same 163 records (16 Settled, 147 Preliminary);
+They group, explain, or collect the same 164 records (16 Settled, 148 Preliminary);
 they add no new claims.
 Status does not transfer or inherit through citation, grouping, or linking.
 Being grouped, linked, or summarized
@@ -1021,7 +1024,7 @@ be cited to its component record.
 - [Themes across these records](themes.md) — the patterns the records
   share, each with its qualifiers.
 - [Reader paths: where to start](reader-paths.md) — suggested routes
-  through the 163 records for different readers.
+  through the 164 records for different readers.
 - [Citation bundle](citations.md) — a ready-to-copy citation for the
   collection and for each record, with each record's qualifiers
   attached; [`CITATION.cff`](CITATION.cff) carries the same entries
@@ -1029,7 +1032,7 @@ be cited to its component record.
 
 ## Words used across these records
 
-Plain-language meanings as used in these records (16 Settled, 147 Preliminary; Settled is not peer review). This
+Plain-language meanings as used in these records (16 Settled, 148 Preliminary; Settled is not peer review). This
 list adds no new claims: numbers in it are definitions (a cutoff, a
 band, or a scale anchor), not results — for any result, read and cite
 the record itself, with its qualifiers.
@@ -1162,10 +1165,11 @@ the record itself, with its qualifiers.
 ## Records in detail
 
 One-line claims condensed from each package — the package
-README is the authoritative statement. 16 of 163 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 147 Preliminary; jump to a record's detail section on this page
+README is the authoritative statement. 16 of 164 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary), 148 Preliminary; jump to a record's detail section on this page
 (these links stay on this page; links to each record's own folder
 are under Records above):
 
+[methylphenidate-boxed-warning-update-residue — detail on this page](#methylphenidate-boxed-warning-update-residue) ·
 [elevidys-age-gate — detail on this page](#elevidys-age-gate) ·
 [eucast-fda-breakpoint-band — detail on this page](#eucast-fda-breakpoint-band) ·
 [va-formulary-decision-lag — detail on this page](#va-formulary-decision-lag) ·
@@ -2516,6 +2520,12 @@ No structured allocation, model, masking, or purpose value encodes cluster-rando
 
 [elevidys-age-gate](elevidys-age-gate/) — *Preliminary.* Preliminary, AI-assisted, not peer reviewed, document-descriptive only: in a 29-document convenience sample of retrieved public payer/PBM/state policies (document counts only, no enrollment weighting, not covered lives, denial rates, access, or harm), partition 7 cap below age 6 + 2 cap below age 8 (2 documents, 1 Evernorth template) + 12 no upper ceiling as written + 1 Excellus split + 7 no-coverage = 29, against the FDA label ambulatory 4 years and older with no ceiling; sensitivity excluding flagged upcoming/stale/undated documents leaves 25 documents with <6 = 3, and 23 documents with <6 = 3 and no-ceiling = 10, so discordance survives but the unqualified 7 does not; silence is not denial, ambulatory definitions are operationalizations of an undefined label term, same-coder double-code 6/29, and nothing here estimates requests, denials, access, or outcomes. Distinct from bariatric-payer-discordance; never pool.
 
+<a id="methylphenidate-boxed-warning-update-residue"></a>
+
+### methylphenidate-boxed-warning-update-residue — Preliminary
+
+[methylphenidate-boxed-warning-update-residue](methylphenidate-boxed-warning-update-residue/) — *Preliminary.* Preliminary, AI-assisted, not peer reviewed, documents only: 10 of 74 PI-bearing methylphenidate hydrochloride SPL documents contained no full-text occurrence of "abuse, misuse, and addiction" (9 of 10 original-packager; 6 of 47 applications latest-per-application; 2 of 27 documents effective in 2026; DailyMed rescue 0 of 10). A pre-2023 boxed warning section remains in 8 of the 10; 2 have no boxed-warning section in the SPL. Listed is not shipped; absence is not noncompliance.
+
 ## Status labels: Preliminary vs Settled
 
 **Settled** requires all of: (1) an independent re-run from the
@@ -2534,11 +2544,11 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 161 of the 163 records carry a `CHANGELOG.md` recording fixes
+  by record: 162 of the 164 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 2 (`draw-time-labels`,
   `medically-tailored-meals-model-arithmetic-audit`) have no separate changelog, so check the package `README.md` and other package
   docs for any correction note.
-  Currently 16 of 163 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 147 are Preliminary — including, among the Preliminary records, any that
+  Currently 16 of 164 records are Settled (1 of them core-only, with an exploratory appendix still Preliminary) and 148 are Preliminary — including, among the Preliminary records, any that
   has passed both checks but still has named gates open, and any
   that has passed both checks with no promotion logged. Passing
   the checks does not by itself change the label.
@@ -2555,7 +2565,7 @@ these, applied to the record itself:
   rerun packaging is unfinished cannot pass check (1) until that lands.
   Promotion is a logged changelog event, not a silent edit — recorded
   in the package's `CHANGELOG.md`, created at promotion if the package
-  does not have one yet (currently 2 of the 163 records does not).
+  does not have one yet (currently 2 of the 164 records does not).
   Publishing
   a record, or any person's sign-off, neither promotes it nor is
   required to promote one.
@@ -2905,7 +2915,7 @@ logged in that package.
   Settled check.
 
 Record status (Preliminary/Settled) follows the definition above
-(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 147 Preliminary); no record here has been
+(16 Settled, 1 of them core-only with an exploratory appendix still Preliminary, 148 Preliminary); no record here has been
 peer-reviewed. Nineteen records record both Settled
 checks (independent re-run plus claims audit) completed on
 2026-12-29/30 — `afternoon-tsh-nhanes`,

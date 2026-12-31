@@ -1,0 +1,20 @@
+{
+  "status": "Preliminary, not peer-reviewed, documents only",
+  "snapshot_date": "2026-12-31",
+  "source_last_updated": "2026-12-29",
+  "generic_name": "methylphenidate hydrochloride",
+  "phrase_searched": "abuse, misuse, and addiction",
+  "pi_bearing_documents": {"miss": 10, "total": 74, "hit": 64},
+  "misses_original_packager": {"original_packager": 9, "misses": 10},
+  "latest_per_application": {"miss_applications": 6, "total_applications": 47, "hit_applications": 41},
+  "effective_2026_documents": {"miss": 2, "total": 27},
+  "effective_2024_or_later_documents": {"miss": 5, "total": 64},
+  "effective_2025_or_later_documents": {"miss": 3, "total": 45},
+  "dailymed_rescue": {"phrase_found": 0, "misses_checked": 10},
+  "qualifiers": [
+    "pre-2023 abuse/dependence boxed warning retained in misses; never no boxed warning",
+    "documents/applications only; not patients, prescriptions, shipped units, or harm",
+    "listed Prescription in Drugs@FDA is not shipped or dispensed",
+    "absence in a document is not by itself noncompliance; no FDA implementation deadline retrieved"
+  ]
+}

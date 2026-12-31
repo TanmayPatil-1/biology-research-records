@@ -1,0 +1,8 @@
+count_label,numerator,denominator,percent,unit,qualifier
+"PI-bearing documents missing exact phrase 'abuse, misuse, and addiction'",10,74,13.5,documents,"2026-12-31 snapshot; pre-2023 boxed warning retained; documents only"
+"Original-packager share of the misses",9,10,90.0,documents,"sole repackager miss Bryant Ranch Prepack eff. 2024-01-10"
+"Applications missing phrase on latest document per application",6,47,12.8,applications,"41 of 47 hit"
+"Documents effective in 2026 missing phrase",2,27,7.4,documents,"Golden State eff. 2026-08-11; KVK-Tech ER eff. 2026-11-12"
+"DailyMed SPL-XML rescue of the misses (phrase found)",0,10,0.0,documents,"phrase occurred 0 times in all 10 DailyMed copies"
+"Documents effective 2024 or later missing phrase",5,64,7.8,documents,"vintage stratum"
+"Documents effective 2025 or later missing phrase",3,45,6.7,documents,"vintage stratum"
