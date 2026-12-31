@@ -1,0 +1,18 @@
+{
+  "registry_version": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-29T10:00:05"
+  },
+  "filter": "AREA[StudyType]INTERVENTIONAL AND AREA[StartDateType]ACTUAL AND AREA[PrimaryCompletionDateType]ACTUAL",
+  "fields": "NCTId,StudyType,StartDate,StartDateType,PrimaryCompletionDate,PrimaryCompletionDateType",
+  "typed": 187263,
+  "pages": 188,
+  "incomplete": 16437,
+  "day_precision_nonnegative": 170826,
+  "same_calendar_month": 3478,
+  "equal_day_later_month": 20075,
+  "both_first_all": 10764,
+  "both_day_1": 10454,
+  "primary_2023": 20233,
+  "first_to_last": 9726
+}

@@ -1,0 +1,20 @@
+Illustration only. Fixed test order 1..10, each validation fold once, default 9/10 retained.
+Baseline validation folds (10, 1, 2, 3, 4, 5, 6, 7, 8, 9)
+Baseline tests with validation/test overlap [3, 6]
+Eligible schedules 53478
+Minimum changed validation choices 3 achieved by 5 schedules
+Smallest peak training exclusions at that distance 3 achieved by 4
+Total training exclusions over ten runs 16
+First tied schedule in lexicographic order (2, 1, 5, 3, 4, 10, 6, 7, 8, 9)
+Test  Validation  Reference train  Remove  Retained train
+   1           2              289       2             287
+   2           1              289       2             287
+   3           5              290       3             287
+   4           3              290       1             289
+   5           4              291       2             289
+   6          10              291       3             288
+   7           6              291       2             289
+   8           7              291       0             291
+   9           8              291       0             291
+  10           9              291       1             290
+Duplicate signals can appear in different test runs. The runs are not independent.

@@ -1,9 +1,11 @@
-# A hearing-loss trend that is really a change in who was tested
+# Hearing-loss estimates depend on the ages and frequencies included
 
 > **Preliminary record — not peer reviewed.** This is a short,
 > reproducible audit note. It has not been through journal peer
 > review, and its numbers should be checked against the linked
 > sources before reuse.
+
+> **31 December 2026 review.** A [reconstruction from the public files](../reviews/evidence/hearing/README.md) recovers the published pooled percentage. A [severity analysis](../reviews/evidence/hearing_severity/README.md) shows that requiring measurements outside the outcome also changes who is included within the same age group. The original aggregate script below covers only the first audit.
 
 ## Plain-language summary
 
@@ -11,30 +13,21 @@ A 2024 paper reported that 19.1% of US adults aged 20 and over had
 hearing loss between 1999 and 2018, that hearing loss became less
 common over time, and that its severity increased.
 
-Those combined numbers cannot be right, because of who was tested.
-In the underlying survey (NHANES, a large US health survey), hearing
-tests alternated by survey cycle: some cycles tested only adults
-aged 20–69, and other cycles tested only adults aged 70 and over.
-No cycle in the series tested all adults aged 20 and over.
+The published 19.1% reproduces for the tested mix of ages and years.
+Its interpretation as an estimate for all adults requires additional
+assumptions. Five survey cycles tested adults aged 20–69. Three others
+tested adults aged 70 or older. Mo et al. described the age bands and
+flagged the discontinuous ages as a limitation. Because hearing loss is
+more common at older ages, comparing the pooled results across these
+cycles also compares different groups of people.
 
-Older adults have far more hearing loss (about 65–80% in these
-cycles) than younger adults (about 14–16%). So when the paper pools
-the cycles together, the "overall" percentage mostly reflects how
-many young-adult cycles versus old-adult cycles were included — not
-the hearing of US adults in any year. The reported trends over time
-have the same problem: the series jumps up and down because the age
-group tested keeps switching.
-
-Mo et al. did disclose the alternating age bands in their Methods
-and flagged non-continuous age as a limitation; the problem is that
-the pooled headline and pooled trend/severity/subgroup quantities
-were still presented as adult-population results. Read within each
-age group separately: hearing loss at ages 20–69 was 15.6% in
-1999–2000 and 14.9% in 2015–16 (crude endpoints, overlapping
-intervals — no clear change is established here, and this is not a
-trend test), and at ages 70+ it was lower in 2017–18 (64.5%)
-than in 2005–06 (79.9%), though the testing equipment changed in
-2017, so that drop should not be read as pure population change.
+Within ages 20–69, the crude estimates were 15.6% in 1999–2000 and
+14.9% in 2015–16. Their intervals overlap. Among adults 70 and older,
+the published estimates fell from 79.9% in 2005–06 to 64.5% in
+2017–18. Eligibility rules and an equipment change complicate that
+comparison. The [review](../reviews/evidence/README.md) examines the
+additional effect of requiring seven numeric frequencies when only
+four enter the outcome. The authors’ exact selection code is unknown.
 
 ## Results
 
@@ -58,9 +51,8 @@ survey-weighted values published by Mo et al. (2024), Tables 3–4;
 Total tested: 15,498 people, of whom 3,756 had hearing loss by this
 definition. The same alternation appears in the severity breakdown
 (for example, "mild" hearing loss by cycle: 12.9%, 12.4%, 12.3%,
-45.1%, 40.8%, 12.0%, 12.3%, 40.8%), which is why the paper's claim
-that severity increased by cycle is also an artifact of who was
-tested.
+45.1%, 40.8%, 12.0%, 12.3%, 40.8%), so a pooled comparison of severity also mixes different age groups.
+A within-age comparison still depends on which examinations qualify.
 
 ![Bar chart of hearing-loss percentage by survey cycle. Cycles that
 tested ages 20–69 (1999–2004, 2011–12, 2015–16) sit at about
@@ -86,24 +78,16 @@ by the age band actually tested that cycle. Data:
   equipment (audiometer and headphones changed, as stated in the
   paper), so do not attribute the full drop to population change
   without a calibration bridge between the instruments.
-- **The pooled 19.1%** is a mixture of five young-adult cycles and
-  three old-adult cycles. It is not the prevalence for adults aged
-  20+ in any year or period, and pooled trend/severity/subgroup
-  quantities (the paper reports P < 0.001 for the overall trend,
-  severity increase, and several subgroup increases, including
-  women, non-Hispanic White participants, high-school and college
-  groups, middle/high income-ratio groups, and the
-  non-occupational-noise group) do not estimate change in a fixed
-  adult population, because the age group tested alternates.
-  Note: the sign of the paper's overall pooled trend is not
-  reproduced from its published cycle cells under its stated
-  univariate model, so this record does not claim the overall
-  trend sign is explained by ordering alone; the invalid set is
-  the pooled 19.1% level, pooled severity-by-cycle, and pooled
-  non-age subgroup increases as adult-population quantities.
-  Age-decade trends and band endpoints are not artifacts.
+- **The pooled 19.1%** describes a mixture of five younger and three
+  older cycles. The reconstructed weight share for ages 70+ is 6.95%,
+  versus 12.40% among all examined adults in the same periods.
+  The [reviewed regression](../reviews/evidence/hearing/METHODS.md)
+  gives a positive pooled slope with loss as the event under three
+  calendar codings. Neither a pooled slope nor a P value resolves
+  the direction in a population with stable age coverage. The original
+  model specification would help resolve the reported direction.
 
-## How far off is the headline? A sensitivity check
+## Sensitivity to the assumed age mix
 
 This is an illustration, not a corrected national estimate. If
 adults aged 70+ make up a share *s* of all adults aged 20+, a
@@ -115,15 +99,11 @@ combined prevalence built from the two age bands is
 | Early (15.6% and 79.9%) | 23.3% | 25.2% |
 | Late (14.9% and 64.5%) | 20.9% | 22.3% |
 
-Under either assumption, a combined adult level would be roughly
-21–25% — about 1.8 to 6.1 percentage points above the published
-19.1% headline (early cells +4.2/+6.1 points at 12%/15% shares;
-late cells +1.8/+3.2 points). The 12% and 15% shares are assumed,
-unsourced illustrations, the band cells paired here are not
-contemporaneous, and no confidence interval is attached. A proper corrected estimate would need age standardisation
-from the individual-level survey data, which is out of scope here.
-This record claims only that the pooled denominator is invalid and
-that the age-band-specific cells above are the quotable numbers.
+These assumed shares illustrate how much a mixed-age figure can move.
+The component estimates in each row come from different years. The
+numbers cannot identify a corrected national prevalence. See the
+[public-file replay](../reviews/evidence/hearing/README.md) for the
+actual survey weights and a separate check of endpoint eligibility.
 
 ## Please do not quote
 
@@ -185,26 +165,24 @@ repository.
   70+ bands instead of pooling them as one adult series:
   <https://ajph.aphapublications.org/doi/10.2105/AJPH.2016.303299>
 
-The age-band rotation itself is documented by the CDC, and correct
-band-combining was already in the literature (above). The only new
-claim in this record is that the 2024 paper's pooled headline and
-trends are invalid because of the alternating denominator, and were
-with no correction or critique found in sources searched on
-2026-12-30 (DOI/title/PMID searches, PubMed record, journal full
-text; paywalled letters are not provably excluded).
+The CDC documents the age-band rotation and earlier analyses address
+how age groups can be combined. High-frequency nonresponse is also
+known. [Prior work](../reviews/evidence/hearing_quality/PROTOCOLS.md)
+limits any novelty claim to the specific comparisons evaluated here.
+A targeted search cannot rule out earlier work or private corrections.
 
 ## Limitations
 
-- Aggregate cells only: no re-analysis of individual-level data, and
-  no new pooled prevalence is estimated.
+- This folder's script uses aggregate cells. The separate review
+  reanalyzes public survey files and ships only aggregate results.
 - The 70+ comparison spans the 2017 equipment change; the size of
   any instrument effect is not estimated here.
-- Confidence intervals are quoted only where the source package
+- Intervals in this folder are quoted only where the source package
   recorded them (the four endpoint cells); the CSV leaves the
   others blank rather than inventing values.
-- No correction/critique of Mo et al. (2024) was found in sources
-  searched 2026-12-30; if one exists that this search missed, the
-  novelty claim above should be revised.
+- A 30 December 2026 search found no directly resolving correction.
+  Independent review and author confirmation remain pending.
+
 - Omitted cycles: 2007–08 tested adolescents only and 2013–14 had
   no audiometry in this series, so neither enters the adult cells.
   Pooling weights across cycles are not disclosed in the paper;

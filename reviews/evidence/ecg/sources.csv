@@ -1,0 +1,19 @@
+source,url,sha256,bytes,retrieval_date_utc
+PhysioNet v1 metadata.csv,https://physionet.org/files/brugada-huca/1.0.0/metadata.csv,2ae5e0c11e86f1675ebc3e1efb5a7a9ff6b6abdce75796a4013020fe46b11ef8,4997,2026-12-31
+PhysioNet v1 SHA256SUMS.txt,https://physionet.org/files/brugada-huca/1.0.0/SHA256SUMS.txt,e97ed22632bc69330080ed26afbda923da94467b60dd84350aac4f4406c8fe43,66090,2026-12-31
+PhysioNet v1 metadata_dictionary.csv,https://physionet.org/files/brugada-huca/1.0.0/metadata_dictionary.csv,fa7bcf2fb230f2dafbfc413a8ee87b45ee5349b95bee67205313e8b950a0b601,264,2026-12-31
+PhysioNet v1 README.md,https://physionet.org/files/brugada-huca/1.0.0/README.md,e455a1f3dad57d05e7159e5914e11bb283d691ca81c27e3fe0aee44e7240b672,3290,2026-12-31
+PhysioNet v2 metadata.csv,https://physionet.org/files/brugada-huca/2.0.0/metadata.csv,43f1f50dc7c12f1009efd6e5408086d39baac9c4fe6c1dd0f365e8e945e6018b,5741,2026-12-31
+PhysioNet v2 SHA256SUMS.txt,https://physionet.org/files/brugada-huca/2.0.0/SHA256SUMS.txt,b8de13b45428323824e307c0f1bcac61fe5889c9b0ed2bb01a59de9bfe83a6ee,65934,2026-12-31
+PhysioNet v2 metadata_dictionary.csv,https://physionet.org/files/brugada-huca/2.0.0/metadata_dictionary.csv,aa894b3c73e239ad487de27756eb129b5307cfed06bee5a741302345e144b450,1334,2026-12-31
+PhysioNet v2 README.md,https://physionet.org/files/brugada-huca/2.0.0/README.md,65f1049d8cccabef95df3719c31f9ed0dd0f62d6ea0b432a60bd9c6944acd046,5212,2026-12-31
+ECGBench clean,https://huggingface.co/datasets/vlbthambawita/ECGBench/resolve/ecedddd876af6b871db9e91eea65c4f124f29fb6/brugada_huca/clean/folds.csv,ad65d8d3d6a4afc45b4ccc426e335a63bf1070a2fd104dd3968ceaec54916052,13371,2026-12-31
+ECGBench original,https://huggingface.co/datasets/vlbthambawita/ECGBench/resolve/ecedddd876af6b871db9e91eea65c4f124f29fb6/brugada_huca/original/folds.csv,d6fe37f420679fac77c376aacc36f0266acc48c9e173c5a4a65fefe89b206552,15573,2026-12-31
+ecgbench/data/snapshots/brugada_huca.json,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/ecgbench/data/snapshots/brugada_huca.json,af0e303d82b7dcd713db49506b91accd56c55dec247093a15ece13dc11f4e9b8,1031,2026-12-31
+ecgbench/data/configs/brugada_huca.yaml,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/ecgbench/data/configs/brugada_huca.yaml,58f29fad8ec5d7be17d4b277fdff327f74c9a3dae37ca2447bfeff1b4dded988,7108,2026-12-31
+ecgbench/dataset.py,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/ecgbench/dataset.py,6c976719d5e971b12f18d4f244377030c468aa50cda252a32e6d58c023c527d0,68443,2026-12-31
+examples/load_brugada_huca.py,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/examples/load_brugada_huca.py,c2f9e245e88cfe7804a96efbb0509cc32c9f8ade67b48bbbd4f7ef9ada10b89e,5405,2026-12-31
+ecgbench/splitting/strategies/brugada_huca.py,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/ecgbench/splitting/strategies/brugada_huca.py,7883ba746fec13f8bbff023f9c20cca0d8234f0dd3717f2ef4a8728cc93811ea,6662,2026-12-31
+ecgbench/labels/__init__.py,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/ecgbench/labels/__init__.py,4265732fe9f68affa18982395e5ef0828987420eda9b4749b6b28721cf996018,8818,2026-12-31
+ecgbench/splitting/base.py,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/ecgbench/splitting/base.py,c53e620f1c35a3bfb33c169cccb53b90b1cdc5a8633e68f1b6a4beed07cafdfc,3667,2026-12-31
+docs/_datasets/brugada-huca.md,https://raw.githubusercontent.com/vlbthambawita/ECGBench/031d22b1cc3f12c44e6a0b82f555756c172d129d/docs/_datasets/brugada-huca.md,28fdb32d0d23ca2ba1b8f4eeb78ea021822dde39761de5cb0a54a4a8ce11183d,7190,2026-12-31

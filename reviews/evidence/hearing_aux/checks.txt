@@ -1,0 +1,10 @@
+PASS inputs, interview linkage, audiometry screen and disjoint holdout groups.
+PASS full examination design, ratio scores, paired covariance and PSU-pair variance identities.
+PASS 2,846 examined people and 2,323 classified outcomes across 18 age-rating aggregates.
+PASS all nine age-by-cycle totals against the separate hearing_bounds extraction.
+PASS 36 cycle summaries and 12 broad age-rating profiles.
+PASS nine within-cycle interview contrasts by complement.
+PASS 18 interview contrasts, denominator identities, covariance, SE and 95% interval arithmetic.
+PASS 108 change ranges, 12 tipping thresholds by knot interpolation and 30 not-done checks.
+PASS holdout coverage and error arithmetic. Rebuild from public files for the full holdout.
+PASS all nine regenerated result files match byte for byte.

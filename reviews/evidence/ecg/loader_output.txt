@@ -1,0 +1,8 @@
+Verified 8 signal files and 8 headers against the pinned v1 manifest
+clean verified upstream fold digest and all 4 identical nonconstant tensor pairs
+clean default train, Subset, validation, test (291, 290, 36, 36) matching test copy excluded
+clean 90 ordered fold choices checked, all metadata frames preserved {'filter_train': 62, 'held_out_conflict': 8, 'unchanged': 20}
+original verified upstream fold digest and all 4 identical nonconstant tensor pairs
+original default train, Subset, validation, test (291, 290, 36, 36) matching test copy excluded
+original 90 ordered fold choices checked, all metadata frames preserved {'filter_train': 62, 'held_out_conflict': 8, 'unchanged': 20}
+Both fold CSV files and the checksum manifest unchanged. No model fitted.

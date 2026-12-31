@@ -1,0 +1,13 @@
+Python 3.12.14
+PASS all extracted sample and case counts, 211/215 point cells, nine overall intervals.
+Recorded point discrepancies: [('ge50', 2005), ('age70', 2009), ('work_no', 2009), ('ge50', 2009)]
+PASS weighted level, older share, nine profile fits and 768 rounding corners.
+PASS paired design SEs and seven-to-four frequency contrasts, including overlapping release.
+PASS rounded Table 2/3 envelope 71.5721–71.7529%.
+PASS raw replay with separate filters, threshold sums, direct PSU variance and fitted logit.
+PASS both domains and paired standard errors in all eight non-overlapping cycles.
+PASS byte-identical exported aggregates from live source replay and local source files.
+Matched-weight reconstruction 19.07049%
+Age 70+ pooled mass 6.94628%
+2017–18 PTA-only eligibility adds 6.286 percentage points.
+PASS all result tables reproduced.

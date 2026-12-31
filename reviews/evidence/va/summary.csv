@@ -1,0 +1,6 @@
+group,products,active_match,active_rows,nf_y,nf_n,formulary_match,median_days_to_active_row_add_if_matched,range_days,active_add_within_30_days,november_ndc_products,november_ndc_codes
+Added with prior authorization,4,4,4,4,0,4,14.5,13-391,3,4,9
+Not Added,24,24,32,0,24,0,15.0,9-375,18,24,47
+Added without prior authorization,0,0,0,0,0,0,,,0,0,0
+No decision in archive,18,16,23,0,16,0,18.0,10-281,12,17,39
+All,46,44,59,4,40,4,15.0,9-391,33,45,95

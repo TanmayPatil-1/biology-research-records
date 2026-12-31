@@ -1,0 +1,10 @@
+Table 8 matched all 60 rates
+Modeled avoided events 2376.82   Event savings EUR 7489327.16
+Net cost EUR -786632.16   Per patient-year EUR -5.69
+Table 12 group rows 2741, grand total 2742. Net at Table 6 prices EUR -1567623.54
+With fatal-MI rehabilitation EUR -1126827.91
+Published Tables 9–11 net from grand totals EUR 92868
+Rounding bound on net EUR -798303.72
+Rounding bound on net EUR -775282.62
+D 204339.560   189/189 matched   Net EUR 92868.507456   3% tariff rise EUR -58136.67
+D 204339.562   188/189 matched   Net EUR 92868.499570   3% tariff rise EUR -58136.68

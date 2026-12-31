@@ -1,0 +1,11 @@
+quantity,value
+both_savings_retained,0.908918708
+event_effect_retained,0.894966244
+device_component_retained,0.548555086
+rehab_component_retained,0.679571920
+medication_and_benefits_retained_fixed_labour,0.772236938
+annual_medication_per_patient_year,43.160888435
+T6_common_multiplier_low,1094.665929204
+T6_common_multiplier_high,1094.667597765
+replication_tariff_factor_at_break_even,1.018450064
+stated_tariff_factor_at_break_even,0.843748336

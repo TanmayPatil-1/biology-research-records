@@ -1,0 +1,10 @@
+test_empty_after_filter (test_audit.RotationTest.test_empty_after_filter) ... ok
+test_globally_repeated_digest (test_audit.RotationTest.test_globally_repeated_digest) ... ok
+test_rebuild_all_90_from_fold_pairs_only (test_audit.RotationTest.test_rebuild_all_90_from_fold_pairs_only) ... ok
+test_removes_all_train_copies_of_both_held_out_sets (test_audit.RotationTest.test_removes_all_train_copies_of_both_held_out_sets) ... ok
+test_schedule_by_exhaustive_enumeration (test_audit.RotationTest.test_schedule_by_exhaustive_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.479s
+
+OK

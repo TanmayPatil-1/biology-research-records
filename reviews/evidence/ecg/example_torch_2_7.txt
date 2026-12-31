@@ -1,0 +1,5 @@
+clean local metadata v1 reference v1.0.0 banner, then accept patched example accept
+clean local metadata v2 reference v1.0.0 banner, then accept patched example reject
+original local metadata v1 reference v1.0.0 banner, then collation-error patched example accept
+original local metadata v2 reference v1.0.0 banner, then collation-error patched example reject
+Eight local example invocations matched expectations. No per-record output retained.

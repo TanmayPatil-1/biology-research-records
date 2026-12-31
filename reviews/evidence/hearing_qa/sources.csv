@@ -1,0 +1,7 @@
+file,url,records,bytes,sha256
+AUX_D.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AUX_D.xpt,3034,1734080,bf75c39655c1d3618ac8bcdd781aba891f78bb19800ea756b15c86000b692378
+DEMO_D.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt,10348,3566560,bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af
+AUX_F.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/AUX_F.xpt,2368,1355760,ab71c7d6bf85848e981d8c7c005a06913d87496c0eeb777d24806b004980b825
+DEMO_F.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt,10537,3631600,78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07
+AUX_J.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUX_J.xpt,3131,2267680,3faf777d4f72058eb53ac94c34d1ccbaa688fceff9dad514f1fb9c96880a22e6
+DEMO_J.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt,9254,3412720,c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec

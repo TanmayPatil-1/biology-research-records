@@ -1,0 +1,7 @@
+scenario,denominator,month_min,month_max,day_min_if_inside_issue_month,day_max_if_inside_issue_month,extra_unlisted,extra_late,extra_names
+archive only,34,16,16,14,16,0,0,
+"unlisted only, no same month",34,16,26,14,26,10,0,Gomekli|Qfitlia|penpulimab-kcqx|Enflonsia|Zegfrovy|Ekterly|Sephience|Modeyso|Hernexeos|Wayrilz
+"unlisted only, same month allowed",34,16,27,14,27,11,0,Gomekli|Qfitlia|penpulimab-kcqx|Enflonsia|Zegfrovy|Ekterly|Sephience|Modeyso|Hernexeos|Wayrilz|Forzinity
+"earlier actions allowed, no same month",34,16,33,14,33,10,7,Datroway|Grafapex|Gomekli|Romvimza|Blujepa|Qfitlia|penpulimab-kcqx|Avmapki Fakzynja Co-Pack|Enflonsia|Ibtrozi|Andembry|Zegfrovy|Ekterly|Sephience|Modeyso|Hernexeos|Wayrilz
+same month and earlier actions,34,16,34,14,34,11,7,Datroway|Grafapex|Gomekli|Romvimza|Blujepa|Qfitlia|penpulimab-kcqx|Avmapki Fakzynja Co-Pack|Enflonsia|Ibtrozi|Andembry|Zegfrovy|Ekterly|Sephience|Modeyso|Hernexeos|Wayrilz|Forzinity
+retained PPS prerequisite (illustrative),34,16,29,14,29,7,6,Datroway|Grafapex|Gomekli|Romvimza|Blujepa|Qfitlia|Enflonsia|Ibtrozi|Andembry|Ekterly|Sephience|Modeyso|Hernexeos

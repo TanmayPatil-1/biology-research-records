@@ -1,0 +1,8 @@
+PASS source pins, denominators, outcome reconstruction, nested membership and control.
+PASS alternate XPT reader and paired replicate calculation for both stringent thresholds.
+PASS 90 levels and 30 changes, grade decomposition, control, paired covariance and 64 adjusted intervals.
+PASS 24 comparisons to the prior ≥20 dB reanalysis.
+PASS 18 completed-component point ranges and comparison with the existing bounds.
+PASS 15 published denominators and counts. 13 of 15 weighted percentages agree to printed precision.
+PASS all 16 comparisons with a second XPT reader, separate membership rules and numerical SE derivatives.
+PASS all five result files rebuilt byte for byte from local public sources.

@@ -308,3 +308,9 @@ Thumbs.db
 !va-formulary-decision-lag/data/va_formulary_decisions_2025_cohort.csv
 !eucast-fda-breakpoint-band/data/discordant-band-cells.csv
 !elevidys-age-gate/data/census.csv
+
+# Public aggregate cycle counts, published cells and aggregate survey moments only.
+!reviews/evidence/hearing/data/cycles.csv
+!reviews/evidence/hearing/data/paper.csv
+!reviews/evidence/hearing/data/paper_context.json
+!reviews/evidence/hearing/data/moments.csv

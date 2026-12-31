@@ -1,0 +1,135 @@
+diff --git a/ecgbench/splitting/strategies/brugada_huca.py b/ecgbench/splitting/strategies/brugada_huca.py
+--- a/ecgbench/splitting/strategies/brugada_huca.py
++++ b/ecgbench/splitting/strategies/brugada_huca.py
+@@ -29,6 +29,7 @@
+ from __future__ import annotations
+ 
+ import logging
++import re
+ from pathlib import Path
+ 
+ import pandas as pd
+@@ -52,6 +53,55 @@
+     1: "confirmed Brugada syndrome",
+     2: "other/atypical",
+ }
++
++
++def signal_disjoint_train_indices(
++    train: pd.DataFrame, val: pd.DataFrame, test: pd.DataFrame, sha256sums: Path
++) -> list[int]:
++    """Return positions for a Brugada-HUCA training sensitivity analysis.
++
++    Pass the three metadata frames in their actual dataset order and the
++    release's SHA256SUMS.txt. This compares published .dat digests only.
++    It neither reads local waveforms nor infers subject identity. Recompute
++    after changing folds. The reference frames and files stay unchanged.
++
++    Raises ValueError on incomplete inputs, a shared validation/test signal
++    or an empty retained training set.
++    """
++    digests = {}
++    for line in sha256sums.read_text(encoding="utf-8-sig").splitlines():
++        if not line.strip():
++            continue
++        fields = line.split(maxsplit=1)
++        if len(fields) != 2 or not re.fullmatch(r"[a-fA-F0-9]{64}", fields[0]):
++            raise ValueError("Malformed SHA256SUMS entry")
++        path = fields[1].removeprefix("*").removeprefix("./")
++        if path.endswith(".dat"):
++            if path in digests:
++                raise ValueError("Repeated .dat path in SHA256SUMS")
++            digests[path] = fields[0].lower()
++
++    def signals(frame: pd.DataFrame) -> list[str]:
++        if frame.empty or "signal_path" not in frame:
++            raise ValueError("Expected a nonempty Brugada-HUCA frame with signal_path")
++        result = []
++        for path in frame["signal_path"]:
++            if not isinstance(path, str) or not path:
++                raise ValueError("Invalid signal_path")
++            key = path.removeprefix("./").removesuffix(".dat") + ".dat"
++            if key not in digests:
++                raise ValueError("Missing .dat entry in SHA256SUMS")
++            result.append(digests[key])
++        return result
++
++    validation, testing = set(signals(val)), set(signals(test))
++    if validation & testing:
++        raise ValueError("Validation and test share a signal. Review the held-out folds.")
++    held_out = validation | testing
++    keep = [i for i, digest in enumerate(signals(train)) if digest not in held_out]
++    if not keep:
++        raise ValueError("Every training signal also appears in a held-out split")
++    return keep
+ 
+ 
+ @register("brugada_huca")
+diff --git a/tests/test_brugada_overlap.py b/tests/test_brugada_overlap.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_brugada_overlap.py
+@@ -0,0 +1,63 @@
++"""Exact-signal sensitivity analysis on synthetic Brugada-HUCA metadata."""
++
++import pandas as pd
++import pytest
++
++from ecgbench.splitting.strategies.brugada_huca import signal_disjoint_train_indices
++
++
++def frame(*paths):
++    return pd.DataFrame({"signal_path": paths}, index=range(10, 10 + len(paths)))
++
++
++@pytest.fixture
++def manifest(tmp_path):
++    sums = tmp_path / "SHA256SUMS.txt"
++    sums.write_text(
++        f"{'a' * 64}  train.dat\n"
++        f"{'a' * 64}  train_copy.dat\n"
++        f"{'b' * 64} *./val.dat\n"
++        f"{'B' * 64}  val_copy.dat\n"
++        f"{'c' * 64}  test.dat\n"
++        f"{'c' * 64}  test_copy.dat\n"
++    )
++    return sums
++
++
++def test_positions_preserve_order_and_only_exclude_held_out_copies(manifest):
++    frames = frame("test_copy", "train", "val_copy.dat", "train_copy"), frame("val"), frame("test")
++    original = [df.copy() for df in frames]
++    before = manifest.read_bytes()
++    assert signal_disjoint_train_indices(*frames, manifest) == [1, 3]
++    for df, prior in zip(frames, original):
++        pd.testing.assert_frame_equal(df, prior)
++    assert manifest.read_bytes() == before
++
++
++def test_no_overlap_returns_all_positions(manifest):
++    assert signal_disjoint_train_indices(frame("train"), frame("val"), frame("test"), manifest) == [
++        0
++    ]
++
++
++def test_training_filter_cannot_repair_validation_test_overlap(manifest):
++    with pytest.raises(ValueError, match="Validation and test"):
++        signal_disjoint_train_indices(frame("train"), frame("val"), frame("val_copy"), manifest)
++
++
++def test_cannot_remove_all_training_records(manifest):
++    with pytest.raises(ValueError, match="Every training signal"):
++        signal_disjoint_train_indices(frame("val_copy"), frame("val"), frame("test"), manifest)
++
++
++@pytest.mark.parametrize("bad", [frame(), frame(None), frame("missing"), pd.DataFrame({"x": [1]})])
++def test_reject_unresolved_paths(manifest, bad):
++    with pytest.raises(ValueError, match="signal_path|Missing"):
++        signal_disjoint_train_indices(bad, frame("val"), frame("test"), manifest)
++
++
++@pytest.mark.parametrize("entry", ["bad  train.dat", f"{'d' * 64}  train.dat"])
++def test_reject_invalid_manifest(manifest, entry):
++    manifest.write_text(manifest.read_text() + entry)
++    with pytest.raises(ValueError, match="Malformed|Repeated"):
++        signal_disjoint_train_indices(frame("train"), frame("val"), frame("test"), manifest)

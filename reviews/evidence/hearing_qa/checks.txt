@@ -1,0 +1,13 @@
+Synthetic XPT, threshold, retest and three-cluster variance controls passed.
+20 aggregate rows passed. Age-band attenuation spans 3.1476 to 4.9168 points.
+Compared six cycle rows, two change rows and nine age cells with hearing_quality.
+Finite-difference SEs and both endpoints of eight paired intervals match within 1e-7 points.
+Six-file replay reproduced both CSV files byte for byte.
+DEMO_D.xpt 10348 identifiers matched, 51740 fields, 924 zero encodings differ
+AUX_D.xpt 3034 identifiers matched, 100122 fields, 6815 zero encodings differ
+DEMO_F.xpt 10537 identifiers matched, 52685 fields, 712 zero encodings differ
+AUX_F.xpt 2368 identifiers matched, 78144 fields, 4521 zero encodings differ
+DEMO_J.xpt 9254 identifiers matched, 46270 fields, 907 zero encodings differ
+AUX_J.xpt 3131 identifiers matched, 103323 fields, 7763 zero encodings differ
+410642 of 432284 values agree exactly. The remaining 21642 are zero vs 2^-260.
+No classification discrepancies among 8533 AUX rows. Four Student t constants match SciPy.

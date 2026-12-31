@@ -1,0 +1,11 @@
+v1 clean and original: identical membership, counted once
+Distinct paths 363 unique .dat digests 359
+Repeated fold pairs [[2, 3], [2, 6], [5, 6], [5, 10]]
+Default {'val_fold': 9, 'test_fold': 10, 'n_train': 291, 'n_val': 36, 'n_test': 36, 'train_val_shared_digests': 0, 'train_test_shared_digests': 1, 'val_test_shared_digests': 0, 'matched_training_rows': 1, 'train_size_after': 290, 'status': 'filter_train'}
+Ordered validation/test choices 90
+Status {'filter_train': 62, 'held_out_conflict': 8, 'unchanged': 20}
+train_test rotations with shared digests 43
+train_val rotations with shared digests 43
+val_test rotations with shared digests 8
+Training records removed -> eligible choices {1: 20, 2: 32, 3: 8, 4: 2}
+No model performance or subject identity inferred.

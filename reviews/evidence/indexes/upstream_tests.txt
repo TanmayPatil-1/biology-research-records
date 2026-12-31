@@ -1,0 +1,21 @@
+Pinned wfdb 7.2.0, Python 3.12.14. Four synthetic headers stand in for the bundled samples.
+Before code change, run only the three added test cases.
+3 failed, 71 deselected in 0.10s
+After patch application, check style and changelog, then run check.py and selected listing/download tests.
+2 files already formatted
+All checks passed!
+Loading template...
+Finding news fragments...
+Rendering news fragments...
+Draft only -- nothing has been written.
+What is seen below is what would be written.
+
+........................................................                 [100%]
+56 passed in 1.28s
+......................                                                   [100%]
+22 passed, 52 deselected in 0.14s
+Sphinx 9.0.4 HTML build passed with warnings treated as errors.
+PhysioNet 0.11.0 preflight integration cases with patched WFDB.
+.........                                                                [100%]
+9 passed in 0.43s
+Patched synthetic replay matches recorded output.

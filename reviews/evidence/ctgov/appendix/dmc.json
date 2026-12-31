@@ -1,0 +1,747 @@
+{
+  "appendix_a": {
+    "label": "FDA-regulated randomised Phase 3 slice; explicit-No shares are coding shares, never no-DMC/no-oversight/non-compliance rates; Yes/No/Missing never pooled",
+    "snapshot_utc": "2026-12-31T06:21:49Z",
+    "filter": "AREA[Phase]PHASE3 AND AREA[DesignAllocation]RANDOMIZED AND AREA[IsFDARegulatedDrug]true",
+    "totalCount": 8091,
+    "fetched": 8091,
+    "frame": {
+      "n": 8091,
+      "yes": 5229,
+      "no": 2153,
+      "missing": 709,
+      "answered": 7382,
+      "no_pct_all": 26.61,
+      "no_pct_answered": 29.17,
+      "missing_pct": 8.76,
+      "no_pct_all_wilson95": [
+        25.66,
+        27.58
+      ],
+      "no_pct_answered_wilson95": [
+        28.14,
+        30.21
+      ]
+    },
+    "nci_named_lead": {
+      "n": 83,
+      "yes": 4,
+      "no": 79,
+      "missing": 0,
+      "answered": 83,
+      "no_pct_all": 95.18,
+      "no_pct_answered": 95.18,
+      "missing_pct": 0.0,
+      "no_pct_all_wilson95": [
+        88.25,
+        98.11
+      ],
+      "no_pct_answered_wilson95": [
+        88.25,
+        98.11
+      ]
+    },
+    "other_nih_lead_class": {
+      "n": 67,
+      "yes": 49,
+      "no": 0,
+      "missing": 18,
+      "answered": 49,
+      "no_pct_all": 0.0,
+      "no_pct_answered": 0.0,
+      "missing_pct": 26.87,
+      "no_pct_all_wilson95": [
+        0.0,
+        5.42
+      ],
+      "no_pct_answered_wilson95": [
+        0.0,
+        7.27
+      ]
+    },
+    "nih_class_all": {
+      "n": 150,
+      "yes": 53,
+      "no": 79,
+      "missing": 18,
+      "answered": 132,
+      "no_pct_all": 52.67,
+      "no_pct_answered": 59.85,
+      "missing_pct": 12.0,
+      "no_pct_all_wilson95": [
+        44.71,
+        60.49
+      ],
+      "no_pct_answered_wilson95": [
+        51.32,
+        67.82
+      ]
+    },
+    "ex_nci_named": {
+      "n": 8008,
+      "yes": 5225,
+      "no": 2074,
+      "missing": 709,
+      "answered": 7299,
+      "no_pct_all": 25.9,
+      "no_pct_answered": 28.41,
+      "missing_pct": 8.85,
+      "no_pct_all_wilson95": [
+        24.95,
+        26.87
+      ],
+      "no_pct_answered_wilson95": [
+        27.39,
+        29.46
+      ]
+    },
+    "by_masking": {
+      "masked": {
+        "n": 6089,
+        "yes": 3919,
+        "no": 1633,
+        "missing": 537,
+        "answered": 5552,
+        "no_pct_all": 26.82,
+        "no_pct_answered": 29.41,
+        "missing_pct": 8.82,
+        "no_pct_all_wilson95": [
+          25.72,
+          27.95
+        ],
+        "no_pct_answered_wilson95": [
+          28.23,
+          30.63
+        ]
+      },
+      "masking_missing": {
+        "n": 4,
+        "yes": 1,
+        "no": 2,
+        "missing": 1,
+        "answered": 3,
+        "no_pct_all": 50.0,
+        "no_pct_answered": 66.67,
+        "missing_pct": 25.0,
+        "no_pct_all_wilson95": [
+          15.0,
+          85.0
+        ],
+        "no_pct_answered_wilson95": [
+          20.77,
+          93.85
+        ]
+      },
+      "open_label": {
+        "n": 1998,
+        "yes": 1309,
+        "no": 518,
+        "missing": 171,
+        "answered": 1827,
+        "no_pct_all": 25.93,
+        "no_pct_answered": 28.35,
+        "missing_pct": 8.56,
+        "no_pct_all_wilson95": [
+          24.05,
+          27.89
+        ],
+        "no_pct_answered_wilson95": [
+          26.33,
+          30.46
+        ]
+      }
+    },
+    "by_size": {
+      "100-999": {
+        "n": 5176,
+        "yes": 3334,
+        "no": 1375,
+        "missing": 467,
+        "answered": 4709,
+        "no_pct_all": 26.56,
+        "no_pct_answered": 29.2,
+        "missing_pct": 9.02,
+        "no_pct_all_wilson95": [
+          25.38,
+          27.79
+        ],
+        "no_pct_answered_wilson95": [
+          27.92,
+          30.51
+        ]
+      },
+      "<100": {
+        "n": 1888,
+        "yes": 1087,
+        "no": 608,
+        "missing": 193,
+        "answered": 1695,
+        "no_pct_all": 32.2,
+        "no_pct_answered": 35.87,
+        "missing_pct": 10.22,
+        "no_pct_all_wilson95": [
+          30.13,
+          34.35
+        ],
+        "no_pct_answered_wilson95": [
+          33.62,
+          38.18
+        ]
+      },
+      ">=1000": {
+        "n": 1024,
+        "yes": 807,
+        "no": 168,
+        "missing": 49,
+        "answered": 975,
+        "no_pct_all": 16.41,
+        "no_pct_answered": 17.23,
+        "missing_pct": 4.79,
+        "no_pct_all_wilson95": [
+          14.26,
+          18.8
+        ],
+        "no_pct_answered_wilson95": [
+          14.99,
+          19.73
+        ]
+      },
+      "enrollment_missing": {
+        "n": 3,
+        "yes": 1,
+        "no": 2,
+        "missing": 0,
+        "answered": 3,
+        "no_pct_all": 66.67,
+        "no_pct_answered": 66.67,
+        "missing_pct": 0.0,
+        "no_pct_all_wilson95": [
+          20.77,
+          93.85
+        ],
+        "no_pct_answered_wilson95": [
+          20.77,
+          93.85
+        ]
+      }
+    },
+    "ge1000_and_masked": {
+      "n": 822,
+      "yes": 655,
+      "no": 121,
+      "missing": 46,
+      "answered": 776,
+      "no_pct_all": 14.72,
+      "no_pct_answered": 15.59,
+      "missing_pct": 5.6,
+      "no_pct_all_wilson95": [
+        12.46,
+        17.31
+      ],
+      "no_pct_answered_wilson95": [
+        13.21,
+        18.31
+      ]
+    },
+    "by_status": {
+      "ACTIVE_NOT_RECRUITING": {
+        "n": 1113,
+        "yes": 882,
+        "no": 178,
+        "missing": 53,
+        "answered": 1060,
+        "no_pct_all": 15.99,
+        "no_pct_answered": 16.79,
+        "missing_pct": 4.76,
+        "no_pct_all_wilson95": [
+          13.96,
+          18.26
+        ],
+        "no_pct_answered_wilson95": [
+          14.66,
+          19.16
+        ]
+      },
+      "COMPLETED": {
+        "n": 3750,
+        "yes": 2147,
+        "no": 1259,
+        "missing": 344,
+        "answered": 3406,
+        "no_pct_all": 33.57,
+        "no_pct_answered": 36.96,
+        "missing_pct": 9.17,
+        "no_pct_all_wilson95": [
+          32.08,
+          35.1
+        ],
+        "no_pct_answered_wilson95": [
+          35.36,
+          38.6
+        ]
+      },
+      "ENROLLING_BY_INVITATION": {
+        "n": 29,
+        "yes": 13,
+        "no": 12,
+        "missing": 4,
+        "answered": 25,
+        "no_pct_all": 41.38,
+        "no_pct_answered": 48.0,
+        "missing_pct": 13.79,
+        "no_pct_all_wilson95": [
+          25.51,
+          59.26
+        ],
+        "no_pct_answered_wilson95": [
+          30.03,
+          66.5
+        ]
+      },
+      "NOT_YET_RECRUITING": {
+        "n": 278,
+        "yes": 183,
+        "no": 53,
+        "missing": 42,
+        "answered": 236,
+        "no_pct_all": 19.06,
+        "no_pct_answered": 22.46,
+        "missing_pct": 15.11,
+        "no_pct_all_wilson95": [
+          14.88,
+          24.09
+        ],
+        "no_pct_answered_wilson95": [
+          17.6,
+          28.2
+        ]
+      },
+      "RECRUITING": {
+        "n": 1401,
+        "yes": 1033,
+        "no": 272,
+        "missing": 96,
+        "answered": 1305,
+        "no_pct_all": 19.41,
+        "no_pct_answered": 20.84,
+        "missing_pct": 6.85,
+        "no_pct_all_wilson95": [
+          17.43,
+          21.57
+        ],
+        "no_pct_answered_wilson95": [
+          18.73,
+          23.13
+        ]
+      },
+      "SUSPENDED": {
+        "n": 38,
+        "yes": 22,
+        "no": 14,
+        "missing": 2,
+        "answered": 36,
+        "no_pct_all": 36.84,
+        "no_pct_answered": 38.89,
+        "missing_pct": 5.26,
+        "no_pct_all_wilson95": [
+          23.38,
+          52.72
+        ],
+        "no_pct_answered_wilson95": [
+          24.78,
+          55.14
+        ]
+      },
+      "TERMINATED": {
+        "n": 875,
+        "yes": 642,
+        "no": 155,
+        "missing": 78,
+        "answered": 797,
+        "no_pct_all": 17.71,
+        "no_pct_answered": 19.45,
+        "missing_pct": 8.91,
+        "no_pct_all_wilson95": [
+          15.33,
+          20.38
+        ],
+        "no_pct_answered_wilson95": [
+          16.85,
+          22.34
+        ]
+      },
+      "UNKNOWN": {
+        "n": 276,
+        "yes": 123,
+        "no": 97,
+        "missing": 56,
+        "answered": 220,
+        "no_pct_all": 35.14,
+        "no_pct_answered": 44.09,
+        "missing_pct": 20.29,
+        "no_pct_all_wilson95": [
+          29.75,
+          40.95
+        ],
+        "no_pct_answered_wilson95": [
+          37.69,
+          50.7
+        ]
+      },
+      "WITHDRAWN": {
+        "n": 331,
+        "yes": 184,
+        "no": 113,
+        "missing": 34,
+        "answered": 297,
+        "no_pct_all": 34.14,
+        "no_pct_answered": 38.05,
+        "missing_pct": 10.27,
+        "no_pct_all_wilson95": [
+          29.24,
+          39.4
+        ],
+        "no_pct_answered_wilson95": [
+          32.71,
+          43.69
+        ]
+      }
+    },
+    "by_era": {
+      "2010-14": {
+        "n": 414,
+        "yes": 298,
+        "no": 85,
+        "missing": 31,
+        "answered": 383,
+        "no_pct_all": 20.53,
+        "no_pct_answered": 22.19,
+        "missing_pct": 7.49,
+        "no_pct_all_wilson95": [
+          16.92,
+          24.68
+        ],
+        "no_pct_answered_wilson95": [
+          18.32,
+          26.62
+        ]
+      },
+      "2015-19": {
+        "n": 2537,
+        "yes": 1539,
+        "no": 791,
+        "missing": 207,
+        "answered": 2330,
+        "no_pct_all": 31.18,
+        "no_pct_answered": 33.95,
+        "missing_pct": 8.16,
+        "no_pct_all_wilson95": [
+          29.41,
+          33.01
+        ],
+        "no_pct_answered_wilson95": [
+          32.05,
+          35.9
+        ]
+      },
+      "2020-24": {
+        "n": 3405,
+        "yes": 2206,
+        "no": 874,
+        "missing": 325,
+        "answered": 3080,
+        "no_pct_all": 25.67,
+        "no_pct_answered": 28.38,
+        "missing_pct": 9.54,
+        "no_pct_all_wilson95": [
+          24.23,
+          27.16
+        ],
+        "no_pct_answered_wilson95": [
+          26.81,
+          29.99
+        ]
+      },
+      "2025+": {
+        "n": 1533,
+        "yes": 1067,
+        "no": 348,
+        "missing": 118,
+        "answered": 1415,
+        "no_pct_all": 22.7,
+        "no_pct_answered": 24.59,
+        "missing_pct": 7.7,
+        "no_pct_all_wilson95": [
+          20.67,
+          24.86
+        ],
+        "no_pct_answered_wilson95": [
+          22.42,
+          26.9
+        ]
+      },
+      "pre-2010": {
+        "n": 201,
+        "yes": 118,
+        "no": 55,
+        "missing": 28,
+        "answered": 173,
+        "no_pct_all": 27.36,
+        "no_pct_answered": 31.79,
+        "missing_pct": 13.93,
+        "no_pct_all_wilson95": [
+          21.67,
+          33.91
+        ],
+        "no_pct_answered_wilson95": [
+          25.31,
+          39.06
+        ]
+      },
+      "unknown": {
+        "n": 1,
+        "yes": 1,
+        "no": 0,
+        "missing": 0,
+        "answered": 1,
+        "no_pct_all": 0.0,
+        "no_pct_answered": 0.0,
+        "missing_pct": 0.0,
+        "no_pct_all_wilson95": [
+          0.0,
+          79.35
+        ],
+        "no_pct_answered_wilson95": [
+          0.0,
+          79.35
+        ]
+      }
+    },
+    "window_2015_24": {
+      "n": 5942,
+      "yes": 3745,
+      "no": 1665,
+      "missing": 532,
+      "answered": 5410,
+      "no_pct_all": 28.02,
+      "no_pct_answered": 30.78,
+      "missing_pct": 8.95,
+      "no_pct_all_wilson95": [
+        26.89,
+        29.18
+      ],
+      "no_pct_answered_wilson95": [
+        29.56,
+        32.02
+      ]
+    },
+    "by_sponsor_class": {
+      "FED": {
+        "n": 70,
+        "yes": 45,
+        "no": 21,
+        "missing": 4,
+        "answered": 66,
+        "no_pct_all": 30.0,
+        "no_pct_answered": 31.82,
+        "missing_pct": 5.71,
+        "no_pct_all_wilson95": [
+          20.54,
+          41.54
+        ],
+        "no_pct_answered_wilson95": [
+          21.85,
+          43.79
+        ]
+      },
+      "INDIV": {
+        "n": 1,
+        "yes": 0,
+        "no": 1,
+        "missing": 0,
+        "answered": 1,
+        "no_pct_all": 100.0,
+        "no_pct_answered": 100.0,
+        "missing_pct": 0.0,
+        "no_pct_all_wilson95": [
+          20.65,
+          100.0
+        ],
+        "no_pct_answered_wilson95": [
+          20.65,
+          100.0
+        ]
+      },
+      "INDUSTRY": {
+        "n": 5824,
+        "yes": 3859,
+        "no": 1482,
+        "missing": 483,
+        "answered": 5341,
+        "no_pct_all": 25.45,
+        "no_pct_answered": 27.75,
+        "missing_pct": 8.29,
+        "no_pct_all_wilson95": [
+          24.34,
+          26.58
+        ],
+        "no_pct_answered_wilson95": [
+          26.56,
+          28.96
+        ]
+      },
+      "NETWORK": {
+        "n": 113,
+        "yes": 83,
+        "no": 28,
+        "missing": 2,
+        "answered": 111,
+        "no_pct_all": 24.78,
+        "no_pct_answered": 25.23,
+        "missing_pct": 1.77,
+        "no_pct_all_wilson95": [
+          17.74,
+          33.48
+        ],
+        "no_pct_answered_wilson95": [
+          18.07,
+          34.04
+        ]
+      },
+      "NIH": {
+        "n": 150,
+        "yes": 53,
+        "no": 79,
+        "missing": 18,
+        "answered": 132,
+        "no_pct_all": 52.67,
+        "no_pct_answered": 59.85,
+        "missing_pct": 12.0,
+        "no_pct_all_wilson95": [
+          44.71,
+          60.49
+        ],
+        "no_pct_answered_wilson95": [
+          51.32,
+          67.82
+        ]
+      },
+      "OTHER": {
+        "n": 1892,
+        "yes": 1165,
+        "no": 531,
+        "missing": 196,
+        "answered": 1696,
+        "no_pct_all": 28.07,
+        "no_pct_answered": 31.31,
+        "missing_pct": 10.36,
+        "no_pct_all_wilson95": [
+          26.09,
+          30.13
+        ],
+        "no_pct_answered_wilson95": [
+          29.15,
+          33.56
+        ]
+      },
+      "OTHER_GOV": {
+        "n": 38,
+        "yes": 24,
+        "no": 8,
+        "missing": 6,
+        "answered": 32,
+        "no_pct_all": 21.05,
+        "no_pct_answered": 25.0,
+        "missing_pct": 15.79,
+        "no_pct_all_wilson95": [
+          11.07,
+          36.35
+        ],
+        "no_pct_answered_wilson95": [
+          13.25,
+          42.11
+        ]
+      },
+      "UNKNOWN": {
+        "n": 3,
+        "yes": 0,
+        "no": 3,
+        "missing": 0,
+        "answered": 3,
+        "no_pct_all": 100.0,
+        "no_pct_answered": 100.0,
+        "missing_pct": 0.0,
+        "no_pct_all_wilson95": [
+          43.85,
+          100.0
+        ],
+        "no_pct_answered_wilson95": [
+          43.85,
+          100.0
+        ]
+      }
+    },
+    "enrollment": {
+      "frame": {
+        "n": 8088,
+        "median": 303.5,
+        "q1": 105.0,
+        "q3": 620.25
+      },
+      "yes": {
+        "n": 5228,
+        "median": 350.0,
+        "q1": 122.0,
+        "q3": 700.0
+      },
+      "no": {
+        "n": 2151,
+        "median": 250,
+        "q1": 80.0,
+        "q3": 508.0
+      },
+      "missing": {
+        "n": 709,
+        "median": 229,
+        "q1": 84.0,
+        "q3": 512.0
+      }
+    },
+    "sensitivity_drug_intervention": {
+      "n": 7193,
+      "yes": 4679,
+      "no": 1897,
+      "missing": 617,
+      "answered": 6576,
+      "no_pct_all": 26.37,
+      "no_pct_answered": 28.85,
+      "missing_pct": 8.58,
+      "no_pct_all_wilson95": [
+        25.37,
+        27.4
+      ],
+      "no_pct_answered_wilson95": [
+        27.76,
+        29.95
+      ]
+    },
+    "sensitivity_phase3_only": {
+      "n": 7025,
+      "yes": 4524,
+      "no": 1883,
+      "missing": 618,
+      "answered": 6407,
+      "no_pct_all": 26.8,
+      "no_pct_answered": 29.39,
+      "missing_pct": 8.8,
+      "no_pct_all_wilson95": [
+        25.78,
+        27.85
+      ],
+      "no_pct_answered_wilson95": [
+        28.29,
+        30.52
+      ]
+    }
+  }
+}

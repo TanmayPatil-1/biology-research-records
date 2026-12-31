@@ -1,0 +1,11 @@
+{
+  "pooled_mec_share70_pct": 12.400698972738711,
+  "restricted_mec_share70_pct": 8.296217325938171,
+  "T2_T3_implied_2009_age70_79_pct_bounds": [
+    71.5720959028775,
+    71.75294083890583
+  ],
+  "T3_reported_age70_79_2009_pct": 74.2,
+  "T3_reconstructed_age70_79_2009_pct": 71.67149707062417,
+  "full_design_df": 122
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="592" viewBox="0 0 930 592" role="img" aria-labelledby="title desc">
+<title id="title">Hearing loss prevalence with four versus seven valid frequencies in both ears</title>
+<desc id="desc">The difference is 6.29 percentage points in 2017–18 among adults aged 70 or older. Every other cycle differs by less than 1.2 percentage points. Lines give paired approximate design-based 95% intervals.</desc>
+<rect width="930" height="592" fill="#ffffff"/>
+<text x="25" y="37" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#172d41" text-anchor="start">What changes when only the four outcome frequencies are required?</text>
+<text x="25" y="66" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#485d72" text-anchor="start">Change in weighted hearing-loss prevalence, in percentage points. Lines show paired 95% intervals.</text>
+<text x="25" y="98" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#485d72" text-anchor="start">NHANES cycle</text>
+<text x="167" y="98" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#485d72" text-anchor="start">Added, n</text>
+<text x="790" y="98" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#485d72" text-anchor="middle">Change [95% CI]</text>
+<rect x="16" y="434" width="898" height="39" fill="#e7f6f1"/>
+<line x1="334" y1="114" x2="334" y2="476" stroke="#8395a2" stroke-width="1.5"/>
+<text x="334" y="498" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="middle">0</text>
+<line x1="416" y1="114" x2="416" y2="476" stroke="#dce2e6" stroke-width="1"/>
+<text x="416" y="498" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="middle">2</text>
+<line x1="498" y1="114" x2="498" y2="476" stroke="#dce2e6" stroke-width="1"/>
+<text x="498" y="498" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="middle">4</text>
+<line x1="580" y1="114" x2="580" y2="476" stroke="#dce2e6" stroke-width="1"/>
+<text x="580" y="498" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="middle">6</text>
+<line x1="662" y1="114" x2="662" y2="476" stroke="#dce2e6" stroke-width="1"/>
+<text x="662" y="498" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="middle">8</text>
+<text x="25" y="131" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#00675e" text-anchor="start">Ages 20–69</text>
+<text x="25" y="166" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">1999–2000</text>
+<text x="214" y="166" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">8</text>
+<line x1="332.31996583167" y1="161" x2="360.0852136676" y2="161" stroke="#00675e" stroke-width="3"/>
+<circle cx="346.2025897482" cy="161" r="5" fill="#00675e"/>
+<text x="790" y="166" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+0.30 [-0.04, 0.64]</text>
+<text x="25" y="202" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">2001–2002</text>
+<text x="214" y="202" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">3</text>
+<line x1="332.13802919923" y1="197" x2="343.9572180734" y2="197" stroke="#00675e" stroke-width="3"/>
+<circle cx="338.04762363652" cy="197" r="5" fill="#00675e"/>
+<text x="790" y="202" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+0.10 [-0.05, 0.24]</text>
+<text x="25" y="238" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">2003–2004</text>
+<text x="214" y="238" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">11</text>
+<line x1="332.29419532062" y1="233" x2="348.656758023" y2="233" stroke="#00675e" stroke-width="3"/>
+<circle cx="340.4754766714" cy="233" r="5" fill="#00675e"/>
+<text x="790" y="238" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+0.16 [-0.04, 0.36]</text>
+<text x="25" y="274" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">2011–2012</text>
+<text x="214" y="274" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">13</text>
+<line x1="335.3615171227" y1="269" x2="350.1535696804" y2="269" stroke="#00675e" stroke-width="3"/>
+<circle cx="342.7575433995" cy="269" r="5" fill="#00675e"/>
+<text x="790" y="274" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+0.21 [0.03, 0.39]</text>
+<text x="25" y="310" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">2015–2016</text>
+<text x="214" y="310" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">19</text>
+<line x1="332.20579085986" y1="305" x2="360.2989571636" y2="305" stroke="#00675e" stroke-width="3"/>
+<circle cx="346.2523740105" cy="305" r="5" fill="#00675e"/>
+<text x="790" y="310" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+0.30 [-0.04, 0.64]</text>
+<text x="25" y="351" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#00675e" text-anchor="start">Ages 70+</text>
+<text x="25" y="386" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">2005–2006</text>
+<text x="214" y="386" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">46</text>
+<line x1="355.0496875289" y1="381" x2="392.478482778" y2="381" stroke="#00675e" stroke-width="3"/>
+<circle cx="373.7640851637" cy="381" r="5" fill="#00675e"/>
+<text x="790" y="386" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+0.97 [0.51, 1.43]</text>
+<text x="25" y="422" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="start">2009–2010</text>
+<text x="214" y="422" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="end">53</text>
+<line x1="359.4216950343" y1="417" x2="405.231383579" y2="417" stroke="#00675e" stroke-width="3"/>
+<circle cx="382.32653928" cy="417" r="5" fill="#00675e"/>
+<text x="790" y="422" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#172d41" text-anchor="middle">+1.18 [0.62, 1.74]</text>
+<text x="25" y="458" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#172d41" text-anchor="start">2017–2018</text>
+<text x="214" y="458" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#172d41" text-anchor="end">189</text>
+<line x1="526.528545954" y1="453" x2="656.929084535" y2="453" stroke="#00675e" stroke-width="3"/>
+<circle cx="591.7288152240001" cy="453" r="5" fill="#00675e"/>
+<text x="790" y="458" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#172d41" text-anchor="middle">+6.29 [4.70, 7.88]</text>
+<line x1="25" y1="516" x2="905" y2="516" stroke="#dce2e6" stroke-width="1"/>
+<text x="25" y="540" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="start">Both rules use the same better-ear average at 0.5, 1, 2 and 4 kHz, with hearing loss defined as ≥20 dB.</text>
+<text x="25" y="563" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#485d72" text-anchor="start">The seven-frequency rule also requires valid 3, 6 and 8 kHz values. No thresholds were imputed.</text>
+<text x="25" y="583" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#485d72" text-anchor="start">Public NHANES data, AI-assisted reanalysis of Mo et al. (2024), exploratory and unreviewed.</text>
+</svg>

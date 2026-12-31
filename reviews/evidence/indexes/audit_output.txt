@@ -1,0 +1,17 @@
+project rows nonempty_distinct extra empty dot_names no_header header_files
+grabmyo/1.1.0 30702 15351 15351 0 0 0 15351
+  Seed 0 shared names. Published order 4911 two blocks 4935 fixed-size expectation 4912.84
+noise-holter-database/1.0.0 6255 6255 0 0 0 6255 6130
+  Candidate names in manifest 6130 residual 125
+auricle/1.0.1 107 107 0 0 0 107 107
+  Candidate names in manifest 107 residual 0
+but-pdb/1.0.0 50 50 0 0 0 9 50
+  Candidate names in manifest 50 residual 0
+cded/1.0.1 157 157 0 0 157 0 157
+  Candidate names in manifest 157 residual 0
+brugada-huca/1.0.0 364 363 1 0 0 0 363
+brugada-huca/2.0.0 363 363 0 0 0 0 363
+  v2 matches order-preserving unique v1 names
+eeg-eye-gaze-for-fls-tasks/1.0.0 no .hea files, non-WFDB control, UTF-8 BOM
+taichidb/1.0.2 399 396 2 1 0 3 396
+All pinned manifest checks passed. Path agreement cannot establish recording identity.

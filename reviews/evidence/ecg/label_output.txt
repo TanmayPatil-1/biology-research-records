@@ -1,0 +1,13 @@
+Both source files have 363 unique IDs. Both waveform manifests match on 726 .dat/.hea files.
+Holding one published v1 partition fixed, changed field values by default split
+role n brugada basal_pattern sudden_death
+train 291 75 34 0
+val 36 9 7 0
+test 36 9 3 0
+all 363 93 44 0
+v1 basal_pattern equals v2 any_basal_pattern 363 of 363
+v2 basal_pattern outside the v1 binary vocabulary 7
+A field name can persist across releases while its definition changes.
+Loader joins agreeing with direct CSV extraction 12 of 12
+Configured source version 1.0.0 in all calls, fold profiles clean and original
+Python warnings during construction 0 ECGBench logged warnings or errors 0

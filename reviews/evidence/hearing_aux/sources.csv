@@ -1,0 +1,14 @@
+file,role,bytes,sha256,url
+DEMO_D.xpt,rebuild,3566560,bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt
+AUX_D.xpt,rebuild,1734080,bf75c39655c1d3618ac8bcdd781aba891f78bb19800ea756b15c86000b692378,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AUX_D.xpt
+AUQ_D.xpt,rebuild,1338960,a974ad68d987bd4697e36952226d4606c34bf8fd58649f7b99bae4c6b007b7c2,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AUQ_D.xpt
+DEMO_F.xpt,rebuild,3631600,78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt
+AUX_F.xpt,rebuild,1355760,ab71c7d6bf85848e981d8c7c005a06913d87496c0eeb777d24806b004980b825,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/AUX_F.xpt
+AUQ_F.xpt,rebuild,1378000,c183b41cbfa06aa8b3b42af1eb05e267e7f92c26549382898fe015c737214d78,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/AUQ_F.xpt
+DEMO_J.xpt,rebuild,3412720,c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt
+AUX_J.xpt,rebuild,2267680,3faf777d4f72058eb53ac94c34d1ccbaa688fceff9dad514f1fb9c96880a22e6,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUX_J.xpt
+AUQ_J.xpt,rebuild,4137120,1ee7943d6eefd084756009c40201fe651992b445fa5543048fdbe942b8695514,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUQ_J.xpt
+std19.htm,rebuild,51894,af19a4046bb5005c10f18d45e949e87407217bb8f01c804c430856c85b99a659,https://seer.cancer.gov/stdpopulations/stdpop.19ages.html
+AUQ_D.htm,codebook,58449,84d9940a9110d83822a7e67820cad1a9034415be8772e1500abd99512963ddc7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/AUQ_D.htm
+AUQ_F.htm,codebook,58877,3b7659bba6555e35060bd83603502fa68a89edd46e3bfaca0f85b7c309621218,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/AUQ_F.htm
+AUQ_J.htm,codebook,207637,da2583f1afff95a726cfd8267d5f2ef1ee708deb60f9ca9eec71aad419514d0d,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUQ_J.htm

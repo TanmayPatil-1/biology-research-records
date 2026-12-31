@@ -1,0 +1,3 @@
+# Public IPD sharing statements
+
+Before examining the prose counts, use Muse’s two completion periods, 2016–2020 as a bridge, and the same definition of neither an IPD statement URL nor an available-IPD entry. Count any literal email or HTTP(S) string in the three sharing-statement text fields. Report overlap, repeat with WWW and DOI syntax, and separate industry versus other sponsors, posted results versus no posted results. Do not visit the links, contact anyone or output identifiers or text. Strict hits are syntax only. No test of whether a request can be submitted, is approved or leads to data. This exploratory follow-up is informed by previously known counts and has no registration.

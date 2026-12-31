@@ -1,0 +1,112 @@
+unmodified
+numpy 2.3.5 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy TypeError 'numpy.bool' object cannot be interpreted as an integer
+mixed TypeError 'numpy.bool' object cannot be interpreted as an integer
+exit 1
+patched
+numpy 2.3.5 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.4.6 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy TypeError 'numpy.bool' object cannot be interpreted as an integer
+mixed TypeError 'numpy.bool' object cannot be interpreted as an integer
+exit 1
+patched
+numpy 2.4.6 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.5.5 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy TypeError 'numpy.bool' object cannot be interpreted as an integer
+mixed TypeError 'numpy.bool' object cannot be interpreted as an integer
+exit 1
+patched
+numpy 2.5.5 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.6.0 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy TypeError 'numpy.bool' object cannot be interpreted as an integer
+mixed TypeError 'numpy.bool' object cannot be interpreted as an integer
+exit 1
+patched
+numpy 2.6.0 pandas 2.2.3 torch 2.7.1+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.3.5 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+patched
+numpy 2.3.5 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.4.6 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+patched
+numpy 2.4.6 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.5.5 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+patched
+numpy 2.5.5 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+unmodified
+numpy 2.6.0 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0
+patched
+numpy 2.6.0 pandas 2.2.3 torch 2.16.0+cpu
+no_flag passed warnings 0
+built_in passed warnings 0
+numpy passed warnings 0
+mixed passed warnings 0
+exit 0

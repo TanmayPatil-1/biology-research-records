@@ -1,0 +1,7 @@
+# Additions before fitting the sensitivity model
+
+31 December 2026, 07:28 UTC. The [internal plan](PLAN.md) precedes the questionnaire linkage. The codebooks and rating frequencies in the demographic exam frame have since been inspected. All 2,846 eligible respondents have one of the six usable ratings. The broad categories agree across the codebooks. The 2017–18 wording includes more types of listening devices. The original audiometry results were already known.
+
+1. Primary analysis uses ages 70–79 and 80+ with each cycle's own weights. For direct age standardization use 70–74, 75–79 and 80+ as in the preceding bounds, with the same minimum support of 30 classified people even in these smaller groups. Also fit these three bands without standardization to show how much of the change reflects finer stratification.
+2. Add a stricter assumption check that leaves all participants with no audiometry component completely unrestricted. For the remaining unresolved participants, use the same common cap around classified proportions. The held-out partial exams cannot assess transport to people without testing.
+3. Evaluate the withheld classifiable partial exams in the primary two age bands, for both models, with the original survey weights. Report the smallest bound on departures needed to accommodate the observed aggregate there. These are study-specific diagnostics. Neither a small residual nor a large tipping threshold can validate an assumption for unknown outcomes.

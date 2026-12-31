@@ -1,0 +1,14 @@
+test_do_not_trim_blank_lines_or_silent_spaces (test_indexes.IndexTests.test_do_not_trim_blank_lines_or_silent_spaces) ... ok
+test_extension_decoys_are_not_header_keys (test_indexes.IndexTests.test_extension_decoys_are_not_header_keys) ... ok
+test_indexed_subset_can_omit_component_headers (test_indexes.IndexTests.test_indexed_subset_can_omit_component_headers) ... ok
+test_nested_and_flat_path_can_refer_to_same_record (test_indexes.IndexTests.test_nested_and_flat_path_can_refer_to_same_record) ... ok
+test_nested_duplicate_basenames_are_distinct (test_indexes.IndexTests.test_nested_duplicate_basenames_are_distinct) ... ok
+test_no_wfdb_headers_means_out_of_scope (test_indexes.IndexTests.test_no_wfdb_headers_means_out_of_scope) ... ok
+test_order_specific_shuffle_demo (test_indexes.IndexTests.test_order_specific_shuffle_demo) ... ok
+test_relative_prefix_is_a_spelling_finding (test_indexes.IndexTests.test_relative_prefix_is_a_spelling_finding) ... ok
+test_unreachable_child_is_not_a_missing_header (test_indexes.IndexTests.test_unreachable_child_is_not_a_missing_header) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.019s
+
+OK

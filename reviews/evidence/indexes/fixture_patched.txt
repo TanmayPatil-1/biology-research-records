@@ -1,0 +1,9 @@
+wfdb 7.2.0 physionet 0.11.0 local patch
+case wfdb-check physionet-preflight index-check list-rows header-reads selected-files backend
+valid 0 pass ok 1 1 2 planned
+duplicate 0 pass repeats 2 1 2 planned
+prefix 0 pass dot_names 1 1 2 planned
+wrong-folder 0 pass no_header 1 - - not-attempted
+missing-synthetic-signal 1 error ok - - - not-attempted
+nested-v2-two-basename-matches-and-two-segment-master 0 - ok 3 5 9 planned
+No outside requests or transfers. Entries and synthetic files were temporary.

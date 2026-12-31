@@ -1,0 +1,37 @@
+diff --git a/ecgbench/dataset.py b/ecgbench/dataset.py
+--- a/ecgbench/dataset.py
++++ b/ecgbench/dataset.py
+@@ -1537,6 +1537,10 @@
+ 
+         if all(isinstance(v, dict) for v in values):
+             non_collatable[key] = values
++        elif all(isinstance(v, (bool, np.bool_)) for v in values):
++            # Original fold tables can yield NumPy booleans for is_valid.
++            # Some torch versions cannot collate a list of these scalars.
++            collatable[key] = [bool(v) for v in values]
+         elif all(isinstance(v, (str, type(None))) for v in values):
+             non_collatable[key] = values
+         else:
+diff --git a/tests/test_dataset.py b/tests/test_dataset.py
+--- a/tests/test_dataset.py
++++ b/tests/test_dataset.py
+@@ -16,6 +16,19 @@
+ 
+         result = ecg_collate_fn([])
+         assert result == {}
++
++    @pytest.mark.parametrize(
++        "flags", [(np.bool_(True), np.bool_(False)), (np.bool_(True), False), (True, False)]
++    )
++    def test_collate_boolean_metadata(self, flags):
++        from ecgbench.dataset import ecg_collate_fn
++
++        batch = [{"signal": torch.zeros(2, 3), "is_valid": value} for value in flags]
++        result = ecg_collate_fn(batch)
++
++        assert result["is_valid"].dtype == torch.bool
++        assert result["is_valid"].tolist() == [True, False]
++        assert result["signal"].shape == (2, 2, 3)
+ 
+     def test_collate_mixed_types(self):
+         from ecgbench.dataset import ecg_collate_fn

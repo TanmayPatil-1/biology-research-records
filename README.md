@@ -2,6 +2,8 @@
 
 Version v0.111.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
+> **Review branch** · [Hearing-loss reanalysis and five record checks](reviews/evidence/README.md). The numbered release on the default branch is unchanged. All additions here are exploratory and AI-assisted.
+
 ## Plain-language summary
 
 163 records — 162 analyses and one synthesis of
@@ -2490,7 +2492,7 @@ No structured allocation, model, masking, or purpose value encodes cluster-rando
 
 ### nhanes-audiometry-age-band-flip — Preliminary
 
-[nhanes-audiometry-age-band-flip](nhanes-audiometry-age-band-flip/) — *Preliminary.* Preliminary, AI-assisted, not peer reviewed: Mo et al. (2024) pooled 19.1% hearing-loss headline (n=15,498) mixes five NHANES cycles examining ages 20-69 (14.2-15.6%) with three examining ages 70+ (64.5-79.9%); no cycle examined all adults 20+, so 19.1% is a disjoint-band mixture, not an adult prevalence, and pooled severity/subgroup increases do not estimate change in a fixed adult population. Mo disclosed the alternating bands; band-restricted cells are quotable (20-69: 15.6% to 14.9% crude endpoints, no clear change established; 70+: 79.9% to 64.5% across the 2017 instrument change). Sensitivity illustration only, not a corrected prevalence; no correction/critique found in sources searched 2026-12-30.
+[nhanes-audiometry-age-band-flip](nhanes-audiometry-age-band-flip/) — *Preliminary.* The pooled 19.1% in Mo et al. (2024) reproduces for the tested mix of ages and years. Alternating age coverage limits its interpretation. [A separate public-file review](reviews/evidence/README.md) checks how requiring numeric readings outside the outcome changes prevalence and severity estimates at age 70 and older. Independent human review is pending.
 
 <a id="gwas-catalog-plural-parameter-consumer-receipt"></a>
 

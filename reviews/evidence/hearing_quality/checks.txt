@@ -1,0 +1,9 @@
+Python 3.12.14
+PASS eligibility nesting, 1 kHz exclusions and outside-PTA code-666 accounting.
+PASS direct age standardization and paired variance from all 12 age covariance matrices.
+PASS all 60 cross-cycle paired contrasts and variances.
+PASS Wang et al. 2026 eligibility counts for the separate G, I, P comparison.
+PASS 2017–18 strict case counts and code distribution.
+PASS second raw implementation of all six strict estimates, exclusions and paired SEs.
+PASS source refresh reproduced all seven CSVs byte for byte.
+PASS the first reconstruction package remains unchanged.

@@ -1,0 +1,110 @@
+diff --git a/examples/load_brugada_huca.py b/examples/load_brugada_huca.py
+--- a/examples/load_brugada_huca.py
++++ b/examples/load_brugada_huca.py
+@@ -19,7 +19,9 @@
+    it into either other class would be clinically wrong, so ECGBench keeps it.
+ 
+ Labels come from the shipped metadata.csv, so `labels=True` works without
+-running the split pipeline first.
++running the split pipeline first. This example requires the exact reference
++metadata.csv. --version selects the fold table. It does not select a PhysioNet
++release. A different local label file may have other codes or field meanings.
+ 
+ Prerequisites:
+   - pip install ecgbench[torch]
+@@ -35,7 +37,10 @@
+ from torch.utils.data import DataLoader
+ 
+ from ecgbench import ECGDataset, ecg_collate_fn, load_config
++from ecgbench.download import resolve_data_path
+ from ecgbench.labels import LabelSourceMissingError
++from ecgbench.manifest import file_digest
++from ecgbench.metadata.snapshot import SNAPSHOTS_DIR, load_snapshot
+ from ecgbench.splitting.strategies.brugada_huca import BRUGADA_CLASSES
+ 
+ 
+@@ -49,6 +54,20 @@
+     args = parser.parse_args()
+ 
+     config = load_config("brugada_huca")
++    root = resolve_data_path(args.data_path, config)
++    source = root / "metadata.csv"
++    snapshot = load_snapshot(SNAPSHOTS_DIR / "brugada_huca.json")
++    if not source.is_file():
++        parser.error(f"Missing {source.name} in the dataset root")
++    if (
++        snapshot["dataset_version"] != config.version
++        or file_digest(source) != snapshot["inputs"][source.name]
++    ):
++        parser.error(
++            f"This example requires the exact Brugada-HUCA {config.version} metadata.csv. "
++            "Check the local release and file formatting. --version selects the fold table."
++        )
++
+     print(f"Dataset:  {config.name} v{config.version}")
+     print(f"Split:    {args.split} ({args.version}) @ {config.default_sampling_rate} Hz")
+     print(f"Leads:    {config.lead_names}")
+@@ -63,7 +82,7 @@
+             "brugada_huca",
+             split=args.split,
+             version=args.version,
+-            data_path=args.data_path,
++            data_path=root,
+             metadata_source=args.metadata_source,
+             labels=True,
+         )
+diff --git a/tests/test_brugada_example.py b/tests/test_brugada_example.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_brugada_example.py
+@@ -0,0 +1,50 @@
++"""The v1 example must check the local label bytes before describing them."""
++
++import hashlib
++import runpy
++import sys
++from pathlib import Path
++
++import pytest
++
++import ecgbench
++from ecgbench.metadata import snapshot
++
++
++@pytest.mark.parametrize("profile", ["clean", "original"])
++@pytest.mark.parametrize("content", [None, b"changed", b"reference\r\n", b"reference\n"])
++def test_example_verifies_labels_before_loading(profile, content, tmp_path, monkeypatch, capsys):
++    pytest.importorskip("torch")
++    from ecgbench.labels import LabelSourceMissingError
++
++    path = Path(__file__).resolve().parents[1] / "examples" / "load_brugada_huca.py"
++    if content is not None:
++        (tmp_path / "metadata.csv").write_bytes(content)
++    reference = b"reference\n"
++    config = ecgbench.load_config("brugada_huca")
++    spec = {
++        "dataset_version": config.version,
++        "inputs": {"metadata.csv": hashlib.sha256(reference).hexdigest()},
++    }
++    monkeypatch.setattr(snapshot, "load_snapshot", lambda path: spec)
++    loaded = []
++
++    def stop_at_loader(dataset, **kwargs):
++        loaded.append(kwargs["version"])
++        raise LabelSourceMissingError("stop at loader")
++
++    monkeypatch.setattr(ecgbench, "ECGDataset", stop_at_loader)
++    monkeypatch.setattr(
++        sys, "argv", [str(path), "--data-path", str(tmp_path), "--version", profile]
++    )
++    if content == reference:
++        runpy.run_path(str(path), run_name="__main__")
++        assert loaded == [profile]
++    else:
++        with pytest.raises(SystemExit) as error:
++            runpy.run_path(str(path), run_name="__main__")
++        assert error.value.code == 2
++        printed = capsys.readouterr()
++        assert "metadata.csv" in printed.err
++        assert "Dataset:" not in printed.out
++        assert not loaded

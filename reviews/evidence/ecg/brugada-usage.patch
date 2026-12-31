@@ -1,0 +1,52 @@
+diff --git a/docs/_datasets/brugada-huca.md b/docs/_datasets/brugada-huca.md
+--- a/docs/_datasets/brugada-huca.md
++++ b/docs/_datasets/brugada-huca.md
+@@ -45,9 +45,16 @@
+       prevalence, and the 19% positive rate reflects referral practice at one
+       tertiary hospital.
+ 
+-      Because each subject contributes exactly one record, there is no
+-      within-patient leakage to guard against, so folds are stratified but not
+-      grouped.
++      **Identical signals can cross folds.** The 363 distinct signal paths
++      in both v1 fold tables have 359 unique `.dat` digests in the release's
++      `SHA256SUMS.txt`. Four pairs span folds 2/3, 2/6, 5/6 and 5/10. The
++      last pair puts one of 36 default test signals in training as well.
++      Matching bytes alone cannot establish patient identity or a score effect.
++
++      Preserve the published split for replication. For a separate sensitivity
++      analysis, exclude matching training copies while keeping validation and
++      test fixed. Recompute the indices for each rotation. If validation and
++      test share a signal, removing training copies cannot separate them.
+ 
+   - type: table
+     title: "Clinical labels"
+@@ -149,6 +156,28 @@
+       # a modelling choice, not something the dataset states:
+       (ds.labels_df["brugada"] == 1).mean()    # 0.192 over the train split
+ 
++  - type: code
++    title: "Optional training sensitivity analysis"
++    language: python
++    body: |
++      from pathlib import Path
++
++      from torch.utils.data import Subset
++
++      from ecgbench import ECGDataset
++      from ecgbench.splitting.strategies.brugada_huca import signal_disjoint_train_indices
++
++      root = Path("/path/to/brugada-huca/1.0.0/")
++      train, val, test = [
++          ECGDataset("brugada_huca", split=s, data_path=root)
++          for s in ("train", "val", "test")
++      ]
++      keep = signal_disjoint_train_indices(
++          train.metadata_df, val.metadata_df, test.metadata_df, root / "SHA256SUMS.txt"
++      )
++      train_sensitivity = Subset(train, keep)
++      len(train), len(train_sensitivity), len(val), len(test)  # 291, 290, 36, 36
++
+   - type: links
+     title: "References"
+     items:

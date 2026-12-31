@@ -1,0 +1,8 @@
+PASS source hashes, age reference, MEC denominator and masked outcome checks.
+PASS local and fresh CDC/SEER aggregate files agree byte for byte.
+PASS 24 sets of point bounds, 24 change intervals and 9 status groups.
+PASS offline replay matches all four output tables.
+PASS three cycle totals, status shares, quality and numeric exclusions.
+PASS all 72 cycle intervals by eight binary age assignments each.
+PASS all 72 change intervals by 64 corner assignments per comparison.
+PASS both necessary reversal inequalities at the continuous boundary.

@@ -1,0 +1,47 @@
+fda_number,brand,ingredients,approval,forms,newsletter_action,first_issue,lag_months,action_count,active_rows,nf_indicator,earliest_active_pps,days_to_active_row_add,active_vs_issue,earliest_any_pps,any_vs_issue,formulary_rows,restriction,changes_rows
+1,Datroway,datopotamab deruxtecan-dlnk,2025-01-17,injection,Not Added,2026-05,16,1,1,N,2025-01-30,13,earlier month,2025-01-30,earlier month,,,0
+2,Grafapex,treosulfan,2025-01-21,injection,Not Added,2026-06,17,1,2,N,2025-02-13,23,earlier month,2025-02-13,earlier month,,,0
+3,Journavx,suzetrigine,2025-01-30,tablet,Not Added,2025-05,4,1,1,N,2025-02-13,14,earlier month,2025-02-13,earlier month,,,0
+4,Gomekli,mirdametinib,2025-02-11,capsule|suspension tablet,No decision in archive,,,0,3,N,2025-02-27,16,,2025-02-27,,,,0
+5,Romvimza,vimseltinib,2025-02-14,capsule,Not Added,2026-06,16,1,3,N,2025-02-27,13,earlier month,2025-02-27,earlier month,,,0
+6,Blujepa,gepotidacin,2025-03-25,tablet,Not Added,2026-05,14,1,1,N,2025-09-30,189,earlier month,2025-09-30,earlier month,,,0
+7,Qfitlia,fitusiran,2025-03-28,injection,No decision in archive,,,0,2,N,2025-04-10,13,,2025-04-10,,,,0
+8,Vanrafia,atrasentan,2025-04-02,tablet,Not Added,2025-11,7,1,1,N,2025-04-17,15,earlier month,2025-04-17,earlier month,,,0
+9,penpulimab-kcqx,penpulimab-kcqx,2025-04-23,injection,No decision in archive,,,0,0,,,,,,,,,0
+10,Imaavy,nipocalimab-aahu,2025-04-29,injection,Not Added,2026-01,9,1,1,N,2025-05-08,9,earlier month,2025-05-08,earlier month,,,0
+11,Avmapki Fakzynja Co-Pack,avutometinib and defactinib,2025-05-08,co-pack,Added with prior authorization,2026-07,14,1,1,Y,2026-06-03,391,earlier month,2026-06-03,earlier month,186,PA-F,0
+12,Emrelis,telisotuzumab vedotin-tllv,2025-05-14,injection,Not Added,2025-11,6,1,2,N,2025-05-29,15,earlier month,2025-05-29,earlier month,,,0
+13,Tryptyr,acoltremon,2025-05-28,eye drops,Not Added,2025-08,3,1,1,N,2025-07-03,36,earlier month,2025-07-03,earlier month,,,0
+14,Enflonsia,clesrovimab-cfor,2025-06-09,injection,No decision in archive,,,0,1,N,2025-06-20,11,,2025-06-20,,,,0
+15,Ibtrozi,taletrectinib,2025-06-11,capsule,Added with prior authorization,2026-08,14,1,1,Y,2025-06-26,15,earlier month,2025-06-26,earlier month,1801,PA-F,0
+16,Andembry,garadacimab-gxii,2025-06-16,injection,Not Added,2026-08,14,1,1,N,2025-07-03,17,earlier month,2025-07-03,earlier month,,,0
+17,Lynozyfic,linvoseltamab-gcpt,2025-07-02,injection,Not Added,2026-07,12,1,2,N,2025-07-17,15,earlier month,2025-07-17,earlier month,,,0
+18,Zegfrovy,sunvozertinib,2025-07-02,tablet,No decision in archive,,,0,0,,,,,,,,,0
+19,Ekterly,sebetralstat,2025-07-03,tablet,No decision in archive,,,0,1,N,2025-07-17,14,,2025-07-17,,,,0
+20,Anzupgo,delgocitinib,2025-07-23,cream,Not Added,2025-12,5,1,1,N,2025-08-07,15,earlier month,2025-08-07,earlier month,,,0
+21,Sephience,sepiapterin,2025-07-28,oral powder,No decision in archive,,,0,2,N,2025-08-07,10,,2025-08-07,,,,0
+22,Vizz,aceclidine,2025-07-31,eye drops,Not Added,2025-10,3,1,1,N,2026-08-10,375,later month,2025-08-14,earlier month,,,0
+23,Modeyso,dordaviprone,2025-08-06,capsule,No decision in archive,,,0,1,N,2025-08-21,15,,2025-08-21,,,,0
+24,Hernexeos,zongertinib,2025-08-08,tablet,No decision in archive,,,0,1,N,2025-08-21,13,,2025-08-21,,,,0
+25,Brinsupri,brensocatib,2025-08-12,tablet,Not Added,2025-12,4,1,2,N,2025-08-21,9,earlier month,2025-08-21,earlier month,,,0
+26,Dawnzera,donidalorsen,2025-08-21,injection,Not Added,2026-08,12,1,1,N,2025-10-01,41,earlier month,2025-10-01,earlier month,,,0
+27,Wayrilz,rilzabrutinib,2025-08-29,tablet,No decision in archive,,,0,1,N,2025-10-01,33,,2025-10-01,,,,0
+28,Keytruda Qlex,pembrolizumab and berahyaluronidase alfa-pmph,2025-09-19,injection,Added with prior authorization,2026-05,8,1,1,Y,2025-10-02,13,earlier month,2025-10-02,earlier month,1463,PA-F,0
+29,Forzinity,elamipretide,2025-09-19,injection,No decision in archive,,,0,1,N,2025-10-09,20,,2025-10-09,,,,0
+30,Inluriyo,imlunestrant,2025-09-25,tablet,Added with prior authorization,2026-08,11,1,1,Y,2025-10-09,14,earlier month,2025-10-09,earlier month,1030,PA-F,0
+31,Palsonify,paltusotine,2025-09-25,tablet,Not Added,2026-07,10,1,2,N,2025-10-09,14,earlier month,2025-10-09,earlier month,,,0
+32,Rhapsido,remibrutinib,2025-09-30,tablet,Not Added,2026-01,4,1,1,N,2025-10-09,9,earlier month,2025-10-09,earlier month,,,0
+33,Jascayd,nerandomilast,2025-10-07,tablet,Not Added,2026-04,6,1,2,N,2025-10-16,9,earlier month,2025-10-16,earlier month,,,0
+34,Lynkuet,elinzanetant,2025-10-24,capsule,Not Added,2026-09,11,1,1,N,2025-11-06,13,earlier month,2025-11-06,earlier month,,,0
+35,Kygevvi,doxecitine and doxribtimine,2025-11-03,oral preparation for solution,No decision in archive,,,0,1,N,2026-08-11,281,,2026-08-11,,,,0
+36,Komzifti,ziftomenib,2025-11-13,capsule,No decision in archive,,,0,1,N,2025-11-28,15,,2025-11-28,,,,0
+37,Redemplo,plozasiran,2025-11-18,injection,Not Added,2026-03,4,1,1,N,2025-11-28,10,earlier month,2025-11-28,earlier month,,,0
+38,Hyrnuo,sevabertinib,2025-11-19,tablet,No decision in archive,,,0,1,N,2025-12-11,22,,2025-12-11,,,,0
+39,Voyxact,sibeprenlimab-szsi,2025-11-25,injection,Not Added,2026-10,11,1,1,N,2025-12-11,16,earlier month,2025-12-11,earlier month,,,0
+40,Lerochol,lerodalcibep-liga,2025-12-12,injection,Not Added,2026-05,5,1,1,N,2026-03-26,104,earlier month,2026-03-26,earlier month,,,0
+41,Nuzolvence,zoliflodacin,2025-12-12,oral preparation for suspension,No decision in archive,,,0,1,N,2026-09-10,272,,2026-09-10,,,,0
+42,Cardamyst,etripamil,2025-12-12,nasal spray,No decision in archive,,,0,1,N,2026-01-06,25,,2026-01-06,,,,0
+43,Exdensur,depemokimab-ulaa,2025-12-16,injection,Not Added,2026-08,8,1,1,N,2026-01-02,17,earlier month,2026-01-02,earlier month,,,0
+44,Myqorzo,aficamten,2025-12-19,tablet,No decision in archive,,,0,4,N,2026-01-22,34,,2026-01-22,,,,0
+45,Yartemlea,narsoplimab-wuug,2025-12-23,injection,No decision in archive,,,0,1,N,2026-01-22,30,,2026-01-22,,,,0
+46,Nereus,tradipitant,2025-12-30,capsule,Not Added,2026-07,7,1,1,N,2026-04-16,107,earlier month,2026-04-16,earlier month,,,0

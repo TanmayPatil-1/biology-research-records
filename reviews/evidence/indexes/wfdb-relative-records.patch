@@ -1,0 +1,95 @@
+diff --git a/src/wfdb/io/record.py b/src/wfdb/io/record.py
+--- a/src/wfdb/io/record.py
++++ b/src/wfdb/io/record.py
+@@ -7004,6 +7004,16 @@
+     return all_files
+ 
+ 
++def _download_record_name(name):
++    """Use checksum-list spelling for relative record names such as ./sub/a."""
++    # Remove only current-directory components. Leave other path forms
++    # untouched for the usual validation by the downloader.
++    parts = name.split("/")
++    if "." in parts and parts[-1] != "." and not any(p in ("", "..") for p in parts):
++        return "/".join(p for p in parts if p != ".")
++    return name
++
++
+ def download_records(
+     database: str,
+     destination: str | os.PathLike[str],
+@@ -7035,7 +7045,9 @@
+     records : sequence of str or str, optional
+         Record names to download. A string names one record; ``"all"``
+         selects all names in ``RECORDS``. Folder names ending in ``/`` are
+-        expanded recursively. Defaults to ``"all"``.
++        expanded recursively. Current-directory components in record names
++        (for example, ``./sub/a``) are omitted before selecting files.
++        Defaults to ``"all"``.
+     annotators : sequence of str, str, or None, optional
+         Annotation extensions to download. None (the default) skips
+         annotations; ``"all"`` selects every extension in ``ANNOTATORS``.
+@@ -7094,7 +7106,7 @@
+     selected_files = _download_database(
+         database,
+         os.fspath(destination),
+-        list(dict.fromkeys(expanded_records)),
++        list(dict.fromkeys(_download_record_name(name) for name in expanded_records)),
+         annotators,
+         keep_subdirs,
+         overwrite,
+diff --git a/tests/test_physionet_uri.py b/tests/test_physionet_uri.py
+--- a/tests/test_physionet_uri.py
++++ b/tests/test_physionet_uri.py
+@@ -596,6 +596,42 @@
+     ]
+ 
+ 
++@pytest.mark.parametrize("keep_subdirs", [True, False])
++def test_download_records_relative_names(
++    demo_database, physionet_cache, tmp_path, keep_subdirs
++):
++    """Keep the index literal, but request the paths used in the checksum list."""
++    project = physionet_cache / "physionet.org" / "demo" / "1.0"
++    (project / "RECORDS").write_text("./sub/200\n")
++    assert wfdb.list_records("demo", version="1.0") == ["./sub/200"]
++    out = tmp_path / "out"
++    saved = wfdb.download_records(
++        "demo", out, version="1.0", annotators="atr", keep_subdirs=keep_subdirs
++    )
++    [(args, kwargs)] = demo_database
++    assert args == ("demo", "1.0")
++    expected = {
++        f"sub/200.{ext}": f"sub/200.{ext}" if keep_subdirs else f"200.{ext}"
++        for ext in ("hea", "dat", "atr")
++    }
++    assert kwargs["files"] == expected
++    assert saved == [out / path for path in expected.values()]
++
++
++def test_download_records_relative_names_in_child_folder(
++    demo_database, physionet_cache, tmp_path
++):
++    """Aliases in a child index refer to one record, even after expansion."""
++    project = physionet_cache / "physionet.org" / "demo" / "1.0"
++    (project / "sub" / "RECORDS").write_text("./200\n200\n")
++    out = tmp_path / "out"
++    saved = wfdb.download_records("demo", out, version="1.0", records=["sub/"])
++    [(_, kwargs)] = demo_database
++    paths = ["sub/200.hea", "sub/200.dat"]
++    assert kwargs["files"] == {p: p for p in paths}
++    assert saved == [out / path for path in paths]
++
++
+ def test_list_records_reads_sibling_folders_in_order(demo_database, physionet_cache):
+     """Concurrent folder reads preserve the order of the parent listing."""
+     project = physionet_cache / "physionet.org" / "demo" / "1.0"
+diff --git a/changelog.d/relative-record-names.rst b/changelog.d/relative-record-names.rst
+new file mode 100644
+--- /dev/null
++++ b/changelog.d/relative-record-names.rst
+@@ -0,0 +1,4 @@
++**Download records listed with a current-directory prefix**
++  ``download_records`` now matches relative names such as ``./sub/a`` to
++  ``sub/a`` in the project checksum list. ``list_records`` still reports
++  the names from the index.

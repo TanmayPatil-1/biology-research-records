@@ -1,0 +1,11 @@
+wfdb 7.2.0 physionet 0.11.0 local patch
+cded/1.0.1 157 rows verified against the pinned RECORDS
+  Listed first HTTP 200 / SingleSegmentHeader
+  Canonical first HTTP 200 / SingleSegmentHeader
+  Listed first keep_subdirs True planned (1 header, 1 backend)
+  Canonical first keep_subdirs True planned (1 header, 1 backend)
+  Listed first keep_subdirs False planned (1 header, 1 backend)
+  Canonical first keep_subdirs False planned (1 header, 1 backend)
+  Backend only, 157 header paths, as listed ValueError
+  Backend only, 157 header paths, canonical planned
+No backend transfers. No signals or annotations requested.
