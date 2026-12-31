@@ -1,0 +1,4 @@
+trait,record_type,plural_ignored_count,singular_count,missing_count,missing_percent_of_singular,locus_flip_at_defaults
+asthma,associations,3236,4150,914,22.0,no
+breast cancer,associations,719,3141,2422,77.1,yes
+asthma,studies,305,372,67,18.0,not_applicable
