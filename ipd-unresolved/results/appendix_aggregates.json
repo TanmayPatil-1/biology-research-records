@@ -1,0 +1,627 @@
+[
+  {
+    "label": "completed_le2020",
+    "query": "AREA[IPDSharing]YES AND AREA[OverallStatus]COMPLETED AND AREA[CompletionDate]RANGE[MIN,2020-12-31]",
+    "totalCount": 9867,
+    "pages": 10,
+    "fetched": 9867,
+    "unique_nct": 9867,
+    "cells": {
+      "accessCriteria": {
+        "n": 3691,
+        "pct_of_fetched": 37.41
+      },
+      "all3_desc_time_access": {
+        "n": 3480,
+        "pct_of_fetched": 35.27
+      },
+      "avail_and_url": {
+        "n": 240,
+        "pct_of_fetched": 2.43
+      },
+      "avail_any": {
+        "n": 1451,
+        "pct_of_fetched": 14.71
+      },
+      "avail_any_entry_url": {
+        "n": 1451,
+        "pct_of_fetched": 14.71
+      },
+      "avail_dataset": {
+        "n": 1290,
+        "pct_of_fetched": 13.07
+      },
+      "avail_no_url": {
+        "n": 1211,
+        "pct_of_fetched": 12.27
+      },
+      "avail_or_url": {
+        "n": 3935,
+        "pct_of_fetched": 39.88
+      },
+      "description": {
+        "n": 8532,
+        "pct_of_fetched": 86.47
+      },
+      "hasResults": {
+        "n": 4292,
+        "pct_of_fetched": 43.5
+      },
+      "hasResults_and_avail": {
+        "n": 781,
+        "pct_of_fetched": 7.92
+      },
+      "hasResults_and_neither": {
+        "n": 1732,
+        "pct_of_fetched": 17.55
+      },
+      "infoTypes_empty_or_absent": {
+        "n": 5791,
+        "pct_of_fetched": 58.69
+      },
+      "infoTypes_nonempty": {
+        "n": 4076,
+        "pct_of_fetched": 41.31
+      },
+      "interventional": {
+        "n": 8560,
+        "pct_of_fetched": 86.75
+      },
+      "ipd_module_present": {
+        "n": 9867,
+        "pct_of_fetched": 100.0
+      },
+      "ipd_url": {
+        "n": 2724,
+        "pct_of_fetched": 27.61
+      },
+      "ipd_value_YES": {
+        "n": 9867,
+        "pct_of_fetched": 100.0
+      },
+      "neither_avail_nor_url": {
+        "n": 5932,
+        "pct_of_fetched": 60.12
+      },
+      "neither_avail_url_info": {
+        "n": 3519,
+        "pct_of_fetched": 35.66
+      },
+      "neither_dataset_nor_url": {
+        "n": 5972,
+        "pct_of_fetched": 60.52
+      },
+      "noResults": {
+        "n": 5575,
+        "pct_of_fetched": 56.5
+      },
+      "noResults_and_avail": {
+        "n": 670,
+        "pct_of_fetched": 6.79
+      },
+      "noResults_and_neither": {
+        "n": 4200,
+        "pct_of_fetched": 42.57
+      },
+      "ref_avail_key_present": {
+        "n": 1451,
+        "pct_of_fetched": 14.71
+      },
+      "ref_module_absent": {
+        "n": 2913,
+        "pct_of_fetched": 29.52
+      },
+      "ref_module_empty": {
+        "n": 5503,
+        "pct_of_fetched": 55.77
+      },
+      "timeFrame": {
+        "n": 3948,
+        "pct_of_fetched": 40.01
+      },
+      "url_no_avail": {
+        "n": 2484,
+        "pct_of_fetched": 25.17
+      }
+    },
+    "avail_type_study_counts": {
+      "Individual Participant Data Set": 1290,
+      "Study Protocol": 1241,
+      "Clinical Study Report": 1189,
+      "Informed Consent Form": 1188,
+      "Dataset Specification": 1186,
+      "Statistical Analysis Plan": 1151,
+      "Annotated Case Report Form": 873,
+      "CSR Synopsis": 97,
+      "study-level clinical trial data": 8,
+      "Study-level clinical trial data": 6,
+      "Study design, -schedule of events, -demographics, -adverse events, -interventions, -files": 3,
+      "CSR Synopsis Link": 3,
+      "Study summary, -design, -demographics, -files": 3,
+      "CSR Snyopsis": 2,
+      "Study summary, -design, -demographics, -lab tests, -study files": 2,
+      "Study summary, -design, -adverse event(s), -interventions, -medications, -demographics, -study files.": 2,
+      "CSR Synopsis Links": 2,
+      "Study summary, -design,-demographics, -mechanistic assays, -files et al.": 2,
+      "Study overview with synopsis, -navigator, -schedule of events, -data and reports, biospecimens and availability.": 1,
+      "Study summary, -design with synopsis, -adverse events, -assessment, -medications, -demographics, -lab tests, -files, et al.": 1,
+      "Scientific paper": 1,
+      "Study summary, -design, -adverse events, -demographics,-lab tests,-mechanistic assays, -study files": 1,
+      "Study summary, -design, -adverse events, -medications, -demographics, -lab tests, -mechanistic assays, et al.": 1,
+      "Study protocol synopsis; -schedule of assessments; data and reports; adverse event(s); -specimens availability; -manuscripts and abstracts": 1,
+      "Study protocol synopsis, -summary, -design, -adverse events, -medications,-demographics, - lab tests, -files": 1,
+      "Study Forms": 1,
+      "Pilot study": 1,
+      "Preprint": 1,
+      "Primary Outcome Ultrasound Images": 1,
+      "Study protocol synopsis, -navigator, abstracts and manuscripts, datasets et al.": 1,
+      "Study summary, -schematic, -detailed description, -download packages et al.": 1,
+      "Study design, -summary, -files, -interventions, participant schedule of events, -demographics, et al.": 1,
+      "Study protocol synopsis; -schedule of assessments; -data and reports; -specimens availability et al.": 1,
+      "Synopsis, Adverse Events, -Data and Reports, -Schedule of Assessments": 1,
+      "Study summary, - schedule of events, -download packages et al.": 1,
+      "Complete set of descriptive data and results": 1,
+      "Original articles w/data and reports; abstracts et al.": 1,
+      "Study summary,-design, demographics,mechanistic assays,-study files et al.": 1,
+      "Any information required can be provided": 1,
+      "Study protocol synopsis; -Study summary; -design; -adverse event; -Assessment; -Medications, -demographics; -study files": 1,
+      "Study synopsis, -schedule of events, -adverse events, et al.": 1,
+      "Manuscript and supplementary files": 1,
+      "Study summary, -design, -adverse event(s), -meds,-demographics, -lab tests, -mechanistic assays, - files": 1,
+      "Advice Ethical Committee": 1,
+      "National Thesis Center": 1,
+      "Study protocol summary and -schematic, -design, -demographics, -lab tests, -mechanistic assays, and -files": 1,
+      "Study details, -download packages, et al.": 1,
+      "Study protocol synopsis; datasets and figures from published NEJM 2016 article": 1,
+      "Clinical Review& Education": 1,
+      "Study summary and schematic, -design, adverse event(s), -interventions,-medications, -demographics, and -files.": 1,
+      "Overview, Date & Reports, Manuscripts et al.": 1,
+      "Study summary, -design, -adverse event(s), -demographics, -study files": 1,
+      "Human Subjects Review": 1,
+      "Official CRAFTftiugr logo": 1,
+      "Summary and comparison of mindfulness based programs": 1,
+      "Poster Abstracts": 1,
+      "Study overview with synopsis, -navigator, -schedule of assessments, data and reports, -manuscripts and abstracts et al.": 1,
+      "Study summary, -design with synopsis, -adverse events, -medications, -demographics, -lab tests, -files et al.": 1,
+      "PhD thesis": 1,
+      "All study files": 1,
+      "Questionnaire": 1,
+      "Complete Data Set": 1,
+      "Study protocol synopsis, -navigator, -schedule of events,-data &reports, -specimens et al.": 1,
+      "Study summary, -schematic, -design, medications,-demographics, - lab tests, -study files": 1,
+      "Study summary, -design, -demographics, -files.": 1,
+      "Study protocol synopsis, -navigator, -schedule of assessments, study schema, and manuscript(s) with overviews, data and reports, participant level data": 1,
+      "Study design, -summary, -files; participant demographics, et al.": 1,
+      "Study summary, -schematic, -design, -adverse event(s),-medications,-demographics, - lab tests, -study files": 1,
+      "Study overview & protocol synopsis, -navigator, -schedule of assessments, -data&reports, -specimens, etc.": 1,
+      "Protocol, Validation of Ethic Comitee, Informed consent form, D2 test of attention, Hangover severity scale, Randomization chart": 1,
+      "Study summary, -design, -assessments, -adverse events, -intervention(s), -study files et al.": 1,
+      "Article": 1,
+      "Protocol and Proposal of the Research Project": 1,
+      "CSR Snyposis Link": 1,
+      "outcome measure": 1,
+      "Study overview, -data and reports, -participant list, -manuscripts and abstracts, -availability of biospecimens.": 1,
+      "Study summary, -design, -adverse event(s), -summary of participant assessments, -interventions, -medications, -demographics, -lab tests, -mechanistic assays, -files et al.": 1,
+      "Epidemiological report": 1,
+      "Study summary, -design, -adverse event(s), -summary of participant assessments, -medications, -demographics, -lab tests, -mechanistic assays, -study files et al.": 1,
+      "Study summary, -design, -demographics, -study files": 1,
+      "program materials and tools": 1,
+      "Information on publicly available dataset": 1,
+      "Study summary, -design, -demographics, and -study files": 1,
+      "Study summary, -design (and protocol synopsis), adverse events, medications, demographics, lab tests, study files.": 1,
+      "Study overview and synopsis, -data and reports, -schedule of assessments, -participant flow diagram, -abstracts and manuscripts": 1
+    },
+    "infoType_study_counts": {
+      "STUDY_PROTOCOL": 3807,
+      "SAP": 2966,
+      "CSR": 2309,
+      "ICF": 2079,
+      "ANALYTIC_CODE": 757
+    },
+    "avail_entries_per_record": {
+      "0": 8416,
+      "1": 183,
+      "2": 22,
+      "3": 33,
+      "4": 27,
+      "5": 58,
+      "6": 292,
+      "7": 836
+    },
+    "sponsor": {
+      "OTHER": {
+        "n": 4885,
+        "avail_any": 107,
+        "neither_avail_nor_url": 4467
+      },
+      "OTHER_GOV": {
+        "n": 171,
+        "avail_any": 1,
+        "neither_avail_nor_url": 158
+      },
+      "INDUSTRY": {
+        "n": 4480,
+        "avail_any": 1295,
+        "neither_avail_nor_url": 1093
+      },
+      "NETWORK": {
+        "n": 45,
+        "avail_any": 1,
+        "neither_avail_nor_url": 40
+      },
+      "NIH": {
+        "n": 156,
+        "avail_any": 44,
+        "neither_avail_nor_url": 55
+      },
+      "FED": {
+        "n": 101,
+        "avail_any": 1,
+        "neither_avail_nor_url": 92
+      },
+      "UNKNOWN": {
+        "n": 15,
+        "avail_any": 0,
+        "neither_avail_nor_url": 15
+      },
+      "INDIV": {
+        "n": 14,
+        "avail_any": 2,
+        "neither_avail_nor_url": 12
+      }
+    },
+    "completion_year": {
+      "1918": {
+        "n": 1,
+        "avail_any": 0,
+        "neither_avail_nor_url": 1
+      },
+      "1993": {
+        "n": 1,
+        "avail_any": 0,
+        "neither_avail_nor_url": 1
+      },
+      "1994": {
+        "n": 1,
+        "avail_any": 0,
+        "neither_avail_nor_url": 0
+      },
+      "1995": {
+        "n": 1,
+        "avail_any": 0,
+        "neither_avail_nor_url": 1
+      },
+      "1998": {
+        "n": 2,
+        "avail_any": 0,
+        "neither_avail_nor_url": 2
+      },
+      "1999": {
+        "n": 1,
+        "avail_any": 1,
+        "neither_avail_nor_url": 0
+      },
+      "2000": {
+        "n": 5,
+        "avail_any": 2,
+        "neither_avail_nor_url": 2
+      },
+      "2001": {
+        "n": 10,
+        "avail_any": 4,
+        "neither_avail_nor_url": 4
+      },
+      "2002": {
+        "n": 5,
+        "avail_any": 4,
+        "neither_avail_nor_url": 1
+      },
+      "2003": {
+        "n": 23,
+        "avail_any": 19,
+        "neither_avail_nor_url": 2
+      },
+      "2004": {
+        "n": 38,
+        "avail_any": 36,
+        "neither_avail_nor_url": 2
+      },
+      "2005": {
+        "n": 84,
+        "avail_any": 58,
+        "neither_avail_nor_url": 17
+      },
+      "2006": {
+        "n": 111,
+        "avail_any": 98,
+        "neither_avail_nor_url": 6
+      },
+      "2007": {
+        "n": 180,
+        "avail_any": 132,
+        "neither_avail_nor_url": 30
+      },
+      "2008": {
+        "n": 259,
+        "avail_any": 138,
+        "neither_avail_nor_url": 69
+      },
+      "2009": {
+        "n": 283,
+        "avail_any": 153,
+        "neither_avail_nor_url": 82
+      },
+      "2010": {
+        "n": 300,
+        "avail_any": 166,
+        "neither_avail_nor_url": 72
+      },
+      "2011": {
+        "n": 267,
+        "avail_any": 139,
+        "neither_avail_nor_url": 60
+      },
+      "2012": {
+        "n": 283,
+        "avail_any": 107,
+        "neither_avail_nor_url": 101
+      },
+      "2013": {
+        "n": 321,
+        "avail_any": 118,
+        "neither_avail_nor_url": 103
+      },
+      "2014": {
+        "n": 401,
+        "avail_any": 97,
+        "neither_avail_nor_url": 188
+      },
+      "2015": {
+        "n": 637,
+        "avail_any": 65,
+        "neither_avail_nor_url": 405
+      },
+      "2016": {
+        "n": 874,
+        "avail_any": 21,
+        "neither_avail_nor_url": 643
+      },
+      "2017": {
+        "n": 1029,
+        "avail_any": 21,
+        "neither_avail_nor_url": 772
+      },
+      "2018": {
+        "n": 1243,
+        "avail_any": 20,
+        "neither_avail_nor_url": 888
+      },
+      "2019": {
+        "n": 1628,
+        "avail_any": 25,
+        "neither_avail_nor_url": 1178
+      },
+      "2020": {
+        "n": 1879,
+        "avail_any": 27,
+        "neither_avail_nor_url": 1302
+      }
+    }
+  },
+  {
+    "label": "completed_2021_2023",
+    "query": "AREA[IPDSharing]YES AND AREA[OverallStatus]COMPLETED AND AREA[CompletionDate]RANGE[2021-01-01,2023-12-31]",
+    "totalCount": 8049,
+    "pages": 9,
+    "fetched": 8049,
+    "unique_nct": 8049,
+    "cells": {
+      "accessCriteria": {
+        "n": 4969,
+        "pct_of_fetched": 61.73
+      },
+      "all3_desc_time_access": {
+        "n": 4688,
+        "pct_of_fetched": 58.24
+      },
+      "avail_and_url": {
+        "n": 68,
+        "pct_of_fetched": 0.84
+      },
+      "avail_any": {
+        "n": 107,
+        "pct_of_fetched": 1.33
+      },
+      "avail_any_entry_url": {
+        "n": 107,
+        "pct_of_fetched": 1.33
+      },
+      "avail_dataset": {
+        "n": 57,
+        "pct_of_fetched": 0.71
+      },
+      "avail_no_url": {
+        "n": 39,
+        "pct_of_fetched": 0.48
+      },
+      "avail_or_url": {
+        "n": 2305,
+        "pct_of_fetched": 28.64
+      },
+      "description": {
+        "n": 7300,
+        "pct_of_fetched": 90.69
+      },
+      "hasResults": {
+        "n": 2779,
+        "pct_of_fetched": 34.53
+      },
+      "hasResults_and_avail": {
+        "n": 31,
+        "pct_of_fetched": 0.39
+      },
+      "hasResults_and_neither": {
+        "n": 1487,
+        "pct_of_fetched": 18.47
+      },
+      "infoTypes_empty_or_absent": {
+        "n": 2450,
+        "pct_of_fetched": 30.44
+      },
+      "infoTypes_nonempty": {
+        "n": 5599,
+        "pct_of_fetched": 69.56
+      },
+      "interventional": {
+        "n": 6774,
+        "pct_of_fetched": 84.16
+      },
+      "ipd_module_present": {
+        "n": 8049,
+        "pct_of_fetched": 100.0
+      },
+      "ipd_url": {
+        "n": 2266,
+        "pct_of_fetched": 28.15
+      },
+      "ipd_value_YES": {
+        "n": 8049,
+        "pct_of_fetched": 100.0
+      },
+      "neither_avail_nor_url": {
+        "n": 5744,
+        "pct_of_fetched": 71.36
+      },
+      "neither_avail_url_info": {
+        "n": 1560,
+        "pct_of_fetched": 19.38
+      },
+      "neither_dataset_nor_url": {
+        "n": 5765,
+        "pct_of_fetched": 71.62
+      },
+      "noResults": {
+        "n": 5270,
+        "pct_of_fetched": 65.47
+      },
+      "noResults_and_avail": {
+        "n": 76,
+        "pct_of_fetched": 0.94
+      },
+      "noResults_and_neither": {
+        "n": 4257,
+        "pct_of_fetched": 52.89
+      },
+      "ref_avail_key_present": {
+        "n": 107,
+        "pct_of_fetched": 1.33
+      },
+      "ref_module_absent": {
+        "n": 2945,
+        "pct_of_fetched": 36.59
+      },
+      "ref_module_empty": {
+        "n": 4997,
+        "pct_of_fetched": 62.08
+      },
+      "timeFrame": {
+        "n": 5430,
+        "pct_of_fetched": 67.46
+      },
+      "url_no_avail": {
+        "n": 2198,
+        "pct_of_fetched": 27.31
+      }
+    },
+    "avail_type_study_counts": {
+      "Individual Participant Data Set": 57,
+      "Study Protocol": 45,
+      "Statistical Analysis Plan": 21,
+      "Informed Consent Form": 16,
+      "Clinical Study Report": 12,
+      "Analytic Code": 7,
+      "Study-level clinical trial data": 3,
+      "study-level clinical trial data": 3,
+      "Full Paper": 2,
+      "CSR Synopsis": 1,
+      "Review": 1,
+      "Health education concepts and strategies": 1,
+      "De-identified data set": 1,
+      "Trial Results Summary": 1,
+      "COVID Rapid Acceleration of Diagnostics (RADx) Data Hub": 1,
+      "NICE guidance \"Hypoglossal Nerve Stimulation\"": 1,
+      "Trial Website": 1,
+      "Arthritis Research & Therapy Publication": 1
+    },
+    "infoType_study_counts": {
+      "STUDY_PROTOCOL": 5161,
+      "SAP": 3868,
+      "ICF": 2735,
+      "CSR": 2370,
+      "ANALYTIC_CODE": 1191
+    },
+    "avail_entries_per_record": {
+      "0": 7942,
+      "1": 77,
+      "2": 12,
+      "3": 7,
+      "4": 3,
+      "5": 1,
+      "6": 7
+    },
+    "sponsor": {
+      "INDUSTRY": {
+        "n": 2453,
+        "avail_any": 6,
+        "neither_avail_nor_url": 732
+      },
+      "OTHER": {
+        "n": 5223,
+        "avail_any": 92,
+        "neither_avail_nor_url": 4692
+      },
+      "NIH": {
+        "n": 84,
+        "avail_any": 1,
+        "neither_avail_nor_url": 65
+      },
+      "FED": {
+        "n": 78,
+        "avail_any": 1,
+        "neither_avail_nor_url": 73
+      },
+      "OTHER_GOV": {
+        "n": 165,
+        "avail_any": 6,
+        "neither_avail_nor_url": 144
+      },
+      "INDIV": {
+        "n": 5,
+        "avail_any": 1,
+        "neither_avail_nor_url": 3
+      },
+      "NETWORK": {
+        "n": 41,
+        "avail_any": 0,
+        "neither_avail_nor_url": 35
+      }
+    },
+    "completion_year": {
+      "2021": {
+        "n": 2228,
+        "avail_any": 32,
+        "neither_avail_nor_url": 1550
+      },
+      "2022": {
+        "n": 2766,
+        "avail_any": 34,
+        "neither_avail_nor_url": 1986
+      },
+      "2023": {
+        "n": 3055,
+        "avail_any": 41,
+        "neither_avail_nor_url": 2208
+      }
+    }
+  }
+]

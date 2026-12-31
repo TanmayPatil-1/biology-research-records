@@ -1,5 +1,5 @@
 # CITATION.cff for Biology Research Records (16 Settled, 147 Preliminary).
-# Version v0.110.0, date-released 2026-12-30 (first released
+# Version v0.111.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -44,7 +44,7 @@ authors:
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.110.0"
+version: "v0.111.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records

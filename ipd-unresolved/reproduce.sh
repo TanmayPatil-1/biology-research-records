@@ -84,4 +84,28 @@ for label, o, n in checks:
     print(f"{label}: snapshot={o} rerun={n} "
           f"{'MATCH' if o == n else 'DRIFT (registry is live)'}")
 PY
+"$PYTHON" code/02_appendix_access_pointers.py \
+  > "$SCRATCH/appendix_aggregates_rerun.json" 2> "$SCRATCH/appendix_rerun.log"
+cat "$SCRATCH/appendix_rerun.log"
+python3 - "$SCRATCH" "$PKG" <<'PY'
+import json, pathlib, sys
+scratch, pkg = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+old = json.load(open(pkg / "results" / "appendix_aggregates.json"))
+new = json.load(open(scratch / "appendix_aggregates_rerun.json"))
+def era(cohort, lo, hi):
+    yrs = cohort["completion_year"]
+    n = sum(v["n"] for y, v in yrs.items() if lo <= int(y) <= hi)
+    av = sum(v["avail_any"] for y, v in yrs.items() if lo <= int(y) <= hi)
+    ne = sum(v["neither_avail_nor_url"] for y, v in yrs.items() if lo <= int(y) <= hi)
+    return (n, av, ne)
+checks = [
+    ("appendix <=2015 (n, avail, neither)", era(old[0], 1900, 2015), era(new[0], 1900, 2015)),
+    ("appendix 2016-2020 (n, avail, neither)", era(old[0], 2016, 2020), era(new[0], 2016, 2020)),
+    ("appendix 2021-2023 (n, avail, neither)", era(old[1], 2021, 2023), era(new[1], 2021, 2023)),
+    ("appendix pooled avail (artifact)", old[0]["cells"]["avail_any"]["n"], new[0]["cells"]["avail_any"]["n"]),
+    ("appendix INDUSTRY avail", old[0]["sponsor"]["INDUSTRY"]["avail_any"], new[0]["sponsor"]["INDUSTRY"]["avail_any"]),
+]
+for label, o, n in checks:
+    print(f"{label}: snapshot={o} rerun={n} {'MATCH' if o == n else 'DRIFT (registry is live)'}")
+PY
 echo "REPRODUCE_STATUS=FULL"
