@@ -1,0 +1,5 @@
+term,resource,exact_id,omitted,plural_true,singular_true,plural_false,singular_false,singular_lowercase,plural_lowercase,name_only
+asthma,associations,MONDO_0004979,3236,3236,4150,3236,3236,4150,3236,3236
+asthma,studies,MONDO_0004979,305,305,372,305,305,372,305,305
+breast cancer,associations,MONDO_0007254,719,719,3141,719,719,3141,719,719
+breast cancer,studies,MONDO_0007254,134,134,398,134,134,398,134,134

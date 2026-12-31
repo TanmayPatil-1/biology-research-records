@@ -1,0 +1,64 @@
+--- a/plugins/life-science-research/skills/locus-to-gene-mapper-skill/scripts/map_locus_to_gene.py
++++ b/plugins/life-science-research/skills/locus-to-gene-mapper-skill/scripts/map_locus_to_gene.py
+@@ -364,4 +364,25 @@
+ 
+ 
++def catalog_exact_id(trait: str) -> str | None:
++    """Return one exact Catalog label across all pages. Decline partial results."""
++    matches: set[str] = set()
++    for page in range(5):
++        params: dict[str, Any] = {"efo_trait": trait}
++        if page:
++            params["page"] = page
++        result = safe_get_json(f"{GWAS_BASE}/v2/efo-traits", params=params)
++        info = coerce_dict(result.get("page"))
++        if info.get("number") != page:
++            return None
++        rows = coerce_dict(result.get("_embedded")).get("efo_traits") or []
++        for row in coerce_list_of_dicts(rows):
++            label = str(row.get("efo_trait") or "").strip()
++            if label.casefold() == trait.strip().casefold() and row.get("efo_id"):
++                matches.add(str(row["efo_id"]))
++        if page + 1 >= int(info["totalPages"]):
++            return next(iter(matches)) if len(matches) == 1 else None
++    return None
++
++
+ def resolve_efo(trait_query: str, warnings: list[str], limitations: list[str]) -> dict[str, Any]:
+     if not trait_query:
+@@ -382,11 +403,19 @@
+         "rows": 25,
+         "exact": "false",
+-        "local": "true",
++        "local": "false",
+     }
+     try:
+         search_data = safe_get_json(f"{EFO_BASE}/search", params=params)
+         docs = (search_data.get("response") or {}).get("docs") or []
++        catalog_id = catalog_exact_id(trait_query)
++        docs = [
++            doc for doc in coerce_list_of_dicts(docs)
++            if catalog_id and doc.get("short_form") == catalog_id
++        ]
+         if not docs:
+-            warnings.append("No EFO hit found for trait_query; continuing with free-text only.")
++            warnings.append(
++                "No unique exact Catalog label confirmed in OLS. Using free text "
++                "only unless efo_id was provided."
++            )
+             return {
+                 "anchor_label": trait_query,
+@@ -401,5 +430,5 @@
+         iri = top.get("iri")
+         label = str(top.get("label") or trait_query)
+-        efo_id = top.get("obo_id")
++        efo_id = catalog_id
+         synonyms = as_string_list(top.get("synonym"))
+ 
+@@ -1552,4 +1581,6 @@
+     explicit_efo_id = str(input_json.get("efo_id") or "").strip() or None
+     efo_id = explicit_efo_id or efo_payload.get("efo_id")
++    if efo_id and re.fullmatch(r"[A-Za-z][A-Za-z0-9]*:[0-9]+", str(efo_id)):
++        efo_id = str(efo_id).replace(":", "_", 1)
+     show_child_traits = bool(input_json.get("show_child_traits", True))
+     max_anchor_associations = int(input_json.get("max_anchor_associations") or 1200)

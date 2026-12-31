@@ -1,0 +1,7 @@
+term,query,paginated,unique_ids,missing_from_singular,outside_singular,difference_from_plural,same_order_as_plural
+asthma,plural,3236,3236,920,6,0,1
+asthma,free_text,3236,3236,920,6,0,1
+asthma,singular,4150,4150,0,0,926,0
+breast cancer,plural,719,719,2422,0,0,1
+breast cancer,free_text,719,719,2422,0,0,1
+breast cancer,singular,3141,3141,0,0,2422,0

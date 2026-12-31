@@ -1,0 +1,17 @@
+url,bytes,sha256
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO%3A0010638&show_child_traits=True&size=200&page=0,206,90f294ae6dfa3e076819183a404e62aa71168ee5b000270f295cc6f91d02edb9
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO%3A0010638&show_child_trait=True&size=200&page=0,205,48fea87561a7c5e6c6741691da9c01ea8d2d1472f24675cd36d2de4f1e29c878
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO_0010638&show_child_traits=True&size=200&page=0,165967,d8607c59c9f24aa73603238bcd7561be570aebc2e13040d3b2ea4abfde7a319c
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO_0010638&show_child_trait=True&size=200&page=0,165966,3c41282de818e3b18ceb24cf6c0409d5ce56269257937f6147b212c4075ea601
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO%3A0004979&show_child_traits=True&size=200&page=0,208,4c6bac9508d82146c149490c1f06581401d474e3ca9da8381e35c6da374d8b23
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO%3A0004979&show_child_trait=True&size=200&page=0,207,3dbee426c3303515b7cfc8a6718ad411d0b18ff88ed747cdb3d0909fc9048c51
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO_0004979&show_child_traits=True&size=200&page=0,181413,42cc12a8e8df7bb9385509692dae25b68aa21e759383bf71421835c3339d5f75
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO_0004979&show_child_trait=True&size=200&page=0,181974,15118558ef4ecedc5c1a70f043f3281e6a5b2910dff56418b7976491f6c0f51b
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO%3A0009443&show_child_traits=True&size=200&page=0,206,5a4a2a8c0b0a7f824fc629c218cc1bb7613bd9ac75ccfee62726907212f7c7b0
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO%3A0009443&show_child_trait=True&size=200&page=0,205,5c678adc792cb6a3225976532622a4c74dffd67d50981b4addf2629b17329668
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO_0009443&show_child_traits=True&size=200&page=0,18069,e6db4c03128b50003e254e83f0bbd4af13dcb4cfa29a7164e9f0fa7914c3cb54
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=EFO_0009443&show_child_trait=True&size=200&page=0,18068,c3d5ed82862f897d6042be14e4cd498822e05698915a4155feaf0d557305db09
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO%3A0007254&show_child_traits=True&size=200&page=0,208,811b33ceff4da64f0ad0fbbe7085c95ba58505ba6aa584cd5a7b4e9cf95f30b6
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO%3A0007254&show_child_trait=True&size=200&page=0,207,63bb4c0170788001d0de395f76e5d7b26abf1f99b0bdefe2fc2cda580793feb2
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO_0007254&show_child_traits=True&size=200&page=0,184588,ea21d6291c4fd460af8d1394e1afca3e9669106ed30979e524dfaa1088e9fe1a
+https://www.ebi.ac.uk/gwas/rest/api/v2/associations?efo_id=MONDO_0007254&show_child_trait=True&size=200&page=0,182367,4578117ab098b2d318637110f334ecbe12a8f1d4c6929cbb20eb70c3a2e5d119

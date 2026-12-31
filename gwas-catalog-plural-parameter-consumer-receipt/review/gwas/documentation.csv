@@ -1,0 +1,4 @@
+kind,url,resolved,bytes,sha256,plural,singular
+guide,https://www.ebi.ac.uk/gwas/rest/api/v2/docs,https://www.ebi.ac.uk/gwas/rest/api/v2/docs,13732,fc972dbcb1fbabc27c594bf0a3153d8b2749da1be381b554764faa7f524428e5,2,0
+migration,https://www.ebi.ac.uk/gwas/docs/news/rest-api-v2-migration-guide,https://www.ebi.ac.uk/gwas/docs/news/rest-api-v2-migration-guide/,39202,7550eace4e6da4c533a3bfa4768e7d4bdb0bedb7e85e10446e93de58018dbd28,2,0
+schema,https://www.ebi.ac.uk/gwas/rest/api/v2/rest-api-doc.yaml,https://www.ebi.ac.uk/gwas/rest/api/v2/rest-api-doc.yaml,81991,ecaca5d613bba9dd630f405c0cbb0c71481ee759ab895ee9e8a0e549fffb4940,0,2

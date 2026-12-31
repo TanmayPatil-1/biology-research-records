@@ -1,0 +1,9 @@
+term,choice,representation,efo_id,show_child_traits,show_child_trait
+asthma,local_ols,compact,EFO:0010638,0,0
+asthma,local_ols,short,EFO_0010638,199,199
+asthma,catalog_match,compact,MONDO:0004979,0,0
+asthma,catalog_match,short,MONDO_0004979,3236,4150
+breast cancer,local_ols,compact,EFO:0009443,0,0
+breast cancer,local_ols,short,EFO_0009443,19,19
+breast cancer,catalog_match,compact,MONDO:0007254,0,0
+breast cancer,catalog_match,short,MONDO_0007254,719,3141

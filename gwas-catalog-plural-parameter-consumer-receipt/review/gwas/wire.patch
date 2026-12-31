@@ -1,0 +1,9 @@
+--- a/plugins/life-science-research/skills/locus-to-gene-mapper-skill/scripts/map_locus_to_gene.py
++++ b/plugins/life-science-research/skills/locus-to-gene-mapper-skill/scripts/map_locus_to_gene.py
+@@ -1561,5 +1561,5 @@
+     query_specs: list[dict[str, Any]] = []
+     if efo_id:
+-        query_specs.append({"efo_id": efo_id, "show_child_traits": show_child_traits})
++        query_specs.append({"efo_id": efo_id, "show_child_trait": show_child_traits})
+     if trait_query:
+         query_specs.append({"efo_trait": trait_query})

@@ -1,0 +1,5 @@
+term,input,spelling_only_default,spelling_only_full,cap_only_plural,cap_only_singular
+asthma,id,0,5,14,16
+asthma,name_and_id,0,5,18,19
+breast cancer,id,8,17,0,15
+breast cancer,name_and_id,6,17,12,18

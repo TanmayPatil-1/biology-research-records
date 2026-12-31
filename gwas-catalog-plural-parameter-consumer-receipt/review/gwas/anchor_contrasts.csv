@@ -1,0 +1,33 @@
+term,input,start,end,before,after,retained,left_only,right_only,identical_order
+asthma,name,upstream,wire,25,25,25,0,0,1
+asthma,name,exact,combined,25,25,25,0,0,1
+asthma,name,upstream,exact,25,25,25,0,0,1
+asthma,name,upstream,combined,25,25,25,0,0,1
+asthma,id,upstream,wire,25,25,25,0,0,1
+asthma,id,exact,combined,25,25,25,0,0,1
+asthma,id,upstream,exact,25,25,25,0,0,1
+asthma,id,upstream,combined,25,25,25,0,0,1
+asthma,name_and_id,upstream,wire,25,25,25,0,0,1
+asthma,name_and_id,exact,combined,25,25,25,0,0,1
+asthma,name_and_id,upstream,exact,25,25,25,0,0,1
+asthma,name_and_id,upstream,combined,25,25,25,0,0,1
+asthma,compact_id,upstream,wire,0,0,0,0,0,1
+asthma,compact_id,exact,combined,25,25,25,0,0,1
+asthma,compact_id,upstream,exact,0,25,0,0,25,0
+asthma,compact_id,upstream,combined,0,25,0,0,25,0
+breast cancer,name,upstream,wire,25,25,25,0,0,1
+breast cancer,name,exact,combined,25,25,19,6,6,0
+breast cancer,name,upstream,exact,25,25,25,0,0,1
+breast cancer,name,upstream,combined,25,25,19,6,6,0
+breast cancer,id,upstream,wire,25,25,17,8,8,0
+breast cancer,id,exact,combined,25,25,17,8,8,0
+breast cancer,id,upstream,exact,25,25,25,0,0,1
+breast cancer,id,upstream,combined,25,25,17,8,8,0
+breast cancer,name_and_id,upstream,wire,25,25,19,6,6,0
+breast cancer,name_and_id,exact,combined,25,25,19,6,6,0
+breast cancer,name_and_id,upstream,exact,25,25,25,0,0,1
+breast cancer,name_and_id,upstream,combined,25,25,19,6,6,0
+breast cancer,compact_id,upstream,wire,0,0,0,0,0,1
+breast cancer,compact_id,exact,combined,25,25,17,8,8,0
+breast cancer,compact_id,upstream,exact,0,25,0,0,25,0
+breast cancer,compact_id,upstream,combined,0,25,0,0,25,0
