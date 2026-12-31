@@ -306,3 +306,4 @@ Thumbs.db
 !nhanes-audiometry-age-band-flip/data/aggregates.csv
 !gwas-catalog-plural-parameter-consumer-receipt/data/aggregates.csv
 !va-formulary-decision-lag/data/va_formulary_decisions_2025_cohort.csv
+!eucast-fda-breakpoint-band/data/discordant-band-cells.csv
