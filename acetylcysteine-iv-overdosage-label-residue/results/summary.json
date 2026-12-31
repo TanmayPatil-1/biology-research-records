@@ -1,0 +1,123 @@
+{
+ "ai_disclosure": "Produced with substantial AI assistance (Muse agents directed by Tanmay Patil). Hunter, independent second coder, and fresh publish-lane re-pull agreed exactly on every headline cell 2026-12-31.",
+ "anda_only_latest": "1/7 (beside latest-per-listed-application 2/8)",
+ "census_13": "results/table_census_13.csv (all 13 documents identified: application, labeler/manufacturer_name, exact effective date, set ID, version; rerun_exact_2026-12-31)",
+ "claim_basis": "SPL-effective-date lag, never approval-date; all ANDAs originally approved pre-Nov-2024",
+ "denominator": "listed applications; Rising ANDA203173 approved with no SPL/no finished NDC is outside frame",
+ "duty": {
+  "anda_deadline_retrieved": false,
+  "brand_application": "NDA021539 S-019 (Acetadote)",
+  "label_updated": "2024-11",
+  "same_supplement_also": "Dosage and Administration revised 11/2024",
+  "section": "10 OVERDOSAGE: fatal/life-threatening events incl. anaphylaxis, cerebral edema, hemolytic-uremic syndrome (HUS)",
+  "section_505o4_letter_retrieved": false,
+  "supplement_type": "S-019 efficacy supplement (two-bag regimen), approved 2024-11-26; not a section 505(o)(4) safety supplement",
+  "verification": "primary label PDF + approval letter verified at publish lane"
+ },
+ "headline_post_duty_misses": [
+  {
+   "application": "ANDA213693",
+   "dailymed_rescued": false,
+   "effective_dates": [
+    "2026-05-06"
+   ],
+   "labeler": "Glenmark",
+   "miss_documents": 1,
+   "selective_propagation": "Lists 11/2024 Dosage (2.2, 2.3) RMC (narrower than brand 2.1-2.5; two-bag regimen absent) and reflects other Nov 2024 updates; section 10 lacks HUS/cerebral-edema wording (narrowed sense)",
+   "verification": "rerun_exact_2026-12-31"
+  },
+  {
+   "application": "ANDA217182",
+   "dailymed_rescued": false,
+   "effective_dates": [
+    "2026-11-06",
+    "2026-12-03"
+   ],
+   "labeler": "Onesource + Hikma",
+   "miss_documents": 2,
+   "verification": "rerun_exact_2026-12-31"
+  }
+ ],
+ "internal_hunt_score_context_only": "20/30 conditional (documents-only cap); not part of the scientific claim",
+ "latest_anda_only": {
+  "hit": 1,
+  "note": "quote beside latest-per-listed-application 2/8; denominator is listed applications (Rising ANDA203173 approved, no SPL/no finished NDC, outside frame)",
+  "total": 7
+ },
+ "latest_hit_applications": [
+  "NDA021539 (brand + authorized generic)",
+  "ANDA091684 (Sagent)"
+ ],
+ "marker": "hemolytic anywhere in full label text (lives in openFDA overdosage field; warnings-only query fabricates 0/21)",
+ "novelty_narrowed": "No prior census of this HUS-propagation estimand found; acetylcysteine labels screened before for other estimands (fertility census Nov 2026; pregnancy-letter row in this repo's PLLR record). No first/priority claim.",
+ "partitions_never_pooled": [
+  {
+   "hit": 3,
+   "hit_percent_1dp": 23.1,
+   "partition": "iv_documents_all",
+   "total": 13,
+   "unit": "label_documents",
+   "verification": "rerun_exact_2026-12-31"
+  },
+  {
+   "hit": 2,
+   "hit_percent_1dp": 25.0,
+   "note": "4 of 6 misses stale pre-duty, excluded from headline; never 6/8 as post-duty lag",
+   "partition": "iv_latest_per_application",
+   "total": 8,
+   "unit": "applications",
+   "verification": "rerun_exact_2026-12-31"
+  },
+  {
+   "hit": 3,
+   "hit_percent_1dp": 50.0,
+   "partition": "iv_documents_effective_on_or_after_2024-11-01",
+   "total": 6,
+   "unit": "label_documents",
+   "verification": "rerun_exact_2026-12-31"
+  },
+  {
+   "hit": 0,
+   "hit_percent_1dp": 0.0,
+   "partition": "iv_documents_effective_before_2024-11-01",
+   "total": 7,
+   "unit": "label_documents",
+   "verification": "rerun_exact_2026-12-31"
+  },
+  {
+   "hit": 0,
+   "hit_percent_1dp": 0.0,
+   "partition": "dailymed_rescue_of_post_duty_miss_documents",
+   "total": 3,
+   "unit": "label_documents",
+   "verification": "rerun_exact_2026-12-31"
+  }
+ ],
+ "record": "acetylcysteine-iv-overdosage-label-residue",
+ "scope": "Route-pure intravenous acetylcysteine label documents and applications only; oral/inhalation excluded, never pooled. Documents are not patients or lives. Listed is not shipped. Absence of wording is lag/discordance only, never noncompliance; no ANDA deadline was retrieved. Small denominator: 8 applications. No first/priority claim.",
+ "snapshot_freeze_date": "2026-12-31",
+ "stale_pre_duty_latest_misses_excluded_from_headline": [
+  {
+   "application": "ANDA215620",
+   "effective": "2022",
+   "labeler": "Indoco"
+  },
+  {
+   "application": "ANDA200644",
+   "documents_in_frame": 2,
+   "effective": "2022",
+   "labeler": "Fresenius"
+  },
+  {
+   "application": "ANDA207358",
+   "effective": "2023",
+   "labeler": "Eugia"
+  },
+  {
+   "application": "ANDA218397",
+   "effective": "2024-06",
+   "labeler": "Somerset"
+  }
+ ],
+ "status": "Preliminary, not peer-reviewed, not clinical guidance"
+}

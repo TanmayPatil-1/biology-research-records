@@ -1,0 +1,14 @@
+row,application,labeler_manufacturer_name,effective_date,marker_hemolytic,partition,latest_per_application,set_id,version,verification,notes
+1,ANDA215620,Indoco Remedies Limited,2022-03-01,miss,pre-duty,yes,6588c28d-0515-4cdf-99d3-c4ad3fd0976c,4,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+2,ANDA091684,Sagent Pharmaceuticals,2022-04-05,miss,pre-duty,no,2324d60b-4f49-4759-a46e-a06bfce7e8aa,2,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+3,ANDA200644,"Fresenius Kabi USA, LLC",2022-10-31,miss,pre-duty,yes,8cca4e4c-85a2-d575-e053-2995a90a6599,2,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+4,ANDA200644,"Fresenius Kabi USA, LLC",2022-10-31,miss,pre-duty,no,d990ef51-ced2-4359-b99b-092334d2dc9b,13,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+5,ANDA217182,Xellia Pharmaceuticals USA LLC,2023-05-31,miss,pre-duty,no,3e2e187e-2445-43b1-b66c-b828e2adf022,2,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+6,ANDA207358,Eugia US LLC,2023-08-03,miss,pre-duty,yes,5ae53725-1abb-4122-9c85-f26c2c31566c,7,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+7,ANDA218397,"Somerset Therapeutics, LLC",2024-06-13,miss,pre-duty,yes,b8d3ed96-d7ee-43f4-986c-a7d04808711a,3,rerun_exact_2026-12-31,stale pre-duty; excluded from headline
+8,NDA021539,Cumberland Pharmaceuticals Inc.,2025-04-30,hit,post-duty,no,472f158a-5ab9-4308-8e49-1116e6ea3d39,17,rerun_exact_2026-12-31,carries November 2024 wording
+9,NDA021539,Padagis US LLC,2025-07-31,hit,post-duty,yes,9d305722-e74f-4f48-8d2c-0daa99144749,12,rerun_exact_2026-12-31,carries November 2024 wording
+10,ANDA091684,Sagent Pharmaceuticals,2025-10-26,hit,post-duty,yes,c206c659-16ea-444a-8c60-8a3343400ada,15,rerun_exact_2026-12-31,carries November 2024 wording
+11,ANDA213693,"Glenmark Pharmaceuticals Inc., USA",2026-05-06,miss,post-duty,yes,f811ddfc-d7c1-4637-ae81-80c38a77cb80,3,rerun_exact_2026-12-31,HEADLINE post-duty miss; DailyMed rescue no
+12,ANDA217182,ONESOURCE SPECIALTY PHARMA LIMITED,2026-11-06,miss,post-duty,no,3b0310d2-4e70-4b94-8d69-cb5999a32b54,7,rerun_exact_2026-12-31,HEADLINE post-duty miss; DailyMed rescue no
+13,ANDA217182,Hikma Pharmaceuticals USA Inc.,2026-12-03,miss,post-duty,yes,277963a0-8ab2-4305-a688-28e47e87c584,2,rerun_exact_2026-12-31,HEADLINE post-duty miss; DailyMed rescue no

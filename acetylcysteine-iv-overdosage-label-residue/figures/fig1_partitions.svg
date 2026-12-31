@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" role="img" aria-labelledby="figtitle figdesc">
+<title id="figtitle">Share of intravenous acetylcysteine labels carrying the November 2024 fatal-overdosage marker word hemolytic, by group, 31 December 2026 snapshot</title>
+<desc id="figdesc">Four separate rows, never pooled. All IV documents 3 of 13, 23.1 percent. Latest label per application 2 of 8, 25.0 percent; 4 of 6 misses are stale pre-duty labels excluded from the headline. Documents effective on or after 1 November 2024: 3 of 6, 50.0 percent; misses are 2 applications with 2026 labels. Pre-duty documents 0 of 7, 0 percent. Documents only; absence is lag/discordance, not proven noncompliance; listed is not shipped.</desc>
+<rect width="860" height="400" fill="#ffffff"/>
+<text x="20" y="34" font-family="sans-serif" font-size="19" font-weight="bold" fill="#111111">IV acetylcysteine labels carrying "hemolytic" (Nov 2024 overdosage wording)</text>
+<text x="20" y="58" font-family="sans-serif" font-size="14" fill="#333333">Snapshot frozen 2026-12-31 · route-pure IV · separate groups, never pooled</text>
+<g font-family="sans-serif" font-size="14" fill="#111111">
+<text x="20" y="102">All IV documents</text>
+<rect x="20" y="110" width="520" height="24" fill="#e5e5e5"/>
+<rect x="20" y="110" width="120" height="24" fill="#1f6f5b"/>
+<text x="552" y="127">3/13 · 23.1%</text>
+<text x="20" y="162">Latest label per application (4/6 misses stale pre-duty, excluded)</text>
+<rect x="20" y="170" width="520" height="24" fill="#e5e5e5"/>
+<rect x="20" y="170" width="130" height="24" fill="#1f6f5b"/>
+<text x="552" y="187">2/8 · 25.0%</text>
+<text x="20" y="222">Documents effective ≥2024-11-01 (misses = 2 apps, 2026 labels)</text>
+<rect x="20" y="230" width="520" height="24" fill="#e5e5e5"/>
+<rect x="20" y="230" width="260" height="24" fill="#1f6f5b"/>
+<text x="552" y="247">3/6 · 50.0%</text>
+<text x="20" y="282">Pre-duty documents, effective &lt;2024-11-01 (expected)</text>
+<rect x="20" y="290" width="520" height="24" fill="#e5e5e5"/>
+<text x="552" y="307">0/7 · 0.0%</text>
+</g>
+<text x="20" y="356" font-family="sans-serif" font-size="13" fill="#333333">Documents only, not patients/lives. Absence = lag/discordance, never noncompliance (no ANDA deadline retrieved).</text>
+<text x="20" y="376" font-family="sans-serif" font-size="13" fill="#333333">Listed ≠ shipped. Small denominator (8 applications). Never quote 6/8 as post-duty lag.</text>
+</svg>

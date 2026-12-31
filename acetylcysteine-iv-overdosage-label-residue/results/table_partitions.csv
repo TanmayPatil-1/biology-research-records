@@ -1,0 +1,6 @@
+partition,unit,frame,hit,total,hit_percent_1dp,miss,verification,qualifiers
+iv_documents_all,label_documents,route INTRAVENOUS only snapshot 2026-12-31,3,13,23.1,10,rerun_exact_2026-12-31,"lag/discordance only; never noncompliance; listed not shipped; documents not lives; route-pure IV"
+iv_latest_per_application,applications,latest IV label per application,2,8,25.0,6,rerun_exact_2026-12-31,"4 of 6 misses stale pre-duty excluded from headline; never quote 6/8 as post-duty lag; small denominator 8 applications"
+iv_documents_effective_on_or_after_2024-11-01,label_documents,post-duty window effective >=2024-11-01,3,6,50.0,3,rerun_exact_2026-12-31,"headline residue 2 applications / 3 documents; no ANDA deadline retrieved"
+iv_documents_effective_before_2024-11-01,label_documents,pre-duty effective <2024-11-01,0,7,0.0,7,rerun_exact_2026-12-31,"expected absence before wording existed; stale-label inertia not post-duty lag"
+dailymed_rescue_of_post_duty_miss_documents,label_documents,DailyMed SPL full-text check of 3 post-duty miss documents,0,3,0.0,3,rerun_exact_2026-12-31,"hemolytic and cerebral edema absent in all 3"
