@@ -33,6 +33,7 @@ human direction; full disclosure near the end of this README.
 ## Contents
 - [Plain-language summary](#plain-language-summary)
 - [Headline results](#headline-results)
+  - [System-date negative control and joint duration heap (appendix)](#system-date-negative-control-and-joint-duration-heap-appendix-full-census)
 - [What this does and does not show](#what-this-does-and-does-not-show)
 - [Methods](#methods)
 - [Limits](#limits)
@@ -96,9 +97,25 @@ model-dependent; expected flips under a uniform true day are roughly
 excess 1.34pp). Same-day start/submission order cannot be resolved from
 dates alone.
 
+A negative control and a duration check (appendix below, same census):
+the registry's own posting dates do not pile up on the 1st of the month
+(3.11% of first postings, 19,194/618,020, vs 3.39% on day 15 and about the
+3.29% expected if days were spread evenly; posting is a business-day
+process, so that uniform figure is only a rough benchmark), while
+sponsor-entered ACTUAL start dates do (21.14%, 55,099/260,630). So the
+pile-up is in the study dates sponsors enter, not in how the registry
+posts records — and that still does not show any individual date is wrong.
+Recorded trial lengths (start to primary completion) land on an exact
+whole number of calendar months in 11.75% of interventional pairs
+(20,075/170,826), vs about 2.5% for the neighbouring day-of-month values and 4.92% expected from the marginals alone;
+because protocols genuinely plan whole-month lengths, that 11.75% is not a
+count of placeholder or wrong dates, only a measure of how much day-exact
+length/deadline arithmetic inherits boundary pile-up plus design
+convention.
+
 None of this shows any individual date is wrong. It shows that day-exact
 uses of these dates (durations, deadline clocks, before/after-registration
-calls) inherit a large, structured uncertainty.
+calls) inherit a large, structured uncertainty (labelled inference, not a measured bound). No priority claim is made for this appendix; its delta is the system-date negative control plus the joint duration heap in the same census. Pre-stated misses are disclosed in the appendix: the independence ratio did not reach 3x and Jan-1 was 1.07%, not below 1%.
 
 ![Preliminary figure, snapshot 2026-12-30. Bar chart of recorded day of month for ACTUAL day-precision interventional starts (n=260,630): day 1 holds 21.14% (55,099 starts); smaller heaps at day 10 (3.61%), day 15 (5.45%), day 20 (3.65%) and day 25 (2.58%); days 2–28 excluding days 10, 15 and 20 range 2.14–2.92% each (median 2.46%); days 29–31 hold 2.05%, 3.11% and 1.61%, not comparable without month-length adjustment (uniform expectations 3.07%, 3.00%, 1.90%). A dashed line marks the uniform expectation of about 3.29% per day.](figures/fig1_day_of_month.png)
 
@@ -163,6 +180,105 @@ This record does not quantify deadline impact, and any deadline-bunching
 analysis must bound heap-boundary primary completion dates as month
 intervals and restrict to applicable trials.
 
+### System-date negative control and joint duration heap (appendix, full census)
+
+Appendix added 2026-12-30 (Preliminary update; status and pending Settled
+gates unchanged — this appendix advances no Settled gate). Same full census
+as above via the [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api),
+partitioned by first-posted year 1999–2026, fresh pull snapshot
+2026-12-30T17:41Z: partition sum = unique NCT count (NCT = the registry's
+trial identifier) = unfiltered total (before and after) = 618,020,
+identical to the census above, with zero drift on an independently coded
+re-verification the same day. Host headlines replicate exactly in this
+pull (ACTUAL interventional start day-1 55,099/260,630 = 21.14%).
+Aggregates only (`results/appendix_aggregates.json`);
+`code/02_appendix_system_duration.py` re-fetches the census, row-level held
+in memory only, never written. ACTUAL/ESTIMATED, day-/month-precision, and
+interventional/observational strata are never pooled.
+
+**Registry system dates do not heap (negative control).** Day-1 share of
+day-precision dates, full census (uniform benchmark ≈3.29%, crude for
+business-day posting dates; day-1 vs day-15 is the cleaner contrast):
+
+| Date | n (day-precision) | Day-1 | Day-15 | Jan-1 share of January |
+|---|---:|---:|---:|---:|
+| Study first posted | 618,020 | 19,194 (3.11%) | 3.39% | 544/50,891 (1.07%) |
+| Study first submitted | 618,020 | 19,536 (3.16%) | 3.25% | 454/51,168 (0.89%) |
+| Results first posted | 81,671 | 2,542 (3.11%) | 3.33% | 74/6,441 (1.15%) |
+| Last update posted | 618,020 | 18,977 (3.07%) | 3.31% | 312/45,023 (0.69%) |
+
+First-posted day-1 by era of posting: 2.91% (≤2014, n=181,213), 3.25%
+(2015–17, n=81,063), 3.27% (2018–22, n=175,202), 3.08% (2023–26,
+n=180,542) — flat in every era, and flat by lead-sponsor class
+(2.28–3.92% for classes with n≥500). Posting is a business-day process
+(weekend first-postings 0.00% ≤2014 rising to 2.39% in 2023–26), so the
+uniform benchmark is crude for posted dates; the point is the absence of a
+day-1 pile-up, with day-1 ≈ day-15 in every era. January 1 first-postings
+are depleted overall (1.07% of January postings vs 3.23% uniform;
+0/14,155 in 2018–22) but not absent census-wide: pre-2018 January-1
+postings exist (268/15,102 ≤2014; 138/6,021 in 2015–17), so no
+"January 1 never occurs" claim is made.
+
+Contrast in the same census, sponsor-entered start dates (this record's
+own numbers above, cited not re-claimed): ACTUAL interventional day-1
+21.14% (55,099/260,630 day-precision; Jan-1 26.19% of January starts),
+ACTUAL observational 32.71% (28,063/85,783), ESTIMATED interventional
+47.59% (15,543/32,661; planning convention, not error evidence). The heap
+is specific to sponsor-entered study dates, not a registry
+posting/submission artifact. (The 2023 first-posted slice replicates the
+earlier cohort estimate exactly: first-posted day-1 1,401/39,701 = 3.53%,
+Jan-1 0/2,914, vs ACTUAL interventional start day-1 5,702/25,141 = 22.68%
+in that cohort; the Jan-1 zero is a 2023-cohort fact, not a census claim.)
+
+**Joint start→primary-completion duration heap.** Interventional records
+with ACTUAL day-precision start AND primary completion dates, primary
+completion ≥ start (0 records had primary completion before start):
+n=170,826 pairs (of 187,263 typed ACTUAL/ACTUAL; the rest month-only in at
+least one date). Start day-1 20.92%, primary-completion day-1 11.96%,
+primary-completion last-day 16.14% (pair-denominator marginals — the
+separate start-only and completion-only shares within these pairs —
+consistent with the completion marginals above on their own denominator,
+not restated as new). Joint start-day-1 × completion-last-day
+9,726/170,826 = 5.69% vs 3.38% expected under independence from the pair's
+own marginals (1.69×); joint day-1 × day-1 6.30% vs 2.50% (2.52×).
+
+Recorded duration is an exact whole number of calendar months (primary
+completion on the same day-of-month as start, ≥1 calendar month later) in
+20,075/170,826 = 11.75% of pairs, vs 2.52%/2.57% for the day-of-month
+neighbours (primary completion day-of-month = start day-of-month −1 / +1,
+≥1 calendar month later; these are day-of-month neighbours, not duration
+±1 day, and the −1 neighbour is structurally impossible for day-1 starts
+just as the +1 neighbour is for day-31 starts, which is why the
+independence baseline below is reported alongside) (4.62× the neighbour
+mean) and vs 4.92% expected if start and completion days-of-month were
+independent draws from their own (already heaped) marginals (2.39×). The
+independence expectation is itself inflated by the marginal heaps, so the
+two baselines bound different questions: neighbours measure local excess
+mass at exact anniversaries; independence measures excess beyond the
+marginals alone. Both are reported; neither is hidden. Whole-month share
+by primary-completion era: 13.02% (≤2014, n=6,888), 10.72% (2015–17,
+n=13,575), 11.50% (2018–22, n=76,558), 12.09% (2023–26, n=73,805), each
+≥3.6× its neighbour mean. Restricting to durations ≥180 days
+(n=132,473): 11.57% vs 2.64%/2.64% neighbours. Exact year anniversary
+1.91%; duration a multiple of 365 days 1.54% vs 0.77%/day neighbours;
+median duration 460 days. Crude lead-sponsor-class whole-month shares
+track the start-heap gradient above (INDUSTRY 5.20%, n=46,060; NIH 3.17%,
+n=1,798; OTHER 14.27%, n=116,765; OTHER_GOV — other government sponsors —
+20.45%, n=3,579; unadjusted, no ranking claimed). Observational pairs
+(n=50,469, not pooled): whole-month 17.56% vs 2.09%/2.02% neighbours,
+independence expectation 7.96%.
+
+Qualifier, inseparable from these numbers: protocols genuinely specify
+whole-month durations (e.g. 6/12/24-month follow-up), and whole-month mass
+is not confined to day-1 starts (7.12% of pairs whose start is not day-1;
+29.25% of day-1-start pairs). The whole-month share is therefore **not** a
+placeholder or error count. It quantifies how recorded durations inherit
+boundary heaping plus genuine design convention — which is why day-exact
+duration/deadline calculations from these dates carry structured
+uncertainty of up to about a month for heap-boundary records, as flagged
+above. Deadline bunching for applicable trials specifically is still not
+quantified (that restriction remains owed; see Limits).
+
 Pre-stated kill criteria K1–K4 were not triggered; K5 (prior registry-wide
 census) was not triggered within the bounded search described below.
 Criteria were fixed before the census pull but after earlier slice estimates
@@ -219,8 +335,10 @@ census, not sampling error.
   be tested registry-wide from public read-only routes; that mechanism
   remains a hypothesis, and no causal claim about the 2017–18 rule change
   is made beyond timing coincidence.
-- Primary-completion heaping bears on day-exact deadline clocks; that
-  consequence is flagged, not quantified here.
+- Primary-completion heaping bears on day-exact deadline clocks; the
+  appendix above quantifies duration inheritance (whole-month 11.75%,
+  20,075/170,826, with both baselines), but deadline bunching restricted
+  to applicable trials is still not quantified and remains owed.
 
 ## Prior work
 
@@ -261,7 +379,8 @@ sponsor contrast; and external replication. An independent fresh-download
 re-run and claims/accessibility/attacker audits were completed 2026-12-30
 before publication and are logged in `CHANGELOG.md`. Promotion to Settled
 requires the remaining gates plus a logged promotion decision — not claimed
-here.
+here. The 2026-12-30 appendix (system-date negative control + joint
+duration heap) advances none of these gates.
 
 ## Reproduction
 
@@ -272,8 +391,13 @@ prints a headline comparison against the frozen snapshot. Re-runs query the
 live registry, so drift from the frozen 2026-12-30 snapshot is expected and
 is not failure; judge percentages. Needs network access to
 clinicaltrials.gov and Python 3 with the pinned dependencies in
-`requirements.txt` (`requests`, `matplotlib`). Code outputs are
-`aggregates.json` and `day_of_month.csv` (plus a strata CSV in scratch);
+`requirements.txt` (`requests`, `matplotlib`). It then re-runs the appendix census
+(`code/02_appendix_system_duration.py`) into the same scratch space and
+prints a MATCH/DRIFT comparison of its headline cells against the frozen
+`results/appendix_aggregates.json` (drift on the live registry is DRIFT,
+not FAIL; judge percentages). Code outputs are
+`aggregates.json`, `appendix_aggregates.json`, and `day_of_month.csv`
+(plus a strata CSV in scratch);
 `results/summary.json` and `results/tables.csv` are curated frozen files,
 and `code/make_figures.py` regenerates the figure from the committed
 `results/day_of_month.csv`. Independent fresh-download re-run 2026-12-30:
@@ -319,6 +443,8 @@ either license — see the scope preambles in both license files.
 - `PRESTATE.md` — definitions and kill criteria fixed before the census pull
 - `code/01_fetch_and_analyze.py` — census fetch + aggregates; aggregates only
 - `code/make_figures.py` — figure from `results/day_of_month.csv`
+- `code/02_appendix_system_duration.py` — appendix census (system dates + joint duration); aggregates only
+- `results/appendix_aggregates.json` — frozen appendix aggregate snapshot (2026-12-30)
 - `results/summary.json`, `results/aggregates.json` — committed aggregate snapshot
 - `results/tables.csv`, `results/day_of_month.csv` — flat strata and day distribution
 - `figures/fig1_day_of_month.png` — figure; alt text in Plain-language summary
