@@ -5,7 +5,7 @@
 > review, and its numbers should be checked against the linked
 > sources before reuse.
 
-> **31 December 2026 review.** A [reconstruction from the public files](../reviews/evidence/hearing/README.md) recovers the published pooled percentage. A [severity analysis](../reviews/evidence/hearing_severity/README.md) shows that requiring measurements outside the outcome also changes who is included within the same age group. The original aggregate script below covers only the first audit.
+> **31 December 2026 review.** A [reconstruction from the public files](../reviews/evidence/hearing/README.md) recovers the published pooled percentage. A [severity analysis](../reviews/evidence/hearing_severity/README.md) shows that requiring measurements outside the outcome also changes who is included within the same age group. The [8 kHz range check](../reviews/evidence/hearing_device/README.md) substantially weakens the historical comparison. The original aggregate script below covers only the first audit.
 
 ## Plain-language summary
 

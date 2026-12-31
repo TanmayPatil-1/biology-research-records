@@ -1,0 +1,150 @@
+record,path,launcher_line,evidence_file,evidence_line,scope_note,sha256_pair
+ada-2027-sglt2-at-risk,fetch,20,code/analyze.py,45,,982b20d51c8f95e6203eeacc117238eac4fe033a5ce165a9545768013f1176c9
+afternoon-tsh-nhanes,fetch,113,download_data.py,45,,69350b0a64be85f778b653e53d90a84ef8d957655fee51256c50c0b1de297064
+agq030-hay-fever-splice-uptake,fetch,11,code/analysis.py,34,Literature coding is separate.,4091c9fb58bea1b2f82704eba675655942609e4579e63c203c8670a72b001c84
+aldosteronism-screening-discordance,fetch,18,download_data.py,16,,d92fecdf45ad4459e12100c91683fa10573c086c87fa1a2c3e9ecd03c0f1ad92
+alternative-funding-program-erisa-split,table,6,code/compute.py,16,Derived tables and SVG from the packaged census and inputs.,53c8861715cd882f0a5f66df6a546e7c3bd0ba3e470c900bbad84318ddbc0a4a
+alzheimer-bbm-gate,table,10,code/compute.py,4,Aggregates and figure from packaged CSVs.,c03ea57bc5af4efb0dcc112460df19cd5ccbb82361da0f3f2ec69709e766ff83
+anaemia-cutoff-over65,fetch,134,code/download_nhanes.py,61,,d5fa9cc3a414c82076ce45de719dfaafad116cecbcb71b0d054aa6a73720bc11
+aqi-breakpoint-restatement,fetch,30,reproduce.sh,30,Alternative --check-only skips source retrieval.,b31573a6f53602868b3cc0014fea6fcce2160bce1e36df694848180e3bc2bb62
+arthritis-type-code-swap,fetch,9,code/analysis.py,61,Literature coding is separate.,5e6374471da7239f317f70340e9bb5398e6f652dd23da0776c0ae5e05afce7f1
+audiometry-retest-capture,fetch,8,code/analysis.py,29,,3a80ddcb06ad0c4609dfabf81ae03ae1b2a9a29f78d649d78a059fa34648ef91
+auq191-tinnitus-age-band-flip,fetch,9,code/reproduce.py,24,Literature coding is separate.,ebe91e78ff7c449b51d4905023dd31499a700b697914644ec643358b0f782287
+bariatric-payer-discordance,fetch,9,download_data.py,28,,06b3bcbc7195d534ac3f0f671210bf53e28a1797c310217745ccdfe029a99b5b
+beers-2019-2023-reclassification,fetch,9,reproduce.sh,9,,54ea3274f42c6dd96030f52f59d79e050ed227887b53c0006a1e8db5a33c1238
+benchmark-prior,fetch,8,code/analysis.py,73,,c2207e1d52bb9ccd70f041208fecfbef9a8f16b2195e3190f61a6d347feb4c96
+benzodiazepine-boxed-harmonization-lag,fetch,10,code/reproduce.py,29,,6e8427e744ff54291336a39a769492c4e89645198232f9b23a076313c7dc5b24
+benzoyl-peroxide-otc-hypersensitivity,fetch,4,reproduce.py,12,,965613fe95ba2f78e25bb86a2872ebc643fe94d0bb56b6fa7cae621dabdef64f
+birthing-friendly-descriptive,fetch,4,code/01_primary_analysis.py,13,,4311d459db33161f4c07e225dfbb367827d2c40c755c4846479f4060346f6673
+boxed-warning-discordance-decomposition,fetch,6,code/pull.py,6,,c34657a71aae61b0cc905744e15ed1bd4f3a9e4ce091d7bee45c0088fecf99dd
+brfss-fmd-threshold,check,4,code/01_reproduce.py,178,Default consistency check. Use --download for source reanalysis.,1ff12bbfc75a8fc0318a7406d3e431f5f0e6ff9e7a265cec60290fb144fd57e8
+brfss-missing-state-pooled-trend-artifact,staged,12,code/01_brfss_episodes.py,29,Manual files required. The shell precheck differs from the Python file selection.,d149a3ae379193475f9c0750394a4f0c552fa422e0a4b371b6ab5a91188657c9
+brfss-scd-wording-break,fetch,24,code/00_download.py,17,,d3e1022a4c92c3de4692921d977dcdeed1ed131f6f8f39f8b013bfb607317a03
+brugada-label-revision,fetch,4,code/01_primary_analysis.py,11,,637b41f1425f7c789ea8ff0c9af249573e4cbe08f5506df4e7529df496aa3354
+cchd-mandate-reporting-gate,table,4,reproduce.py,32,Arithmetic from transcribed totals.,9e471a963073d6fa5451f4b72b8872f11e38fa5e72f5029a9da2ab491e421936
+cdc-art-diagnosis-cell-sparsity,fetch,7,code/reproduce.py,27,,d263084d6670c811d8ccbb5c17cf763b1c963798afe2367913a3f57fa539f0d2
+cdc-cdi-snapshot-splice,fetch,8,code/reproduce.py,8,,bb3cf31934b8a8c6afd3fc892ea24efa8b6db5e5d369e11975d9ca7bf67207a3
+cephalosporin-10pct-persistence,fetch,17,code/census.py,47,,ad6a0f10b9beaf90800e40a17e6507e8550c0347b37568168832759d0263ed5b
+certain-agreements,fetch,65,code/01_fetch_and_analyze.py,27,,2ef26882e372999430ba2f34dec91e8a71a3c100b3cfb3d8e9a16aed6e004ec8
+cervical-hpv-interval,fetch,6,code/compute.py,6,,d4504a94b4183e71e9baafb6c3393b7c41d2dc00c723afd2734f437f3c4eb3df
+cgm-identity-fragmentation,fetch,9,code/01_counts.py,15,,b1decc74fd5d70b48972c4ebc6c9f297ed3d978c8267e90a3dd9ed07e1bcf577
+chapman-shaoxing-qtc-bazett-provenance,fetch,65,code/download_figshare.py,49,,e480c2949496853f4b32f58eac7c0f29839aa94f0a9f401a5e9a8f2b3993764a
+chemistry-analyzer-splice,fetch,13,code/analysis.py,73,Literature coding is separate.,f09389cbb51094d2967996abc5e5ca8af62a85c5f081f68e714ac0cb78d58e28
+circor-age-group-version-revision,fetch,6,code/01_reproduce_circor.py,9,,c3a8be4c7f7e140d0e6691489683e2876359c0b047f52f0154b1241e3cc519c2
+ckd-screening-frontier,fetch,13,code/download_nhanes.py,59,,8056ec6db783f64a92847e76cb0031550d4ed252f456a876a867688eceb72d21
+ckm-gates,fetch,8,code/analyze.py,45,,14f5d800496aa463a78f424ca5bc81d44fb12522cba6e301f63b183f9b0bb69a
+cms-clia-registry-currency,fetch,16,code/01_census.py,82,,2569f1c9561d5cdf655e1fee516b14a74d9ee90e24ea891661ef0565ca0fde58
+cms-star-label-transport,fetch,4,code/analysis.py,17,,271a614df44e7cade8af88d7aaa418f546cc1a44dbefdd0d0aca5471ca4ef462
+colchicine-label-pool,fetch,10,download_data.py,18,,08f13064607d39579adb1a9be77db48180cb48d68d2d78cc3a9ce4fa5a031616
+copd-prompt-ladder,fetch,7,code/analysis.py,8,,a96da5d85b76422201408f8538b2acb464af92af0a332a39070f924a3ca5c995
+cotinine-pool-composition,fetch,4,code/analyze.py,6,,5db2af286fccb4e49e89516347ae22e26955c1492b9acd8907f989ca959211b1
+ctgov-actual-start-date-heaping,fetch,10,code/01_fetch_and_analyze.py,59,Includes the separate duration appendix.,dd57bad88479620fa8365b2466ee97b69f9fb2a34a689c5f6ef852df1aadabf1
+ctgov-arm-title-join-cost,fetch,18,code/reproduce_b13.py,25,Live calls and rule coding. Hand adjudication remains separate.,64b116dd2d0425880d87c0115e9c99820eb72bca509d1623a0524d10c62305bd
+ctgov-cluster-stepped-wedge-nofield,fetch,4,reproduce.py,12,,cac59a911a740b5fa061a4e3a4f186b94c4805bf611cccb15c220ecd677641b4
+ctgov-denominator-exceeds-started,fetch,4,code/reproduce.py,25,,0ece742f37f4c4eb266a30dda4f991099c87a05e7aac055d1a1449fc3b122c51
+ctgov-design-field-census,fetch,110,code/01_fetch_and_analyze.py,42,,41ff7b6e5316adcda80df08d4e00e8dafa7fbdb412be6c029b811d1765dd8f3a
+ctgov-major-qc-first-posting,fetch,11,code/01_fetch_and_analyze.py,35,,405357637ffb69ec510af1bad575185ad93b8a88acf0f17ba4bb694bba7ae52e
+ctgov-masking-label-who-masked,fetch,17,code/census.py,11,,bab2739987cea0503873393cddd0ff360335b2a136a084997b45f98d5f0d67c6
+ctgov-multicenter-title-locations,fetch,54,code/01_fetch_and_analyze.py,41,,870e18e86e035ab708afec74b4f5e898db26159db6ea905793023e72616862f3
+ctgov-outcome-tier-not-posted,fetch,46,code/01_fetch_and_analyze.py,37,Queries the registry. The figure uses packaged tables and hand coding is separate.,a1810ef42f7a4020b034d59af876e4f26145c104eac70dc101c382545901efa7
+ctgov-p-only-analyses,fetch,10,code/01_fetch_and_analyze.py,203,,307a5e459b1387c137a2f5651004070b93e9787c20490b907fded06af2c264e8
+ctgov-posted-but-uninterpretable,fetch,111,code/01_fetch_and_analyze.py,78,,2fe480d64d9b906be499521643c5fa78a5a0dfddff627c8ed2e289569c493781
+ctgov-removed-countries,fetch,54,code/01_fetch_and_analyze.py,31,,9acd3cd4f27315df4be6c7fc1c36f28e6b1d3b555c5002370522096a5c2d2649
+curcumin-meta-unit-audit,table,16,code/repool.py,2,Re-pools embedded inputs and compares the output to the shipped text.,93b4e7ac726746865d998ae447e86466e24979551b1e920617b0488e799ac65e
+deadline-bunching-on-time-invisible,fetch,112,code/01_fetch_and_test.py,49,,e0028d53987dce45ff0b6f8ccc0547e9b594eef5096dedb41e5061a0084a5a3d
+diet-activity-documented-measured,fetch,10,download_data.py,23,,c785a159832f1e1bd28e3c011edb0e12bc2f8606405fd1a41278b3e1ef6641b7
+dietary-respondent-rd,fetch,9,code/analysis.py,11,,339ed6d1fd190d9a21d10f158550650a38988bf6fd832d657920ec25df0cace2
+dmc-field-validity,fetch,51,code/01_fetch_and_analyze.py,43,Runs the main census. The Phase 3 appendix needs its separate script.,06506e2324485c3d82cebe17d8286ca938c2c0e25ee4a85688e98cec85f7f126
+dpq-mode-break-uptake,fetch,18,reproduce.sh,18,Literature coding is separate.,da10516d14d6ac6254aa4bb4c966181598792bd81f28eb0ba1475aa5b1f2ae17
+draw-time-labels,check,33,reproduce.sh,62,Checks selected transcriptions against sibling folders. No source rerun.,65e743d2427ee741b184f34692d4a617c4d764efe1d8090a224b4a5241b283d7
+elevidys-age-gate,table,6,code/reproduce.py,25,Document counts from a packaged census.,791095034b9ae90e9f516684c893364e864a66d43e893d95ed8b2f6500004a56
+encode-preferred-default-per-analysis,fetch,10,code/reproduce.py,11,,549dd932880ab5f36b6939038fcec1ce824e87e75458030138ec71e450c4974e
+epa-sdwis-join-multiplicity,fetch,8,reproduce.sh,8,,55e0282016ede45cdae629d98e314033d33952070defdb3d88389edf73f396e1
+esc-2024-bp-labels-us-nhanes,fetch,13,reproduce.sh,13,,52fc750c3e1a6625a3484b1ab2a5489d919ba82a8215babe2b9767a635f24e58
+eucast-fda-breakpoint-band,table,6,README.md,278,Packaged arithmetic only. Scope classification only.,61f60094b6d6d607b81dea66ae44a5414b7727e252a2bc6a7ad9efd97e591ad8
+evening-hypokalemia-session,fetch,107,download_data.py,63,,417f535678279b82a3fce7f5c51a3ee469f4c77273cf0a230efa03b24b5d8a66
+falls-increased-risk-pool,fetch,23,download_data.py,18,,2339069aba54a98c63f78e72e9264eb397856f2615d140e977c8448b18c23708
+fertility-preservation-mandate-reach,table,7,code/reproduce.py,9,Headlines and figure from packaged inputs.,6202f86d06d022870bad99b440ac36b2389b842627c6d705e75b04c790985765
+fib4-prediabetes,fetch,117,code/download_nhanes.py,49,,4527ba2a311c96068e6b5d78f17f5d554f0f17e1962f92d1be4b6b029dc3f271
+fibroscan-wand-mix,fetch,4,code/analyze.py,26,,9804d5d9a02e5a89d98d810766549e341df99255ef4b158eadeb619f70acdfee
+finasteride-query-artifact,fetch,16,code/01_fetch_and_analyze.py,37,,8696e6725ad12a00716d93476fcfee851b6d70f76bbe2afad1d6812e74eedcc5
+geriatric-label-insufficiency,fetch,135,code/01_fetch_cohort.py,21,Uses stored manual codes.,960014eabb31357b1e07f2bd0d804b73091dec0d3b9c802c40abf76375975343
+glp1-function-gap,table,184,code/02_dual_extract.py,79,Offline derived inputs. The alternative --live mode runs the funnel.,348fe428458479f310a4cb62c614543ce075780d824a7ea0acd537fff31d6d94
+grip-combined-cutoff,fetch,22,code/reproduce.py,14,,cd7e0eedcc2836d908f46b0f11006e13180cea353c6ad1ca7b1b7bb7f2d07efd
+gwas-ancestry-multiplicity,fetch,5,reproduce.sh,5,,6ce4207035bef37f2be4c2b6c7a495fcaf42e5a9eb997785ca154c29930d59ed
+hctz-nmsc-label-lag,fetch,4,reproduce.py,16,,fe62e115fd53ec3a9510dd9c4d807753168832e1f2ce7abb582968627ef75413
+heart-stroke-atlas-county-rate-availability,fetch,9,code/reproduce.py,25,,f5fd59ec040c7d9f76c03030f16f2e474bfd4b31772821f1c11030ba83c42a0a
+hev-igm-audit,fetch,4,code/reproduce.py,12,,9ed5bf745c657f1ec3baea96d939be73ddff27ebd90c54f0859664c89e276bea
+hrsa-presence-capacity,fetch,14,scripts/download_data.py,25,,11ce4a329ebbe4f7a0ab662572fe8ce7f1a2857e6df7557338ab5417a9f642f0
+ht-boxed-warning-lag,fetch,12,code/01_census.py,33,,9c38c030080fdbeacf0e3f8036669759f4852bc852fe0d0fb0d1955b508ba626
+htn-session-screening,fetch,115,download_data.py,49,,2827bb9cd2a55f7aad77d1c52f200e0e6ac49c8a89f3e475a61f67cf4a1e2f77
+ige-panel-size-cliff,fetch,8,analysis/analysis.py,12,,a80803b3fec165c3393781fbeddaa2d756b68c578024b2ecceff2b8e91ffdf6e
+ipd-unresolved,fetch,50,code/01_fetch_and_analyze.py,79,Includes the access pointer appendix.,5ad28ae8b352724b940eebbc832d732511105de6b16797a407ab6dad8ad2df0f
+ira-did-fragility,fetch,11,code/02_analysis.py,28,,be14f68acb28f7364cbd8e69c30bf646504143792889ddd5a60468517f2d6495
+iron-tsat-session,fetch,99,download_data.py,50,,f5d792dff4f10927b9ad7472f32c68940adacfbb54c530e2d68b1346cfe34ad3
+isp-ecg-renumbering,fetch,18,reproduce.sh,18,,9d560af82b2c0bc3db38d17997291c205fdefcef1d20e08b684f2c5ee973cac0
+lactation-evidence-ladder,fetch,9,code/02_census.py,47,,5e22a38bbad2623eeb65946745631128959e7b11a97aa2198dbb7933edb67067
+lactose-galactose-warning,fetch,19,code/02_analyze.py,59,Live counts alongside a figure based on packaged values.,8b04ebbe8b89dbb3627bc46087103576ea884fe0a727313948c008f9b030f82b
+lasa-tall-man-pdp,fetch,9,code/census.py,43,,b1cd256036501d86433fce55c0da7b6895870b3ce72892971cc5d1568b5c20db
+leipzig-chd-ecg-concentration,table,6,code/01_primary_analysis.py,13,Uses bundled aggregates. Source rebuilding is separate.,5728fc3db4f17bcb6afc6d84d1646bc66d4912446949a4aefa0dedb42fd29ec1
+levothyroxine-biotin-lag,fetch,13,code/reproduce.py,8,Live counts alongside a figure based on packaged values.,3dcb7276f5e22989b49db833239ad896c6603728508a4a95445bda2707bfb631
+long-covid-harmonization,fetch,50,code/download_data.py,20,,cc268078cb5b5b0146313b7dbe0016e0c323674e24b1e5a5fd22924ec48fc32a
+lsss-monitor-first-band,fetch,10,download_data.py,27,,68dc343b44bef0ec112f89afa1540df9e4ee9e206f4e84c435702bddcbdf9ec0
+lung-screening-heaping,fetch,64,download_data.py,22,,890eb75f8738c5916feca501beb0a64b3238b0b5435a1b6ce5435d9096827996
+mandated-excipient-warnings,fetch,6,code/counts.py,39,,74bffd3014707b6b7e479ba974374902d6ece9ee5807566f40754a0975c49791
+maude-jan1-event-date-heap,fetch,9,code/analyze.py,20,,7b20d0eb44965b6ebaacb31878844dfef7ad9dd8ea2283bcba1ed4d227e7700f
+medqa-answer-key-imbalance,fetch,10,code/reproduce.py,37,,86b125f30f3638c81a4750b352b537154ae24a79cd3fc228ff790b4689594de6
+medrxiv-linkage-decay,fetch,10,code/analysis.py,40,,854e463ff53b790691f131cfa15d6ae5e1347543887dceb7a33c73f379540a7a
+methyl-salicylate-burn-warning,fetch,10,code/reproduce.py,27,,e4c1c64d160c0ea6437e9b930b8002513ebafc219e0cb7c791cc42a248055bbf
+monofilament-one-site-share,fetch,13,reproduce.sh,13,Separate check of coded census counts. Search is outside the script.,4daea9f04c594b2b606f3f4d98ba21ab8c5c0955dee26a849d8d4c68f2305157
+namcs-visit-time,fetch,21,code/reproduce.py,9,,376ac957ff1b518bc84866037dcaef1b80d0d69f3b74c21a0a8200c11eecb87b
+nhanes-weight-identifiability,table,5,code/summarize_audit.py,5,Summary from audit.csv after dependency setup.,c81c0d8ad9c67628a5eec319d91f647f7f6b490ac6def35dea97357341491757
+nhsn-reporting-regimes,fetch,4,code/01_primary_analysis.py,56,,19608e2bb162c8980e00af283b9b442959aa9639c192c41fe49bf54feabfbdbd
+noaa-storm-events-join-deletion,fetch,9,code/analyze.py,80,,f9b621f8c42995e019ac9e00bfca5c733e2aab430f2b25af98e19c3cce07d8f5
+nonsystematic-ae,fetch,10,code/01_census_ae.py,31,,140bf1c2a1f1f6b5c35a2b3cde52eee4691e30dffbf87b2ea1c5df9ccb4fec53
+nwss-wval,table,4,code/01_primary_analysis.py,6,Bundled aggregates.,40065b47390c8d32beaef36191b230bd5e190d673a32a1511887f0e51413f7a6
+ogtt-draw-timing,fetch,6,code/analyze.py,11,,279701201a7875c6af0dba40b8120a80643a4d4a2e45628aaafd02d31496807e
+otp-methadone-takehome-gate,table,4,reproduce.py,10,Arithmetic on embedded counts.,b52e15c9e54e7fe2db765e79c719dde338e544cf71d11d73d0c09b8e1230a481
+paq-domain-format-splice,fetch,22,code/reproduce.py,30,,85ab33b4ff2e2643cb7bf9d8f674b45544e48ef53025883ba9d93206660968a2
+pfas-nasem-tiers,fetch,9,code/download_data.py,22,,c22394cbd827613f1536e6c6b34165620c84b2e97cdd27c08ad6d52ce5e17f6b
+physionet-records-index-integrity,check,8,reproduce.py,158,Classifier self-test plus figure. Live index census is separate.,fcc134d376316e7745cd1c5ce893b89f2a4accebe36730bf3f7e9ed4813bcef3
+pir-missingness-drift,check,10,code/check_headlines.py,11,Figure and selected headline checks on packaged aggregates.,468de8cea39729bdb0eddccff7ac4c09b506727d47ef6c289eb0fa843060b2b3
+places-access2-county-crude,fetch,4,code/reproduce.py,22,,af2e9b1c81ddd45c387383df91d573d056304a87718e739297fef597d2b2778f
+pllr-pregnancy-letter-persistence,fetch,116,code/01_pull_openfda.py,25,,b1eb6bdcbf59d1c1a284d2308b2ebf8fa50612c3ada130476926eaf35370206c
+polysorbate-vaccine-own-naming,fetch,18,code/01_fetch.py,17,Live counts alongside a figure based on packaged values.,489f56740a393037acd37f85caf424fa85065b1a2ecac45857682fe20d64147d
+pregnancy-registry-silence,fetch,184,code/01_fetch_and_primary.py,62,Default fetch path. Four missing inputs block full completion by design.,c381fac29bd952244c867c0c859547c8755866b4bcfe092627e6f3d49cbc5f44
+proxy-self-general-health,fetch,8,analysis/analysis.py,15,,d11f575d2d8de558c90cb4869fd07200f24985106bd14c037fc114d41e0c277a
+ptbxl-label-source-audit,fetch,119,code/download_ptbxl.py,145,,20506f7b307b9c62a3619772c3c45ece7eef01151a959bb4d07f09333c34b707
+pulse-session-panel,fetch,98,code/download_nhanes.py,47,,831a4effe4d54401d40c6910f286bc812b94aad646bba12409bcaf06bcae9f53
+qt-torsade-monitoring-language,fetch,4,code/01_query_openfda.py,39,,997f03990a08cbfe60076f037391b81b7bdaaaeb85543269337019d55364a36e
+ra-dmard-concordance,check,10,code/check_headlines.py,12,Figure and selected headline checks on packaged aggregates.,2e9ce06c37166109a976d3b575e18ec2ce70e7648f0f8763aca3ad540bdf1aa7
+rdw-cutoff-transport,fetch,74,code/download_nhanes.py,62,,e0383da4759ca867e0d7d99db58b4833848cece670e293cd6343092ac95e6d88
+recumbent-standing-gap,fetch,8,code/analysis.py,27,,333c3ec97644b4d2a0e399a229dd35f5c64417bbbd0a42e0ecd3d71a7467ccd0
+retracted-rct-citation-coding,table,4,code/summarize.py,4,Counts from coded pairs.,63073d701f30bafca04926ac1ca57f1e20176f95aad3ef603f06a9b8b52a1396
+rural-gap,fetch,72,code/analysis.py,34,,15aecf4ec80cc9a19a41a8940fda9ab3a58609a19264a62d4217396df3bfd192
+salicylic-wart-diabetes-warning,fetch,4,code/reproduce.py,17,,4228dfb5e1e48e8740b2f2c6df8f8bf8240b05f5c200408de5edcfec63dbf4f3
+sepsis-gates-sep1-rory,table,4,reproduce.py,30,Arithmetic from transcribed totals.,b66c21c358979c9e1883645c8ff9f3b9a693391455749520f1c64ca67a660bba
+session-falsification-nulls,fetch,121,code/download_data.py,49,,fa5388d624e3f6ad4012465b8f1ea0ab36bfdec428e7340ecc218c106d1303f6
+sex-steroid-label-instability,fetch,8,code/download_inspect.py,22,,4c2c6985fa75aa3ad89d41c1aee9bd53701f2ffc6095c47a7f052430d15be0c7
+sexual-identity-spanish-break,fetch,51,reproduce.sh,51,,c6696a96c99893b2b7ecf198ba6b08d9a3acbeb8194a2aa98d89ed78ef43ee32
+single-dose-vial-discard-statement,figure,11,code/make_figure.py,9,Status and nonempty rows checked before plotting. See arithmetic check.,e0fc9e2c62e3d29bcd9a13d9e9b1f85ec9e695650a241beaed13baba6b4d16b8
+single-reading-abi,fetch,110,code/download_nhanes.py,60,Conditional partial exit if mortality inputs are missing.,d157d6f60eead1319637dce0e25e4ad20409de004184d8fc80f642c820bf4c7c
+sleep-instrument-uptake,fetch,4,code/reproduce_break.py,10,,9ae6681ca7b183d6ada11d15b74e0f1b3fa81916e236003c91fae217c129566d
+smartwatch-ecg,fetch,21,code/reproduce.py,9,,d3662c3c89b7e696efe6e9fcdceacde49a4ebd5aeb29b97b5b42af601773bd70
+spirometry-age11-cliff,fetch,143,code/fetch_gli.py,179,Conditional partial exit if reference tables are unavailable.,60ec856251efd8ec849ae11440b425479269f29f36f45f3cf0dd8d2048e1adb7
+statin-pregnancy-contraindication-persistence,fetch,31,code/census.py,53,,9fff3b1c5d5f418db9c820be85a0e687322c649cfc7fc0e44c00fbc202b8c880
+stic-breakpoint-tables-retained,fetch,4,code/01_stic_audit.py,7,,37b3fff461a924daaa4cbf38e9e92131e6949b441ea9a706e1391758bbdf570c
+sulfonamide-cross-allergy-discordance,figure,11,code/make_figure.py,10,Status and nonempty rows checked before plotting. See arithmetic check.,021975f532afe3926eb38b4b7226bbb1103c9a0c779ae7957a9ca39d130e9a93
+supplement-assigned-labels,fetch,13,scripts/download_data.py,25,,bac0f888503bba32e4db258226c314696c15097ff60380ed62b0718aeb6194b5
+svi-zero-tie-percentile-floor,fetch,4,code/reproduce.py,46,,b865c95e399ab552e06cdf425f722223f8661107a49ac212f8d6bef60bae24bb
+taste-order-label,fetch,8,code/analysis.py,21,,757bf15256c3f6be5393d3c48e6f9d6463fac4c916f919868d569d08ec5b0c4f
+tianeptine-faers,fetch,21,code/reproduce.py,14,,0ff3445043a5e2dd0a22e55c9fa05a997a58bd4d3aac4d6a080823dcf69b2006
+tka-bmi40-cutoff-turned-away,table,4,reproduce.py,3,Arithmetic on embedded counts.,697549d841b22c7d9048d1bb358ec4c7572737be9e547c07c7eabfd4157ca83b
+total-arsenic-reflex-speciation,fetch,6,download_data.py,19,,8270602246f9a478dbcaa3f9280830bbf12eac81d4c9cbd2d7033b063177bbff
+urine-creatinine-correction-uptake,setup,4,README.md,22,"After setup, stage files and run code/nhanes_acr.py separately.",720b13ea1c7b7dfcdb1cfe232d713f59b79b1d7a029ff638e4744650d77217b6
+va-formulary-decision-lag,table,6,code/reproduce.py,26,Counts and lags from a packaged cohort table.,6f225a7a2dfe602930f528b647a8b4f0b545807ef2e18d859506313ece407959
+vaccine-syncope-observation,table,15,code/verify_census.py,30,Recomputes counts from packaged CSVs. Source rebuild separate.,52c043025a70b85037a83163bfab6e0f5310d6f541face92544058a9020dabde
+wbc-session-labels,fetch,97,download_data.py,44,,0f514d5c51bc7773585c195cd28518f28c7512cb34a566bda652cea0bd94e3cf
+whtr-vs-waist-measure-choice,fetch,39,code/analysis.py,40,,91a6427261a8f544f5f6169789363e6c763057d2a49ff3b22c2ebd60694a360d
+wuenic-mcv-dropout,fetch,4,code/01_primary_analysis.py,34,,105fb9f935d603c026834dbe8b22be50dee056bc18c3fa31ecef3a85e3c80144
+youth-acr-confirmation,setup,4,README.md,24,"After setup, stage files and run code/analyze.py separately.",603c41a13eb31ce098e081629e422eda14bb4ee661d42d290eb36087f46050ea

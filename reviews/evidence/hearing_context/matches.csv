@@ -1,0 +1,329 @@
+id,queries,focus
+10.1001/jamaoto.2019.1020,qw specific,0
+10.1001/jamaoto.2023.2941,qfreq qh,0
+10.1001/jamaoto.2024.2007,open_citdevice,1
+10.1001/jamaoto.2025.3834,qfreq citmo open_citmo,1
+10.1002/ajim.70021,qw,0
+10.1002/alr.22073,q666,1
+10.1002/alr.22918,qh,0
+10.1002/brb3.70778,qh specific range,1
+10.1002/dmrr.70195,qfreq qw specific,0
+10.1002/iid3.70188,qfreq qh range,1
+10.1002/iid3.70576,qfreq qw specific,0
+10.1002/lary.31317,qh,0
+10.1002/lary.31671,qm obroad,1
+10.1002/lary.31851,qh,0
+10.1002/lary.70287,qh,1
+10.1002/lio2.1031,specific,0
+10.1002/lio2.1228,qm,0
+10.1002/lio2.70270,range,1
+10.1002/lio2.70558,specific obroad ceiling,1
+10.1002/ohn.326,qh,0
+10.1002/ohn.431,open_citdevice,1
+10.1002/ohn.70110,citmo open_citmo,1
+10.1002/ohn.70451,qfreq qw specific obroad ceiling range open_citmo,1
+10.1002/ohn.749,open_citdevice,1
+10.1002/ohn.750,open_citdevice,1
+10.1002/oto2.117,qfreq specific ceiling,1
+10.1002/wjo2.70078,qfreq qh specific,0
+10.1007/978-3-032-19034-5_11,open_citmo,1
+10.1007/s00405-026-10281-1,qh,0
+10.1007/s00405-026-10579-0,qh,0
+10.1007/s10162-024-00961-2,qfreq specific,0
+10.1007/s10916-026-02463-5,open_citwang,1
+10.1007/s11033-024-10098-3,citmo open_citmo,1
+10.1007/s11356-021-16038-z,qh,1
+10.1007/s11356-022-21459-5,qh,0
+10.1007/s11356-023-29788-9,qh,0
+10.1007/s11357-026-02528-w,qh,0
+10.1007/s11606-019-05007-5,q666,1
+10.1007/s12011-026-05326-9,qh,0
+10.1007/s13555-026-01789-9,specific range,1
+10.1007/s40520-025-03119-z,q666,1
+10.1007/s40520-026-03479-0,q666,1
+10.1007/s40615-025-02473-y,qm,0
+10.1007/s40618-024-02406-2,qw specific range,1
+10.1016/j.ajcnut.2024.03.001,specific,0
+10.1016/j.amjoto.2019.102314,range,1
+10.1016/j.amjoto.2026.104873,open_citlary,1
+10.1016/j.amjoto.2026.104963,qh,0
+10.1016/j.amjoto.2026.104974,qh,0
+10.1016/j.annepidem.2025.05.009,qm,0
+10.1016/j.bbi.2019.09.020,qfreq specific,0
+10.1016/j.ecoenv.2022.114279,qh,0
+10.1016/j.ecoenv.2026.121084,qh,0
+10.1016/j.envpol.2021.118772,qh,0
+10.1016/j.envres.2020.109686,specific,0
+10.1016/j.gerinurse.2024.11.006,open_citdevice,1
+10.1016/j.gerinurse.2025.02.011,qh,0
+10.1016/j.heares.2020.108097,qfreq qw specific,0
+10.1016/j.heares.2026.109868,open_citwang,1
+10.1016/j.heliyon.2024.e41393,qfreq qw specific,0
+10.1016/j.jalz.2018.11.004,qw,1
+10.1016/j.jpsychores.2025.112187,qh,0
+10.1016/j.maturitas.2026.108897,open_citlary,1
+10.1016/j.pop.2024.09.009,open_citdevice,1
+10.1016/j.scitotenv.2022.153124,qh,0
+10.1016/j.sleepe.2024.100082,qw q666 qh range,1
+10.1016/j.smhl.2021.100231,specific,0
+10.1016/s2468-2667(23)00190-1,open_citdevice,1
+10.1016/s2666-7568(23)00232-5,range,1
+10.1017/s0007114521004335,qh,0
+10.1017/s0007114525105539,qfreq specific ceiling range,1
+10.1017/s0022215125000635,qh,0
+10.1017/s0022215125000659,qh,0
+10.1017/s0033291718001617,qfreq,0
+10.1017/s0714980826100774,open_citdevice,1
+10.1017/s1368980019002970,qm,0
+10.1017/s1368980023001271,qh specific obroad range,1
+10.1038/s41598-020-60979-3,range,1
+10.1038/s41598-021-01094-9,qh range,1
+10.1038/s41598-024-84341-z,qm qh,0
+10.1038/s41598-025-07168-2,qfreq qw,0
+10.1038/s41598-025-15059-9,qfreq qh,0
+10.1038/s41598-025-15420-y,qfreq qw specific,0
+10.1038/s41598-025-27832-x,qw specific ceiling,1
+10.1038/s41598-025-33815-9,specific,0
+10.1038/s41598-025-93664-4,qfreq specific,0
+10.1038/s41598-025-94253-1,qh,0
+10.1038/s41598-025-97315-6,qw,0
+10.1038/s41598-026-51693-7,specific,0
+10.1038/s42003-022-03691-4,specific,0
+10.1039/d4em00644e,qh,0
+10.1044/2020_aja-20-00025,qfreq specific,0
+10.1044/2020_aja-20-00085,qfreq qw specific,0
+10.1044/2021_aja-21-00138,specific,0
+10.1044/2022_aja-21-00266,qh,0
+10.1044/2023_aja-23-00066,qfreq qw specific ceiling open_citdevice,1
+10.1044/2023_aja-23-00121,qw,0
+10.1044/2023_jslhr-23-00306,open_citdevice,1
+10.1044/2024_aja-23-00116,open_citdevice,1
+10.1044/2024_jslhr-23-00470,open_citdevice,1
+10.1044/2024_jslhr-24-00050,qtrend qh obroad open_citdevice,1
+10.1044/2024_jslhr-24-00423,open_citdevice,1
+10.1044/2026_aja-25-00138,qw specific,0
+10.1044/2026_ajslp-25-00385,open_citdevice,1
+10.1044/2026_jslhr-25-01004,open_citdevice,1
+10.1055/a-2095-7002,qh,1
+10.1055/s-0039-1684045,specific,0
+10.1055/s-0039-1697643,qfreq qw specific,0
+10.1055/s-0040-1701244,specific,0
+10.1055/s-0041-1735520,qh,1
+10.1055/s-0043-1770140,specific,0
+10.1080/00016489.2026.2613135,qh,0
+10.1080/00016489.2026.2685217,qh,0
+10.1080/02713683.2020.1712424,qm,0
+10.1080/10937404.2018.1562391,qfreq,0
+10.1080/14992027.2019.1698068,range,1
+10.1080/14992027.2020.1853260,qfreq qw specific,0
+10.1080/14992027.2021.1983216,qh,0
+10.1080/14992027.2024.2383988,open_citdevice,1
+10.1080/14992027.2024.2391986,qw specific ceiling,1
+10.1080/14992027.2024.2446480,open_citdevice,1
+10.1080/14992027.2025.2466746,open_citdevice,1
+10.1080/14992027.2025.2505979,open_citdevice,1
+10.1080/14992027.2026.2668497,open_citdevice,1
+10.1080/14992027.2026.2746948,open_citdevice,1
+10.1080/14992027.2026.2751781,qh,0
+10.1080/17483107.2025.2540053,open_citdevice,1
+10.1089/ars.2021.0166,qfreq specific,0
+10.1093/ageing/afy002,qfreq qw,1
+10.1093/ajcn/nqaa310,qh,0
+10.1093/ejendo/lvae050,q666,1
+10.1093/gerona/glab214,qfreq qh,0
+10.1093/gerona/glag214,qfreq qw specific,0
+10.1093/geronb/gbaf261,open_citdevice,1
+10.1093/geroni/igab046,qfreq q666 specific ceiling,1
+10.1093/geroni/igac059,qw q666,1
+10.1093/jbmrpl/ziaf062,citmo open_citmo,1
+10.1093/jn/nxy058,qw,1
+10.1097/aud.0000000000000678,qfreq qw specific,1
+10.1097/aud.0000000000000802,qw specific,0
+10.1097/aud.0000000000001219,qh,0
+10.1097/aud.0000000000001368,specific ceiling,1
+10.1097/aud.0000000000001420,obroad,1
+10.1097/aud.0000000000001474,qh,0
+10.1097/aud.0000000000001494,open_citdevice,1
+10.1097/aud.0000000000001514,qfreq specific open_citdevice,1
+10.1097/aud.0000000000001696,specific,0
+10.1097/aud.0000000000001781,qw qh specific ceiling,1
+10.1097/aud.0000000000001916,open_citdevice,1
+10.1097/mao.0000000000003317,qh,0
+10.1097/mao.0000000000003343,obroad,1
+10.1097/mao.0000000000003683,qh,1
+10.1097/mao.0000000000003894,qm,0
+10.1097/mao.0000000000004225,open_citdevice,1
+10.1097/mao.0000000000004359,qm open_citmo open_citdevice,1
+10.1097/md.0000000000039711,qfreq qh specific range,1
+10.1097/md.0000000000044401,qfreq qw qh,0
+10.1097/md.0000000000044571,qh,0
+10.1097/md.0000000000046588,open_citdevice,1
+10.1097/md.0000000000047108,qh,0
+10.1097/md.0000000000047745,qfreq qh,0
+10.1097/md.0000000000049004,qh,0
+10.1097/md.0000000000049234,qm qh open_citlary,1
+10.1097/md.0000000000049873,qh,0
+10.1101/2025.08.13.25333551,qh,0
+10.1101/cshperspect.a033258,qfreq specific,0
+10.1109/cme67420.2025.11239342,open_citmo,1
+10.1109/icassp49660.2025.10887737,open_citdevice,1
+10.1109/waspaa66052.2025.11230929,open_citdevice,1
+10.1111/ggi.14992,open_citdevice,1
+10.1111/jdi.14082,q666,1
+10.1111/jgs.70581,qh,0
+10.1121/10.0011739,specific,0
+10.1121/10.0014418,qfreq specific,0
+10.1121/10.0016853,qfreq specific,0
+10.1121/10.0019880,qfreq specific,0
+10.1121/10.0021339,open_citdevice,1
+10.1136/bmjopen-2022-062535,qfreq qw qh range,1
+10.1136/bmjopen-2023-083017,qw specific range,1
+10.1136/spcare-2022-003684,qh,0
+10.1155/mi/2294661,qfreq specific,0
+10.1159/000545789,open_citdevice,1
+10.1177/00034894251405679,citmo open_citmo,1
+10.1177/01455613241271632,qm,0
+10.1177/01455613251370503,citmo open_citmo,1
+10.1177/01640275261477763,open_citdevice,1
+10.1177/03010066251386575,citmo open_citmo,1
+10.1177/08919887251336461,citmo open_citmo,1
+10.1177/08982643261511386,open_citdevice,1
+10.1177/09574271251351681,qm,0
+10.1177/10998004241261400,qh,0
+10.1177/1533317519871167,qfreq specific,0
+10.1177/19160216251347597,qw specific,0
+10.1177/23312165211015881,qfreq,0
+10.1177/23312165231160978,qfreq qw q666 specific ceiling range,1
+10.1177/23312165231162727,q666 ceiling range,1
+10.1177/23312165241260041,qfreq qw specific ceiling open_citdevice,1
+10.1177/23312165241273342,qfreq specific ceiling open_citdevice,1
+10.1177/23312165251317923,qw specific,0
+10.1177/23312165261461348,open_citdevice,1
+10.1186/s12877-024-04935-0,qfreq specific ceiling,1
+10.1186/s12877-025-06829-1,open_citdevice,1
+10.1186/s12877-026-08754-3,qfreq qw specific,0
+10.1186/s12889-023-17204-3,qh,0
+10.1186/s12889-024-17852-z,open_citdevice,1
+10.1186/s12889-024-18065-0,qh specific,0
+10.1186/s12889-024-18108-6,qfreq specific,0
+10.1186/s12889-024-18426-9,qfreq qtrend qdt q666 qh obroad ceiling range,1
+10.1186/s12889-025-23052-0,qfreq qh specific range,1
+10.1186/s12889-025-23997-2,citmo open_citmo,1
+10.1186/s12889-025-25489-9,qfreq qh specific ceiling,1
+10.1186/s12889-026-26653-5,citmo open_citmo,1
+10.1186/s12916-023-02998-1,qfreq specific ceiling,1
+10.1186/s12944-023-01896-y,qh,0
+10.1186/s12944-024-02119-8,qw q666 qh ceiling range,1
+10.1186/s12944-024-02331-6,qh ceiling,1
+10.1186/s12944-026-02910-9,qfreq q666 qh specific,1
+10.1186/s13195-026-02166-6,open_citdevice,1
+10.1186/s13293-022-00457-9,ceiling,1
+10.1186/s13690-018-0300-6,qfreq,0
+10.1186/s13690-026-01854-x,citmo open_citmo open_citdevice open_citlary,1
+10.1186/s40798-026-01053-6,open_citdevice,1
+10.1186/s41043-025-00851-0,qfreq qh specific,0
+10.13201/j.issn.2096-7993.2026.03.005,qh,0
+10.1371/journal.pone.0231632,qfreq qw specific,1
+10.1371/journal.pone.0243001,qm,0
+10.1371/journal.pone.0275775,qh,0
+10.1371/journal.pone.0291396,qh,0
+10.1371/journal.pone.0298457,specific,0
+10.1371/journal.pone.0310953,open_citdevice,1
+10.1371/journal.pone.0319386,qh,0
+10.1371/journal.pone.0331105,qw qh specific open_citlary,1
+10.1371/journal.pone.0341169,open_citdevice,1
+10.1371/journal.pone.0350685,qw specific open_citdevice,1
+10.14639/0392-100x-a1581,open_citdevice,1
+10.14744/semb.2024.23080,specific,0
+10.18332/tid/208812,qh,0
+10.20944/preprints202512.2544.v1,qh,0
+10.21053/ceo.2026-00150,qh obroad,1
+10.21203/rs.3.rs-10712456/v1,qh,0
+10.21203/rs.3.rs-3445985/v1,qh,0
+10.21203/rs.3.rs-5301331/v1,qh,0
+10.21203/rs.3.rs-593523/v1,qh,1
+10.21203/rs.3.rs-6161836/v1,qm obroad,1
+10.21203/rs.3.rs-7935208/v1,qtrend qh,0
+10.2139/ssrn.7518005,open_citmo,1
+10.2147/cia.s246662,qm range,1
+10.2147/jir.s337737,qfreq qh specific range,1
+10.2147/jmdh.s454678,qw qh specific range,1
+10.2147/jmdh.s481288,qh specific,0
+10.2337/dc23-2341,qfreq qw specific,0
+10.2478/aiht-2025-76-3968,open_citdevice,1
+10.2903/j.efsa.2024.8488,qfreq specific ceiling,1
+10.31004/s-jkt.v5i3.60556,open_citdevice,1
+10.3346/jkms.2025.40.e289,qh obroad,1
+10.3346/jkms.2026.41.e257,qm,0
+10.3349/ymj.2024.0142,qfreq qw specific,0
+10.3389/fauot.2023.1223209,qfreq specific,0
+10.3389/fauot.2026.1975143,open_citmo,1
+10.3389/fdgth.2021.723533,qh specific,0
+10.3389/fendo.2023.1216718,qfreq specific,0
+10.3389/fendo.2024.1339731,qh,0
+10.3389/fendo.2026.2029504,qw specific range,1
+10.3389/fnagi.2022.770159,qh,0
+10.3389/fnagi.2022.953815,qfreq qh specific,0
+10.3389/fnagi.2024.1415494,qm qh,1
+10.3389/fneur.2023.1115252,qh ceiling,1
+10.3389/fneur.2024.1369492,qfreq qh specific,0
+10.3389/fneur.2024.1436238,qh range,1
+10.3389/fneur.2024.1501561,citmo open_citmo,1
+10.3389/fnins.2018.00125,qfreq,0
+10.3389/fnins.2022.1005148,qw ceiling,1
+10.3389/fnins.2025.1621044,qfreq qw qm qh specific ceiling range,1
+10.3389/fnmol.2021.678510,specific,0
+10.3389/fnut.2024.1390953,qh range,1
+10.3389/fnut.2024.1421605,qfreq qtrend specific,0
+10.3389/fpubh.2024.1410601,range,1
+10.3389/fpubh.2024.1431122,qh range,1
+10.3390/antiox12040878,qfreq qw specific,0
+10.3390/antiox14121397,qfreq specific,0
+10.3390/antiox9121177,specific,0
+10.3390/audiolres13050062,open_citdevice,1
+10.3390/audiolres15030052,open_citdevice,1
+10.3390/audiolres15060175,open_citdevice,1
+10.3390/audiolres16020037,qh specific,0
+10.3390/audiolres16040111,qfreq qw q666 qh specific ceiling open_citdevice,1
+10.3390/audiolres16060198,open_citmo open_citdevice,1
+10.3390/biomedicines13123116,qfreq specific,0
+10.3390/diagnostics16132025,qfreq specific,0
+10.3390/healthcare11162253,open_citdevice,1
+10.3390/ijerph17113916,qm,0
+10.3390/ijerph182211945,qh,0
+10.3390/jcm12062251,specific,0
+10.3390/jcm12062347,qw specific,0
+10.3390/jcm14217492,qh,0
+10.3390/life12070930,specific,0
+10.3390/medicina59071273,qm,0
+10.3390/medicina60101596,qh,0
+10.3390/nu11020307,qfreq qw specific,0
+10.3390/nu11040896,qm,0
+10.3390/toxics12030191,ceiling,1
+10.3390/toxics13090801,qw qh specific,0
+10.3766/jaaa.250302,citmo open_citmo,1
+10.3897/ap.10.e0558,open_citmo,1
+10.3928/00989134-20240313-02,open_citdevice,1
+10.4082/kjfm.21.0148,qh,0
+10.4082/kjfm.22.0137,qh,0
+10.4102/sajcd.v73i1.1175,citmo open_citmo,1
+10.4103/nah.nah_142_24,qfreq,0
+10.4103/nah.nah_212_25,qfreq q666 qh specific,1
+10.4103/nah.nah_248_25,qw q666 citmo open_citmo open_citdevice,1
+10.4103/nah.nah_48_20,qh,0
+10.4274/balkanmedj.galenos.2025.2025-6-78,qfreq qh specific ceiling,1
+10.5152/iao.2025.231356,qh,0
+10.5281/zenodo.17747522,open_citmo,1
+10.5281/zenodo.22845226,open_citmo,1
+10.54963/entu.v16i3.100576,open_citmo,1
+10.56031/2576-215x.1125,citmo open_citmo,1
+10.64898/2026.08.13.26360183,qh,0
+10.64898/2026.09.11.26362649,qh,1
+10.7150/ijms.139617,qh,0
+10.7874/jao.2023.00458,qm,0
+https://openalex.org/w7213858740,open_citdevice,1
+pmc/pmc11231130,q666,1
+pmc/pmc11688754,qw q666,1
+pmc/pmc12755232,qfreq qw q666 specific ceiling,1
+pmc/pmc6840740,q666,1
+pmc/pmc7741497,qw q666,1

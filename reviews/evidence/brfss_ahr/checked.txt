@@ -1,0 +1,6 @@
+2024 Annual | median + DC 25/25 | states only 9 | mean + DC 4 | subgroup median 2/46 | outside by >0.1 US 1/23, state/DC 0/1127
+All three earlier-edition directional checks passed.
+2025 Annual | median + DC 27/27 | states only 15 | mean + DC 5 | subgroup median 4/48 | outside by >0.1 US 2/24, state/DC 0/1200
+2026 Annual | median + DC 25/26 | states only 10 | mean + DC 2 | subgroup median 4/48 | outside by >0.1 US 3/24, state/DC 0/1151
+Same-measure check | 71/71 headline median matches, 0 reported intervals | 142 subgroup intervals, 22/142 within 0.1 point of the median
+2024 to 2025 obesity change | AHR -0.6 | common median -0.7 | pooled +0.38 | common pooled -0.18 points

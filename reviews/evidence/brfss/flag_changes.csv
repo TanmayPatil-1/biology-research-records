@@ -1,0 +1,5 @@
+episode,indicator,shipped_sign_flip_any,revised_sign_flip_any
+2021->2022,arthritis,True,False
+2021->2022,cancer_other,True,False
+2022->2023,no_coverage,True,False
+2023->2024,no_coverage,True,False

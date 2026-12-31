@@ -1,0 +1,5 @@
+file,retrieved_utc,url,sha256,bytes,pages
+Compare 2025,2026-12-31,https://www.cdc.gov/brfss/annual_data/2025/pdf/Compare_2025-508.pdf,7bb8143f8f2f218317363962fe79f98fe38ca42a50ead505aaa809251610aa7b,262543,9
+Compare 2024,2026-12-31,https://www.cdc.gov/brfss/annual_data/2024/pdf/Compare_2024-508.pdf,99bab79ee95439953f48cf3be3a3782cd480f460c871b4f38b59f4312d0a88da,409683,9
+Overview 2025,2026-12-31,https://www.cdc.gov/brfss/annual_data/2025/pdf/Overview_2025-508.pdf,0281938f04c03fd0405170e0b0bec9bc4f7eed02348174502364717e3150ae03,225559,9
+Overview 2024,2026-12-31,https://www.cdc.gov/brfss/annual_data/2024/pdf/Overview_2024-508.pdf,e08952dadace276110af1efd005224c150801ce46e0c7baa78407eb1980af17e,267231,8

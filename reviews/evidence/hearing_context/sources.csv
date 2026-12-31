@@ -1,0 +1,14 @@
+label,file,sha256,url
+Mo,mo.xml,f5cc99ef20e0dfc2d01e2200e8931491b381abc8ae74e9d521a0352335570e82,https://pmc-oa-opendata.s3.amazonaws.com/PMC11000291.1/PMC11000291.1.xml
+Humes,humes.xml,cbc32310412bd4badd304816976a788411d414a5a1bf256798a576420ef81651,https://pmc-oa-opendata.s3.amazonaws.com/PMC10017936.1/PMC10017936.1.xml
+Device,PMC10084570.xml,44a44ecda2e85369fb3dfab10b6b2a8f238f4888f6a8941aadbbb5c67a3d5cd7,https://pmc-oa-opendata.s3.amazonaws.com/PMC10084570.1/PMC10084570.1.xml
+Wang,PMC13510126.xml,568d6413d1a1f50cc3f27efb6511139c15e4a12c7c7224d4d3978f63496ffee9,https://pmc-oa-opendata.s3.amazonaws.com/PMC13510126.1/PMC13510126.1.xml
+Small,PMC10885690.xml,05da2df6c528b4ee9b1b23f1b151c0823646bd19ee2fb3f291494604911f19df,https://pmc-oa-opendata.s3.amazonaws.com/PMC10885690.1/PMC10885690.1.xml
+Occup,Occup.xml,2ba102b255119a26735d11d86efdee7eb1e552f71bcceac741716de407c50435,https://pmc-oa-opendata.s3.amazonaws.com/PMC10108722.1/PMC10108722.1.xml
+Simple,Simple.xml,bd972351e93435d2c204bffbda3fff4b32e53a922e9cb0e4bb3f04ed57d35ec8,https://pmc-oa-opendata.s3.amazonaws.com/PMC11179497.1/PMC11179497.1.xml
+HRS,HRS.xml,c897e88b0f14fee74885fbdec771f8c0cc4e8301f60bfaaf05a51aa61734a3f1,https://pmc-oa-opendata.s3.amazonaws.com/PMC13868025.1/PMC13868025.1.xml
+Wang supplement,wang_sup.zip,e3d07c281e7be09e27ac0e707e21e64401efe5ad9df38da86b9f8d0f2c024fac,https://pmc-oa-opendata.s3.amazonaws.com/PMC13510126.1/audiolres-16-00111-s001.zip
+Public threshold data,P_AUX.xpt,0b7263c229d558e651de2a22207634266b8abf6e97827ba21c4568a0e1f6c4ea,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_AUX.xpt
+Public demographics,P_DEMO.xpt,2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt
+Danis abstract,lary.json,a57e3b100426bb2cd829a8733cba31de6a34be06f6063a4380ae53e9e2173f8b,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Flary.31671&format=json&resultType=core&pageSize=100
+Danis access,openlary.json,7d4b856effb50762ceacff9dfeb5b293e8f4f2c13681d08f378676febc27c25c,https://api.openalex.org/works/https://doi.org/10.1002/lary.31671

@@ -1,0 +1,21 @@
+gt25 710/1230 vs 456/946, difference +9.5206 unweighted points
+ge35 444/1230 vs 242/946, difference +10.5162 unweighted points
+16 literature query tallies, 328 keys and 27 Mo citation keys reconcile.
+Both public XPT digests and all three aggregate rows agree. Adding 3 kHz changes no eligibility in this replay.
+qfreq 77 returned of 77 digest unchanged
+qtrend 4 returned of 4 digest unchanged
+qdt 1 returned of 1 digest unchanged
+qw 55 returned of 55 digest unchanged
+qm 22 returned of 22 digest unchanged
+q666 22 returned of 22 digest unchanged
+qh 115 returned of 115 digest unchanged
+specific 104 returned of 104 digest unchanged
+obroad 11 returned of 11 digest unchanged
+citmo 16 returned of 16 digest unchanged
+ceiling 29 returned of 29 digest unchanged
+range 31 returned of 31 digest unchanged
+open_citmo 27 returned of 27 digest unchanged
+open_citdevice 60 returned of 60 digest unchanged
+open_citwang 2 returned of 2 digest unchanged
+open_citlary 5 returned of 5 digest unchanged
+Match list reproduced from 16 frozen responses.

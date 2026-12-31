@@ -1,0 +1,2 @@
+query_date_utc,total,returned,title_filter_count,url,raw_sha256
+2026-12-31,106,106,31,https://api.openalex.org/works?filter=cites%3AW2557225437&per-page=200&select=id%2Cdoi%2Ctitle%2Cpublication_year,43089da8b1d50dd0bdf853c38ae77151a194039c98e88d751ea3eeaea3797f4e

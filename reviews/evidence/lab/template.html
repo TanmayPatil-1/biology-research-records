@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Research checks · Four interactive exhibits</title>
+<style>
+:root{--paper:#f6f5ef;--ink:#122f39;--teal:#00695e;--soft:#e3f1eb;--rust:#a74423;--wash:#f9ebe2;--muted:#496269;--line:#cfdbd8;--card:#fff;--light:#f1f6f5}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}button,a,select,input{font:inherit;accent-color:var(--teal);color:inherit}a{color:var(--teal);text-underline-offset:.2em}p,h1,h2,h3{margin:0}p+p{margin-top:.7em}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(31px,3.6vw,51px);max-width:880px}h2{font-size:clamp(24px,2.3vw,33px)}h3{font-size:1.1rem;line-height:1.3}.wrap{width:min(1180px,92vw);margin:auto}.mast{background:var(--ink);color:white}.mast .wrap{display:flex;gap:1em;align-items:center;justify-content:space-between;min-height:54px;padding:10px 0;font-size:13px}.brand,.k{font-size:12px;letter-spacing:.12em;font-weight:750;text-transform:uppercase}.brand{color:#a2e2d3}.k{color:var(--teal)}nav{display:flex;gap:8px;border-bottom:1px solid #afbfbc;align-items:stretch}nav button{font-weight:650;font-size:15px;border:0;background:none;border-radius:0;color:var(--muted);border-bottom:3px solid transparent;padding:16px 18px 13px}nav button:first-child{padding-left:6px}nav button[aria-pressed=true]{color:var(--ink);border-color:var(--teal)}nav span{font-size:12px;color:var(--teal);margin-right:7px}button{cursor:pointer;border-radius:5px;padding:8px 13px;border:1px solid var(--line);font-size:14px;background:white;font-weight:550}button:hover,nav button:hover,button:active{background:var(--soft)}:focus-visible{outline:3px solid #bf6119;outline-offset:3px}.hero{padding:29px 0 22px}.hero .k{margin-bottom:10px}.lead{margin-top:11px;max-width:870px;color:var(--muted);font-size:16px;line-height:1.52}.grid{display:grid;grid-template-columns:1.52fr 1fr;gap:18px;align-items:stretch}.block{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:clamp(17px,2.25vw,29px);min-width:0}.block h2+p,.block h3+p{margin-top:10px}.mt{margin-top:18px}.flex{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.controls{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 18px}.controls>label{flex:auto}.controls>label:first-child{flex:2}.controls label,label{font-size:14px;font-weight:680}.controls label>span{display:block;padding-bottom:6px}select,input[type=search]{width:100%;min-width:0;padding:10px 12px;border-radius:6px;border:1px solid #aabeb8;font-size:15px;font-weight:500;background:#fff;line-height:1.3}.controls label{min-width:0}.note{color:var(--muted);font-size:14px;line-height:1.55}.sep{border-top:1px solid var(--line);margin:18px 0}.big{font:normal clamp(38px,4vw,54px)/1.14 Georgia,serif;letter-spacing:-.04em;color:var(--teal);margin:8px 0}.unit{font-size:.49em;letter-spacing:-.02em}.accent{background:var(--soft);padding:12px 16px;border-radius:6px;color:#164d47;margin-top:16px;font-size:15px}.warn{color:var(--rust)}.rust{background:var(--wash);color:#89391f}.mini{font-size:13px;color:var(--muted);margin:5px 0 0}.scale-wrap{width:100%}svg{display:block;width:100%;height:auto;overflow:visible}svg text{font-family:system-ui,sans-serif;fill:var(--muted);font-size:13px;letter-spacing:0;font-variant-numeric:tabular-nums}svg .label{font-weight:650;fill:var(--ink)}svg .t{fill:var(--teal);font-weight:700}svg .r{fill:var(--rust);font-weight:700}.swatch{display:inline-block;height:10px;width:10px;background:var(--rust);margin:0 6px 0 0}.swatch.teal{border-radius:50%;background:var(--teal)}.key{display:flex;gap:17px;flex-wrap:wrap;margin:10px 0 0;color:var(--muted);font-size:14px}.key span{display:flex;align-items:center}.labelrow{display:flex;justify-content:space-between;gap:9px;align-items:center}.labelrow output{font-weight:bold;color:var(--teal)}input[type=range]{width:100%;margin:12px 0;cursor:pointer}.dark{background:var(--ink);border-color:var(--ink);color:white}.dark .note{color:#d4e3e3}.dark .k,.dark .big{color:#a2e2d3}.dark .sep{border-color:#44646a}.dark p{font-size:15px}table{width:100%;border-collapse:collapse;margin:13px 0;font-size:14px}th,td{text-align:right;padding:8px 7px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--muted);font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}.navy{color:var(--ink);font-weight:700}.links{display:flex;gap:20px;flex-wrap:wrap;padding-top:15px;font-size:14px;font-weight:620}.caption{border-top:1px solid var(--line);margin-top:18px;padding:16px 0}.mid{padding:26px 0 13px}.mid p{max-width:870px;margin-top:9px}footer{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin:8px 0 24px;padding:18px 0}footer button{white-space:nowrap}.chart{margin:10px auto;max-width:720px}.num{font-size:22px;font-weight:700;color:var(--teal)}.pair{display:flex;gap:12px;align-items:stretch;justify-content:space-between;flex-wrap:wrap}.pair>div{flex:1;min-width:110px}.line-title{display:flex;justify-content:space-between;align-items:center;gap:12px}.valuebox{padding:13px;background:var(--light);border-radius:5px}#examples{margin-bottom:18px;gap:7px}#examples button{font-size:13px}#which{flex:1.5;min-width:0}#areaCtrl>label{flex:1}.scroll{overflow-x:auto}.instructions{display:block;font-size:14px;color:var(--muted);margin:9px 0}.bridge{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}.bridge strong{font-size:18px;white-space:nowrap}.footkey{margin-bottom:12px}.muted{color:var(--muted)}.empty{padding:16px;background:var(--wash);border-radius:6px}details summary{cursor:pointer;font-size:15px;font-weight:650}details p{margin:11px 0}.strong{font-weight:700}button.pill-active{background:var(--teal);color:white;border-color:var(--teal)}.subtle{font-size:13px;font-weight:500;color:var(--muted)}.accent b{font-weight:700}.adjust{font-size:15px;font-weight:600;border-radius:5px;color:var(--teal)}.nosplit{white-space:nowrap}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.wrap{width:min(94vw,700px)}.mast .wrap{font-size:12px}.brand{font-size:11px;letter-spacing:.07em}.hero{padding:24px 0 17px}.controls{flex-direction:column;gap:10px}.block{padding:18px}.big{font-size:40px}nav{gap:4px;justify-content:space-between}nav button{font-size:14px;padding:13px 5px 10px}nav span{display:none}footer{flex-wrap:wrap}.controls>label,.controls>label:first-child{flex:none}.mini,.note{font-size:14px}.grid{gap:12px}.key{gap:9px}.caption{font-size:14px}.linkbox{padding-top:18px}.hero .k{font-size:11px}.controls select{font-size:14px}.links{gap:10px 18px}.block h2{font-size:24px}.chart .gridlabel{font-size:12px}}@media(max-width:420px){.mast .wrap>span:last-child{max-width:126px;text-align:right}.valuebox{padding:10px}nav button{font-size:13px}.controls select{padding-left:7px}.block{padding:15px}.big{font-size:37px}.scroll table{font-size:13px}th,td{padding:7px 4px}#counts th{font-size:12px}}@media print{.mast{background:white;color:black}.brand{color:var(--ink)}body{background:white}nav,footer button,#examples,.no-print{display:none}.dark{background:white;color:var(--ink)}.dark .k,.dark .big,.dark .note{color:var(--ink)}.block{break-inside:avoid}.wrap{width:100%}a{color:inherit}}
+#gradeSelect{max-width:260px}#tailRow{align-items:start}.capGrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}#ccSub{font-weight:650}#difference,#coverage{max-width:900px}#states .bridge strong{min-width:83px;text-align:right}.readout{min-height:2em;margin:12px 0}#flipMeter{font-size:1.4rem}.tag{display:block;color:var(--teal);font-weight:700;font-size:14px;margin-top:9px}@media(max-width:820px){#gradeSelect{max-width:none}.capGrid{grid-template-columns:1fr}nav{display:grid;grid-template-columns:1fr 1fr;gap:3px}nav button{background:white}nav span{display:inline-block}#states .bridge strong{min-width:unset}}
+</style>
+</head><body>
+<header class="mast"><div class="wrap"><span class="brand">Biology research records</span><span>Methods review &nbsp; / &nbsp; 31 Dec 2026</span></div></header>
+<main class="wrap">
+<nav aria-label="Choose an exhibit"><button data-page="hearing" aria-pressed="true"><span>01</span>Hearing loss</button><button data-page="states" aria-pressed="false"><span>02</span>Obesity trends</button><button data-page="areas" aria-pressed="false"><span>03</span>Uninsured rates</button><button data-page="budget" aria-pressed="false"><span>04</span>Medication costs</button></nav>
+<noscript>JavaScript is required for the calculators. See the accompanying PDF for the findings.</noscript>
+<section id="hearing">
+<div class="hero"><div class="k">NHANES &nbsp; / &nbsp; U.S. adults aged 70 and older</div>
+<h1>Who counts in a hearing test?</h1>
+<p class="lead">The study defined hearing loss using four frequencies. Requiring readings at three more can exclude people with measurable hearing loss. Compare both rules, then see what unresolved exams could change.</p></div>
+<div class="controls"><label id="gradeSelect"><span>Hearing loss threshold</span><select id="grade"><option value="35">≥35 dB · Moderate or worse</option><option value="20">≥20 dB · Any loss</option></select></label><label><span>Measurement rule</span><select id="rule">
+<option value="strict">Stringent exam checks</option>
+<option value="strict_outside_666_ok">Stringent + allow no response outside the outcome</option>
+<option value="reconstruct">Reconstructed study sample</option>
+
+
+</select></label><label><span>Age distribution</span><select id="mix"><option value="0">Each survey cycle</option><option value="1">Fixed U.S. 2000 age mix</option></select></label></div>
+<div class="grid"><article class="block"><h2>Estimated hearing loss</h2><div class="key"><span><i class="swatch"></i>Seven frequencies</span><span><i class="swatch teal"></i>Four frequencies</span></div><div id="curve" class="chart"></div><p id="ruleNote" class="note"></p></article>
+<article class="block dark" aria-live="polite"><p class="k">2017–18 &nbsp; / &nbsp; Four minus seven</p><div id="delta" class="big"></div><p id="ci"></p><div class="sep"></div><p id="added"></p><div class="sep"></div><p class="k">Change since 2005–06</p><p id="decline"></p><p class="note" id="declineCI"></p></article></div>
+<article class="block mt"><h3>Denominators behind the estimates</h3><div class="scroll" id="counts"></div><p class="note">Counts are unweighted. Percentages use examination weights. The outcome uses the selected cutoff for the better-ear average at 0.5, 1, 2 and 4 kHz. The extra readings are at 3, 6 and 8 kHz in both ears. The fixed mix uses U.S. 2000 weights at ages 70–74, 75–79 and 80+. Intervals for paired differences use survey linearization. Differences use unrounded values.</p></article>
+<article class="block mt">
+<h2>What if the maximum accepted reading changed?</h2>
+<p>Older surveys recorded 8 kHz values up to 110 dB. The 2017–18 maximum was 95 dB in the stringent group. This stress test discards earlier high readings to see how much of the comparison depends on range.</p>
+<div class="capGrid mt"><div><label for="cap">Accept 8 kHz readings up to</label><select id="cap" style="margin-top:7px"><option value="unchanged">All numeric readings</option><option value="only_8k_95">95 dB · Observed later maximum</option><option value="only_8k_90">90 dB · Approximate manual limit</option><option value="only_8k_80">80 dB</option><option value="only_8k_85">85 dB</option><option value="only_8k_100">100 dB</option><option value="only_8k_105">105 dB</option><option value="only_8k_110">110 dB</option></select>
+<p class="note mt" id="capBasis"></p></div><div><p class="k">Difference between estimated changes</p><div id="capEffect" class="big"></div><p id="capCI"></p></div></div>
+<p class="note" id="capInfo"></p><p class="note">The four-frequency estimate never uses 8 kHz. This exercise changes eligibility for the seven-frequency estimate. Discarding observations cannot reproduce the equipment or establish what caused the difference.</p>
+</article>
+<div class="mid"><h2>Could unresolved tests erase the decline at ≥20 dB?</h2><p class="lead">This separate calculation always uses the stringent four-frequency screen at ≥20 dB. At ≥35 dB, unresolved outcomes can erase the decline even for completed exams. Vary the assumed hearing loss among unresolved exams. The denominator includes everyone in the selected group, even when their outcomes are unknown.</p></div>
+<div class="grid"><article class="block"><div class="controls"><label><span>Denominator</span><select id="target"><option value="all_mec">Everyone examined in the mobile center</option><option value="complete">Complete audiometry only</option><option value="complete_or_partial">Complete or partial audiometry</option></select></label></div>
+<div id="boundsChart" class="chart"></div><div class="note" id="boundsText"></div>
+</article>
+<article class="block"><p class="k">Assumed share with hearing loss</p><p class="note">Only the unresolved portion of each year changes.</p><div class="sep"></div>
+<div class="labelrow"><label for="early">2005–06</label><output for="early" id="ep"></output></div><input type="range" id="early" value="50" min="0" max="100" step="1">
+<div class="labelrow"><label for="late">2017–18</label><output for="late" id="lp"></output></div><input type="range" id="late" value="50" min="0" max="100" step="1">
+<div class="flex no-print"><button id="worst">Upper bound</button><button id="best">Lower bound</button><button id="resetBounds">Both 50%</button></div>
+<div class="accent" id="hypothesis" aria-live="polite"></div></article></div>
+<div class="caption note"><b>Read this as a sensitivity analysis.</b> The broad target includes classifiable partial exams. Completion can depend on hearing. The bounds hold the observed data and weights fixed and omit sampling uncertainty. The original authors’ precise code is unavailable. Changes in equipment, eligibility and who came for exams prevent a causal interpretation.
+<div class="links"><a href="https://doi.org/10.1186/s12889-024-18426-9">Mo et al. (2024)</a><a href="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/AUX_J.htm">NHANES codebook</a><a href="https://doi.org/10.3390/audiolres16040111">Wang et al. (2026)</a><a href="https://github.com/TanmayPatil-1/biology-research-records/tree/codex/evidence-review/reviews/evidence/hearing_quality">Analysis and checks</a></div></div></section>
+<section id="states" hidden>
+<div class="hero"><div class="k">Behavioral Risk Factor Surveillance System &nbsp; / &nbsp; 2024 to 2025</div><h1>Which states count in a U.S. trend?</h1>
+<p class="lead">One CDC obesity series rose from <b>33.1% to 33.5%</b> while a second, the median over reporting states and DC, fell from <b>34.2% to 33.6%</b>. Even when the calculation stays the same, changing which states report can change the direction.</p></div>
+<div class="controls"><label><span>Survey measure</span><select id="measure"><option value="obesity">Obesity</option><option value="copd">COPD, emphysema or chronic bronchitis</option><option value="fair_poor_health">Fair or poor self-rated health</option><option value="diabetes">Diagnosed diabetes · narrower denominator</option><option value="diabetes_inclusive">Diagnosed diabetes · broader denominator</option></select></label>
+<label><span>Age distribution</span><select id="std"><option value="crude">As observed</option><option value="fixed6">Six fixed age bands</option><option value="fixed3">Three fixed age bands</option></select></label></div>
+<div class="grid"><article class="block"><h2>Two estimates of change</h2><p class="note">Survey-weighted pooled estimates in percentage points. Lines show nominal 95% intervals. Zero means no change.</p><div id="statesChart" class="chart"></div><div class="scroll" id="frameTable"></div></article>
+<article class="block dark" aria-live="polite"><p class="k">Available minus common</p><div class="big" id="frameGap"></div><p id="gapInterval"></p><div class="sep"></div><p id="interpret"></p><p class="note">Most of the same respondents enter both calculations. Subtracting the two estimates before calculating uncertainty accounts for this overlap.</p></article></div>
+<article class="block mt"><h3>The two frames</h3><p>California, Mississippi and Nevada are present only in 2024. Tennessee appears only in 2025. The common panel contains 46 states and Washington, DC. The fixed-age comparisons use the same 2024 common-panel age weights in both years.</p><p id="measureText" class="note"></p></article>
+<div class="mid"><h2>What would the four states have to contribute?</h2><p class="lead">This separate exercise focuses on obesity and holds the distribution of states and adult ages fixed using 2024 Census weights. These four states represent 15.55% of that reference. Try a value for their unobserved average change.</p></div>
+<div class="grid"><article class="block"><label for="ageRef">Fixed reference within each state</label><select id="ageRef" style="margin-top:7px"><option value="three">Three age bands</option><option value="all">State alone</option><option value="six">Six age bands</option></select><div class="sep"></div><div class="labelrow"><label for="unseen">Assumed average change</label><output for="unseen" id="delta4"></output></div><input type="range" id="unseen" min="-3" max="3" step=".05" value="0">
+<div class="flex no-print"><button data-rise="-1">−1 point</button><button data-rise="0">No change</button><button data-rise="1">+1 point</button></div>
+<div class="accent" aria-live="polite"><b id="flipMeter"></b><div id="equation"></div></div></article>
+<article class="block"><p class="k">Average change for a flat result</p><div class="big" id="tipping"></div><p id="tipCI"></p><p class="note">This is a scenario, with no evidence about what happened in the missing state-years. The resident population supplies weights only. Health status is measured by the survey.</p></article></div>
+<div class="caption note"><b>How to report a trend.</b> Name the statistic, coverage, denominator and age weights. Include the same-jurisdiction calculation and the uncertainty of the difference. The common panel cannot identify the direction in all states. The three original outcomes were selected after their crude estimates reversed.
+<div class="links"><a href="https://data.cdc.gov/d/hn4x-zwk7">CDC national estimates</a><a href="https://data.cdc.gov/d/dttw-5yxu">CDC medians</a><a href="https://github.com/TanmayPatil-1/biology-research-records/tree/codex/evidence-review/reviews/evidence/brfss">Survey replay</a><a href="https://github.com/TanmayPatil-1/biology-research-records/tree/codex/evidence-review/reviews/evidence/brfss_fixed">Fixed-reference calculation</a></div></div>
+</section>
+<section id="areas" hidden>
+<div class="hero"><div class="k">CDC PLACES &nbsp; / &nbsp; 2025 release &nbsp; / &nbsp; 2023 survey year</div><h1>What happens between two tracts?</h1>
+<p class="lead">A public software prototype uses the rate of the tract nearest to the median. For an even number of tracts, the midpoint can fall between two rates. Search a county name to check the calculation.</p></div>
+<div class="controls" id="areaCtrl"><label><span>Search by name, state or FIPS</span><input type="search" id="q" autocomplete="off" placeholder="Stewart, GA"></label><label id="which"><span id="filterCount">State and county name</span><select id="choose"></select></label></div>
+<div class="flex" id="examples"><span class="subtle">Examples</span><button data-geo="13259">Stewart, GA</button><button data-geo="48297">Live Oak, TX</button><button data-geo="24027">Howard, MD</button><button data-geo="02013">Aleutians East, AK</button><button data-geo="24005">Baltimore, MD</button></div>
+<div class="empty" id="noArea" hidden>No matching name in this release. Try a shorter name or another code. Kentucky and Pennsylvania are absent.</div>
+<div id="geoResult" class="grid"><article class="block"><h2 id="areaName"></h2><p class="note" id="areaHint"></p><div id="ruler" class="chart"></div><p class="note">Each tract has equal weight. The percentages describe modeled uninsured rates among adults aged 18–64. This median summarizes tracts. Population prevalence requires a different calculation.</p></article>
+<article class="block" aria-live="polite"><p class="k">Middle of the ordered rates</p><div id="formula" class="big"></div><p id="calc"></p><div class="sep"></div><div class="pair"><div class="valuebox"><div class="mini">Prototype</div><div class="num" style="color:var(--rust)" id="old"></div></div><div class="valuebox"><div class="mini">Midpoint</div><div class="num" id="mid"></div></div></div><div class="accent" id="gap"></div></article></div>
+<article id="ambiguity" class="block mt" hidden><h2>One name combines two jurisdictions</h2><p>Select the county code before computing a real local summary. The calculation above reproduces the pooled response for comparison.</p><div id="fipsTable" class="scroll"></div><p class="note">These are unweighted summaries of tracts in each jurisdiction. Separating the jurisdictions and changing the median calculation are independent fixes.</p></article>
+<article class="block mt"><h2>The size of the software issue</h2><p>In the local Python 3.12 replay, <b>1,229 of 2,725</b> returned state and county-name medians differed from the midpoint. Another 225 groups had just one tract and raised a quartile error. The proposed patch matched all 2,950 SQL medians. Six names combine different county codes.</p><p class="note">These are tests of the GSA-TTS proof of concept at commit 047efc1 using 78,815 public crude ACCESS2 tract estimates. The counts describe possible queries in this release. They say nothing about actual usage, agency adoption or errors in the underlying CDC estimates. The single-tract exception depends on Python version.</p></article>
+<div class="caption note"><b>Coverage.</b> The frame contains 48 states and the District of Columbia. It excludes Kentucky and Pennsylvania in this release. Single-tract medians use that tract’s value. Equal middle values give an observed median. No location is assigned to an interpolated midpoint.
+<div class="links"><a href="https://data.cdc.gov/d/cwsq-ngmh">CDC tract data</a><a href="https://github.com/GSA-TTS/cdc-places-mcp-server/tree/047efc1c7b2514b56045a6e056d69cc5d55d14b8">Prototype snapshot</a><a href="https://github.com/TanmayPatil-1/biology-research-records/tree/codex/places-statistics-review/reviews/places/summary">Checks and proposed patches</a></div></div>
+</section>
+<section id="budget" hidden>
+<div class="hero"><div class="k">Medication management &nbsp; / &nbsp; Croatia &nbsp; / &nbsp; 2022–2024</div><h1>When does a modeled cost turn into savings?</h1>
+<p class="lead">A paper modeled a three-year net cost of €92,869 for pharmacist-led medication management. Pick an alternative calculation to see why the result depends on how rates, prices and benefits are combined.</p></div>
+<div class="controls"><label><span>Calculation</span><select id="scenario">
+<option value="T5_group_rates_T6_totals">Table 5 group-specific rates and Table 6 prices</option>
+<option value="published_table_totals">Printed grand totals</option>
+<option value="device_component_half">Halve the heart-failure device amount</option>
+<option value="both_benefits_minus20">Reduce both savings components by 20%</option>
+<option value="T12_printed_totals_T6_prices">Use Table 12 event totals with Table 6 prices</option>
+<option value="exclude_work_days">Exclude work days</option>
+<option value="omit_nonfatal_rehab_proxy">Omit the nonfatal rehabilitation proxy</option>
+<option value="inpatient_only">Count only inpatient event costs</option>
+</select></label></div>
+<div class="grid"><article class="block"><h2>Three-year net cost</h2><div class="chart" id="netChart"></div><p id="costNote" class="note"></p><p class="note">Negative values indicate modeled savings. The reported headline sums annual amounts. The printed grand totals give €92,868. The €1 difference is consistent with rounding.</p></article>
+<article class="block" aria-live="polite"><p class="k">Selected calculation</p><div class="big" id="net"></div><p id="per"></p><div class="sep"></div><div id="ledger"></div><p class="mini">Amounts are rounded for display. Each row uses the same three-year horizon.</p></article></div>
+<article class="block mt"><h2>What a reviewer could settle</h2><p>Dividing savings by avoided events gives prices consistent with the fatal-infarction price for three other events in both groups. Stroke and fatal-infarction counts in the cardiovascular-only group match calculations using rates from the diabetes group. A reconstruction following these patterns matches 162 printed monetary and avoided-event entries.</p><p>One worked stroke formula and one nonfatal infarction formula would clarify which rates, denominators and prices were intended. The original workbook is unavailable. Each choice here is a sensitivity analysis of the published model. Actual costs, effects and errors in the authors’ formulas remain unestablished.</p></article>
+<div class="caption note">The price basis, implementation cost and proportion of events requiring devices or rehabilitation can change the sign. The displayed scenarios have no assigned probabilities.
+<div class="links"><a href="https://doi.org/10.3390/healthcare10040722">Mucalo et al. (2022)</a><a href="https://github.com/TanmayPatil-1/biology-research-records/tree/codex/evidence-review/reviews/evidence/cmm">Scenario definitions</a><a href="https://github.com/TanmayPatil-1/biology-research-records/tree/codex/evidence-review/reviews/evidence/cmm_qa">XML check</a></div></div>
+</section>
+<footer><div>AI-assisted exploratory review · Independent human review pending<br>All calculations run locally. Only source links open external sites.</div><button id="resetAll">Reset this exhibit</button></footer>
+</main>
+<script type="application/json" id="data">_INSERT_JSON_</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("data").textContent), el=id=>document.getElementById(id), set=(id,v)=>el(id).textContent=v;
+const ink="#122f39", teal="#00695e",rust="#a74423",grid="#d7e1df",fixed=(v,n=2)=>Number(v).toFixed(n), sign=(v,n=2)=>(+v>0?"+":+v<0?"−":"")+fixed(Math.abs(v),n),pct=(v,n=2)=>fixed(v,n)+"%", exact=v=>((Math.round(v*100)%10===0)?fixed(v,1):fixed(v))+"%";
+const euro=v=>(+v<0?"−":"")+"€"+Math.round(Math.abs(+v)).toLocaleString("en-US");
+const txt=(x,y,v,cls="",a="middle")=>'<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+a+'">'+v+'</text>';
+const line=(x,y,X,Y,color=grid,w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+color+'" stroke-width="'+w+'"/>';
+const dot=(x,y,r=5,c=teal)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="1.8"/>';
+const box=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="1" fill="'+c+'"/>';
+function draw(id,W,H,body,title){el(id).innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+title+'"><title>'+title+'</title>'+body+'</svg>'}
+const yr=y=>({2005:"2005–06",2009:"2009–10",2017:"2017–18"}[y]);
+function table(head,rows){let s="<table><thead><tr>";for(let h of head)s+='<th scope="col">'+h+'</th>';s+="</tr></thead><tbody>";for(let r of rows){s+="<tr>";for(let c of r)s+='<td>'+c+'</td>';s+="</tr>"}return s+"</tbody></table>"}
+const ruleTexts={
+strict:"Completed exams with bilateral repeats less than 10 dB apart. Recorded crossover retests take priority. Readings must be numeric.",
+strict_outside_666_ok:"The same stringent screen, accepting code 666 at 3, 6 or 8 kHz. The four outcome frequencies must still be numeric. No decibel value is assigned to 666.",
+reconstruct:"Original thresholds without extra quality exclusions. Requiring seven numeric frequencies reproduces the published sample sizes. The authors’ exact code is unknown.",
+protocol10:"Completed exams with original 1 kHz repeats no more than 10 dB apart. This screen uses the original thresholds.",
+strict_normal_no_trigger:"Stringent checks plus normal otoscopy and no reconstructed crossover trigger at an outcome frequency. This selects a different subgroup."};
+function hearing(){
+ const rule=el("rule").value, age=el("mix").value, keep=r=>r.rule===rule&&r.age_adjusted===age&&r.cutoff_db===el("grade").value;
+ const rows=D.observed.filter(keep).sort((a,b)=>a.start-b.start), z=rows[2], c=D.contrasts.find(keep), outside=rule==="strict_outside_666_ok";
+ let W=el("curve").clientWidth<430?335:515,L=56,R=W-52,start=25,end=205;
+ const lo=Math.floor((Math.min(...rows.map(r=>Math.min(+r.rate7,+r.rate4)))-3)/5)*5,hi=Math.ceil((Math.max(...rows.map(r=>Math.max(+r.rate7,+r.rate4)))+3)/5)*5,X=i=>L+(R-L)*[0,1/3,1][i],Y=v=>start+(hi-v)/(hi-lo)*(end-start);
+ let g="";for(let n=lo;n<=hi;n+=5){let y=Y(n);g+=line(L-12,y,R+20,y)+txt(36,y+4,n+"%","","end")}
+ for(let k of ["rate7","rate4"]){for(let i=1;i<3;i++){let a=rows[i-1],b=rows[i];g+=line(X(i-1),Y(a[k]),X(i),Y(b[k]),k==="rate4"?teal:rust,k==="rate4"?2.4:2.8)}}
+ rows.forEach((r,i)=>{let x=X(i),a=Y(r.rate7),b=Y(r.rate4);
+ g+=box(x-5,a-5,10,10,rust)+dot(x,b,5.1)+txt(x,235,yr(r.start),"label");
+ if(outside)g+=txt(x,b-13,pct(r.rate4),"t");else g+=txt(x,b-12,pct(r.rate4),"t")+txt(x,a+22,pct(r.rate7),"r")});
+ draw("curve",W,245,g,"Weighted hearing loss in three survey cycles. Values are in the table below.");
+ set("ruleNote",ruleTexts[rule]);el("delta").innerHTML=sign(z.delta_pp)+'<span class="unit"> points</span>';
+ set("ci",outside?"The two rules now include the same people in every cycle.":"Paired 95% interval from "+fixed(z.low)+" to "+fixed(z.high)+" percentage points.");
+ set("added",outside?"No extra participants enter under the four-frequency rule.":z.added+" additional participants qualified. "+z.added_cases+" met the selected threshold."+(rule==="strict"?" Of all the additional participants, 133 had no response at 8 kHz.":""));
+ set("decline","The seven-frequency rule gives "+sign(c.change7_pp)+" points. Four frequencies give "+sign(c.change4_pp)+" points.");
+ set("declineCI",outside?"The decline persists under either rule.":"The decline shrinks by "+fixed(c.delta_pp)+" points (95% interval "+fixed(c.low)+" to "+fixed(c.high)+").");
+ el("counts").innerHTML=table(["Cycle","Seven (n)","Rate","Four (n)","Rate","Extra cases"],rows.map(r=>[yr(r.start),r.n7,pct(r.rate7),r.n4,pct(r.rate4),r.added_cases]));
+ capEffect();bounds();
+}
+function capEffect(){
+ const cap=el("cap").value, age=el("mix").value, threshold=el("grade").value;
+ const r=D.caps.find(x=>x.cutoff_db===threshold&&x.age_adjusted===age&&x.screen===cap);
+ set("capBasis","This panel always uses stringent exam checks at ≥"+threshold+" dB with "+(age==="0"?"each cycle’s own age mix.":"the fixed age mix."));
+ el("capEffect").innerHTML=sign(r.delta_pp)+'<span class="unit"> points</span>';
+ set("capCI","Paired 95% interval from "+sign(r.low)+" to "+sign(r.high)+" points.");
+ set("capInfo","2005–06 to 2017–18 change with seven frequencies "+sign(r.value7)+" points. With four it is "+sign(r.value4)+" points.");
+}
+function statePanel(){
+ const m=el("measure").value,b=el("std").value,r=D.survey.find(s=>s.measure===m&&s.scheme===b);
+ let data=[["Available","available"],["Common","common"],["Difference","contrast"]];
+ const W=el("statesChart").clientWidth<430?335:510,L=94,R=W-16;
+ let x=v=>L+(R-L)*(+v+1)/2,g="";
+ for(let p of [-1,-.5,0,.5,1])g+=line(x(p),15,x(p),158,p===0?ink:grid,p===0?1.5:1)+txt(x(p),179,sign(p,1));
+ data.forEach(([lab,k],i)=>{let y=39+48*i,col=i===2?rust:teal,p=x(r[k+"_pp"]),l=x(r[k+"_lo"]),h=x(r[k+"_hi"]);g+=txt(0,y+4,lab,"label","start")+line(l,y,h,y,col,2)+line(l,y-5,l,y+5,col,1.5)+line(h,y-5,h,y+5,col,1.5)+dot(p,y,6,col)});
+ draw("statesChart",W,185,g,"Annual pooled changes, paired difference and 95 percent intervals. Exact values below.");
+ el("frameTable").innerHTML=table(["Geography","Change","95% interval"],data.map(([a,k])=>[a,sign(r[k+"_pp"],3),sign(r[k+"_lo"],3)+" to "+sign(r[k+"_hi"],3)]));
+ el("frameGap").innerHTML=sign(r.contrast_pp,3)+'<span class="unit"> points</span>';
+ set("gapInterval","95% interval from "+sign(r.contrast_lo,3)+" to "+sign(r.contrast_hi,3)+" points.");
+ set("interpret",(r.available_pp*r.common_pp<0?"The point estimates have opposite signs. ":"The point estimates have the same sign. ")+(r.available_lo*r.available_hi<0&&r.common_lo*r.common_hi<0?"Each trend interval includes zero. ":"")+(r.contrast_lo*r.contrast_hi<0?"The interval for their difference also includes zero.":"The interval for their difference excludes zero."));
+ set("measureText",m==="obesity"?"Obesity means BMI ≥30 using reported height and weight. U.S. headline rates above refer to two specific published series. Only the first approximates a pooled estimate.":m.startsWith("diabetes")?"Both definitions count a reported diagnosis. The broader denominator includes pregnancy-only diabetes and prediabetes responses as noncases.":"The original comparison uses self-reported survey responses with a valid response denominator for each item.");
+ tips();
+}
+function tips(){
+ const r=D.missing.find(v=>v.mode===el("ageRef").value), v=+el("unseen").value, value=+r.common_contribution+v*r.missing_share;
+ set("delta4",sign(v)+" points");set("flipMeter",sign(value,3)+" points");set("equation","Fixed index change = "+sign(r.common_contribution,3)+" + 0.15546 × ("+sign(v)+").");
+ el("tipping").innerHTML=sign(r.needed_pp,3)+'<span class="unit"> points</span>';
+ set("tipCI","The common states’ sampling uncertainty alone gives a 95% interval of "+sign(r.needed_low)+" to "+sign(r.needed_high)+" points for this break-even value.");
+}
+function bounds(){
+ const target=el("target").value, mix=el("mix").value==="0"?"crude":"fixed_2000";
+ const pick=y=>D.bounds.find(r=>r.start==y&&r.target===target&&r.mix===mix);
+ let a=pick(2005),b=pick(2017),q=+el("early").value,p=+el("late").value;
+ const rate=(r,s)=> +r.lower+(r.upper-r.lower)*s/100;
+ let ea=rate(a,q),la=rate(b,p),d=la-ea,lo=b.lower-a.upper,hi=b.upper-a.lower;
+ set("ep",q+"%");set("lp",p+"%");
+ const W=el("boundsChart").clientWidth<430?335:505,L=69,R=W-24,X=v=>L+(R-L)*(v-55)/35;
+ let g=""; for(let v=55;v<=90;v+=5)g+=line(X(v),24,X(v),141)+txt(X(v),161,v+"%");
+ [a,b].forEach((r,i)=>{const y=48+i*69, value=i?la:ea;g+=txt(1,y+4,yr(r.start),"label","start")+line(X(r.lower),y,X(r.upper),y,"#8fc9b8",11)+line(X(r.lower),y-8,X(r.lower),y+8,teal,1.8)+line(X(r.upper),y-8,X(r.upper),y+8,teal,1.8)+dot(X(value),y,6,ink)+txt(X(value),y-15,pct(value),"label")});
+ draw("boundsChart",W,174,g,"Hearing loss could range from "+pct(a.lower)+" to "+pct(a.upper)+" in 2005–06 and "+pct(b.lower)+" to "+pct(b.upper)+" in 2017–18.");
+ set("boundsText","Bars span every assignment of the unresolved outcomes, which represent "+pct(a.unresolved_pct)+" and "+pct(b.unresolved_pct)+" of the "+(mix==="crude"?"survey weight":"age-standardized weight")+". Dots show your assumptions. The change ranges from "+sign(lo)+" to "+sign(hi)+" points. "+(hi<0?"Even the upper bound remains below zero.":"The range includes zero."));
+ el("hypothesis").innerHTML="<b>"+sign(d)+" percentage points</b><br>"+pct(ea)+" in 2005–06 and "+pct(la)+" in 2017–18. "+(hi<0?"No assignment erases the decline.":d>=0?"These assumptions erase or reverse the decline.":"These assumptions retain the decline.");
+}
+const A=D.areas.map((r,i)=>({i,r,label:r[0]+", "+r[1]+" · "+r[2].replace("|"," / ")}));
+const norm=s=>s.normalize("NFD").toLowerCase().replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").trim();
+function options(id){
+ const words=norm(el("q").value).split(/\s+/).filter(Boolean);
+ const items=words.length?A.filter(x=>words.every(w=>norm(x.label).includes(w))):A;
+ const t=el("choose"),ref=id===undefined?+t.value:id;
+ t.replaceChildren(...items.map(x=>new Option(x.label,x.i)));if(items.some(x=>x.i===ref))t.value=ref;t.disabled=!items.length;
+ set("filterCount",items.length.toLocaleString("en-US")+" matching "+(items.length===1?"name":"names"));el("noArea").hidden=!!items.length;el("geoResult").hidden=!items.length;
+ if(items.length)area();else{el("ambiguity").hidden=true;for(let b of document.querySelectorAll("[data-geo]"))b.classList.remove("pill-active")}
+}
+function choose(id){el("q").value="";options(A.find(x=>x.r[2].split("|").includes(id)).i)}
+function area(){
+ if(el("choose").value==="")return;
+ const r=A[+el("choose").value].r,[name,state,fips,n,l,u,old]=r,m=(l+u)/2;
+ const split=fips.split("|");
+ for(let b of document.querySelectorAll("[data-geo]"))b.classList.toggle("pill-active",split.includes(b.dataset.geo));
+ set("areaName",name+", "+state); set("areaHint",n.toLocaleString("en-US")+" "+(n===1?"tract":"tracts")+" · FIPS "+split.join(" and ")+(split.length===2?" · Pooled name":""));
+ const W=el("ruler").clientWidth<430?335:510,L=26,R=W-26;
+ const step=Math.max(.5,Math.ceil(((u-l)*1.6)/4*2)/2),bot=Math.max(0,(Math.floor(m/step)-2)*step),top=Math.max(bot+4*step,Math.ceil((u+step*.5)/step)*step),x=v=>L+(R-L)*(v-bot)/(top-bot);
+ let g="";for(let v=bot;v<=top;v+=step){g+=line(x(v),80,x(v),158)+txt(x(v),178,v+"%")}
+ g+=line(L,117,R,117,grid,2);
+ if(l!==u)g+=line(x(l),117,x(u),117,"#85bcae",5)+line(x(l),94,x(l),127,ink,1.6)+line(x(u),94,x(u),127,ink,1.6)+txt(x(l),75,exact(l),"label")+txt(x(u),75,exact(u),"label");
+ g+=txt(x(m),22,exact(m),"t")+txt(x(m),40,"Midpoint","t")+line(x(m),48,x(m),115,teal,1.5)+dot(x(m),117,6);
+ if(old!==null&&l!==u)g+=box(x(old)-5,112,10,10,rust)+txt(x(old),150,"Reported","r",x(old)<68?"start":x(old)>W-68?"end":"middle");
+ draw("ruler",W,192,g,"Middle tract values "+exact(l)+" and "+exact(u)+". Midpoint "+exact(m)+".");
+ set("formula",exact(m));set("calc",n%2?"The middle tract is number "+((n+1)/2)+" of "+n+". Its rate is "+exact(l)+".":"The two middle tracts are numbers "+(n/2)+" and "+(n/2+1)+". Their average is ("+exact(l)+" + "+exact(u)+") ÷ 2.");
+ set("old",old===null?"Error":exact(old));set("mid",exact(m));
+ set("gap",old===null?"The quartile calculation raised an exception on Python 3.12. The patch handles a single tract.":l===u?"The reported median equals the midpoint.": "The prototype selected one tract. Its rate was "+fixed(Math.abs(m-old))+" percentage points "+(old<m?"below":"above")+" the midpoint.");
+ el("ambiguity").hidden=split.length!==2;
+ if(split.length===2){el("fipsTable").innerHTML=table(["Area","FIPS","Tracts","Mean","Median"],D.geo.filter(s=>s.source_keys===fips).map(s=>[+s.selected.slice(2)>=500?"Independent city":"County",s.selected,s.count,pct(s.mean),pct(s.midpoint)]))}
+}
+const explanations={
+T5_group_rates_T6_totals:"Apply the stated group-specific risk changes and Table 6 event totals to the printed enrollment counts. Keep reported direct costs and service savings.",
+published_table_totals:"Subtract the published service and event savings from the published direct cost. This compares the grand totals with the annual headline.",
+device_component_half:"Use the group-specific calculation and halve only the device component of each heart-failure event.",
+both_benefits_minus20:"Keep direct costs fixed and reduce both service and event savings in the group-specific calculation by one fifth.",
+T12_printed_totals_T6_prices:"Use reported avoided-event totals directly and price them using Table 6. Printed counts can differ from counts reconstructed using group rates.",
+exclude_work_days:"Exclude the value of avoided work days from service savings in the group-specific calculation.",
+omit_nonfatal_rehab_proxy:"Remove the modeled rehabilitation proxy from the nonfatal event costs while retaining the group-specific rates.",
+inpatient_only:"Value avoided events using inpatient components only. Leave the other assumptions of the group-specific calculation unchanged."};
+function budget(){
+ const k=el("scenario").value,r=D.costs[k],net=+r.net_cost;
+ set("net",euro(net));el("net").style.color=net>0?rust:teal;set("per",euro(net).replace("−","")+" in modeled "+(net>0?"cost":"savings")+" over three years, or €"+fixed(Math.abs(+r.net_per_patient_year))+" per patient-year.");set("costNote",explanations[k]);
+ el("ledger").innerHTML=[["Direct cost",r.direct_cost],["Less service savings",r.service_savings],["Less event savings",r.event_savings]].map(x=>'<div class="bridge"><span>'+x[0]+'</span><strong>'+euro(x[1])+'</strong></div>').join("");
+ const W=el("netChart").clientWidth<430?335:518,L=20,R=W-23,step=(R-L)/6,x=v=>L+(v/1e6+2)*step;
+ let g="";for(let n=-2;n<=4;n+=1)g+=line(x(n*1e6),38,x(n*1e6),166,n===0?ink:grid,n===0?1.4:1)+txt(x(n*1e6),185,n<0?"−"+(-n):n);
+ [92869,net].forEach((v,i)=>{let y=52+i*86,pos=x(v);g+=txt(5,y-23,(i?"Selected":"Reported")+"   "+euro(v),"label","start")+box(Math.min(x(0),pos),y-9,Math.max(.8,Math.abs(pos-x(0))),18,v>0?rust:teal)+line(pos,y-10,pos,y+10,v>0?rust:teal,2)});
+ g+=txt(4,212,"Savings","t","start")+txt(W/2,212,"Millions of euros")+txt(W-4,212,"Cost","r","end");draw("netChart",W,225,g,"Reported cost €92,869. Selected net cost "+euro(net)+".");
+}
+let active="hearing";
+function render(){if(active==="hearing")hearing();if(active==="budget")budget();if(active==="areas")area();if(active==="states")statePanel()}
+function page(name){active=name;for(let b of document.querySelectorAll("[data-page]")){const on=b.dataset.page===name;el(b.dataset.page).hidden=!on;b.setAttribute("aria-pressed",String(on))}render()}
+for(let b of document.querySelectorAll("[data-page]"))b.addEventListener("click",()=>page(b.dataset.page));
+for(let b of document.querySelectorAll("[data-geo]"))b.addEventListener("click",()=>choose(b.dataset.geo));
+for(let i of ["measure","std"])el(i).addEventListener("change",statePanel);
+el("ageRef").onchange=tips;el("unseen").oninput=tips;
+for(let b of document.querySelectorAll("[data-rise]"))b.onclick=()=>{el("unseen").value=b.dataset.rise;tips()};
+el("cap").onchange=capEffect;
+for(let i of ["rule","mix","grade"])el(i).addEventListener("change",hearing);
+for(let i of ["target","early","late"])el(i).addEventListener("input",bounds);
+for(let [i,a,b] of [["best",100,0],["worst",0,100],["resetBounds",50,50]])el(i).onclick=()=>{el("early").value=a;el("late").value=b;bounds()};
+el("q").addEventListener("input",()=>options());el("choose").addEventListener("change",area);el("scenario").addEventListener("change",budget);
+el("resetAll").onclick=()=>{if(active==="hearing"){for(let k of ["grade","rule","mix","target","cap"])el(k).selectedIndex=0;el("resetBounds").click()}else if(active==="areas")choose("13259");else if(active==="states"){for(let k of ["measure","std","ageRef"])el(k).selectedIndex=0;el("unseen").value=0}else el("scenario").selectedIndex=0;render()};
+for(let a of document.querySelectorAll("a")){a.target="_blank";a.rel="noreferrer noopener"}
+window.addEventListener("resize",render);choose("13259");page("hearing");
+</script></body></html>

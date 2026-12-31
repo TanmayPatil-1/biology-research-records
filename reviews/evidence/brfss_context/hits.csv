@@ -1,0 +1,17 @@
+id,position,source,identifier,pmcid,doi,year,title
+Q01,1,MED,27842500,PMC5109644,10.1186/s12874-016-0255-7,2016,National weighting of data from the Behavioral Risk Factor Surveillance System (BRFSS).
+Q03,1,MED,28756636,,10.1111/crj.12668,2018,Medicaid expansion and chronic obstructive pulmonary disease among low-income adults in the United States.
+Q04,1,MED,27842500,PMC5109644,10.1186/s12874-016-0255-7,2016,National weighting of data from the Behavioral Risk Factor Surveillance System (BRFSS).
+Q05,1,MED,25719217,PMC4344353,10.5888/pcd12.140353,2015,"State socioeconomic indicators and self-reported hypertension among US adults, 2011 behavioral risk factor surveillance system."
+Q05,2,MED,30305349,PMC8851543,10.2337/dc18-1179,2018,Economic Costs Attributable to Diabetes in Each U.S. State.
+Q05,3,MED,31395043,PMC6686560,10.1186/s12889-019-7376-y,2019,Examining the association of changes in minimum wage with health across race/ethnicity and gender in the United States.
+Q05,4,MED,26019131,PMC4599527,10.1161/jaha.114.001673,2015,Geographic variations in cardiovascular health in the United States: contributions of state- and individual-level factors.
+Q07,1,MED,41672599,,10.1002/oby.70141,2026,"National, State, and County Estimates of Adult Overweight and Obesity From Electronic Health Records and Kiosks in Retail Locations, 2024-2025."
+Q07,2,PPR,PPR1068882,,10.1101/2025.08.09.25333364,2025,"National, state, and county estimates of adult overweight and obesity from electronic health records and kiosks in retail locations, 2024-2025"
+Q07,3,MED,40335101,PMC12074046,10.15537/smj.2025.46.5.20250080,2025,Identifying individuals at risk of post-stroke depression: Development and validation of a predictive model.
+Q08,1,PPR,PPR1381936,,10.20944/preprints202611.2979.v1,2026,Machine-Learning Digital Twin in Large National Survey Data Reproduces the Effect Size of Lifestyle Trials of Obesity Reduction for Diabetes Prevention
+Q08,2,PPR,PPR1379046,,10.21203/rs.3.rs-11862603/v1,2026,Low Social Support as a Source of Marginalization-Related Diminished Returns of Income on Health and Wellbeing
+Q08,3,PPR,PPR1381928,,10.20944/preprints202611.2984.v1,2026,Not All Rural Areas Are Created Equal: State and Regional Variation in the US Rural–Urban Health Gap in the Year 2025
+Q08,4,MED,41445723,PMC12724084,10.1093/sleepadvances/zpaf090,2025,"Sleep insufficiency and life expectancy at the state-county level in the United States, 2019-2025."
+Q09,1,MED,37943702,PMC10651321,10.15585/mmwr.mm7245a1,2023,"Arthritis Prevalence Among Veterans - United States, 2017-2021."
+Q09,2,MED,24737224,PMC4429500,10.1007/s11606-014-2834-9,2014,"Abstracts from the 37th Annual Meeting of the Society of General Internal Medicine, 2014, San Diego, CA, USA."

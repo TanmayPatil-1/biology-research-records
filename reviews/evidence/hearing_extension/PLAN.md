@@ -1,0 +1,9 @@
+# Before the release-comparability check
+
+31 December 2026, 07:56 UTC. Internal post hoc plan. The prior 2017–18 analysis and the aggregate 2017–March 2020 check were known. This exercise uses public data and makes no claim of preregistration or independent replication.
+
+1. Inspect official NCHS release notes, guidance and both audiometry and demographic codebooks. Determine whether all 2017–18 observations are included in the combined pre-pandemic files, which fields can change, and whether 70+, the test protocol, numeric coding and special responses remain comparable.
+2. Compute separate aggregate counts of adults aged 70+ for J and P. Never match people or records between releases. Do not infer a person's collection date, impute weights or produce participant-level outputs.
+3. Count outcomes with all four speech frequencies observed in both ears versus seven numeric frequencies. Use first original readings, treating codes 666 and 888 as nonnumeric. The outcome is a better-ear 0.5, 1, 2 and 4 kHz mean of at least 35 dB. Where supported, repeat with the previous stringent rule. Count code 666 at unused frequencies and specifically at 8 kHz. Report crude unweighted fractions only.
+4. Challenge nesting using broad aggregate accounting and independently tabulated codebook counts. Any contradiction or incompatible definition blocks a disjoint interpretation. Only consider count differences where evidence supports subtraction. If documentation cannot establish immutable records, label arithmetic conditional, or withhold it where comparability fails.
+5. The combined release overlaps 2017–18. A residual from an interrupted field period cannot give a representative 2019–20 trend or serve as independent external validation. State the quality gate and unresolved issues before interpreting the figures.

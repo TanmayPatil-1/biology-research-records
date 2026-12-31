@@ -1,0 +1,9 @@
+Five eligible pairs. Smallest valid state and age group 729
+Decimal rates and covariance checks passed for 20 rows, including both singleton choices.
+Eight distributions of historical signed errors checked.
+All 20 exact decompositions and visible-only plug-in checks passed.
+pooled forward of five pairs, common closer 4 available sign flips 1 plug-in error signs correct 5 median / max absolute residual (pp) 0.231780926 0.468271867
+pooled reverse of five pairs, common closer 4 available sign flips 3 plug-in error signs correct 5 median / max absolute residual (pp) 0.229493862 0.463272686
+fixed forward of five pairs, common closer 4 available sign flips 1 plug-in error signs correct 5 median / max absolute residual (pp) 0.186200275 0.440427376
+fixed reverse of five pairs, common closer 4 available sign flips 2 plug-in error signs correct 5 median / max absolute residual (pp) 0.186200275 0.440427376
+Matched five four-state changes and two unmasked changes with SEs in sibling analyses.

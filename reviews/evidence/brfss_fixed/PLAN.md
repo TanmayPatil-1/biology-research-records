@@ -1,0 +1,10 @@
+# An explicit target for absent jurisdictions
+
+31 December 2026 · Post hoc extension specified before calculating the state-level contrast
+
+The pooled and common-jurisdiction comparisons are known. Neither covers a fixed 50-state and DC population. Focus only on the obesity example because a public national series is available. Estimate the size of the joint change in the four states missing from one year that would offset the common-state contribution under a fixed reference distribution.
+
+* Use the Census Bureau July 2024 resident population at ages 18+ in the 50 states and DC as a **weighting reference**. This population differs from BRFSS eligibility. No direct estimate of all adult residents is claimed. Use three age bands (18–44, 45–64, 65+), with a state-only sensitivity and a six-band check. Combine population weights with within-cell survey-weighted BRFSS obesity fractions from valid BMI responses. Report low-denominator cells and avoid releasing any individual responses.
+* Estimate only the contribution of jurisdictions present in both 2024 and 2025 to a fixed-composition contrast. Report the contribution’s linearized uncertainty and the average missing-jurisdiction change required for the overall contrast to be zero. Without assumptions, let unobserved rates range from zero to one, holding their observed counterpart fixed. Show how limited changes in missing cells alter the result. These are algebraic sensitivity scenarios, without assigned probabilities.
+* For context compute the same weighted mean change for California, Mississippi, Nevada and Tennessee across earlier adjacent years in the same CDC archive (2018–2023) when all four report. Include every such pair, including across the pandemic. This describes earlier surveys. Sampling uncertainty and selection rule out predictions for 2024–25.
+* Report the result regardless of direction. Prior study-specific results were known. This note records the internal plan and makes no claim of preregistration or precedence.

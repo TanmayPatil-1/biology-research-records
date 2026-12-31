@@ -1,0 +1,8 @@
+PASS public input pins, nested eligibility, unchanged outcome-frequency sample where required.
+PASS pinned codebooks, 12 public variable ranges and relevant instructions from previously extracted manual text.
+PASS alternate XPT reader and full-domain PSU deletion calculations.
+PASS ear totals and support, empirical maxima, threshold nesting and 66 count comparisons.
+PASS nominal intervals for 264 levels, 88 changes and 88 changes relative to the original.
+PASS alternate XPT reader on every denominator, 88 changes and 176 numerical derivative SEs.
+PASS 32 unchanged comparisons against the previous severity analysis.
+PASS all eight result files rebuilt byte for byte from the local public files and manual extracts.

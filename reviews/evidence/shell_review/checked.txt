@@ -1,0 +1,5 @@
+Static annotations 149 {'check': 5, 'fetch': 122, 'figure': 2, 'setup': 2, 'staged': 1, 'table': 17}
+Matched 149 file pairs and line references, including 122 retrieval markers.
+21 stored figure rows agree with paired counts and one-decimal percentages.
+Both figure panels, primary headline counts and corresponding table rows matched.
+21 one-cell changes of 0.1 point rejected on in-memory copies.

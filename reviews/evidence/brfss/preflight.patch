@@ -1,0 +1,28 @@
+--- a/reproduce.sh
++++ b/reproduce.sh
+@@ -8,11 +8,20 @@
+ # in the accessibility audit, so this script does not auto-download.
+ set -eu
+ cd "$(dirname "$0")"
+-mkdir -p scratch
+-if ! ls scratch/LLCP*.XPT scratch/LLCP*.xpt >/dev/null 2>&1; then
+-  echo "DRIFT/BLOCKED: no LLCP*.XPT in scratch/ - download from CDC annual pages first (see README)." >&2
+-  exit 2
+-fi
++input_dir=${BRFSS_SCRATCH-scratch}
++for year in 2021 2022 2023 2024 2025; do
++  found=false
++  for file in "$input_dir"/LLCP"$year"*.XPT "$input_dir"/LLCP"$year"*.xpt; do
++    if [ -f "$file" ]; then
++      found=true
++      break
++    fi
++  done
++  if [ "$found" = false ]; then
++    printf '%s\n' "Missing LLCP$year*.XPT or .xpt in $input_dir (check for trailing spaces in extracted names)." >&2
++    exit 2
++  fi
++done
+ cp -r results results-shipped-backup
+ python3 code/01_brfss_episodes.py
+ python3 code/02_brfss_design_ses.py

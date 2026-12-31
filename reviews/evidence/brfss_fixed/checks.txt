@@ -1,0 +1,6 @@
+2024: direct rounding 300/300, two-step rounding 287/300
+2025: direct rounding 273/288, two-step rounding 288/288
+PASS 306 Census cells, three fixed-reference sensitivity analyses and 15 earlier changes
+PASS independent published-rate reconstruction, 282 common state-age cells
+Contribution -0.11775 points, change in common frame -0.13943, offset +0.75743
+The threshold is conditional on a noisy contribution. No probability is attached to unobserved changes.

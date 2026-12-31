@@ -1,0 +1,4 @@
+PASS 300 age cells, 90 annual estimates, 45 paired comparisons and interval arithmetic
+PASS four 2024–25 crude outcome comparisons with the original record, including all standard errors
+PASS the four undefined rows and both definitions of reversal in all four episodes
+PASS preflight, 2 stops and 77 reaches the Python stub: upper 2->77, lower 2->77, mixed 77->77, separate 2->77, incomplete 77->2, trailing 2->2, empty 2->2

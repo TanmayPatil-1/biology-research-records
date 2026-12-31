@@ -8,21 +8,25 @@
 > internal checking label; Settled is not peer review, and this record
 > is not Settled.
 
+**31 December 2026 review.** The [replay](../reviews/evidence/brfss/README.md) confirms the 2024–25 headline calculations. The [primary CDC rows](../reviews/evidence/brfss_cdc/README.md) and [fixed reference](../reviews/evidence/brfss_fixed/README.md) clarify what can be concluded. This branch keeps the original code and aggregate results intact and supplies separate patches for a file precheck and four older missing-value flags.
+
 ## Plain-language summary
 
 The Behavioral Risk Factor Surveillance System (BRFSS) is a large U.S.
-health survey run state by state. Sometimes a state has too little data
-and is left out of a year's public file: in 2025, California, Mississippi,
-and Nevada were missing. If you simply pool (combine) whichever states are
-present each year and call the result a "national" trend, part of the
-year-to-year change is just the change in which states are included — a
-composition artifact, not a health change. For 2024 to 2025, across
-25 health indicators, that artifact was typically about 0.21 percentage
-points and as large as 2.89 points, and it flipped the sign (up vs down)
-of 4 of the 25 trends (counting only trends larger than 0.05 points in both calculations; 8 of 25 flip on sign alone, most of them tiny). The biggest reason not to over-read this: it
-applies to pooled, population-weighted national estimates, not to the
-Centers for Disease Control and Prevention (CDC) portal's "US value,"
-which is a median across states and barely moved.
+health survey run state by state. In 2025, California did not collect
+data, Mississippi and Nevada had insufficient data and Tennessee
+returned after an absence in 2024. Pooling whichever states reported
+in a given year can change a trend even if no state's health changes.
+Across 25 indicators the median absolute difference from keeping the
+same states was 0.21 percentage point and the maximum was 2.89.
+Four estimates changed sign with both changes larger than 0.05 point
+in magnitude. Eight changed sign without that threshold.
+
+The pooled obesity estimates moved in opposite directions depending
+on the states included. Each trend's interval includes zero. Comparing
+the two estimates directly gives a difference of 0.56 point (95%
+interval 0.37 to 0.74). A median of state estimates is a separate
+statistic. The CDC publishes both national series and state medians.
 
 ## Key numbers
 
@@ -58,9 +62,12 @@ median artifact was 2.8 times its SE and 14 of 25 artifacts were at least twice 
 
 ## What this does not claim
 
-- It does not claim CDC's portal "US value" is wrong: that value is the
-  median of state values, and its artifact was small (median 0.062 pp,
-  max 0.244 pp).
+- The median over states and DC was less sensitive to coverage
+  changes (median absolute difference 0.062 pp, max 0.244 pp).
+  A CDC prevalence table labels this geography UW. Its US row
+  includes reporting territories. Neither row estimates a pooled
+  distribution across respondents.
+
 - It does not claim any state's health actually changed by these amounts;
   the artifact is the difference between two ways of computing a trend.
 - It does not claim CDC guidance endorses naive pooling. CDC's 2025
@@ -79,16 +86,19 @@ median artifact was 2.8 times its SE and 14 of 25 artifacts were at least twice 
 2. **Episodic.** 2024→2025 is the largest recent episode because
    California (11.76% of 2024 weighted adults) was missing. Smaller
    rotations gave median artifacts of 0.03–0.08 pp (max about 0.6 pp).
-3. **California-driven, quantified.** Drop-California counterfactual median artifact 0.177 pp (85% of the headline median); CA/MS/NV-exit median deviation 0.156 pp vs Tennessee-return 0.031 pp. The state-median sensitivity is a crude state-median construction, not a verified replication of CDC's portal value.
+3. **California-driven, quantified.** Drop-California counterfactual median artifact 0.177 pp (85% of the headline median); CA/MS/NV-exit median deviation 0.156 pp vs Tennessee-return 0.031 pp. The state-median sensitivity uses states and DC. A separate comparison with CDC's primary table covers obesity only.
 4. **Balanced is not truth.** The balanced trend still reflects any 2025
    collection anomalies; the estimand (quantity estimated) is the
    difference between the two trend definitions.
-5. **In-the-wild example is partly secondary-sourced.** A CDC program
-   obesity series (33.1% in 2024 → 33.5% in 2025) numerically matches the
-   naive pooled values here (33.07 → 33.45), while the balanced trend is
-   −0.18 pp. An independent rerun found only the naive pooled crude values round to the mirrored series (balanced 33.5→33.3, state-median 34.2→33.6, and approximate age-adjusted pooled 33.8→34.3 all fail to match), which is consistent with naive pooling but is not primary verification of construction: quote it as a numeric match, not proof, and never as "CDC's own trend sign-flips" without that qualifier.
+5. **Primary-source comparison.** The [CDC nutrition series](../reviews/evidence/brfss_cdc/README.md)
+   shows 33.1% and 33.5% for obesity. Both sample sizes match the pooled
+   state and DC counts. Crude pooling reproduces the display values and
+   all ten national interval endpoints over five years. Other age weights
+   also reproduce both 2024–25 values. The evidence favors crude pooling.
+   Only the program's precise rules could confirm construction.
+
 6. **Novelty ceiling.** That aggregating BRFSS state samples needs care
-   is known (Pierannunzi et al., BMC Medical Research Methodology 2016,
+   is known (Iachan et al., BMC Medical Research Methodology 2016,
    https://pmc.ncbi.nlm.nih.gov/articles/PMC5109644/). This record adds
    only the missing-state rotation quantification, episode series,
    sign-flip census, and SE comparison, within a dated, search-bounded
@@ -99,8 +109,9 @@ median artifact was 2.8 times its SE and 14 of 25 artifacts were at least twice 
 Public CDC BRFSS combined landline/cellphone files (SAS transport/XPT),
 2021–2025, from each year's page, e.g.
 https://www.cdc.gov/brfss/annual_data/annual_2025.html (2025: 47 states +
-DC + Guam + Puerto Rico; California, Mississippi, Nevada, and the U.S.
-Virgin Islands below minimums; 356,158 records). Frame: 50 states + DC
+DC + Guam + Puerto Rico, 356,158 records). The [CDC comparability report](https://www.cdc.gov/brfss/annual_data/2025/pdf/Compare_2025-508.pdf#page=2)
+distinguishes no collection in California and the U.S. Virgin Islands
+from insufficient data in Mississippi and Nevada. Frame: 50 states + DC
 (territories excluded in the primary analysis; including them barely
 changes the result, median 0.210 pp). Indicators: 25 core measures with
 yes/no coding in `code/01_brfss_episodes.py`; variable names per year are
@@ -141,33 +152,29 @@ Sign flips (>0.05 pp both trends) in those episodes: 0, 0, 1, and 4 respectively
 
 ## Limitations
 
-- Crude (not age-adjusted) prevalences; an age-adjusted variant is owed.
-- The pooled-obesity in-the-wild example rests on secondary mirrors plus
-  numeric match until the primary CDC table is verified.
-- America's Health Rankings' exact 2026 US-value construction is
-  unverified; only its qualitative missing-state warning is quoted.
+- The 25-indicator results are crude. The [extension](../reviews/evidence/brfss/README.md)
+  adds three- and six-band age checks for selected outcomes.
+- The [primary CDC comparison](../reviews/evidence/brfss_cdc/README.md)
+  and [America’s Health Rankings review](../reviews/evidence/brfss_ahr/README.md)
+  cannot establish the publishers' exact aggregation rules.
+
 - Novelty is search-bounded (2026-12-30), not proof nobody published this.
 - 2025 collection timing anomalies could affect both trend definitions;
   only their difference is estimated here.
 
 ## Reproduce
 
-```sh
-./reproduce.sh
-```
+Use the [tested replay instructions](../reviews/evidence/brfss/METHODS.md#full-source-replay).
+The review wrapper checks archive hashes, normalizes transport member
+names and runs the original calculation on a fresh disposable copy.
+The raw files are large and stay outside the repository.
 
-REPRODUCE_STATUS: **PARTIAL.** The analysis scripts rebuild every shipped
-number from the public CDC XPT files and assert the headline values
-(median 0.21 pp, max 2.89 pp, 4 sign flips), exiting non-zero on drift.
-But the one-command route does not yet auto-download: first download
-`LLCP2021XPT.zip` … `LLCP2025XPT.zip` from each year's CDC page
-(https://www.cdc.gov/brfss/annual_data/annual_2025.html and the
-corresponding 2021–2024 pages), unzip the XPT files into `scratch/`
-(or set `BRFSS_SCRATCH`), then run `./reproduce.sh`. Raw microdata are
-written outside the shipped results and are not included in this package;
-only aggregates ship. Expected runtime: minutes, dominated by reading
-five large XPT files. Requirements: Python 3 with `pandas`, `numpy`,
-`matplotlib` (see `requirements.txt`).
+The original reproduce.sh remains a partial route. It requires
+pre-staged files and can miss a file with trailing whitespace. Four
+undefined comparisons in earlier years can produce spurious sign flags.
+The separate patches make these checks explicit. The numerical results
+agree to the documented tolerance after patching. The regenerated
+figure differs at pixel level.
 
 ## Files in this package
 
@@ -190,15 +197,16 @@ not peer review.
 
 - [x] Independent re-run from fresh CDC downloads (2026-12-30): exact match, headlines unchanged.
 - [x] Claims/attacker audit (2026-12-30): fixes applied pre-publish (sign-flip threshold, flu-shot 65+ label, DNPAO demotion).
-- [ ] Verify CDC program obesity series construction from the primary
-      CDC table (currently secondary mirrors + numeric match).
+- [x] Verify the primary CDC values, counts and comparison of intervals.
+- [ ] Confirm the exact CDC program construction.
 - [ ] Verify America's Health Rankings 2026 US-value construction.
-- [ ] Age-adjusted variant; 2019 New Jersey episode extension.
-- [ ] Verified auto-download URLs so reproduce is one command end-to-end.
+- [x] Run selected age-adjusted comparisons and the 2019 New Jersey extension.
+- [x] Test source downloads in the separate review wrapper.
+- [ ] Integrate reviewed fixes in the original launcher and resolve the figure difference.
 
 ## Glossary
 
-- **Artifact**: difference caused by method/composition, not by health.
+- **Artifact** means the observed difference between two trend calculations. It does not separate real health changes from differences in coverage.
 - **Balanced panel**: same set of states in both years being compared.
 - **Naive pooled trend**: combine whichever states are present each year.
 - **pp**: percentage points. **SE**: standard error (sampling uncertainty).

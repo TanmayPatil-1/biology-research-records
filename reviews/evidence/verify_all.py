@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent
 def main():
     if not __debug__:
         raise RuntimeError("Tests require ordinary Python without -O")
-    for name in (
+    manifests = (
         "hearing",
         "hearing_quality",
         "hearing_qa",
@@ -20,7 +20,16 @@ def main():
         "hearing_severity",
         "ecg",
         "indexes",
-    ):
+        "hearing_device",
+        "hearing_context",
+        "brfss_cdc",
+        "brfss_context",
+        "brfss_ahr",
+        "shell_review",
+        "hearing_extension",
+        "brfss_mask",
+    )
+    for name in manifests:
         src = ROOT / name
         manifest = src / (
             "SHA256SUMS.txt" if name in ("ecg", "indexes") else "SHA256SUMS"
@@ -44,6 +53,18 @@ def main():
         ("ctgov", "test_registry.py"),
         ("va", "audit.py"),
         ("va", "-m unittest -q test_audit"),
+        ("hearing_device", "verify.py"),
+        ("hearing_context", "verify.py"),
+        ("brfss", "verify.py"),
+        ("brfss_ahr", "verify.py"),
+        ("brfss_cdc", "verify.py"),
+        ("brfss_fixed", "verify.py"),
+        ("brfss_context", "verify.py"),
+        ("shell_review", "verify.py"),
+        ("hearing_extension", "verify.py"),
+        ("brfss_mask", "verify.py"),
+        ("brfss_cdc", "-m unittest -q test_controls"),
+        ("lab", "make.py --check"),
     ]
     for path, args in steps:
         print("Checking", path, flush=True)
@@ -51,7 +72,7 @@ def main():
             [sys.executable, "-B", *args.split()], cwd=ROOT / path, check=True
         )
     print(
-        "PASS", len(steps), "offline checks and suites, plus eight integrity manifests."
+        "PASS", len(steps), "offline checks and suites, plus", len(manifests), "integrity manifests."
     )
 
 

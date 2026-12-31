@@ -1,0 +1,18 @@
+id,position,source,identifier,pmcid,doi,year,title
+Q10,1,MED,34941480,PMC8718125,10.5888/pcd18.210094,2021,Geographic Variation in Obesity at the State Level in the All of Us Research Program.
+Q12,1,MED,42402781,PMC13395017,10.1002/acn3.70464,2026,Factors Associated With the Rising Trend in Self-Reported Cognitive Disability Among U.S. Adults Aged 18-39 From 2013-2024.
+Q12,2,MED,43054915,PMC13780440,10.3389/fpubh.2026.1906665,2026,Psychosocial correlates of cigarette smoking and e-cigarette use among adults in participating United States jurisdictions: analysis of the 2023 BRFSS.
+Q12,3,MED,42574016,PMC13458879,10.1001/jamanetworkopen.2026.27708,2026,Disability Status and Prostate Cancer Screening Among US Men Aged 55 to 69 Years.
+Q12,4,MED,41943503,,10.4103/aam.aam_725_25,2026,Prevalence and Association of Myocardial Infarction among Overweight Adults in the United States.
+Q12,5,MED,35120769,,10.1016/j.amepre.2021.11.012,2022,Practical Guidance for Using Behavioral Risk Factor Surveillance System Data: Merging States and Scoring Adverse Childhood Experiences.
+Q12,6,MED,30188235,PMC6146333,10.1177/0046958018796361,2018,Effects of the Affordable Care Act on Health Care Access and Self-Assessed Health After 3 Years.
+Q12,7,MED,26924615,PMC4799749,10.1016/j.annepidem.2016.02.001,2016,A comparison of self-reported seat belt usage among the Appalachian and non-Appalachian United States.
+Q12,8,MED,11184210,,,2000,Counting the uninsured: a comparison of national surveys.
+Q12,9,MED,14557211,,10.1001/archinte.163.18.2146,2003,"Increases in clinically severe obesity in the United States, 1986-2000."
+Q12,10,MED,11042754,,10.1001/jama.284.16.2061,2000,Unmet health needs of uninsured adults in the United States.
+Q12,11,MED,7969014,,,1994,"Surveillance for selected tobacco-use behaviors--United States, 1900-1994."
+Q13,1,MED,30251346,PMC8031025,10.1111/jch.13388,2018,Modeled state-level estimates of hypertension prevalence and undiagnosed hypertension among US adults during 2013-2015.
+Q15,1,MED,42976189,PMC13730352,10.1371/journal.pone.0345433,2026,"Long COVID prevalence among U.S. adults: A state-level ecological analysis of associations with SARS-CoV-2 incidence, COVID-19 hospitalization rates, COVID-19 vaccine coverage, and multimorbidity."
+Q15,2,MED,42155966,PMC13189017,10.5888/pcd23.250214,2026,"Increase in Prevalence of Self-Reported High Blood Cholesterol Among Adults, United States, 2019-2023."
+Q16,1,MED,31048678,PMC6541316,10.15585/mmwr.mm6817a2,2019,"State-Specific Severe Joint Pain and Physical Inactivity Among Adults with Arthritis - United States, 2017."
+Q16,2,MED,23636026,PMC4604927,,2013,"State-specific prevalence of walking among adults with arthritis--United States, 2011."

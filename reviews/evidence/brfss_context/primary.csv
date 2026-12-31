@@ -1,0 +1,11 @@
+reference,retrieved_utc,url,sha256,bytes
+2013 national reweighting,2026-12-31,https://pmc-oa-opendata.s3.amazonaws.com/PMC5109644.1/PMC5109644.1.xml,474450ac076f3d7c7474796a6d25834b30ee541d6355b32185c211bc82879e11,107450
+2017-2021 pooling and medians,2026-12-31,https://www.cdc.gov/mmwr/volumes/72/wr/mm7245a1.htm,d7f16eb05a8cce238182a56274fa0aa82e5cf3c741aa3013bfaebde9cced5049,158339
+BRFSS 2019-2023 cholesterol trend,2026-12-31,https://www.cdc.gov/pcd/issues/2026/25_0214.htm,24f4512e1fb52e1522e8c4a4743308389aeaa663b7d038f362b8e7afbb72b689,161311
+AHR missing-state notice,2026-12-31,https://www.americashealthrankings.org/about/methodology/measures-selection-and-changes,c62cf25df3707548bf2204f5aee3c814351923f17aaf5c337b2dfe3e4949bf92,735937
+CDC obesity methods,2026-12-31,https://www.cdc.gov/dnpao-data-trends-maps/database/definitions.html,0691c4d3d4c1702a6bf87171d9715fe92f88712d9c77d58a5b4d46b431533f98,88225
+CDC limitations,2026-12-31,https://www.cdc.gov/dnpao-data-trends-maps/database/limitations-risks.html,fe90359b9a5e5e08ab408be4ea3a868853720fa216b208de8390d737c1a29d9d,42997
+Compare 2024,2026-12-31,https://www.cdc.gov/brfss/annual_data/2024/pdf/Compare_2024-508.pdf,99bab79ee95439953f48cf3be3a3782cd480f460c871b4f38b59f4312d0a88da,409683
+Overview 2024,2026-12-31,https://www.cdc.gov/brfss/annual_data/2024/pdf/Overview_2024-508.pdf,e08952dadace276110af1efd005224c150801ce46e0c7baa78407eb1980af17e,267231
+Compare 2025,2026-12-31,https://www.cdc.gov/brfss/annual_data/2025/pdf/Compare_2025-508.pdf,7bb8143f8f2f218317363962fe79f98fe38ca42a50ead505aaa809251610aa7b,262543
+Overview 2025,2026-12-31,https://www.cdc.gov/brfss/annual_data/2025/pdf/Overview_2025-508.pdf,0281938f04c03fd0405170e0b0bec9bc4f7eed02348174502364717e3150ae03,225559

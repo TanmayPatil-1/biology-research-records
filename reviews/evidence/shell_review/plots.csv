@@ -1,0 +1,22 @@
+record,label,numerator,denominator,pct,table_n,table_d
+single-dose-vial-discard-statement,Overall eff. 2024-2026,191,1923,9.9,191,1923
+single-dose-vial-discard-statement,Whole-label floor,173,1923,9.0,173,1923
+single-dose-vial-discard-statement,SDV-only,156,1720,9.1,156,1720
+single-dose-vial-discard-statement,2024 cohort,59,360,16.4,59,360
+single-dose-vial-discard-statement,2025 cohort,56,533,10.5,56,533
+single-dose-vial-discard-statement,2026 cohort,76,1030,7.4,76,1030
+single-dose-vial-discard-statement,Repackager-inclusive,270,2247,12.0,270,2247
+sulfonamide-cross-allergy-discordance,furosemide,24,33,72.7,24,33
+sulfonamide-cross-allergy-discordance,bumetanide,22,23,95.7,22,23
+sulfonamide-cross-allergy-discordance,torsemide,0,5,0.0,0,5
+sulfonamide-cross-allergy-discordance,glimepiride,8,8,100.0,8,8
+sulfonamide-cross-allergy-discordance,glipizide,4,14,28.6,4,14
+sulfonamide-cross-allergy-discordance,glyburide (thin n=2),0,2,0.0,0,2
+sulfonamide-cross-allergy-discordance,hydrochlorothiazide,16,16,100.0,16,16
+sulfonamide-cross-allergy-discordance,chlorthalidone,14,15,93.3,14,15
+sulfonamide-cross-allergy-discordance,acetazolamide,33,33,100.0,33,33
+sulfonamide-cross-allergy-discordance,dorzolamide,10,10,100.0,10,10
+sulfonamide-cross-allergy-discordance,zonisamide,8,9,88.9,8,9
+sulfonamide-cross-allergy-discordance,celecoxib,31,31,100.0,31,31
+sulfonamide-cross-allergy-discordance,sumatriptan,0,29,0.0,0,29
+sulfonamide-cross-allergy-discordance,sotalol,0,8,0.0,0,8

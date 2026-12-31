@@ -1,0 +1,13 @@
+All three fresh CDC responses matched the pinned SHA-256 values. Extracts matched frozen files.
+All 261 reported jurisdiction-year denominators match the four BMI category counts.
+Five national counts and 30 age counts match. All 10 published medians reproduce.
+Direct rounding matches 33 of 35 national percentages. Review 2019 overall and 2025 ages 45-54.
+Two-step rounding resolves both discrepancies but creates one in 2024 ages 55-64.
+All 10 crude interval endpoints agree at printed precision with either interval method.
+Both analyst-selected fixed-age mixes also match 2024 and 2025 national percentages to one decimal.
+2024-25 pooled change 0.3780 vs -0.1805 points, state + DC median change -0.59 vs -0.65 points.
+All four comparison tables reproduced.
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

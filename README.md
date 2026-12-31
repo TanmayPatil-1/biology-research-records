@@ -2,7 +2,7 @@
 
 Version v0.111.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
-> **Review branch** · [Hearing-loss reanalysis and five record checks](reviews/evidence/README.md). The numbered release on the default branch is unchanged. All additions here are exploratory and AI-assisted.
+> **Review branch** · [Hearing loss, obesity trends and five additional research checks](reviews/evidence/README.md). The numbered release on the default branch is unchanged. All additions here are exploratory and AI-assisted.
 
 ## Plain-language summary
 
@@ -2086,7 +2086,7 @@ coder pending.
 
 ### brfss-missing-state-pooled-trend-artifact — Preliminary
 
-[brfss-missing-state-pooled-trend-artifact](brfss-missing-state-pooled-trend-artifact/) — *Preliminary.* BRFSS 2021–2025: pooling whichever states are present vs a balanced panel, the 2024→2025 trend artifact across 25 crude indicators (including two demographic shares) had median 0.209 pp and max 2.890 pp when CA/MS/NV (13.62% of 2024 weighted adults; TN returning) were missing; 4/25 sign flips at >0.05 pp in both trends, 8/25 on sign alone. California-driven (drop-CA median 0.177 pp), episodic (prior rotations 0.03–0.08 pp median), pooled population-weighted only — crude state-median artifact 0.062 pp. Mirrored CDC program obesity 33.1→33.5% matches naive pooled crude rounding only; construction unverified. Independent fresh-download rerun exact; balanced panel is not truth.
+[brfss-missing-state-pooled-trend-artifact](brfss-missing-state-pooled-trend-artifact/) — *Preliminary.* Across 25 indicators the median absolute difference between pooled changes using reporting jurisdictions and a common panel was 0.209 percentage point in 2024–25. Four estimates changed sign with both changes above 0.05 point in magnitude. The [review](reviews/evidence/brfss/README.md) found a 0.56-point difference for obesity even though both individual trends remain compatible with zero. [Two CDC products](reviews/evidence/brfss_cdc/README.md) illustrate the importance of specifying population and summary statistic.
 
 <a id="circor-age-group-version-revision"></a>
 

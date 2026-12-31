@@ -1,0 +1,19 @@
+--- a/code/01_brfss_episodes.py
++++ b/code/01_brfss_episodes.py
+@@ -96,7 +96,7 @@
+             p_y1_all=p1,p_y1_bal=p1b,naive_trend=naive,balanced_trend=baltr,
+             trend_artifact=naive-baltr,
+             sign_flip=bool(np.sign(naive)!=np.sign(baltr) and abs(naive)>0.05 and abs(baltr)>0.05),
+-            sign_flip_any=bool(np.sign(naive)!=np.sign(baltr)),n_y0_bal=n0,n_y1_bal=n1))
++            sign_flip_any=bool(np.isfinite(naive) and np.isfinite(baltr) and np.sign(naive)!=np.sign(baltr)),n_y0_bal=n0,n_y1_bal=n1))
+     return pd.DataFrame(rows),s0,s1,bal
+ 
+ eps={}; meta={'records':nrec,'present':{str(y):sorted(present[y]) for y in YEARS},
+@@ -145,6 +145,7 @@
+ meta['pop_share_2024_pct']={str(s):100*pop.get((2024,s),0)/tot24 for s in (6,28,32,47)}
+ meta['pop_share_CA_MS_NV_2024_pct']=100*sum(pop[(2024,s)] for s in (6,28,32))/tot24
+ # rotating missing share each year (share in adjacent present year)
++meta['note_sign_flips']='n_sign_flips counts flips with |trend|>0.05pp in both definitions; n_sign_flips_any counts sign alone on valid rows (corrected 2026-12-30, earlier version counted NaN rows).'
+ json.dump(meta,open(os.path.join(OUT,'meta.json'),'w'),indent=1)
+ print(json.dumps({k:v for k,v in meta.items() if k!='varmaps'},indent=1))
+ print(r.round(3).to_string(index=False)); print(sens.round(3).to_string(index=False))

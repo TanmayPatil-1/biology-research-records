@@ -1,0 +1,2 @@
+retrieved_utc,sha256,url
+2026-12-31,42c359638a97a3f0fec1be19dd65454ea9d0ba909bf6cf8ffdf535ff0a5c1c26,https://data.cdc.gov/resource/hn4x-zwk7.csv?%24select=yearstart%2Clocationabbr%2Clocationid%2Clocationdesc%2Cquestionid%2Cdata_value%2Csample_size%2Cdata_value_footnote%2Clow_confidence_limit%2Chigh_confidence_limit%2Cstratificationcategory1%2Cstratification1%2Cstratificationid1&%24where=yearstart+in+%282024%2C2025%29+and+questionid%3D%27Q036%27+and+age_years+is+not+null&%24order=yearstart%2Clocationabbr%2Cstratificationid1&%24limit=2000
