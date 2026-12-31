@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 146 Preliminary).
-# Version v0.107.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 147 Preliminary).
+# Version v0.108.0, date-released 2026-12-30 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 146 are Preliminary (single-reading-abi
+  16 records are Settled and 147 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,23 +28,23 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 146 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 147 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  162 records (161 analyses and one synthesis, draw-time-labels; 16 Settled, 146 Preliminary) by Tanmay
+  163 records (162 analyses and one synthesis, draw-time-labels; 16 Settled, 147 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
   measurement and reporting choices, December 30, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 162 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 163 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.107.0"
+version: "v0.108.0"
 date-released: "2026-12-30"
 keywords:
   - Preliminary research records
@@ -1313,3 +1313,11 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/eucast-fda-breakpoint-band"
     abstract: "Preliminary, December 30, 2026, version v0.107.0. Preliminary, AI-assisted, not peer reviewed: in collated EUCAST MIC histograms (multiple sources, geographies and decades; not a US clinical sample), the share of observations sitting exactly at the MIC where EUCAST and FDA criteria disagree ranges across five post-hoc illustrative cells from 26/2,679 (0.97%, P. aeruginosa/cefiderocol MIC 2, small numerator) to 1,046/21,147 (4.95%, K. pneumoniae/piperacillin-tazobactam MIC 16/4, EUCAST ATU 16); E. coli/amikacin MIC 8 is 1,134/28,531 (3.97%, EUCAST wild-type/urinary-S vs FDA intermediate), E. coli/gentamicin MIC 4 is 799/78,136 (1.02%), and E. coli/piperacillin-tazobactam MIC 16/4 is 1,224/51,559 (2.37%, ATU 16). No pooled rate and no all-combinations denominator: other discordant combinations exist. The differences are deliberate (including dosing assumptions and FDA's October 2025 aminoglycoside recognition), not FDA lag or error; a category flip is not a treatment change, and these are not resistance rates. Distinct from stic-breakpoint-tables-retained (label-text retention count); never pool."
+  - type: generic
+    title: "Elevidys payer age-gate sample — age thresholds in 29 retrieved public U.S. payer policy documents vs the FDA label (sensitivity <6 = 3 of 25/23) — Preliminary record (elevidys-age-gate/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/elevidys-age-gate"
+    abstract: "Preliminary, December 30, 2026, version v0.108.0. Preliminary, AI-assisted, not peer reviewed, document-descriptive only: in a 29-document convenience sample of retrieved public payer/PBM/state policies (document counts only, no enrollment weighting, not covered lives, denial rates, access, or harm), partition 7 cap below age 6 + 2 cap below age 8 (2 documents, 1 Evernorth template) + 12 no upper ceiling as written + 1 Excellus split + 7 no-coverage = 29, against the FDA label ambulatory 4 years and older with no ceiling; sensitivity excluding flagged upcoming/stale/undated documents leaves 25 documents with <6 = 3, and 23 documents with <6 = 3 and no-ceiling = 10, so discordance survives but the unqualified 7 does not; silence is not denial, ambulatory definitions are operationalizations of an undefined label term, same-coder double-code 6/29, and nothing here estimates requests, denials, access, or outcomes. Distinct from bariatric-payer-discordance; never pool."

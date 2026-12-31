@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 162 records (16 Settled, 146 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 163 records (16 Settled, 147 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 162 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 146 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 163 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 147 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.107.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.108.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.107.0; cite the commit you actually read. No DOI
+status as of v0.108.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 146 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 147 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 162 records itself (e.g. “a collection of
-  research records (16 Settled, 146 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 162 records to support one number.
+  you are referring to the set of 163 records itself (e.g. “a collection of
+  research records (16 Settled, 147 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 163 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 162 records (16 Settled, 146 Preliminary) (161 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 146 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.107.0 (cite the commit you read). Digital research records (16 Settled, 146 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 162 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 163 records (16 Settled, 147 Preliminary) (162 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 147 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.108.0 (cite the commit you read). Digital research records (16 Settled, 147 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 163 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 162 records (16 Settled, 146 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 146 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 163 records (16 Settled, 147 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 147 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {161 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 146 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 162 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {162 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 147 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 163 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 162 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 163 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2487,5 +2487,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (eucast-fda-breakpoint-band/), version v0.107.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: in collated EUCAST MIC histograms (multiple sources, geographies and decades; not a US clinical sample), the share of observations sitting exactly at the MIC where EUCAST and FDA criteria disagree ranges across five post-hoc illustrative cells from 26/2,679 (0.97%, P. aeruginosa/cefiderocol MIC 2, small numerator) to 1,046/21,147 (4.95%, K. pneumoniae/piperacillin-tazobactam MIC 16/4, EUCAST ATU 16); E. coli/amikacin MIC 8 is 1,134/28,531 (3.97%, EUCAST wild-type/urinary-S vs FDA intermediate), E. coli/gentamicin MIC 4 is 799/78,136 (1.02%), and E. coli/piperacillin-tazobactam MIC 16/4 is 1,224/51,559 (2.37%, ATU 16). No pooled rate and no all-combinations denominator: other discordant combinations exist. The differences are deliberate (including dosing assumptions and FDA's October 2025 aminoglycoside recognition), not FDA lag or error; a category flip is not a treatment change, and these are not resistance rates. Distinct from stic-breakpoint-tables-retained (label-text retention count); never pool.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/eucast-fda-breakpoint-band}
+}
+```
+
+### `elevidys-age-gate` — Preliminary
+
+> Patil, T. (2026). Elevidys payer age-gate sample — age thresholds in 29 retrieved public U.S. payer policy documents vs the FDA label (sensitivity <6 = 3 of 25/23) — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`elevidys-age-gate/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.108.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Preliminary, AI-assisted, not peer reviewed, document-descriptive only: in a 29-document convenience sample of retrieved public payer/PBM/state policies (document counts only, no enrollment weighting, not covered lives, denial rates, access, or harm), partition 7 cap below age 6 + 2 cap below age 8 (2 documents, 1 Evernorth template) + 12 no upper ceiling as written + 1 Excellus split + 7 no-coverage = 29, against the FDA label ambulatory 4 years and older with no ceiling; sensitivity excluding flagged upcoming/stale/undated documents leaves 25 documents with <6 = 3, and 23 documents with <6 = 3 and no-ceiling = 10, so discordance survives but the unqualified 7 does not; silence is not denial, ambulatory definitions are operationalizations of an undefined label term, same-coder double-code 6/29, and nothing here estimates requests, denials, access, or outcomes. Distinct from bariatric-payer-discordance; never pool.
+
+```bibtex
+@misc{patil2026_elevidys_age_gate,
+  author       = {Patil, Tanmay},
+  title        = {Elevidys payer age-gate sample — age thresholds in 29 retrieved public U.S. payer policy documents vs the FDA label (sensitivity <6 = 3 of 25/23) — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (elevidys-age-gate/), version v0.108.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed, document-descriptive only: in a 29-document convenience sample of retrieved public payer/PBM/state policies (document counts only, no enrollment weighting, not covered lives, denial rates, access, or harm), partition 7 cap below age 6 + 2 cap below age 8 (2 documents, 1 Evernorth template) + 12 no upper ceiling as written + 1 Excellus split + 7 no-coverage = 29, against the FDA label ambulatory 4 years and older with no ceiling; sensitivity excluding flagged upcoming/stale/undated documents leaves 25 documents with <6 = 3, and 23 documents with <6 = 3 and no-ceiling = 10, so discordance survives but the unqualified 7 does not; silence is not denial, ambulatory definitions are operationalizations of an undefined label term, same-coder double-code 6/29, and nothing here estimates requests, denials, access, or outcomes. Distinct from bariatric-payer-discordance; never pool.},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/elevidys-age-gate}
 }
 ```
