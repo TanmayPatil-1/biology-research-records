@@ -1,18 +1,18 @@
 # Reader paths: where to start
 
-[Back to Biology Research Records — index of all 160 records (16 Settled, 144 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 161 records (16 Settled, 145 Preliminary)](README.md)
 
-Version v0.105.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.106.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
-160 records by Tanmay Patil (16 Settled, 144 Preliminary; Settled is not peer review), made with
+161 records by Tanmay Patil (16 Settled, 145 Preliminary; Settled is not peer review), made with
 substantial AI assistance directed by Tanmay Patil.
 Responsibility for the work is Tanmay Patil's.
 No record here is peer-reviewed, and none is clinical guidance.
 No first, discovery, or priority claim is made for any record.
 Numbers may change as checking continues.
 
-**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 144 Preliminary), none is peer-reviewed or clinical guidance, and each was
+**Status does not transfer.** Records named in these paths carry their own status (16 Settled, 145 Preliminary), none is peer-reviewed or clinical guidance, and each was
 produced with substantial AI assistance directed by Tanmay Patil; no
 first, discovery, or priority claim is made for any of them. Being
 grouped, linked, cited, or summarized here does not promote a record,
@@ -490,7 +490,7 @@ the public record, and only that.
 
 ## Every record, and where it appears
 
-Records are indexed by path below (16 Settled, 144 Preliminary; Settled is not peer review). None is peer-reviewed
+Records are indexed by path below (16 Settled, 145 Preliminary; Settled is not peer review). None is peer-reviewed
 or clinical guidance, and each was produced with substantial AI assistance
 directed by Tanmay Patil; appearing in a path together
 transfers no status between records. None is
@@ -593,7 +593,7 @@ background.
 
 ## Before you quote anything
 
-16 records are Settled and 144 are Preliminary, not peer-reviewed, and not
+16 records are Settled and 145 are Preliminary, not peer-reviewed, and not
 clinical guidance, and was produced with substantial AI
 assistance directed by Tanmay Patil. Quote a number only
 with its qualifiers (for session records, that includes
@@ -605,7 +605,7 @@ should come before any citation or clinical use. Nothing
 here is a basis to change test timing or ordering,
 repeat-testing, referral, prescribing, or treatment, to
 reschedule or skip a test, or to judge an individual
-result: these are research records (16 Settled, 144 Preliminary; none peer-reviewed) of patterns in
+result: these are research records (16 Settled, 145 Preliminary; none peer-reviewed) of patterns in
 public datasets and registries, not clinical guidance.
 
 - [curcumin-meta-unit-audit](curcumin-meta-unit-audit/) — **Preliminary** unit-of-analysis audit for meta-analysis readers; fragility span, no efficacy verdict.
@@ -818,3 +818,5 @@ public datasets and registries, not clinical guidance.
 - [nhanes-audiometry-age-band-flip](nhanes-audiometry-age-band-flip/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: Mo et al. (2024) pooled 19.1% hearing-loss headline (n=15,498) mixes five NHANES cycles examining ages 20-69 (14.2-15.6%) with three examining ages 70+ (64.5-79.9%); no cycle examined all adults 20+, so 19.1% is a disjoint-band mixture, not an adult prevalence, and pooled severity/subgroup increases do not estimate change in a fixed adult population. Mo disclosed the alternating bands; band-restricted cells are quotable (20-69: 15.6% to 14.9% crude endpoints, no clear change established; 70+: 79.9% to 64.5% across the 2017 instrument change). Sensitivity illustration only, not a corrected prevalence; no correction/critique found in sources searched 2026-12-30.
 
 - [gwas-catalog-plural-parameter-consumer-receipt](gwas-catalog-plural-parameter-consumer-receipt/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: EBI GWAS Catalog prose teaches plural show_child_traits while OpenAPI declares singular show_child_trait; in tested endpoints/traits the plural is silently ignored (release 2026-12-08, verified 2026-12-30 ET). A pinned downstream script in openai/plugins (map_locus_to_gene.py, commit e9ae26d8) sends the plural by default: asthma 914 of 4,150 association records (22.0%) not returned, breast cancer 2,422 of 3,141 association records (77.1%) not returned, asthma 67 of 372 study records (18.0%) not returned — records, never people, and no usage denominator is claimed. At default settings the breast-cancer top-25 anchor set flips (trait-query shape 6 of 25 anchors differ; explicit-efo_id shape 8 of 25); asthma top-25 anchors do not flip. Trap novelty is owned by GWASLab/ToolUniverse; the receipt plus flip is the candidate novel unit, no prior report found in searches 2026-12-30. Distinct from gwas-ancestry-multiplicity. Anchor flip only; end-to-end final-gene flip not proven.
+
+- [va-formulary-decision-lag](va-formulary-decision-lag/) — Preliminary. Preliminary, AI-assisted, not peer reviewed: by October 2026, VA PBM formulary newsletters (21 listed issues, January 2025-October 2026; no September 2025 issue listed, numbering continuous) had published a first disposition for 28 of 46 FDA CDER novel drugs approved in 2025 (60.9%): 24 Not Added, 4 Added with prior authorization, 0 Added without prior authorization (substantially by-design for a novel cohort), and 18 with no decision in the archive as of October 2026 (right-censored, not rejected). Among the 28 decided only, 24/28 (85.7%) were Not Added and median approval-month to newsletter-month lag was 8.5 months (calendar-month index, decided-only, never population rates); among 34 approved by October 2025, 23/34 (67.6%) were decided by October 2026, decided-within-12-months bounded 16/34-26/34. Two blind coders agreed exactly, drug by drug. Formulary status is not dispensing or access: Not Added drugs remain obtainable via VA nonformulary request pathway. Distinct from branded-formulary-rejections and step-therapy-exception-denials; never pool, never a rejection rate. Latest prior systematic look located: GAO-10-776 (2010).

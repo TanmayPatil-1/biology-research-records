@@ -1,8 +1,8 @@
 # Citation bundle
 
-[Back to Biology Research Records — index of all 160 records (16 Settled, 144 Preliminary)](README.md)
+[Back to Biology Research Records — index of all 161 records (16 Settled, 145 Preliminary)](README.md)
 
-> **Status — not peer-reviewed, not clinical guidance.** Of the 160 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 144 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
+> **Status — not peer-reviewed, not clinical guidance.** Of the 161 records, 16 are Settled — including `single-reading-abi`, Settled (core); exploratory appendix Preliminary — and 145 are Preliminary. Settled is this programme's own label (independent re-run, claims audit, record-specific gates cleared or scoped as recorded, promotion logged 2026-12-30); it is not peer review, and no record here — Settled or Preliminary — is peer-reviewed or clinical guidance.
 > Every record was produced with substantial AI
 > assistance (Muse agents directed by Tanmay Patil). No first, discovery,
 > or priority claim is made for any record. Status does not transfer or
@@ -11,9 +11,9 @@
 > record's checking or status.
 
 Repository: https://github.com/TanmayPatil-1/biology-research-records
-(version v0.105.0, 2026-12-30; first released as v0.1.0-preliminary,
+(version v0.106.0, 2026-12-30; first released as v0.1.0-preliminary,
 2026-12-29, all Preliminary). Citation entries below carry each record's
-status as of v0.105.0; cite the commit you actually read. No DOI
+status as of v0.106.0; cite the commit you actually read. No DOI
 exists and none is implied.
 
 **Contents:** [The one rule that matters](#1-the-one-rule-that-matters) ·
@@ -24,7 +24,7 @@ exists and none is implied.
 ## 1. The one rule that matters
 
 Every record carries its own status — **Settled** or **Preliminary**
-(16 Settled, 144 Preliminary; `single-reading-abi` Settled (core);
+(16 Settled, 145 Preliminary; `single-reading-abi` Settled (core);
 exploratory appendix Preliminary) — and every record is
 **not peer-reviewed** (Settled is not peer review) and **not
 clinical guidance**, and every record was produced with **substantial
@@ -112,9 +112,9 @@ summary of the folder.
   exact wording (“no material selection detected in-cohort”, never
   “selection excluded”) and its one flagged anti-TPO exception.
 - **The collection as a whole → cite the bundle (§3), once.** Use this when
-  you are referring to the set of 160 records itself (e.g. “a collection of
-  research records (16 Settled, 144 Preliminary) on measurement and labelling”), not for any single
-  finding. Do not list all 160 records to support one number.
+  you are referring to the set of 161 records itself (e.g. “a collection of
+  research records (16 Settled, 145 Preliminary) on measurement and labelling”), not for any single
+  finding. Do not list all 161 records to support one number.
 - **Panels cite the same way as records.** `wbc-session-labels` and
   `pulse-session-panel` are supporting/methods panels within the session
   family, but they are Settled records (promotion logged 2026-12-30) and are cited with the
@@ -129,22 +129,22 @@ summary of the folder.
 
 Plain text:
 
-> Patil, T. (2026). Biology Research Records: 160 records (16 Settled, 144 Preliminary) (159 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 144 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.105.0 (cite the commit you read). Digital research records (16 Settled, 144 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 160 records itself, carries no pooled number, and no record inherits another record's status.
+> Patil, T. (2026). Biology Research Records: 161 records (16 Settled, 145 Preliminary) (160 analyses and one synthesis, `draw-time-labels`) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 145 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]. GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.106.0 (cite the commit you read). Digital research records (16 Settled, 145 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets (NHANES, PTB-XL, ClinicalTrials.gov, FDA label sources, linked mortality files) remain under their providers' terms; cite the original provider as the relevant record specifies. Also: cite the component record for any single number or claim; this collection citation is for the set of 161 records itself, carries no pooled number, and no record inherits another record's status.
 
 BibTeX:
 
 ```bibtex
 @misc{patil2026_biology_research_records,
   author       = {Patil, Tanmay},
-  title        = {Biology Research Records: 160 records (16 Settled, 144 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 144 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  title        = {Biology Research Records: 161 records (16 Settled, 145 Preliminary) on how clinical and population-health labels differ across measurement and reporting choices [16 Settled, 145 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
   year         = {2026},
   howpublished = {GitHub repository, version v0.78.0 (cite the commit you read)},
-  note         = {159 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 144 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 160 records itself, carries no pooled number, and no record inherits another record's status.},
+  note         = {160 analyses and one synthesis (draw-time-labels). Digital research records (16 Settled, 145 Preliminary; not peer-reviewed; Settled is not peer review), December 30, 2026. Produced with substantial AI assistance (Muse agents directed by Tanmay Patil); responsibility for the work is Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived aggregate results/data CC BY 4.0; third-party source data are not relicensed and remain under their providers' terms. Source datasets remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 161 records itself, carries no pooled number, and no record inherits another record's status.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records}
 }
 ```
 
-Also: cite the component record for any single number or claim; this collection citation is for the set of 160 records itself, carries no pooled number, and no record inherits another record's status.
+Also: cite the component record for any single number or claim; this collection citation is for the set of 161 records itself, carries no pooled number, and no record inherits another record's status.
 
 ## 4. Canonical citation for each record
 
@@ -2457,5 +2457,20 @@ Plain text:
   howpublished = {Biology Research Records, GitHub repository (gwas-catalog-plural-parameter-consumer-receipt/), version v0.105.0 (cite the commit you read)},
   note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: EBI GWAS Catalog prose teaches plural show_child_traits while OpenAPI declares singular show_child_trait; in tested endpoints/traits the plural is silently ignored (release 2026-12-08, verified 2026-12-30 ET). A pinned downstream script in openai/plugins (map_locus_to_gene.py, commit e9ae26d8) sends the plural by default: asthma 914 of 4,150 association records (22.0%) not returned, breast cancer 2,422 of 3,141 association records (77.1%) not returned, asthma 67 of 372 study records (18.0%) not returned — records, never people, and no usage denominator is claimed. At default settings the breast-cancer top-25 anchor set flips (trait-query shape 6 of 25 anchors differ; explicit-efo_id shape 8 of 25); asthma top-25 anchors do not flip. Trap novelty is owned by GWASLab/ToolUniverse; the receipt plus flip is the candidate novel unit, no prior report found in searches 2026-12-30. Distinct from gwas-ancestry-multiplicity. Anchor flip only; end-to-end final-gene flip not proven.},
   url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/gwas-catalog-plural-parameter-consumer-receipt}
+}
+```
+
+### `va-formulary-decision-lag` — Preliminary
+
+> Patil, T. (2026). VA formulary decisions by October 2026 for FDA CDER novel drugs approved in 2025 — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0] (`va-formulary-decision-lag/`). Biology Research Records, GitHub repository https://github.com/TanmayPatil-1/biology-research-records, version v0.106.0 (cite the commit you read). Preliminary digital research record (not peer-reviewed), December 30, 2026. Preliminary, AI-assisted, not peer reviewed: by October 2026, VA PBM formulary newsletters (21 listed issues, January 2025-October 2026; no September 2025 issue listed, numbering continuous) had published a first disposition for 28 of 46 FDA CDER novel drugs approved in 2025 (60.9%): 24 Not Added, 4 Added with prior authorization, 0 Added without prior authorization (substantially by-design for a novel cohort), and 18 with no decision in the archive as of October 2026 (right-censored, not rejected). Among the 28 decided only, 24/28 (85.7%) were Not Added and median approval-month to newsletter-month lag was 8.5 months (calendar-month index, decided-only, never population rates); among 34 approved by October 2025, 23/34 (67.6%) were decided by October 2026, decided-within-12-months bounded 16/34-26/34. Two blind coders agreed exactly, drug by drug. Formulary status is not dispensing or access: Not Added drugs remain obtainable via VA nonformulary request pathway. Distinct from branded-formulary-rejections and step-therapy-exception-denials; never pool, never a rejection rate. Latest prior systematic look located: GAO-10-776 (2010).
+
+```bibtex
+@misc{patil2026_va_formulary_decision_lag,
+  author       = {Patil, Tanmay},
+  title        = {VA formulary decisions by October 2026 for FDA CDER novel drugs approved in 2025 — Preliminary record [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]},
+  year         = {2026},
+  howpublished = {Biology Research Records, GitHub repository (va-formulary-decision-lag/), version v0.106.0 (cite the commit you read)},
+  note         = {Preliminary digital research record, not peer-reviewed. Preliminary, AI-assisted, not peer reviewed: by October 2026, VA PBM formulary newsletters (21 listed issues, January 2025-October 2026; no September 2025 issue listed, numbering continuous) had published a first disposition for 28 of 46 FDA CDER novel drugs approved in 2025 (60.9%): 24 Not Added, 4 Added with prior authorization, 0 Added without prior authorization (substantially by-design for a novel cohort), and 18 with no decision in the archive as of October 2026 (right-censored, not rejected). Among the 28 decided only, 24/28 (85.7%) were Not Added and median approval-month to newsletter-month lag was 8.5 months (calendar-month index, decided-only, never population rates); among 34 approved by October 2025, 23/34 (67.6%) were decided by October 2026, decided-within-12-months bounded 16/34-26/34. Two blind coders agreed exactly, drug by drug. Formulary status is not dispensing or access: Not Added drugs remain obtainable via VA nonformulary request pathway. Distinct from branded-formulary-rejections and step-therapy-exception-denials; never pool, never a rejection rate. Latest prior systematic look located: GAO-10-776 (2010).},
+  url          = {https://github.com/TanmayPatil-1/biology-research-records/tree/main/va-formulary-decision-lag}
 }
 ```
