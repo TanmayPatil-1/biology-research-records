@@ -1,0 +1,10 @@
+Public source 047efc1c7b2514b56045a6e056d69cc5d55d14b8
+Python 3.12.14, pytest 9.1.1. Local checks on 31 December 2026 UTC.
+Original
+46 passed in 2.51s
+County-code change
+59 passed in 2.50s
+Median and small-sample change
+55 passed in 2.64s
+Both patches
+68 passed in 2.67s

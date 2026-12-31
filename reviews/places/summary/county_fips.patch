@@ -1,0 +1,262 @@
+--- a/README.md
++++ b/README.md
+@@ -18,12 +18,14 @@
+ Fetch health data for specific measures, locations, and time periods.
+ 
+ **Parameters:**
+-- `year` (string): Year of the data release (e.g., "2023", "2022")
++- `year` (string): BRFSS survey year (e.g., "2023", "2022")
+ - `measureid` (enum): Health measure identifier (e.g., "CSMOKING", "DIABETES", "OBESITY")
+ - `geo` (literal): Geographic level - "state", "county", "census", "zcta", or "places"
+ - `datavaluetypeid` (literal): "CrdPrv" (crude prevalence) or "AgeAdjPrv" (age-adjusted prevalence)
+ - `locationname` (optional): Location name (e.g., "Wayne" for Wayne County)
+ 
++For county or place results, preserve the returned `locationid` to distinguish jurisdictions that share a name. County and place codes differ even when they describe the same independent city. The 2020 county view does not include this identifier.
++
+ **Example Query:**
+ ```
+ Get smoking rates for Wayne County, Michigan in 2023
+@@ -35,10 +37,11 @@
+ **Parameters:**
+ - `geo_scope` (literal): "counties_in_state", "tracts_in_county", or "places_in_state"
+ - `state_code` (string): Two-letter state abbreviation (e.g., "CA", "MI")
+-- `year` (string): Year of the data release
++- `year` (string): BRFSS survey year (e.g. "2022" for ACCESS2 in the 2024 release)
+ - `measureid` (enum): Health measure identifier
+ - `datavaluetypeid` (literal): Data value type
+ - `county` (optional): County name (required for "tracts_in_county" scope)
++- `county_fips` (optional): Five-digit code to distinguish same-name county equivalents. For Maryland, `county="Baltimore"` can match Baltimore County (`"24005"`) and Baltimore city (`"24510"`). When the API returns both codes the tool asks for a specific one before computing statistics.
+ 
+ **Returns:** Count, mean, min, Q1, median, Q3, max with location attribution for point statistics
+ 
+--- a/src/places/tools/area_summary_stats.py
++++ b/src/places/tools/area_summary_stats.py
+@@ -13,7 +13,7 @@
+             "Geographic scope for summary statistics"
+         ],
+         state_code: Annotated[str, "Two-letter state abbreviation (e.g., 'CA', 'MI')"],
+-        year: Annotated[str, "Year of the data release (e.g., '2020')"],
++        year: Annotated[str, "BRFSS survey year (e.g., '2022' for ACCESS2 in the 2024 release)"],
+         measureid: Annotated[MeasureID, "The health measure identifier"],
+         datavaluetypeid: Annotated[
+             Literal["CrdPrv", "AgeAdjPrv"],
+@@ -22,6 +22,10 @@
+         county: Annotated[
+             Optional[str], 
+             "County name (required if geo_scope is 'tracts_in_county'). Use just the county name, e.g. 'Worcester'."
++        ] = None,
++        county_fips: Annotated[
++            Optional[str],
++            "Five-digit county or county-equivalent FIPS code. Use with county to resolve shared names."
+         ] = None,
+     ):
+         """Get summary statistics for a health measure across all areas within a geographic scope.
+@@ -41,6 +45,9 @@
+         if geo_scope == "tracts_in_county" and not county:
+             return {"error": "county parameter is required when geo_scope is 'tracts_in_county'"}
+         
++        if county_fips is not None and geo_scope != "tracts_in_county":
++            return {"error": "county_fips is only valid for tracts_in_county"}
++
+         # Map geo_scope to geo_type
+         geo_type_map = {
+             "counties_in_state": "county",
+@@ -72,7 +79,7 @@
+             api_params["$select"] = "locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation"
+         elif geo_type == "census":
+             api_params["$where"] = f"stateabbr = '{state_code}' AND countyname = '{county}'"
+-            api_params["$select"] = "locationname,countyname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation"
++            api_params["$select"] = "locationname,countyname,countyfips,data_value,low_confidence_limit,high_confidence_limit,totalpopulation"
+         elif geo_type == "places":
+             api_params["$where"] = f"stateabbr = '{state_code}'"
+             api_params["$select"] = "locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation"
+@@ -82,6 +89,25 @@
+         if not records:
+             return {"error": "No data returned from API"}
+ 
++        # Independent cities can share their state and short name with a county.
++        # Select one source FIPS code before aggregating, irrespective of row order.
++        if geo_type == "census":
++            codes = {r.get("countyfips") for r in records}
++            if not all(
++                isinstance(code, str) and len(code) == 5 and code.isascii() and code.isdigit()
++                for code in codes
++            ):
++                return {"error": "Cannot verify the county FIPS of every tract"}
++            if county_fips is None and len(codes) > 1:
++                return {
++                    "error": "Multiple county FIPS codes match. Specify county_fips.",
++                    "county_fips_options": sorted(codes),
++                }
++            if county_fips is not None and county_fips not in codes:
++                return {"error": "county_fips does not match this state and county name"}
++            county_fips = county_fips or next(iter(codes))
++            records = [r for r in records if r["countyfips"] == county_fips]
++
+         # Compute summary statistics
+         stats = compute_summary_stats(records)
+ 
+@@ -90,6 +116,7 @@
+             "geo_scope": geo_scope,
+             "state": state_code,
+             "county": county,
++            **({"county_fips": county_fips} if geo_type == "census" else {}),
+             "year": year,
+             "datavaluetypeid": datavaluetypeid,
+             "stats": stats,
+--- a/src/places/tools/get_cdc_places_data.py
++++ b/src/places/tools/get_cdc_places_data.py
+@@ -9,7 +9,7 @@
+ 
+     @mcp.tool()
+     async def get_cdc_places_data(
+-        year: Annotated[str, "Year of the data release, e.g. '2020'"],
++        year: Annotated[str, "BRFSS survey year, e.g. '2020'"],
+         measureid: Annotated[MeasureID, "The health measure identifier"],
+         geo: Annotated[
+             Literal["state", "county", "census", "zcta", "places"],
+@@ -37,6 +37,9 @@
+         Returns:
+             dict: On success, an object with two keys:
+                 - "data": the list of records returned by the CDC PLACES API.
++                  Use locationid to distinguish same-name counties or places.
++                  The 2020 county release does not include that field.
++                  County and place identifiers use different geographic levels.
+                 - "citation": a structured citation block describing the data
+                   source (dataset, release year, Socrata dataset ID, source URL,
+                   BRFSS survey year, measure name, methodology link, and access
+@@ -64,13 +67,17 @@
+         
+         # Set parameters based on geography
+         if geo == 'county':
+-            api_params["$select"] = 'stateabbr,statedesc,locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation'
++            # The 2020 county view (dv4u-3x3q) does not expose locationid.
++            fields = 'stateabbr,statedesc,locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation'
++            if release_name != "places_release_2020":
++                fields += ",locationid"
++            api_params["$select"] = fields
+         elif geo == 'census': 
+             api_params["$select"] = 'stateabbr,statedesc,countyname,locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation'
+         elif geo == 'zcta':
+             api_params["$select"] = 'locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation'
+         elif geo == 'places':
+-            api_params["$select"] = 'stateabbr,statedesc,locationname,data_value,low_confidence_limit,high_confidence_limit,totalpopulation'
++            api_params["$select"] = 'stateabbr,statedesc,locationname,locationid,data_value,low_confidence_limit,high_confidence_limit,totalpopulation'
+ 
+         # Query the API and return the result alongside a citation
+         records = await query_api(url, api_params)
+--- /dev/null
++++ b/tests/test_county_fips.py
+@@ -0,0 +1,112 @@
++"""County name collisions must not pool tracts across different jurisdictions."""
++
++import asyncio
++from pathlib import Path
++import sys
++
++import pytest
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
++
++from places.models import MeasureID
++from places.tools import area_summary_stats, get_cdc_places_data
++
++
++class Capture:
++    def tool(self):
++        def register(fn):
++            self.call = fn
++            return fn
++        return register
++
++
++def query(monkeypatch, ids, scope="tracts_in_county", **kwargs):
++    async def fake_fetch(url, params):
++        if scope == "tracts_in_county":
++            assert "countyfips" in params["$select"].split(",")
++        return [
++            {
++                "countyname": "Baltimore",
++                "locationname": str(i),
++                "data_value": str(i + 1),
++                "countyfips": code,
++            }
++            for i, code in enumerate(ids)
++        ]
++
++    monkeypatch.setattr(area_summary_stats, "_fetch_api", fake_fetch)
++    capture = Capture()
++    area_summary_stats.register(capture)
++    return asyncio.run(capture.call(
++        scope, "MD", "2022", MeasureID.ACCESS2, "CrdPrv", county="Baltimore", **kwargs
++    ))
++
++
++def test_shared_name_requires_code(monkeypatch):
++    result = query(monkeypatch, ["24510", "24005", "24510", "24005"])
++    assert "error" in result and "stats" not in result
++    assert result["county_fips_options"] == ["24005", "24510"]
++
++
++@pytest.mark.parametrize("code,mean", [("24510", 2.0), ("24005", 3.0)])
++def test_explicit_code_partitions_noncontiguous_rows(monkeypatch, code, mean):
++    result = query(monkeypatch, ["24510", "24005", "24510", "24005"], county_fips=code)
++    assert result["county_fips"] == code
++    assert result["stats"]["count"] == 2
++    assert result["stats"]["mean"] == mean
++    assert result["citation"]["release_year"] == "2024"
++
++
++def test_unambiguous_name_needs_no_code(monkeypatch):
++    result = query(monkeypatch, ["24005"] * 3)
++    assert result["county_fips"] == "24005"
++    assert result["stats"]["count"] == 3
++
++
++@pytest.mark.parametrize("bad", [None, "", "2400", "abcde"])
++def test_invalid_source_code_is_not_silently_dropped(monkeypatch, bad):
++    assert "error" in query(monkeypatch, ["24005", bad])
++
++
++def test_wrong_county_code(monkeypatch):
++    assert "error" in query(monkeypatch, ["24005"] * 3, county_fips="24510")
++
++
++def test_non_tract_scope(monkeypatch):
++    result = query(monkeypatch, ["24005"] * 3, scope="places_in_state")
++    assert "county_fips" not in result and result["stats"]["count"] == 3
++    assert "error" in query(monkeypatch, [], scope="places_in_state", county_fips="24005")
++
++
++@pytest.mark.parametrize("geo,codes", [
++    ("county", ["24005", "24510"]),
++    ("places", ["2404000", "3903758"]),
++])
++def test_keep_source_ids(monkeypatch, geo, codes):
++    async def fake_query(url, params):
++        assert "locationid" in params["$select"].split(",")
++        assert params["locationname"] == "Baltimore"
++        return [{"locationid": code, "locationname": "Baltimore"} for code in codes]
++
++    monkeypatch.setattr(get_cdc_places_data, "query_api", fake_query)
++    capture = Capture()
++    get_cdc_places_data.register(capture)
++    result = asyncio.run(capture.call(
++        "2022", MeasureID.ACCESS2, geo, "CrdPrv", locationname="Baltimore"
++    ))
++    assert [row["locationid"] for row in result["data"]] == codes
++
++
++def test_2020_county_view_has_no_locationid(monkeypatch):
++    async def fake_query(url, params):
++        assert "dv4u-3x3q" in url
++        assert "locationid" not in params["$select"].split(",")
++        return [{"locationname": "Baltimore"}]
++
++    monkeypatch.setattr(get_cdc_places_data, "query_api", fake_query)
++    capture = Capture()
++    get_cdc_places_data.register(capture)
++    result = asyncio.run(capture.call(
++        "2018", MeasureID.ACCESS2, "county", "CrdPrv", locationname="Baltimore"
++    ))
++    assert result["data"] == [{"locationname": "Baltimore"}]

@@ -1,0 +1,9 @@
+cohort,panel,year,areas,states,tracts,below,above,tied,median_gap_pp,median_absolute_gap_pp,median_share_pct,switch,switch_pct,county_only,place_only,interval,interval_pct,both,clear,clear_pct,equal_threshold
+extension,all_available,2024,21,11,1558,20,1,0,-2.5,2.5,28.5714,286,18.3569,279,7,254,16.303,5,249,15.982,16
+extension,all_available,2025,19,9,1087,8,10,1,0.2,0.4,2.8986,44,4.0478,36,8,29,2.6679,0,10,0.92,12
+extension,same_ids,2024,19,9,1087,18,1,0,-2.5,2.5,33.3333,179,16.4673,172,7,180,16.5593,5,151,13.8914,14
+extension,same_ids,2025,19,9,1087,8,10,1,0.2,0.4,2.8986,44,4.0478,36,8,29,2.6679,0,10,0.92,12
+original,all_available,2024,41,4,1026,41,0,0,-1.9,1.9,27.7778,257,25.0487,257,0,231,22.5146,4,223,21.7349,11
+original,all_available,2025,41,4,1026,23,13,5,-0.2,0.2,0.0,33,3.2164,29,4,38,3.7037,0,8,0.7797,11
+original,same_ids,2024,41,4,1026,41,0,0,-1.9,1.9,27.7778,257,25.0487,257,0,231,22.5146,4,223,21.7349,11
+original,same_ids,2025,41,4,1026,23,13,5,-0.2,0.2,0.0,33,3.2164,29,4,38,3.7037,0,8,0.7797,11

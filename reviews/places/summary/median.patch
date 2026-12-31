@@ -1,0 +1,155 @@
+diff --git a/README.md b/README.md
+index 5274f12..5d0c6ec 100644
+--- a/README.md
++++ b/README.md
+@@ -42,3 +42,9 @@ Calculate summary statistics across multiple geographic areas within a scope.
+ 
+-**Returns:** Count, mean, min, Q1, median, Q3, max with location attribution for point statistics
++**Returns** count, mean, min, Q1, median, Q3 and max across areas with numeric values.
++An observed median includes a location. When the two middle values differ,
++`median.value` is their midpoint, `median.location` is null and
++`median.middle_observations` identifies both locations and values.
++For a single area all summaries equal its value. For two areas Q1 and Q3
++use the endpoints to avoid extrapolation beyond the observations.
++These statistics describe areas and give each area equal weight.
+ 
+diff --git a/src/places/tools/area_summary_stats.py b/src/places/tools/area_summary_stats.py
+index 405ee6c..05a8d4f 100644
+--- a/src/places/tools/area_summary_stats.py
++++ b/src/places/tools/area_summary_stats.py
+@@ -33,4 +33,5 @@ def register(mcp):
+ 
+-        Returns count, mean, min, Q1, median, Q3, and max. Point statistics (min, median, max)
+-        include the corresponding location name.
++        Returns count, mean, min, Q1, median, Q3, and max. If the median falls between
++        observations, its location is null and middle_observations contains both rows.
++        For fewer than three values, Q1 and Q3 are the minimum and maximum.
+ 
+diff --git a/src/places/utils.py b/src/places/utils.py
+index a53817b..bfc2a80 100644
+--- a/src/places/utils.py
++++ b/src/places/utils.py
+@@ -5,2 +5,3 @@ import os
+ from datetime import datetime, timezone
++from decimal import Decimal
+ from places.config import (
+@@ -140,5 +141,9 @@ def compute_summary_stats(records: list) -> dict:
+     mean_val = statistics.mean(values)
+-    quartiles = statistics.quantiles(values, n=4)
+-    median_val = statistics.median(values)
+-    median_idx = min(range(n), key=lambda i: abs(values[i] - median_val))
++    # On Python 3.11–3.12 quantiles raises for a single value. With
++    # two values its exclusive quartiles extrapolate beyond the sample.
++    # Keep the existing convention where both quartile ranks are in range.
++    if n < 3:
++        q1, q3 = values[0], values[-1]
++    else:
++        q1, _, q3 = statistics.quantiles(values, n=4)
+ 
+@@ -150,2 +155,19 @@ def compute_summary_stats(records: list) -> dict:
+ 
++    lower = (n - 1) // 2
++    upper = n // 2
++    if values[lower] == values[upper]:
++        # Keep the first matching observation for ties.
++        median = location_info(valid[values.index(values[lower])][1])
++    else:
++        # An interpolated median does not identify a real geographic unit.
++        middle = (Decimal(str(values[lower])) + Decimal(str(values[upper]))) / 2
++        median = {
++            "value": float(middle),
++            "location": None,
++            "middle_observations": [
++                location_info(valid[lower][1]),
++                location_info(valid[upper][1]),
++            ],
++        }
++
+     return {
+@@ -154,5 +176,5 @@ def compute_summary_stats(records: list) -> dict:
+         "min": location_info(valid[0][1]),
+-        "q1": round(quartiles[0], 2),
+-        "median": location_info(valid[median_idx][1]),
+-        "q3": round(quartiles[2], 2),
++        "q1": round(q1, 2),
++        "median": median,
++        "q3": round(q3, 2),
+         "max": location_info(valid[-1][1]),
+diff --git a/tests/test_area_distribution.py b/tests/test_area_distribution.py
+new file mode 100644
+index 0000000..0d7f781
+--- /dev/null
++++ b/tests/test_area_distribution.py
+@@ -0,0 +1,72 @@
++"""Regression coverage for exact medians and very small area sets."""
++import statistics
++import sys
++from pathlib import Path
++
++import pytest
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
++
++from places.utils import compute_summary_stats
++
++
++def rows(*values):
++    return [
++        {"locationname": str(i), "data_value": str(v), "countyname": "Example"}
++        for i, v in enumerate(values)
++    ]
++
++
++def test_median_between_two_values():
++    result = compute_summary_stats(rows(14.9, 33.1))
++    assert result["median"] == {
++        "value": 24.0,
++        "location": None,
++        "middle_observations": [
++            {"value": 14.9, "location": "0", "county": "Example"},
++            {"value": 33.1, "location": "1", "county": "Example"},
++        ],
++    }
++    assert (result["q1"], result["q3"]) == (14.9, 33.1)
++
++
++def test_preserve_single_value_when_other_values_are_missing():
++    result = compute_summary_stats(rows(15.9, None, "") + [{}])
++    assert result["count"] == 1
++    assert result["q1"] == result["mean"] == result["q3"] == 15.9
++    assert result["min"] == result["median"] == result["max"]
++    assert result["median"]["location"] == "0"
++
++
++def test_no_numeric_values():
++    assert "error" in compute_summary_stats(rows("", None, "n/a"))
++
++
++def test_observed_tie_preserves_first_location():
++    result = compute_summary_stats(rows(3, 2, 2, 1))
++    assert result["median"] == {"value": 2, "location": "1", "county": "Example"}
++
++
++def test_half_step_with_no_county_field():
++    data = rows(5.1, 2, 5.2, 10)
++    for row in data:
++        del row["countyname"]
++    result = compute_summary_stats(data)["median"]
++    assert result["value"] == pytest.approx(5.15)
++    assert result["location"] is None
++    assert [row["value"] for row in result["middle_observations"]] == [5.1, 5.2]
++
++
++@pytest.mark.parametrize("values", [(1, 5, 4), (3, 4, 1, 8), (2, 2, 5, 2, 7)])
++def test_unchanged_existing_statistics(values):
++    result = compute_summary_stats(rows(*values))
++    q1, median, q3 = statistics.quantiles(values, n=4)
++    assert result["median"]["value"] == median
++    assert result["q1"] == q1 and result["q3"] == q3
++    assert result["min"]["value"] == min(values)
++    assert result["max"]["value"] == max(values)
++    assert result["mean"] == round(statistics.mean(values), 2)
++
++
++def test_midpoint_uses_decimal_precision_of_source():
++    assert compute_summary_stats(rows(18.1, 29.8))["median"]["value"] == 23.95

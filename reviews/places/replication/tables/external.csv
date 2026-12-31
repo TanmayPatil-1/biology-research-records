@@ -1,0 +1,9 @@
+cohort,panel,year,areas,available,county_mean_signed_pp,county_median_signed_pp,county_mean_absolute_pp,county_median_absolute_pp,place_mean_signed_pp,place_median_signed_pp,place_mean_absolute_pp,place_median_absolute_pp,tied,county_closer,county_gt_0_1,county_whole_moe,place_closer,place_gt_0_1,place_whole_moe
+extension,all_available,2024,21,21,-3.6190,-3.1,5.0286,3.9,-1.2524,0.4,3.7571,2.7,0,7,7,5,14,13,11
+extension,all_available,2025,19,19,-0.9211,-0.8,2.9947,2.0,-1.0684,-0.5,2.9947,2.6,1,11,11,7,7,7,3
+extension,same_ids,2024,19,19,-3.7579,-3.1,5.3158,6.1,-1.3632,0.4,3.9421,2.9,0,6,6,5,13,12,10
+extension,same_ids,2025,19,19,-0.9211,-0.8,2.9947,2.0,-1.0684,-0.5,2.9947,2.6,1,11,11,7,7,7,3
+original,all_available,2024,41,41,-2.0439,-1.8,2.1707,1.8,-0.1366,-0.1,1.2488,1.1,1,11,11,2,29,29,15
+original,all_available,2025,41,41,0.8268,0.4,1.3634,1.2,0.9390,0.7,1.3244,1.1,7,14,11,7,20,14,9
+original,same_ids,2024,41,41,-2.0439,-1.8,2.1707,1.8,-0.1366,-0.1,1.2488,1.1,1,11,11,2,29,29,15
+original,same_ids,2025,41,41,0.8268,0.4,1.3634,1.2,0.9390,0.7,1.3244,1.1,7,14,11,7,20,14,9

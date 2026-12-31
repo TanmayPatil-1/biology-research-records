@@ -1,0 +1,64 @@
+county,place,state,county_name,place_name,county_ansi,place_ansi,cohort,county_blocks,place_blocks,county_only,place_only,equal
+02020,0203000,AK,Anchorage Municipality,Anchorage municipality,01416061,02419025,extension,3709,3709,0,0,1
+02110,0236400,AK,Juneau City and Borough,Juneau city and borough,01419971,02419344,extension,588,588,0,0,1
+02220,0270540,AK,Sitka City and Borough,Sitka city and borough,01419981,02419345,extension,715,715,0,0,1
+02275,0286380,AK,Wrangell City and Borough,Wrangell city and borough,02516402,02418874,extension,313,313,0,0,1
+06075,0667000,CA,San Francisco County,San Francisco city,00277302,02411786,extension,5986,5986,0,0,1
+08014,0809280,CO,Broomfield County,Broomfield city,01945881,02409919,extension,1170,1170,0,0,1
+08031,0820000,CO,Denver County,Denver city,00198131,02410324,extension,10149,10149,0,0,1
+11001,1150000,DC,District of Columbia,Washington city,01702382,02390665,extension,6012,6012,0,0,1
+13021,1349008,GA,Bibb County,Macon-Bibb County,01672039,02761437,extension,3536,3536,0,0,1
+13053,1321017,GA,Chattahoochee County,Cusseta-Chattahoochee County unified government,00351012,02405079,extension,681,681,0,0,1
+13101,1326156,GA,Echols County,Echols County consolidated government,00348092,02784075,extension,413,413,0,0,1
+13215,1319000,GA,Muscogee County,Columbus city,00357428,02404111,extension,3209,3209,0,0,1
+13239,1332528,GA,Quitman County,Georgetown-Quitman County unified government,00350547,02424940,extension,183,183,0,0,1
+13307,1381128,GA,Webster County,Webster County unified government,00352287,02547499,extension,313,313,0,0,1
+21067,2146027,KY,Fayette County,Lexington-Fayette urban county,00516880,02405089,extension,3922,3922,0,0,1
+22071,2255000,LA,Orleans Parish,New Orleans city,00558113,00545142,extension,11275,11275,0,0,1
+24510,2404000,MD,Baltimore city,Baltimore city,01702381,01702381,original,10025,10025,0,0,1
+29510,2965000,MO,St. Louis city,St. Louis city,00767557,00767557,original,8057,8057,0,0,1
+30023,3001675,MT,Deer Lodge County,Anaconda-Deer Lodge County,01719617,02409650,extension,833,833,0,0,1
+32510,3209700,NV,Carson City,Carson City,00863219,00863219,original,1140,1140,0,0,1
+42101,4260000,PA,Philadelphia County,Philadelphia city,01209187,01215531,extension,17554,17554,0,0,1
+47127,4744382,TN,Moore County,"Lynchburg, Moore County metropolitan government",01648579,02405090,extension,318,318,0,0,1
+47169,4732742,TN,Trousdale County,Hartsville/Trousdale County,01648581,02405085,extension,320,320,0,0,1
+51013,5103000,VA,Arlington County,Arlington CDP,01480097,02389148,extension,2146,2146,0,0,1
+51510,5101000,VA,Alexandria city,Alexandria city,01498415,01498415,original,1230,1230,0,0,1
+51520,5109816,VA,Bristol city,Bristol city,01498416,01498416,original,611,611,0,0,1
+51530,5111032,VA,Buena Vista city,Buena Vista city,01498417,01498417,original,285,285,0,0,1
+51540,5114968,VA,Charlottesville city,Charlottesville city,01789068,01789068,original,648,648,0,0,1
+51550,5116000,VA,Chesapeake city,Chesapeake city,01498558,01498558,original,2964,2964,0,0,1
+51570,5118448,VA,Colonial Heights city,Colonial Heights city,01498420,01498420,original,394,394,0,0,1
+51580,5119728,VA,Covington city,Covington city,01789069,01789069,original,295,295,0,0,1
+51590,5121344,VA,Danville city,Danville city,01498421,01498421,original,1040,1040,0,0,1
+51595,5125808,VA,Emporia city,Emporia city,01498422,01498422,original,192,192,0,0,1
+51600,5126496,VA,Fairfax city,Fairfax city,01789070,01789070,original,310,310,0,0,1
+51610,5127200,VA,Falls Church city,Falls Church city,01498423,01498423,original,164,164,0,0,1
+51620,5129600,VA,Franklin city,Franklin city,01498424,01498424,original,204,204,0,0,1
+51630,5129744,VA,Fredericksburg city,Fredericksburg city,01498425,01498425,original,497,497,0,0,1
+51640,5130208,VA,Galax city,Galax city,01498426,01498426,original,220,220,0,0,1
+51650,5135000,VA,Hampton city,Hampton city,01498554,01498554,original,2230,2230,0,0,1
+51660,5135624,VA,Harrisonburg city,Harrisonburg city,01498563,01498563,original,631,631,0,0,1
+51670,5138424,VA,Hopewell city,Hopewell city,01498428,01498428,original,778,778,0,0,1
+51678,5145512,VA,Lexington city,Lexington city,01789071,01789071,original,146,146,0,0,1
+51680,5147672,VA,Lynchburg city,Lynchburg city,01498429,01498429,original,1464,1464,0,0,1
+51683,5148952,VA,Manassas city,Manassas city,01498430,01498430,original,409,409,0,0,1
+51685,5148968,VA,Manassas Park city,Manassas Park city,01498431,01498431,original,103,103,0,0,1
+51690,5149784,VA,Martinsville city,Martinsville city,01789072,01789072,original,307,307,0,0,1
+51700,5156000,VA,Newport News city,Newport News city,01498555,01498555,original,2302,2302,0,0,1
+51710,5157000,VA,Norfolk city,Norfolk city,01498557,01498557,original,4371,4371,0,0,1
+51720,5157688,VA,Norton city,Norton city,01498434,01498434,original,171,171,0,0,1
+51730,5161832,VA,Petersburg city,Petersburg city,01498435,01498435,original,886,886,0,0,1
+51735,5163768,VA,Poquoson city,Poquoson city,01498436,01498436,original,129,129,0,0,1
+51740,5164000,VA,Portsmouth city,Portsmouth city,01498556,01498556,original,2179,2179,0,0,1
+51750,5165392,VA,Radford city,Radford city,01498438,01498438,original,418,418,0,0,1
+51760,5167000,VA,Richmond city,Richmond city,01789073,01789073,original,4731,4731,0,0,1
+51770,5168000,VA,Roanoke city,Roanoke city,01498439,01498439,original,2665,2665,0,0,1
+51775,5170000,VA,Salem city,Salem city,01789074,01789074,original,624,624,0,0,1
+51790,5175216,VA,Staunton city,Staunton city,01789075,01789075,original,521,521,0,0,1
+51800,5176432,VA,Suffolk city,Suffolk city,01498560,01498560,original,1735,1735,0,0,1
+51810,5182000,VA,Virginia Beach city,Virginia Beach city,01498559,01498559,original,5173,5173,0,0,1
+51820,5183680,VA,Waynesboro city,Waynesboro city,01498443,01498443,original,671,671,0,0,1
+51830,5186160,VA,Williamsburg city,Williamsburg city,01789076,01789076,original,233,233,0,0,1
+51840,5186720,VA,Winchester city,Winchester city,01789077,01789077,original,510,510,0,0,1
+72033,7215193,PR,Cataño Municipio,Cataño zona urbana,01804496,02415329,extension,129,129,0,0,1

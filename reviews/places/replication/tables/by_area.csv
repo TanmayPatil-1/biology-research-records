@@ -1,0 +1,243 @@
+panel,year,cohort,state,county,place,name,gap_pp,tracts,county_only,place_only,switch,interval,both,clear,equal_threshold,share_pct
+all_available,2024,extension,AK,02020,0203000,Anchorage Municipality,-2.5,60,20,0,20,18,0,19,0,33.3333
+all_available,2024,extension,AK,02110,0236400,Juneau City and Borough,-1.5,6,2,0,2,1,0,2,0,33.3333
+all_available,2024,extension,AK,02220,0270540,Sitka City and Borough,-1.0,2,1,0,1,0,0,1,0,50.0
+all_available,2024,extension,AK,02275,0286380,Wrangell City and Borough,-3.2,1,1,0,1,1,1,0,1,100.0
+all_available,2024,extension,CA,06075,0667000,San Francisco County,-1.8,241,59,0,59,41,1,50,4,24.4813
+all_available,2024,extension,CO,08014,0809280,Broomfield County,-1.7,21,6,0,6,5,0,5,0,28.5714
+all_available,2024,extension,CO,08031,0820000,Denver County,1.0,176,0,7,7,5,0,5,1,3.9773
+all_available,2024,extension,DC,11001,1150000,District of Columbia,-1.1,206,23,0,23,32,0,19,2,11.165
+all_available,2024,extension,GA,13021,1349008,Bibb County,-4.0,48,5,0,5,11,0,5,0,10.4167
+all_available,2024,extension,GA,13053,1321017,Chattahoochee County,-0.5,5,0,0,0,0,0,0,0,0.0
+all_available,2024,extension,GA,13101,1326156,Echols County,-3.4,2,2,0,2,0,0,0,1,100.0
+all_available,2024,extension,GA,13215,1319000,Muscogee County,-2.5,59,13,0,13,8,0,10,1,22.0339
+all_available,2024,extension,GA,13239,1332528,Quitman County,-5.3,1,1,0,1,1,1,0,1,100.0
+all_available,2024,extension,GA,13307,1381128,Webster County,-3.8,2,1,0,1,1,0,1,0,50.0
+all_available,2024,extension,KY,21067,2146027,Fayette County,-1.6,82,17,0,17,14,0,14,0,20.7317
+all_available,2024,extension,LA,22071,2255000,Orleans Parish,-2.8,181,33,0,33,49,0,31,1,18.232
+all_available,2024,extension,MT,30023,3001675,Deer Lodge County,-4.3,3,1,0,1,3,1,1,0,33.3333
+all_available,2024,extension,PA,42101,4260000,Philadelphia County,-2.6,389,90,0,90,60,0,84,2,23.1362
+all_available,2024,extension,TN,47127,4744382,Moore County,-4.1,2,1,0,1,2,1,1,0,50.0
+all_available,2024,extension,TN,47169,4732742,Trousdale County,-2.8,2,1,0,1,0,0,1,0,50.0
+all_available,2024,extension,VA,51013,5103000,Arlington County,-0.2,69,2,0,2,2,0,0,2,2.8986
+all_available,2025,extension,AK,02020,0203000,Anchorage Municipality,-0.2,60,1,0,1,3,0,0,1,1.6667
+all_available,2025,extension,AK,02110,0236400,Juneau City and Borough,0.0,6,0,0,0,0,0,0,0,0.0
+all_available,2025,extension,AK,02220,0270540,Sitka City and Borough,0.3,2,0,1,1,0,0,0,1,50.0
+all_available,2025,extension,AK,02275,0286380,Wrangell City and Borough,0.6,1,0,0,0,0,0,0,0,0.0
+all_available,2025,extension,CA,06075,0667000,San Francisco County,-0.3,241,9,0,9,9,0,0,2,3.7344
+all_available,2025,extension,CO,08014,0809280,Broomfield County,0.2,21,0,1,1,1,0,0,1,4.7619
+all_available,2025,extension,CO,08031,0820000,Denver County,-0.8,176,9,0,9,2,0,5,1,5.1136
+all_available,2025,extension,DC,11001,1150000,District of Columbia,-0.2,206,4,0,4,6,0,0,2,1.9417
+all_available,2025,extension,GA,13021,1349008,Bibb County,-0.5,48,1,0,1,3,0,0,0,2.0833
+all_available,2025,extension,GA,13053,1321017,Chattahoochee County,2.2,5,0,2,2,0,0,2,0,40.0
+all_available,2025,extension,GA,13101,1326156,Echols County,0.6,2,0,1,1,0,0,0,1,50.0
+all_available,2025,extension,GA,13215,1319000,Muscogee County,-0.6,59,0,0,0,0,0,0,0,0.0
+all_available,2025,extension,GA,13239,1332528,Quitman County,0.3,1,0,0,0,0,0,0,0,0.0
+all_available,2025,extension,GA,13307,1381128,Webster County,0.4,2,0,0,0,0,0,0,0,0.0
+all_available,2025,extension,LA,22071,2255000,Orleans Parish,-0.4,181,10,0,10,4,0,2,2,5.5249
+all_available,2025,extension,MT,30023,3001675,Deer Lodge County,0.4,3,0,2,2,0,0,1,0,66.6667
+all_available,2025,extension,TN,47127,4744382,Moore County,0.5,2,0,0,0,0,0,0,0,0.0
+all_available,2025,extension,TN,47169,4732742,Trousdale County,0.6,2,0,1,1,0,0,0,0,50.0
+all_available,2025,extension,VA,51013,5103000,Arlington County,-0.3,69,2,0,2,1,0,0,1,2.8986
+same_ids,2024,extension,AK,02020,0203000,Anchorage Municipality,-2.5,60,20,0,20,18,0,19,0,33.3333
+same_ids,2024,extension,AK,02110,0236400,Juneau City and Borough,-1.5,6,2,0,2,1,0,2,0,33.3333
+same_ids,2024,extension,AK,02220,0270540,Sitka City and Borough,-1.0,2,1,0,1,0,0,1,0,50.0
+same_ids,2024,extension,AK,02275,0286380,Wrangell City and Borough,-3.2,1,1,0,1,1,1,0,1,100.0
+same_ids,2024,extension,CA,06075,0667000,San Francisco County,-1.8,241,59,0,59,41,1,50,4,24.4813
+same_ids,2024,extension,CO,08014,0809280,Broomfield County,-1.7,21,6,0,6,5,0,5,0,28.5714
+same_ids,2024,extension,CO,08031,0820000,Denver County,1.0,176,0,7,7,5,0,5,1,3.9773
+same_ids,2024,extension,DC,11001,1150000,District of Columbia,-1.1,206,23,0,23,32,0,19,2,11.165
+same_ids,2024,extension,GA,13021,1349008,Bibb County,-4.0,48,5,0,5,11,0,5,0,10.4167
+same_ids,2024,extension,GA,13053,1321017,Chattahoochee County,-0.5,5,0,0,0,0,0,0,0,0.0
+same_ids,2024,extension,GA,13101,1326156,Echols County,-3.4,2,2,0,2,0,0,0,1,100.0
+same_ids,2024,extension,GA,13215,1319000,Muscogee County,-2.5,59,13,0,13,8,0,10,1,22.0339
+same_ids,2024,extension,GA,13239,1332528,Quitman County,-5.3,1,1,0,1,1,1,0,1,100.0
+same_ids,2024,extension,GA,13307,1381128,Webster County,-3.8,2,1,0,1,1,0,1,0,50.0
+same_ids,2024,extension,LA,22071,2255000,Orleans Parish,-2.8,181,33,0,33,49,0,31,1,18.232
+same_ids,2024,extension,MT,30023,3001675,Deer Lodge County,-4.3,3,1,0,1,3,1,1,0,33.3333
+same_ids,2024,extension,TN,47127,4744382,Moore County,-4.1,2,1,0,1,2,1,1,0,50.0
+same_ids,2024,extension,TN,47169,4732742,Trousdale County,-2.8,2,1,0,1,0,0,1,0,50.0
+same_ids,2024,extension,VA,51013,5103000,Arlington County,-0.2,69,2,0,2,2,0,0,2,2.8986
+same_ids,2025,extension,AK,02020,0203000,Anchorage Municipality,-0.2,60,1,0,1,3,0,0,1,1.6667
+same_ids,2025,extension,AK,02110,0236400,Juneau City and Borough,0.0,6,0,0,0,0,0,0,0,0.0
+same_ids,2025,extension,AK,02220,0270540,Sitka City and Borough,0.3,2,0,1,1,0,0,0,1,50.0
+same_ids,2025,extension,AK,02275,0286380,Wrangell City and Borough,0.6,1,0,0,0,0,0,0,0,0.0
+same_ids,2025,extension,CA,06075,0667000,San Francisco County,-0.3,241,9,0,9,9,0,0,2,3.7344
+same_ids,2025,extension,CO,08014,0809280,Broomfield County,0.2,21,0,1,1,1,0,0,1,4.7619
+same_ids,2025,extension,CO,08031,0820000,Denver County,-0.8,176,9,0,9,2,0,5,1,5.1136
+same_ids,2025,extension,DC,11001,1150000,District of Columbia,-0.2,206,4,0,4,6,0,0,2,1.9417
+same_ids,2025,extension,GA,13021,1349008,Bibb County,-0.5,48,1,0,1,3,0,0,0,2.0833
+same_ids,2025,extension,GA,13053,1321017,Chattahoochee County,2.2,5,0,2,2,0,0,2,0,40.0
+same_ids,2025,extension,GA,13101,1326156,Echols County,0.6,2,0,1,1,0,0,0,1,50.0
+same_ids,2025,extension,GA,13215,1319000,Muscogee County,-0.6,59,0,0,0,0,0,0,0,0.0
+same_ids,2025,extension,GA,13239,1332528,Quitman County,0.3,1,0,0,0,0,0,0,0,0.0
+same_ids,2025,extension,GA,13307,1381128,Webster County,0.4,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,extension,LA,22071,2255000,Orleans Parish,-0.4,181,10,0,10,4,0,2,2,5.5249
+same_ids,2025,extension,MT,30023,3001675,Deer Lodge County,0.4,3,0,2,2,0,0,1,0,66.6667
+same_ids,2025,extension,TN,47127,4744382,Moore County,0.5,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,extension,TN,47169,4732742,Trousdale County,0.6,2,0,1,1,0,0,0,0,50.0
+same_ids,2025,extension,VA,51013,5103000,Arlington County,-0.3,69,2,0,2,1,0,0,1,2.8986
+all_available,2024,original,MD,24510,2404000,Baltimore city,-3.0,198,53,0,53,56,0,48,2,26.7677
+all_available,2024,original,MO,29510,2965000,St. Louis city,-1.4,104,5,0,5,12,0,5,0,4.8077
+all_available,2024,original,NV,32510,3209700,Carson City,-2.1,14,4,0,4,3,0,4,0,28.5714
+all_available,2024,original,VA,51510,5101000,Alexandria city,-2.4,47,8,0,8,11,0,7,0,17.0213
+all_available,2024,original,VA,51520,5109816,Bristol city,-3.1,5,0,0,0,2,0,0,0,0.0
+all_available,2024,original,VA,51530,5111032,Buena Vista city,-0.8,2,1,0,1,0,0,1,0,50.0
+all_available,2024,original,VA,51540,5114968,Charlottesville city,-0.7,12,1,0,1,1,0,1,0,8.3333
+all_available,2024,original,VA,51550,5116000,Chesapeake city,-0.7,61,8,0,8,4,0,4,1,13.1148
+all_available,2024,original,VA,51570,5118448,Colonial Heights city,-1.9,5,1,0,1,2,0,1,0,20.0
+all_available,2024,original,VA,51580,5119728,Covington city,-2.4,2,1,0,1,1,0,1,0,50.0
+all_available,2024,original,VA,51590,5121344,Danville city,-3.1,15,7,0,7,6,0,6,0,46.6667
+all_available,2024,original,VA,51595,5125808,Emporia city,-2.0,2,1,0,1,0,0,1,0,50.0
+all_available,2024,original,VA,51600,5126496,Fairfax city,-0.7,5,3,0,3,0,0,3,0,60.0
+all_available,2024,original,VA,51610,5127200,Falls Church city,-1.0,3,2,0,2,0,0,0,0,66.6667
+all_available,2024,original,VA,51620,5129600,Franklin city,-2.6,2,0,0,0,1,0,0,0,0.0
+all_available,2024,original,VA,51630,5129744,Fredericksburg city,-0.4,7,0,0,0,0,0,0,0,0.0
+all_available,2024,original,VA,51640,5130208,Galax city,-1.8,2,1,0,1,0,0,0,0,50.0
+all_available,2024,original,VA,51650,5135000,Hampton city,-2.0,36,10,0,10,16,0,10,0,27.7778
+all_available,2024,original,VA,51660,5135624,Harrisonburg city,-2.6,11,1,0,1,2,0,1,0,9.0909
+all_available,2024,original,VA,51670,5138424,Hopewell city,-1.2,6,1,0,1,0,0,1,0,16.6667
+all_available,2024,original,VA,51678,5145512,Lexington city,-2.4,2,1,0,1,0,0,1,0,50.0
+all_available,2024,original,VA,51680,5147672,Lynchburg city,-2.4,23,11,0,11,6,0,10,0,47.8261
+all_available,2024,original,VA,51683,5148952,Manassas city,-2.7,7,4,0,4,1,0,4,0,57.1429
+all_available,2024,original,VA,51685,5148968,Manassas Park city,-1.7,3,1,0,1,1,0,1,0,33.3333
+all_available,2024,original,VA,51690,5149784,Martinsville city,-1.7,5,1,0,1,2,0,1,0,20.0
+all_available,2024,original,VA,51700,5156000,Newport News city,-1.1,47,11,0,11,7,0,8,2,23.4043
+all_available,2024,original,VA,51710,5157000,Norfolk city,-2.1,77,25,0,25,20,0,21,0,32.4675
+all_available,2024,original,VA,51720,5157688,Norton city,-1.0,1,1,0,1,0,0,0,1,100.0
+all_available,2024,original,VA,51730,5161832,Petersburg city,-3.5,11,4,0,4,6,0,3,0,36.3636
+all_available,2024,original,VA,51735,5163768,Poquoson city,-1.4,3,0,0,0,1,0,0,0,0.0
+all_available,2024,original,VA,51740,5164000,Portsmouth city,-1.6,31,7,0,7,9,0,6,1,22.5806
+all_available,2024,original,VA,51750,5165392,Radford city,-1.9,4,1,0,1,1,0,1,0,25.0
+all_available,2024,original,VA,51760,5167000,Richmond city,-1.9,75,7,0,7,7,0,5,1,9.3333
+all_available,2024,original,VA,51770,5168000,Roanoke city,-1.8,25,5,0,5,6,0,5,0,20.0
+all_available,2024,original,VA,51775,5170000,Salem city,-1.8,5,3,0,3,2,0,3,0,60.0
+all_available,2024,original,VA,51790,5175216,Staunton city,-1.4,7,3,0,3,1,0,1,0,42.8571
+all_available,2024,original,VA,51800,5176432,Suffolk city,-1.4,36,13,0,13,3,0,13,0,36.1111
+all_available,2024,original,VA,51810,5182000,Virginia Beach city,-2.3,111,49,0,49,35,4,44,3,44.1441
+all_available,2024,original,VA,51820,5183680,Waynesboro city,-2.8,5,0,0,0,2,0,0,0,0.0
+all_available,2024,original,VA,51830,5186160,Williamsburg city,-1.6,3,1,0,1,1,0,1,0,33.3333
+all_available,2024,original,VA,51840,5186720,Winchester city,-3.8,6,1,0,1,3,0,1,0,16.6667
+all_available,2025,original,MD,24510,2404000,Baltimore city,-0.3,198,5,0,5,12,0,0,1,2.5253
+all_available,2025,original,MO,29510,2965000,St. Louis city,-0.2,104,1,0,1,7,0,0,0,0.9615
+all_available,2025,original,NV,32510,3209700,Carson City,-0.2,14,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51510,5101000,Alexandria city,-0.7,47,5,0,5,0,0,3,1,10.6383
+all_available,2025,original,VA,51520,5109816,Bristol city,-0.4,5,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51530,5111032,Buena Vista city,0.3,2,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51540,5114968,Charlottesville city,-0.8,12,2,0,2,0,0,2,0,16.6667
+all_available,2025,original,VA,51550,5116000,Chesapeake city,0.1,61,0,2,2,0,0,0,2,3.2787
+all_available,2025,original,VA,51570,5118448,Colonial Heights city,0.2,5,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51580,5119728,Covington city,0.1,2,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51590,5121344,Danville city,0.0,15,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51595,5125808,Emporia city,0.1,2,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51600,5126496,Fairfax city,0.1,5,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51610,5127200,Falls Church city,0.0,3,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51620,5129600,Franklin city,-0.3,2,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51630,5129744,Fredericksburg city,0.0,7,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51640,5130208,Galax city,0.0,2,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51650,5135000,Hampton city,0.2,36,0,1,1,0,0,0,0,2.7778
+all_available,2025,original,VA,51660,5135624,Harrisonburg city,-0.2,11,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51670,5138424,Hopewell city,0.4,6,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51678,5145512,Lexington city,-0.4,2,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51680,5147672,Lynchburg city,-0.2,23,2,0,2,3,0,0,2,8.6957
+all_available,2025,original,VA,51683,5148952,Manassas city,-0.2,7,0,0,0,1,0,0,0,0.0
+all_available,2025,original,VA,51685,5148968,Manassas Park city,-0.1,3,0,0,0,1,0,0,0,0.0
+all_available,2025,original,VA,51690,5149784,Martinsville city,-0.2,5,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51700,5156000,Newport News city,-0.2,47,1,0,1,1,0,0,0,2.1277
+all_available,2025,original,VA,51710,5157000,Norfolk city,-0.1,77,4,0,4,2,0,0,4,5.1948
+all_available,2025,original,VA,51720,5157688,Norton city,0.5,1,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51730,5161832,Petersburg city,-0.2,11,1,0,1,0,0,0,0,9.0909
+all_available,2025,original,VA,51735,5163768,Poquoson city,0.2,3,0,1,1,0,0,0,0,33.3333
+all_available,2025,original,VA,51740,5164000,Portsmouth city,0.2,31,0,0,0,2,0,0,0,0.0
+all_available,2025,original,VA,51750,5165392,Radford city,-0.4,4,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51760,5167000,Richmond city,-0.7,75,4,0,4,0,0,3,0,5.3333
+all_available,2025,original,VA,51770,5168000,Roanoke city,-0.3,25,1,0,1,1,0,0,0,4.0
+all_available,2025,original,VA,51775,5170000,Salem city,0.1,5,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51790,5175216,Staunton city,0.0,7,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51800,5176432,Suffolk city,0.1,36,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51810,5182000,Virginia Beach city,-0.2,111,3,0,3,7,0,0,1,2.7027
+all_available,2025,original,VA,51820,5183680,Waynesboro city,-0.2,5,0,0,0,1,0,0,0,0.0
+all_available,2025,original,VA,51830,5186160,Williamsburg city,-0.3,3,0,0,0,0,0,0,0,0.0
+all_available,2025,original,VA,51840,5186720,Winchester city,-0.4,6,0,0,0,0,0,0,0,0.0
+same_ids,2024,original,MD,24510,2404000,Baltimore city,-3.0,198,53,0,53,56,0,48,2,26.7677
+same_ids,2024,original,MO,29510,2965000,St. Louis city,-1.4,104,5,0,5,12,0,5,0,4.8077
+same_ids,2024,original,NV,32510,3209700,Carson City,-2.1,14,4,0,4,3,0,4,0,28.5714
+same_ids,2024,original,VA,51510,5101000,Alexandria city,-2.4,47,8,0,8,11,0,7,0,17.0213
+same_ids,2024,original,VA,51520,5109816,Bristol city,-3.1,5,0,0,0,2,0,0,0,0.0
+same_ids,2024,original,VA,51530,5111032,Buena Vista city,-0.8,2,1,0,1,0,0,1,0,50.0
+same_ids,2024,original,VA,51540,5114968,Charlottesville city,-0.7,12,1,0,1,1,0,1,0,8.3333
+same_ids,2024,original,VA,51550,5116000,Chesapeake city,-0.7,61,8,0,8,4,0,4,1,13.1148
+same_ids,2024,original,VA,51570,5118448,Colonial Heights city,-1.9,5,1,0,1,2,0,1,0,20.0
+same_ids,2024,original,VA,51580,5119728,Covington city,-2.4,2,1,0,1,1,0,1,0,50.0
+same_ids,2024,original,VA,51590,5121344,Danville city,-3.1,15,7,0,7,6,0,6,0,46.6667
+same_ids,2024,original,VA,51595,5125808,Emporia city,-2.0,2,1,0,1,0,0,1,0,50.0
+same_ids,2024,original,VA,51600,5126496,Fairfax city,-0.7,5,3,0,3,0,0,3,0,60.0
+same_ids,2024,original,VA,51610,5127200,Falls Church city,-1.0,3,2,0,2,0,0,0,0,66.6667
+same_ids,2024,original,VA,51620,5129600,Franklin city,-2.6,2,0,0,0,1,0,0,0,0.0
+same_ids,2024,original,VA,51630,5129744,Fredericksburg city,-0.4,7,0,0,0,0,0,0,0,0.0
+same_ids,2024,original,VA,51640,5130208,Galax city,-1.8,2,1,0,1,0,0,0,0,50.0
+same_ids,2024,original,VA,51650,5135000,Hampton city,-2.0,36,10,0,10,16,0,10,0,27.7778
+same_ids,2024,original,VA,51660,5135624,Harrisonburg city,-2.6,11,1,0,1,2,0,1,0,9.0909
+same_ids,2024,original,VA,51670,5138424,Hopewell city,-1.2,6,1,0,1,0,0,1,0,16.6667
+same_ids,2024,original,VA,51678,5145512,Lexington city,-2.4,2,1,0,1,0,0,1,0,50.0
+same_ids,2024,original,VA,51680,5147672,Lynchburg city,-2.4,23,11,0,11,6,0,10,0,47.8261
+same_ids,2024,original,VA,51683,5148952,Manassas city,-2.7,7,4,0,4,1,0,4,0,57.1429
+same_ids,2024,original,VA,51685,5148968,Manassas Park city,-1.7,3,1,0,1,1,0,1,0,33.3333
+same_ids,2024,original,VA,51690,5149784,Martinsville city,-1.7,5,1,0,1,2,0,1,0,20.0
+same_ids,2024,original,VA,51700,5156000,Newport News city,-1.1,47,11,0,11,7,0,8,2,23.4043
+same_ids,2024,original,VA,51710,5157000,Norfolk city,-2.1,77,25,0,25,20,0,21,0,32.4675
+same_ids,2024,original,VA,51720,5157688,Norton city,-1.0,1,1,0,1,0,0,0,1,100.0
+same_ids,2024,original,VA,51730,5161832,Petersburg city,-3.5,11,4,0,4,6,0,3,0,36.3636
+same_ids,2024,original,VA,51735,5163768,Poquoson city,-1.4,3,0,0,0,1,0,0,0,0.0
+same_ids,2024,original,VA,51740,5164000,Portsmouth city,-1.6,31,7,0,7,9,0,6,1,22.5806
+same_ids,2024,original,VA,51750,5165392,Radford city,-1.9,4,1,0,1,1,0,1,0,25.0
+same_ids,2024,original,VA,51760,5167000,Richmond city,-1.9,75,7,0,7,7,0,5,1,9.3333
+same_ids,2024,original,VA,51770,5168000,Roanoke city,-1.8,25,5,0,5,6,0,5,0,20.0
+same_ids,2024,original,VA,51775,5170000,Salem city,-1.8,5,3,0,3,2,0,3,0,60.0
+same_ids,2024,original,VA,51790,5175216,Staunton city,-1.4,7,3,0,3,1,0,1,0,42.8571
+same_ids,2024,original,VA,51800,5176432,Suffolk city,-1.4,36,13,0,13,3,0,13,0,36.1111
+same_ids,2024,original,VA,51810,5182000,Virginia Beach city,-2.3,111,49,0,49,35,4,44,3,44.1441
+same_ids,2024,original,VA,51820,5183680,Waynesboro city,-2.8,5,0,0,0,2,0,0,0,0.0
+same_ids,2024,original,VA,51830,5186160,Williamsburg city,-1.6,3,1,0,1,1,0,1,0,33.3333
+same_ids,2024,original,VA,51840,5186720,Winchester city,-3.8,6,1,0,1,3,0,1,0,16.6667
+same_ids,2025,original,MD,24510,2404000,Baltimore city,-0.3,198,5,0,5,12,0,0,1,2.5253
+same_ids,2025,original,MO,29510,2965000,St. Louis city,-0.2,104,1,0,1,7,0,0,0,0.9615
+same_ids,2025,original,NV,32510,3209700,Carson City,-0.2,14,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51510,5101000,Alexandria city,-0.7,47,5,0,5,0,0,3,1,10.6383
+same_ids,2025,original,VA,51520,5109816,Bristol city,-0.4,5,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51530,5111032,Buena Vista city,0.3,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51540,5114968,Charlottesville city,-0.8,12,2,0,2,0,0,2,0,16.6667
+same_ids,2025,original,VA,51550,5116000,Chesapeake city,0.1,61,0,2,2,0,0,0,2,3.2787
+same_ids,2025,original,VA,51570,5118448,Colonial Heights city,0.2,5,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51580,5119728,Covington city,0.1,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51590,5121344,Danville city,0.0,15,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51595,5125808,Emporia city,0.1,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51600,5126496,Fairfax city,0.1,5,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51610,5127200,Falls Church city,0.0,3,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51620,5129600,Franklin city,-0.3,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51630,5129744,Fredericksburg city,0.0,7,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51640,5130208,Galax city,0.0,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51650,5135000,Hampton city,0.2,36,0,1,1,0,0,0,0,2.7778
+same_ids,2025,original,VA,51660,5135624,Harrisonburg city,-0.2,11,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51670,5138424,Hopewell city,0.4,6,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51678,5145512,Lexington city,-0.4,2,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51680,5147672,Lynchburg city,-0.2,23,2,0,2,3,0,0,2,8.6957
+same_ids,2025,original,VA,51683,5148952,Manassas city,-0.2,7,0,0,0,1,0,0,0,0.0
+same_ids,2025,original,VA,51685,5148968,Manassas Park city,-0.1,3,0,0,0,1,0,0,0,0.0
+same_ids,2025,original,VA,51690,5149784,Martinsville city,-0.2,5,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51700,5156000,Newport News city,-0.2,47,1,0,1,1,0,0,0,2.1277
+same_ids,2025,original,VA,51710,5157000,Norfolk city,-0.1,77,4,0,4,2,0,0,4,5.1948
+same_ids,2025,original,VA,51720,5157688,Norton city,0.5,1,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51730,5161832,Petersburg city,-0.2,11,1,0,1,0,0,0,0,9.0909
+same_ids,2025,original,VA,51735,5163768,Poquoson city,0.2,3,0,1,1,0,0,0,0,33.3333
+same_ids,2025,original,VA,51740,5164000,Portsmouth city,0.2,31,0,0,0,2,0,0,0,0.0
+same_ids,2025,original,VA,51750,5165392,Radford city,-0.4,4,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51760,5167000,Richmond city,-0.7,75,4,0,4,0,0,3,0,5.3333
+same_ids,2025,original,VA,51770,5168000,Roanoke city,-0.3,25,1,0,1,1,0,0,0,4.0
+same_ids,2025,original,VA,51775,5170000,Salem city,0.1,5,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51790,5175216,Staunton city,0.0,7,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51800,5176432,Suffolk city,0.1,36,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51810,5182000,Virginia Beach city,-0.2,111,3,0,3,7,0,0,1,2.7027
+same_ids,2025,original,VA,51820,5183680,Waynesboro city,-0.2,5,0,0,0,1,0,0,0,0.0
+same_ids,2025,original,VA,51830,5186160,Williamsburg city,-0.3,3,0,0,0,0,0,0,0,0.0
+same_ids,2025,original,VA,51840,5186720,Winchester city,-0.4,6,0,0,0,0,0,0,0,0.0

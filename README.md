@@ -2,6 +2,8 @@
 
 Version v0.111.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
+> **Review branch** · [PLACES summary tests and benchmark sensitivity](reviews/places/README.md). These preliminary software checks and geographic comparisons are separate from the numbered release.
+
 ## Plain-language summary
 
 163 records — 162 analyses and one synthesis of

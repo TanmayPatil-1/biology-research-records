@@ -1,0 +1,315 @@
+[
+  {
+    "input": {
+      "county": "Stewart",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measureid": "ACCESS2",
+      "state_code": "GA",
+      "year": "2023"
+    },
+    "output": {
+      "citation": {
+        "accessed_date": "2026-12-31",
+        "brfss_survey_year": "2023",
+        "data_dictionary_url": "https://data.cdc.gov/resource/m35w-spkz.json",
+        "dataset": "places_release_2025",
+        "geography": "census",
+        "measure_id": "ACCESS2",
+        "measure_name": "Lack of health insurance among adults aged 18–64 years",
+        "methodology_url": "https://www.cdc.gov/places/methodology/index.html",
+        "release_year": "2025",
+        "socrata_dataset_id": "cwsq-ngmh",
+        "source": "CDC PLACES",
+        "source_url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+        "suggested_citation": "Centers for Disease Control and Prevention. PLACES: census Data (2025 Release). Lack of health insurance among adults aged 18–64 years. Socrata dataset cwsq-ngmh. https://data.cdc.gov/resource/cwsq-ngmh.json. Accessed 2026-12-31."
+      },
+      "county": "Stewart",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measure": "ACCESS2",
+      "state": "GA",
+      "stats": {
+        "count": 2,
+        "max": {
+          "county": "Stewart",
+          "location": "13259950400",
+          "value": 33.1
+        },
+        "mean": 24.0,
+        "median": {
+          "location": null,
+          "middle_observations": [
+            {
+              "county": "Stewart",
+              "location": "13259950100",
+              "value": 14.9
+            },
+            {
+              "county": "Stewart",
+              "location": "13259950400",
+              "value": 33.1
+            }
+          ],
+          "value": 24.0
+        },
+        "min": {
+          "county": "Stewart",
+          "location": "13259950100",
+          "value": 14.9
+        },
+        "q1": 14.9,
+        "q3": 33.1
+      },
+      "year": "2023"
+    },
+    "patched": true,
+    "python": "3.12.14"
+  },
+  {
+    "input": {
+      "county": "Live Oak",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measureid": "ACCESS2",
+      "state_code": "TX",
+      "year": "2023"
+    },
+    "output": {
+      "citation": {
+        "accessed_date": "2026-12-31",
+        "brfss_survey_year": "2023",
+        "data_dictionary_url": "https://data.cdc.gov/resource/m35w-spkz.json",
+        "dataset": "places_release_2025",
+        "geography": "census",
+        "measure_id": "ACCESS2",
+        "measure_name": "Lack of health insurance among adults aged 18–64 years",
+        "methodology_url": "https://www.cdc.gov/places/methodology/index.html",
+        "release_year": "2025",
+        "socrata_dataset_id": "cwsq-ngmh",
+        "source": "CDC PLACES",
+        "source_url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+        "suggested_citation": "Centers for Disease Control and Prevention. PLACES: census Data (2025 Release). Lack of health insurance among adults aged 18–64 years. Socrata dataset cwsq-ngmh. https://data.cdc.gov/resource/cwsq-ngmh.json. Accessed 2026-12-31."
+      },
+      "county": "Live Oak",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measure": "ACCESS2",
+      "state": "TX",
+      "stats": {
+        "count": 4,
+        "max": {
+          "county": "Live Oak",
+          "location": "48297950200",
+          "value": 33.7
+        },
+        "mean": 24.03,
+        "median": {
+          "location": null,
+          "middle_observations": [
+            {
+              "county": "Live Oak",
+              "location": "48297950300",
+              "value": 18.1
+            },
+            {
+              "county": "Live Oak",
+              "location": "48297950100",
+              "value": 29.8
+            }
+          ],
+          "value": 23.95
+        },
+        "min": {
+          "county": "Live Oak",
+          "location": "48297950400",
+          "value": 14.5
+        },
+        "q1": 15.4,
+        "q3": 32.73
+      },
+      "year": "2023"
+    },
+    "patched": true,
+    "python": "3.12.14"
+  },
+  {
+    "input": {
+      "county": "Presidio",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measureid": "ACCESS2",
+      "state_code": "TX",
+      "year": "2021"
+    },
+    "output": {
+      "citation": {
+        "accessed_date": "2026-12-31",
+        "brfss_survey_year": "2021",
+        "data_dictionary_url": "https://data.cdc.gov/resource/m35w-spkz.json",
+        "dataset": "places_release_2023",
+        "geography": "census",
+        "measure_id": "ACCESS2",
+        "measure_name": "Lack of health insurance among adults aged 18–64 years",
+        "methodology_url": "https://www.cdc.gov/places/methodology/index.html",
+        "release_year": "2023",
+        "socrata_dataset_id": "em5e-5hvn",
+        "source": "CDC PLACES",
+        "source_url": "https://data.cdc.gov/resource/em5e-5hvn.json",
+        "suggested_citation": "Centers for Disease Control and Prevention. PLACES: census Data (2023 Release). Lack of health insurance among adults aged 18–64 years. Socrata dataset em5e-5hvn. https://data.cdc.gov/resource/em5e-5hvn.json. Accessed 2026-12-31."
+      },
+      "county": "Presidio",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measure": "ACCESS2",
+      "state": "TX",
+      "stats": {
+        "count": 2,
+        "max": {
+          "county": "Presidio",
+          "location": "48377950200",
+          "value": 54.5
+        },
+        "mean": 42.1,
+        "median": {
+          "location": null,
+          "middle_observations": [
+            {
+              "county": "Presidio",
+              "location": "48377950100",
+              "value": 29.7
+            },
+            {
+              "county": "Presidio",
+              "location": "48377950200",
+              "value": 54.5
+            }
+          ],
+          "value": 42.1
+        },
+        "min": {
+          "county": "Presidio",
+          "location": "48377950100",
+          "value": 29.7
+        },
+        "q1": 29.7,
+        "q3": 54.5
+      },
+      "year": "2021"
+    },
+    "patched": true,
+    "python": "3.12.14"
+  },
+  {
+    "input": {
+      "county": "Howard",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measureid": "ACCESS2",
+      "state_code": "MD",
+      "year": "2023"
+    },
+    "output": {
+      "citation": {
+        "accessed_date": "2026-12-31",
+        "brfss_survey_year": "2023",
+        "data_dictionary_url": "https://data.cdc.gov/resource/m35w-spkz.json",
+        "dataset": "places_release_2025",
+        "geography": "census",
+        "measure_id": "ACCESS2",
+        "measure_name": "Lack of health insurance among adults aged 18–64 years",
+        "methodology_url": "https://www.cdc.gov/places/methodology/index.html",
+        "release_year": "2025",
+        "socrata_dataset_id": "cwsq-ngmh",
+        "source": "CDC PLACES",
+        "source_url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+        "suggested_citation": "Centers for Disease Control and Prevention. PLACES: census Data (2025 Release). Lack of health insurance among adults aged 18–64 years. Socrata dataset cwsq-ngmh. https://data.cdc.gov/resource/cwsq-ngmh.json. Accessed 2026-12-31."
+      },
+      "county": "Howard",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measure": "ACCESS2",
+      "state": "MD",
+      "stats": {
+        "count": 59,
+        "max": {
+          "county": "Howard",
+          "location": "24027601107",
+          "value": 11.4
+        },
+        "mean": 5.63,
+        "median": {
+          "county": "Howard",
+          "location": "24027604003",
+          "value": 5.1
+        },
+        "min": {
+          "county": "Howard",
+          "location": "24027605504",
+          "value": 3.1
+        },
+        "q1": 4.1,
+        "q3": 7.1
+      },
+      "year": "2023"
+    },
+    "patched": true,
+    "python": "3.12.14"
+  },
+  {
+    "input": {
+      "county": "Aleutians East",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measureid": "ACCESS2",
+      "state_code": "AK",
+      "year": "2023"
+    },
+    "output": {
+      "citation": {
+        "accessed_date": "2026-12-31",
+        "brfss_survey_year": "2023",
+        "data_dictionary_url": "https://data.cdc.gov/resource/m35w-spkz.json",
+        "dataset": "places_release_2025",
+        "geography": "census",
+        "measure_id": "ACCESS2",
+        "measure_name": "Lack of health insurance among adults aged 18–64 years",
+        "methodology_url": "https://www.cdc.gov/places/methodology/index.html",
+        "release_year": "2025",
+        "socrata_dataset_id": "cwsq-ngmh",
+        "source": "CDC PLACES",
+        "source_url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+        "suggested_citation": "Centers for Disease Control and Prevention. PLACES: census Data (2025 Release). Lack of health insurance among adults aged 18–64 years. Socrata dataset cwsq-ngmh. https://data.cdc.gov/resource/cwsq-ngmh.json. Accessed 2026-12-31."
+      },
+      "county": "Aleutians East",
+      "datavaluetypeid": "CrdPrv",
+      "geo_scope": "tracts_in_county",
+      "measure": "ACCESS2",
+      "state": "AK",
+      "stats": {
+        "count": 1,
+        "max": {
+          "county": "Aleutians East",
+          "location": "02013000100",
+          "value": 15.9
+        },
+        "mean": 15.9,
+        "median": {
+          "county": "Aleutians East",
+          "location": "02013000100",
+          "value": 15.9
+        },
+        "min": {
+          "county": "Aleutians East",
+          "location": "02013000100",
+          "value": 15.9
+        },
+        "q1": 15.9,
+        "q3": 15.9
+      },
+      "year": "2023"
+    },
+    "patched": true,
+    "python": "3.12.14"
+  }
+]
