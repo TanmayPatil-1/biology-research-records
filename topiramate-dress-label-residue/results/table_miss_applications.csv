@@ -1,0 +1,5 @@
+application,labeler_as_named_in_hunt,miss_documents,effective_dates,ever_hit_in_frame,dailymed_marker_present,verification,notes
+ANDA217795,Ascend,2,2026-03-13,no,no,verified_rerun_2026-12-31,Two documents same effective date as reported
+ANDA218482,Ascend,1,2025-12-18,no,no,verified_rerun_2026-12-31,Predates 2026-03-06 brand approval
+ANDA217694,Upsher-Smith,1,2026-06-18,no,no,verified_rerun_2026-12-31,Postdates brand approval
+ANDA217231,Dr. Reddy's,1,2026-02-01,no,no,verified_rerun_2026-12-31,Predates 2026-03-06 brand approval

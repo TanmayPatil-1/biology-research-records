@@ -1,0 +1,113 @@
+{
+  "ai_disclosure": "Produced with substantial AI assistance (Muse agents directed by Tanmay Patil). Cells independently re-pulled 2026-12-31 from openFDA and DailyMed.",
+  "dailymed_rescue": {
+    "checked": 5,
+    "rescued": 0,
+    "verification": "verified_rerun_2026-12-31"
+  },
+  "duty": {
+    "anda_deadline_retrieved": false,
+    "brand_applications": [
+      "NDA020505/S-068",
+      "NDA020844/S-059",
+      "NDA201635/S-039",
+      "NDA022580/S-031",
+      "NDA214679/S-012 (Eprontia)"
+    ],
+    "brand_supplements_approved": "2026-03-06",
+    "fda_505o4_notification": "2025-10-24",
+    "verification": "verified_rerun_2026-12-31"
+  },
+  "internal_hunt_score_context_only": "20/30 conditional (documents-only cap), attacker dissent 19; not part of the scientific claim",
+  "marker_phrase": "anaphylaxis and angioedema have occurred",
+  "marker_variants_reported_identical": [
+    "angioedema have occurred",
+    "drug reaction with eosinophilia and systemic symptoms",
+    "multiorgan hypersensitivity has been reported",
+    "hypersensitivity reactions including anaphylaxis and angioedema"
+  ],
+  "miss_applications": [
+    {
+      "application": "ANDA217795",
+      "effective_dates": [
+        "2026-03-13"
+      ],
+      "labeler": "Ascend",
+      "miss_documents": 2,
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "application": "ANDA218482",
+      "effective_dates": [
+        "2025-12-18"
+      ],
+      "labeler": "Ascend",
+      "miss_documents": 1,
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "application": "ANDA217694",
+      "effective_dates": [
+        "2026-06-18"
+      ],
+      "labeler": "Upsher-Smith",
+      "miss_documents": 1,
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "application": "ANDA217231",
+      "effective_dates": [
+        "2026-02-01"
+      ],
+      "labeler": "Dr. Reddy's",
+      "miss_documents": 1,
+      "verification": "verified_rerun_2026-12-31"
+    }
+  ],
+  "partitions_never_pooled": [
+    {
+      "hit": 35,
+      "hit_percent_1dp": 87.5,
+      "partition": "single_ingredient_original_packager_documents",
+      "total": 40,
+      "unit": "label_documents",
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "hit": 29,
+      "hit_percent_1dp": 87.9,
+      "partition": "single_ingredient_latest_per_application",
+      "total": 33,
+      "unit": "applications",
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "hit": 38,
+      "hit_percent_1dp": 55.9,
+      "partition": "single_ingredient_repackager_documents_context_only",
+      "total": 68,
+      "unit": "label_documents",
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "hit": 4,
+      "hit_percent_1dp": 100.0,
+      "partition": "phentermine_topiramate_combination_original_packager_documents",
+      "total": 4,
+      "unit": "label_documents",
+      "verification": "verified_rerun_2026-12-31"
+    },
+    {
+      "hit": 34,
+      "hit_percent_1dp": 91.9,
+      "partition": "single_ingredient_original_packager_documents_post_brand_approval",
+      "total": 37,
+      "unit": "label_documents",
+      "verification": "verified_rerun_2026-12-31"
+    }
+  ],
+  "record": "topiramate-hypersensitivity-dress-label-lag",
+  "scope": "Label documents and applications only. Not patients, prescriptions, dispensing, or sales. Absence of the warning wording is lag/discordance, not proven noncompliance; no ANDA conformance deadline was retrieved.",
+  "snapshot_date": "2026-12-31",
+  "status": "Preliminary, not peer-reviewed, not clinical guidance"
+}

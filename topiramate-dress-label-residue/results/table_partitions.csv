@@ -1,0 +1,7 @@
+partition,unit,frame,hit,total,hit_percent_1dp,miss,verification
+single_ingredient_original_packager_documents,label_documents,Rx effective >=2025-10-24,35,40,87.5,5,verified_rerun_2026-12-31
+single_ingredient_latest_per_application_original_packager_universe,applications,Rx effective >=2025-10-24 latest original-packager label per application,29,33,87.9,4,verified_rerun_2026-12-31
+single_ingredient_repackager_documents_context_only,label_documents,Rx effective >=2025-10-24 repackager partition never pooled,38,68,55.9,30,verified_rerun_2026-12-31
+phentermine_topiramate_combination_original_packager_documents,label_documents,Rx effective >=2025-10-24 separate partition never pooled,4,4,100.0,0,verified_rerun_2026-12-31
+single_ingredient_original_packager_documents_post_brand_approval,label_documents,Rx effective >=2026-03-06,34,37,91.9,3,verified_rerun_2026-12-31
+dailymed_rescue_of_miss_documents,label_documents,DailyMed SPL full-text check of the 5 miss documents,0,5,0.0,5,verified_rerun_2026-12-31
