@@ -1,0 +1,5 @@
+PASS published-only benchmark check, 139 vs 164 above, identical 25 changes in 16 jurisdictions despite 32 local value differences.
+PASS codebooks, survey coverage, 155 local partitions under both codings, 147 AHR totals, 294 AHR sex estimates.
+PASS official national counts, six CDC subgroup points, local coding controls, 25 displayed switches, 27 full precision, 21 strictly separated.
+PASS decimal reconstruction of all 192 candidate points and Wald intervals, two exact rules, eight with two-step rounding.
+PASS seven output files replayed offline from aggregate inputs.

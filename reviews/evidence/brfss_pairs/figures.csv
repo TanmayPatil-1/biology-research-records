@@ -1,0 +1,7 @@
+field,measure,page_rate,page_count,printed_percentage,printed_million,approximation
+HAVARTH4,Arthritis,8,9,27.7,70.0,nearly
+CHCKDNY2,Chronic Kidney Disease,9,9,3.5,9.7,unspecified
+CHCCOPD3,Chronic Obstructive Pulmonary Disease,9,9,6.8,17.8,unspecified
+ADDEPEV3,Depression,9,9,21.7,54.2,nearly
+MENTHLTH,Frequent Mental Distress,16,16,15.9,40.7,nearly
+MEDCOST1,Avoided Care Due to Cost,24,24,10.1,29.3,nearly

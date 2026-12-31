@@ -1,0 +1,15 @@
+# Cross-measure test of the subgroup explanation
+
+31 December 2026, before running these nine measures from survey files. AI-assisted, exploratory, no registration. The headline, subgroup and state-median values in the [earlier screen](../brfss_ahr/screen.csv) and a preliminary [obesity check](../brfss_sex/PLAN.md) were visible. This is a test of a prediction on other measures within the same reports. It uses no fresh participants and is not blinded.
+
+## Question and predictions
+
+Can different summary rules explain why a national subgroup value can be on the unexpected side of the national headline? Restrict to nine simple one-item measures with Female and Male values in all three Annual editions (2024–26, BRFSS surveys 2023–25). These are selected for common codebook fields, straightforward eligibility and comparable wording. No pooling across measures.
+
+1. Predict the national headline by the median of available states and DC. Predict each national Female/Male subgroup point and both confidence endpoints by pooling the survey observations for that group across reporting jurisdictions including territories, using the calculated sex field and the same design rule as the obesity check. Compare alternatives using reporting states and DC only, excluding DC, each omitted territory, the subgroup medians and the questionnaire sex field. Display every primary failure. Do not choose definitions to maximize agreement. Retain missing displayed cells as missing.
+2. Require a local point match to the published state and DC values for at least 99% of observed subgroups overall before interpreting national comparisons. The predeclared benchmark for a strong multi-measure fit is at least 95% point matches and at least 90% confidence endpoints under the primary rule. Both are descriptive thresholds. Report ties or inconsistent competitors. Even an exact fit cannot identify a publisher's methods.
+3. Count how often comparing each published subgroup to the published headline gives a different strictly-above result than comparing the same subgroup to the pooled overall rate on the proposed common frame. Use one decimal throughout. Show ties, a margin requiring an absolute gap above 0.1 point with both comparisons, and the pair-level result. This is a benchmark diagnostic, without tests of group disparities, rankings or significance.
+
+## Coding fixed before comparisons
+
+Use adults with valid answers per item. HAVARTH4, MEDCOST1, CHCKDNY2, ADDEPEV3 and CHCCOPD3 use response 1 in 1–2 for arthritis, avoided care due to cost, chronic kidney disease, depression and COPD. EXERANY2 uses 2 in 1–2 for inactivity. GENHLTH uses 1–2 in 1–5 for high health status. MENTHLTH and PHYSHLTH use 14–30 days in 1–30 or 88 (zero days) for frequent mental and physical distress. Use _LLCPWT, _STSTR and _PSU, zero contribution for out-of-domain observations and singleton variance, nominal symmetric Wald limits with 1.96. Round to tenths using decimal half-up. The sign comparison also reports a sensitivity excluding rounded boundaries. This tests the chosen reconstruction only.

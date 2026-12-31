@@ -1,0 +1,15 @@
+variable,frame,local_match,local_count,national_match,limits_match,triples_match,headline_match
+_SEX,all,2645,2645,54,108,54,0
+_SEX,state_dc,2645,2645,35,63,27,2
+_SEX,states,2645,2645,34,57,25,2
+_SEX,no_gu,2645,2645,54,107,53,0
+_SEX,no_pr,2645,2645,34,64,27,2
+_SEX,no_vi,2645,2645,54,108,54,0
+_SEX,median,2645,2645,2,,,27
+SEXVAR,all,2501,2645,54,105,51,0
+SEXVAR,state_dc,2501,2645,34,62,26,2
+SEXVAR,states,2501,2645,34,56,23,2
+SEXVAR,no_gu,2501,2645,52,107,51,0
+SEXVAR,no_pr,2501,2645,34,63,26,2
+SEXVAR,no_vi,2501,2645,54,106,52,0
+SEXVAR,median,2501,2645,2,,,27

@@ -28,6 +28,15 @@ def main():
         "shell_review",
         "hearing_extension",
         "brfss_mask",
+        "brfss_sex",
+        "brfss_holdout",
+        "brfss_qa",
+        "brfss_earlier",
+        "brfss_pairs",
+        "brfss_denominator",
+        "brfss_counts",
+        "brfss_prior",
+        "brfss_benchmarks",
     )
     for name in manifests:
         src = ROOT / name
@@ -64,6 +73,15 @@ def main():
         ("hearing_extension", "verify.py"),
         ("brfss_mask", "verify.py"),
         ("brfss_cdc", "-m unittest -q test_controls"),
+        ("brfss_sex", "verify.py"),
+        ("brfss_holdout", "verify.py"),
+        ("brfss_qa", "verify.py"),
+        ("brfss_earlier", "verify.py"),
+        ("brfss_pairs", "verify.py"),
+        ("brfss_denominator", "verify.py"),
+        ("brfss_counts", "verify.py"),
+        ("brfss_prior", "verify.py"),
+        ("brfss_benchmarks", "verify.py"),
         ("lab", "make.py --check"),
     ]
     for path, args in steps:

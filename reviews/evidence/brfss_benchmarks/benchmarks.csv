@@ -1,0 +1,91 @@
+survey,edition,field,measure,group,published,headline,pool,above_headline,above_pool,changed,tied_either,strict,change_no_vi,change_state_reference,change_state_both,pooled_group_minus_total_pp,change_unrounded
+2021,2022,ADDEPEV3,Depression,Female,24.4,20.5,19.5,1,1,0,0,0,0,0,0,4.917416,0
+2021,2022,ADDEPEV3,Depression,Male,14.3,20.5,19.5,0,0,0,0,0,0,0,0,-5.175392,0
+2021,2022,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Female,7.1,6.2,6.4,1,1,0,0,0,0,0,0,0.640816,0
+2021,2022,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Male,5.7,6.2,6.4,0,0,0,0,0,0,0,0,-0.675078,0
+2021,2022,CHCKDNY2,Chronic Kidney Disease,Female,3.3,3,3.1,1,1,0,0,0,0,0,0,0.186148,0
+2021,2022,CHCKDNY2,Chronic Kidney Disease,Male,2.9,3,3.1,0,0,0,0,0,0,0,0,-0.195777,0
+2021,2022,EXERANY2,Physical Inactivity,Female,26.3,23.7,23.9,1,1,0,0,0,0,0,0,2.410448,0
+2021,2022,EXERANY2,Physical Inactivity,Male,21.4,23.7,23.9,0,0,0,0,0,0,0,0,-2.536481,0
+2021,2022,GENHLTH,High Health Status,Female,50.9,53.2,51.8,0,0,0,0,0,0,0,0,-0.826310,0
+2021,2022,GENHLTH,High Health Status,Male,52.6,53.2,51.8,0,1,1,0,1,1,1,1,0.869763,1
+2021,2022,HAVARTH4,Arthritis,Female,29,25.8,25.2,1,1,0,0,0,0,0,0,3.858440,0
+2021,2022,HAVARTH4,Arthritis,Male,21.1,25.8,25.2,0,0,0,0,0,0,0,0,-4.059420,0
+2021,2022,MEDCOST1,Avoided Care Due to Cost,Female,10.6,8.8,9.9,1,1,0,0,0,0,0,0,0.731810,0
+2021,2022,MEDCOST1,Avoided Care Due to Cost,Male,9.1,8.8,9.9,1,0,1,0,1,1,1,1,-0.770502,1
+2021,2022,MENTHLTH,Frequent Mental Distress,Female,17.2,14.7,14.7,1,1,0,0,0,0,0,0,2.562496,0
+2021,2022,MENTHLTH,Frequent Mental Distress,Male,12,14.7,14.7,0,0,0,0,0,0,0,0,-2.692405,0
+2021,2022,PHYSHLTH,Frequent Physical Distress,Female,11.9,10.9,11.0,1,1,0,0,0,0,0,0,0.950626,0
+2021,2022,PHYSHLTH,Frequent Physical Distress,Male,10,10.9,11.0,0,0,0,0,0,0,0,0,-0.996070,0
+2022,2023,ADDEPEV3,Depression,Female,26.1,21.7,20.6,1,1,0,0,0,0,0,0,5.416731,0
+2022,2023,ADDEPEV3,Depression,Male,14.9,21.7,20.6,0,0,0,0,0,0,0,0,-5.711465,0
+2022,2023,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Female,7.6,6.8,6.8,1,1,0,0,0,0,0,0,0.815168,0
+2022,2023,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Male,5.9,6.8,6.8,0,0,0,0,0,0,0,0,-0.859913,0
+2022,2023,CHCKDNY2,Chronic Kidney Disease,Female,4,3.5,3.7,1,1,0,0,0,0,0,0,0.278540,0
+2022,2023,CHCKDNY2,Chronic Kidney Disease,Male,3.4,3.5,3.7,0,0,0,0,0,0,0,0,-0.293281,0
+2022,2023,EXERANY2,Physical Inactivity,Female,26.5,23.4,23.9,1,1,0,0,0,0,0,0,2.597685,0
+2022,2023,EXERANY2,Physical Inactivity,Male,21.2,23.4,23.9,0,0,0,0,0,0,0,0,-2.737936,0
+2022,2023,GENHLTH,High Health Status,Female,48.1,50.7,49.4,0,0,0,0,0,0,0,0,-1.244108,0
+2022,2023,GENHLTH,High Health Status,Male,50.7,50.7,49.4,0,1,1,1,0,1,1,1,1.310517,1
+2022,2023,HAVARTH4,Arthritis,Female,30.4,27.7,26.6,1,1,0,0,0,0,0,0,3.737760,0
+2022,2023,HAVARTH4,Arthritis,Male,22.7,27.7,26.6,0,0,0,0,0,0,0,0,-3.936526,0
+2022,2023,MEDCOST1,Avoided Care Due to Cost,Female,11.9,10.1,11.1,1,1,0,0,0,0,0,0,0.830726,0
+2022,2023,MEDCOST1,Avoided Care Due to Cost,Male,10.2,10.1,11.1,1,0,1,0,0,1,1,1,-0.875230,1
+2022,2023,MENTHLTH,Frequent Mental Distress,Female,18.3,15.9,15.8,1,1,0,0,0,0,0,0,2.576630,0
+2022,2023,MENTHLTH,Frequent Mental Distress,Male,13,15.9,15.8,0,0,0,0,0,0,0,0,-2.715832,0
+2022,2023,PHYSHLTH,Frequent Physical Distress,Female,14.1,12.4,12.7,1,1,0,0,0,0,0,0,1.366459,0
+2022,2023,PHYSHLTH,Frequent Physical Distress,Male,11.3,12.4,12.7,0,0,0,0,0,0,0,0,-1.436244,0
+2023,2024,ADDEPEV3,Depression,Female,25.4,22,20.2,1,1,0,0,0,0,0,0,5.268718,0
+2023,2024,ADDEPEV3,Depression,Male,14.6,22,20.2,0,0,0,0,0,0,0,0,-5.607959,0
+2023,2024,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Female,6.8,6.4,6.2,1,1,0,0,0,0,0,0,0.595597,0
+2023,2024,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Male,5.6,6.4,6.2,0,0,0,0,0,0,0,0,-0.633181,0
+2023,2024,CHCKDNY2,Chronic Kidney Disease,Female,4.2,3.7,3.8,1,1,0,0,0,0,0,0,0.324959,0
+2023,2024,CHCKDNY2,Chronic Kidney Disease,Male,3.5,3.7,3.8,0,0,0,0,0,0,0,0,-0.344989,0
+2023,2024,EXERANY2,Physical Inactivity,Female,27.3,24.2,24.8,1,1,0,0,0,0,0,0,2.520382,0
+2023,2024,EXERANY2,Physical Inactivity,Male,22.1,24.2,24.8,0,0,0,0,0,0,0,0,-2.678342,0
+2023,2024,GENHLTH,High Health Status,Female,46.1,47.8,47.0,0,0,0,0,0,0,0,0,-0.855651,0
+2023,2024,GENHLTH,High Health Status,Male,47.9,47.8,47.0,1,1,0,0,0,0,0,0,0.909864,0
+2023,2024,HAVARTH4,Arthritis,Female,29.1,26.3,25.4,1,1,0,0,0,0,0,0,3.771900,0
+2023,2024,HAVARTH4,Arthritis,Male,21.4,26.3,25.4,0,0,0,0,0,0,0,0,-4.008436,0
+2023,2024,MEDCOST1,Avoided Care Due to Cost,Female,12.4,10.6,11.6,1,1,0,0,0,0,0,0,0.834458,0
+2023,2024,MEDCOST1,Avoided Care Due to Cost,Male,10.7,10.6,11.6,1,0,1,0,0,1,1,1,-0.886781,1
+2023,2024,MENTHLTH,Frequent Mental Distress,Female,18,15.4,15.5,1,1,0,0,0,0,0,0,2.436813,0
+2023,2024,MENTHLTH,Frequent Mental Distress,Male,13,15.4,15.5,0,0,0,0,0,0,0,0,-2.584641,0
+2023,2024,PHYSHLTH,Frequent Physical Distress,Female,14.1,12.6,12.9,1,1,0,0,0,0,0,0,1.229503,0
+2023,2024,PHYSHLTH,Frequent Physical Distress,Male,11.6,12.6,12.9,0,0,0,0,0,0,0,0,-1.301372,0
+2024,2025,ADDEPEV3,Depression,Female,26.5,22,21.0,1,1,0,0,0,0,0,0,5.427511,0
+2024,2025,ADDEPEV3,Depression,Male,15.4,22,21.0,0,0,0,0,0,0,0,0,-5.628039,0
+2024,2025,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Female,7.1,6.5,6.3,1,1,0,0,0,0,0,0,0.778841,0
+2024,2025,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Male,5.5,6.5,6.3,0,0,0,0,0,0,0,0,-0.807469,0
+2024,2025,CHCKDNY2,Chronic Kidney Disease,Female,4.4,4,4.1,1,1,0,0,0,0,0,0,0.252764,0
+2024,2025,CHCKDNY2,Chronic Kidney Disease,Male,3.9,4,4.1,0,0,0,0,0,0,0,0,-0.262011,0
+2024,2025,EXERANY2,Physical Inactivity,Female,25.4,21.8,22.7,1,1,0,0,0,0,0,0,2.659781,0
+2024,2025,EXERANY2,Physical Inactivity,Male,20,21.8,22.7,0,0,0,0,0,0,0,0,-2.755473,0
+2024,2025,GENHLTH,High Health Status,Female,45.1,47.1,45.9,0,0,0,0,0,0,0,0,-0.821812,0
+2024,2025,GENHLTH,High Health Status,Male,46.8,47.1,45.9,0,1,1,0,1,1,1,1,0.851604,1
+2024,2025,HAVARTH4,Arthritis,Female,30.4,27.3,26.6,1,1,0,0,0,0,0,0,3.817498,0
+2024,2025,HAVARTH4,Arthritis,Male,22.6,27.3,26.6,0,0,0,0,0,0,0,0,-3.950497,0
+2024,2025,MEDCOST1,Avoided Care Due to Cost,Female,13.5,11.5,12.3,1,1,0,0,0,0,0,0,1.120925,0
+2024,2025,MEDCOST1,Avoided Care Due to Cost,Male,11.2,11.5,12.3,0,0,0,0,0,0,0,0,-1.161359,0
+2024,2025,MENTHLTH,Frequent Mental Distress,Female,17.9,15.6,15.5,1,1,0,0,0,0,0,0,2.353635,0
+2024,2025,MENTHLTH,Frequent Mental Distress,Male,13.1,15.6,15.5,0,0,0,0,0,0,0,0,-2.440448,0
+2024,2025,PHYSHLTH,Frequent Physical Distress,Female,14.3,13,13.1,1,1,0,0,0,0,0,0,1.232119,0
+2024,2025,PHYSHLTH,Frequent Physical Distress,Male,11.8,13,13.1,0,0,0,0,0,0,0,0,-1.274570,0
+2025,2026,ADDEPEV3,Depression,Female,26.9,22.6,21.5,1,1,0,0,0,0,0,0,5.412692,0
+2025,2026,ADDEPEV3,Depression,Male,15.8,22.6,21.5,0,0,0,0,0,0,0,0,-5.661650,0
+2025,2026,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Female,7,6.2,6.4,1,1,0,0,0,0,0,0,0.668793,0
+2025,2026,CHCCOPD3,Chronic Obstructive Pulmonary Disease,Male,5.7,6.2,6.4,0,0,0,0,0,0,0,0,-0.699336,0
+2025,2026,CHCKDNY2,Chronic Kidney Disease,Female,4.4,3.8,4.2,1,1,0,0,0,0,0,0,0.189925,0
+2025,2026,CHCKDNY2,Chronic Kidney Disease,Male,4,3.8,4.2,1,0,1,0,1,1,1,1,-0.198351,1
+2025,2026,EXERANY2,Physical Inactivity,Female,25.1,21.7,22.5,1,1,0,0,0,0,0,0,2.615977,0
+2025,2026,EXERANY2,Physical Inactivity,Male,19.8,21.7,22.5,0,0,0,0,0,0,0,0,-2.732041,0
+2025,2026,GENHLTH,High Health Status,Female,46.2,47.7,46.7,0,0,0,0,0,0,0,0,-0.546315,0
+2025,2026,GENHLTH,High Health Status,Male,47.3,47.7,46.7,0,1,1,0,1,1,1,1,0.570921,1
+2025,2026,HAVARTH4,Arthritis,Female,30.3,26.5,26.6,1,1,0,0,0,0,0,0,3.721587,0
+2025,2026,HAVARTH4,Arthritis,Male,22.7,26.5,26.6,0,0,0,0,0,0,0,0,-3.890251,0
+2025,2026,MEDCOST1,Avoided Care Due to Cost,Female,14,11.8,12.7,1,1,0,0,0,0,0,0,1.304845,0
+2025,2026,MEDCOST1,Avoided Care Due to Cost,Male,11.4,11.8,12.7,0,0,0,0,0,0,0,0,-1.364771,0
+2025,2026,MENTHLTH,Frequent Mental Distress,Female,18.6,15.8,16.2,1,1,0,0,0,0,0,0,2.393933,0
+2025,2026,MENTHLTH,Frequent Mental Distress,Male,13.7,15.8,16.2,0,0,0,0,0,0,0,0,-2.499367,0
+2025,2026,PHYSHLTH,Frequent Physical Distress,Female,14.8,13.1,13.4,1,1,0,0,0,0,0,0,1.345464,0
+2025,2026,PHYSHLTH,Frequent Physical Distress,Male,12,13.1,13.4,0,0,0,0,0,0,0,0,-1.400827,0

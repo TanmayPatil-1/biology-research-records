@@ -1,0 +1,12 @@
+name,bytes,sha256,url
+r2021.pdf,11984349,511533328bc0eba5657092984607507f373bc1d006c27763378bd286e76ad8aa,https://assets.americashealthrankings.org/americashealthrankings-2021annualreport.pdf
+book2020.pdf,1603108,a1ec0976674d077fd0f431a9a2dfe5f1b7c0b4ec2e61a971d79c85de21547dcc,https://www.cdc.gov/brfss/annual_data/2020/pdf/codebook20_llcp-v2-508.pdf
+2020.zip,67497017,132269948a09506392c417c4042c052f088c86334ee3bc34c2776501f240b4b6,https://www.cdc.gov/brfss/annual_data/2020/files/LLCP2020XPT.zip
+sc-est2024-alldata6.csv,12740674,0e82431e3869554aff9541fcf00c22a8defc2af3c66fb0ec6bae094f23749230,https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/asrh/sc-est2024-alldata6.csv
+cost21.html,1107963,d8e1224e8db433ff6ccd4d55561ce7f5903bfb4760ab3872a95d2f7534151d97,https://www.americashealthrankings.org/publications/reports/2021-annual-report/key-findings-clinical-care
+distress21.html,1140236,c7c27318ab652766c19852fcef5a52951b671e425cbc60460d3f4cc37322822d,https://www.americashealthrankings.org/publications/reports/2021-annual-report/key-findings-health-outcomes
+source21.html,1090952,039a87cafc6f80448b78eb991a56d441ef624508cbc7f0b00fedbc76e1d5b9ac,https://www.americashealthrankings.org/publications/reports/2021-annual-report/appendix-data-source-descriptions
+faq.html,61720,ebfcf0d354b2d81d6695642db87c2d1490626a10f56222135a208127e5ff9805,https://www.americashealthrankings.org/faq
+census_layout.pdf,100410,5350da48263a2b6ed0768400f3e8949ced0d84c371d4b1806d97ebd272f7025b,https://www2.census.gov/programs-surveys/popest/technical-documentation/file-layouts/2020-2024/SC-EST2024-ALLDATA6.pdf
+overview.pdf,123179,52506ce55e69a8e4e6933e758bc1df15871f5cc95e71108e09e5de00cdd61b20,https://www.cdc.gov/brfss/annual_data/2020/pdf/overview-2020-508.pdf
+weighting.pdf,178346,3ce4240bde84e6f3ac1c0ae545eec1e821dd9a85f2946e7317a7343c96b2c847,https://www.cdc.gov/brfss/annual_data/2020/pdf/weighting-2020-508.pdf

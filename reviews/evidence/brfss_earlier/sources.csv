@@ -1,0 +1,7 @@
+edition,role,url,sha256,bytes
+2021,index,https://www.americashealthrankings.org/publications/reports/2021-annual-report,1c079b86ed335cda968cf2dee2baf5d437bab4336629b1b6c45e4b8180dbd898,1059691
+2022,index,https://www.americashealthrankings.org/publications/reports/2022-annual-report,06889290e58123cad395b0bb5ae466b9ce27b85bc89cfd17c287943bb921bb2f,1208474
+2022,csv,https://assets.americashealthrankings.org/annual-2022-report-data-all-states.csv,30256ab70af04280f858df2f5e9f2dc8f622f83b441c444a0ff075048dbc6ec4,7059435
+2023,index,https://www.americashealthrankings.org/publications/reports/2023-annual-report,dbf713ba0839fafca11bf8619d74727b51135c1ffb832efcfdef780502d03ecc,1161689
+2023,csv,https://assets.americashealthrankings.org/2023-annual-report-report-data-all-states_v2.csv,25d6a26cd9fd87eec6e68631aab8a2c283781f7e6bb15b985380b59d4cea95a0,8407769
+2021,pdf,https://assets.americashealthrankings.org/americashealthrankings-2021annualreport.pdf,511533328bc0eba5657092984607507f373bc1d006c27763378bd286e76ad8aa,11984349

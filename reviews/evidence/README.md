@@ -2,9 +2,20 @@
 
 **Research review · 31 December 2026 · AI-assisted · Exploratory · Independent human review pending**
 
-Two choices matter in these [research records](https://github.com/TanmayPatil-1/biology-research-records/tree/38ff4bad6b628b8c9c733d7f1bb213c2ae060559). Requiring a hearing test outside the clinical definition changes which older adults qualify. Changing which states report in a survey changes a pooled obesity trend. Both decisions can be made visible with public data.
+**Start with [the national benchmark comparison](brfss_benchmarks/README.md)** or [download the interactive explorer](Research_explorer.html) and open it locally. It covers national percentages, hearing, obesity trends, tract medians and medication costs. The [build and test instructions](lab/README.md) use aggregate data. The [original research records](https://github.com/TanmayPatil-1/biology-research-records/tree/38ff4bad6b628b8c9c733d7f1bb213c2ae060559) are preserved on the default branch.
 
-**Try the [offline explorer](Research_explorer.html).** Download the HTML file and open it locally. Compare hearing rules, survey populations, tract medians and cost scenarios. The [build and test instructions](lab/README.md) use only aggregate tables.
+## Can a state median stand in for a national population?
+
+In the 2023 Annual Report from America’s Health Rankings, 10.1% and nearly 29.3 million adults describe avoiding care due to cost in 2022. The median across states and DC reproduces 10.1%. The sum of survey weights for adults who reported avoiding care reproduces 29.3 million in the full reporting pool. Applying 10.1% to that same pool of valid responses gives **26.62 million**. A median describes a typical jurisdiction. Multiplying it by a national population can misstate the count.
+
+| Test | What the data show |
+|---|---|
+| [Count and percentage checks](brfss_pairs/README.md) | Of six pairs, three remain incompatible with a single valid-response denominator across seven geographic choices, even allowing ±0.5 million. [One earlier example and one counterexample](brfss_denominator/README.md) illustrate the limits of the check. [Later materials](brfss_counts/README.md) yielded no comparable pair in scope. |
+| [Nine measures across five editions](brfss_benchmarks/README.md) | The median matched 45/45 national headlines. Pooling survey responses matched 90/90 national subgroup points and 179/180 confidence limits. Eight hypothetical subgroup comparisons switched sides under a pooled benchmark. |
+| [What could explain the match?](brfss_holdout/README.md) | The pattern survived a [separate calculation](brfss_qa/README.md) and two [earlier Annual CSVs](brfss_earlier/README.md). Three pairs in the 2021 report text behaved differently. Exact territory coverage remains uncertain. |
+| [Obesity benchmark check](brfss_sex/README.md) | A choice between two published overall percentages changed 25 of 294 state/DC subgroup comparisons. An all-official comparison changed the same 25. |
+
+The [methodology review](brfss_prior/README.md) confirms earlier documentation of state medians. The new tests ask how the choice of denominator affects specific interpretations. A count and a median can both be legitimate. We found no evidence that the publishers used our hypothetical comparisons for rankings. The [source replay](brfss_benchmarks/README.md#reproduce) checks 15 pinned inputs and 21 data and summary tables. [Replay output](brfss_benchmarks/source_check.txt)
 
 ## Audiometry in adults aged 70 and older
 

@@ -1,4 +1,4 @@
-"""Build the four interactive exhibits offline from reviewed aggregate CSV files."""
+"""Build the five interactive exhibits offline from reviewed aggregate CSV files."""
 
 import csv, json, hashlib, sys
 from decimal import Decimal
@@ -105,7 +105,42 @@ def payload():
             - Decimal(r["event_savings"])
         )
         assert abs(net - Decimal(r["net_cost"])) <= Decimal("0.01")
+    pairdata = rows("brfss_pairs", "comparison")
+    versions = rows("brfss_benchmarks", "headlines")
+    names = {r["field"]: r["measure"] for r in versions}
+    fields = [
+        "CHCKDNY2",
+        "MEDCOST1",
+        "GENHLTH",
+        "ADDEPEV3",
+        "HAVARTH4",
+        "CHCCOPD3",
+        "EXERANY2",
+        "MENTHLTH",
+        "PHYSHLTH",
+    ]
+    assert len(versions) == 45 and len(pairdata) == 42 and set(fields) == set(names)
+    assert (
+        sum(
+            (float(z[g]) > float(z["headline"])) != (float(z[g]) > float(z["pool"]))
+            for z in versions
+            for g in ["male", "female"]
+        )
+        == 8
+    )
+    for row in pairdata:
+        v = float(row["valid_m"])
+        assert (
+            abs(v * float(row["rate"]) / 100 - float(row["pct_times_valid_m"])) < 1e-6
+        )
+        assert int(row["valid_fits"]) == (
+            float(row["n_low_m"]) <= v <= float(row["n_high_m"])
+        )
     return dict(
+        checks=pairdata,
+        pageNo={r["field"]: r["page_rate"] for r in rows("brfss_pairs", "figures")},
+        versions=versions,
+        benchLabels={k: names[k] for k in fields},
         areas=areas,
         geo=geo,
         observed=observed,

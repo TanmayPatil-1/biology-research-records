@@ -55,10 +55,45 @@ with sync_playwright() as pw:
         if shot_dir:
             page.screenshot(path=str(shot_dir / (name + ".png")), full_page=True)
 
+    assert val("pairCalc") == "26.62 million" and "2.68" in val("pairDiff")
+    assert "changes." in val("benchResult")
+    exhibit("hearing")
     assert "+9.77" in val("delta") and "101" in val("added")
     assert "−23.47" in val("boundsText")
     for w in [1280, 390, 320]:
         page.set_viewport_size({"width": w, "height": 890})
+        exhibit("national")
+        click("resetAll")
+        shot("national" + str(w))
+        setval("pairName", "CHCCOPD3")
+        assert val("pairFits").startswith("Yes")
+        setval("pairName", "CHCKDNY2")
+        assert val("pairFits").startswith("No")
+        setval("pairTol", "wide_valid_fits")
+        assert val("pairFits").startswith("Yes")
+        click("resetAll")
+        result = page.evaluate("""()=>{
+          let fail=[],total=0,changes=0;
+          for(let z of D.checks){
+             el("pairName").value=z.field;el("pairFrame").value=z.frame;
+             for(let t of ["valid_fits","wide_valid_fits"]){
+                el("pairTol").value=t;countPair();
+                if(+el("pairFits").textContent.startsWith("Yes")!==+z[t]||Math.abs(parseFloat(el("pairCalc").textContent)-(+z.pct_times_valid_m))>.0051||el("national").innerText.includes("NaN")||document.documentElement.scrollWidth>innerWidth) fail.push(z.field+z.frame);total++;
+             }
+          }
+          for(let x of D.versions){
+             el("benchYear").value=x.survey;el("benchMeasure").value=x.field;
+             for(let t of ["Female","Male"]){
+               el("benchGroup").value=t;bench();
+               let c=(+x[t.toLowerCase()]>+x.pool)!==(+x[t.toLowerCase()]>+x.headline);
+               if(c!==el("benchResult").textContent.startsWith("The comparison changes")||document.documentElement.scrollWidth>innerWidth)fail.push(x.field+x.survey);
+               changes+=c;total++
+             }
+          }
+          return [total,changes,fail.slice(0,4)]
+        }""")
+        assert result == [174, 8, []], result
+        click("resetAll")
         exhibit("hearing")
         shot("hearing" + str(w))
         for g in ["35", "20"]:
@@ -162,7 +197,7 @@ with sync_playwright() as pw:
     assert result == [2950, 6, []]
     assert not contacts and not errors, (contacts, errors)
     print(
-        "Passed 3 viewport widths, 12 hearing settings, 8 range screens, 15 survey comparisons, 3 missing-state references, 3 denominator controls, 8 model scenarios, geographic search and examples."
+        "Passed 3 viewport widths, 84 count settings, 90 subgroup comparisons, 12 hearing settings, 8 range screens, 15 survey comparisons, 3 missing-state references, 3 denominator controls, 8 model scenarios, geographic search and examples."
     )
     print("No network calls or runtime errors.", browser.version)
     browser.close()

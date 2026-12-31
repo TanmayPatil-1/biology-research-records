@@ -1,0 +1,2 @@
+PASS pre-comparison hashes and 90 earlier survey estimates. All 20 display medians in the 2022 and 2023 files matched.
+PASS nine measures, 36/36 subgroup values and 71/72 confidence endpoints. Only 2/6 subgroup values in the 2021 PDF matched all-jurisdiction pooling.

@@ -1,0 +1,58 @@
+Verified 15 source checksums and lengths.
+2023 records 433323
+2024 records 457670
+2025 records 356158
+Predicted 135 series. Local diagnostic rows 144
+Primary {'variable': '_SEX', 'frame': 'all', 'local_match': 2645, 'local_count': 2645, 'national_match': 54, 'limits_match': 108, 'triples_match': 54, 'headline_match': 0}
+Median {'variable': '_SEX', 'frame': 'median', 'local_match': 2645, 'local_count': 2645, 'national_match': 2, 'limits_match': '', 'triples_match': '', 'headline_match': 27}
+Published changed 4 / 54 ties 0 measure-years 4
+Published changed_over_01 3 / 54 ties 0 measure-years 3
+Matched only changed 4 / 54 ties 0 measure-years 4
+Matched only changed_over_01 3 / 54 ties 0 measure-years 3
+Matched brfss_holdout predictions scores benchmarks discrepancies
+2020 records 401958 jurisdictions 53 territories [66, 72]
+2021 records 438693 jurisdictions 53 territories [66, 72, 78]
+2022 records 445132 jurisdictions 54 territories [66, 72, 78]
+1c6f3f11f03376a1f26c314bd0d1a8668dd82881e6e048e0f59b8aecddc8c438 estimates.csv
+9dcad3409334a391d93122bd26c03c0e0dcaca08444905b35bfe7adf307946d5 local.csv
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Checked printed headlines and paired subgroup values in the 2021 PDF
+69 public rows, 0 local discrepancies
+Matched brfss_earlier estimates local outcomes discrepancies coverage
+Verified two report files and six paired anchors. 15 pages to inspect and 42 aggregate cells.
+Matched brfss_pairs frames locator
+Matched brfss_pairs comparison summary
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Syntax Warning: Invalid Font Weight
+Validated both item codings and wrote 106 jurisdiction totals.
+Matched brfss_denominator jurisdictions frames pairs bounds alternatives
+Combined 45 measure-years, six summary rules and 90 benchmarks
+Matched brfss_benchmarks headlines fit benchmarks
+PASS 27 headlines, 54 groups, 108 interval endpoints, 2,645 local matches and 144 discrepancies under alternate sex coding.
+PASS coverage controls, covariance-free mixture identities and four benchmark changes including three separated by more than 0.1 point.
+PASS pre-comparison hashes and 90 earlier survey estimates. All 20 display medians in the 2022 and 2023 files matched.
+PASS nine measures, 36/36 subgroup values and 71/72 confidence endpoints. Only 2/6 subgroup values in the 2021 PDF matched all-jurisdiction pooling.
+PASS 6 pairs, 7 frames, 42 aggregate cells, 84 product checks, 10 state-median headlines and geographic additivity.
+PASS three gaps persist with half a million allowed on counts, across all seven choices of reporting jurisdictions.
+PASS cost medians, CDC codebook frequencies, weight sums and feasibility checks
+PASS distress medians, CDC codebook frequencies, weight sums and feasibility checks
+PASS 16 frames, 6 denominator bands, 2 Census comparisons
+Maximum absolute gap vs all over 81 rows = 4.921E-10 percentage points
+Maximum absolute gap vs all_lo over 81 rows = 4.92E-10 percentage points
+Maximum absolute gap vs all_hi over 81 rows = 4.97E-10 percentage points
+Subgroup rate_1d 54/54 matches
+Subgroup lo_1d 54/54 matches
+Subgroup hi_1d 54/54 matches
+Pooled overall 0/27 matches vs displayed headlines. No headline limits.
+PASS 45 headline medians, 90 subgroup percentages, 179 of 180 confidence limits and 4,463 available state/DC subgroup cells.
+PASS eight threshold changes, five separated by more than 0.1 point. Same eight across four alternate comparisons.
+PASS 21 data and summary tables from six survey years, five Annual CSVs, three Annual PDFs and a Census file.

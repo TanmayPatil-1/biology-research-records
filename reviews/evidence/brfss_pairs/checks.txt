@@ -1,0 +1,2 @@
+PASS 6 pairs, 7 frames, 42 aggregate cells, 84 product checks, 10 state-median headlines and geographic additivity.
+PASS three gaps persist with half a million allowed on counts, across all seven choices of reporting jurisdictions.

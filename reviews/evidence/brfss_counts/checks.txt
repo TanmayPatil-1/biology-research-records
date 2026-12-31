@@ -1,0 +1,5 @@
+PASS 12 unique source records, complete page index, all ten measure labels represented.
+2024 27 pages, 3 with count markers, 2 also with measure leads.
+2025 73 pages, 13 with count markers, 4 also with measure leads.
+2026 67 pages, 6 with count markers, 1 also with measure leads.
+PASS all 22 marked pages have an exclusion reason. Zero eligible pairs recorded. Source classification requires manual review.

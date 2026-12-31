@@ -2,7 +2,7 @@
 
 Version v0.111.0 · Released 2026-12-30 (first released as v0.1.0-preliminary, 2026-12-29, all Preliminary) · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
-> **Review branch** · [Hearing loss, obesity trends and five additional research checks](reviews/evidence/README.md). The numbered release on the default branch is unchanged. All additions here are exploratory and AI-assisted.
+> **Review branch** · [Research reviews and offline explorer](reviews/evidence/README.md). Start with [when a national percentage and a count describe different populations](reviews/evidence/brfss_benchmarks/README.md). The numbered release on the default branch is unchanged. All additions here are exploratory and AI-assisted.
 
 ## Plain-language summary
 

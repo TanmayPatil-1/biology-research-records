@@ -1,0 +1,2 @@
+PASS 45 headline medians, 90 subgroup percentages, 179 of 180 confidence limits and 4,463 available state/DC subgroup cells.
+PASS eight threshold changes, five separated by more than 0.1 point. Same eight across four alternate comparisons.

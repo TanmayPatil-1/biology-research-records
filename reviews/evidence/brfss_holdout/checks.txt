@@ -1,0 +1,2 @@
+PASS 27 headlines, 54 groups, 108 interval endpoints, 2,645 local matches and 144 discrepancies under alternate sex coding.
+PASS coverage controls, covariance-free mixture identities and four benchmark changes including three separated by more than 0.1 point.

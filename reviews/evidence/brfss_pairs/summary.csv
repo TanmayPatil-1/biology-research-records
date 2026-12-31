@@ -1,0 +1,8 @@
+frame,pairs,rate_matches,count_matches,valid_fits,wide_valid_fits,all_respondents_fit,census_fits
+all,6,1,5,1,3,0,1
+state_dc,6,1,0,2,3,1,1
+states,6,1,0,1,3,1,1
+no_dc,6,1,2,1,3,1,1
+no_gu,6,1,6,1,3,0,1
+no_pr,6,1,0,2,3,1,1
+no_vi,6,1,5,1,3,0,1
