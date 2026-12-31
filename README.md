@@ -899,9 +899,9 @@ record's README is authoritative):
 - `results/` (sometimes `outputs/`) — the committed result tables and
   summary files the README numbers come from.
 - `figures/` — the figures shown in the README.
-- `reproduce.sh` and, where present, `requirements.txt` — a one-command
-  reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 139 of the 163 records carry a `requirements.txt`.
+- `reproduce.sh` or `reproduce.py` — the entry point for the package.
+  When both exist, use the shell launcher. Some records also include
+  `requirements.txt`. Follow the record-specific setup and data notes.
 - `CHANGELOG.md` — present in 161 of the 163 records, recording
   fixes and changes for that record. The other 2 records
   (`draw-time-labels`, `medically-tailored-meals-model-arithmetic-audit`)
@@ -914,97 +914,60 @@ record's README is authoritative):
   this record: run `sha256sum -c MANIFEST.sha256` from the root (the
   manifest does not list itself).
 
-To reproduce a record yourself, open its folder, read its `README.md`
-first — it states that record's exact path, including the three
-exceptions above — then run `./reproduce.sh` from inside the folder
-(`bash reproduce.sh` does the same thing). You need bash, an internet
-connection for most records, and Python 3.9–3.12 (the pinned
-packages have no ready-made installs for Python 3.13+, so do not
-use 3.13+ for a fresh install; that range is wheel availability,
-not a verified-version claim — each record's `requirements.txt`
-(where it has one) and `reproduce.sh` state the exact Python
-version its clean install was verified on, or that none is
-verified in that record, and other versions are untested for
-that record). Do not
-install the dependencies yourself first, and do not use a bare
-`pip install`: many current Linux/macOS Pythons refuse that (PEP 668,
-"externally managed environment"). The script checks whether the
-record's direct pinned versions are already installed; if they are
-not, it creates a virtual environment (a `.venv`) in a scratch
-folder **outside** the package tree and installs the full pinned
-set from `requirements.txt` there only, leaving your system Python
-alone. Direct and transitive dependencies are exact-pinned in each
-record's `requirements.txt` (20/20 records that have one; the
-transitive pins come from a verified clean install on Python
-3.12.3), so a fresh virtual-environment install resolves that
-pinned set rather than whatever versions are newest that day. Those
-transitive pins freeze the verified clean-install environment,
-which is not in every case the older audited environment (some
-audited versions have no Python 3.12 wheels), and headline checks
-in each script remain the guard against silent drift. If your
-existing Python already has a record's direct pins, its script may
-use that Python as-is without checking every transitive pin; use a
-fresh environment if you need the full pinned set enforced. (The
-one exception is the synthesis record `draw-time-labels`, which needs
-no installs at all.) Downloads and
-intermediate files also go to that scratch folder, not into the
-package — by default a temporary folder that is deleted when the
-script ends; set `OPENBIOLOGY_SCRATCH=/path/with/room` to choose the
-location and keep the downloads for reuse (it must be outside the
-package folder). The source data remain under their provider's terms
-and are not redistributed here. If creating the `.venv` fails on
-Debian/Ubuntu, install the venv support first
-(`sudo apt install python3-venv`, or the version-matched package such
-as `python3.12-venv`) and re-run — never use
-`--break-system-packages`. A couple of records need one extra tool or
-file (for example poppler, or the GLI workbook); their `README.md`
-and script say so.
+### Choose the right command
 
-Exit status means the same thing in every record: **0 = full**
-(every output/step the script claims to regenerate or run was
-regenerated/run in that run; final line `REPRODUCE_STATUS=FULL`, or
-`REPRODUCE_STATUS=FULL scope=...` where a record declares a
-reproduction scope — currently `glp1-function-gap`, whose offline
-run ends `scope=offline_frozen_inputs` because it regenerates and
-asserts the headline tables from shipped derived inputs but does
-not rerun the 891-to-56 selection funnel, and whose `--live` run
-ends `scope=live_registry_rerun` because it reruns the funnel from
-a fresh registry pull and reports drift from the frozen snapshot
-rather than asserting the snapshot numbers; the declared scope
-is part of the claim, so an exact-match parser of the final line must
-accept it),
-**1 = hard failure**, and **3 = partial/degraded** (everything that
-could run ran, but a named section was not regenerated — currently
-possible in `spirometry-age11-cliff` without the GLI tables,
-`single-reading-abi` without the NCHS mortality files, and
-`pregnancy-registry-silence` — which is PARTIAL-by-default: its
-contraception tables' stored inputs are not shipped, so a default
-run exits 3, and FULL additionally requires its duplicate search
-to succeed in the same run (only fetch unavailability degrades
-that step to PARTIAL; other failures are hard exit 1); final
-banner `REPRODUCE_STATUS=PARTIAL`, possibly with a
-`reason=...` suffix naming what was not regenerated, and any
-committed full outputs left on disk are stale copies, not
-reproductions). `OPENBIOLOGY_ALLOW_PARTIAL=1` keeps the partial
-banner/status line but exits 0 for callers who knowingly accept a
-partial run; exit 0 under that flag is not FULL. Most scripts also finish by checking the headline
-numbers against the committed record and exit nonzero on a mismatch. Judge the match at
-the precision the numbers are printed to: last-digit differences in
-result files can occur, and figure files may differ byte-for-byte
-because figures are redrawn with matplotlib 3.8.4 while the committed
-ones were made with 3.6.3 — that alone is not a mismatch. Records
-that pull live registry or label data will also drift as the source
-changes; the record's `README.md` says which. If your numbers differ
-beyond that, that is exactly the kind of independent check these
-records need; please open an issue.
+Read the record’s `README.md` first. From **inside that record’s folder**,
+use the first matching row below.
 
-On Windows: these are bash scripts and have not been tested on
-Windows. Run them inside WSL (Windows Subsystem for Linux), with
-Python 3.9–3.12 installed there (see each record for the exact
-version its clean install was verified on). Git Bash is untested
-and may fail —
-the scripts expect Unix paths such as `.venv/bin/python` — and native
-Windows shells (PowerShell, cmd) will not run them at all.
+| File present | Command | Example |
+|---|---|---|
+| `reproduce.sh` | `bash reproduce.sh` | [IPD sharing](ipd-unresolved/) |
+| Only `reproduce.py` at the top level | `python3 reproduce.py` | [State diabetes costs](ada-diabetes-state-sheets/) |
+
+To list the commands for every indexed folder from a **Git checkout**,
+run `python3 tools/check_records.py --list` at the repository root.
+The [checker](tools/check_records.py) compares the index, tracked files,
+shell launcher permissions, entry point syntax and manifest hashes. It
+uses Python 3, Git and Bash. It does not install packages, contact any
+service or run the analyses. Hash checks use files on disk. Tracked paths
+and executable bits come from the Git index.
+
+### Before a rerun
+
+- Check the package’s Python version, required software and disk space.
+  Some launchers create a temporary environment or download large public
+  datasets. Others run on local tables. Use a clean copy if you want to
+  preserve the distributed figures or results. Some scripts rewrite them.
+- Where supported, set `OPENBIOLOGY_SCRATCH` to a directory outside the
+  record to retain downloads. Check the launcher for supported flags and
+  whether it uses an existing environment or installs dependencies.
+- Use an isolated Python environment for manual installs. On Debian or
+  Ubuntu, Python’s matching `venv` package may be needed. On Windows,
+  use a Unix environment such as WSL for shell launchers.
+
+### Interpret the output
+
+Read the stated scope, printed comparisons and exit status together.
+A zero exit means the script finished under its own rules. Some scripts
+only check arithmetic on distributed tables. Others report drift from
+an earlier snapshot and still finish successfully. Python entry points
+can emit their own summaries without a `REPRODUCE_STATUS` banner.
+
+- Where the launcher prints `REPRODUCE_STATUS=FULL`, check any scope
+  suffix. For example, [glp1-function-gap](glp1-function-gap/) distinguishes
+  an offline replay from a live registry rerun. The offline replay starts
+  from the released derived inputs.
+- When a launcher reports `REPRODUCE_STATUS=PARTIAL`, record which steps
+  were skipped. Previously distributed outputs can still exist on disk.
+  Some launchers use exit 3 for partial runs and allow
+  `OPENBIOLOGY_ALLOW_PARTIAL=1` to change that exit to zero. The run
+  remains partial. See [pregnancy-registry-silence](pregnancy-registry-silence/),
+  [spirometry-age11-cliff](spirometry-age11-cliff/) and
+  [single-reading-abi](single-reading-abi/) for examples of input limits.
+- For a discrepancy, record the commit, command, input vintage, software
+  versions and first differing result. Compare numbers at the reported
+  precision. Figure bytes can vary with rendering software. Share only
+  public aggregate information when reporting a discrepancy.
 
 ## Guides and companions
 
