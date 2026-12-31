@@ -2,7 +2,7 @@
 
 [Back to Biology Research Records — index of all 163 records (16 Settled, 147 Preliminary)](README.md)
 
-Version v0.109.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
+Version v0.110.0 · Released 2026-12-30 · https://github.com/TanmayPatil-1/biology-research-records · No DOI assigned — cite the repository URL, version, and the commit you read.
 
 
 163 records by Tanmay Patil (16 Settled, 147 Preliminary; Settled is not peer review), made with
