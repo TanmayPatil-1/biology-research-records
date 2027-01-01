@@ -1,0 +1,2 @@
+[{"year":"2022","stateabbr":"NY","locationname":"Nassau","measureid":"ACCESS2","measure":"Current lack of health insurance among adults aged 18-64 years","datavaluetypeid":"AgeAdjPrv","data_value":"5.8","low_confidence_limit":"5.2","high_confidence_limit":"6.5","locationid":"36059"}
+,{"year":"2022","stateabbr":"NY","locationname":"Nassau","measureid":"ACCESS2","measure":"Current lack of health insurance among adults aged 18-64 years","datavaluetypeid":"CrdPrv","data_value":"4.6","low_confidence_limit":"4.1","high_confidence_limit":"5.1","locationid":"36059"}]

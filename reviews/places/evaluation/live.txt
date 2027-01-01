@@ -1,0 +1,5 @@
+1 January 2027 UTC. Independent request check against sources.csv using the public CDC query for each release. All fields in each of the two frozen rows per request agreed. Later requests intermittently gave HTTP 500, so the default build uses cached public records.
+nassau_county_2024 2 rows MATCH
+nassau_county_2025 2 rows MATCH
+nassau_places_2024 2 rows MATCH
+nassau_places_2025 2 rows MATCH

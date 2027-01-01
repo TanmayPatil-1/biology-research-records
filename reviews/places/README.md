@@ -6,6 +6,8 @@ These checks grew out of the [county uninsured-rate analysis](https://github.com
 
 ## For software maintainers
 
+[Eight evaluation cases for choosing a rate](evaluation/README.md) show why a correct number can come from the wrong source. One county’s age-adjusted rate and one village’s crude rate both equal 5.8%. The cases include two CSV formats, the expected source fields and offline tests.
+
 [Reproduce the median and county identification checks](summary/README.md). A public prototype returns an observed tract in place of a midpoint. Two tracts with uninsured rates of 14.9% and 33.1% yielded a median of 14.9%. In a local test the fix returned 24.0% and preserved both middle observations.
 
 In 2025, the median field differed from the midpoint in **1,229 of 2,725** returned county-name summaries. A separate geographic issue pooled 217 Baltimore County tracts with 198 Baltimore city tracts. The two proposed changes are independent. Both together passed 68 tests. [Replay the combined tool](qa/README.md) with archived public rows.
