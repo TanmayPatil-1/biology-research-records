@@ -31,7 +31,7 @@ limits.
 > records are **not clinical guidance**, and their numbers may change as
 > checking continues. Status does not transfer or inherit through
 > citation, grouping, or linking. Correction logging is not uniform:
-> 163 of the 166 records carry a `CHANGELOG.md` recording fixes and
+> 164 of the 166 records carry a `CHANGELOG.md` recording fixes and
 > changes; the other 2 — `draw-time-labels` (the synthesis bundle) and
 > `medically-tailored-meals-model-arithmetic-audit` — have no separate changelog, so check the package `README.md` and
 > other package docs for any correction note.
@@ -77,7 +77,7 @@ status. More, including reproducing a record:
 
 ## Records
 
-166 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 148 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
+166 records: 16 **Settled** (1 core-only, exploratory appendix still Preliminary), 150 **Preliminary**. Among the Preliminary records are any that have passed both Settled checks but still have record-specific gates open, or whose promotion has not been logged yet; passing both checks alone does not make a record Settled (see [Status labels](#status-labels-preliminary-vs-settled)).
 Each record below links to its folder, which starts with a
 plain-language summary; the same claims in full are under
 [Records in detail](#records-in-detail). Quote a number only with its
@@ -907,9 +907,9 @@ record's README is authoritative):
   summary files the README numbers come from.
 - `figures/` — the figures shown in the README.
 - `reproduce.sh` and, where present, `requirements.txt` — a one-command
-  reproduction chain and the Python dependencies. Every record has a
-  `reproduce.sh`; 139 of the 166 records carry a `requirements.txt`.
-- `CHANGELOG.md` — present in 163 of the 166 records, recording
+  reproduction chain and the Python dependencies. 152 records have a
+  `reproduce.sh` and 14 have Python launchers. In total, 139 of the 166 records carry a `requirements.txt`.
+- `CHANGELOG.md` — present in 164 of the 166 records, recording
   fixes and changes for that record. The other 2 records
   (`draw-time-labels`, `medically-tailored-meals-model-arithmetic-audit`)
   have no separate changelog; check its
@@ -2574,7 +2574,7 @@ these, applied to the record itself:
   codebook checklist, a core-vs-appendix scope limit, or checking
   exclusion codings against a supplement such as Braat mmc1), or no
   promotion has been logged yet. Numbers may change. Correction logging differs
-  by record: 163 of the 166 records carry a `CHANGELOG.md` recording fixes
+  by record: 164 of the 166 records carry a `CHANGELOG.md` recording fixes
   and changes; the other 2 (`draw-time-labels`,
   `medically-tailored-meals-model-arithmetic-audit`) have no separate changelog, so check the package `README.md` and other package
   docs for any correction note.

@@ -1,5 +1,5 @@
-# CITATION.cff for Biology Research Records (16 Settled, 147 Preliminary).
-# Version v0.111.0, date-released 2026-12-30 (first released
+# CITATION.cff for Biology Research Records (16 Settled, 150 Preliminary).
+# Version v0.114.0, date-released 2026-12-31 (first released
 # v0.1.0-preliminary, 2026-12-29, all Preliminary; previous release
 # v0.2.0-settled16, 2026-12-30). No commit field:
 # cite the commit you read.
@@ -15,7 +15,7 @@ cff-version: "1.2.0"
 message: >-
   If you use these records, please cite the specific record you used (see
   its package README), or this collection as a whole using these metadata.
-  16 records are Settled and 147 are Preliminary (single-reading-abi
+  16 records are Settled and 150 are Preliminary (single-reading-abi
   Settled (core); exploratory appendix Preliminary); no record is
   peer-reviewed (Settled is not peer review) or clinical guidance,
   and each was produced with substantial AI assistance (Muse
@@ -28,24 +28,24 @@ message: >-
   Preliminary of 8); afternoon-tsh-nhanes is Settled on its own
   promotion and lends no status to the others; session figures are by
   attended session, not assigned.
-title: "Biology Research Records [16 Settled, 147 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
+title: "Biology Research Records [16 Settled, 150 Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
 type: dataset
 abstract: >-
-  163 records (162 analyses and one synthesis, draw-time-labels; 16 Settled, 147 Preliminary) by Tanmay
+  166 records (165 analyses and one synthesis, draw-time-labels; 16 Settled, 150 Preliminary) by Tanmay
   Patil on how clinical and population-health labels differ across
-  measurement and reporting choices, December 30, 2026. Not
+  measurement and reporting choices, December 31, 2026. Not
   peer-reviewed (Settled is not peer review). Produced with substantial AI assistance
   (Muse agents directed by Tanmay Patil); responsibility for the work is
   Tanmay Patil's. Licenses: code MIT; written notes, figures, and derived
   aggregate results/data CC BY 4.0; third-party source data are not
-  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 163 records itself, carries no pooled number, and no record inherits another record's status.
+  relicensed and remain under their providers' terms. Also: cite the component record for any single number or claim; this collection citation is for the set of 166 records itself, carries no pooled number, and no record inherits another record's status.
 authors:
   - family-names: Patil
     given-names: Tanmay
 repository-code: "https://github.com/TanmayPatil-1/biology-research-records"
 url: "https://github.com/TanmayPatil-1/biology-research-records"
-version: "v0.111.0"
-date-released: "2026-12-30"
+version: "v0.114.0"
+date-released: "2026-12-31"
 keywords:
   - Preliminary research records
   - not peer-reviewed
@@ -241,21 +241,21 @@ references:
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/curcumin-meta-unit-audit"
     abstract: "Preliminary digital research record (not peer-reviewed), December 30, 2026. AI-assisted; responsibility Tanmay Patil's. Code MIT; notes/derived aggregates CC BY 4.0; audited article CC BY-NC-ND not relicensed, no figure redistributed. Depression pool only, no efficacy verdict: 13 rows from 7 trials, counted 1,623 vs 695 unique as tabled (2.34x); one-row sensitivities span p=0.047-0.081; Yu sign reversed sensitivity -0.843. Fragile either way; inconsistency is not fraud."
 
-  - type: dataset
+  - type: data
     title: "Single random-spot albuminuria in youth rarely confirms on a morning second void (NHANES 2009-2010)"
     authors:
       - family-names: Patil
         given-names: Tanmay
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/youth-acr-confirmation"
 
-  - type: dataset
+  - type: data
     title: "Few sampled NHANES albuminuria papers state the 2007 urine-creatinine correction; skipping it changes 2005-06 estimates"
     authors:
       - family-names: Patil
         given-names: Tanmay
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/urine-creatinine-correction-uptake"
 
-  - type: dataset
+  - type: data
     title: "In most sampled NHANES subsample-domain papers, readers cannot tell which survey weight was used"
     authors:
       - family-names: Patil
@@ -752,6 +752,7 @@ references:
         given-names: Tanmay
     year: 2026
     version: "v0.36.0"
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cervical-hpv-interval"
     notes: "Preliminary, not peer-reviewed. Self-collected hrHPV repeat interval q3y (ACS 2025, Enduring Consensus 2025, ACOG 2026 conditional) vs q5y (USPSTF Dec 2024 draft, not final; HRSA/WPSI by framework placement, effective plan years 2027, with a not-more-than-once-every-3-years floor so q3y is within covered frequency) implies 1.67x steady-state annual test volume. Hysterectomy-excluded pool women 30-65 = 63.8M (SE 4.3M, NHANES Aug 2021-Aug 2023); 100%-uptake ceiling 12.8M/yr q5y vs 21.3M/yr q3y, difference +8.5M/yr (+67%, ceiling only, not a forecast); realistic-share scenarios +0.6/+1.6/+2.4M/yr at 10/25/37.4% self-collection share (illustrative, mixed denominators stated). Payer criteria found are q5y or silent (documents, not covered lives). Not a safety claim; neither interval recommended here."
   - type: generic
     title: "NHANES chemistry-analyzer splice: stated bridging-adjustment uptake in a convenience census of 2017-spanning papers (chemistry-analyzer-splice/) [Preliminary, not peer-reviewed; produced with substantial AI assistance (Muse agents directed by Tanmay Patil); licenses: code MIT, written notes/figures/derived aggregate results/data CC BY 4.0]"
@@ -1321,3 +1322,67 @@ references:
     year: 2026
     url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/elevidys-age-gate"
     abstract: "Preliminary, December 30, 2026, version v0.108.0. Preliminary, AI-assisted, not peer reviewed, document-descriptive only: in a 29-document convenience sample of retrieved public payer/PBM/state policies (document counts only, no enrollment weighting, not covered lives, denial rates, access, or harm), partition 7 cap below age 6 + 2 cap below age 8 (2 documents, 1 Evernorth template) + 12 no upper ceiling as written + 1 Excellus split + 7 no-coverage = 29, against the FDA label ambulatory 4 years and older with no ceiling; sensitivity excluding flagged upcoming/stale/undated documents leaves 25 documents with <6 = 3, and 23 documents with <6 = 3 and no-ceiling = 10, so discordance survives but the unqualified 7 does not; silence is not denial, ambulatory definitions are operationalizations of an undefined label term, same-coder double-code 6/29, and nothing here estimates requests, denials, access, or outcomes. Distinct from bariatric-payer-discordance; never pool."
+  - type: generic
+    title: "Intravenous acetylcysteine labels and a November 2024 fatal-overdosage warning: two generic applications with 2026 labels still lacked it in a December 2026 snapshot [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/acetylcysteine-iv-overdosage-label-residue"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "The cotinine-positive pool changed composition: fewer cigarette smokers, more nonsmokers [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/cotinine-pool-composition"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "\"Sensitized to at least one allergen\" depends on how many allergens were tested: the age-6 IgE panel-size effect in NHANES 2005–2006 [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/ige-panel-size-cliff"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "Some methylphenidate label documents still use the older boxed-warning wording (documents only) [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/methylphenidate-boxed-warning-update-residue"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "NAMCS 2019 visit time mixes two measurement regimes: heaped reports and smoothed imputations [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/namcs-visit-time"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "Who answers changes the answer: proxy vs self general-health discordance at ages 12–15 in NHANES 2001–2018 [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/proxy-self-general-health"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "NHANES sleep instrument break (already documented by Wang et al. 2023): in a 24-paper convenience sample, most spanning papers pooled across it without era separation [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/sleep-instrument-uptake"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
+  - type: generic
+    title: "Topiramate labels and a 2025–26 hypersensitivity warning: most original-packager labels carry it, four generic applications did not in a December 2026 snapshot [Preliminary, not peer-reviewed, substantial AI assistance, code MIT, notes and aggregates CC BY 4.0]"
+    authors:
+      - family-names: Patil
+        given-names: Tanmay
+    year: 2026
+    url: "https://github.com/TanmayPatil-1/biology-research-records/tree/main/topiramate-dress-label-residue"
+    abstract: "Preliminary research record. Produced with substantial AI assistance under the direction of Tanmay Patil. No independent peer review or clinical guidance. Consult the record for scope, limitations and provenance. Third-party data retain their own terms."
