@@ -2,6 +2,8 @@
 
 **Research review · 31 December 2026 · AI-assisted · Exploratory · Independent human review pending**
 
+[Read the three-page benchmark note](Public_health_benchmarks.pdf) · [Read the ten-page review](Research_review.pdf). The report describes the 163-record snapshot examined on 31 December. Each section links to its sources and checks.
+
 **Start with [the national benchmark comparison](brfss_benchmarks/README.md)** or [download the interactive explorer](Research_explorer.html) and open it locally. It covers national percentages, hearing, obesity trends, tract medians and medication costs. The [build and test instructions](lab/README.md) use aggregate data. The [original research records](https://github.com/TanmayPatil-1/biology-research-records/tree/38ff4bad6b628b8c9c733d7f1bb213c2ae060559) are preserved on the default branch.
 
 ## Can a state median stand in for a national population?
